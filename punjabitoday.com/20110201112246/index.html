@@ -1,0 +1,134 @@
+<html>
+<head>
+<title>01 Punjabi Today</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+
+<script language="javascript">
+//User defined variables - change these variables to alter the behaviour of the script
+var ImageFolder = ""; //Folder name containing the images
+var ImageFileNames = new Array('1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg'); //List of images to use
+var ImageURLs = new Array('#', '#', '#', '#'); //List of hyperlinks associated with the list of images
+var DefaultURL = '#'; //Default hyperlink for the Banner Ad
+var DisplayInterval = 5; //Number of seconds to wait before the next image is displayed
+var TargetFrame = ""; //Name of the frame to open the hyperlink into
+
+//Internal variables (do not change these unless you know what you are doing)
+var IsValidBrowser = false;
+var BannerAdCode = 0;
+var BannerAdImages = new Array(NumberOfImages);
+var DisplayInterval = DisplayInterval * 1000;
+var NumberOfImages = ImageFileNames.length;
+
+//A dd a trailing forward slash to the ImageFolder variable if it does not already have one
+if (ImageFolder.substr(ImageFolder.length - 1, ImageFolder.length) != "/" && ImageFolder != "") { ImageFolder += "/";
+}
+
+if (TargetFrame == '') {
+var FramesObject = null;
+} else {
+var FramesObject = eval('parent.' + TargetFrame);
+}
+
+//Function runs when this page has been loaded and does the following:
+//1. Determine the browser name and version
+// (since the script will only work on Netscape 3+ and Internet Explorer 4+).
+//2. Start the timer object that will periodically change the image displayed
+// by the Banner Ad.
+//3. Preload the images used by the Banner Ad rotator script
+function InitialiseBannerAdRotator() {
+
+//Determine the browser name and version
+//The script will only work on Netscape 3+ and Internet Explorer 4+
+var BrowserType = navigator.appName;
+var BrowserVersion = parseInt(navigator.appVersion);
+
+if (BrowserType == "Netscape" && (BrowserVersion >= 3)) {
+IsValidBrowser = true;
+}
+
+if (BrowserType == "Microsoft Internet Explorer" && (BrowserVersion >= 4)) {
+IsValidBrowser = true;
+}
+
+if (IsValidBrowser) {
+TimerObject = setTimeout("ChangeImage()", DisplayInterval);
+BannerAdCode = 0;
+
+for (i = 0; i < NumberOfImages; i++) {
+BannerAdImages[i] = new Image();
+BannerAdImages[i].src = ' ' + ImageFolder + ImageFileNames[i];
+}
+
+}
+
+}
+
+//Function to change the src of the Banner Ad image
+function ChangeImage() {
+
+if (IsValidBrowser) {
+BannerAdCode = BannerAdCode + 1;
+
+if (BannerAdCode == NumberOfImages) {
+BannerAdCode = 0;
+}
+
+window.document.bannerad.src = BannerAdImages[BannerAdCode].src;
+TimerObject = setTimeout("ChangeImage()", DisplayInterval);
+}
+}
+
+//Function to redirect the browser window/frame to a new location,
+//depending on which image is currently being displayed by the Banner Ad.
+//If Banner Ad is being displayed on an old browser then the DefaultURL is displayed
+function ChangePage() {
+
+if (IsValidBrowser) {
+
+if (TargetFrame != '' && (FramesObject)) {
+FramesObject.location.href = ImageURLs[BannerAdCode];
+} else {
+document.location = ImageURLs[BannerAdCode];
+}
+
+} else if (!IsValidBrowser) {
+document.location = DefaultURL;
+}
+
+}
+// --></script>
+</head>
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="InitialiseBannerAdRotator()">
+<!-- Save for Web Slices (01 Punjabi Today.psd) -->
+<table id="Table_01" width="780" height="850" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td colspan="3">
+			<img src="images/index_01.gif" alt="" width="780" height="142" border="0" usemap="#Map"></td>
+	</tr>
+	<tr>
+		<td>
+	    <img src="images/index_02.gif" width="514" height="242" alt=""></td>
+		<td rowspan="2"><a href="javascript:ChangePage()"><img src="1.jpg" alt="Banner Advertisement" border="0" hspace="0" name="bannerad" width="223" height="590"></a></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td valign="top">
+		  <img src="images/index_04.gif" width="514" height="433" alt=""></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td colspan="3">
+			<img src="images/index_06.gif" width="780" height="33" alt=""></td>
+	</tr>
+</table>
+<!-- End Save for Web Slices -->
+
+<map name="Map">
+  <area shape="rect" coords="668,43,695,56" href="index.html">
+  <area shape="rect" coords="14,119,80,133" href="about.html">
+  <area shape="rect" coords="100,119,179,135" href="September-F_ V5.pdf">
+  <area shape="rect" coords="695,121,766,135" href="contact.html">
+</map>
+</body>
+</html>

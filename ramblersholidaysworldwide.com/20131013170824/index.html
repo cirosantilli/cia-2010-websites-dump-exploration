@@ -1,0 +1,386 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="keywords" content="walking holidays, walking holiday, trekking holidays" ><meta name="description" content="Enjoy a walking holiday with Ramblers Worldwide Holidays. We are the specialists in global walking holidays and trekking holidays, with over 250 tours in 70 countries." ><link rel="icon" href="/favicon.ico" type="image/x-icon" /><link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />   <title>Walking Holidays | Ramblers Worldwide Holidays</title><script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.3.2/jquery.min.js"></script><link rel="stylesheet" type="text/css" href="http://www.ramblersholidays.co.uk/CSS/jkmegamenu.css" /><script type="text/javascript" src="http://www.ramblersholidays.co.uk/js/jkmegamenu.js">/************************************************ jQuery Mega Menu- by JavaScript Kit (www.javascriptkit.com)* This notice must stay intact for usage* Visit JavaScript Kit at http://www.javascriptkit.com/ for full source code***********************************************/</script><script type="text/javascript">jkmegamenu.definemenu("megaanchor", "megamenu1", "mouseover");
+jkmegamenu.definemenu("megaanchor2", "megamenu2", "mouseover");
+</script><script type="text/javascript">
+function googleTracking(typeID)
+{
+  var iframe = document.createElement('iframe');
+  iframe.style.width = '0px';
+  iframe.style.height = '0px';
+  document.body.appendChild(iframe);
+  iframe.src = 'http://www.ramblersholidays.co.uk/servlet/tracker?typeID=' + typeID;
+}
+</script><!-- Gets rid of unstyled CSS flash on page load --><script type="text/javascript"></script><!--[if lt IE 9]><script src="http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js"></script><![endif]--><script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script><script type="text/javascript">_uacct ="UA-285274-2";urchinTracker();</script><script type="text/javascript" src="http://www.ramblersholidays.co.uk/highslide/highslide-full.js"></script><link rel="stylesheet" type="text/css" media="all" href="http://www.ramblersholidays.co.uk/calendar/jsDatePick_ltr.min.css" /><script type="text/javascript" src="http://www.ramblersholidays.co.uk/calendar/jsDatePick.full.1.3_custom.js"></script><script type="text/javascript">
+   hs.graphicsDir = 'http://www.ramblersholidays.co.uk/highslide/graphics/';
+   hs.align = 'center';
+	hs.transitions = ['expand', 'crossfade'];
+	hs.outlineType = 'rounded-white';
+	hs.fadeInOut = true;
+	hs.dimmingOpacity = 0.75;
+	// define the restraining box
+	// Add the controlbar
+	hs.addSlideshow({
+		//slideshowGroup: 'group1',
+		interval: 5000,
+		repeat: false,
+		useControls: true,
+		fixedControls: 'fit',
+		overlayOptions: {
+			opacity: 1,
+			position: 'bottom center',
+			hideOnMouseOut: true
+		}
+	});
+</script><style type="text/css" media="screen, projection, print" > @import "http://www.ramblersholidays.co.uk/CSS/style.css";</style><style type="text/css" media="screen, projection, print" > @import "http://www.ramblersholidays.co.uk/highslide/highslide.css";</style><!--[if IE 6]><link rel="stylesheet" type="text/css" href="http://www.ramblersholidays.co.uk/CSS/IE6style.css"/><![endif]--><script type='text/javascript'><!--
+
+       /*
+       * Returns a new XMLHttpRequest object, or false if this browser
+       * doesn't support it
+       */
+      function newXMLHttpRequest() 
+      {
+        var xmlreq = false;
+
+        if (window.XMLHttpRequest) 
+        {
+          // Create XMLHttpRequest object in non-Microsoft browsers
+          xmlreq = new XMLHttpRequest();
+        } 
+        else if (window.ActiveXObject) 
+        {
+          // Create XMLHttpRequest via MS ActiveX
+          try 
+          {
+            // Try to create XMLHttpRequest in later versions
+            // of Internet Explorer
+            xmlreq = new ActiveXObject('Msxml2.XMLHTTP');
+          } 
+          catch (e1) 
+          {
+            // Failed to create required ActiveXObject
+            try 
+            {
+              // Try version supported by older versions
+              // of Internet Explorer
+              xmlreq = new ActiveXObject('Microsoft.XMLHTTP');
+            } 
+            catch (e2) 
+            {
+              // Unable to create an XMLHttpRequest with ActiveX
+            }
+          }
+        }
+        return xmlreq;
+      }
+      /*
+       * Returns a function that waits for the specified XMLHttpRequest
+       * to complete, then passes its XML response
+       * to the given handler function.
+       * req - The XMLHttpRequest whose state is changing
+       * responseXmlHandler - Function to pass the XML response to */
+       function getXMLRequestListener(req, responseXmlHandler) 
+       {
+           // Return an anonymous function that listens to the 
+           // XMLHttpRequest instance
+           return function () 
+           {
+             // If the request's status is 'complete'
+             if (req.readyState == 4) 
+             {
+              //alert(' We have finished');
+               // Check that a successful server response was received
+               if (req.status == 200) 
+               {
+              //alert(' We have response');
+                 // Pass the XML payload of the response to the 
+                 // handler function
+                 responseXmlHandler(req.responseXML);
+               } 
+               else 
+               {
+                 // An HTTP problem has occurred
+                 alert('HTTP error: '+req.status);
+               }
+             }
+           }
+         }
+  -->
+</script></head><body><div class="wrapper"><script type='text/javascript'>
+<!--
+var lastRequest = 0;
+var xml;
+var id = 0;
+var timers = 0;
+function buildQuery(form)
+{
+   var query = '';
+   for(var i = 0; i < form.elements.length; i++)
+   {
+       var key = form.elements[i].name;
+       var value = getElementValue(form.elements[i]);
+       if(key && value)
+       {
+           query += key + '=' + value + '&';
+       }
+   }
+   return query;
+}
+
+function getElementValue(formElement)
+{
+    if(formElement.length != null) var type = formElement[0].type;
+    if((typeof(type) == 'undefined') || (type == 0)) var type = formElement.type;
+
+    switch(type)
+    {
+       case 'undefined': return;
+
+       case 'radio':
+           for(var x=0; x < formElement.length; x++)
+               if(formElement[x].checked == true)
+           return formElement[x].value;
+
+       case 'select-multiple':
+           var myArray = new Array();
+           for(var x=0; x < formElement.length; x++)
+           {
+               if(formElement[x].selected == true)
+               {
+                   myArray[myArray.length] = formElement[x].value;
+               }
+           }
+           return myArray;
+
+       case 'checkbox': return formElement.checked;
+
+       default: return formElement.value;
+   }
+}
+function keepAlive()
+{
+   if(confirm('You are about to be signed out. Would you like to remain logged in?'))
+   {       var req = newXMLHttpRequest();
+       req.onreadystatechange = getXMLRequestListener(req, keepAliveCallback);
+       req.open('POST', 'http://www.ramblersholidays.co.uk/servlet/keepAlive', true);
+       req.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');       req.send();
+   }
+}
+function keepAliveCallback()
+{
+}
+function checkHoliday()
+{
+   var req = newXMLHttpRequest();
+   req.onreadystatechange = getXMLRequestListener(req, checkHolidayCallback);
+   req.open('POST', 'http://www.ramblersholidays.co.uk/servlet/holidayHelper', true);
+   req.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');   req.send('action=2&TourCode=' + document.getElementById('tour_code').value);}
+
+function checkHolidayCallback(ScriptXML)
+{
+   xml = ScriptXML.getElementsByTagName("Helper")[0];
+   if(xml == null)
+   {
+       window.location.reload();
+   }
+   var requesttime = xml.getAttribute("requesttime");
+   var StrTmp = '';
+   if (requesttime > lastRequest) 
+   {       var HolidayID = xml.getAttribute("HolidayID");
+       var URL = xml.getAttribute("URL");
+       if(xml.getAttribute("success") == '1')
+       {
+           window.location = URL;       }
+       else
+       {
+           document.getElementById('tour_code').style.color = 'red';           document.getElementById('tour_code').value = 'Tour Code Invalid';       }
+   }
+}
+
+var requestedPassword = false;function checkUser(form)
+{
+   var query = buildQuery(form);
+   var req = newXMLHttpRequest();
+   req.onreadystatechange = getXMLRequestListener(req, checkUserCallback);
+   req.open('POST', 'http://www.ramblersholidays.co.uk/servlet/userHelper', true);
+   req.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');   req.send(query);}
+
+function checkUserCallback(ScriptXML)
+{
+   xml = ScriptXML.getElementsByTagName("Helper")[0];
+   if(xml == null)
+   {
+       window.location.reload();
+   }
+   var requesttime = xml.getAttribute("requesttime");
+   var StrTmp = '';
+   if (requesttime > lastRequest) 
+   {       var userID = xml.getAttribute("userID");
+       if(xml.getAttribute("success") == '1')
+       {
+           window.location = document.getElementById('postLogin') == null ? 'http://www.ramblersholidays.co.uk/?pageID=4' : document.getElementById('postLogin').value;       }
+       else
+       {
+           var message = xml.getElementsByTagName("Message")[0].firstChild.nodeValue;
+           document.getElementById('loginMessage').innerHTML = message;
+           document.getElementById('forgotMessage').innerHTML = message;
+           var n = message.indexOf('Please check your emails');
+           if(requestedPassword != null && n == -1)
+           {
+               requestedPassword = false;
+           }
+       }
+   }
+}
+
+function doFavourite(holidayID, fav)
+{
+   var req = newXMLHttpRequest();
+   req.onreadystatechange = getXMLRequestListener(req, favouriteCallback);
+   req.open('POST', 'http://www.ramblersholidays.co.uk/servlet/holidayHelper', true);
+   req.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');   req.send('action=3&HolidayID=' + holidayID + '&fav=' + fav);}
+
+function favouriteCallback(ScriptXML)
+{
+   xml = ScriptXML.getElementsByTagName("Helper")[0];
+   if(xml == null)
+   {
+       window.location.reload();
+   }
+   var requesttime = xml.getAttribute("requesttime");
+   var StrTmp = '';
+   if (requesttime > lastRequest) 
+   {       var userID = xml.getAttribute("userID");
+       if(xml.getAttribute("success") == '1')
+       {
+           if(xml.getAttribute("added") == '1')
+           {
+               googleTracking(6);
+           }
+           window.location = window.location;
+       }
+       else
+       {
+       }
+   }
+}
+function isNumeric(field, e, dec)
+{
+    var key;
+    var keychar;
+    
+    if(window.event)
+    {
+        key = window.event.keyCode;
+    }
+    else if(e)
+    {
+       key = e.which;
+    }
+    else
+    {
+       return true;
+    }
+
+    keychar = String.fromCharCode(key);
+
+    // control keys
+    if(key==null || key==0 || key==8 || key==9 || key==13 || key == 27)
+    {
+        return true;
+    }
+    
+    // numbers
+    else if ((('0123456789' + (dec ? '.' : '')).indexOf(keychar) > -1))
+    {
+        if(dec && field.value.split('.').length - 1 > 1)
+        {
+            return false;
+        }
+        else
+        {
+            return true;
+        }
+    }
+    else
+    {
+       return false;
+    }
+}
+-->
+</script><div class="left_colunm">        <div class="logo"><a href="http://www.ramblersholidays.co.uk/"><img src="http://www.ramblersholidays.co.uk/Images/img_logo.gif" alt="" style="border: 0px;"/></a></div><div class="left_colunm_content">        <div class="bt_find_holiday"><a href="http://www.ramblersholidays.co.uk/?pageID=5"><img src="http://www.ramblersholidays.co.uk/Images/bt_find_holiday_big.png" alt="" style="border: 0px;" /></a> </div>      <div class="clear"></div>      <div class="search">          <table width="200" class="table_height" border="0" cellpadding="0" cellspacing="0">            <tr>               <td height="26" colspan='2'><span class="title_14_bold_search">Search by Tour Code</span></td>            </tr>             <tr>                    <td><form id="findTour" method="post" action="" onsubmit="checkHoliday(); return false;"><label><input type="text" name="textfield" id="tour_code" style="width:161px; height:21px; padding-left:5px;" value="e.g. 12340"  onfocus="this.value='';" onkeypress='return isNumeric(this, event, false)' maxlength='5'/>                    </label></form></td>                    <td><a href="javascript: checkHoliday();"><img src="http://www.ramblersholidays.co.uk/Images/bt_go.gif" alt="" width="28" height="23" style="border: 0px;" /></a></td>            </tr>            <tr>               <td height="26" colspan='2'><span class="title_14_bold_search">OR Search Holiday Text</span></td>            </tr>                  <tr>                    <td><form id="searchHolidays" method="post" action="http://www.ramblersholidays.co.uk/?pageID=24"><label> <input type="text" name="search" id="search_site" style="width:161px; height:21px; padding-left:5px;" value="e.g. Spain" onfocus="this.value='';" />                    </label></form></td>                    <td><a href="javascript:document.getElementById('searchHolidays').submit(); "><img src="http://www.ramblersholidays.co.uk/Images/bt_go.gif" alt="" width="28" height="23" style="border: 0px;" /></a></td>            </tr>            <tr>               <td height="26" colspan='2'><span class="title_14_bold_search">OR Search by Date</span></td>            </tr>            <tr>    <td colspan='2'><form id="sideDateSearch" method="post" action="http://www.ramblersholidays.co.uk/?pageID=27">     <table width='200' border='0' cellspacing='0' cellpadding='0'>      <tbody><tr>        <td width='53' height='26'><script type='text/javascript'>
+	function updateDate()
+   {
+       var day = '';   	var A= document.getElementById('inputFieldDay').options;
+       var L= A.length;       var X = document.getElementById('inputFieldDay').selectedIndex;       while(L){
+           if (--L== X){               day = '' + A[L].text + '-';               L= 0;           }       }   	var month = '';      	A= document.getElementById('inputFieldMonth').options;
+       L= A.length;       X = document.getElementById('inputFieldMonth').selectedIndex;       while(L){
+           if (--L== X){               month = '' + A[L].text;
+               var split = month.split(' ');
+               month = split[0].substr(0,3).toUpperCase() + '-' + split[1];
+               L= 0;           }       }       var date = day+month;
+;       document.getElementById('inputFieldDate').value = date;	}
+</script>
+        <div>           <input type='hidden' name='dateSearch' value='1' />           <input type='hidden' name='departures' value='1' />        </div>        <label>          <select name='day' id='inputFieldDay' style='width:43px; height:21px; border:1px solid #c41031;' onchange='updateDate();'><option value='1'>1</option><option value='2'>2</option><option value='3'>3</option><option value='4'>4</option><option value='5'>5</option><option value='6'>6</option><option value='7'>7</option><option value='8'>8</option><option value='9'>9</option><option value='10'>10</option><option value='11'>11</option><option value='12'>12</option><option value='13'>13</option><option value='14' selected='selected'>14</option><option value='15'>15</option><option value='16'>16</option><option value='17'>17</option><option value='18'>18</option><option value='19'>19</option><option value='20'>20</option><option value='21'>21</option><option value='22'>22</option><option value='23'>23</option><option value='24'>24</option><option value='25'>25</option><option value='26'>26</option><option value='27'>27</option><option value='28'>28</option><option value='29'>29</option><option value='30'>30</option><option value='31'>31</option>          </select>        </label></td>        <td width='118' height='26'><label>          <select name='month' id='inputFieldMonth' style='width:111px; height:21px; border:1px solid #c41031;' onchange='updateDate();'><option value='0'>October 13</option><option value='1'>November 13</option><option value='2'>December 13</option><option value='3'>January 14</option><option value='4'>February 14</option><option value='5'>March 14</option><option value='6'>April 14</option><option value='7'>May 14</option><option value='8'>June 14</option><option value='9'>July 14</option><option value='10'>August 14</option><option value='11'>September 14</option><option value='12'>October 14</option><option value='13'>November 14</option><option value='14'>December 14</option>        </select>        </label></td>        <td width='28' height='26'><input type='text' size='6' id='inputFieldDate' style='display:none;' value=''/><img id='inputField' src='http://www.ramblersholidays.co.uk/Images/ic_calendar.gif' width='28' height='23'></td>      </tr>    </tbody></table><table width='200' border='0' cellspacing='0' cellpadding='0'>      <tbody><tr>        <td width='91' height='26'><span class='title_12_bold_search'>Give or Take</span></td>        <td width='81' height='26'><label>          <select name='flexibleDays' style='width:73px; height:21px; border:1px solid #c41031;'>            <option value='0'>0 Days</option>            <option value='4'>4 Days</option>            <option value='7'>7 Days</option>          </select>        </label></td>        <td width='28' height='26'><a href="javascript:document.getElementById('sideDateSearch').submit(); "><img src="http://www.ramblersholidays.co.uk/Images/bt_go.gif" alt="" width="28" height="23" style="border: 0px;" /></a></td>      </tr>    </tbody></table></form></td>  </tr><script type='text/javascript'>
+	window.onload = function()
+{
+		new JsDatePick({
+			useMode:2,
+			target:'inputField',
+			dateFormat:'%d-%M-%Y',
+			imgPath:'http://www.ramblersholidays.co.uk/calendar/img/',
+			selectedDate:{
+				day:14,
+				month:10,
+				year: 2013
+			},
+			yearsRange:[2012,2017],
+			cellColorScheme:'orange'/*,
+			limitToToday:false,
+			dateFormat:'%m-%d-%Y',
+			weekStartDay:1*/
+		});
+	};
+</script>
+            </table>        </div>        <div class="clear"></div>      <div class="bt_add_favorite"><a href="http://www.ramblersholidays.co.uk/servlet/popupAction?type=4&amp;postLogin=3" onclick="return hs.htmlExpand(this, { objectType: 'iframe', slideshowGroup: 'popupLoginFavourites', wrapperClassName: 'no-controls', width: 393, height: 610 } )"><img src="http://www.ramblersholidays.co.uk/Images/bt_see_favourites.gif" style="border: 0px;" alt=""/></a></div>       <div class="clear"></div>      <div class="logos_walkingPartnership"><a href="http://www.thewalkingpartnership.org.uk"><img src="http://www.ramblersholidays.co.uk/Images/thewalking-partnership-logo.png" alt="" style="border: 0px;"/><div class="clear"></div>Direct financial support for your local walking group.</a></div>      <div class="logos_acc"><img src="http://www.ramblersholidays.co.uk/Images/logos_acc.gif" alt="" /></div>        <div class="what_makes_dif"><img src="http://www.ramblersholidays.co.uk/Images/tit_what_makes.gif" alt="" /></div>      <div class="clear"></div>      <div class="what_makes_box">            <img src="http://www.ramblersholidays.co.uk/Images/ic_chcke.gif" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/what-makes-our-holidays-stand-out">Authentic Experiences</a><br />            <img src="http://www.ramblersholidays.co.uk/Images/ic_chcke.gif" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/what-makes-our-holidays-stand-out">Passionate Expert Leaders</a><br />            <img src="http://www.ramblersholidays.co.uk/Images/ic_chcke.gif" alt=""/><a href="http://www.ramblersholidays.co.uk/page/what-makes-our-holidays-stand-out"> Small &amp; Friendly Groups</a><br />            <img src="http://www.ramblersholidays.co.uk/Images/ic_chcke.gif" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/what-makes-our-holidays-stand-out">With You in Mind...</a><br />            <img src="http://www.ramblersholidays.co.uk/Images/ic_chcke.gif" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/what-makes-our-holidays-stand-out">Hand Picked Accommodation</a><br />            <img src="http://www.ramblersholidays.co.uk/Images/ic_chcke.gif" alt=""/><a href="http://www.ramblersholidays.co.uk/page/what-makes-our-holidays-stand-out"> Outstanding Service &amp; Value</a><br />           </div>        <div class="about_us">          <div class="about_us_bt"><img src="http://www.ramblersholidays.co.uk/Images/ic_arrow.gif" class="absmiddle" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/new-clients">New Client ?</a></div>          <div class="about_us_bt"><img src="http://www.ramblersholidays.co.uk/Images/ic_arrow.gif" class="absmiddle" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/single-travellers">Single Travellers</a></div>          <div class="about_us_bt"><img src="http://www.ramblersholidays.co.uk/Images/ic_arrow.gif" class="absmiddle" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/private-group-walking-holidays">Private Groups</a></div>          <div class="about_us_bt"><img src="http://www.ramblersholidays.co.uk/Images/ic_arrow.gif" class="absmiddle" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/our-walking-grades">Which grade is right for you ?</a></div>          <div class="about_us_bt"><img src="http://www.ramblersholidays.co.uk/Images/ic_arrow.gif" class="absmiddle" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/what-is-included">What's Included</a></div>          <div class="about_us_bt"><img src="http://www.ramblersholidays.co.uk/Images/ic_arrow.gif" class="absmiddle" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/ourpartners">Partners</a></div>          <div class="about_us_bt"><img src="http://www.ramblersholidays.co.uk/Images/ic_arrow.gif" class="absmiddle" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/responsible-tourism">Responsible Tourism</a></div>          <div class="about_us_bt"><img src="http://www.ramblersholidays.co.uk/Images/ic_arrow.gif" class="absmiddle" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/how-to-book">How to Book</a></div>          <div class="about_us_bt"><img src="http://www.ramblersholidays.co.uk/Images/ic_arrow.gif" class="absmiddle" alt=""/> <a href="http://www.ramblersholidays.co.uk/page/about-us">About Us</a></div>      </div>        <div class="clear"></div>        <!-- Here Starts the banner Box -->      <div class="banner_box"><a href="http://www.wanderlust.co.uk/magazine/awards/wanderlust-travel-awards" style="border: 0px;"><img src="/advertImages/banners_left_wanderlust_v1.jpg" alt="" /></a>      </div>        <!-- Here Starts the banner Box -->      <div class="banner_box"><a href="http://www.ramblersholidays.co.uk/page/rambling-rewards" style="border: 0px;"><img src="/advertImages/left_loyal_customers.jpg" alt="" /></a>      </div>      <div class="clear"></div>        <div class="news_box"> <img src="http://www.ramblersholidays.co.uk/Images/tit_news.gif" alt=""/> <br />            <br />              <div class="clear"></div><a href="http://www.ramblersholidays.co.uk/?pageID=7&amp;niID=158#news158"><b>NEW Ramblers Countrywide Holiday Brochure Out Now !!!</b></a><div class="news_sep"><img src="http://www.ramblersholidays.co.uk/Images/news_separator.gif" alt=""/></div><div class="clear10"></div><a href="http://www.ramblersholidays.co.uk/?pageID=7&amp;niID=157#news157">Read About the 6th Annual RWH Golf Day</a><div class="news_sep"><img src="http://www.ramblersholidays.co.uk/Images/news_separator.gif" alt=""/></div><div class="clear10"></div><a href="http://www.ramblersholidays.co.uk/?pageID=7&amp;niID=155#news155"><b>New ADAGIO Leisurely Walking Holidays brochure for 2014 Out Now !!!</b></a><div class="news_sep"><img src="http://www.ramblersholidays.co.uk/Images/news_separator.gif" alt=""/></div><div class="clear10"></div><a href="http://www.ramblersholidays.co.uk/?pageID=7&amp;niID=153#news153"><b>Adagio &ndash; Leisurely walking holidays &ndash; we have only a few places&nbsp;remaining for this summer!</b><br /></a><div class="news_sep"><img src="http://www.ramblersholidays.co.uk/Images/news_separator.gif" alt=""/></div><div class="clear10"></div>        </div>        <div class="left_call_to_action"><img src="http://www.ramblersholidays.co.uk/Images/call_toaction_l.gif" alt=""/></div>    </div>    </div><div class="right_colunm">    <!-- Here Starts the Header -->        <div class="header">            <div class="left_shadow"><img src="http://www.ramblersholidays.co.uk/Images/left_shadow.gif" alt=""/></div>            <div class="central_header">                <div class="top_redbar">                    <div class="ic_home"><img src="http://www.ramblersholidays.co.uk/Images/ic_home.gif" alt=""/></div>                    <div class="menu_redbar"><a href="http://www.ramblersholidays.co.uk/">Home</a> &nbsp;|&nbsp;</div>                    <div class="ic_contact"><img src="http://www.ramblersholidays.co.uk/Images/ic_contact.gif" alt="" /></div>                    <div class="menu_redbar"><a href="http://www.ramblersholidays.co.uk/page/contact-us">Contact us</a> &nbsp;|&nbsp; <a href="http://www.ramblersholidays.co.uk/?pageID=19">Login / Register</a></div>              </div>                <div class="header_picture"><img src="/headingImages/header2.jpg" alt="" /></div>          </div>            <div class="right_shadow"><img src="http://www.ramblersholidays.co.uk/Images/right_shadow.gif" alt=""/></div></div><div class="main_content"><script type="text/javascript">
+/*<![CDATA[*/
+OAS_rn = new String (Math.random());
+OAS_rns = OAS_rn.substring (2, 11);
+var tfsm_protocol = window.location.protocol;
+if (tfsm_protocol == "https:") {
+ DataColl="https://";
+} else { DataColl="https://"; 
+ } 
+document.write('<img alt=""  SRC="'+DataColl+'oas.guardian.co.uk/RealMedia/ads/adstream.track/1'+OAS_rns+'?XE&epmAccountKey=1789&epmXTransKey=1560&epmXtransStep=999&epmXtransCategory=&epmXtransItem=&epmXtransQuantity=&epmXTransRevenue=&XE" style="width:0px;height:0px;border:none" />');
+/*]]>*/
+</script><ul id="nav"><li><a id="megaanchor"><img src="http://www.ramblersholidays.co.uk/Images/destinations.gif" style="border: 0px;" alt=""/></a><div id="megamenu1" class="megamenu"><div class="popup_destinations"><div class="closing_button"></div>	<div class="box_destinations_1"><div class="region_destination"><span class="ulink">North &amp; Central America</span></div><div class="left_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/barbados-walking-holidays">Barbados</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-canada">Canada</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-costa-rica">Costa Rica</a><br/><a href="http://www.ramblersholidays.co.uk/page/cuba-walking-holidays">Cuba</a><br/><a href="http://www.ramblersholidays.co.uk/page/greenland-walking-holidays">Greenland</a><br/></div><div class="right_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/st-lucia-walking-holidays">St Lucia</a><br/><a href="http://www.ramblersholidays.co.uk/page/tobago-walking-holidays">Tobago</a><br/><a href="http://www.ramblersholidays.co.uk/page/trinidad-walking-holidays">Trinidad</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-usa">United States of America</a><br/></div><div class="clear"></div><div class="region_destination"><span class="ulink">South America</span></div><div class="left_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/argentina-walking-holidays">Argentina</a><br/><a href="http://www.ramblersholidays.co.uk/page/brazil-walking-holidays">Brazil</a><br/><a href="http://www.ramblersholidays.co.uk/page/chile-walking-holidays">Chile</a><br/></div><div class="right_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/ecuador-walking-holidays">Ecuador</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-peru">Peru</a><br/></div><div class="clear"></div></div><div class="box_destinations_2"><div class="region_destination"><span class="ulink">Western Europe</span></div><div class="left_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/hiking-andorra">Andorra</a><br/><a href="http://www.ramblersholidays.co.uk/page/azores-walking-holidays">Azores</a><br/><a href="http://www.ramblersholidays.co.uk/page/balearic-islands-walking">Balearic Islands</a><br/><a href="http://www.ramblersholidays.co.uk/page/canary-islands-walking">Canary Islands</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-denmark">Denmark</a><br/><a href="http://www.ramblersholidays.co.uk/page/finland-walking-holidays">Finland</a><br/><a href="http://www.ramblersholidays.co.uk/page/french-walking-holiday">France</a><br/><a href="http://www.ramblersholidays.co.uk/page/germany-walking">Germany</a><br/><a href="http://www.ramblersholidays.co.uk/page/gibraltar-walking-holidays">Gibraltar</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-gozo">Gozo</a><br/><a href="http://www.ramblersholidays.co.uk/page/hiking-iceland">Iceland</a><br/><a href="http://www.ramblersholidays.co.uk/page/ireland-walking-holidays">Ireland</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-italy">Italy</a><br/></div><div class="right_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/walking-holidays-in-madeira">Madeira</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-majorca">Majorca</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-malta">Malta</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-minorca">Minorca</a><br/><a href="http://www.ramblersholidays.co.uk/page/netherlands-walking-holidays">Netherlands</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-norway">Norway</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-holidays-in-portugal">Portugal</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-scandinavia">Scandinavia</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-holidays-in-spain">Spain</a><br/><a href="http://www.ramblersholidays.co.uk/page/sweden-walking-holidays">Sweden</a><br/><a href="http://www.ramblersholidays.co.uk/page/switzerland-walking-and-tours">Switzerland</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-tuscany">Tuscany</a><br/><a href="http://www.ramblersholidays.co.uk/page/uk-walking-holidays-uk">United Kingdom</a><br/></div><div class="clear"></div><div class="region_destination"><span class="ulink">Oceania</span></div><div class="left_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/new-zealand-walking-holidays">New Zealand</a><br/></div><div class="clear"></div></div><div class="box_destinations_3"><div class="region_destination"><span class="ulink">Middle East</span></div><div class="left_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/israel-walking-holidays">Israel</a><br/></div><div class="right_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/jordan-walking-holidays">Jordan</a><br/></div><div class="clear"></div><div class="region_destination"><span class="ulink">Asia</span></div><div class="left_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/bhutan-trekking">Bhutan</a><br/><a href="http://www.ramblersholidays.co.uk/page/burma-walking-holidays">Burma</a><br/><a href="http://www.ramblersholidays.co.uk/page/cambodia-walking-holidays">Cambodia</a><br/><a href="http://www.ramblersholidays.co.uk/page/china-walking-holidays">China</a><br/><a href="http://www.ramblersholidays.co.uk/page/hong-kong-walking-holidays">Hong Kong</a><br/><a href="http://www.ramblersholidays.co.uk/page/india-walking-holidays">India</a><br/></div><div class="right_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/laos-walking-holidays">Laos</a><br/><a href="http://www.ramblersholidays.co.uk/page/trekking-Nepal">Nepal</a><br/><a href="http://www.ramblersholidays.co.uk/page/sri-lanka-walking-holidays">Sri Lanka</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-thailand">Thailand</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-tibet">Tibet</a><br/><a href="http://www.ramblersholidays.co.uk/page/vietnam-walking-holidays">Vietnam</a><br/></div><div class="clear"></div></div><div class="box_destinations_4"><div class="region_destination"><span class="ulink">Africa</span></div><div class="left_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/botswana-walking-holidays">Botswana</a><br/><a href="http://www.ramblersholidays.co.uk/page/cape-verde-walking-holidays">Cape Verde</a><br/><a href="http://www.ramblersholidays.co.uk/page/ethiopia-walking-holidays">Ethiopia</a><br/><a href="http://www.ramblersholidays.co.uk/page/Malawi-walking">Malawi</a><br/><a href="http://www.ramblersholidays.co.uk/page/morocco-hiking">Morocco</a><br/></div><div class="right_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/namibia-walking-holidays">Namibia</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-south-africa">South Africa</a><br/><a href="http://www.ramblersholidays.co.uk/page/swaziland-walking-holidays">Swaziland</a><br/><a href="http://www.ramblersholidays.co.uk/page/tanzania-walking-holidays">Tanzania</a><br/><a href="http://www.ramblersholidays.co.uk/page/zambia-walking-holidays">Zambia</a><br/></div><div class="clear"></div><div class="region_destination"><span class="ulink">Central &amp; Eastern Europe</span></div><div class="left_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/austria-walking">Austria</a><br/><a href="http://www.ramblersholidays.co.uk/page/hiking-bulgaria">Bulgaria</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-crete">Crete</a><br/><a href="http://www.ramblersholidays.co.uk/page/croatia-walking-holidays">Croatia</a><br/><a href="http://www.ramblersholidays.co.uk/page/cyprus-walking-holidays">Cyprus</a><br/><a href="http://www.ramblersholidays.co.uk/page/estonia-walking-holidays">Estonia</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-greece">Greece</a><br/><a href="http://www.ramblersholidays.co.uk/page/latvia-walking-holidays">Latvia</a><br/></div><div class="right_column_destinations"><a href="http://www.ramblersholidays.co.uk/page/lithuania-walking-holidays">Lithuania</a><br/><a href="http://www.ramblersholidays.co.uk/page/macedonia-walking-holidays">Macedonia</a><br/><a href="http://www.ramblersholidays.co.uk/page/montenegro-walking-holidays">Montenegro</a><br/><a href="http://www.ramblersholidays.co.uk/page/northern-cyprus-walking-holidays">Northern Cyprus</a><br/><a href="http://www.ramblersholidays.co.uk/page/poland-walking-holidays">Poland</a><br/><a href="http://www.ramblersholidays.co.uk/page/russia-walking-holidays">Russia</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-in-samos">Samos</a><br/><a href="http://www.ramblersholidays.co.uk/page/turkey-walks">Turkey</a><br/></div><div class="clear"></div></div></div></div></li><li><a id="megaanchor2"><img src="http://www.ramblersholidays.co.uk/Images/types_of_holiday.gif" style="border: 0px;" alt=""/></a><div id="megamenu2" class="megamenu"><div class="popup_destinations_types"><div class="closing_button_type"></div>	<div class="box_destinations_types_1"><a href="http://www.ramblersholidays.co.uk/page/bird-watching-holidays">Bird Watching Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/continuous-routes">Continuous Route Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-and-cooking-holidays">Cooking &amp; Walking Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-and-cruise-holidays">Cruise &amp; Walking Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/worldwide-festive-walking-holidays">Festive Walking Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-and-flower-holidays">Flower Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/great-journeys">Great Journeys</a><br/><a href="http://www.ramblersholidays.co.uk/page/rail-holidays">Holidays with Rail</a><br/><a href="http://www.ramblersholidays.co.uk/page/two-grade-walking-holidays">Holidays with Two Grades of Walking</a><br/></div><div class="box_destinations_types_2"><a href="http://www.ramblersholidays.co.uk/page/hutting-holidays">Hutting Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/nordic-walking-holidays">Nordic Walking Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-and-cycling-holidays">Pedal &amp; Walk</a><br/><a href="http://www.ramblersholidays.co.uk/page/pioneer-walking-holidays">Pioneer Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/walking-and-wildlife-tours">Rich in Wildlife Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/sightseeing-walk-holidays">Sightseeing &amp; Walking Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/special-interest-walking-holidays">Special Interest Holidays </a><br/><a href="http://www.ramblersholidays.co.uk/page/special-selections-hotels">Special Selection Hotels</a><br/><a href="http://www.ramblersholidays.co.uk/page/trekking">Trekking Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/website-only-holidays">Web Exclusive Holidays</a><br/><a href="http://www.ramblersholidays.co.uk/page/winter-sports-holidays">Winter Sports Holidays</a><br/></div></div></div></li><li  class="adagioButton"><a href="http://www.ramblersholidays.co.uk/page/adagio"><img src="http://www.ramblersholidays.co.uk/Images/adagio1.gif" style="border: 0px;" alt=""/></a></li><li  class="current"><a href="http://www.ramblersholidays.co.uk/page/uk-walking-holidays"><img src="http://www.ramblersholidays.co.uk/Images/uk_holidays.gif" style="border: 0px;" alt=""/></a></li><li  class="current"><a href="http://www.ramblersholidays.co.uk/page/walking-and-cruise-holidays"><img src="http://www.ramblersholidays.co.uk/Images/cruise_and_walk.gif" style="border: 0px;" alt=""/></a></li><li><a href="http://www.ramblersholidays.co.uk/page/everything-else"><img src="http://www.ramblersholidays.co.uk/Images/everything_else.gif" style="border: 0px;" alt=""/></a></li></ul><div class="content_left_home"><a name='homeTop2'></a><h1><img src="http://www.ramblersholidays.co.uk/Images/ic_h1.gif" alt="" /> Destinations</h1><div class="clear"></div><div>
+<script type='text/javascript'>
+<!--
+function changeCategory2Page(page)
+{
+  document.getElementById('categoryList21').style.display = 'none';
+  document.getElementById('categoryList2' + page).style.display = 'block';
+}
+-->
+</script>
+<div id='categoryList21'><div class="destination_box_a"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-middle-east-and-africa"><img src="/holidayImages/Middle_East_North_Africa_M_7593.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-middle-east-and-africa"><span class="title_red_12">Middle East &amp; North Africa</span></a><br />Our walking holidays provide great insights to these diverse and fascinating regions. Pick of the Month! Try one of our Moroccan Tours: <a href="http://www.ramblersholidays.co.uk/page/moroccan-experience" class="link">Moroccan Experience</a><br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-middle-east-and-africa"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_b"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-asia"><img src="/holidayImages/Asia_M_6209.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-asia"><span class="title_red_12">Asia</span></a><br />Stunning landscapes bustling with culture, big cities, deep jungle and lands of contrasts. Picks of the month! <a href="http://www.ramblersholidays.co.uk/page/discover-hong-kong-island-countryside-and-coasts" class="link">Discover Hong Kong</a> and <a href="http://www.ramblersholidays.co.uk/page/vietnam-adventure" class="link">Vietnam Adventure</a><br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-asia"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_a"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-australasia"><img src="/holidayImages/Australasia_M_6143.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-australasia"><span class="title_red_12">Australasia</span></a><br />Walking holidays to Australia and New Zealand are the ideal way of getting into the heart and soul of these spectacularly beautiful countries. Pick of the month! <a href="http://www.ramblersholidays.co.uk/page/a-new-zealand-south-island-walking-adventure" class="link">The Great South Island Adventure</a> <br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-australasia"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_b"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-europe"><img src="/holidayImages/Central_Europe_M_8884.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-europe"><span class="title_red_12">Central Europe</span></a><br />Familiar favourites &amp; hidden treasures ensure the best walking adventures. Picks of the month! <a href="http://www.ramblersholidays.co.uk/page/montenegro-the-bay-of-kotor" class="link">Montenegro</a> and <a class="link" href="http://www.ramblersholidays.co.uk/page/austrian-winter-sports-week">Austrian Winter Sports Week </a><br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-europe"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_a"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-holidays-in-italy"><img src="/holidayImages/Walking_in_Italy_Islands_M_9440.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-holidays-in-italy"><span class="title_red_12">Italy &amp; Islands</span></a><br />Italy is one of our most diverse and favourite countries from the top of the Dolomites to the beautiful island of Sicily. Pick of the month! <a class="link" href="http://www.ramblersholidays.co.uk/page/st-zyprian-in-the-dolomites">St Zyprian in the Dolomites</a><br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-holidays-in-italy"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_b"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-usa-canada-caribbean"><img src="/holidayImages/USA_and_Canada_M_6155.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-usa-canada-caribbean"><span class="title_red_12">USA, Canada &amp; the Caribbean</span></a><br />Experience our diverse and exciting trans-atlantic holidays from the snows of the Canadian Rockies to the Caribbean Sea. Pick of the month! <a href="http://www.ramblersholidays.co.uk/page/beautiful-barbados" class="link">Barbados</a>&nbsp;<a href="http://www.ramblersholidays.co.uk/page/a-usa-walking-holiday-in-new-york" class="link">&nbsp;</a> <br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-usa-canada-caribbean"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_a"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-far-east"><img src="/holidayImages/Far_East_M_6308.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-far-east"><span class="title_red_12">Far East</span></a><br />Discover a different and stunning world of the Far East. From walking holidays in China to cruising down the Mekong River, diverse experiences await.Pick of the month! <a class="link" href="http://www.ramblersholidays.co.uk/page/discover-hong-kong-island-countryside-and-coasts">Discover Hong Kong</a></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-far-east"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_b"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-eastern-europe"><img src="/holidayImages/Eastern_Europe_M_8890.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-eastern-europe"><span class="title_red_12">Eastern Europe</span></a><br />Experience the cultural and historical richness of Eastern Europe with a huge variety of landscapes and cities. Pick of the month! <a href="http://www.ramblersholidays.co.uk/page/montenegro-the-bay-of-kotor" class="link">Montenegro</a> <br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-eastern-europe"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_a"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-united-kingdom"><img src="/holidayImages/United_Kingdom_M_12411.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-united-kingdom"><span class="title_red_12">United Kingdom</span></a><br /><div>The quintessential destination for rambling and walking. Picks of the month! Our lovely Lake District property <a href="http://www.ramblersholidays.co.uk/page/hassness-the-best-of-the-lake-district" class="link">Hassness Country House</a>, <a href="http://www.ramblersholidays.co.uk/page/ilkley" class="link">Ilkley</a> and <a href="http://www.ramblersholidays.co.uk/page/cheltenham-at-christmas-and-new-year" class="link">Cheltenham at Christmas</a></div></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-united-kingdom"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_b"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-greece-and-the-mediterranean-islands"><img src="/holidayImages/Walking_in_Greece_Mediterranean_Islands_M_7145.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-greece-and-the-mediterranean-islands"><span class="title_red_12">Greece &amp; Islands</span></a><br /><div style="line-height: normal">Greece successfully fuses together mystery, colour and sensation. Picks of the month! <a href="http://www.ramblersholidays.co.uk/page/discover-the-flowers-of-lakonia" class="link">Spring Flowers of the Peloponnese </a>and just over the border <a href="http://www.ramblersholidays.co.uk/page/montenegro-the-bay-of-kotor" class="link">Montenegro</a>.</div></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-greece-and-the-mediterranean-islands"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_a"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-africa"><img src="/holidayImages/Africa_M_6113.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-africa"><span class="title_red_12">Africa</span></a><br />Straddling the equator, Africa offers variety without parallel on this vast and dramatic continent. Pick of the month! <a href="http://www.ramblersholidays.co.uk/page/undiscovered-cape-verde" class="link">Cape Verde</a>,&nbsp;<a class="link" href="http://www.ramblersholidays.co.uk/page/exploring-cape-province"> Cape Province</a>&nbsp; and <a class="link" href="http://www.ramblersholidays.co.uk/page/moroccan-experience">Moroccan Experience<br />
+</a></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-africa"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_b"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-spain"><img src="/holidayImages/Walking_in_Spain_Islands_M_7874.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-spain"><span class="title_red_12">Spain &amp; Islands</span></a><br />From the striking beauty of the Pyrenees to the diversity of the Canaries. Pick of the month! <a class="link" href="http://www.ramblersholidays.co.uk/page/walking-in-las-alpujarras">Walking in La Alpjarras </a><br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-spain"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_a"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-portugal"><img src="/holidayImages/Portugal_Islands_M_7683.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-portugal"><span class="title_red_12">Portugal &amp; Islands</span></a><br />Portugal has a diverse landscape of charming villages and towns. Visit this beautiful country and islands. Picks of the month! <a href="http://www.ramblersholidays.co.uk/page/tavira-pearl-of-the-algarve" class="link">Tavira</a> and <a class="link" href="http://www.ramblersholidays.co.uk/page/madeira-mountains-and-levadas"><span class="link">The Floating Garden of Madeira</span></a> <br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-portugal"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_b"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-holiday-france"><img src="/holidayImages/Walking_in_France_Islands_M_6854.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-holiday-france"><span class="title_red_12">France</span></a><br />Walking through France lets you enjoy endlessly varied countryside, sumptuous food and even a glass of wine or two! Pick of the month! <a href="http://www.ramblersholidays.co.uk/page/avignon-and-roman-provence" class="link">Avignon and Roman Provence</a> <br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-holiday-france"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_a"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-india"><img src="/holidayImages/India_M_6252.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-india"><span class="title_red_12">India</span></a><br />Get an insight into one of the world&rsquo;s most multidimensional countries and enjoy some of our thrilling trekking holidays.&nbsp; <a href="http://www.ramblersholidays.co.uk/page/everest-tea-house-trek" class="link">Everest Tea House Trek</a> and <a href="http://www.ramblersholidays.co.uk/page/spices-plantations-and-hill-stations" class="link">Spices, <span class="link">Plantations and Hill Stations</span></a><a href="http://www.ramblersholidays.co.uk/page/spices-plantations-and-hill-stations" class="link"><br />
+</a></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-india"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_b"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-americas"><img src="/holidayImages/South_Central_America_M_6481.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-americas"><span class="title_red_12">South &amp; Central America</span></a><br />From scenic hikes around the island of Cuba, to the wilds of Patagonia, see the best of this diverse continent. Picks of the month! <a href="http://www.ramblersholidays.co.uk/page/classic-south-america" class="link">Classic South America </a>and <a href="http://www.ramblersholidays.co.uk/page/ecuador-and-the-galapagos-islands">Ecuador and the Galapagos</a></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-americas"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div><div class="destination_box_a"><div class="picture_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-baltics-and-Scandinavia"><img src="/holidayImages/Baltic_Regions_M_6725.jpg" alt=""  /></a></div><div class="desc_destination_box"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-baltics-and-Scandinavia"><span class="title_red_12">The Baltic, Iceland and Scandinavia</span></a><br />Closer to home there are amazing discoveries of culture and landscapes to be found on a walking holiday in the Baltic, Iceland or Scandinavia. Pick of the month: <a class="link" href="http://www.ramblersholidays.co.uk/page/iceland-to-65n">Iceland</a><br /></div><div class="add_destination_fav"><a href="http://www.ramblersholidays.co.uk/page/walking-in-the-baltics-and-Scandinavia"><img src="http://www.ramblersholidays.co.uk/Images/bt_add_grey.gif" style="border: 0px;" alt=""/></a></div></div></div></div><div class="clear"></div><br /></div><div class="content_right_home"><div class="newsletter"><a title="Join-Newsletter" href="http://www.ramblersholidays.co.uk/servlet/popupAction?type=8" onclick="return hs.htmlExpand(this, { objectType: 'iframe', slideshowGroup: 'joinNewsletter', wrapperClassName: 'no-controls', width: 393, height: 410 } )">Sign up for our e-news, for all the latest!</a></div><div class="half_term_banner"><a href="http://www.ramblersholidays.co.uk/page/last-minute-walking-holidays" style="border: 0px;"><img src="/advertImages/right_late_availability.jpg" alt="" /></a>  </div><div class="call_to_action_banner"><a href="http://www.ramblersholidays.co.uk/director?pageID=150" style="border: 0px;"><img src="/advertImages/right_early_bird.jpg" alt="" /></a></div><div class="half_term_banner_half"><a href="http://www.ramblersholidays.co.uk/page/brochure" style="border: 0px;"><img src="/advertImages/right_brochure_request1.jpg" alt="" /></a>  </div><div class="call_to_action_banner_half"><a href="http://www.ramblersholidays.co.uk/page/contact-us" style="border: 0px;"><img src="/advertImages/right_brochure_request2.jpg" alt="" /></a></div><div class="clear10"></div><a name='homeTop1'></a>  <h1><img src="http://www.ramblersholidays.co.uk/Images/ic_h1.gif" alt="" /> Types of Holidays</h1><div class="clear10"></div><div>
+<script type='text/javascript'>
+<!--
+function changeCategory1Page(page)
+{
+  document.getElementById('categoryList11').style.display = 'none';
+  document.getElementById('categoryList1' + page).style.display = 'block';
+}
+-->
+</script>
+<div id='categoryList11'><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/winter-sports-holidays"><img src="/holidayImages/Winter_Sports_Holidays_S_9139.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/winter-sports-holidays"><span class="title_red_12">Winter Sports Holidays</span></a><br />Cross-country skiing, downhill skiing and <b>s</b>nowshoeing.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/website-only-holidays"><img src="/holidayImages/Web_Exclusive_Holidays_S_11849.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/website-only-holidays"><span class="title_red_12">Web Exclusive Holidays</span></a><br />Holidays not in our brochures and currently only available on our website!<br /></div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/trekking"><img src="/holidayImages/Trekking_Holidays_S_9211.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/trekking"><span class="title_red_12">Trekking Holidays</span></a><br />Experience high mountain ranges in a completely different way.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/special-selections-hotels"><img src="/holidayImages/Special_Selection_Hotels_S_10580.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/special-selections-hotels"><span class="title_red_12">Special Selection Hotels</span></a><br />We have a special selection of worldwide hotels.<br type="_moz" /></div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/special-interest-walking-holidays"><img src="/holidayImages/Special_Interest_Holidays__S_10331.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/special-interest-walking-holidays"><span class="title_red_12">Special Interest Holidays </span></a><br />Lifestyle and hobby focused walking holidays.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/sightseeing-walk-holidays"><img src="/holidayImages/Sightseeing_Walking_Holidays_S_9224.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/sightseeing-walk-holidays"><span class="title_red_12">Sightseeing &amp; Walking Holidays</span></a><br />Holidays with special historical or sightseeing interest.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/walking-and-wildlife-tours"><img src="/holidayImages/Rich_in_Wildlife_Holidays_S_8810.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/walking-and-wildlife-tours"><span class="title_red_12">Rich in Wildlife Holidays</span></a><br />Significant amounts of wildlife in the course of the walking holiday.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/pioneer-walking-holidays"><img src="/holidayImages/Pioneer_Holidays_S_8422.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/pioneer-walking-holidays"><span class="title_red_12">Pioneer Holidays</span></a><br />Join our trekking holidays and take in some jaw-dropping scenery.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/walking-and-cycling-holidays"><img src="/holidayImages/Pedal_Walk_S_10348.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/walking-and-cycling-holidays"><span class="title_red_12">Pedal &amp; Walk</span></a><br />Our new cycling and walking holidays give you a great variety of itineraries.<br type="_moz" /></div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/nordic-walking-holidays"><img src="/holidayImages/Nordic_Walking_Holidays_S_11645.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/nordic-walking-holidays"><span class="title_red_12">Nordic Walking Holidays</span></a><br />A new way to walk and give your fitness a boost too!<br /></div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/hutting-holidays"><img src="/holidayImages/Hutting_Holidays_S_8424.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/hutting-holidays"><span class="title_red_12">Hutting Holidays</span></a><br />If you love the mountains then hutting is just for you.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/two-grade-walking-holidays"><img src="/holidayImages/Holidays_with_Two_Grades_of_Walking_S_8603.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/two-grade-walking-holidays"><span class="title_red_12">Holidays with Two Grades of Walking</span></a><br />Here you&rsquo;ll have the choice of an easier or harder walk each day.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/rail-holidays"><img src="/holidayImages/Holidays_with_Rail_S_9143.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/rail-holidays"><span class="title_red_12">Holidays with Rail</span></a><br />Here you&rsquo;ll have the choice of an easy or more difficult walk each day.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/great-journeys"><img src="/holidayImages/Great_Journeys_S_9197.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/great-journeys"><span class="title_red_12">Great Journeys</span></a><br />Follow in the footsteps of great travellers on our trekking holidays.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/walking-and-flower-holidays"><img src="/holidayImages/Flower_Holidays_S_8524.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/walking-and-flower-holidays"><span class="title_red_12">Flower Holidays</span></a><br />Flora and walking holidays - great for nature lovers and photographers, too.<br /></div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/worldwide-festive-walking-holidays"><img src="/holidayImages/Festive_Walking_Holidays_S_12442.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/worldwide-festive-walking-holidays"><span class="title_red_12">Festive Walking Holidays</span></a><br />Get in the spirit by joining one of our Festive holidays.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/walking-and-cruise-holidays"><img src="/holidayImages/CW.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/walking-and-cruise-holidays"><span class="title_red_12">Cruise &amp; Walking Holidays</span></a><br />Walking holidays and cruise itineraries with Fred Olsen Cruise Lines.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/walking-and-cooking-holidays"><img src="/holidayImages/Walking_Cooking_Holidays_S_8995.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/walking-and-cooking-holidays"><span class="title_red_12">Cooking &amp; Walking Holidays</span></a><br />Explore the regions and delve into their gastronomic and delectable secrets.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/continuous-routes"><img src="/holidayImages/Continuous_Route_Holidays_S_8096.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/continuous-routes"><span class="title_red_12">Continuous Route Holidays</span></a><br />Long-distance walks in easy-to-manage sections.</div> 	</div><div class="holiday_types_box"><div class="holiday_type_picture"><a href="http://www.ramblersholidays.co.uk/page/bird-watching-holidays"><img src="/holidayImages/Bird_Watching_Holidays_S_9216.jpg" alt=""  /></a></div><div class="holiday_type_desc"><a href="http://www.ramblersholidays.co.uk/page/bird-watching-holidays"><span class="title_red_12">Bird Watching Holidays</span></a><br />Great walking holidays for bird enthusiasts.</div> 	</div></div></div><div class="clear"></div></div></div></div></div><div class="clear"></div><div class="footer"><div class="footer_section1"><div class="footer_title_box"><img src="http://www.ramblersholidays.co.uk/Images/tit_meet_leaders.gif" alt=""/></div><div class="footer_opening_test">Here are a few of the back office team and the tour leaders we hope you will meet on your travels.</div><div class="meet_leaders_pic"><img src="/leaderImages/debbiel_small2.jpg" alt="" class="green_border" /></div><div class="meet_leader_name">Debbie Leftwich</div><div class="meet_leaders_pic"><img src="/leaderImages/KeithM_Teresa_Small.jpg" alt="" class="green_border" /></div><div class="meet_leader_name">Keith and Teresa Milton</div><div class="meet_leaders_pic"><img src="/leaderImages/sallyH_small.jpg" alt="" class="green_border" /></div><div class="meet_leader_name">Sally Haycock</div><div class="meet_leaders_pic"><img src="/leaderImages/WendyS_Small.jpg" alt="" class="green_border" /></div><div class="meet_leader_name">Wendy Smith</div><div class="meet_leaders_pic"><img src="/leaderImages/BarryT_Small.jpg" alt="" class="green_border" /></div><div class="meet_leader_name">Barry Trevis</div><div class="meet_leaders_pic"><img src="/leaderImages/JulianW_Small.jpg" alt="" class="green_border" /></div><div class="meet_leader_name">Julian Wilkes</div><div class="clear20"></div><a href="http://www.ramblersholidays.co.uk/?pageID=16"><img src="http://www.ramblersholidays.co.uk/Images/bt_meet_leaders.gif" style="border: 0px;" alt=""/></a></div><div class="footer_section2"><div class="footer_title_box"><img src="http://www.ramblersholidays.co.uk/Images/tit_share_pics.gif" alt=""/></div><div class="footer_opening_test">Coming soon: Sharing your best pictures with the Ramblers Worldwide Holidays Community.</div><div class="thumb_gallery_footer_1st"><img src="/holidayImages/Ramblers_walking_holidays_S_8491.jpg" alt="" class="green_border" /></div><div class="thumb_gallery_footer"><img src="/holidayImages/Ramblers_walking_holidays_S_10612.jpg" alt="" class="green_border" /></div><div class="thumb_gallery_footer"><img src="/holidayImages/Ramblers_walking_holidays_S_7981.jpg" alt="" class="green_border" /></div><div class="thumb_gallery_footer"><img src="/holidayImages/Ramblers_walking_holidays_S_13110.jpg" alt="" class="green_border" /></div><br style="clear: left;" /><div class="thumb_gallery_footer_1st"><img src="/holidayImages/Ramblers_walking_holidays_S_11306.jpg" alt="" class="green_border" /></div><div class="thumb_gallery_footer"><img src="/holidayImages/Ramblers_walking_holidays_S_11437.jpg" alt="" class="green_border" /></div><div class="thumb_gallery_footer"><img src="/holidayImages/Ramblers_walking_holidays_S_9041.jpg" alt="" class="green_border" /></div><div class="thumb_gallery_footer"><img src="/holidayImages/Ramblers_walking_holidays_S_10531.jpg" alt="" class="green_border" /></div><br style="clear: left;" /><div class="thumb_gallery_footer_1st"><img src="/holidayImages/Spain_walking_holidays_S_7937.jpg" alt="" class="green_border" /></div><div class="thumb_gallery_footer"><img src="/holidayImages/Ramblers_walking_holidays_S_8106.jpg" alt="" class="green_border" /></div><div class="thumb_gallery_footer"><img src="/holidayImages/France_walking_holidays_S_6893.jpg" alt="" class="green_border" /></div><div class="thumb_gallery_footer"><img src="/holidayImages/Ramblers_walking_holidays_S_8708.jpg" alt="" class="green_border" /></div><div class="clear20"></div></div><div class="footer_section3"><div class="footer_title_box"><img src="http://www.ramblersholidays.co.uk/Images/tit_join_conversation.gif" alt=""/></div><div class="footer_opening_test">Share your stories and follow the experiences of other enthusiasts</div><div class="social_media_icons_box1"><div class="social_media_icons"><a href='http://twitter.com/RamblersHoliday' target='_blank' style="border: 0px;"><img src="http://www.ramblersholidays.co.uk/Images/twitter_icon.gif" alt=""/></a></div><div class="socia_media_name"><a href='http://twitter.com/RamblersHoliday' target='_blank' style="border: 0px;">Twitter</a></div></div><div class="social_media_icons_box"><div class="social_media_icons"><a href='http://www.ramblersholidays.co.uk/blog/' target='_blank' style="border: 0px;"><img src="http://www.ramblersholidays.co.uk/Images/blog_icon.gif" alt=""/></a></div><div class="socia_media_name"><a href='http://www.ramblersholidays.co.uk/blog/' target='_blank' style="border: 0px;">Blog</a></div></div><div class="social_media_icons_box"><div class="social_media_icons"><a href='http://www.facebook.com/pages/Ramblers-Worldwide-Holidays/106426452736049' target='_blank' style="border: 0px;"><img src="http://www.ramblersholidays.co.uk/Images/f_logo.jpg" height="51" alt=""/></a></div><div class="socia_media_name"><a href='http://www.facebook.com/pages/Ramblers-Worldwide-Holidays/106426452736049' target='_blank' style="border: 0px;">Join us</a></div></div><div class="clear10"></div><div class="pic_julietta"><img src="http://www.ramblersholidays.co.uk/Images/laurab.jpg" alt=""/></div><div class="info_julietta"><img src="http://www.ramblersholidays.co.uk/Images/tit_share.gif" alt=""/><br />  <strong>Meet Laura,</strong> our Social Community <br />Co-ordinator.<br /><br />If you would like to talk to Laura and her team about sharing your pictures, writing about your holiday experience or about joining our community, contact 01707 386811 or  <a title="Click to edit" href="http://www.ramblersholidays.co.uk/servlet/popupAction?type=1" onclick="return hs.htmlExpand(this, { objectType: 'iframe', slideshowGroup: 'joinConversation', wrapperClassName: 'no-controls', width: 393, height: 610 } )">click here</a> to send an email</div></div></div><div class="footer"><div class="footer_line"></div><div class="footer_links_box1">HOME</div><div class="footer_links_box2"><div id="c423"><a href="http://www.ramblersholidays.co.uk/page/walking-south-africa">Walking South Africa</a> |  <a href="http://www.ramblersholidays.co.uk/page/kenya-walking">Kenya Walking</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-in-thailand">Walking in Thailand</a> |  <a href="http://www.ramblersholidays.co.uk/page/new-zealand-walking-holidays">New Zealand walking</a> |  <a href="http://www.ramblersholidays.co.uk/page/austria-walking">Hiking in Austria</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-in-norway">Walking in Norway</a> |  <a href="http://www.ramblersholidays.co.uk/page/hiking-iceland">Iceland Hiking Tour</a> |  <a href="http://www.ramblersholidays.co.uk/page/french-walking-holiday">French Walking Holiday  </a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-in-greece">Walking in Greece</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-in-crete">Walking in Crete</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-in-samos">Walking in Samos</a> |  <a href="http://www.ramblersholidays.co.uk/page/india-walking-holidays">India trekking holiday</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-in-italy">Walking in Italy</a> |  <a href="http://www.ramblersholidays.co.uk/page/walk-egypt">Egyptian Walking Holiday</a> |  <a href="http://www.ramblersholidays.co.uk/page/tunisia-walking-holidays">Tunisia Walking Holidays  </a> |  <a href="http://www.ramblersholidays.co.uk/page/morocco-hiking">Morocco Hiking Holidays</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-peru">Walking Peru</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-in-the-americas">South America trekking</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-costa-rica">Walking Costa Rica</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-holidays-in-spain">Walking in Spain</a> |  <a href="http://www.ramblersholidays.co.uk/page/canary-islands-walking">Canaries walking</a> |  <a href="http://www.ramblersholidays.co.uk/page/uk-walking-holidays">Walking Holidays in the UK  </a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-in-canada">Walking in Canada</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-usa">Walking USA</a> |  <a href="http://www.ramblersholidays.co.uk/page/bird-watching-holidays">Bird Watching Holidays</a> |  <a href="http://www.ramblersholidays.co.uk/page/continuous-routes">Continuous Route Holidays   </a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-and-cruise-holidays">Walking and cruise holidays</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-and-flower-holidays">Walking and flower holidays </a> |  <a href="http://www.ramblersholidays.co.uk/page/great-journeys">Great journeys</a> |  <a href="http://www.ramblersholidays.co.uk/page/rail-holidays">Rail holidays</a> |  <a href="http://www.ramblersholidays.co.uk/page/two-grade-walking-holidays">Two grade walking holidays</a> |  <a href="http://www.ramblersholidays.co.uk/page/hutting-holidays">Hutting holidays</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-and-wildlife-tours">Walking and wildlife tours</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-and-cycling-holidays">Walking and cycling holidays</a> |  <a href="http://www.ramblersholidays.co.uk/page/sightseeing-walk-holidays">Sightseeing walk holidays</a> |  <a href="http://www.ramblersholidays.co.uk/page/walking-and-cooking-holidays">Walking and cooking holidays</a> |</div>  </div><div class="footer_links_box3">&nbsp;</div></div><script type="text/javascript"> 
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+     document.write(unescape("%3Cscript src='" + gaJsHost +"google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+     </script>
+     <script type="text/javascript">
+     try {
+     var pageTracker = _gat._getTracker("UA-113598-3");
+           pageTracker._trackPageview();
+    } catch(err) {}
+</script>
+</body></html>

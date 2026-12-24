@@ -1,0 +1,1526 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<meta http-equiv=Content-Type content="text/html;charset=utf-8">
+<meta http-equiv=Cache-Control content=No-Cache>
+<meta http-equiv=Pragma	content=No-Cache>
+<link href="http://newsmission.com/site/0/css/nm.css" rel="stylesheet" type="text/css">
+<html>
+<head>
+<SCRIPT language="javascript" src='/js/prototype.js'></SCRIPT>
+<SCRIPT language="javascript" src='/js/effects.js'></SCRIPT>
+<SCRIPT language="javascript" src='/js/controls.js'></SCRIPT>
+<SCRIPT language="javascript" src='/js/sajax.js'></SCRIPT>
+<title>환영합니다. 뉴스미션 입니다.</title>
+<script>
+var param={};
+function partialFace(id,cl,cb){
+	param.id=id;param.cl=cl;param.cb=cb;
+	sajax.update('F'+id,'/site/partial.php',param);
+	self.focus();
+}
+function sf(){
+	sajax.request('/user/touch.php',{'ref':document.referrer});
+	for(face in tabfaces){switchontab(face);}
+	}
+</script>
+<style>
+</style>
+</head>
+<body onload="sf();" style="margin:0px; padding:0 ">
+	<span id='hp' style="behavior:url(#default#homepage);display:none;"></span>
+<table width=970 height="27" border=0  align="center" cellpadding=0 cellspacing=0> 
+<form id='srchfrm' name=srchfrm method='get' action='/main/search/'>
+ <tr> 
+  <td width=400 valign="baseline" background="/site/0/img/topbg.gif"><img src="/site/0/img/logo2.gif" width="259"></td> 
+  <td background="/site/0/img/topbg2.gif">
+ <table border=0 cellpadding=0  cellspacing=0 width=100%> 
+    <tr> 
+     <td><img src="/site/0/img/top1.gif" width="66" height="27"></td>
+     <td width="95" align="right"><a href="/main/user/userreport/"><img src="/site/0/img/snb/btn_writereport.gif" width="60" height="27"></a></td>
+     <td width="74" align="right"><script><!--
+if(!$("hp").isHomePage("http://newsmission.com/")){document.write('<a href="#ok" onClick=$("hp").setHomepage("http://newsmission.com/")><img src="/site/0/img/snb/btn_favorite.gif" width="59" height="27" ></a>');}//-->
+</script></td>
+     <td width="264" align="right">
+  <table width="94%" border=0 cellpadding=0  cellspacing=0>
+    <tr>
+      <td width="54" align="right"><img src="/site/0/img/snb/title_search.gif" width="58" height="27"></td>
+      <td align="center" style="padding-top:2"><input name="as" type="text" value="" class="box" style="width:130px"> <input name="srchOn" type="hidden" value="t"></td>
+      <td width="45" align="left"><a href="#ok" onClick="$('srchfrm').submit();"><img src="/site/0/img/snb/btn_search_1.gif" width="45" height="19" ></a></td>
+      <td width="4"></td>
+    </tr>
+  </table></td> 
+    </tr> 
+   </table></td> 
+  <td align="center" background="/site/0/img/topbg2.gif" width=70 style="padding-top:2"><span style="padding:2 4 0 0"><a href="/main/news/total/"><img src="/site/0/img/snb/btn_total.gif" width="57" height="19" ></a></span></td> 
+  <td width="1" bgcolor="D9D9D9"></td> 
+ </tr> 
+</form>
+</table><script>
+function getDateFormat(date , type) { 
+   var rtstr = ""; 
+   var j = 0; 
+   for(var i = 0; i < type.length; i++) {
+      if(type.substring(i,i+1) == 'x'){
+         rtstr += date.substring(j,j+1);
+      }
+      else {
+         j--;
+         rtstr += type.substring(i,i+1);
+      }
+      j++;
+   }
+   document.write(rtstr);
+}//단어 필터링
+</script> 
+
+<table width="970" height="55" border="0"  align="center" cellpadding="0" cellspacing="0"> 
+<tr> 
+<td width=259 valign="top"><a href="/main/"><img src="/site/1/img/logomain.gif" ></a></td> 
+<td width=361 valign="bottom" style="padding-left:20;padding-bottom:10">
+최종편집 : <script>getDateFormat('20110202003049' , 'xxxx년 xx월 xx일<수> xx:xx ');</script>
+<br>
+</td>
+<td align="right">
+<div align=center style="width:350;height:40;">
+<SCRIPT LANGUAGE="JavaScript"> 
+ var flashIMG = "http://www.newsmission.com/site/1/banner/love_happiness1.swf"; 
+ var ALT_Text = ""; 
+ var clickURL = "http://www.love-n-happiness.co.kr"; 
+ var flashW =350; 
+ var flashH =40; 
+</script> 
+<SCRIPT LANGUAGE="javaScript" src="/js/flash.js">  </script>
+</td> 
+</tr> 
+</table>
+<!-- AceCounter(Pro)Version 5.159 START -->
+<!-- This script is for AceCounter Professional members only. -->
+<!-- Do not modify this script code for any purpose. -->
+<!-- Copyright (C)2001-2005 AmazingSoft.com All Rights Reserved. -->
+<script language='javascript'>
+var U_rl='http://'+'gtp1.acecounter.com';var U_pt='8080';var PCHKIMG=new Image();var PL_bn=navigator.appName;var PL_CODE='AB1A31502820582';
+if(document.URL.substring(0,7)=='http://'){if(PL_bn.indexOf("Netscape")> -1 || PL_bn=="Mozilla"){setTimeout("PCHKIMG.src=U_rl+':8088/?cookie';",1);}else{PCHKIMG.src=U_rl+':8088/?cookie';};};
+var PL_dim='',PL_bn='',PL_tz=20 , PL_ja='Unknown' ,PL_bn='Unknown' ,PL_bv='' ,PL_sc='Unknown' ,PL_sv=10 ,PL_ref='',PL_arg='', PL_av='', PL_ck='n', PL_je='n',PL_ul='Unknown',PL_ua='Unknown',PL_UA='Unknown',PL_url='',PL_os='Unknown',PL_version='Unknown',PL_ad_key='';PL_tz=Math.floor((new Date()).getTimezoneOffset()/60)+29;if(PL_tz > 24)PL_tz=PL_tz - 24;PL_je=(navigator.javaEnabled()==true)?'1':'0';PL_ck=(navigator.cookieEnabled==true)?'1':'0';PL_bn=navigator.appName;if(PL_bn.substring(0,9)=='Microsoft')PL_bn='MSIE';PL_bz=navigator.appName;PL_pf=navigator.platform;PL_av=navigator.appVersion;PL_bv=parseFloat(PL_av);if(PL_bn=='MSIE'){PL_cpu=navigator.cpuClass;}else{PL_cpu=navigator.oscpu;};if((PL_bn=='MSIE')&&(parseInt(PL_bv)==2))PL_bv=3.01;PL_ref=document.referrer;var PL_pre_url='';var PL_frm=false; if( typeof top.frames.length=='number' && top.frames.length > 0 ){PL_frm = true;}; if(PL_frm){eval("try{PL_pre_url = top.document.URL;}catch(_e){PL_pre_url='';};");if( PL_pre_url.indexOf('#') > 0 ) PL_pre_url=PL_pre_url.substring(0,PL_pre_url.indexOf('#'));if( PL_ref.indexOf('#') > 0 ) PL_ref=PL_ref.substring(0,PL_ref.indexOf('#'));if( PL_pre_url.charAt(PL_pre_url.length-1)=='/') PL_pre_url = PL_pre_url.substring(0,PL_pre_url.length-1);if( PL_ref.charAt(PL_ref.length-1)=='/') PL_ref = PL_ref.substring(0,PL_ref.length-1); if( PL_ref == PL_pre_url || PL_ref == '' ){eval("try{PL_ref=top.document.referrer;}catch(_e){PL_ref='';}");if( document.cookie.indexOf('ACE_CK=') > -1 ){ PL_ref = PL_pre_url;}else{ if(PL_pre_url.indexOf('?')>0) PL_ad_key = PL_pre_url.substring(PL_pre_url.indexOf('?')+1,PL_pre_url.length);if( PL_pre_url.indexOf('OVRAW=') > 0 ){PL_ad_key = 'src=overture';};};document.cookie='ACE_CK='+document.URL+';';}; }else{if( PL_ref.indexOf('#') > 0 ) PL_ref=PL_ref.substring(0,PL_ref.indexOf('#'));if(document.URL.indexOf('?')>0) PL_ad_key = document.URL.substring(document.URL.indexOf('?')+1,document.URL.length);}; if(document.URL.substring(0,8)=='https://'){U_rl='https://sslp1.acecounter.com/sslp1';}; PL_url=document.URL; if(PL_url.indexOf('#')>0)PL_url=PL_url.substring(0,PL_url.indexOf('#'));if(PL_url.charAt(PL_url.length)=='/')PL_url=PL_url.substring(0,PL_url.length-1);if(PL_url.indexOf('://')>0)PL_url=PL_url.substring(PL_url.indexOf('://')+3,PL_url.length);if(PL_ref.charAt(PL_ref.length)=='/')PL_ref=PL_ref.substring(0,PL_ref.length-1);if(PL_ref.indexOf('://')>0)PL_ref=PL_ref.substring(PL_ref.indexOf('://')+3,PL_ref.length);if((PL_ref=='undefined')||(PL_ref==''))PL_ref='bookmark';PL_cd=(PL_bn=='MSIE')?screen.colorDepth:screen.pixelDepth;PL_UA=navigator.userAgent;PL_ua=navigator.userAgent.toLowerCase();if (navigator.language){PL_ul=navigator.language.toLowerCase();}else if (navigator.userLanguage){PL_ul=navigator.userLanguage.toLowerCase();};PL_start=PL_UA.indexOf('(')+1;PL_end=PL_UA.indexOf(')');PL_str=PL_UA.substring(PL_start, PL_end);PL_info=PL_str.split(';');PL_Component='UNKNOWN';if (PL_ua.indexOf('msie')!=-1){PL_Component=navigator.appName;PL_str=PL_info[1].substring(5, PL_info[1].length);PL_version=parseFloat(PL_str);}else if ((PL_start=PL_ua.indexOf('netscape6'))> 0){PL_Component='Netscape';PL_version=PL_ua.substring(PL_start+10, PL_ua.length);if ((PL_start=PL_version.indexOf('b'))> 0){PL_str=PL_version.substring(0,PL_version.indexOf('b'));PL_version=PL_str;};}else if ((PL_start=PL_ua.indexOf('netscape/7'))> 0){PL_Component='Netscape';PL_version=PL_ua.substring(PL_start+9, PL_ua.length);if ((PL_start=PL_version.indexOf('b'))> 0){PL_str=PL_version.substring(0,PL_version.indexOf('b'));PL_version=PL_str;};}else {if (PL_ua.indexOf('gecko')> 0){PL_Component=navigator.vendor;}else if (PL_ua.indexOf('nav')> 0){PL_Component='Netscape Navigator';}else {PL_Component=navigator.appName;};PL_av=PL_UA;};if (parseInt(PL_version)==parseFloat(PL_version)){PL_version=PL_version+'.0';};PL_bz=PL_Component;if(PL_pf.indexOf('undefined')>=0 || PL_pf== ''){PL_os='UNKNOWN';}else{PL_os=PL_pf;};if(PL_os.indexOf('Win32')>=0){if(PL_av.indexOf('98')>=0){PL_os='Windows 98';}else if(PL_av.indexOf('95')>=0){PL_os='Windows 95';}else if(PL_av.indexOf('Me')>=0){PL_os='Windows Me';}else if(PL_av.indexOf('NT')>=0){PL_os='Windows NT';}else{PL_os='Windows';};if(PL_av.indexOf('NT 5.0')>=0){PL_os='Windows 2000';};if(PL_av.indexOf('NT 5.1')>=0){PL_os='Windows XP';if(PL_av.indexOf('SV1')> 0){PL_os='Windows XP SP2';};};if(PL_av.indexOf('NT 5.2')>=0){PL_os='Windows Server 2003';};};PL_pf_substr=PL_pf.substring(0,4);if(PL_pf_substr=='Wind'){if(PL_pf_substr=='Win1'){PL_os='Windows 3.1';}else if(PL_pf_substr=='Mac6'){PL_os='Mac';}else if(PL_pf_substr=='MacO'){PL_os='Mac';}else if(PL_pf_substr=='MacP'){PL_os='Mac';}else if( PL_pf_substr=='Linu'){PL_os='Linux';}else if( PL_pf_substr=='WebT'){PL_os='WebTV';}else if( PL_pf_substr=='OSF1'){PL_os='Compaq Open VMS';}else if( PL_pf_substr=='HP-U'){PL_os='HP Unix';}else if( PL_pf_substr=='OS/2'){PL_os='OS/2';}else if(PL_pf_substr=='AIX4'){PL_os='AIX';}else if(PL_pf_substr=='Free'){PL_os='FreeBSD';}else if(PL_pf_substr=='SunO'){PL_os='SunO';}else if(PL_pf_substr=='Drea'){PL_os='Drea';}else if(PL_pf_substr=='Plan'){PL_os='Plan';}else{PL_os='UNKNOWN';};};if(PL_cpu=='x86'){PL_cpu='Intel x86';}else if(PL_cpu=='PPC'){PL_cpu='Power PC';}else if(PL_cpu=='68k'){PL_cpu='Motorola 680x';}else if(PL_cpu=='Alpha'){PL_cpu='Compaq Alpa';}else if(PL_cpu=='Arm'){PL_cpu='ARM';}else{PL_cpu='UNKNOWN';};if(PL_dim=='' || PL_dim=='undefined'){PL_dim='0*0';};
+</script>
+<script language='javascript1.1' id='_PL_hdc'> PL_sv=11;</script>
+<script language='javascript1.1'>
+if(typeof _PL_hdki == 'undefined'){
+var _PL_hdki=new Image();if(window.screen){PL_sv=12;PL_dim=window.screen.width+'*'+window.screen.height;};if(PL_bn=='MSIE'){if(PL_bv>=4)PL_sv=12;if(PL_bv >=5)PL_sv=13;};if(PL_bn.indexOf('Netscape')> -1 ||PL_bn=='Mozilla'||PL_bn=='Opera'){if(PL_bv>=3)PL_sv=11;if(PL_bv>=4){PL_sv=12;};if(PL_bv>=4.06)PL_sv=13;if(PL_dim=='undefined')PL_dim='UNKNOWN';};if(document.URL.substring(0,8)=='https://'){PL_arg=U_rl+'?uid='+PL_CODE;}else{PL_arg=U_rl+':'+U_pt+'/?uid='+PL_CODE;};PL_arg+='&cpu='+PL_cpu+'&bz='+PL_bz+'&bv='+PL_version+'&os='+PL_os;PL_arg+='&dim='+PL_dim+'&cd='+PL_cd+'&je='+PL_je+'&ck='+PL_ck+'&ref='+escape(PL_ref)+'&url='+escape(PL_url);PL_arg+='&jv='+PL_sv+'&tz='+PL_tz+'&ul='+PL_ul+'&ad_key='+escape(PL_ad_key)+'&';if(PL_bn.indexOf('Netscape')> -1 ||PL_bn=='Mozilla'){setTimeout('_PL_hdki.src=PL_arg;',1);}else{_PL_hdki.src=PL_arg;};
+}
+</script>
+<script language='javascript'>
+if(PL_sv==10){if((PL_ref=='undefined')||(PL_ref==''))PL_ref='bookmark';PL_arg='<img src="'+U_rl+':'+U_pt+'/?uid='+PL_CODE;PL_arg+='&cpu='+PL_cpu+'&bz='+PL_bz+'&bv=4.0&os='+PL_os;PL_arg+='&dim=640*480&cd=8&je=0&ck=0&ref='+escape(PL_ref)+'&url='+escape(PL_url);PL_arg+='&jv=10&tz='+PL_tz+'&ul='+PL_ul+'&ad_key='+escape(PL_ad_key);PL_arg+='&" border=0>';document.write(PL_arg);};
+</script>
+<!-- AceCounter(Pro)Version 5.159 END --> 
+<div name="snb_div" id="snb_div">
+<table width="970" border="0" align="center" cellpadding="0" cellspacing="0"> 
+ <tr> 
+  <td width="134"><a onmouseover="NMsnb.open(56);" href="/main/"><img src="/site/0/img/snb/SNB_news_03.gif" width="134" height="34"></a></td> 
+  <td width="135"><a onmouseover="NMsnb.open(368);" href="/main/mission/"><img src="/site/0/img/snb/SNB_news_04.gif" width="135" height="34"></a></td> 
+  <td width="136"><a onmouseover="NMsnb.open(349);" href="/main/opinion/"><img src="/site/0/img/snb/SNB_news_05.gif" width="136" height="34"></a></td> 
+  <td width="136"><a onmouseover="NMsnb.open(818);" href="/main/gg2030/"><img src="/site/0/img/snb/SNB_news_06.gif" width="136" height="34"></a></td> 
+  <td width="135"><a onmouseover="NMsnb.open(313);" href="/main/user/"><img src="/site/0/img/snb/SNB_news_07.gif" width="135" height="34"></a></td> 
+  <td background="/site/0/img/snb/SNB_news_11.gif" width="12"><img src="/site/0/img/snb/SNB_news_08.gif" width="12" height="34"></td> 
+  <td background="/site/0/img/snb/SNB_news_11.gif"><a href="/main/our/help.php"><img src="/site/0/img/snb/SNB_news_10_1.gif" width="73" height="34"></a><img src="/site/0/img/snb/5.gif" width="45" height="34"></a><a href='/main/user/profile.php'><img src="/site/0/img/snb/btn_memberedit_1.gif"></a><a href='/user/do_login.php?act=out'><img src="/site/0/img/snb/btn_logout_1.gif"></a></td> 
+  <td background="/site/0/img/snb/SNB_news_11.gif" width="5"><img src="/site/0/img/snb/SNB_news_13.gif" width="5" height="34"></td> 
+ </tr> 
+</table> 
+<table width="970" border="0"  align="center" cellpadding="0" cellspacing="0"> 
+ <tr> 
+  <td width="5"><img src="/site/0/img/snb/SNB_news_23.gif" width="5" height="36"></td> 
+  <td height="36" background="/site/0/img/snb/SNB_news_24.gif" style="padding:0 0 4 22"><table border="0" cellpadding="0"  cellspacing="0">
+ <tr> 
+  <td style="padding:3 12 0 12"><a href="/main/total/"><img src="/site/0/img/snb/SNB_st1_off.gif"  ></a></td>
+  <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br.gif"></td>
+  <td style="padding:3 12 0 12"><a href="/main/christian/"><img src="/site/0/img/snb/SNB_st2_off.gif" ></a></td>
+  <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br.gif"></td>
+  <td style="padding:3 12 0 12"><a href="/main/society/"><img src="/site/0/img/snb/SNB_st5_off.gif"  ></a></td>
+  <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br.gif"></td>
+  <td style="padding:3 12 0 12"><a href="/main/culture/"><img src="/site/0/img/snb/SNB_st6_off.gif"  ></a></td>
+  <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br.gif"></td>
+  <td style="padding:3 12 0 12"><a href="/main/political/"><img src="/site/0/img/snb/SNB_st3_off.gif"  ></a></td>
+  <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br.gif"></td>
+  <td style="padding:3 12 0 12"><a href="/main/economy/"><img src="/site/0/img/snb/SNB_st4_off.gif" ></a></td>
+  <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br.gif"></td>
+  <td style="padding:3 12 0 12"><a href="/main/interview/"><img src="/site/0/img/snb/SNB_st7_off.gif"  ></a></td>
+  <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br.gif"></td>
+  <td style="padding:3 12 0 12"><a href="/main/photo/"><img src="/site/0/img/snb/SNB_st8_off.gif"  ></a></td>
+ </tr>
+   </table></td> 
+  <td width="5"><img src="/site/0/img/snb/SNB_news_26.gif" width="5" height="36"></td> 
+ </tr> 
+</table>
+</div><table width="970" border="0"  align="center" cellpadding="0" cellspacing="0" style="margin-top:8"> 
+	<tr valign="top"> 
+		<td width="240"> 
+		<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td align="center" valign="top" style="padding:0 8 0 5"> 
+  
+<div sytle='height:10px'><div></div></div>
+    <table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:2"> 
+	<tr> 
+		<td><a href="/main/christian/news/"><img src="/site/0/img/tt1.gif" width="49" height="15" hspace="5" vspace="3" ></a></td> 
+		<td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> <span class="p11 s"><a href="/main/christian/news/"><font color="666666">더보기</font></a></span></td> 
+	</tr> 
+</table> 
+<table width="100%" border="0"  cellpadding="0" cellspacing="0" bgcolor="E1E1E1" style="margin-top:4"> 
+	<tr> 
+		<td height="1"></td> 
+	</tr> 
+</table> 
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8"> 
+	<tr> 
+		<td><a  target='_top' href='http://newsmission.com/news/2011/01/29/1111.39073.html'  style="font-weight:bold;;letter-spacing:-0.1em" > 사랑과행복나눔재단, 설 명절 맞아 ‘...</a> </td> 
+	</tr> 
+</table> 
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+	<tr> 
+		<td width="78" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/29/1111.39073.html' ><img src='http://newsmission.com/res/0/0/85/i34170F95.jpg' width=68 height=47></a></td> 
+		<td valign="top" class="des">
+사랑과행복나눔재단(이사장 조용기 목사)이 설 명절을 맞아 ‘사랑의 전령사’ 행사...</td> 
+	</tr> 
+</table> 
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8"> 
+	<tr> 
+		<td height="1" background="/site/0/img/dot2.gif"></td> 
+	</tr> 
+</table> 
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+<tr> 
+<td class="listdot"></td> <td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/31/1115.39098.html'  class="" > 한국실천신학회, 11일 ‘제39회...</a> </td> 
+</tr> <tr> 
+<td class="listdot"></td> <td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/31/1115.39097.html'  class="" > 한복협, 오는 11일 ‘월례발표회...</a> </td> 
+</tr> <tr> 
+<td class="listdot"></td> <td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/31/1115.39096.html'  class="" > 성경신학회, 14일 ‘톰 라이트의...</a> </td> 
+</tr> <tr> 
+<td class="listdot"></td> <td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/25/1115.39007.html'  class="" > 성경신학회 다음달 14일 ‘역사적...</a> </td> 
+</tr> <tr> 
+<td class="listdot"></td> <td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/25/1115.39006.html'  class="" > 기독연구원 느헤미야 봄학기 기독교...</a> </td> 
+</tr> <tr> 
+<td class="listdot"></td> <td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/25/1115.39005.html'  class="" > 제3시대그리스도교연구소 ‘민중신학...</a> </td> 
+</tr> <tr> 
+<td class="listdot"></td> <td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/18/1115.38892.html'  class="" > 교회학교 대상 온라인 성경쓰기대회,...</a> </td> 
+</tr> <tr> 
+<td class="listdot"></td> <td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/18/1115.38896.html'  class="" > 중국어 사역자들을 위한 ‘선교중국...</a> </td> 
+</tr> </table>  
+    <br>
+
+<a href='http://www.ticketone.co.kr/' target='_blank'><img src='http://newsmission.com/site/1/banner/ticketONE(220_80).jpg' border='0'></a>
+
+<br>  <table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10">
+ <tr> 
+		<td><a href="/main/opinion/trend/"><img src="/site/0/img/tt3.gif" width="68" height="16" hspace="5" vspace="3" ></a></td>
+		<td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> 
+		 <span class="p11 s"><a href="/main/opinion/trend/"><font color="666666">더보기</font></a></span></td>
+ </tr>
+</table>
+<table width="100%" border="0"  cellpadding="0" cellspacing="0" bgcolor="E1E1E1" style="margin-top:4">
+ <tr> 
+		<td height="1"></td>
+ </tr>
+</table>
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8">
+ <tr> 
+		<td><a  target='_top' href='http://newsmission.com/news/2011/01/26/7011.39010.html'  style="font-weight:bold;;letter-spacing:-0.1em" > 한기총은 '정치 단체' 다</a> </td>
+ </tr>
+</table>
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10">
+ <tr> 
+		<td width="78" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/26/7011.39010.html' ><img src='http://newsmission.com/res/0/0/60/i24643F96.jpg' width=68 height=47></a></td>
+		<td valign="top" class="des">한국기독교기독교총연합회(이하 한기총)의 새로운 임원진이 구성이 돼서 지난 ...</td>
+ </tr>
+</table>
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8">
+ <tr> 
+		<td height="1" background="/site/0/img/dot2.gif"></td>
+ </tr>
+</table>
+	  <table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10">
+           	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2010/12/24/1899.38550.html'  style="letter-spacing:-0.1em;font-weight:bold;" > 성탄절(聖誕節)에 대해서</a> </td>
+	   </tr> 	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2010/11/22/7011.38061.html'  style="letter-spacing:-0.1em;font-weight:bold;" > 동성애, 어떻게 볼 것인가</a> </td>
+	   </tr> 	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2010/11/18/7011.38033.html'  style="letter-spacing:-0.1em;font-weight:bold;" > 수능시험과 기독교신앙</a> </td>
+	   </tr> 	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2010/10/31/7011.37738.html'  style="letter-spacing:-0.1em;font-weight:bold;" > 종교개혁과 한국교회</a> </td>
+	   </tr> 	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2010/10/07/7011.37395.html'  style="letter-spacing:-0.1em;font-weight:bold;" > '배추 대란'을 생각한다</a> </td>
+	   </tr> 	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2010/09/30/7011.37269.html'  style="letter-spacing:-0.1em;font-weight:bold;" > 누구를 위한 국회인가</a> </td>
+	   </tr> 	   	  </table>  <br>
+<a href=' http://www.elimtown.org/ ' target='_blank'><img src='http://newsmission.com/site/1/banner/elim.jpg' border='0'></a>
+<br>
+<!--SCRIPT LANGUAGE="JavaScript"> 
+ var flashIMG = "/site/1/banner/a_school.swf"; 
+ var ALT_Text = ""; 
+ var clickURL = "/main/"; 
+ var flashW =219; 
+ var flashH =40; 
+ </script> 
+<SCRIPT LANGUAGE="javaScript" src="/js/flash.js">  </script-->
+
+<SCRIPT LANGUAGE="JavaScript"> 
+ var flashIMG = "/site/1/banner/fnnews_newsmission_219_40.swf"; 
+ var ALT_Text = ""; 
+ var clickURL = "/main/"; 
+ var flashW =219; 
+ var flashH =40; 
+ </script> 
+<SCRIPT LANGUAGE="javaScript" src="/js/flash.js">  </script><br>
+  <table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10">
+ <tr> 
+		<td><a href="/main/mission/world/"><img src="/site/0/img/tt2.gif" width="38" height="16" hspace="5" vspace="3" ></a></td>
+		<td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> 
+		 <span class="p11 s"><a href="/main/mission/world/"><font color="666666">더보기</font></a></span></td>
+ </tr>
+</table>
+<table width="100%" border="0"  cellpadding="0" cellspacing="0" bgcolor="E1E1E1" style="margin-top:4">
+ <tr> 
+		<td height="1"></td>
+ </tr>
+</table>
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8">
+ <tr> 
+		<td><a  target='_top' href='http://newsmission.com/news/2011/01/28/1613.39060.html'  style="font-weight:bold;;letter-spacing:-0.1em" > 세계성공회, ‘동성애’ 논란 심화…...</a> </td>
+ </tr>
+</table>
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10">
+ <tr> 
+		<td width="78" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/28/1613.39060.html' ><img src='http://newsmission.com/res/0/0/71/i29090F97.jpg' width=68 height=47></a></td>
+		<td valign="top" class="des">세계성공회가 ‘동성애’ 논란으로 몸살을 앓고 있는 가운데 지난 25일 열린...</td>
+ </tr>
+</table>
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8">
+ <tr> 
+		<td height="1" background="/site/0/img/dot2.gif"></td>
+ </tr>
+</table>
+<table width="214" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10">
+<tr> <td class="listdot"></td><td class="list"><a  target='_top' href='http://newsmission.com/news/2011/01/19/1616.38919.html'  style="font-weight:bold;" > 레바논, 연립정부 붕괴로 ‘...</a> </td></tr>
+<tr> <td class="listdot"></td><td class="list"><a  target='_top' href='http://newsmission.com/news/2011/01/18/1612.38880.html'  style="font-weight:bold;" > 美 밀레니얼 세대들 “우린 기...</a> </td></tr>
+<tr> <td class="listdot"></td><td class="list"><a  target='_top' href='http://newsmission.com/news/2011/01/11/16.38791.html'  style="font-weight:bold;" > 최근 10년간 전 세계 기독...</a> </td></tr>
+<tr> <td class="listdot"></td><td class="list"><a  target='_top' href='http://newsmission.com/news/2011/01/07/1612.38725.html'  style="font-weight:bold;" > 美 동성애자교회, 다음 세대 ...</a> </td></tr>
+<tr> <td class="listdot"></td><td class="list"><a  target='_top' href='http://newsmission.com/news/2011/01/05/1612.38698.html'  style="font-weight:bold;" > 미국 안티 기독교 사례 살펴보...</a> </td></tr>
+</table>  </td> 
+  <td width="2" bgcolor="EFEFEF"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td><a href="http://yfgc.fgtv.com><img src="/site/1/banner/thanksgivingday_091106.gif " width="220" 
+
+height="90"></a></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0">
+<tr><td align="center">
+<script>addtabface(98,2,5000);</script>
+<div id='f98tab1'>
+<div style='width:240px'>
+<table width="240" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+ <tr> 
+  <td><a href="#ok" onclick='clicktab(98,1);' onmouseover='showTab(98,1);'><img src="/site/0/img/serial1_on.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick='clicktab(98,2);' onmouseover='showTab(98,2);'><img src="/site/0/img/serial2_off.gif" width="119" height="26" ></a></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td width="1" bgcolor="D9D9D9"></td> 
+  <td style="padding:20 15 15 15"> <table  cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td width="71" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/31/1899.39078.html' ><img src='http://newsmission.com/res/0/0/8D/i36172F1462.jpg' width=68 height=47></a></td> 
+  <td><p style="margin-bottom:7"><a  target='_top' href='http://newsmission.com/news/2011/01/31/1899.39078.html'  style="font-weight:bold;" > 자율성의 일탈과 질병</a> </p>
+  인간다움이란 무엇일...</td> 
+ </tr> 
+</table></td> 
+  <td width="1" bgcolor="D9D9D9"></td> 
+ </tr> 
+</table> 
+<div style="height:1px; background:#d9d9d9;"><div></div></div>
+</div></div>
+<div id='f98tab2' style='display:none'>
+<div style="width:240px;float:right">
+<table width="240" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+ <tr> 
+  <td><a href="#ok" onclick="clicktab(98,1);" onmouseover="showTab(98,1);"><img src="/site/0/img/serial1_off.gif" width=121 height=26 ></a></td> 
+  <td><a href="#ok" onclick="clicktab(98,2);" onmouseover="showTab(98,2);"><img src="/site/0/img/serial2_on.gif" width=119 height=26  ></a></td> 
+ </tr> 
+</table> 
+ <div style="border:1px solid #d9d9d9; border-top:0px; padding:20 15 15 15">
+  <table  cellspacing="0" cellpadding="0"> 
+  <tr> 
+   <td width="71" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/17/2411.38852.html' ><img src='http://newsmission.com/res/0/0/8D/i36261F1463.jpg' width=68 height=47></a></td> 
+   <td><p style="margin-bottom:7"><a  target='_top' href='http://newsmission.com/news/2011/01/17/2411.38852.html'  style="font-weight:bold;" > [그 섬에서 109회] 돈 없이 사는 자유</a> </p>
+   
+연초에 며칠간 서울엘 ...</td> 
+  </tr> 
+  </table> 
+ </div>
+</div></div></td></tr>
+</table>
+ 
+<br>
+
+<a href='http://www.atlantacbs.net/' target='_blank'>
+<img src='http://newsmission.com/site/1/banner/090722banner.jpg' border='0'></a>
+
+<br>
+
+
+<a href='http://ccmm.kr/' target='_blank'><img src='http://newsmission.com/site/1/banner/ccmm-banner-01.gif' border='0'></a>
+
+<br>
+
+<a href='http://www.hjy.kr/' target='_blank'><img src='http://newsmission.com/site/1/img/news_han.gif' border='0'></a>
+
+<br><div style='height:20px'></div>
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td><a href="/main/culture/music/"><img src="/site/0/img/tt4.gif" width="78" height="18" hspace="8" ></a></td> 
+  <td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> <span class="p11 s"><a href="/main/culture/music/"><font color="666666">더보기</font></a></span></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" background="/site/0/img/h_198.gif" style="margin-top:5"> 
+ <tr> 
+  <td width="9" height="9"><img src="/site/0/img/h_197.gif" width="9" height="9"></td> 
+  <td><img src="/site/0/img/snb/no.gif" width="12" height="8"></td> 
+  <td width="9" height="9"><img src="/site/0/img/h_200.gif" width="9" height="9"></td> 
+ </tr> 
+</table> 
+<iframe src='/ui/scrollV.php?F_id=1460&p=100&s=1&cl=120' border=0 frameborder=0 width=240 height=120 scrolling=no></iframe><table width="100%"  cellspacing="0" cellpadding="0" background="/site/0/img/h_219.gif"> 
+ <tr>
+  <td width="9" height="9"><img src="/site/0/img/h_218.gif" width="9" height="9"></td> 
+  <td><img src="/site/0/img/snb/no.gif" width="12" height="8"></td> 
+  <td width="9" height="9"><img src="/site/0/img/h_220.gif" width="9" height="9"></td> 
+ </tr> 
+</table><script type="text/javascript">
+var cur_no = 1;
+function news_list(divname,divno){
+	
+	var max=5;
+	cur_no = divno+1;
+	if(cur_no >=5) cur_no=1;
+	for(var i=1;i<max;i++){
+		if (divno!=i){		
+			document.all["news_"+divname+i].style.display="none"
+
+		}
+		else{
+			document.all["news_"+divname+divno].style.display="";
+		}
+	}
+}
+function news_reload(){
+	news_list("ch",cur_no);
+}
+function Load_ch_list(){
+	new_list('news',Math.floor(Math.random()*6)+1);
+	
+}
+</script>
+
+
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+ <tr> 
+  <td><img src="/site/0/img/h_178.gif" width="59" height="17"></td> 
+  <td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> <span class="p11 s"><a href="/main/culture/book/"><font color="666666">더보기</font></a></span></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0"  cellpadding="0" cellspacing="0" bgcolor="E1E1E1" style="margin-top:4"> 
+ <tr> 
+  <td height="1"></td> 
+ </tr> 
+</table> 
+<div id="news_ch1" style="display:;">
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:11"> 
+ <tr> 
+  <td width="99" valign="top" style='float:left;margin-right:5px;width:105px'><a  target='_top' href='http://newsmission.com/news/2011/01/10/1515.38766.html' ><img src='http://newsmission.com/res/0/0/8D/36188o.jpg' width='99' height='130' onerror="this.style.visibility='hidden';" border="0"></a></td> 
+  <td><p style="margin-bottom:8"><a  target='_top' href='http://newsmission.com/news/2011/01/10/1515.38766.html'  style="font-weight:bold;" >[신간] 탐희 스토리 IN GOD</a> </p> 
+<span class="des">탤런트 박탐희가 믿음으로 받은 결혼 그리고 태교 이야기
+
+톡톡 튀고 야무진 탤런트 박탐희.    등의 작품에서 좋은 연기를 </span></td> 
+ </tr> 
+</table>
+</div>
+
+<div id="news_ch2" style="display:none;">
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:11"> 
+ <tr> 
+  <td width="99" valign="top" style='float:left;margin-right:5px;width:105px'><a  target='_top' href='http://newsmission.com/news/2011/01/05/1515.38706.html' ><img src='http://newsmission.com/res/0/0/8D/36189o.jpg' width='99' height='130' onerror="this.style.visibility='hidden';" border="0"></a></td> 
+  <td><p style="margin-bottom:8"><a  target='_top' href='http://newsmission.com/news/2011/01/05/1515.38706.html'  style="font-weight:bold;" >[신간] C. S. 루이스. 기쁨의 하</a> </p> 
+<span class="des">365일 매일매일 곁에 두고 읽을 수 있는 루이스 선집!
+
+《순전한 기독교》를 읽고 기독교의 진리에 대해 진지하게 생각해 </span></td> 
+ </tr> 
+</table>
+</div>
+
+   
+
+
+<div id="news_ch3" style="display:none;">
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:11"> 
+ <tr> 
+  <td width="99" valign="top" style='float:left;margin-right:5px;width:105px'><a  target='_top' href='http://newsmission.com/news/2011/01/05/1515.38705.html' ><img src='http://newsmission.com/res/0/0/8D/36190o.jpg' width='99' height='130' onerror="this.style.visibility='hidden';" border="0"></a></td> 
+  <td><p style="margin-bottom:8"><a  target='_top' href='http://newsmission.com/news/2011/01/05/1515.38705.html'  style="font-weight:bold;" >[신간] 함께 사는 동안에</a> </p> 
+<span class="des">의 저자 게리 채프먼의 신작
+
+이 책은 세계적인 베스트셀러 『5가지 사랑의 언어』의 저자인 게리 채프먼 목사의 신작으로, 평</span></td> 
+ </tr> 
+</table>
+</div>
+
+
+
+<div id="news_ch4" style="display:none;">
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:11"> 
+ <tr> 
+  <td width="99" valign="top" style='float:left;margin-right:5px;width:105px'><a  target='_top' href='http://newsmission.com/news/2011/01/05/1515.38704.html' ><img src='http://newsmission.com/res/0/0/8D/36124o.jpg' width='99' height='130' onerror="this.style.visibility='hidden';" border="0"></a></td> 
+  <td><p style="margin-bottom:8"><a  target='_top' href='http://newsmission.com/news/2011/01/05/1515.38704.html'  style="font-weight:bold;" >[신간] 예수가 말하고 싶었던 탕자 이</a> </p> 
+<span class="des">찰스 디킨스, 윌리엄 셰익스피어, 개리슨 케일러가 찬란한 문학 작품이라고 감탄했던 5분 감동 드라마!
+
+역사적 배경과 문화</span></td> 
+ </tr> 
+</table>
+</div>
+
+
+<script>
+   setInterval( news_reload, 3000 ); 
+</script><div style='height:10px'></div>
+<div align="center"></div>
+<div style='padding-left:3px'></div> 
+		</td> 
+		<td style="padding:0 20 0 19"> 
+		<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+<tr><td colspan=2>
+<!--<A > </A>-->
+<A  target='_top' href='http://newsmission.com/news/2011/01/31/1111.39095.html' ><img src='/site/1/topimg/02011.gif' border='0'></A>
+</td></tr>
+<!--<tr><td colspan=2 height=7></td></tr>-->
+<tr><td><a  target='_top' href='http://newsmission.com/news/2011/01/31/1111.39095.html' ><img src='http://newsmission.com/res/0/0/8E/i36564F79.jpg' width=170 height=110></a></td><td style='padding-left:5px;'>
+<font color="615E5E" style='line-height:150%'>기하성 여의도와 서대문이 ‘한 지붕 두 가족’을 이뤄 기하성 순번인 NCCK 회장직을 이영훈 목사(여의도순복음교회)가 맡게 한 데 이어, 한국내 성결교회 3개 교단이 ‘한 지붕 세 가족’을 이뤄 향후 행보가 주목된다.
+
+...</font>
+</td></tr>
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8"> 
+<tr><td height="2" bgcolor="EFEFEF"></td></tr></table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:1"> 
+<tr><td height="5" colspan=3></td></tr>
+ <tr> 
+  <td width="82" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/31/1111.39094.html' ><img src='http://newsmission.com/res/0/0/8E/i36581F80.jpg' width=80 height=70></a></td> 
+  <td width=5>&nbsp;</td>
+  <td><p style="margin:3 0 7 0"><a  target='_top' href='http://newsmission.com/news/2011/01/31/1111.39094.html'  class="p15 b2 a_gr" > 길자연 목사 취임예배 “한기총 든든히 지킬 것”</a> </p> 
+<span class="des2">한국기독교총연합회가 대표회장 인준으로 갈등을 겪는 가운데 길자연 목사가 정계 및 교계 인사 1천 여명을 초청, 화려하...</span></td> 
+ </tr> 
+ <tr><td height="5" colspan=3></td></tr>
+</table>
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+<tr><td width='15'></td>
+<td valign='middle' width=13><img src='/site/1/img/related-arrow.gif' border=0 width=10 height=9></td>
+<td><a  target='_top' href='http://newsmission.com/news/2011/01/29/1111.39071.html'  style="font-weight:bold;color:242860 ;font-size:10pt;letter-spacing:-0.em" > 한기총 법적 싸움 돌입… 임원회는 정통성 확신</a> </td></tr> 
+</table>
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:1"> 
+<tr><td class="listdot" height="30"></td><td class="list2" height="30"><a  target='_top' href='http://newsmission.com/news/2011/01/31/1112.39104.html'  class="p15 b2 a_gr" style="color:0640B6" > 감리교 “뭐어? 쎄~엘? 모~옥짱? 우리는 ‘속회'가 있어!”</a> </td></tr>
+<tr><td class="listdot" height="30"></td><td class="list2" height="30"><a  target='_top' href='http://newsmission.com/news/2011/01/31/1112.39079.html'  class="p15 b2 a_gr" style="color:0640B6" > ‘제사’, 전도에 부정적 영향 끼치지만 심각한 수준 아니다</a> </td></tr>
+<tr><td class="listdot" height="30"></td><td class="list2" height="30"><a  target='_top' href='http://newsmission.com/news/2011/02/02/1415.39080.html'  class="p15 b2 a_gr" style="color:0640B6" > 하이패밀리 제안 ‘명절 스마트하게 보내기’</a> </td></tr>
+<tr><td class="listdot" height="30"></td><td class="list2" height="30"><a  target='_top' href='http://newsmission.com/news/2011/01/31/28.39106.html'  class="p15 b2 a_gr" style="color:0640B6" > 안녕? 캄보디아! 안녕~ 캄보디아.</a> </td></tr>
+<tr><td class="listdot" height="30"></td><td class="list2" height="30"><a  target='_top' href='http://newsmission.com/news/2011/01/31/2411.39065.html'  class="p15 b2 a_gr" > [그 섬에서 110회] 바벳의 만찬</a> </td></tr>
+<tr><td class="listdot" height="30"></td><td class="list2" height="30"><a  target='_top' href='http://newsmission.com/news/2011/01/31/1899.39109.html'  class="p15 b2 a_gr" > [박승학 칼럼] 여호사밧의 치명적 실수 ‘적과의 동침’</a> </td></tr>
+<tr><td class="listdot" height="30"></td><td class="list2" height="30"><a  target='_top' href='http://newsmission.com/news/2011/01/31/1112.39077.html'  class="p15 b2 a_gr" > [방언 그것이 알고 싶다Ⅱ ⑦] 방언과 선교</a> </td></tr>
+<tr><td height="20" valign='middle' width=13></td>
+<td height="20">
+<img src='/site/1/img/related-arrow.gif' border=0 width=10 height=9>
+<a  target='_top' href='http://newsmission.com/news/2011/01/25/1112.39011.html'  > [방언 그것이 알고 싶다Ⅱ ⑥] 방언은 [              ] 이다</a>
+</td></tr>
+<tr><td class="listdot" height="30"></td><td class="list2" height="30"><a  target='_top' href='http://newsmission.com/news/2011/01/29/1111.39072.html'  class="p15 b2 a_gr" > 이영훈 목사 NCCK 회장 취임 “진보와 보수 조화에 힘쓸 것”</a> </td></tr>
+<tr><td height="20" valign='middle' width=13></td>
+<td height="20">
+<img src='/site/1/img/related-arrow.gif' border=0 width=10 height=9>
+<a  target='_top' href='http://newsmission.com/news/2011/01/24/1111.38984.html'  > 기하성 양 교단 ‘연합회’구성…이영훈 목사 회장 추대</a>
+</td></tr>
+<tr><td height="5"></td></tr>
+</table><br> 
+<SCRIPT LANGUAGE="JavaScript"> 
+ var flashIMG = "/site/1/banner/cmp525.swf"; 
+ var ALT_Text = ""; 
+ var clickURL = "/main/"; 
+ var flashW =411; 
+ var flashH =40; 
+ </script> 
+<SCRIPT LANGUAGE="javaScript" src="/js/flash.js">  </script> 
+<!--반복시작$-->
+<!--두번째삽입구간$-->
+<!--두번째삽입구간끝$-->
+
+<!--
+<table border="0" cellpadding="0"  cellspacing="0"style="margin-top:10"> 
+ <tr> 
+  <td width="82" valign="top"><a  target='_top' href='http://newsmission.com/news/2007/07/23/1111.18975.html' ><img src='http://newsmission.com/res/0/0/1D/i7592F82.jpg' width=70 height=55></a></td> 
+  <td><p style="margin:3 0 7 0"><a  target='_top' href='http://newsmission.com/news/2007/07/23/1111.18975.html'  style="font-weight:bold;" > 피랍자 가족들 “응원해 달라” 대국민 호소문 발표</a> </p> 
+<span class="des2">
+아프가니스탄에서 피랍된 23명 봉사단의 무사귀환을 애타게 기다리고 있는 가족들이 국민들에게 “도와달라...</span></td> 
+ </tr> 
+</table> 
+<div style="margin-top:8; height:1px; background:#E8E8E8;"><div></div></div>
+-->
+
+<!--반복끝$-->
+
+<table border="0" cellpadding="0"  cellspacing="0"style="margin-top:10"> 
+ <tr> 
+  <td width="82" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/25/1111.39013.html' ><img src='http://newsmission.com/res/0/0/8E/i36475F4032.jpg' width=70 height=55></a></td> 
+  <td><p style="margin:3 0 7 0"><a  target='_top' href='http://newsmission.com/news/2011/01/25/1111.39013.html'  style="font-weight:bold;" > 예장 대신ㆍ백석, 또 다시 ‘통합’ 논의에 나서</a> </p> 
+<span class="des2">
+지난 2000년과 2005년 통합일보 직전까지 갔던 대한예수교장로회 대신총회(총회장 박재열)와 백석총...</span></td> 
+ </tr> 
+</table>
+<!--
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:9"> 
+<tr>
+<td height="17" valign='middle' width=13>
+  <img src='/site/1/img/related-arrow.gif' border=0 width=10 height=9></td>
+<td><a  target='_top' href='http://newsmission.com/news/2009/10/09/1111.31976.html'  style="font-weight:bold;color:242860 ;font-size:10pt;letter-spacing:-0.em" > 이번엔 여의도순복음분당교회 독립… 5곳 남아</a> </td></tr> 
+</table>--><div style="margin-top:8; height:1px; background:#E8E8E8;"><div></div></div>
+<table border="0" cellpadding="0"  cellspacing="0"style="margin-top:10"> 
+ <tr> 
+  <td width="82" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/28/1111.39054.html' ><img src='http://newsmission.com/res/0/0/1E/i7873F4033.jpg' width=70 height=55></a></td> 
+  <td><p style="margin:3 0 7 0"><a  target='_top' href='http://newsmission.com/news/2011/01/28/1111.39054.html'  style="font-weight:bold;" > ‘재선거 무효’ 감리교 어쩌나…‘잃어버린 2년’ 직면</a> </p> 
+<span class="des2">감독회장 선거 문제로 내홍을 겪어 온 기독교대한감리회(이하 감리교)가 법원으로부터  ‘감독회장 재선거 무효...</span></td> 
+ </tr> 
+</table>
+<!--
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:9"> 
+<tr>
+<td height="17" valign='middle' width=13>
+  <img src='/site/1/img/related-arrow.gif' border=0 width=10 height=9></td>
+<td><a  target='_top' href='http://newsmission.com/news/2009/10/06/1112.31898.html'  style="font-weight:bold;color:242860 ;font-size:10pt;letter-spacing:-0.em" > 인구통계 개신교인구 추이  ‘급성장 후 마이너스 성장’...</a> </td></tr> 
+</table>--> 
+<div style='height:5px'></div>
+
+<!--문화포커스 및 뉴스속보-->
+
+
+<table width="425" border="0" cellpadding="0" cellspacing="0">
+<tr>
+    <td width="210">
+        <table width="210" border="0" cellpadding="0" cellspacing="0">
+      <tr>
+        <td width="210"><img src="/site/0/img/culture_01.jpg" width="210" height="37"></td>
+      </tr>
+      <tr>
+        <td width="210"> 
+         <table width="210" border="0" cellpadding="0" cellspacing="0">
+           <tr>
+             <td width="10"><img src="/site/0/img/culture_03.jpg" height="73" width="10"></td>
+             <td width="200" background="/site/0/img/culture_04.jpg" style="font-size:9pt;color:#666666">
+                <table width="187" border="0" cellspacing="0" cellpadding="0">
+                   <tr><td align="center" width="187"><a  target='_top' href='http://newsmission.com/news/2011/01/15/1511.38854.html'  style="font-weight:bold;" > 연극 ‘베드로와 유다’, 예수의...</a> </td></tr>
+                   <tr><td height="5" width="187"></td></tr>
+                   <tr>
+                     <td width="187">
+                        <table border="0" cellpadding="0" cellspacing="0" width="187">
+                           <tr>
+                              <td width="85" align="right"><a  target='_top' href='http://newsmission.com/news/2011/01/15/1511.38854.html' ><img src='http://newsmission.com/res/0/0/8D/i36265F4016.jpg' width=83 height=54></a></td>
+                              <td width="5">&nbsp;</td>
+                              <td width="97" class="sty">예수의 제자였지만 서로 다른 길을 걸...</td>
+                           </tr>
+                        </table>
+                     </td>            
+                  </tr>
+                </table>
+             </td>
+	     <td width="10"><img src="/site/0/img/culture_05.jpg" height="73" width="10"></td>
+           </tr>
+          </table>
+        </td>                
+      </tr>      
+      <tr>
+        <td width="210"><img src="/site/0/img/culture_09.jpg" width="210" height="18"></td>
+      </tr>
+</table>    </td>
+    <td width="5">&nbsp;</td>
+    <td width="210">
+        <table width="210" border="0" cellpadding="0" cellspacing="0">
+      <tr>
+        <td colspan="3"><img src="/site/0/img/culture_02.jpg" width="210" height="37"></td>
+      </tr>
+      <tr>
+        <td width="12"><img src="/site/0/img/culture_06.jpg" height="73" width="10"></td>
+        <td width="200" valign="top" background="/site/0/img/culture_04.jpg" >
+        <table width="190" border="0" cellpadding="0" cellspacing="0">
+<tr> 
+   <td class="listdot"></td><td height="18">
+           <a  target='_top' href='http://newsmission.com/news/2011/01/31/1411.39091.html' >"석 선장, 부디 살아달라"…네...</a></td> 
+</tr> 
+<tr> 
+   <td class="listdot"></td><td height="18">
+           <a  target='_top' href='http://newsmission.com/news/2011/01/31/1411.39087.html' >해적, 유치장 첫날 '밥 잘먹고...</a></td> 
+</tr> 
+<tr> 
+   <td class="listdot"></td><td height="18">
+           <a  target='_top' href='http://newsmission.com/news/2011/01/31/1514.39102.html' >박지성 은퇴 "후배들에게 길 열...</a></td> 
+</tr> 
+<tr> 
+   <td class="listdot"></td><td height="18">
+           <a  target='_top' href='http://newsmission.com/news/2011/01/31/1514.39100.html' >배우 강성필, 대마초 양성반응...</a></td> 
+</tr> 
+        </table>
+          </td>
+        <td><img src="/site/0/img/culture_08.jpg" height="73" width="10"></td>
+      </tr>
+      <tr>
+        <td colspan="3"><img src="/site/0/img/culture_10.jpg" width="210" height="18"></td>
+      </tr>
+    </table>    </td>
+  </tr>
+</table><table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8"> 
+ <tr> 
+  <td><img src="/site/0/img/tt5.gif" width="91" height="17" vspace="3"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0"  cellpadding="0" cellspacing="0" bgcolor="E1E1E1" style="margin-top:4"> 
+ <tr> 
+ <td height="1"></td> 
+</tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:12"> 
+ <tr> 
+  <td width="107" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/22/1111.38966.html' ><img src='http://newsmission.com/res/0/0/8D/i36339F84.jpg' width=95 height=57></a></td> 
+  <td><p style="margin:4 0 8 0"><a  target='_top' href='http://newsmission.com/news/2011/01/22/1111.38966.html'  class="p13 g b a_gr" > 6개 교단장, 재단법인 이전 찬송가공회 복원키로 결정</a> </p> 
+ <span class="des2"> 찬송가 판권을 가진 교단들의 교단장들이 재단법인 한국찬송가공회를 불법 단체로 규정하고 나서...</span></td> 
+ </tr> 
+</table>
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:12"> 
+ <tr> 
+  <td width="107" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/26/1111.39033.html' ><img src='http://newsmission.com/res/0/0/5C/i23717F2175.jpg' width=95 height=57></a></td> 
+  <td><p style="margin:4 0 8 0"><a  target='_top' href='http://newsmission.com/news/2011/01/26/1111.39033.html'  class="p13 g b a_gr" > 주기철 목사 배출 예장통합 평양노회, 100주년 기...</a> </p> 
+ <span class="des2"> 노회 설립 100주년을 맞는 대한예수교장로회 통합 평양노회가 다양한 기념사업을 준비하고 있...</span></td> 
+ </tr> 
+</table> 
+<div style='height:5px'></div>
+<SCRIPT LANGUAGE="JavaScript"> 
+ var flashIMG = "http://www.newsmission.com/site/1/banner/youngsan.swf"; 
+ var ALT_Text = ""; 
+ var clickURL = "http://fgcamp.co.kr/index.asp/";
+ var flashW =410; 
+ var flashH =40; 
+ </script> 
+<SCRIPT LANGUAGE="javaScript" src="/js/flash.js"></script>
+<div style='width:4px;'></div> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8"> 
+<tr height=30> <td class="listdot" ></td> <td class="list2" > <b><a  target='_top' href='http://newsmission.com/news/2011/01/29/1112.39075.html'  class="p15 b2 a_gr" > 3회 세례 시상식 “4천만 비신자가 세례 받는 그날까지”</a> </b></td> </tr>
+ <tr height=30> <td class="listdot" ></td> <td class="list2" > <b><a  target='_top' href='http://newsmission.com/news/2011/01/24/1111.38989.html'  class="p15 b2 a_gr" > 희년 맞은 예장대신 “교회개혁과 세상 변화 선도” 선언</a> </b></td> </tr>
+ <tr height=30> <td class="listdot" ></td> <td class="list2" > <b><a  target='_top' href='http://newsmission.com/news/2011/01/25/1112.39012.html'  class="p15 b2 a_gr" > 작은교회살리기연합, ‘수학을 영어로’ 프로그램 무상 지원</a> </b></td> </tr>
+ <tr height=30> <td class="listdot" ></td> <td class="list2" > <b><a  target='_top' href='http://newsmission.com/news/2011/01/25/1111.39009.html'  class="p15 b2 a_gr" > 사랑과행복나눔 ‘클린 앤 세이프’ 프로젝트 100호 성료</a> </b></td> </tr>
+ <tr height=30> <td class="listdot" ></td> <td class="list2" > <b><a  target='_top' href='http://newsmission.com/news/2011/01/26/1112.39031.html'  class="p15 b2 a_gr" > 기하성 여의도순복음 교역자 수련회 체험기</a> </b></td> </tr>
+ <tr height=30> <td class="listdot" ></td> <td class="list2" > <b><a  target='_top' href='http://newsmission.com/news/2011/01/24/1113.38983.html'  class="p15 b2 a_gr" > KWMA 총회, ‘선교계 연합’과 ‘세계선교 박차’ 결의</a> </b></td> </tr>
+ <tr height=30> <td class="listdot" ></td> <td class="list2" > <b><a  target='_top' href='http://newsmission.com/news/2011/01/21/1113.38962.html'  class="p15 b2 a_gr" > 파우아 한국대회 이동원 목사 “전문인 선교사 훈련 시급”</a> </b></td> </tr>
+ </table> 
+
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8"> 
+<tr> 
+ <td><a href="="/main/user/ucc/board.php"><img src="/site/0/img/tt8.gif" width="54" height="15" ></a></td> 
+ <td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> <span class="p11 s"><a href="/main/user/ucc/board.php"><font color="666666">더보기</font></a></span></td> 
+</tr> 
+</table> 
+<div style="background:#e1e1e1; height:1px; margin-top:7"><div></div></div>
+<table width="100%" border="0"  cellpadding="0" cellspacing="0" style="margin-top:12">
+ <tr> 
+   <td align="center" valign="top" >
+  <div style='width:137px; padding:3px; overflow:hidden;'>
+ <a href='/main/ucc/boardview.php?p=0&id=7535'><img src='http://newsmission.com/pub/B15/0/1D/t7535.jpg' height=109 width=131></a>  </div>
+   <a href="/main/ucc/boardview.php?id=7535">느긋하게 목욕을 즐기는 고양이</a>
+   </td>
+  <td align="center" valign="top" >
+  <div style='width:137px; padding:3px; overflow:hidden;'>
+ <a href='/main/ucc/boardview.php?p=0&id=7466'><img src='http://newsmission.com/pub/B15/0/1D/t7466.jpg' height=109 width=131></a>  </div>
+   <a href="/main/ucc/boardview.php?id=7466">3DTV 집에서 만들기??</a>
+   </td>
+  <td align="center" valign="top" >
+  <div style='width:137px; padding:3px; overflow:hidden;'>
+ <a href='/main/ucc/boardview.php?p=0&id=6144'><img src='http://newsmission.com/pub/B15/0/18/t6144.jpg' height=109 width=131></a>  </div>
+   <a href="/main/ucc/boardview.php?id=6144">사명을 다하는 뉴스미션</a>
+   </td>
+ </tr>
+</table><table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:6"> 
+ <tr> 
+  <td><a href="="/main/user/photo/board.php"><img src="/site/0/img/tt6.gif" width="63" height="15" vspace="0" border="0" ></a></td>
+  <td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> 
+   <span class="p11 s"><a href="/main/user/photo/board.php"><font color="666666">더보기</font></a></span></td>
+ </tr>
+   </table>
+   <table width="100%" border="0"  cellpadding="0" cellspacing="0" bgcolor="E1E1E1" style="margin-top:7">
+ <tr> 
+  <td height="1"></td>
+ </tr>
+ </table>
+<!--<div style="background:#E1E1E1;margin-top:7; height:1px"><div></div></div> -->
+<table width="100%" border="0"  cellpadding="0" cellspacing="0" style="margin-top:12"> 
+ <tr> 
+  <td align="center" valign="top">
+  <div align="center" style="width:131px; height:109px; border:1px solid #ccc; background:#eee; margin-top:5px;overflow:hidden;"><a href='/main/user/photo/boardview.php?p=0&id=7536'><img src='http://newsmission.com/pub/B17/0/1D/t7536.jpg' height=109 width=131></a></div>  
+  <div align="center" style="width:131px; margin-top:5px;overflow:hidden;">와이파이 속도 100Mb 나올 것 같은 식당 ㅋㅋㅋ</div>
+  </td> 
+  <td align="center" valign="top">
+  <div align="center" style="width:131px; height:109px; border:1px solid #ccc; background:#eee; margin-top:5px;overflow:hidden;"><a href='/main/user/photo/boardview.php?p=0&id=7433'><img src='http://newsmission.com/pub/B17/0/1D/t7433.jpg' height=109 width=131></a></div>  
+  <div align="center" style="width:131px; margin-top:5px;overflow:hidden;">친구야, 힘들지... 한 잔 하자!</div>
+  </td> 
+  <td align="center" valign="top">
+  <div align="center" style="width:131px; height:109px; border:1px solid #ccc; background:#eee; margin-top:5px;overflow:hidden;"><a href='/main/user/photo/boardview.php?p=0&id=7430'><img src='http://newsmission.com/pub/B17/0/1D/t7430.jpg' height=109 width=131></a></div>  
+  <div align="center" style="width:131px; margin-top:5px;overflow:hidden;">크리스마스에 휴가나온 군인오빠 거긴 왜 갔어요</div>
+  </td> 
+ </tr> 
+</table>  </td> 
+		<td width="280"> 
+		<style type="text/css">
+<!--
+.news {font-family :  "돋움", "Tahoma", "Arial", "Verdana", "Helvetica", "sans-serif"; text-decoration: none; font-size: 11px; color: #575757; letter-spacing: -0.04em; LINE-HEIGHT: 110%;}
+.news a:link {font-family :  "돋움", "Tahoma", "Arial", "Verdana", "Helvetica", "sans-serif"; text-decoration: none; font-size: 11px; color: #575757; letter-spacing: -0.04em; LINE-HEIGHT: 110%;}
+.news a:visited {font-family :  "돋움", "Tahoma", "Arial", "Verdana", "Helvetica", "sans-serif"; text-decoration: none; font-size: 11px; color: #575757; letter-spacing: -0.04em; LINE-HEIGHT: 110%;}
+.news a:hover {font-family :  "돋움", "Tahoma", "Arial", "Verdana", "Helvetica", "sans-serif"; text-decoration: underline; font-size: 11px; color: #333333; letter-spacing: -0.04em; LINE-HEIGHT: 110%;}
+.allow{vertical-align:absmiddle;cursor:hand;}
+-->
+</style>
+
+<div onmouseover="javascript:rollmouseover();" onmouseout="javascript:rollmouseout();"style="position:relative;">
+   <div style="position:absolute;left:110;top:12">  
+    <img src="/site/1/img/ARROW_LEFT.jpg" alt="이전페이지" border="0" onclick="javascript:prevFocus(3);" class="allow" />       
+        <img src="/site/1/img/ARROW_RIGHT.jpg" alt="다음페이지" border="0"  onclick="javascript:nextFocus(3);" class="allow" />
+      </div> 
+<table width="280" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td height="46" align="right" valign="absmibble" background="/site/0/img/neo/p01_1.gif">
+
+      <a href="/main/mission/vod/board.php">
+       <img src="/site/0/img/p01-1_1.gif" alt="more" width="64" height="32" border="0" />
+      </a>
+   </td>
+  </tr>
+  <tr>
+    <td  align="center" valign="top" background="/site/0/img/p02_1.gif">
+ <!-- page1 div Start -->  
+ <div id="roll0" style="display:block;">	
+   <table  border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 
+		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7607'><img src='http://newsmission.com/pub/B27/0/1D/O7607.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7607">좋은 인간관계</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7567'><img src='http://newsmission.com/pub/B27/0/1D/O7567.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7567">베드로의 복음전도</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7621'><img src='http://newsmission.com/pub/B27/0/1D/O7621.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7621">행복의 대가를 지불하라</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+      </tr>
+      <tr>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7608'><img src='http://newsmission.com/pub/B27/0/1D/O7608.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7608">실로암에 가서 씻으라</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7609'><img src='http://newsmission.com/pub/B27/0/1D/O7609.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7609">복 있는 사람이란</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7610'><img src='http://newsmission.com/pub/B27/0/1D/O7610.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7610">한 중풍병자와 네 친구..</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+      </tr>
+    </table>
+<!-- page1 div End -->   
+</div>
+
+
+<!-- page2 div Start --> 
+<div id="roll1" style="display:none;">	
+   <table  border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 
+		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7283'><img src='http://newsmission.com/pub/B27/0/1C/O7283.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7283">글로벌타임-볼리비아</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7558'><img src='http://newsmission.com/pub/B27/0/1D/O7558.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7558">삶의 위기와 기도</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7612'><img src='http://newsmission.com/pub/B27/0/1D/O7612.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7612">승리를 말하는 사람</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+      </tr>
+      <tr>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7589'><img src='http://newsmission.com/pub/B27/0/1D/O7589.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7589">꿈의 성취를 위한 키워드</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7611'><img src='http://newsmission.com/pub/B27/0/1D/O7611.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7611">승리를 위한 영적 무기</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=6164'><img src='http://newsmission.com/pub/B27/0/18/O6164.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=6164">뉴스미션 창간 5주년</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+      </tr>
+    </table>
+   <!-- page2 div End -->
+   </div> 
+
+
+
+
+
+
+<!-- page3 div Start --> 
+<div id="roll2" style="display:none;">	
+   <table  border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 
+		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7613'><img src='http://newsmission.com/pub/B27/0/1D/O7613.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7613">말씀을 받는 신앙</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7559'><img src='http://newsmission.com/pub/B27/0/1D/O7559.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7559">주 밖에는 나의 복이 없..</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7566'><img src='http://newsmission.com/pub/B27/0/1D/O7566.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7566">나의 하나님을 경배하자</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+      </tr>
+      <tr>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7615'><img src='http://newsmission.com/pub/B27/0/1D/O7615.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7615">복 받는 자</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7617'><img src='http://newsmission.com/pub/B27/0/1D/O7617.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7617">언약-성전 건축</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+        <td width="86" align="center" valign="top">
+		<!-- photo Table Start -->
+ 		<table width="70" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="60" align="center" valign="middle"><a href='/main/mission/vod/boardview.php?p=0&id=7618'><img src='http://newsmission.com/pub/B27/0/1D/O7618.jpg' height=60 width=70></a></td>
+          </tr>
+          <tr>
+            <td align="center" valign="middle" class="news" style="padding:5 3 5 3"><a href="/main/mission/vod/boardview.php?id=7618">원망하지 마라②</a></td>
+          </tr>
+        </table>
+		<!-- photo Table End -->
+		</td>
+      </tr>
+    </table>
+   <!-- page3 div End -->
+   </div> 
+
+
+  </td>
+  </tr>
+  <tr>
+    <td height="10" align="center" valign="absmiddle" background="/site/0/img/neo/p03-1.gif">
+   </td>
+  </tr>
+</table>
+</div>
+<script type="text/javascript">
+var rollstop= false;
+var rollpausedelay = true;
+var fcurposition =0;
+
+
+function rollmouseover(){
+	
+	if (rollpausedelay ==true){
+		rollstop = true;
+	}
+}
+function rollmouseout(){
+	
+	if (rollpausedelay ==true){
+		rollstop = false;
+	}
+}
+function roll(fcnt){
+	setInterval("rollinit("+fcnt+")", 3000);
+}
+function rollinit(fcnt){
+	if (rollstop ==false ){
+		for (i=0;i<fcnt ;i++ )
+		{
+			eldiv = document.getElementById("roll"+i);
+			if (eldiv.style.display=="block")
+			{
+				fcurposition= i;
+			}
+		}
+		
+		if (fcurposition ==fcnt-1)
+		{
+			fnextposition = 0;
+		} else {
+			fnextposition= fcurposition + 1;
+		}
+
+		for (i=0; i<fcnt; i++)
+		{
+			eldiv = document.getElementById("roll"+i);
+			if (i==fnextposition){
+				eldiv.style.display = "block";
+			} else {
+				eldiv.style.display = "none";
+			}
+		}
+	}
+}
+
+function prevFocus(fcnt){
+	cur = getCurrentNo(fcnt);
+	if (cur==0) {
+		nextpoint = fcnt-1;
+	} else {
+		nextpoint = cur-1;
+	}
+	reSpreadFocus(nextpoint,fcnt);
+}
+function reSpreadFocus(opt,fcnt){
+	for (i=0; i<fcnt; i++)
+	{
+		eldiv = document.getElementById("roll"+i);
+		if (i==opt){
+			eldiv.style.display = "block";
+		} else {
+			eldiv.style.display = "none";
+		}
+	}	
+}
+function nextFocus(fcnt){
+	cur = getCurrentNo(fcnt);
+	if (cur==fcnt-1) {
+		nextpoint = 0;
+	} else {
+		nextpoint = cur+1;
+	}
+	reSpreadFocus(nextpoint,fcnt)
+	
+}
+function getCurrentNo(fcnt){
+	for (i=0;i<fcnt ;i++ )
+	{
+		eldiv = document.getElementById("roll"+i);
+		if (eldiv.style.display=="block")
+		{
+			fcurposition= i;
+		}
+	}
+	return fcurposition;	
+}
+
+
+</script>
+<script type="text/javascript">roll(3)</script>
+<br><div id='F62'><script>partialFace(62,1800,'D');</script></div> 
+<br>
+<SCRIPT LANGUAGE="JavaScript"> 
+ var flashIMG = "/site/1/banner/bom.swf"; 
+ var ALT_Text = ""; 
+// var clickURL = "/main/"; 
+ var flashW =280; 
+ var flashH =80; 
+ </script> 
+<SCRIPT LANGUAGE="javaScript" src="/js/flash.js">  </script>
+<br><table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+	<tr> 
+		<td width="131"><img src="/site/0/img/h_56.gif" width="131" height="43"></td> 
+		<td align="right" valign="bottom" background="/site/0/img/h_57.gif" style="padding:0 0 12 0"><img src="/site/0/img/arrow2.gif" width="3" height="5" align="absmiddle"> <span class="p11 s"><a href="/main/gg2030/"><font color="BF7374">더보기</font></a></span></td> 
+		<td width="13"><img src="/site/0/img/h_59.gif" width="13" height="43"></td> 
+	</tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+	<tr> 
+		<td width="7" background="/site/0/img/h_73.gif"></td> 
+		<td style="padding:9 5 7 13"><table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+	<tr> 
+		<td><a  target='_top' href='http://newsmission.com/news/2011/01/31/2816.38967.html'  style="font-weight:bold;;letter-spacing:-0.1em" > 대학가, 계절학기 듣는 학생으로 초만원</a> </td> 
+	</tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+	<tr> 
+		<td width="78" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/31/2816.38967.html' ><img src='http://newsmission.com/res/0/0/8A/i35362F73.jpg' width=68 height=47></a></td> 
+		<td valign="top" class="des">학점교류가 되지 않아 방학기간 중 계절학기에 참여하는 학생들의 수가 늘어나고있다. 해가 거듭...</td> 
+	</tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8"> 
+	<tr> 
+		<td height="1" background="/site/0/img/dot2.gif"></td> 
+	</tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+	<tr> 
+		<td class="listdot"></td> 
+		<td class="list"><a  target='_top' href='http://newsmission.com/news/2011/01/06/2862.38511.html'  class="" > 미스 프랜드쉽 1위 하고운 “헐리우드...</a> </td> 
+	</tr> 
+	<tr> 
+		<td class="listdot"></td> 
+		<td class="list"><a  target='_top' href='http://newsmission.com/news/2010/12/31/2816.38506.html'  class="" > 바늘 구멍 국내 취업 , 해외 취업으...</a> </td> 
+	</tr> 
+	<tr> 
+		<td class="listdot"></td> 
+		<td class="list"><a  target='_top' href='http://newsmission.com/news/2010/12/29/2816.38568.html'  class="" > 변해가는 대학가, 스펙쌓기ㆍ등록금 마련...</a> </td> 
+	</tr> 
+	<tr> 
+		<td class="listdot"></td> 
+		<td class="list"><a  target='_top' href='http://newsmission.com/news/2010/12/23/2816.38525.html'  class="" > 블로그와 트위터도 스펙이 되는 세상</a> </td> 
+	</tr> 
+	<tr> 
+		<td class="listdot"></td> 
+		<td class="list"><a  target='_top' href='http://newsmission.com/news/2010/12/21/2812.38306.html'  class="" > 전직 운동선수들 어떻게 살까, 인생 2...</a> </td> 
+	</tr> 
+	<tr> 
+		<td class="listdot"></td> 
+		<td class="list"><a  target='_top' href='http://newsmission.com/news/2010/12/11/2862.38305.html'  class="" > 평범한 대학생 김원기씨, 그가 부르면...</a> </td> 
+	</tr> 
+</table></td> 
+		<td width="13" background="/site/0/img/h_75.gif"></td> 
+	</tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+	<tr> 
+		<td><img src="/site/0/img/h_90.gif" width="280" height="11"></td> 
+	</tr> 
+</table> 
+<!--br>
+<a href="#." Onclick="window.open('http://121.88.4.14/site/1/banner/mission.html','mission','width=720,height=530,toolbar=no,resizable=no,scrollbars=no,left=0,top=0')"><img src='http://121.88.4.14/site/1/banner/mission.gif' border='0'></a>
+<br--> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:15"> 
+	<tr> 
+		<td><a href="/main/interview/"><img src="/site/0/img/sec_49.gif" width="37" height="15" border="0"></a></td> 
+		<td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> <span class="p11 s"><a href="/main/interview/"><font color="666666">더보기</font></a></span></td> 
+	</tr> 
+</table> 
+<table width="100%" border="0"  cellpadding="0" cellspacing="0" bgcolor="E1E1E1" style="margin-top:7"> 
+	<tr> 
+		<td height="1"></td> 
+	</tr> 
+</table> 
+<table  cellspacing="0" cellpadding="0" style="margin-top:15"> 
+	<tr> 
+		<td width="75" valign="top"><a  target='_top' href='http://newsmission.com/news/2011/01/21/1164.38965.html' ><img src='http://newsmission.com/res/0/0/8E/i36387F64.jpg' width=65 height=71></a></td> 
+		<td><p style="margin-bottom:7"><a  target='_top' href='http://newsmission.com/news/2011/01/21/1164.38965.html'  style="font-weight:bold;letter-spacing:-0.2em" > 조용기 목사 “60-80년대 돈도 필요...</a> </p> 
+			<span class="des">  “제가 제일 일을 많이 한 때가 1960-80년대 사인인데 그때 어려움...</span></td> 
+	</tr> 
+</table>
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:8"> 
+	<tr> 
+		<td height="1" background="/site/0/img/dot2.gif"></td> 
+	</tr> 
+</table> 
+	 <table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:3">
+           	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/05/1111.38699.html'  class="" > 김영주 총무 “한국교회 성숙을 위한 NCCK ...</a> </td>
+	   </tr> 	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2011/01/04/1112.38658.html'  class="" > 프랑스 유학생들의 엄마 최현숙 목사, 유럽 재복...</a> </td>
+	   </tr> 	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2010/12/31/1162.38650.html'  class="" > “기하성 대통합 위한 작은 밑거름 되겠습니다”...</a> </td>
+	   </tr> 	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2010/12/18/1162.38465.html'  class="" > 땅콩새싹 추출물 식품화 주목받는 조기원 장로</a> </td>
+	   </tr> 	   <tr> 
+		<td class="listdot"></td>
+		<td class="list"> <a  target='_top' href='http://newsmission.com/news/2010/12/15/1162.38431.html'  class="" > “목회자들이여 흉내 내는 건 그만두십시오”</a> </td>
+	   </tr> 	   	  </table> 
+<script>addtabface(75,2,3000);</script>
+<div id='f75tab1'>
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:15"> 
+ <tr> 
+  <td width="94"><a href="#ok" onclick="clicktab(75,1);" onmouseover="showTab(75,1);"><img src="/site/0/img/photo1_on.gif" width="94" height="26" ></a></td> 
+  <td width="91"><a href="#ok" onclick="clicktab(75,2);" onmouseover="showTab(75,2);"><img src="/site/0/img/photo3_off.gif" width="91" height="26" ></a></td> 
+  <td width="95">&nbsp;</td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td width="1" bgcolor="D9D9D9"></td> 
+  <td align="center" style="padding:10 0 15 0"><a  target='_top' href='http://newsmission.com/news/2011/01/21/1163.38964.html' ><img src='http://newsmission.com/res/0/0/8E/i36407F1467.jpg' width=240 height=210></a> 
+<table width="259" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+ <tr> 
+  <td align="center"><a  target='_top' href='http://newsmission.com/news/2011/01/21/1163.38964.html'  style="font-weight:bold;" > 한기총 신임임원단, 양화진선교사묘원 참배</a> </td> 
+ </tr> 
+</table></td> 
+  <td width="1" bgcolor="D9D9D9"></td> 
+ </tr> 
+</table> 
+<div style="height:1px; background:#d9d9d9;"><div></div></div></div>
+<div id='f75tab2' style='display:none'>
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:15"> 
+ <tr> 
+  <td width="94"><a href="#ok" onclick="clicktab(75,1);" onmouseover="showTab(75,1);"><img src="/site/0/img/photo1_off.gif" width="94" height="26" ></a></td> 
+  <td width="91"><a href="#ok" onclick="clicktab(75,2);" onmouseover="showTab(75,2);"><img src="/site/0/img/photo3_on.gif" width="91" height="26" ></a></td> 
+  <td width="95">&nbsp;</td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td width="1" bgcolor="D9D9D9"></td> 
+  <td align="center" style="padding:10 0 15 0"><a  target='_top' href='http://newsmission.com/news/2011/01/26/1918.39035.html' ><img src='http://newsmission.com/res/0/0/8E/i36494F1469.jpg' width=240 height=210></a> 
+<table width="259" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+ <tr> 
+  <td align="center"><a  target='_top' href='http://newsmission.com/news/2011/01/26/1918.39035.html'  style="font-weight:bold;" > [일러스트묵상]   심비(心碑)에 새겨주세요</a> </td> 
+ </tr> 
+</table></td> 
+  <td width="1" bgcolor="D9D9D9"></td> 
+ </tr> 
+</table> 
+<div style="height:1px; background:#d9d9d9;"><div></div></div></div> 
+<script>addtabface(76,5,3000);</script>
+<div id='f76tab1'><table border="0" cellpadding="0"  cellspacing="0" style="margin-top:15"> 
+ <tr> 
+  <td><a href="#ok" onclick="clicktab(76,1);" onmouseover="showTab(76,1);"><img src="/site/0/img/life1_on.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,2);" onmouseover="showTab(76,2);"><img src="/site/0/img/life2_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,3);" onmouseover="showTab(76,3);"><img src="/site/0/img/life3_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,4);" onmouseover="showTab(76,4);"><img src="/site/0/img/life4_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,5);" onmouseover="showTab(76,5);"><img src="/site/0/img/life5_off.gif" height="26" ></a></td> 
+ </tr> 
+</table> 
+<div style='width:100%;border:1px solid #d9d9d9;border-top: 0px;padding:10 10 10 10'> 
+ <table  cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td width="75" valign="top">
+      <a href="/main/user/tour/boardview.php?id=7436" style="font-weight:bold;"><img src="http://newsmission.com/pub/B16/0/1D/O7436.jpg" width="65" height="71"></a></td> 
+  <td><p style="margin-bottom:7">
+      <a href="/main/user/tour/boardview.php?id=7436" style="font-weight:bold;">눈부신 눈밭 그 설레는 스릴</a> 
+      </p> 
+눈부신 눈밭 그 설레는 스릴활짝 열린 스키</td> 
+ </tr> 
+</table>
+</div>
+
+</div>
+<div id='f76tab2' style='display:none'><table border="0" cellpadding="0"  cellspacing="0" style="margin-top:15"> 
+ <tr> 
+  <td><a href="#ok" onclick="clicktab(76,1);" onmouseover="showTab(76,1);"><img src="/site/0/img/life1_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,2);" onmouseover="showTab(76,2);"><img src="/site/0/img/life2_on.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,3);" onmouseover="showTab(76,3);"><img src="/site/0/img/life3_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,4);" onmouseover="showTab(76,4);"><img src="/site/0/img/life4_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,5);" onmouseover="showTab(76,5);"><img src="/site/0/img/life5_off.gif" height="26" ></a></td> 
+ </tr> 
+</table> 
+<div style='width:100%;border:1px solid #d9d9d9;border-top: 0px;padding:10 10 10 10'> 
+ <table  cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td width="75" valign="top"><a  target='_top' href='http://newsmission.com/news/2010/12/30/1415.38636.html' ><img src='http://newsmission.com/res/0/0/8C/i36051F1471.jpg' width=65 height=71></a></td> 
+  <td><p style="margin-bottom:7"><a  target='_top' href='http://newsmission.com/news/2010/12/30/1415.38636.html'  style="font-weight:bold;" > 흑설탕으로 살살.. 각질 안녕~</a> </p> 환절기 날씨는 도무지 예측이 어렵다....</td> 
+ </tr> 
+</table>
+</div></div>
+<div id='f76tab3' style='display:none'><table border="0" cellpadding="0"  cellspacing="0" style="margin-top:15"> 
+ <tr> 
+  <td><a href="#ok" onclick="clicktab(76,1);" onmouseover="showTab(76,1);"><img src="/site/0/img/life1_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,2);" onmouseover="showTab(76,2);"><img src="/site/0/img/life2_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,3);" onmouseover="showTab(76,3);"><img src="/site/0/img/life3_on.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,4);" onmouseover="showTab(76,4);"><img src="/site/0/img/life4_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,5);" onmouseover="showTab(76,5);"><img src="/site/0/img/life5_off.gif" height="26" ></a></td> 
+ </tr> 
+</table> 
+<div style='width:100%;border:1px solid #d9d9d9;border-top: 0px;padding:10 10 10 10'> 
+ <table  cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td width="75" valign="top"><a  target='_top' href='http://newsmission.com/news/2010/12/30/1415.38633.html' ><img src='http://newsmission.com/res/0/0/8C/i36046F1472.jpg' width=65 height=71></a></td> 
+  <td><p style="margin-bottom:7"><a  target='_top' href='http://newsmission.com/news/2010/12/30/1415.38633.html'  style="font-weight:bold;" > 찬바람에 얼굴 붉어진다면…</a> </p> 작은 자극에도 얼굴이 쉽게 붉어지는 '안면홍조'...</td> 
+ </tr> 
+</table>
+</div></div>
+<div id='f76tab4' style='display:none'><table border="0" cellpadding="0"  cellspacing="0" style="margin-top:15"> 
+ <tr> 
+  <td><a href="#ok" onclick="clicktab(76,1);" onmouseover="showTab(76,1);"><img src="/site/0/img/life1_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,2);" onmouseover="showTab(76,2);"><img src="/site/0/img/life2_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,3);" onmouseover="showTab(76,3);"><img src="/site/0/img/life3_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,4);" onmouseover="showTab(76,4);"><img src="/site/0/img/life4_on.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,5);" onmouseover="showTab(76,5);"><img src="/site/0/img/life5_off.gif" height="26" ></a></td> 
+ </tr> 
+</table> 
+<div style='width:100%;border:1px solid #d9d9d9;border-top: 0px;padding:10 10 10 10'> 
+ <table  cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td width="75" valign="top"><a  target='_top' href='http://newsmission.com/news/2009/12/22/6511.33357.html' ><img src='http://newsmission.com/res/0/0/74/i29807F1473.jpg' width=65 height=71></a></td> 
+  <td><p style="margin-bottom:7"><a  target='_top' href='http://newsmission.com/news/2009/12/22/6511.33357.html'  style="font-weight:bold;" > 알아두면 유용한 생활상식</a> </p> 벽에 걸어놓은 유화는 오래되면 더러워...</td> 
+ </tr> 
+</table>
+</div></div>
+<div id='f76tab5' style='display:none'><table border="0" cellpadding="0"  cellspacing="0" style="margin-top:15"> 
+ <tr> 
+  <td><a href="#ok" onclick="clicktab(76,1);" onmouseover="showTab(76,1);"><img src="/site/0/img/life1_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,2);" onmouseover="showTab(76,2);"><img src="/site/0/img/life2_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,3);" onmouseover="showTab(76,3);"><img src="/site/0/img/life3_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,4);" onmouseover="showTab(76,4);"><img src="/site/0/img/life4_off.gif" height="26" ></a></td> 
+  <td><a href="#ok" onclick="clicktab(76,5);" onmouseover="showTab(76,5);"><img src="/site/0/img/life5_on.gif" height="26" ></a></td> 
+ </tr> 
+</table> 
+<div style='width:100%;border:1px solid #d9d9d9;border-top: 0px;padding:10 10 10 10'> 
+ <table  cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td width="75" valign="top">
+      <a href="/main/user/dish/boardview.php?id=7435" style="font-weight:bold;"><img src="http://newsmission.com/pub/B20/0/1D/O7435.jpg" width="65" height="71"></a></td> 
+  <td><p style="margin-bottom:7">
+      <a href="/main/user/dish/boardview.php?id=7435" style="font-weight:bold;">우리 식! 김치오븐스파게티</a> 
+      </p> 
+요리재료
+스파게티면,&nbsp;다진쇠고기,</td> 
+ </tr> 
+</table>
+</div>
+
+</div>
+
+ 
+<br>
+<a href='/main/our/help.php'><img src='http://newsmission.com/site/1/banner/090325.gif' border='0'></a>
+
+<br>		</td> 
+	</tr> 
+</table> 
+<br>
+<table width="940"  border="0" align="center" cellpadding="0" cellspacing="0">
+   <tr>
+        <td height="1" bgcolor="#e1e1e1"></td>
+  </tr>
+  <tr>
+    <td><img src="/site/1/img/banner1.jpg" width="940" height="40" border="0" usemap="#Map1"></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td height="1" bgcolor="#e1e1e1"></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td><img src="/site/1/img/banner3.jpg" width="940" height="40" border="0" usemap="#Map2"></td>
+  </tr>
+     <tr>
+        <td height="1" bgcolor="#e1e1e1"></td>
+  </tr>
+</table>
+<map name="Map1">
+  <area shape="rect" coords="9,6,96,35" href="http://www.godpia.com/" target="_blank">
+  <area shape="rect" coords="106,6,179,35" href="http://www.goodpeople.or.kr" target="_blank">
+  <area shape="rect" coords="269,5,341,35" href="http://www.christnews.com/" target="_blank">
+  <area shape="rect" coords="350,5,422,36" href="http://www.godpeople.com/" target="_blank">
+  <area shape="rect" coords="431,5,506,34" href="http://www.usaamen.net/" target="_blank">
+  <area shape="rect" coords="517,4,576,34" href="http://www.elimtown.org/" target="_blank">
+  <area shape="rect" coords="582,5,664,34" href="http://www.ccmlove.com/" target="_blank">
+  <area shape="rect" coords="671,5,744,35" href="http://www.cemk.org/" target="_blank">
+  <area shape="rect" coords="752,5,813,34" href="http://www.cts.tv/" target="_blank">
+  <area shape="rect" coords="823,5,872,35" href="http://www.goodtv.co.kr/" target="_blank">
+  <area shape="rect" coords="880,5,935,34" href="http://www.febc.net/" target="_blank">
+  <area shape="rect" coords="188,6,259,34" href="http://kcmusa.org" target="_blank">
+</map>
+<map name="Map2">
+  <area shape="rect" coords="1,2,85,37" href="http://czoneus.net/" target="_blank">  
+  <area shape="rect" coords="88,2,197,37" href="http://www.love-n-happiness.co.kr/" target="_blank">
+  <area shape="rect" coords="199,4,295,33" href="http://www.sejongh.co.kr/" target="_blank">
+  <area shape="rect" coords="298,5,370,33" href="http://www.wzd.com/" target="_blank">
+  <area shape="rect" coords="374,6,466,34" href="http://www.kukinews.com/news/index.asp" target="_blank">
+  <area shape="rect" coords="470,6,555,34" href="http://www.swim.org/" target="_blank">
+  <area shape="rect" coords="554,6,655,34" href="http://www.fgtv.com/" target="_blank">
+  <area shape="rect" coords="735,5,827,33" href="http://www.fnnews.com/" target="_blank">
+  <area shape="rect" coords="827,5,944,33" href="http://www.cbs.co.kr/" target="_blank">
+  <area shape="rect" coords="656,0,736,47" href="http://jstv.tv/" target="_blank">
+</map>
+</body>  
+<table width="970" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10"> 
+ <tr> 
+  <td height="27" align="center" bgcolor="EFEFEF" style="padding-top:1">
+  	<a href="/main/user/board.php">자유게시판</a> 
+   <font color="B0B0B0">/</font><a href="/main/user/rblog/">우수블로그추천</a>
+   <font color="B0B0B0">/</font><a href="/main/user/photo/board.php">포토에세이</a>
+   <font color="B0B0B0">/</font><a href="/main/user/ucc/board.php">UCC마당</a> 
+   <font color="B0B0B0">/</font><a href="/main/user/tour/board.php">독자여행기</a>
+   <font color="B0B0B0">/</font><a href="/main/user/dish/board.php">즐거운 요리</a> <font color="B0B0B0">/</font> 
+   <a href="/main/poll/">라이브폴</a> <font color="B0B0B0">/</font> 
+   <a href="/main/user/userreport/">기사제보</a></td> 
+ </tr> 
+</table>  
+<table width="970" height="63" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10"> 
+ <tr> 
+  <td width="170"><a href="http://www.newsmission.com"><img src="/site/0/img/logo_s2.gif" width="148" hspace="10" border="0"></a></td> 
+  <td width="2" bgcolor="E7E7E7"></td> 
+  <td valign="bottom" style="padding:0 0 0 20">
+   <table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+    <tr><td  class="p11 s"><a href="/main/our/ceo.php"><font color='blue'>회사소개</font></a> &nbsp;|&nbsp;         
+    	 <a href="/main/our/ad.php">광고 및 제휴문의</a> &nbsp;|&nbsp; 
+         <a href="/main/user/privacy.php"><font color='blue'>개인정보취급방침</font></a> &nbsp;|&nbsp; 
+    	 이메일주소 무단수집 거부 &nbsp;|&nbsp; <a href="/main/user/sitemap.php">sitemap </a></td> 
+     <td width="50" align="right"><a href="http://newsmission.com/main/user/rss/"><img src="/site/0/img/btn_rss.gif" width="41" height="12" border="0"></a></td> </tr></table>
+      <div style='height=10px'></div>
+   <table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+    <tr> 
+     <td class="p11">
+등록번호(등록일) : 서울아00078(2005.10.05)&nbsp;|&nbsp;<font color='blue'>발행인 : 윤규한</font>&nbsp;|&nbsp; <font color="666666">Copyrightⓒ<span class="b2">뉴스미션</span> all
+       rights reserved.</font></td> 
+     
+    </tr> 
+   </table> 
+   <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top:10"> 
+      서울시 영등포구 여의도동 12번지 CCMM 빌딩 11층 TEL: 02-761-7022 / FAX: 02-761-7071
+      발행일 : 2005-03-02 </font></td> 
+    </tr> 
+   </table></td> 
+ </tr> 
+</table><iframe id='actionframe' name='actionframe' width=600 height=30 frameborder=0 style='display:none'></iframe>
+</body>
+</html>

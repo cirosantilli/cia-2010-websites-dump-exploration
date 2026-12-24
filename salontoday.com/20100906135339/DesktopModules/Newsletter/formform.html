@@ -1,0 +1,156 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+
+<style>
+
+a {
+font-size:14px;
+}
+
+body {
+background-color:#99ccff;
+font-size:12px;
+}
+
+input, select, option {
+font-size:10px;
+}
+
+td {
+vertical-align:top;
+}
+</style>
+
+<script type="text/javascript">
+function check(){
+	if(document.emailsub.email.value=='' || document.emailsub.email.value=='Email Address'){
+		alert('Please fill in the email field.');
+		return false;
+	}else{
+		document.forms[0].submit();
+	}
+	
+}
+</script>
+
+</head>
+
+<body>
+<form action="el.aspx" method="post" name="emailsub">
+<table style="width:215px;">
+	<tr>
+		<td>
+			<input type="checkbox" name="list1" value="208707" checked="checked" />
+		</td>
+		<td>
+			Salon Today Business Builders
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<input type="checkbox" name="list2" value="208705" checked="checked" /> 
+		</td>
+		<td>
+			Modern Salon Extensions<br /> and Style Watch
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<input type="checkbox" name="list3" value="209892" checked="checked" /> 
+		</td>
+		<td>
+			Modern Salon Media Update
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<input type="checkbox" name="list4" value="209711" checked="checked" /> 
+		</td>
+		<td>
+			Process Color and Texture Update
+		</td>
+	</tr>
+	<tr>
+		<td>		
+			<input type="checkbox" name="list5" value="208706" checked="checked" />
+		</td>
+		<td>
+			First Chair Update
+		</td>
+	</tr>
+
+	<tr>
+		<td>	
+			<input type="checkbox" name="list6" value="209706" checked="checked" /> 
+		</td>
+		<td>
+			Renew Reports: Skin Care
+		</td>
+	</tr>
+	<tr>
+		<td>	
+			<input type="checkbox" name="list7" value="214662" checked="checked" /> 
+		</td>
+		<td>
+			Modern Salon Learning – For Salons
+		</td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			<input style="width:215px;" name="54131" type="text" value="Full Name" />
+		</td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<select style="width:215px;" name="55196">
+			<option value ="" selected="selected">Job Title</option>
+			<option value ="Beauty School Instructor">Beauty School Instructor</option>
+			<option value ="Beauty School Owner">Beauty School Owner</option>
+			<option value ="Colorist">Colorist</option>
+			<option value ="Dermatologist">Dermatologist</option>
+			<option value ="Distributor">Distributor</option>
+			<option value ="Esthetician">Esthetician</option>
+			<option value ="Make-Up Artist">Make-Up Artist</option>
+			<option value ="Manufacturer">Manufacturer</option>
+			<option value ="Manufacturer’s Rep">Manufacturer’s Rep</option>
+			<option value ="Massage Therapist">Massage Therapist</option>
+			<option value ="Nail Care Salon Owner">Nail Care Salon Owner</option>
+			<option value ="Nail Technician">Nail Technician</option>
+			<option value ="Physician/RN">Physician/RN</option>
+			<option value ="Salon Manager">Salon Manager</option>
+			<option value ="Salon Owner">Salon Owner</option>
+			<option value ="Skin Care Instructor">Skin Care Instructor</option>
+			<option value ="Spa Manager">Spa Manager</option>
+			<option value ="Spa Owner">Spa Owner</option>
+			<option value ="Student">Student</option>
+			<option value ="Stylist">Stylist</option>
+			<option value ="Wellness Practitioner">Wellness Practitioner</option>
+			<option value ="Other">Other</option>		
+		</select>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			<input style="width:215px;" name="email" type="text" value="Email Address" />
+		</td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			<input value="http://salontoday.com/DesktopModules/Newsletter/thankyou.html" name="redirect" type="hidden">
+			<input name="submit1" type="button" value="Submit" onclick="check();">
+		</td>
+	</tr>
+	
+
+
+
+
+  <input type="hidden" name="doubleoptin" value="yes">
+</form>
+
+
+</body>
+</html>

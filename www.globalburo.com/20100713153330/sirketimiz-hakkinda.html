@@ -1,0 +1,605 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="tr">
+<head>
+<title>Global Bilgisayar San</title>
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Content-Language" content="tr" />
+<meta name="description" content="Şirketimiz Hakkında" />
+<meta name="keywords" content="Şirketimiz Hakkında" />
+
+
+<base href="http://www.globalburo.com/" />
+<link href="/skins/flower_shop/customer/images/icons/favicon.ico" rel="shortcut icon" />
+
+<link href="/skins/flower_shop/customer/styles.css" rel="stylesheet" type="text/css" />
+<link href="/skins/flower_shop/customer/print.css" rel="stylesheet" media="print" type="text/css" />
+<link href="/skins/flower_shop/customer/dropdown.css" rel="stylesheet" type="text/css" />
+<!--[if lte IE 7]>
+<link href="/skins/flower_shop/customer/styles_ie.css" rel="stylesheet" type="text/css" />
+<![endif]-->
+<link href="/skins/flower_shop/customer/addons/buy_together/styles.css" rel="stylesheet" type="text/css" />
+<link href="/lib/autocomplete/autocomplete.css" rel="stylesheet" type="text/css" />
+<link href="/skins/flower_shop/customer/addons/tags/styles.css" rel="stylesheet" type="text/css" />
+<link href="/skins/flower_shop/customer/addons/hot_deals_block/styles.css" rel="stylesheet" type="text/css" /><link href="/skins/flower_shop/customer/addons/autosuggest/styles.css" rel="stylesheet" type="text/css" />
+
+<script type="text/javascript" src="/lib/jquery/jquery.js"></script>
+<script type="text/javascript" src="/js/core.js"></script>
+<script type="text/javascript" src="/js/ajax.js"></script>
+<script type="text/javascript">
+//<![CDATA[
+var index_script = 'index.php';
+
+var lang = {
+	cannot_buy: 'Bu seçenek türevleri ile ürün satın alamazsınız',
+	no_products_selected: 'Ürün seçilmedi',
+	error_no_items_selected: 'Seçili öğe yok! En az bir onay bu eylemi gerçekleştirmek için kapalı işaretlendiyse olmalıdır.',
+	delete_confirmation: 'Seçili öğeleri silmek istediğinizden emin misiniz?',
+	text_out_of_stock: 'Çok Yakında Stoklarımızda olcak',
+	in_stock: 'Stokta ürün var',
+	items: 'Adet',
+	text_required_group_product: 'Lütfen gerekli grup için ürün seçiniz [group_name]',
+	notice: 'Bilgi',
+	warning: 'Uyarı',
+	loading: 'Yükleniyor ...',
+	none: 'Hiçbiri',
+	text_are_you_sure_to_proceed: 'Devam etmek istediğinizden emin misiniz?',
+	text_invalid_url: 'Geçersiz bir URL girdiniz',
+	text_cart_changed: 'Alışveriş sepetindeki öğeler değiştirildi. Lütfen değişiklikleri kaydetmek için \"OK\" tuşuna basın yada \"Cancel\" tuşuna basarak değişiklikleri kaydetmeyin.',
+	error_validator_email: 'E-posta adresi <b>[field]<\/b> alanı geçersiz.',
+	error_validator_confirm_email: 'Olan bir e-posta adresleri<b>[field]<\/b> ve onay alanları eşleşmiyor.',
+	error_validator_phone: 'Telefon numarası <b>[field]<\/b> geçersiz Doğru format  (555) 555-55-55 or 55 55 555 5555.',
+	error_validator_integer: 'Oy değeri <b>[field]<\/b> alanı geçersiz. Bu tamsayı olmalıdır.',
+	error_validator_multiple: '<b>[field]<\/b> seçili alan bulunmamaktadır.',
+	error_validator_password: 'Şifreler <b>[field2]<\/b> ve <b>[field1]<\/b> eşleşmiyor.',
+	error_validator_required: '<b>[field]<\/b> alan zorunludur.',
+	error_validator_zipcode: 'Posta kodu <b>[field]<\/b> yanlış. Doğru format [extra].',
+	error_validator_message: 'The value of the <b>[field]<\/b> field is invalid.',
+	text_page_loading: 'Yükleniyor .. İsteğiniz,lütfen bekleyin işleminizi yapıyorum.',
+	view_cart: 'Sepetimi Göster',
+	checkout: 'Ödeme Yap',
+	product_added_to_cart: 'Ürün sepetinize eklendi',
+	products_added_to_cart: 'Ürünler sepetinize eklendi..',
+	product_added_to_wl: 'Product added to your Wish list',
+	product_added_to_cl: 'Ürün Karşılaştırma listesine eklendi',
+	close: 'Kapat'
+}
+
+var warning_mark = "&lt;&lt;";
+
+var currencies = {
+	'primary': {
+		'decimals_separator': ',',
+		'thousands_separator': '.',
+		'decimals': '2',
+		'coefficient': '1.00000'
+	},
+	'secondary': {
+		'decimals_separator': ',',
+		'thousands_separator': '.',
+		'decimals': '2',
+		'coefficient': '1.00000'
+	}
+};
+
+var cart_language = 'TR';
+var images_dir = '/skins/flower_shop/customer/images';
+var notice_displaying_time = 5;
+var cart_prices_w_taxes = true;
+var translate_mode = false;
+var iframe_urls = new Array();
+var iframe_extra = new Array();
+var regexp = new Array();
+$(document).ready(function(){
+	jQuery.runCart('C');
+});
+
+document.write('<style>.cm-noscript { display:none }</style>'); // hide noscript tags
+//]]>
+</script>
+
+<!--[if lt IE 8]>
+<script type="text/javascript">
+//<![CDATA[
+$(document).ready(function(){
+	$('ul.dropdown li').hover(function(){
+		$(this).addClass('hover');
+		$('> .dir',this).addClass('open');
+		$('ul:first',this).css('display', 'block');
+	},function(){
+		$(this).removeClass('hover');
+		$('.open',this).removeClass('open');
+		$('ul:first',this).css('display', 'none');
+	});
+});
+//]]>
+</script>
+<![endif]-->
+
+
+<script type="text/javascript" src="/addons/recurring_billing/js/func.js"></script>
+<script type="text/javascript">
+
+// Extend core function
+fn_register_hooks('recurring_billing', ['check_exceptions']);
+
+</script>
+<script type="text/javascript" src="/addons/autosuggest/js/func.js"></script>
+</head>
+
+<body>
+<div class="helper-container">
+	<a name="top"></a>
+	
+<div id="ajax_loading_box" class="ajax-loading-box"><div class="right-inner-loading-box"><div id="ajax_loading_message" class="ajax-inner-loading-box">Yükleniyor ...</div></div></div>
+	
+
+<div class="cm-notification-container">
+
+</div>
+
+		
+<div id="container" class="container">
+		<div id="header">
+<div class="header-helper-container">
+	<div class="logo-image">
+		<a href="/"><img src="/skins/flower_shop/customer/images/2.png" width="312" height="129" border="0" alt="Global  Bilgisayar" /></a>
+	</div>
+	
+	<p class="quick-links">&nbsp;
+			<a href="/">Ana Sayfa</a>
+			<a href="/sirketimiz-hakkinda.html">Hakkımızda</a>
+			<a href="/ulasim-ve-mesaj.html">İletişim</a>
+			<a href="/index.php?dispatch=promotions.list">Kampanyalar</a>
+			<a href="/index.php?dispatch=sitemap.view">Site haritası</a>
+	</p>
+	
+	
+<div id="top_menu">
+<ul class="top-menu dropdown"><li class="first-level "><span><a href="/">Ana Sayfa</a></span></li><li class="first-level "><span><a href="/index.php?dispatch=categories.catalog">Katalog</a></span></li><li class="first-level "><span><a href="/index.php?dispatch=profiles.update">Hesabım</a></span></li><li class="first-level "><span><a href="/index.php?dispatch=checkout.cart">Sepetim</a></span></li><li class="first-level cm-active"><span><a href="/sirketimiz-hakkinda.html">Şirketimiz</a></span>
+<ul class="dropdown-vertical-rtl">
+			<li >
+		<a href="/sirketimiz-hakkinda.html">Şirketimiz Hakkında</a>
+			</li>
+		<li class="h-sep">&nbsp;</li>
+			<li >
+		<a href="/ulasim-ve-mesaj.html">Ulaşım Ve Mesaj</a>
+			</li>
+		<li class="h-sep">&nbsp;</li>
+			<li >
+		<a href="/ade-ptal-ve-garanti-artlar.html">İade, İptal ve Garanti Şartları</a>
+			</li>
+		<li class="h-sep">&nbsp;</li>
+			<li >
+		<a href="/gizlilik-taahhudu-ve-guvenlik-politikas.html">Gizlilik Taahhüdü ve Güvenlik Politikası</a>
+			</li>
+		<li class="h-sep">&nbsp;</li>
+			<li >
+		<a href="/sipari-artlar.html">Sipariş Şartları</a>
+			</li>
+		<li class="h-sep">&nbsp;</li>
+			<li >
+		<a href="/teslimat-artlar.html">Teslimat Şartları</a>
+			</li>
+		<li class="h-sep">&nbsp;</li>
+			<li >
+		<a href="/banka-hesap-numaralar.html">Banka Hesap Numaraları</a>
+			</li>
+		<li class="h-sep">&nbsp;</li>
+			<li >
+		<a href="/3d-guvenlikli-alisveris.html">3D Güvenlikli Alışveriş</a>
+			</li>
+		<li class="h-sep">&nbsp;</li>
+			<li >
+		<a href="/havale-eft-oedeme-bildirim-formu.html">Havale- EFT Ödeme Bildirim Formu</a>
+			</li>
+		<li class="h-sep">&nbsp;</li>
+			<li >
+		<a href="/haftalk-anket.html">Haftalık Anket</a>
+			</li>
+		</ul>
+</li></ul>
+
+</div>
+<span class="helper-block">&nbsp;</span>
+</div>
+
+<div class="top-tools-container">
+	<span class="float-left">&nbsp;</span>
+	<span class="float-right">&nbsp;</span>
+	<div class="top-tools-helper">
+		<div class="float-right" id="sign_io"><!--dynamic:sign_io-->
+														 
+				<a id="sw_login"  href="index.php?dispatch=auth.login_form&amp;return_url=index.php%3Fdispatch%3Dpages.view%26page_id%3D3">Giriş Yap</a>
+				-
+				<a href="index.php?dispatch=profiles.add">Yeni Üyelik</a>
+						
+					<!--/dynamic--><!--sign_io--></div>
+		<div class="top-search">
+			<form action="index.php" name="search_form" method="get">
+<input type="hidden" name="subcats" value="Y" />
+<input type="hidden" name="type" value="extended" />
+<input type="hidden" name="status" value="A" />
+<input type="hidden" name="pshort" value="Y" />
+<input type="hidden" name="pfull" value="Y" />
+<input type="hidden" name="pname" value="Y" />
+<input type="hidden" name="pkeywords" value="Y" />
+<input type="hidden" name="search_performed" value="Y" />
+ 
+
+<span class="search-products-text">Arama yap :</span>
+
+<select	name="cid" class="search-selectbox">
+	<option	value="0">- Tüm kategoriler -</option>
+		<option	value="165" >Ahsap Puzzle</option>
+		<option	value="172" >Kanex</option>
+		<option	value="458" >Winx Clup</option>
+		<option	value="492" >Arıkan Aksesuar</option>
+		<option	value="519" >Faber Castell</option>
+		<option	value="515" >EnCaSe</option>
+		<option	value="552" >Yoka</option>
+		<option	value="570" >Uyar Saraciye </option>
+		<option	value="544" >Lisanslı Okul Çantaları</option>
+		<option	value="645" >Furkan Group </option>
+		<option	value="583" >Uni Ball</option>
+		<option	value="654" >Tekerlekli Ayakabı</option>
+		<option	value="581" >Caillou Ürünleri</option>
+		<option	value="183" >Yobo</option>
+		<option	value="658" >Uğur Şapka</option>
+		<option	value="219" >Lüks Masa Üstü Setler</option>
+	</select>
+
+<input type="text" name="q" value="" onfocus="this.select();" class="search-input" /><input type="image" src="/skins/flower_shop/customer/images/icons/go.gif" alt="Arama yap " title="Arama yap " class="go-button" /><input type="hidden" name="dispatch" value="products.search" /><a href="index.php?dispatch=products.search" class="search-advanced">Detaylı arama yap</a>
+
+</form>
+		</div>
+	</div>
+</div>
+
+<div class="content-tools">
+	<span class="float-left">&nbsp;</span>
+	<span class="float-right">&nbsp;</span>
+	<div class="content-tools-helper clear">
+		
+<div id="cart_status">
+<!--dynamic:cart_status-->
+<div class="float-left">
+			<img id="sw_cart_box" class="cm-combination cm-combo-on valign hand" src="/skins/flower_shop/customer/images/icons/empty_cart_icon.gif" alt="Sepetiniz Boş" title="Sepetiniz Boş" /><strong>&nbsp;&nbsp;&nbsp;Sepetiniz Boş</strong>
+		
+	<div id="cart_box" class="cart-list hidden cm-popup-box cm-smart-position">
+		<img src="/skins/flower_shop/customer/images/icons/empty_cart_list_icon.gif" alt="Sepetim" class="cm-popup-switch hand cart-list-icon" />
+		<div class="list-container">
+			<div class="list">
+							<p class="center">Sepetiniz Boş</p>
+						</div>
+			<div class="buttons-container">
+				<a href="index.php?dispatch=checkout.cart" class="view-cart">Sepetimi Göster</a>
+				<a href="index.php?dispatch=checkout.checkout">Ödeme Yap</a>			</div>
+		</div>
+	</div>
+</div><!--/dynamic-->
+
+<div class="checkout-link">
+
+<a href="index.php?dispatch=checkout.checkout">Ödeme Yap</a>
+</div>
+<!--cart_status--></div>		<div class="float-right">
+			
+			<!--dynamic:languages-->
+						<!--/dynamic-->
+
+						<!--dynamic:currency-->
+				<div class="select-wrap">
+
+		
+		
+	<a class="select-link cm-combo-on cm-combination" id="sw_select_YTL_wrap_">Türk Lirası&nbsp;(TL)</a>
+
+	<div id="select_YTL_wrap_" class="select-popup cm-popup-box hidden">
+		<img src="/skins/flower_shop/customer/images/icons/icon_close.gif" width="13" height="13" border="0" alt="" class="close-icon no-margin cm-popup-switch" />
+		<ul class="cm-select-list">
+							<li><a rel="nofollow" name="USD" href="/sirketimiz-hakkinda.html?currency=USD"  class=" ">US Dollars&nbsp;($)</a></li>
+							<li><a rel="nofollow" name="EUR" href="/sirketimiz-hakkinda.html?currency=EUR"  class=" ">Euro&nbsp;(&#8364;)</a></li>
+							<li><a rel="nofollow" name="YTL" href="/sirketimiz-hakkinda.html?currency=YTL"  class=" active">Türk Lirası&nbsp;(TL)</a></li>
+					</ul>
+	</div>
+</div>
+			<!--/dynamic-->
+					</div>
+	</div>
+</div></div>
+		
+	<div id="content">
+		<div class="content-helper clear">
+						
+						<div class="central-column">
+				<div class="central-content">
+					
+	<div class="breadcrumbs">
+		<a href="/">Anasayfa</a><img src="/skins/flower_shop/customer/images/icons/breadcrumbs_arrow.gif" class="bc-arrow" border="0" alt="&gt;" />Şirketimiz Hakkında
+	</div>
+					<div class="mainbox-container">
+		<h1 class="mainbox-title"><span>Şirketimiz Hakkında</span></h1>
+		<div class="mainbox-body">
+<div class="wysiwyg-content">
+		<h2><img src="images/category/GLB200x65.jpg" alt="" width="200" height="77" />&nbsp;</h2>
+<h2>&nbsp;</h2>
+<h2>Global Bilgisayar San. Tic. Ltd. Şti</h2>
+<p>Sabuncu han Cad. No:46&nbsp;&nbsp;Emin&ouml;n&uuml;&nbsp;- İstanbul / T&Uuml;RKİYE<br /><br />Tel . : 212&nbsp;528 7660/3&nbsp;&nbsp;&nbsp;&nbsp; Fax:212- 522&nbsp;44 44</p>
+<p>E-Posta:info@globalburo.com</p>
+<p>Mercan&nbsp; v.d. &nbsp;&nbsp;&nbsp; 3960361429</p>
+<p>&nbsp;</p>
+<p>&nbsp;<em><span style="font-weight: bold"><em><em><span style="font-weight: bold"><span style="color: #000000;">&nbsp;</span></span></em></em></span></em></p>
+<p align="justify">2003&nbsp;yılında kurulan&nbsp;<span style="color: #ff6600;">Global &nbsp;Bilgisayar</span>; T&uuml;rkiye&rsquo;nin Kırtasiye B&uuml;ro Doananım&nbsp; ve Bilişim Teknolojileri sekt&ouml;r&uuml;nde faaliyet g&ouml;steren&nbsp;gelişmekte olan şirketler arasında ilk sıralarda yer almaktadır.D&uuml;nyanın en b&uuml;y&uuml;k&nbsp;Kırtasiye&nbsp;Buro &uuml;r&uuml;nleri &nbsp;&uuml;reticilerinden YOBO (Plastik dosyalama &uuml;r&uuml;nleri);YOKA (Yazı Gere&ccedil;leri);FABER; HENKEL; HAKAN &Ccedil;ANTA;SMS (Okul &ccedil;anta) ;HP ;LEXMARK ;EPSON ;GENESIS;&nbsp; LG Optik;&nbsp; USB Bellek;&nbsp; MP3 Player; PHILIPS markalarının T&uuml;rkiye&nbsp;pazarlamasını &nbsp;y&uuml;r&uuml;tmektedir. D&uuml;nyaca tanınan, kalitesini kanıtlamış markaları distrib&uuml;t&ouml;r firma olarak pazara ulaştırıp, dağıtıcılığını yapan Global satış sonrası hizmette de sınır tanımamaktadır.Global &nbsp;Bilgisayar; Geniş satış noktası tabanı sayesinde d&uuml;nyaca tanınan, kalitesini kanıtlamış,&nbsp;&nbsp;&uuml;r&uuml;nleri,&nbsp;par&ccedil;aları, &ccedil;evre birimlerini ve multimedya &uuml;r&uuml;n &ccedil;eşidini T&uuml;rkiye&nbsp;Kırtasiye pazarına &uuml;st&uuml;n hizmet kalitesi ile sunmaktadır.<br />&nbsp;&nbsp;&nbsp;&nbsp;Encase markası ile&nbsp; &uuml;retimi ve dağıtıcılığı ile T&uuml;rkiye&rsquo;de&nbsp;Kırtasiye &nbsp;sekt&ouml;r&uuml;ne &ldquo;&nbsp;Encase &ldquo; markasını kazandırmış ve &ldquo;&nbsp;Encase &ldquo; markasını,&nbsp;sektorde bilindik&nbsp;&nbsp; tanınmış bir noktaya&nbsp; &ccedil;ıkarma faliyetlerine devam etmektedir&nbsp;Global Bilgisayar, yurdun her yanına yayılmış ve aktif olarak &ccedil;alıştığı bayi ve toptancı ağı ile T&uuml;rkiye pazarına etkin olarak ulaşmaktadır</p>
+<p align="justify">&nbsp;</p>
+<p align="justify">Şirketimiz her zaman i&ccedil;in sizlere kaliteli &uuml;r&uuml;nleri ve en iyi hizmeti sunmaktan gurur duyar.<br /><br />- Felsefesini DOĞRULUK ve G&Uuml;VEN &uuml;zerine kurmuştur. -<br /><br />M&Uuml;ŞTERİLERİNİN ihtiya&ccedil;larına cevap vermek i&ccedil;in, onların FİKİRLERİNE &ouml;nem verir - M&uuml;şterilerin ve sekt&ouml;r&uuml;n değişen ihtiya&ccedil;larını karşılamak adına TEKNOLOJİK GELİŞMELERİ yakından takip eder.<br /><br /><strong>Global Bilgisayar San</strong>&nbsp;<br /><br />- &Uuml;st&uuml;n hizmet ve HIZLI TESLİMAT garantisi ile m&uuml;şteri memnuniyetini sağlar. - En kaliteli &uuml;r&uuml;nleri kullanarak &uuml;r&uuml;n kalitesini en &uuml;st d&uuml;zeyde tutmayı SATIŞ POLİTİKASI&rsquo;nın birinciliğinin &ouml;nemli unsuru sayar.</p>
+<p align="justify">&nbsp;</p>
+<p>&nbsp;</p>
+<h3><strong>Global Bilgisayar San. Tic. Ltd. Şti</strong></h3>
+<p>&nbsp;</p>
+	
+	
+		
+	</div>
+	
+
+
+
+</div>
+</div>
+
+				</div>
+			</div>
+		
+						<div class="left-column">
+							<a href="index.php?dispatch=statistics.banners&amp;banner_id=61&amp;link=0" target="_blank"><img src="http://globalburo.com/livezilla/image.php?id=03" width="175" height="50" border="0" alt="LiveZilla Live Help"></a><a href="index.php?dispatch=statistics.banners&amp;banner_id=61&amp;link=1"></a>
+	
+<div class="sidebox-categories-wrapper ">
+	<h3 class="sidebox-title"><span>Katagoriler</span></h3>
+	<div class="sidebox-body">
+<div class="clear">
+	<ul id="vmenu" class="dropdown dropdown-vertical">
+		<li class="dir"><ul><li ><a href="/ahsap-puzzle/is-makinalari.html">Is Makinalari</a></li><li class="h-sep">&nbsp;</li><li ><a href="/ahsap-puzzle/askeri-araclar.html">Askeri Araclar</a></li><li class="h-sep">&nbsp;</li><li ><a href="/ahsap-puzzle/binalar.html">Binalar</a></li><li class="h-sep">&nbsp;</li><li ><a href="/ahsap-puzzle/gemi-ve-tekneler.html">Gemi ve Tekneler</a></li><li class="h-sep">&nbsp;</li><li ><a href="/ahsap-puzzle/otomobil-lokomotif.html">Otomobil-Lokomotif</a></li><li class="h-sep">&nbsp;</li><li ><a href="/ahsap-puzzle/ucak-modelleri.html">Ucak Modelleri</a></li></ul><a href="/ahsap-puzzle.html">Ahsap Puzzle</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/kanex/zmba-makinalar.html">Zımba Makinaları</a></li><li class="h-sep">&nbsp;</li><li ><a href="/kanex/tel-soekuculer.html">Tel Sökücüler</a></li><li class="h-sep">&nbsp;</li><li ><a href="/kanex/delici-ve-perfaratoerler.html">Delici ve Perfaratörler</a></li></ul><a href="/kanex.html">Kanex</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li class="dir"><ul><li ><a href="/winx-clup/2010-koleksiyonu/winx-clup-gym-satin-collection.html">Winx Club Gym Satin Collection</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-koleksiyonu/city-girl-koleksiyonu.html">Winx Club City Girl Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-koleksiyonu/gym-klup-koleksiyonu.html">Winx Club Gym Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-koleksiyonu/winx-club-ocean-koleksiyonu.html">Winx Club Ocean Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-koleksiyonu/silver-dance-koleksiyonu.html">Winx Club Silver Dance Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-koleksiyonu/winx-club-believix-kolleksiyonu.html">Winx Club Believix Kolleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-koleksiyonu/winx-clup-western-koleksiyonu.html">Winx Clup Western Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-koleksiyonu/winx-club-love-and-pet-kolleksiyonu.html">Winx Club Love&amp;Pet Kolleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-koleksiyonu/winx-clup-pink-and-black-rock-kolleksiyonu.html">Winx Clup Pink &amp; Black Rock Kolleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-koleksiyonu/winx-club-bts-kollesiyonu.html">Winx Club BTS Kollesiyonu</a></li></ul><a href="/winx-clup/2010-koleksiyonu.html">2010 Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/winx-clup/2010-fashion-kolleksiyonu/winx-club-seyahat-koleksiyonu.html">Winx Club Seyahat Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-fashion-kolleksiyonu/winx-club-city-girl-koleksiyonu.html">Winx Club City Girl Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-fashion-kolleksiyonu/winx-club-plaj-koleksiyonu.html">Winx Club Plaj Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-fashion-kolleksiyonu/winx-club-kelebek-koleksiyonu.html">Winx Club Kelebek Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-fashion-kolleksiyonu/winx-club-rock-koleksiyonu.html">Winx Club Rock Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-fashion-kolleksiyonu/winx-club-siyah-rock-koleksiyonu.html">Winx Club Siyah Rock Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-fashion-kolleksiyonu/winx-club-kot-koleksiyonu.html">Winx Club Kot Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/2010-fashion-kolleksiyonu/winx-club-genclik-koleksiyonu.html">Winx Club Gençlik  Koleksiyonu</a></li></ul><a href="/winx-clup/2010-fashion-kolleksiyonu.html">2010 Fashion Kolleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/winx-okul-cantasi.html">Winx Okul Çantası</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/winx-beslenme-cantasi.html">Winx Beslenme Çantası</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/winx-matara.html">Winx Matara</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/krtasiye-urunleri.html">Kırtasiye Ürünleri</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/winx-setler.html">Winx Setler</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/winx-emsiye.html">Winx Şemsiye</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/winx-oyun-and-oyuncak.html">Winx Oyun&amp;Oyuncak</a></li><li class="h-sep">&nbsp;</li><li ><a href="/winx-clup/winx-kol-saatleri-tr.html">Winx Kol Saatleri </a></li></ul><a href="/winx-clup.html">Winx Clup</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/arikan/hsm-tr.html">High School Musical Kol Saatleri  </a></li><li class="h-sep">&nbsp;</li><li ><a href="/arikan/hm-tr.html">Hannah Montana Kol Saatleri</a></li><li class="h-sep">&nbsp;</li><li ><a href="/arikan/ben-10-kol-saatleri.html">Ben 10  Kol Saatleri</a></li><li class="h-sep">&nbsp;</li><li ><a href="/arikan/winx-kol-saatleri.html">Winx Kol Saatleri</a></li><li class="h-sep">&nbsp;</li><li ><a href="/arikan/calma-masas-tr-2.html">YAZI TAHTASI </a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/arikan/targa-oyuncak/winx-club-i-love-my-pet-bebek.html">Winx Club I Love My Pet Bebek</a></li><li class="h-sep">&nbsp;</li><li ><a href="/arikan/targa-oyuncak/winx-club-pet-alone-minik-hayvan-figuru.html">Winx Club Pet Alone &quot;Minik Hayvan figürü&quot;</a></li><li class="h-sep">&nbsp;</li><li ><a href="/arikan/targa-oyuncak/winx-club-pet-and-bag-minik-hayvan-figuru.html">Winx Club Pet &amp; Bag &quot;Minik Hayvan figürü&quot;</a></li><li class="h-sep">&nbsp;</li><li ><a href="/arikan/targa-oyuncak/winx-scooter.html">Winx Scooter</a></li></ul><a href="/arikan/targa-oyuncak.html">Targa Oyuncak</a></li></ul><a href="/arikan.html">Arıkan Aksesuar</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/faber-castell-tr-2/kursunkalemler.html">KURSUNKALEMLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/boya-kalemler.html">BOYA KALEMLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/lsansli-urunler.html">LİSANSLI ÜRÜNLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/kecel-kalemler.html">KEÇELİ KALEMLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/guva-and-parmak-and-kumas-boya.html">GUVAŞ&amp;PARMAK&amp;KUMAS BOYA</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/oyun-hamurlari.html">OYUN HAMURLARI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/sulu-boyalar.html">SULU BOYALAR</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/pastel-boyalar.html">PASTEL BOYALAR</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/kalemtraslar.html">KALEMTRASLAR</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/slgler.html">SİLGİLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/versatller.html">VERSATİLLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/mnler.html">MİNLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/tukenmez-kalemler.html">TÜKENMEZ KALEMLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/roller-kalemler.html">ROLLER KALEMLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/gel-kalemler.html">GEL KALEMLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/fosforlu-kalemler.html">FOSFORLU KALEMLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/yapitiricilar.html">YAPIŞTIRICILAR</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/yapikan-notluklar.html">YAPIŞKAN NOTLUKLAR</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/permanent-kalemler.html">PERMANENT KALEMLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/markoerler.html">MARKÖRLER</a></li><li class="h-sep">&nbsp;</li><li ><a href="/faber-castell-tr-2/teknk-czm.html">TEKNİK ÇİZİM</a></li></ul><a href="/faber-castell-tr-2.html">Faber Castell</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li class="dir"><ul><li ><a href="/encase/etiketler/laser.html">Laser</a></li><li class="h-sep">&nbsp;</li><li ><a href="/encase/etiketler/sarekli-form.html">Sürekli Form</a></li></ul><a href="/encase/etiketler.html">Etiketler</a></li><li class="h-sep">&nbsp;</li><li ><a href="/encase/file-setler.html">File Setler</a></li><li class="h-sep">&nbsp;</li><li ><a href="/encase/diamont-setler.html">Diamont Setler</a></li><li class="h-sep">&nbsp;</li><li ><a href="/encase/bant-makinalar.html">Bant Makinaları</a></li></ul><a href="/encase.html">EnCaSe</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/yoka/yaz-gerecleri.html">Yazı Gereçleri</a></li><li class="h-sep">&nbsp;</li><li ><a href="/yoka/kollu-kalemtra.html">Kollu Kalemtraş</a></li><li class="h-sep">&nbsp;</li><li ><a href="/yoka/kalemtralar.html">Kalemtraşlar</a></li></ul><a href="/yoka.html">Yoka</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li class="dir"><ul><li ><a href="/uyar-saraciye-tr/nike/nike-srt-cantas.html">Sırt çantası</a></li></ul><a href="/uyar-saraciye-tr/nike.html">Nike</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/uyar-saraciye-tr/cars/anaokul-cantasi.html">ANAOKUL ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uyar-saraciye-tr/cars/cars-lk-okul-cantasi.html">İLK OKUL ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uyar-saraciye-tr/cars/kalem-cantasi-tr.html">KALEM ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uyar-saraciye-tr/cars/beslenme-cantasi-tr-2.html">BESLENME ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uyar-saraciye-tr/cars/matara-tr-2.html">MATARA</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uyar-saraciye-tr/cars/kirtasye.html">KIRTASİYE</a></li></ul><a href="/uyar-saraciye-tr/cars.html">Cars</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uyar-saraciye-tr/hannah-montana.html">HANNAH MONTANA</a></li></ul><a href="/uyar-saraciye-tr.html">Uyar Saraciye </a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li class="dir"><ul><li ><a href="/lisansl-okul-cantalar/batugan/beslenme-cantasi-tr-2-3-4.html">BESLENME ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/batugan/kalem-cantasi-tr-2-3.html">KALEM ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/batugan/okul-cantasi-tr-2.html">OKUL ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/batugan/anaokul-cantasi-tr-2.html">ANAOKUL ÇANTASI</a></li></ul><a href="/lisansl-okul-cantalar/batugan.html">Bakugan</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/lisansl-okul-cantalar/spiderman/beslenme-cantasi.html">BESLENME ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/spiderman/kalem-cantasi.html">KALEM  ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/spiderman/matara.html">MATARA</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/spiderman/okul-cantasi.html">OKUL ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/spiderman/ana-okul-cantalari.html">ANA OKUL ÇANTALARI</a></li></ul><a href="/lisansl-okul-cantalar/spiderman.html">Spiderman</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li class="dir"><ul><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr/siyah-koleksiyon-tr.html">Siyah Koleksiyon </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr/3d-enchantix-koleksiyonu-tr.html">3D Enchantix Koleksiyonu </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr/denim-satin-koleksiyonu-tr.html">Denim Satin Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr/silver-dance-koleksiyonu-tr.html">Silver Dance Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr/fruit-koleksiyonu-tr.html">Fruit Koleksiyonu</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr/city-girl-koleksiyonu-tr.html">City Girl Koleksiyonu </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr/musicband-koleksiyonu-tr.html">Musicband Koleksiyonu </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr/gym-klup-koleksiyonu-tr.html">GYM KLUP Koleksiyonu </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr/winx-oyun-and-oyuncak-tr.html">Winx Oyun&amp;Oyuncak </a></li></ul><a href="/lisansl-okul-cantalar/winx-clup-tr/2010-koleksiyonu-tr.html">2010 Koleksiyonu </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/krtasiye-urunleri-tr.html">Kırtasiye Ürünleri </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/winx-setler-tr.html">Winx Setler </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/winx-mataralar-tr.html">Winx Mataralar </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/winx-emsiye-tr.html">Winx Şemsiye </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/winx-clup-tr/winx-oyun-and-oyuncak-tr-2.html">Winx Oyun&amp;Oyuncak </a></li></ul><a href="/lisansl-okul-cantalar/winx-clup-tr.html">Winx Clup </a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/lisansl-okul-cantalar/taraftar/fenerbahce.html">FenerBahçe</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/taraftar/galatasaray.html">Galatasaray</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/taraftar/beikta.html">Beşiktaş</a></li></ul><a href="/lisansl-okul-cantalar/taraftar.html">Taraftar</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/lisansl-okul-cantalar/sponge-bob-tr/beslenme-cantasi-tr.html">BESLENME ÇANTASI  </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/sponge-bob-tr/matara-tr.html">MATARA</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/sponge-bob-tr/okul-cantasi-tr.html">OKUL ÇANTASI</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/sponge-bob-tr/emsye.html">ŞEMSİYE</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/sponge-bob-tr/ana-okul-cantalari-tr.html">ANA OKUL ÇANTALARI </a></li></ul><a href="/lisansl-okul-cantalar/sponge-bob-tr.html">Sponge Bob</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/lisansl-okul-cantalar/cars-tr/anaokul-cantasi-tr.html">ANAOKUL ÇANTASI </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/cars-tr/lk-okul-cantasi.html">İLK OKUL ÇANTASI </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/cars-tr/kalem-cantasi-tr-2.html">KALEM ÇANTASI </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/cars-tr/beslenme-cantasi-tr-2-3.html">BESLENME ÇANTASI </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/cars-tr/matara-tr-2-3.html">MATARA </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/cars-tr/kirtasye-tr.html">KIRTASİYE </a></li></ul><a href="/lisansl-okul-cantalar/cars-tr.html">Cars </a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/lisansl-okul-cantalar/high-school-musical/kol-saati-tr.html">Kol Saati</a></li></ul><a href="/lisansl-okul-cantalar/high-school-musical.html">High School Musical</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/lisansl-okul-cantalar/hannah-montana-tr/kol-saati-tr-2.html">Kol Saati</a></li></ul><a href="/lisansl-okul-cantalar/hannah-montana-tr.html">Hannah Montana</a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/nike-tr.html">Nike </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/caillou-urunleri.html">Caillou Ürünleri </a></li><li class="h-sep">&nbsp;</li><li ><a href="/lisansl-okul-cantalar/barbie-tr-2.html">Barbie</a></li></ul><a href="/lisansl-okul-cantalar.html">Lisanslı Okul Çantaları</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li class="dir"><ul><li ><a href="/furkan-oyuncak/scooter/spiderman-tr.html">Spiderman</a></li><li class="h-sep">&nbsp;</li><li ><a href="/furkan-oyuncak/scooter/sindy.html">Sindy</a></li><li class="h-sep">&nbsp;</li><li ><a href="/furkan-oyuncak/scooter/bakugan.html">Bakugan</a></li></ul><a href="/furkan-oyuncak/scooter.html">Scooter</a></li><li class="h-sep">&nbsp;</li><li ><a href="/furkan-oyuncak/yaz-tahtas.html">Yazı tahtası</a></li><li class="h-sep">&nbsp;</li><li ><a href="/furkan-oyuncak/calma-masas-tr.html">Çalışma Masası</a></li><li class="h-sep">&nbsp;</li><li ><a href="/furkan-oyuncak/oyun-cadr-tr.html">Oyun Çadırı</a></li></ul><a href="/furkan-oyuncak.html">Furkan Group </a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/uni-ball-tr/jetstream.html">Jetstream</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uni-ball-tr/uni-ball-signo-207.html">uni-ball Signo 207</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uni-ball-tr/uni-ball-vision-needle.html">uni-ball Vision Needle</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uni-ball-tr/uni-ball-signo.html">uni-ball Signo</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uni-ball-tr/uni-ball-vision-elite.html">uni-ball Vision Elite</a></li><li class="h-sep">&nbsp;</li><li ><a href="/uni-ball-tr/power-tank.html">Power Tank</a></li></ul><a href="/uni-ball-tr.html">Uni Ball</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/tekerlekli-ayakab-tr/barbie-tr.html">Barbie</a></li><li class="h-sep">&nbsp;</li><li ><a href="/tekerlekli-ayakab-tr/hotwheels-tr.html">Hotwheels</a></li></ul><a href="/tekerlekli-ayakab-tr.html">Tekerlekli Ayakabı</a></li><li class="h-sep">&nbsp;</li><li class="dir"><ul><li ><a href="/caillou/bebekler.html">Bebekler</a></li><li class="h-sep">&nbsp;</li><li ><a href="/caillou/calma-masalar.html">Çalışma Masaları</a></li><li class="h-sep">&nbsp;</li><li ><a href="/caillou/dvd-and-cd-setler.html">DVD&amp;CD Setler</a></li><li class="h-sep">&nbsp;</li><li ><a href="/caillou/faliyet-setleri.html">Faliyet Setleri</a></li><li class="h-sep">&nbsp;</li><li ><a href="/caillou/oyuncak-ceitleri.html">Oyuncak Çeşitleri</a></li><li class="h-sep">&nbsp;</li><li ><a href="/caillou/tekstil-urunleri.html">Tekstil Ürünleri</a></li><li class="h-sep">&nbsp;</li><li ><a href="/caillou/scooter-tr.html">Scooter</a></li><li class="h-sep">&nbsp;</li><li ><a href="/caillou/puzzle-urunleri.html">Puzzle Ürünleri</a></li></ul><a href="/caillou.html">Caillou Ürünleri</a></li><li class="h-sep">&nbsp;</li><li ><a href="/yobo.html">Yobo</a></li><li class="h-sep">&nbsp;</li><li ><a href="/ugur-sapka.html">Uğur Şapka</a></li><li class="h-sep">&nbsp;</li><li ><a href="/luks-masa-ustu-setler.html">Lüks Masa Üstü Setler</a></li>	</ul>
+</div></div>
+	<div class="sidebox-bottom"><span>&nbsp;</span></div>
+</div>
+
+<div class="sidebox-wrapper ">
+	<h3 class="sidebox-title"><span>Bilgilendirme</span></h3>
+	<div class="sidebox-body"><ul>
+
+										
+	
+	<li class=""><a href="/sirketimiz-hakkinda.html">Şirketimiz Hakkında</a>
+</li>
+<li class="delim"></li>	
+	<li class=""><a href="/ulasim-ve-mesaj.html">Ulaşım Ve Mesaj</a>
+</li>
+<li class="delim"></li>	
+	<li class=""><a href="/ade-ptal-ve-garanti-artlar.html">İade, İptal ve Garanti Şartları</a>
+</li>
+<li class="delim"></li>	
+	<li class=""><a href="/gizlilik-taahhudu-ve-guvenlik-politikas.html">Gizlilik Taahhüdü ve Güvenlik Politikası</a>
+</li>
+<li class="delim"></li>	
+	<li class=""><a href="/sipari-artlar.html">Sipariş Şartları</a>
+</li>
+<li class="delim"></li>	
+	<li class=""><a href="/teslimat-artlar.html">Teslimat Şartları</a>
+</li>
+<li class="delim"></li>	
+	<li class=""><a href="/banka-hesap-numaralar.html">Banka Hesap Numaraları</a>
+</li>
+<li class="delim"></li>	
+	<li class=""><a href="/3d-guvenlikli-alisveris.html">3D Güvenlikli Alışveriş</a>
+</li>
+<li class="delim"></li>	
+	<li class=""><a href="/havale-eft-oedeme-bildirim-formu.html">Havale- EFT Ödeme Bildirim Formu</a>
+</li>
+<li class="delim"></li>	
+	<li class=""><a href="/haftalk-anket.html">Haftalık Anket</a>
+</li>
+
+</ul>
+</div>
+	<div class="sidebox-bottom"><span>&nbsp;</span></div>
+</div>
+
+
+
+			</div>
+						
+						<div class="right-column">
+						<div class="ad-container center">
+				<img class=" "  src="/images/banner/e5.jpg" width="186" height="95" alt=""  border="0" />			</div>
+			<div class="ad-container center">
+		<a href="/index.php?dispatch=statistics.banners&amp;banner_id=3" >		<object  classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,0,0" width="180" height="540"><param name="movie" value="/images/banner/winxkayip.swf" /><param name="quality" value="high" /><param name="wmode" value="transparent" /><param name="allowScriptAccess" value="sameDomain" /><embed src="/images/banner/winxkayip.swf" quality="high" wmode="transparent" width="180" height="540" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer"  /></object>		</a>	</div>
+	
+<div class="sidebox-wrapper ">
+	<h3 class="sidebox-title"><span>Hesabım</span></h3>
+	<div class="sidebox-body"><!--dynamic:my_account-->
+
+<ul class="arrows-list">
+			<li><a href="index.php?dispatch=auth.login_form&amp;return_url=%2Fsirketimiz-hakkinda.html" class="underlined">Giriş Yap</a> / <a href="index.php?dispatch=profiles.add" class="underlined">Yeni Üyelik</a></li>
+		<li><a href="index.php?dispatch=orders.search" class="underlined">Siparişlerim</a></li>
+
+<li><a href="index.php?dispatch=tags.summary" class="underlined">Favorilerim</a></li>
+<li><a href="index.php?dispatch=wishlist.view" class="underlined">Listemdekiler</a></li>
+<li><a href="index.php?dispatch=subscriptions.search" class="underlined">Abonelikler</a></li>
+</ul>
+
+<div class="updates-wrapper">
+
+<form action="index.php" method="get" name="track_order_quick">
+
+<p>Mail adresiniz yada sipariş no ile takip yapabilirsiniz:</p>
+
+<div class="form-field">
+<label for="track_order_item" class="cm-required hidden">Mail adresiniz yada sipariş no ile takip yapabilirsiniz:</label>
+<input type="hidden" name="redirect_url" value="/sirketimiz-hakkinda.html" /><input type="text" size="20" class="input-text cm-hint" id="track_order_item" name="track_data" value="Sipariş no/E-posta" /><input type="image" src="/skins/flower_shop/customer/images/icons/go.gif" alt="Git" title="Git" class="go-button" /><input type="hidden" name="dispatch" value="orders.track_request" /></div>
+
+</form>
+
+</div>
+<!--/dynamic--></div>
+	<div class="sidebox-bottom"><span>&nbsp;</span></div>
+</div>
+
+<div class="sidebox-wrapper ">
+	<h3 class="sidebox-title"><span>Site Haberleri</span></h3>
+	<div class="sidebox-body"><ul class="site-news">
+	<li>
+		<strong>08 Mrt 2010</strong>
+		<a href="/3d-secure-guvenlikli-kart-ile-al-veri.html#6">3D Secure Güvenlikli  Kart ile  Alış veriş</a>
+	</li>
+		<li class="delim"></li>
+		<li>
+		<strong>04 Mrt 2010</strong>
+		<a href="/vakf-bank-taksitli-sat.html#7">Vakıf Bank Taksitli Satış</a>
+	</li>
+		<li class="delim"></li>
+		<li>
+		<strong>01 Mrt 2010</strong>
+		<a href="/kredi-kart.html#5">Kredi Kartı </a>
+	</li>
+	</ul>
+
+<p class="right">
+	<a href="index.php?dispatch=news.list" class="extra-link">Hepsini göster</a>
+</p>
+</div>
+	<div class="sidebox-bottom"><span>&nbsp;</span></div>
+</div>
+
+
+<div class="sidebox-wrapper hidden cm-hidden-wrapper">
+	<h3 class="sidebox-title"><span>Özelik Karşılaştırması</span></h3>
+	<div class="sidebox-body"><!--dynamic:feature_comparison-->
+<div id="comparison_list">
+
+
+<!--comparison_list--></div>
+<!--/dynamic--></div>
+	<div class="sidebox-bottom"><span>&nbsp;</span></div>
+</div>
+
+			</div>
+								</div>
+	</div>
+	
+	<div id="footer">
+		<div class="footer-helper-container">
+						<div>
+						<div class="ad-container center">
+				<img class=" "  src="/images/banner/guvenli.jpg" width="983" height="74" alt="Bilgileriniz 128 bit SSL ile korunmaktadır.."  border="0" />			</div>
+			<div class="ad-container center">
+				<object  classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,0,0" width="950" height="30"><param name="movie" value="/images/banner/banka_kartlari.swf" /><param name="quality" value="high" /><param name="wmode" value="transparent" /><param name="allowScriptAccess" value="sameDomain" /><embed src="/images/banner/banka_kartlari.swf" quality="high" wmode="transparent" width="950" height="30" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer"  /></object>			</div>
+	
+
+			</div>
+						
+<div class="bottom-search center">
+	<span class="float-left">&nbsp;</span>
+	<span class="float-right">&nbsp;</span>
+	<form action="index.php" name="search_form" method="get">
+<input type="hidden" name="subcats" value="Y" />
+<input type="hidden" name="type" value="extended" />
+<input type="hidden" name="status" value="A" />
+<input type="hidden" name="pshort" value="Y" />
+<input type="hidden" name="pfull" value="Y" />
+<input type="hidden" name="pname" value="Y" />
+<input type="hidden" name="pkeywords" value="Y" />
+<input type="hidden" name="search_performed" value="Y" />
+ 
+
+<span class="search-products-text">Arama yap :</span>
+
+<select	name="cid" class="search-selectbox">
+	<option	value="0">- Tüm kategoriler -</option>
+		<option	value="165" >Ahsap Puzzle</option>
+		<option	value="172" >Kanex</option>
+		<option	value="458" >Winx Clup</option>
+		<option	value="492" >Arıkan Aksesuar</option>
+		<option	value="519" >Faber Castell</option>
+		<option	value="515" >EnCaSe</option>
+		<option	value="552" >Yoka</option>
+		<option	value="570" >Uyar Saraciye </option>
+		<option	value="544" >Lisanslı Okul Çantaları</option>
+		<option	value="645" >Furkan Group </option>
+		<option	value="583" >Uni Ball</option>
+		<option	value="654" >Tekerlekli Ayakabı</option>
+		<option	value="581" >Caillou Ürünleri</option>
+		<option	value="183" >Yobo</option>
+		<option	value="658" >Uğur Şapka</option>
+		<option	value="219" >Lüks Masa Üstü Setler</option>
+	</select>
+
+<input type="text" name="q" value="" onfocus="this.select();" class="search-input" /><input type="image" src="/skins/flower_shop/customer/images/icons/go.gif" alt="Arama yap " title="Arama yap " class="go-button" /><input type="hidden" name="dispatch" value="products.search" />
+
+</form>
+</div>
+<p class="quick-links">
+			<a href="/">Ana Sayfa</a>
+			<a href="/sirketimiz-hakkinda.html">Hakkımızda</a>
+			<a href="/ulasim-ve-mesaj.html">İletişim</a>
+			<a href="/index.php?dispatch=promotions.list">Kampanyalar</a>
+			<a href="/index.php?dispatch=sitemap.view">Site haritası</a>
+	</p>
+<p class="bottom-copyright class">Copyright &copy; 2005-2010 Global  Bilgisayar. &nbsp;Tasarım <a href="http://www.cs-cart.com" target="_blank" class="underlined">Global Bilgisayar - PHP Alışveriş Mağazası</a>
+</p>
+
+<p class="bottom-copyright mini">Skin by&nbsp;<a href="http://www.templatemo.com/">TemplateMo</a></p>
+
+
+		</div>
+	</div>
+</div>
+			</div>
+
+
+<script type="text/javascript">
+//<![CDATA[
+$(document).ready(function(){
+	jQuery.ajaxRequest('index.php?dispatch=statistics.collect', {
+		method: 'post',
+		data: {
+			've[url]': location.href,
+			've[title]': document.title,
+			've[browser_version]': jQuery.ua.version,
+			've[browser]': jQuery.ua.browser,
+			've[os]': jQuery.ua.os,
+			've[client_language]': jQuery.ua.language,
+			've[referrer]': document.referrer,
+			've[screen_x]': (screen.width || null),
+			've[screen_y]': (screen.height || null),
+			've[color]': (screen.colorDepth || screen.pixelDepth || null),
+			've[time_begin]': 1279035209.0006
+		},
+		hidden: true
+	});
+});
+//]]>
+</script>
+
+<noscript>
+<object data="index.php?dispatch=statistics.collect&amp;ve[url]=http%3A%2F%2Fwww.globalburo.com%2Fsirketimiz-hakkinda.html&amp;ve[title]=Global%20Bilgisayar%20San&amp;ve[referrer]=&amp;ve[time_begin]=1279035209.0006" width="0" height="0"></object>
+</noscript>
+<script type="text/javascript">
+//<![CDATA[
+	var _gaq = _gaq || [];
+	_gaq.push(["_setAccount", "UA-5048542-1"]);
+	_gaq.push(["_trackPageview"]);
+	
+	(function() {
+		var ga = document.createElement("script");
+		ga.src = ("https:" == document.location.protocol ? "https://ssl" : "http://www") + ".google-analytics.com/ga.js";
+		ga.setAttribute("async", "true");
+		document.documentElement.firstChild.appendChild(ga);
+	})();
+//]]>
+</script>
+
+</body>
+
+</html>

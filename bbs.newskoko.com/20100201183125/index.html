@@ -1,0 +1,486 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="美國華人資訊 華聯網論壇论坛" />
+<meta name="description" content=" 華聯網" />
+
+<title>首页 美國華人資訊 華聯網論壇|论坛 - 美國華人資訊 華聯網論壇</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon" />
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<!-- 调用样式表 -->
+<link rel="stylesheet" href="templates/default/dnt.css" type="text/css" media="all"  />
+
+<link rel="alternate" type="application/rss+xml" title="最新主题" href="tools/rss.aspx" />
+<script type="text/javascript" src="templates/default/report.js"></script>
+<script type="text/javascript" src="templates/default/common.js"></script>
+<script type="text/javascript" src="editor/common.js"></script>
+<script type="text/javascript" src="editor/menu.js"></script>
+
+</head>
+<body>
+<div id="append_parent"></div>
+<div id="container">
+<!--header start-->
+<div id="header">
+	<h2><a href="index.aspx" title="美國世界新聞網論壇"><img src="templates/default/images/logo.gif" alt="美國世界新聞網論壇"/></a></h2>
+	<ul id="iconmenu">
+	</ul>
+	<p id="topmenu">
+			<a href="login.aspx" class="reg">登录</a>
+			<a href="register.aspx" class="reg">注册</a>
+			<a href="search.aspx">搜索</a>
+		<a href="help.aspx" target="_blank">帮助</a>	
+	</p>
+</div>
+<div id="wraper">
+	<div id="menubar">
+		<div class="selectmode">
+		<script type="text/javascript">
+			if(top == self) {
+				document.write('<a href="frame.aspx?f=1" target="_top">分栏模式<\/a>');
+			}
+		</script>
+		</div>
+		<ul id="navigation">
+			<li><a href="showuser.aspx">会员</a></li>
+			<li><a href="showtemplate.aspx">界面</a></li>
+			<li><a href="archiver/index.aspx">简洁版本</a></li>
+			<li class="noground"><a href="onlineuser.aspx">在线</a></li>
+		</ul>
+	</div>
+<!--foruminfo-->
+<div id="foruminfo">
+	<div class="userinfo">
+		<h2><a id="NavHome" href="index.aspx" 
+		onmouseover="showMenu(this.id);" onmouseout="showMenu(this.id);"
+>美國華人資訊 華聯網論壇</a></h2>
+		<p>主题:<em>1281</em>篇 　帖子:<em>2151</em>个 　今日帖子:<em>109</em>个</p>
+	</div>
+	<div class="forumstats">
+		<div id="search">
+			<form method="post" action="search.aspx" target="_blank" onsubmit="bind_keyword(this);">
+			<input type="hidden" name="poster" />
+			<input type="hidden" name="keyword" />
+			<input type="hidden" name="type" value="" />
+			<input id="keywordtype" type="hidden" name="keywordtype" value="0"/>
+			<div id="searchbar">
+				<dl>
+					<dt id="quicksearch" class="s2" onclick="showMenu(this.id, false);" onmouseover="MouseCursor(this);">帖子标题</dt>
+					<dd class="textinput"><input type="text" name="keywordf" value="" class="text"/></dd>
+					<dd><input name="searchsubmit" type="submit" value="" class="s3"/></dd>
+				</dl>
+			</div>
+			</form>
+			<script type="text/javascript">function bind_keyword(form){if(form.keywordtype.value=='8'){form.keyword.value='';form.poster.value=form.keywordf.value; } else { form.poster.value=''; form.keyword.value=form.keywordf.value;if(form.keywordtype.value == '2')form.type.value = 'spacepost';if(form.keywordtype.value == '3')form.type.value = 'album';}}</script>
+		</div>
+		<ul>
+			<li><a href="showtopiclist.aspx?type=newtopic&amp;newtopic=120&amp;forums=all">查看新帖</a></li>
+			<li><a href="showtopiclist.aspx?type=digest&amp;forums=all">精华帖区</a></li>
+			<li class="lastitem"><a href="tools/rss.aspx" target="_blank"><img src="templates/default/images/rss.gif" alt="rss"/></a></li>
+		</ul>
+	</div>
+</div>
+<!--foruminfo-->
+<!--forumtopic-->
+<div class="ntforumbox forumtopic">
+	<div class="titlebar">
+		<span class="open">
+<a href="###" onclick="toggle_collapse('category_1');" class="opentopic"><img id="category_1_img"  src="templates/default/images/open_no.gif" alt="展开/收起" /></a>
+		</span>
+		<h2>
+		<a href="showforum-1.aspx">時事述評區</a>
+		</h2>
+	</div>
+	<div id="category_1">
+	<table cellpadding="0" cellspacing="0" border="0">
+	<thead>
+		<tr>
+			<th class="topicicon">&nbsp;</th>
+			<th class="topictitle viewnumbers">论坛</th>
+			<th class="ntnumbers">主题</th>
+			<th class="ntnumbers">帖子</th>
+			<th class="lastposter viewnumbers">最后发布</th>
+		</tr>
+	</thead>
+		<tbody>
+		<tr class="list" onmouseover="this.className='liston'" onmouseout="this.className='list'">
+			<td class="topicicon">
+			<a href="showtopic-1321.aspx" target="_blank"><img src="templates/default/images/forum_new.gif" border="0" alt="图例"/></a></td>
+			<th class="topictitle" ondblclick="
+window.location.href='showforum-2.aspx';
+">
+				<h3>
+						<a href="showforum-2.aspx">
+					時事述評</a>
+<span class="today">(12)</span>
+				</h3>
+				<p>時事述評</p>
+				<p class="topicmanager"><span>版主:</span>
+空缺
+</p>
+			</th>
+			<td class="ntnumbers">229</td>
+			<td class="ntnumbers">287</td>
+			<td class="lastposter">
+					<h4>
+						<a href="showtopic-1321.aspx">世博会：中外保险公司齐参与 打造完备保险方案</a>
+					</h4>
+					<div class="topicbackwriter">
+								<a href="userinfo-117.aspx" target="_blank">xiaoxiao</a>
+						(<a href="showtopic-1321.aspx" title="世博会：中外保险公司齐参与 打造完备保险方案"><span><script type="text/javascript">document.write(convertdate('2010-2-1 5:49:00'));</script></span></a>)
+					</div>
+		  </td>
+	   </tr>
+	   </tbody>
+		<tbody>
+		<tr class="list" onmouseover="this.className='liston'" onmouseout="this.className='list'">
+			<td class="topicicon">
+			<a href="showtopic-1319.aspx" target="_blank"><img src="templates/default/images/forum_new.gif" border="0" alt="图例"/></a></td>
+			<th class="topictitle" ondblclick="
+window.location.href='showforum-8.aspx';
+">
+				<h3>
+						<a href="showforum-8.aspx">
+					財經</a>
+<span class="today">(6)</span>
+				</h3>
+				<p>財經</p>
+				<p class="topicmanager"><span>版主:</span>
+空缺
+</p>
+			</th>
+			<td class="ntnumbers">126</td>
+			<td class="ntnumbers">163</td>
+			<td class="lastposter">
+					<h4>
+						<a href="showtopic-1319.aspx">美商务部核查小组到河北昌黎进行企业核查</a>
+					</h4>
+					<div class="topicbackwriter">
+								<a href="userinfo-118.aspx" target="_blank">tianshi</a>
+						(<a href="showtopic-1319.aspx" title="美商务部核查小组到河北昌黎进行企业核查"><span><script type="text/javascript">document.write(convertdate('2010-2-1 5:48:00'));</script></span></a>)
+					</div>
+		  </td>
+	   </tr>
+	   </tbody>
+			</table>
+		</div>
+	</div>			
+<div id="ad_intercat_1"></div>
+<div class="ntforumbox forumtopic">
+	<div class="titlebar">
+		<span class="open">
+<a href="###" onclick="toggle_collapse('category_3');" class="opentopic"><img id="category_3_img"  src="templates/default/images/open_no.gif" alt="展开/收起" /></a>
+		</span>
+		<h2>
+		<a href="showforum-3.aspx">休閒娛樂</a>
+		</h2>
+	</div>
+	<div id="category_3">
+	<table cellpadding="0" cellspacing="0" border="0">
+	<thead>
+		<tr>
+			<th class="topicicon">&nbsp;</th>
+			<th class="topictitle viewnumbers">论坛</th>
+			<th class="ntnumbers">主题</th>
+			<th class="ntnumbers">帖子</th>
+			<th class="lastposter viewnumbers">最后发布</th>
+		</tr>
+	</thead>
+		<tbody>
+		<tr class="list" onmouseover="this.className='liston'" onmouseout="this.className='list'">
+			<td class="topicicon">
+			<a href="showtopic-1317.aspx" target="_blank"><img src="templates/default/images/forum_new.gif" border="0" alt="图例"/></a></td>
+			<th class="topictitle" ondblclick="
+window.location.href='showforum-4.aspx';
+">
+				<h3>
+						<a href="showforum-4.aspx">
+					情感兩性</a>
+<span class="today">(6)</span>
+				</h3>
+				<p>情感兩性</p>
+				<p class="topicmanager"><span>版主:</span>
+空缺
+</p>
+			</th>
+			<td class="ntnumbers">153</td>
+			<td class="ntnumbers">197</td>
+			<td class="lastposter">
+					<h4>
+						<a href="showtopic-1317.aspx">人应如何做到尽情尽性</a>
+					</h4>
+					<div class="topicbackwriter">
+								<a href="userinfo-118.aspx" target="_blank">tianshi</a>
+						(<a href="showtopic-1317.aspx" title="人应如何做到尽情尽性"><span><script type="text/javascript">document.write(convertdate('2010-2-1 5:47:00'));</script></span></a>)
+					</div>
+		  </td>
+	   </tr>
+	   </tbody>
+		<tbody>
+		<tr class="list" onmouseover="this.className='liston'" onmouseout="this.className='list'">
+			<td class="topicicon">
+			<a href="showtopic-1324.aspx" target="_blank"><img src="templates/default/images/forum_new.gif" border="0" alt="图例"/></a></td>
+			<th class="topictitle" ondblclick="
+window.location.href='showforum-5.aspx';
+">
+				<h3>
+						<a href="showforum-5.aspx">
+					旅遊天下</a>
+<span class="today">(27)</span>
+				</h3>
+				<p>旅遊天下</p>
+				<p class="topicmanager"><span>版主:</span>
+空缺
+</p>
+			</th>
+			<td class="ntnumbers">178</td>
+			<td class="ntnumbers">371</td>
+			<td class="lastposter">
+					<h4>
+						<a href="showtopic-1324.aspx">非一般的新加坡儿童节</a>
+					</h4>
+					<div class="topicbackwriter">
+								<a href="userinfo-119.aspx" target="_blank">dada</a>
+						(<a href="showtopic-1324.aspx" title="非一般的新加坡儿童节"><span><script type="text/javascript">document.write(convertdate('2010-2-1 5:53:00'));</script></span></a>)
+					</div>
+		  </td>
+	   </tr>
+	   </tbody>
+		<tbody>
+		<tr class="list" onmouseover="this.className='liston'" onmouseout="this.className='list'">
+			<td class="topicicon">
+			<a href="showtopic-1323.aspx" target="_blank"><img src="templates/default/images/forum_new.gif" border="0" alt="图例"/></a></td>
+			<th class="topictitle" ondblclick="
+window.location.href='showforum-7.aspx';
+">
+				<h3>
+						<a href="showforum-7.aspx">
+					婚姻家庭</a>
+<span class="today">(16)</span>
+				</h3>
+				<p>婚姻家庭</p>
+				<p class="topicmanager"><span>版主:</span>
+空缺
+</p>
+			</th>
+			<td class="ntnumbers">173</td>
+			<td class="ntnumbers">311</td>
+			<td class="lastposter">
+					<h4>
+						<a href="showtopic-1323.aspx">回复: 我用浓妆掩盖家庭暴力的疮疤</a>
+					</h4>
+					<div class="topicbackwriter">
+								<a href="userinfo-117.aspx" target="_blank">xiaoxiao</a>
+						(<a href="showtopic-1323.aspx" title="回复: 我用浓妆掩盖家庭暴力的疮疤"><span><script type="text/javascript">document.write(convertdate('2010-2-1 5:51:00'));</script></span></a>)
+					</div>
+		  </td>
+	   </tr>
+	   </tbody>
+		<tbody>
+		<tr class="list" onmouseover="this.className='liston'" onmouseout="this.className='list'">
+			<td class="topicicon">
+			<a href="showtopic-1331.aspx" target="_blank"><img src="templates/default/images/forum_new.gif" border="0" alt="图例"/></a></td>
+			<th class="topictitle" ondblclick="
+window.location.href='showforum-18.aspx';
+">
+				<h3>
+						<a href="showforum-18.aspx">
+					帥哥美女</a>
+<span class="today">(17)</span>
+				</h3>
+				<p>帥哥美女</p>
+				<p class="topicmanager"><span>版主:</span>
+空缺
+</p>
+			</th>
+			<td class="ntnumbers">119</td>
+			<td class="ntnumbers">320</td>
+			<td class="lastposter">
+					<h4>
+						<a href="showtopic-1331.aspx">回复: 梁静茹长滩岛甜蜜出嫁 婚礼共花上百万</a>
+					</h4>
+					<div class="topicbackwriter">
+								<a href="userinfo-119.aspx" target="_blank">dada</a>
+						(<a href="showtopic-1331.aspx" title="回复: 梁静茹长滩岛甜蜜出嫁 婚礼共花上百万"><span><script type="text/javascript">document.write(convertdate('2010-2-1 5:58:00'));</script></span></a>)
+					</div>
+		  </td>
+	   </tr>
+	   </tbody>
+			</table>
+		</div>
+	</div>			
+<div id="ad_intercat_3"></div>
+<div class="ntforumbox forumtopic">
+	<div class="titlebar">
+		<span class="open">
+<a href="###" onclick="toggle_collapse('category_9');" class="opentopic"><img id="category_9_img"  src="templates/default/images/open_no.gif" alt="展开/收起" /></a>
+		</span>
+		<h2>
+		<a href="showforum-9.aspx">時尚娛樂區</a>
+		</h2>
+	</div>
+	<div id="category_9">
+	<table cellpadding="0" cellspacing="0" border="0">
+	<thead>
+		<tr>
+			<th class="topicicon">&nbsp;</th>
+			<th class="topictitle viewnumbers">论坛</th>
+			<th class="ntnumbers">主题</th>
+			<th class="ntnumbers">帖子</th>
+			<th class="lastposter viewnumbers">最后发布</th>
+		</tr>
+	</thead>
+		<tbody>
+		<tr class="list" onmouseover="this.className='liston'" onmouseout="this.className='list'">
+			<td class="topicicon">
+			<a href="showtopic-1328.aspx" target="_blank"><img src="templates/default/images/forum_new.gif" border="0" alt="图例"/></a></td>
+			<th class="topictitle" ondblclick="
+window.location.href='showforum-16.aspx';
+">
+				<h3>
+						<a href="showforum-16.aspx">
+					娛樂八卦</a>
+<span class="today">(14)</span>
+				</h3>
+				<p>娛聞八卦</p>
+				<p class="topicmanager"><span>版主:</span>
+空缺
+</p>
+			</th>
+			<td class="ntnumbers">237</td>
+			<td class="ntnumbers">310</td>
+			<td class="lastposter">
+					<h4>
+						<a href="showtopic-1328.aspx">宇多田光博客透露惨淡分手 埋首工作转移情绪</a>
+					</h4>
+					<div class="topicbackwriter">
+								<a href="userinfo-119.aspx" target="_blank">dada</a>
+						(<a href="showtopic-1328.aspx" title="宇多田光博客透露惨淡分手 埋首工作转移情绪"><span><script type="text/javascript">document.write(convertdate('2010-2-1 5:55:00'));</script></span></a>)
+					</div>
+		  </td>
+	   </tr>
+	   </tbody>
+		<tbody>
+		<tr class="list" onmouseover="this.className='liston'" onmouseout="this.className='list'">
+			<td class="topicicon">
+			<a href="showtopic-1302.aspx" target="_blank"><img src="templates/default/images/forum_new.gif" border="0" alt="图例"/></a></td>
+			<th class="topictitle" ondblclick="
+window.location.href='showforum-10.aspx';
+">
+				<h3>
+						<a href="showforum-10.aspx">
+					時尚</a>
+<span class="today">(11)</span>
+				</h3>
+				<p>自拍这里秀 我为大牌狂 时尚大事件 >></p>
+				<p class="topicmanager"><span>版主:</span>
+空缺
+</p>
+			</th>
+			<td class="ntnumbers">66</td>
+			<td class="ntnumbers">192</td>
+			<td class="lastposter">
+					<h4>
+						<a href="showtopic-1302.aspx">回复: 一份高级定制时装的花销清单</a>
+					</h4>
+					<div class="topicbackwriter">
+								<a href="userinfo-116.aspx" target="_blank">小李</a>
+						(<a href="showtopic-1302.aspx" title="回复: 一份高级定制时装的花销清单"><span><script type="text/javascript">document.write(convertdate('2010-2-1 5:39:00'));</script></span></a>)
+					</div>
+		  </td>
+	   </tr>
+	   </tbody>
+	</table>
+</div>
+</div>
+<!--forumtopic-->
+<div class="onlineuser">
+	<span class="open">
+			<a href="?showonline=no#online"  class="opentopic"><img src="templates/default/images/open_no.gif" alt="展开/收起" />
+	</a>
+	</span>
+	<h4>
+		<strong>在线用户:3人</strong>
+		<em>最高纪录是 <strong>47</strong>  于 /  2009-12-21 12:38:00 </em>	
+	</h4>
+	<dl class="onlineuserlist">
+		<dt><img src="images/groupicons/admin.gif" /> 管理员 &nbsp; &nbsp; &nbsp; <img src="images/groupicons/supermoder.gif" /> 超级版主 &nbsp; &nbsp; &nbsp; <img src="images/groupicons/moder.gif" /> 版主 &nbsp; &nbsp; &nbsp; <img src="images/groupicons/guest.gif" /> 游客 &nbsp; &nbsp; &nbsp; <img src="images/groupicons/member.gif" /> 用户 &nbsp; &nbsp; &nbsp; </dt>
+		<dd class="onlineusernumber">
+			共<strong>118</strong>位会员 <span class="newuser">新会员:
+			<a href="userinfo-119.aspx">dada                </a></span>
+		</dd>
+		<dd>
+			<ul id="online">
+				<li><img src="images\groupicons\guest.gif" />
+							游客
+				</li>
+				<li><img src="images\groupicons\guest.gif" />
+							游客
+				</li>
+				<li><img src="images\groupicons\guest.gif" />
+							游客
+				</li>
+			</ul>
+		</dd>
+	</dl>
+</div>
+<div id="navcutline">
+		<strong>无新帖的论坛</strong>
+		<em>有新帖的论坛</em>
+</div>
+	<div id="NavHome_menu" class="navhomemenu" style="display:none"><div id="homewindow"><dl>
+<dt><a href="showforum-1.aspx">時事述評區</a></dt>
+	<dd><a href="showforum-2.aspx">時事述評</a></dd>
+	<dd><a href="showforum-8.aspx">財經</a></dd>
+
+<dt><a href="showforum-3.aspx">休閒娛樂</a></dt>
+	<dd><a href="showforum-4.aspx">情感兩性</a></dd>
+	<dd><a href="showforum-5.aspx">旅遊天下</a></dd>
+	<dd><a href="showforum-7.aspx">婚姻家庭</a></dd>
+	<dd><a href="showforum-18.aspx">帥哥美女</a></dd>
+
+<dt><a href="showforum-9.aspx">時尚娛樂區</a></dt>
+	<dd><a href="showforum-16.aspx">娛樂八卦</a></dd>
+	<dd><a href="showforum-10.aspx">時尚</a></dd>
+</dl></div></div>
+</div>
+<div id="forumfooter">
+	<div class="footercopy">
+	 	<p>
+			版权所有 <a href="" target="_blank">美國華人資訊 華聯網</a>&nbsp; <a href="http://www.NewsKOKO.com" title="美國華人資訊 華聯網論壇" target="_blank">NewsKOKO</a>
+&nbsp;<a href="tools/sitemap.aspx" target="_blank" title="百度论坛收录协议">Sitemap</a>
+		</p>
+		<span>Powered by <a href="http://www.newskoko.com" target="_blank" title="Discuz!NT 2.0 (.net Framework 2.x/3.x)"><em>Newskoko</em></a>&nbsp;<em>2.0.1123 
+				&nbsp;&nbsp; Copyright &copy; 2001-2010 <a href="http://www.comsenz.com" target="_blank">Comsenz Inc</a>.</em>
+<br/>
+				Processed in 0 second(s)
+				        , 4 queries.
+				
+		 </span>
+	</div>
+	<div class="footergoto">
+		<span><img src="templates/default/images/gototop2.gif" alt="返顶部" onclick="window.scrollTo(0,0)" /></span>
+		<select onchange="if(this.options[this.selectedIndex].value != '') {window.location=('showtemplate.aspx?templateid='+this.options[this.selectedIndex].value) }">
+			<option selected>切换界面...</option>
+			<option value="1">Default</option>
+		</select>
+	</div>
+</div>
+<div id="my_menu" class="ntdropmenu" style="display: none;">
+		<a href="mytopics.aspx">我的主题</a>
+		<a href="myposts.aspx">我的帖子</a>
+		<a href="search.aspx?posterid=-1&amp;type=digest">我的精华</a>
+		<script type="text/javascript" src="javascript/mymenu.js"></script>
+</div>
+
+
+<div id="quicksearch_menu" class="searchmenu" style="display: none;">
+				<div onclick="document.getElementById('keywordtype').value='0';document.getElementById('quicksearch').innerHTML='帖子标题';document.getElementById('quicksearch_menu').style.display='none';" onmouseover="MouseCursor(this);">帖子标题</div>
+				<div onclick="document.getElementById('keywordtype').value='2';document.getElementById('quicksearch').innerHTML='空间日志';document.getElementById('quicksearch_menu').style.display='none';" onmouseover="MouseCursor(this);">空间日志</div>
+				<div onclick="document.getElementById('keywordtype').value='3';document.getElementById('quicksearch').innerHTML='相册标题';document.getElementById('quicksearch_menu').style.display='none';" onmouseover="MouseCursor(this);">相册标题</div>
+				<div onclick="document.getElementById('keywordtype').value='8';document.getElementById('quicksearch').innerHTML='作&nbsp;&nbsp;者';document.getElementById('quicksearch_menu').style.display='none';" onmouseover="MouseCursor(this);">作&nbsp;&nbsp;者</div>
+			</div>
+</div>
+</body>
+</html>

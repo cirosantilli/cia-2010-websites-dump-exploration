@@ -1,0 +1,435 @@
+
+  <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Prayer Requests - Prayer of the Day</title>
+<meta name="description" content="I Pray Today is a Prayer Request Site bringing prayer needs to prayer warriors! Post a prayer request and have it viewed on the website and answered by others who generously pray for you" />
+<meta name="keywords" content="Prayer Requests, online prayers requests, Prayer Request, prayers" />
+<meta name="robots" content="index, follow" />
+<style type="text/css">
+<!--
+body,td,th { color: #300000; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px; }
+body { background-color: #000; margin: 0; }
+
+a:link { color: #000; text-decoration: none; }
+a:visited { text-decoration: none; color: #000; }
+a:hover { text-decoration: none; }
+a:active { text-decoration: none; }
+a.bodylink { color: #009; }
+
+.black1 { color: #000; font-size: 12px; text-decoration: underline; }
+a.black1:link { color: #000; text-decoration: underline }
+a.black1:visited { color: #000; text-decoration: underline }
+a.black1:active { color: #000; text-decoration: underline }
+a.black1:hover { color: #000; text-decoration: underline; }
+.style5 { font-size: 10 }
+.style6 { color: #FFFFFF }
+.style7 { font-size: 9px }
+.leftbar { background: url("images/leftbg.png") center no-repeat; text-align:center; }
+a.leftNav { font-family: Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; letter-spacing:-1px; }
+a.leftNav:hover { color: #ff0; text-decoration: none; }
+
+.STYLE8 { color: #000000; font-weight: bold; }
+a.STYLE9:link{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:hover{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:visited{color: #FF0000; text-decoration:none; font-weight:bold}
+.STYLE9 { color: #0000FF; font-weight: bold; }
+
+a.STYLE10:link{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:hover{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:visited{color: #0000ff; text-decoration:none; font-weight:bold}
+.STYLE10 { color: #0000ff; font-weight: bold; }
+//-->
+</style>
+<script type="text/javascript">
+<!--
+function MM_preloadImages() { //v3.0
+var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+var p,i,x; if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v6.0
+var i,img,nbArr,args=MM_nbGroup.arguments;
+if (event == "init" && args.length > 2) {
+if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+nbArr[nbArr.length] = img;
+for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = args[i+1];
+nbArr[nbArr.length] = img;
+} }
+} else if (event == "over") {
+document.MM_nbOver = nbArr = new Array();
+for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = (img.MM_dn && args[i+2]) ? args[i+2] : ((args[i+1])? args[i+1] : img.MM_up);
+nbArr[nbArr.length] = img;
+}
+} else if (event == "out" ) {
+for (i=0; i < document.MM_nbOver.length; i++) {
+img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+} else if (event == "down") {
+nbArr = document[grpName];
+if (nbArr)
+for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+document[grpName] = nbArr = new Array();
+for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = (args[i+1])? args[i+1] : img.MM_up;
+nbArr[nbArr.length] = img;
+} }
+}
+
+function checkEmail(obj) {
+	var checkEmail = /^\w+((-\w+)|(\.\w+))*\@[A-Za-z0-9]+((\.|-)[A-Za-z0-9]+)*\.[A-Za-z0-9]+$/;
+	if (checkEmail.test(obj.pp_email.value) == false) {
+		alert("Please enter a valid email address!");
+		obj.pp_email.value = "";
+		obj.pp_email.focus();
+		return false;
+	}
+}
+//-->
+</script>
+</head>
+<body>
+
+<table align="center" width="80%" cellpadding="3" cellspacing="3" border="0">
+  <tr>
+    <td><iframe width="100%" height="50" frameborder="0" scrolling="no" src="scripture.php"></iframe></td>
+  </tr>
+</table>
+
+<table width="932" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+  <tr><td>&nbsp;</td></tr>
+  <tr>
+    <td>
+      <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#FF1FFF">
+        <tr>
+          <td valign="top">
+            <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#2A1FFF">
+              <tr>
+                <td width="700"><img src="http://www.ipraytoday.com/imagesnew/HEADERprayofday.jpg" width="772" height="221" alt="prayers requests" /></td>
+              </tr>
+            </table>
+
+            <table width="772" border="0" align="center" bordercolor="#2A1FFF">
+              <tr>
+                <td width="190" valign="top">
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_1.jpg" width="190" height="366" border="0" usemap="#Map2"></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_2.jpg" width="190" height="85" border="0" usemap="#Map4" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_3.jpg" width="190" height="171" border="0" usemap="#Map5" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_4.jpg" width="190" height="83" border="0" usemap="#Map6" ></td>
+                    </tr>
+                  </table>
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_Blog.jpg" width="190" height="85" border="0" usemap="#Map3"></td>
+                    </tr>
+                  </table>
+
+                  
+
+                  <table align="center" border="0" cellpadding="0" cellspacing="0">
+                    <tr><td height="10"></td></tr>
+                    <tr>
+                      <td>
+                        
+						<script type="text/javascript">
+						<!--
+						google_ad_client = "pub-3658705219559863";
+						/* 120x600, åˆ›å»ºäºŽ 10-5-3 */
+						google_ad_slot = "9028936301";
+						google_ad_width = 120;
+						google_ad_height = 600;
+						//-->
+						</script>
+						<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+						</script>						
+						
+                      </td>
+                    </tr>
+                  </table>
+				  
+				  
+				  
+
+                  <table width="100" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td height="10" valign="top"></td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="574" valign="top">
+                  <table width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td valign="top" height="525"><div style="text-align:left;padding:10px;">
+<p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 25, 2011, 4:23 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Kate, Age 5, Phoenix, AZ</p>
+<p style="font-size:1.2em;text-align:justify;">Phoenix, AZ - Kate, age 5, has been battling brain cancer for almost two years. Kate's Mom writes: "We believe strongly in the power of prayer and the ability of Jesus to heal our precious daughter. We are asking others to join us on this journey and fervently pray for our Kate. The road is long and unbelievably hard. We have 3 children, all who are intensely affected. Olivia is now 7, Kate is 5 and Will is 4. Please keep all of us in your prayers as we try to walk this journey of childhood cancer. Thank you." <br />
+<br />
+<br />
+<br />
+<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18899"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 25, 2011, 4:06 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Kate, Age 5, Phoenix, AZ</p>
+<p style="font-size:1.2em;text-align:justify;">We believe strongly in the power of prayer and the ability of Jesus to heal our precious daughter. We are asking others to join us on this journey and fervently pray for our Kate. The road is long and unbelievably hard. We have 3 children, all who are intensely affected. Olivia is now 7, Kate is 5 and Will is 4. Please keep all of us in your prayers as we try to walk this journey of childhood cancer. Thank you. <br />
+<br />
+As of September 29th Kate was readmitted to begin her 3rd round of chemo. She will be hospitalized for the entire round.<br />
+<br />
+January of 2010 Kate finished her 5th round of chemotherapy. Her subsequent MRI showed there was still residual cancer remaining. She was then admitted on February 8th for her "consolidation" phase of chemotherapy with an autologous stem cell transplant. This equated to 1 years worth of chemotherapy in 6 days. <br />
+<br />
+Due to the residual cancer prior to transplant Kate then needed to undergo brain radiation. We temporarily moved to Houton, Texas for 2 months so Kate could undergo 31 treatments of proton beam radiation to the tumor bed. <br />
+<br />
+Kate finished radiation on May 24th, 2010 which finished her treatment for the Head Start 3 Study. June 29th, exactly one year from her diagnosis, Kate had her first MRI post treatment which was inconclusive. She followed it with a PET scan one month later which showed no definitive signs of cancer! 13 months of prayers. And one scan showing no cancer! <br />
+<br />
+Kate had another scan early September 2010 which again left us guessing. There was a new spot that appeared on the MRI. We are currently waiting for another MRI to see if this is merely treatment changes, vascular changes etc, or the return of cancer. <br />
+<br />
+Please continue to pray as we journey alongside our daughter.<br />
+ <br />
+<br />
+<br />
+<br />
+<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18898"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 22, 2011, 6:59 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Earthquake Victims in New Zealand</p>
+<p style="font-size:1.2em;text-align:justify;">CHRISTCHURCH, New Zealand - We are praying for stability, unity and healing in many parts of the world, especially ChristChurch, New Zealand. Seventy Five are dead and hundreds are missing after the 6.3 earthquake rendered the city a scene of frantic search and rescue efforts. <br />
+<br />
+We also are praying for the spiritual quake that has hit the Middle East, especially the country of Bahrain. Thousands of people are demonstrating and praying for their human rights, especially freedom of religion. Tens of thousands of people of Bahrain are living in a political quake of demonstrations and political upheaval. Young and old, women and children have taken to the streets to ask for political change so that they may have religious freedom and the right to choose their own destiny.<br />
+<br />
+Let us pray for all countries experiencing unrest. Let us support them and be a source of blessing at this critical time. <br />
+<br />
+Lord, we pray for unity and peace in the Middle East and for all our brothers and sisters who are suffering at this time. Unite all in your Holy Spirit that peaceful resolutions may be found. May respect for all peoples, nations and religions prevail and shape their deliberations and destiny. God's justice, will and compassion be with us all at this critical time in history.  </p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18873"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 18, 2011, 3:30 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Mrs. Irwin, Malcolm's Mom and Aunt Shirley</p>
+<p style="font-size:1.2em;text-align:justify;">Stockbridge, MA - At the National Shrine of Divine Mercy in Stockbridge, MA prayers for recently deceased souls are offered daily. Today Mrs Irwin, Malcolm's Mom and Aunt Shirley are all being remembered along with their loved ones. We all know someone who needs prayer today: our neigbor accross the street, a co-worker at the office, our friends at Church and the many people suffering around the world. <br />
+<br />
+We also remember the recent victims of natural disasters, terrorism, catastrohic diseases and the recent demonstrators in the Middle East. At home or abroad we all have one thing in common. We all need prayer. May the Lord's mercy be with all those we meet this day as we strive to bring peace into the world, one prayer at a time. Thank you for your prayers. They are an eternal gift.<br />
+<br />
+<br />
+<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18844"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 15, 2011, 5:10 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Timothy Moomey, Age 49, Flint, Michigan</p>
+<p style="font-size:1.2em;text-align:justify;">FLINT, Michigan — A 49-year-old man is in critical condition after an incident that occurred around 5 p.m. Monday on Court Street between Miller and Corunna roads, police said.<br />
+Police responded to a "man down" call and found Timothy Moomey, age 49, on the ground with a head trauma. It is unclear what weapon was used to injure Moomey, according to a report. He was taken to a local hospital.<br />
+<br />
+Lord, help all those who are in a "man down" situation this day. Help us to be your instruments of mercy for Timothy Moomey and all those in need. Empower us by your Holy Spirit to be more aware of the temporal and spiritual sufferings of others. Help us to encounter you in our brothers and sisters and to be an instrument of healing at home and in our community.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18811"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 15, 2011, 4:43 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Timothy Moomey, Age 49, Flint, Michigan</p>
+<p style="font-size:1.2em;text-align:justify;">FLINT, Michigan — A 49-year-old man is in critical condition after an incident that occurred around 5 p.m. Monday on Court Street between Miller and Corunna roads, police said.<br />
+Police responded to a "man down" call and found Timothy Moomey, age 49, on the ground with a head trauma. It is unclear what weapon was used to injure Moomey, according to a report. He was taken to a local hospital.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18810"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 11, 2011, 12:39 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">World Peace in the Middle East</p>
+<p style="font-size:1.2em;text-align:justify;">Cairo, Egypt - We pray for World Peace, especially in Egypt and the Middle East. May the Lord guide world leaders to govern during this time of transition towards freedom and peace. May Freedom and all basic Human Rights be restored. May God bless all efforts for a lasting peace in the Middle East.<br />
+<br />
+We pray for all families and groups suffering from persecution and economic distress that their dignity and freedom be honored and restored. May the Holy Spirit guide the political process in Egypt according to God's will and divine plan for His people.<br />
+<br />
+We pray for divine protection, divine intervention and divine deliverance for all peoples effected by government change. May God's mercy and love reign in the hearts of all peoples involved. May the Lord's perfect will be done now and always.<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18777"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 8, 2011, 2:54 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Coptic Christians in Egypt</p>
+<p style="font-size:1.2em;text-align:justify;">Milan, Italy - In support of Pope Benedict's ongoing appeal for religious freedom, we pray for an end to oppression and persecution of all faiths around the world, especially the Coptic Christians in Egypt.  <br />
+<br />
+Pope Benedict has often spoken out against religious intolerance, but his condemnations  have increased after recent attacks on Christian communities in several countries, including Nigeria and the Philippines, where churches were bombed during recent holidays. The plight of Christians in the Middle East has been of particular concern to the Vatican, which hosted a meeting of bishops in October to address the issue.<br />
+<br />
+The concerns have deepened in recent months in the face of what clerics see as sustained violence. After a New Year’s Mass at a Coptic Christian Church in Alexandria, a suicide bomber killed at least 23 people and wounded nearly 100. In October, a siege at a Baghdad church killed 53 people, prompting yet another exodus of Christians from the country.<br />
+<br />
+On Monday, the Pope cited a message to Christians in the Middle East that he delivered during the bishop’s synod in October. “It is natural,” he said, that “they should enjoy all the rights of citizenship, freedom of conscience, freedom of worship and freedom in education, teaching and the use of the mass media.”<br />
+<br />
+The Pope also took Western nations to task for marginalizing religion and minimizing its role in contemporary society, and he called for dialogue between faiths to promote “a common commitment to recognizing and promoting the religious freedom of each person and community.”<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18755"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 4, 2011, 4:36 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Christine, Age 16, Denver, CO</p>
+<p style="font-size:1.2em;text-align:justify;">Denver, Colorado - Christine, age 16, is left wondering: "Where is love?" after finding out she is pregnant. Her boy friend, family and school mates all immediately suggested an abortion. Christine panicked and confused turned to a friend at church who told her she knew of a free clinic where is could be seen immediately and review her options. She received a free exam and an ultrasound of her baby as well as counseling. Once she saw the ultrasound of her baby, she knew what she must do as a new mother. She would give the gift she had been looking for all along. She would give the gift of love. She would choose life for her new baby. Christine received support, love and information at a critical time in her life and it has made all the difference.<br />
+<br />
+Lord, helps us to be life-giving people who share unconditional love with those in most need. We pray for all unwed mothers and all those contemplating abortion. Send them who and what they need to discern your holy will for them. Come to their assistance, inspire them with your Holy Spirit to make wise and holy choices in thier lives. Help them to choose life and hope for themselves and their babies.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18734"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">February 1, 2011, 2:51 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Stella Morgan, Age 5, Tempe, AZ</p>
+<p style="font-size:1.2em;text-align:justify;">Tempe, AZ - We lift up Stella Morgan, age 5 and her family. Stella was recovering from Flu-like symptoms, when she failed to awake on Monday. She died later and leaves her Mom and Dad and a 2 month old sibling. We pray for eternal rest for Stella and God's consolation and healing presence for her family.<br />
+<br />
+Lord, we know not the day or the hour when you will call us home. Helps us to live our life in your divine presence. Helps us to be prayerful attentive people ready to do your will. Helps us to share your priceless gifts of Faith, Hope and Charity with others. Helps us to pray as we ought and share the gift of prayer with others.<br />
+<br />
+Thank you for your personal prayers and being part of our prayer web family. Your prayers allow us to share our unique two way interactive prayer format, moment by moment, person to person via the Internet. Help us to continue to minister to all those in need. Helps us to share the gift of prayer.<br />
+<br />
+Won't you invite others to join us? Prayer is a priceless gift of love, which has eternal consequences. Helps us to give this gift away. Please invite family, friends and all those you meet this day to join "the ipraytoday.com" family. <br />
+<br />
+In the last nine months we have received over 50,000 visits and have 5,000 intercessors each week who receive ipraytoday prayer alerts. The number of answered prayers is on the increase as well. Please help us to continue to grow and minister to others. Miracles are only a click away. Thank you for your efforts and God bless you and your family.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=18701"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p>
+                      </div></td>
+                    </tr>
+                  </table>
+
+                  <!-- form name="pose_page" action="/post_page.php" method="post" onsubmit="return checkEmail(this);">
+                  <table align="center" width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td align="right">Email this Page: <input type="text" name="pp_email" /></td>
+                      <td align="left"><button type="submit" name="submit" style="background-color: #fff; border: 0;"><img src="http://www.ipraytoday.com/imagesnew/envelope.jpg" alt="Send" border="0" /></button></td>
+                    </tr>
+                  </table>
+                  </form -->
+
+                </td>
+              </tr>
+            </table>
+            <img src="http://www.ipraytoday.com/imagesnew/BannerBottom.jpg" width="773" height="59" border="0" usemap="#Map">
+            <table width="773" border="0" cellpadding="0" cellspacing="0">
+              <tr><td height="13"></td></tr>
+              <tr><td align="center" valign="top">
+                <a href="https://www.purpleletter.org/letters/gallery" target="_blank"><span style="font-size: 48px; line-height:70px; text-decoration:none; font-family: Arial, Helvetica, sans-serif;"><font style="color: #CCCCCC">Your Voice,</font>   Heard!</span>   Â <img height="77" src="http://ipraytoday.com/images/image001.jpg" width="171" align="baseline" border="0" /></a>
+				
+              </td></tr>
+            </table>
+          </td>
+
+          <td width="6"></td>
+
+          <td width="150" valign="top">
+            <!-- Add Right side adv. by Louis on Nov 27th, 2008 -->
+            <table align="center" width="122" cellpadding="0" cellspacing="0" border="0">
+              <!-- tr>
+                <td>
+                  <a href="http://www.cafepress.com/ipraytoday" target="_blank"><img alt="Prayerorist" src="http://www.ipraytoday.com/imagesnew/Shirt.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                  <a href="http://www.cafepress.com/StimulateIPT" target="_blank"><img alt="Obama stickers" src="http://www.ipraytoday.com/imagesnew/Stimulate.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr -->
+			  <tr>
+                <td>
+                  <a href="http://www.purpleletter.org/" target="_blank"><img alt="the purple letter" src="http://www.ipraytoday.com/imagesnew/PurpleLetter_WindowVinyl.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  <tr>
+                <td>
+                  <a href="http://genesispure.com/blessings/" target="_blank"><img alt="Healthy Fruit Drink" src="http://www.ipraytoday.com/imagesnew/banner-2.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  
+			  <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600,  10-5-3 */
+				google_ad_slot = "0336955789";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600, åˆ›å»ºäºŽ 10-5-4 */
+				google_ad_slot = "0052923073";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              
+            </table>
+            <!-- End Add -->
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+      <script type="text/javascript">
+      _uacct = "UA-2832391-1";
+      urchinTracker();
+      </script>
+      <!-- Start of StatCounter Code -->
+      <script type="text/javascript">
+      var sc_project=3495128;
+      var sc_invisible=1;
+      var sc_partition=33;
+      var sc_security="e984c322";
+      </script>
+      <script type="text/javascript" src="http://www.statcounter.com/counter/counter_xhtml.js"></script>
+      <noscript>
+      <div class="statcounter"><a href="http://www.statcounter.com/" target="_blank"><img class="statcounter" src="http://c34.statcounter.com/3495128/0/e984c322/1/" alt="free log" ></a></div>
+      </noscript>
+      <!-- End of StatCounter Code -->
+    </td>
+  </tr>
+</table>
+
+<map name="Map">
+  <area shape="rect" coords="45,21,156,40" alt="contact prayer request website" href="contact.php" />
+  <area shape="rect" coords="180,19,303,40" alt="terms of use" href="index1.php?page=privacypolicy" />
+  <area shape="rect" coords="326,19,452,38" alt="power of prayers" href="index1.php?page=testimonials" />
+  <area shape="rect" coords="478,20,653,40" alt="prayers reqeusts website mission" href="index1.php?page=mission" />
+  <area shape="rect" coords="677,22,727,39" alt="prayers requests news" href="index1.php?page=press" alt="" />
+</map>
+
+  <map name="Map3">
+  <area shape="rect" coords="66,27,128,68" alt="Prayer Request Blog" href="http://www.ipraytoday.com/blog" />
+</map>
+
+<map name="Map2">
+  <area shape="rect" coords="65,55,130,80" alt="Prayer Requests Home" href="prayer_of_the_day.php" />
+  <area shape="rect" coords="64,131,159,179" alt="request your prayer" href="needprayer.php" />
+  <area shape="rect" coords="62,215,160,260" alt="prayers request sanctuary" href="praynow.php" />
+  <area shape="rect" coords="63,301,149,347" alt="broadcast prayer request website" href="tellfriend.php" />
+</map>
+
+<map name="Map4">
+  <area shape="rect" coords="64,22,131,63" alt="prayer ideas" href="prayerideas.php" />
+</map>
+
+<map name="Map5">
+  <area shape="rect" coords="62,23,141,71" alt="prayer request gifts" href="gifts.php" />
+  <area shape="rect" coords="64,116,145,146" alt="prayer requests sign up" href="signup.php" />
+</map>
+
+<map name="Map6">
+  <area shape="rect" coords="61,21,141,62" alt="Today's Link" href="index1.php?page=todaylink" />
+</map>
+
+</body></html>

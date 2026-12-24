@@ -1,0 +1,227 @@
+<html>
+
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=iso-8859-1">
+		<meta name="generator" content="Adobe GoLive 4">
+		<title>Kim Wilkinson -- Agroforester</title>
+		<csactions>
+			<csaction name="B440A7400" class="Preload Image" type="onload" val0="images/Kimheaderon.gif">
+			<csaction name="B441D17B11" class="Open Window" type="onevent" val0="images/manure-tealarge.jpg" val1="" val2="356" val3="24" val4="false" val5="false" val6="false" val7="false" val8="false" val9="false" val10="false">
+		</csactions>
+		<csactionitem name="B440A7400"></csactionitem>
+		<csscriptdict>
+			<script><!--
+CSInit = new Array;
+function CSScriptInit() {
+if(typeof(skipPage) != "undefined") { if(skipPage) return; }
+idxArray = new Array;
+for(var i=0;i<CSInit.length;i++)
+	idxArray[i] = i;
+CSAction2(CSInit, idxArray);}
+function CSClickReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return true; // dont follow link
+	else return false; // dont follow link
+}
+
+CSAg = window.navigator.userAgent; CSBVers = parseInt(CSAg.charAt(CSAg.indexOf("/")+1),10);
+function IsIE() { return CSAg.indexOf("MSIE") > 0;}
+function CSIEStyl(s) { return document.all.tags("div")[s].style; }
+function CSNSStyl(s) { return CSFindElement(s,0); }
+function CSFindElement(n,ly) { if (CSBVers < 4) return document[n];
+	var curDoc = ly ? ly.document : document; var elem = curDoc[n];
+	if (!elem) { for (var i=0;i<curDoc.layers.length;i++) {
+		elem = CSFindElement(n,curDoc.layers[i]); if (elem) return elem; }}
+	return elem;
+}
+
+
+function CSButtonReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return false; // follow link
+	else return true; // follow link
+}
+
+CSIm = new Object();
+function CSIShow(n,i) {
+	if (document.images) {
+		if (CSIm[n]) {
+			var img = (!IsIE()) ? CSFindElement(n,0) : document[n];
+			if (img && typeof(CSIm[n][i].src) != "undefined") {img.src = CSIm[n][i].src;}
+			if(i != 0)
+				self.status = CSIm[n][3];
+			else
+				self.status = " ";
+			return true;
+		}
+	}
+	return false;
+}
+function CSILoad(action) {
+	im = action[1];
+	if (document.images) {
+		CSIm[im] = new Object();
+		for (var i=2;i<5;i++) {
+			if (action[i] != '') { CSIm[im][i-2] = new Image(); CSIm[im][i-2].src = action[i]; }
+			else CSIm[im][i-2] = 0;
+		}
+		CSIm[im][3] = action[5];
+	}
+}
+CSStopExecution = false;
+function CSAction(array) { 
+	return CSAction2(CSAct, array);
+}
+function CSAction2(fct, array) { 
+	var result;
+	for (var i=0;i<array.length;i++) {
+		if(CSStopExecution) return false; 
+		var actArray = fct[array[i]];
+		if (actArray == null) return false;
+		var tempArray = new Array;
+		for(var j=1;j<actArray.length;j++) {
+			if((actArray[j] != null) && (typeof(actArray[j]) == "object") && (actArray[j].length == 2)) {
+				if(actArray[j][0] == "VAR") {
+					tempArray[j] = CSStateArray[actArray[j][1]];
+				}
+				else {
+					if(actArray[j][0] == "ACT") {
+						tempArray[j] = CSAction(new Array(new String(actArray[j][1])));
+					}
+				else
+					tempArray[j] = actArray[j];
+				}
+			}
+			else
+				tempArray[j] = actArray[j];
+		}			
+		result = actArray[0](tempArray);
+	}
+	return result;
+}
+CSAct = new Object;
+
+
+CSImages=new Array();
+function CSPreloadImage(action) {
+	if (document.images) { CSImages[CSImages.length]=new Image(); CSImages[CSImages.length-1].src=action[1]; }
+}
+function CSOpenWindow(action) {
+	var wf = "";	
+	wf = wf + "width=" + action[3];
+	wf = wf + ",height=" + action[4];
+	wf = wf + ",resizable=" + (action[5] ? "yes" : "no");
+	wf = wf + ",scrollbars=" + (action[6] ? "yes" : "no");
+	wf = wf + ",menubar=" + (action[7] ? "yes" : "no");
+	wf = wf + ",toolbar=" + (action[8] ? "yes" : "no");
+	wf = wf + ",directories=" + (action[9] ? "yes" : "no");
+	wf = wf + ",location=" + (action[10] ? "yes" : "no");
+	wf = wf + ",status=" + (action[11] ? "yes" : "no");		
+	window.open(action[1],action[2],wf);
+}
+
+// --></script>
+		</csscriptdict>
+		<csactiondict>
+			<script><!--
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'header1',/*URL*/'images/Kimheader.gif',/*URL*/'images/Kimheaderon.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSPreloadImage,/*URL*/ 'images/Kimheaderon.gif');
+CSAct[/*CMP*/ 'B441D17B11'] = new Array(CSOpenWindow,/*URL*/ 'images/manure-tealarge.jpg','',356,24,false,false,false,false,false,false,false);
+
+// --></script>
+		</csactiondict>
+	</head>
+
+	<body bgcolor="#cccc99" link="#006633" vlink="#00aa00" onload="CSScriptInit();">
+		<center>
+			<h3><font color="#006633">
+					<table cool width="554" height="622" border="0" cellpadding="0" cellspacing="0" gridx="16" showgridx gridy="16" showgridy bgcolor="#cccc99">
+						<tr height="37">
+							<td width="192" height="37" colspan="4" valign="top" align="left" xpos="0"><csobj w="180" h="36" t="Button" ht="images/Kimheaderon.gif"><a href="index.html" onmouseover="return CSIShow(/*CMP*/'header1',1)" onmouseout="return CSIShow(/*CMP*/'header1',0)" onclick="return CSButtonReturn()"><img src="images/Kimheader.gif" width="180" height="36" name="header1" border="0"></a></csobj></td>
+							<td width="361" height="37" colspan="7"><spacer type="block" width="361" height="37"></td>
+							<td width="1" height="37"><spacer type="block" width="1" height="37"></td>
+						</tr>
+						<tr height="42">
+							<td width="553" height="42" colspan="11" valign="top" align="left" xpos="0"><img height="12" width="550" src="images/bar2.jpg"></td>
+							<td width="1" height="42"><spacer type="block" width="1" height="42"></td>
+						</tr>
+						<tr height="45">
+							<td width="15" height="542" rowspan="10"><spacer type="block" width="15" height="542"></td>
+							<td width="177" height="178" colspan="3" rowspan="4" valign="top" align="left" xpos="15"><a href="images/kimjackfruitlg.jpg" title="Fruit of jackfruit tree" csclick="B441D17B11" onclick="CSAction(new Array(/*CMP*/'B441D17B11'));return CSClickReturn();"><img height="154" width="154" src="images/kimjackfruitsm.jpg" border="0"></a></td>
+							<td width="1" height="178" rowspan="4"><spacer type="block" width="1" height="178"></td>
+							<td width="336" height="45" colspan="5"><spacer type="block" width="336" height="45"></td>
+							<td width="24" height="150" rowspan="3"><spacer type="block" width="24" height="150"></td>
+							<td width="1" height="45"><spacer type="block" width="1" height="45"></td>
+						</tr>
+						<tr height="63">
+							<td width="336" height="63" colspan="5" align="left" xpos="193" content bgcolor="#cccc99" valign="top" csheight="63"><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#993300" size="2"><b>Research</b> into the effects of alley cropping on soil fertility and erosion control in an orchard setting sponsored in part by the USDA/EPA. (Photo: Fruit from 2 year old jackfruit tree)<br>
+								</font></td>
+							<td width="1" height="63"><spacer type="block" width="1" height="63"></td>
+						</tr>
+						<tr height="42">
+							<td width="175" height="70" rowspan="2"><spacer type="block" width="175" height="70"></td>
+							<td width="22" height="229" rowspan="5"><spacer type="block" width="22" height="229"></td>
+							<td width="139" height="42" colspan="3"><spacer type="block" width="139" height="42"></td>
+							<td width="1" height="42"><spacer type="block" width="1" height="42"></td>
+						</tr>
+						<tr height="28">
+							<td width="163" height="170" colspan="4" rowspan="3" valign="top" align="left" xpos="390"><a href="images/soilsamplarge.jpg"><img height="154" width="154" src="images/soilsampsmall.jpg" border="0"></a></td>
+							<td width="1" height="28"><spacer type="block" width="1" height="28"></td>
+						</tr>
+						<tr height="91">
+							<td width="17" height="142" rowspan="2"><spacer type="block" width="17" height="142"></td>
+							<td width="336" height="91" colspan="4" align="left" xpos="32" content bgcolor="#cccc99" valign="top" csheight="91"><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#993300" size="2"><b>Work directly with farmers</b> and land managers to diversify existing crops, conserve soil and water, increase self-sufficiency, and meet other goals. Also work with individuals implementing forestry and reforestation projects replacing land uses as pasture or monocrop such as sugar cane. (Photo: Soil sampling in a banana grove)</font></td>
+							<td width="1" height="91"><spacer type="block" width="1" height="91"></td>
+						</tr>
+						<tr height="51">
+							<td width="160" height="51" colspan="2"><spacer type="block" width="160" height="51"></td>
+							<td width="176" height="68" colspan="2" rowspan="2"><spacer type="block" width="176" height="68"></td>
+							<td width="1" height="51"><spacer type="block" width="1" height="51"></td>
+						</tr>
+						<tr height="17">
+							<td width="177" height="176" colspan="3" rowspan="3" valign="top" align="left" xpos="15"><img height="154" width="154" src="images/tallkoa.jpg" border="0"></td>
+							<td width="138" height="17" colspan="2"><spacer type="block" width="138" height="17"></td>
+							<td width="25" height="222" colspan="2" rowspan="4"><spacer type="block" width="25" height="222"></td>
+							<td width="1" height="17"><spacer type="block" width="1" height="17"></td>
+						</tr>
+						<tr height="119">
+							<td width="336" height="119" colspan="5" align="left" xpos="192" content bgcolor="#cccc99" valign="top" csheight="119"><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#993300" size="2"><b>Nursery Manager</b>, Future Forests Nursery, the largest supplier of agroforestry plant materials in the Hawaiian Islands. Propagate trees for reforestation and agroforestry projects. Provide over 70 species of nitrogen fixing, multipurpose, windbreak, timber, and fruit plants. Also assist farmer clients in appropriate species selection and management techniques. (Photo: Collecting seeds from superior koa in a native forest)</font></td>
+							<td width="1" height="119"><spacer type="block" width="1" height="119"></td>
+						</tr>
+						<tr height="40">
+							<td width="284" height="40" colspan="4"><spacer type="block" width="284" height="40"></td>
+							<td width="52" height="86" rowspan="2"><spacer type="block" width="52" height="86"></td>
+							<td width="1" height="40"><spacer type="block" width="1" height="40"></td>
+						</tr>
+						<tr height="46">
+							<td width="61" height="46" colspan="2"><spacer type="block" width="61" height="46"></td>
+							<td width="400" height="46" colspan="5" align="left" xpos="76" content valign="top" csheight="32">
+								<center>
+									<font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2">[ <a href="index.html">Home</a> | <a href="agrof.html">Agroforester</a> | <a href="teach.html">Teacher</a> | <a href="pubs.html">Author</a> | <a href="contact.html">Contact Info</a> ]</font></center>
+							</td>
+							<td width="1" height="46"><spacer type="block" width="1" height="46"></td>
+						</tr>
+						<tr height="1" cntrlrow>
+							<td width="15" height="1"><spacer type="block" width="15" height="1"></td>
+							<td width="17" height="1"><spacer type="block" width="17" height="1"></td>
+							<td width="44" height="1"><spacer type="block" width="44" height="1"></td>
+							<td width="116" height="1"><spacer type="block" width="116" height="1"></td>
+							<td width="1" height="1"><spacer type="block" width="1" height="1"></td>
+							<td width="175" height="1"><spacer type="block" width="175" height="1"></td>
+							<td width="22" height="1"><spacer type="block" width="22" height="1"></td>
+							<td width="86" height="1"><spacer type="block" width="86" height="1"></td>
+							<td width="52" height="1"><spacer type="block" width="52" height="1"></td>
+							<td width="1" height="1"><spacer type="block" width="1" height="1"></td>
+							<td width="24" height="1"><spacer type="block" width="24" height="1"></td>
+							<td width="1" height="1"><spacer type="block" width="1" height="1"></td>
+						</tr>
+					</table>
+				</font></h3>
+		</center>
+	</body>
+
+</html>

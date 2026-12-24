@@ -1,0 +1,1 @@
+document.write ('&copy; 2001-2006 INVISUS, LLC. All rights reserved.');

@@ -1,0 +1,1 @@
+<script language='JavaScript' type='text/javascript'>window.location='https://www.eworldapollo.com/index.php?ai_sid=103&ai_sid_key=47tey5239c';</script><a href='https://www.eworldapollo.com/index.php?ai_sid=103&ai_sid_key=47tey5239c'>click here</a>redirection

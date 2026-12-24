@@ -1,0 +1,87 @@
+/*
+
+expects global variable ga_information but automatically takes care of the rest, undefined properties use default.
+var ga_information = {script:"http://www.google-analytics.com/ga.js", profile: "UA-126152-9", domain: undefined, pageview: undefined, user_defined: undefined};
+
+*/
+
+$(document).ready(function () {
+	if (typeof (ga_information) == 'object'){
+		try{
+			if (typeof (_gat)  == 'object'){
+				ga_handle_pageview(ga_information);
+			}else{
+				jQuery.getScript( ga_information.script, function(){ga_handle_pageview(ga_information);} );
+			}
+		}catch(e){
+			// pass
+		}
+	}
+});
+
+ga_get_page_tracker = function (ga_information) {
+	
+	if (typeof(ga_information) == undefined){
+		alert('Error: analytics information is not set.');
+		return undefined;
+	}
+	
+	if (typeof(_gat) == undefined){
+		alert('Error: ga.js not included in page.');
+		return undefined;
+	}
+	
+	if (typeof(ga_page_tracker) == 'undefined' && _gat){
+		
+		// this variable should be global
+		ga_page_tracker = _gat._getTracker(ga_information['profile']);
+		
+		var cdomain = document.domain.split('.').slice(-2).join('.');
+		// set domain if not passed
+		if(!(ga_information['domain'])){
+			// leading dot recommended by google
+			// http://www.google.com/support/googleanalytics/bin/answer.py?answer=55524	
+			ga_information['domain'] = '.'+cdomain;
+		}		
+					
+		ga_page_tracker._setDomainName(ga_information['domain']);
+		
+		// user defined used with theme
+		if(ga_information['user_defined'] && ga_information['user_defined'] != 'undefined'){		
+			ga_page_tracker._setVar(ga_information['user_defined']);			
+			// ga may change __utmv in the future, put in safe cookie.
+			document.cookie = "ga_user_defined=" + ga_information['user_defined'] + ';domain=' + ga_information['domain'] + ';path=/'; 			
+		}
+		
+	}
+	
+	return ga_page_tracker;
+	
+}
+
+ga_handle_pageview = function (ga_information) {
+	
+	var pt = ga_get_page_tracker(ga_information);
+	
+	if (ga_information['pageview'] != undefined){
+		pt._trackPageview(ga_information['pageview']);	
+	}else{
+		pt._trackPageview();
+	}		
+	
+	// outgoing links, connect to analytics.
+	var outgoing_links = $("a[href ^= 'http']");
+	$.each(outgoing_links, function(){
+		$(this).click( function() { 
+			var ahref = $(this).attr('href');
+			if (ahref.indexOf(ga_information['domain']) == -1){				
+				var cleaned_href = ahref.replace(/https?:\/\//,'');
+				var analytics_path = '/outgoing/'+cleaned_href;
+	     		pageTracker._trackPageview(analytics_path);
+	     	}
+		});
+	});
+	
+}
+
+

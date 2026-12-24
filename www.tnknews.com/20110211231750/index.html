@@ -1,0 +1,912 @@
+
+<script language="JavaScript"> 
+<!--
+function onlyNumber(){
+	if ( event.keyCode<48 || event.keyCode>57 )
+		event.returnValue=false;
+}
+
+function chkPatten(field){
+	var regNum =/^[0-9]+$/; 
+	patten = eval(regNum); 
+	if(!patten.test(field.value)){ 
+		alert("숫자만 입력해주세요\n\n"); 
+		field.focus(); 
+		return false; 
+	} 
+	return true;
+}
+//-->
+</script>
+<script language=javascript>
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+//-->
+</script>
+<script language=javascript> 
+<!--
+function floatBanner(){
+    var rtop=document.body.scrollTop+200; //배너 TOP 위치
+    float_banner.style.top=rtop;
+}
+//-->
+</script>
+<SCRIPT LANGUAGE="JavaScript">
+	<!--
+	function change(form)
+	{
+		if (form.url.selectedIndex !=0)
+		parent.location = form.url.options[form.url.selectedIndex].value
+		}
+		function setCookie( name, value, expiredays )
+		{        
+			var todayDate = new Date();        
+			todayDate.setDate( todayDate.getDate() + expiredays );        
+			document.cookie = name + "=" + escape( value ) + "; path=/; expires=" + todayDate.toGMTString() + ";"
+			}
+		function getCookie( name )
+		{
+			var nameOfCookie = name + "=";        
+			var x = 0;        
+			while ( x <= document.cookie.length )        
+			{                
+				var y = (x+nameOfCookie.length);                
+				if ( document.cookie.substring( x, y ) == nameOfCookie ){ 
+					if ( (endOfCookie=document.cookie.indexOf( ";", y )) == -1 )
+					      endOfCookie = document.cookie.length;
+					      return unescape( document.cookie.substring( y, endOfCookie ) );                
+			}                
+			x = document.cookie.indexOf( " ", x ) + 1;                
+			if ( x == 0 )                        
+			break;        
+			}        
+			return "";
+			} 
+			if ( getCookie( "e_Close" ) != "done" )
+			{
+			 //	noticeWindow  =  window.open('../popup/popup.html','e_close','toolbar=no,status=no,location=no,directories=no,status=no,menubar=no,scrollbars=no,resizable=no,width=450,height=520,left=0,top=0');        
+	     // noticeWindow.opener = self; 
+	     }
+	     -->
+</SCRIPT>
+<!-- 일정 스크롤 START -->
+<script> 
+
+/** 
+* Author    : MC 심새 (ganer9r@naver.com) 
+* Make Date : 2008-07-15 
+* comment    : 1줄 텍스트 롤링 스크립트 
+**/ 
+var ScrollControl    = function(objId,options){ 
+    this.init(objId,options); 
+} 
+ScrollControl.prototype    = { 
+    stage : {}, 
+    options : {}, 
+    isover : false, 
+    freeze : false, 
+    course : 'top', 
+
+    init : function(objId,options){ 
+        this.setOptions(options); 
+        this.setStage(objId); 
+        this.setTrueData(); 
+
+        this.move(); 
+    }, 
+    setOptions : function(options){ 
+        options.inteval    = options.inteval    || 50; 
+        options.freeze    = options.freeze    || 3000; 
+        options.height    = parseInt(options.height, 10)    || 20; 
+
+        options.cMarginTop    = options.cMarginTop    || (options.height/2) * 0.3; 
+        options.cHeight        = options.height - options.cMarginTop; 
+
+        this.options    = options; 
+    }, 
+    setTrueData : function(){ 
+        var cObjs        = this.stage.childNodes; 
+        var removes        = []; 
+
+        for(var i=0;i<cObjs.length;i++){ 
+            if(!cObjs[i].tagName){ 
+                removes.push(cObjs[i]);    //바로 삭제 시 데이터 꼬이는듯 하여 일단 킵함. 
+            }else{ 
+                cObjs[i].style.margin        = "0"; 
+
+                cObjs[i].style.marginTop    = this.options.cMarginTop; 
+                cObjs[i].style.height        = this.options.cHeight; 
+            } 
+        } 
+
+        // 찾은 데이터를 삭제함.(FF의 경우 text 노드가 첨부됨.) 
+        for(var i=0;i<removes.length;i++){ 
+            this.stage.removeChild(removes[i]); 
+        } 
+
+        if(cObjs.length == 1){ 
+            this.stage.appendChild( cObjs[0].cloneNode(true) ); 
+        } 
+
+    }, 
+    setStage : function(objId){ 
+        var This    = this; 
+        this.stage        = document.getElementById(objId); 
+
+        this.stage.style.height        = this.options.height; 
+        this.stage.style.overflow    = "hidden"; 
+        this.stage.style.padding    = "0px"; 
+        this.stage.style.margin        = "0px"; 
+
+        this.stage.onmouseover=function(){This.isover=true;} 
+        this.stage.onmouseout=function(){This.isover=false;} 
+    }, 
+    setCourse : function(course){ 
+        if(this.course != 'down' && course == 'down'){ 
+            this.changeChild(); 
+            this.stage.scrollTop = this.options.height; 
+        }else if(course == 'top' && this.stage.scrollTop >= this.options.height){ 
+            this.stage.appendChild(this.stage.childNodes[0]); 
+            this.stage.scrollTop = this.stage.scrollTop - this.options.height; 
+        } 
+
+        this.course    = course; 
+    }, 
+    changeChild : function(){ 
+        var childCnt    = this.stage.childNodes.length; 
+
+        for(var i=0; i<childCnt-1;i++ ){ 
+            this.stage.appendChild( this.stage.childNodes[0] );    // 항상 첫번째것을 뒤로 이동 
+        } 
+    }, 
+    actionTop : function(){ 
+        this.stage.scrollTop++; 
+        if( this.stage.scrollTop >= this.options.height ){ 
+            this.stage.appendChild(this.stage.childNodes[0]); 
+            this.stage.scrollTop = this.stage.scrollTop - this.options.height; 
+            this.freeze            = true; 
+        } 
+    }, 
+    actionDown : function(){ 
+        this.stage.scrollTop--; 
+        if( this.stage.scrollTop == 0 ){ 
+            this.changeChild(); 
+            this.stage.scrollTop = this.options.height; 
+            this.freeze            = true; 
+             
+            this.setCourse("top"); 
+        } 
+    }, 
+    move : function(){ 
+        if(!this.isover){ 
+            if(this.course == 'top')    this.actionTop(); 
+            else                        this.actionDown(); 
+        } 
+
+        var This    = this; 
+        if(this.freeze)    window.setTimeout(function(){This.move()}, this.options.freeze); 
+        else            window.setTimeout(function(){This.move()}, this.options.inteval); 
+        this.freeze    = false; 
+    } 
+
+} 
+
+
+/* 사용법 Start*/ 
+//    var scroll    = new ScrollControl('html element id',options); 
+// 
+//    options 항목 
+//    inteval : 재귀호출 시간 간격 1/1000초(기본값 50) 
+//    Freeze : 잠시 멈춰 있는 시간 간격 1/1000 초(기본값 1000) 
+//    height : 객체 높이(기본값 20) 
+//    cMarginTop : 자동으로 구해주나, 글자 크기와 객체 높이 등으로 인해, 의도한 높이가 나오지 않을 수 있기 때문에 사용자가 강제 입력함. 
+//     
+/* 사용법 End */ 
+</script> 
+<script language="Javascript">
+	function ClickTD() {
+		
+		window.name="한국 IPC 설문조사";
+		var theURL="http://www.surveymonkey.com/s/7QC9FL9";
+		
+		//var features ="resizable=yes, scrollbars=yes, width=450,height=520";
+		window.open(theURL);
+	}
+	</script>
+	
+<!-- 일정 스크롤 END -->
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=euc-kr">
+<style type="text/css">
+<!--
+body {
+ background-color: #FFFFFF;
+ margin-left: 0px;
+ margin-top: 0px;
+ margin-right: 0px;
+ margin-bottom: 0px;
+}
+-->
+</style>
+<html>
+	<head>
+		<title>타히티안 노니 코리아 </title>
+	</head>
+<body body bgcolor="#FFFFFF" leftmargin="30" topmargin="0" marginwidth="0" marginheight="0" onScroll="floatBanner()">
+
+	<link REL="stylesheet" TYPE="text/css" HREF="../css/noni_main1.css">
+		<table width="100%" border="0" cellspacing="0" cellpadding="0" >
+			<tr>
+				<td>
+					<table width="100%" height="" border="0">
+	<tr><td height="10"></td></tr>
+						<tr >
+							<td width="10">
+							</td>
+							<td width="375" height="">&nbsp;<a href="/neo_main.asp"><img src="../images/new_main/new_logo.gif" border="0"></a>
+								
+							</td>
+							
+							<!--<td><table width="63" height="80" border="0"  cellpadding="0" cellspacing="0"  bgcolor="#FFFFFF">
+<tr> 
+<td bgcolor=#FFFFFF width="63" height="80" valign="bottom" background="../images/bg/tree.gif"> 
+	<EMBED src="http://myhome.hanafos.com/~baram255/com/snow13a.swf" wmode="transparent" menu=false quality=high bgcolor=#000000 
+width="63" height="80" TYPE="application/x-shockwave-flash" play="true" 
+PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash">
+</EMBED> </td>
+</tr>
+</table> </td>-->
+						</tr>							
+					</table>
+				</td>				
+			</tr>
+			<tr>
+			    <td>
+					   <table cellpadding="0" cellspacing="0" border="0" width="980">
+						    <tr>
+								  <td width="50"></td>
+									<td><HTML>
+<HEAD>
+<TITLE>Untitled-1</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=euc-kr">
+</HEAD>
+<BODY BGCOLOR=#FFFFFF LEFTMARGIN=0 TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0>
+<!-- ImageReady Slices (Untitled-1) -->
+<IMG SRC="../images/new_main/menu.gif" WIDTH=800 HEIGHT=79 BORDER=0 ALT="" USEMAP="#Untitled_1_Map">
+<MAP NAME="Untitled_1_Map">
+<AREA SHAPE="rect" ALT="" COORDS="668,52,726,75" HREF="/sub/sub_board_list_history.asp">
+<AREA SHAPE="rect" ALT="" COORDS="515,53,579,75" HREF="/sub/sub_board_list.asp?Action=list&strBoardID=tnk_img&mcode=5">
+<AREA SHAPE="rect" ALT="" COORDS="376,54,425,74" HREF="/sub/sub_board_list.asp?Action=list&strBoardID=bosang&mcode=3">
+<AREA SHAPE="rect" ALT="" COORDS="201,19,304,53" HREF="/neo_main.asp">
+<AREA SHAPE="rect" ALT="" COORDS="112,53,166,74" HREF="/sub/sub_board_list.asp?Action=list&strBoardID=TSchedule&mcode=1">
+<AREA SHAPE="rect" ALT="" COORDS="48,53,101,73" HREF="/sub/sub_board_list.asp?Action=list&strBoardID=Notice&mcode=1">
+</MAP>
+<!-- End ImageReady Slices -->
+</BODY>
+</HTML>
+									</td>
+								</tr>
+						 </table>
+					</td>
+								
+			</tr>		
+			<tr>
+								
+				<td>
+					<table width="100%" border="0"  height="0" cellspacing="0" cellpadding="0" >
+						
+						<tr>
+							<td width="50"></td>
+							<td bgcolor="" height="1">
+								<table width="800"  cellspacing="0" cellpadding="0" border="0" >																
+									<tr>													
+										<td width="800">
+										<!-- Body START -->
+										
+											<table cellpadding="0" cellspacing="0" border="0" width="800" >
+												<tr>
+													<td>
+														<!-- 외곽 TABLE START -->
+														<table width="800" cellpadding="0" cellspacing="0" border="1"   bordercolor="#e7e7e">
+															<tr>
+																<!-- 내부 TABLE START -->
+																<td>
+													  <table width="800" cellpadding="0" cellspacing="0" border="0" > 
+													  	<tr>
+													  		<td height="6"></td>
+													  	</tr>
+													  	<tr>
+													  		<td align="left">
+													  		<!-- 공지사항 Title START-->
+													  		<IMG SRC="../images/new_main/title/new_notice.jpg" WIDTH=400 HEIGHT=37 BORDER=0 ALT="" USEMAP="#new_notice_Map">
+													  		<!-- 공지사항 END -->
+													  		</td>
+													  		<td></td>
+													  	  <td>
+													  	  <!-- 기사 배너 시작 -->
+													  	  <table width="330" border="0" cellspacing="0" cellpadding="0" align="center"> 																		 
+													  	  	<tr> 
+																		   <td> 
+																		      <div id="scrollstagetpl"> 
+																			        <div id="scrollstage"> 
+																			        	
+																			        </div> 
+																			    </div> 
+
+																		    <!--<div id="scrollBtn"> 
+																		        <a class="prev" href="javascript:scrollCtrl.setCourse('top');" title="위로">[▲]</a> 
+																		        <a class="next" href="javascript:scrollCtrl.setCourse('down');" title="아래로">[▼]</a> 
+																		    </div>--> 
+																		    <div id="debug"></div> 
+																		    <script type="text/javascript"> 
+																		        var scrollCtrl    = new ScrollControl('scrollstage', {inteval:30,stop:3000,height:'20'}); 
+																		    </script>  
+																		   </td>        
+																		  </tr> 
+																		  
+																		</table> 
+													  	  <!-- 기사 배너 END -->
+													  	  </td>
+													  	<tr><td>&nbsp;<img src="../images/new_main/line/dot_line.jpg" width="390" height="3"></td></tr>		
+													  	<tr>
+													  		
+													  		<td>
+														  	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_notice.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=938&mcode=1"><font color="black">2011년 타히티안 노니 글로벌 이벤트</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-02-09
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_notice.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=937&mcode=1"><font color="black">2011년 1월 백데이트 주문 마감</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-31
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_notice.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=936&mcode=1"><font color="black">2011년 2월 커미션 일정</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-31
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_yun.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=935&mcode=1"><font color="black">대사업자 공지문</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-27
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_notice.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=934&mcode=1"><font color="black">설날 연휴 배송안내</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-24
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_pro.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=933&mcode=1"><font color="black">제이드 리트리트 참가 특별 프로모션</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-24
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_pro.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=932&mcode=1"><font color="black">설날 리더 프로모션 안내</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-24
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_notice.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=930&mcode=1"><font color="black">타히티안 노니 코리아 기사 (네트워크 신문)</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-13
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_notice.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=929&mcode=1"><font color="black">유통데일리 타히티안 노니 코리아 기사</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-13
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_notice.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=928&mcode=1"><font color="black">파이낸셜 뉴스 보도자료</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-13
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_notice.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=927&mcode=1"><font color="black">2011년 오토쉽 주문 마감 공지 사항</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-13
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																	
+																
+																<table style="width:400px;" border="0" valign="top" cellpadding="2" cellspacing="2">
+																		<tr>
+																			
+																			<td width="400">
+																				
+																				<img src="../board/img/clip/icon_notice.gif" align="absmiddle">
+																																								
+																				&nbsp;&nbsp;<!--<a href="sub_main.asp?id=notice&mode=view&idx=&page=1" style="text-decoration:none">-->
+																				<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=926&mcode=1"><font color="black">신규 브로슈어 판매 실시</font></a>
+																			
+																			
+																			
+																			</td>
+																			<td width="80" align="right">2011-01-13
+																		</tr>
+																		
+																	</table>
+																	<table>														
+																			<tr><td align="center"><img src="../images/new_main/line/dot_line.jpg" width="390"></td></tr>
+																		</table>
+																		
+													  	  </td>
+													  	  <td bgcolor="#e7e7e" border="1" width="1"></td>
+													  	 
+													  	  <td width="350" valign="top" border="0">
+													  	  	<!-- 사이드 START -->
+													  	  	<table width="380" cellpadding="0" cellspacing="0" border="0" valign="top" >			
+													  	  											  	  															  	  													  	  		
+													  	  		<tr>
+													  	  			<td align="center" valign="top">
+													  	  				<table cellpadding="0" cellspacing="0" border="0" >
+													  	  					
+													  	  					<tr>
+													  	  				  	<td align="center">												  	  														  	  				
+													  	  				     <!--<a href="/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=167&mcode=1"><img src=../images/new_main/banner_las.gif border="0"></a>-->
+													  	  				    </td>
+													  	  				  </tr>
+													  	  				  <tr>
+													  	  				  	<!--<td align="center">
+													  	  				  		<embed src="../upload/Disney.wmv" stye="Filter:wave(strengh=1,lightstrength=50,add=1,freq=1)" width="335" height="220"  showtracker="false", showpositioncontrols="false", showcontrols="0" volume="0" showaudiocontrols="false" autosize="0"  loop="true"></embed>
+													  	  				  		<!--<OBJECT classid="clsid:22D6F312-B0F6-11D0-94AB-0080C74C7E95" width="335" height="220">
+																						  <PARAM NAME="Filename" VALUE="../upload/Disney.wmv">
+																						  <param name="ClickToPlay" value="true">
+																						  <param name="AutoSize" value="false">
+																						  <param name="AutoStart" value="true">
+																						  <param name="ShowControls" value="false">
+																						  <param name="ShowAudioControls" value="false">
+																						  <param name="ShowDisplay" value="false">
+																						  <param name="ShowTracker" value="false">
+																						  <param name="ShowStatusBar" value="false">
+																						  <param name="EnableContextMenu" value="false">
+																						  <param name="ShowPositionControls" value="false">
+																						  <param name="ShowCaptioning" value="false">
+																						  <param name="AutoRewind" value="true">
+																						  <param name="Enabled" value="true">
+																						  <param name="EnablePositionControls" value="true">
+																						  <param name="EnableTracker" value="true">
+																						  <param name="PlayCount" value="-1">
+																						  <param name="SendWarningEvents" value="true">
+																						  <param name="SendErrorEvents" value="true">
+																						  <param name="SendKeyboardEvents" value="false">
+																						  <param name="SendMouseClickEvents" value="false">
+																						  <param name="SendMouseMoveEvents" value="false">
+																						  <param name="ShowGotoBar" value="false">
+																						  <param name="TransparentAtStart" value="false">
+																						  <param name="Volume" value="0">
+																						 </OBJECT>
+																					 	</td>-->
+																					  <td align="center">
+																					  	<a href="http://www.tnknews.co.kr/sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=783&mcode=1"><img src="../images/new_main/banner_0226.gif" border="0">
+																					  	</td>
+																					  	
+													  	  				  </tr>
+													  	  					<tr>
+													  	  						<td  align="center">													  	  				
+													  	  				     <!--<img src=../images/new_main/new_order.jpg border="0" style=cursor:hand; onClick="MM_openBrWindow('../email/email.asp','a','width=450,height=600')">-->
+													  	  				    <!--<a href="../sub/sub_board_list.asp?Action=view&strBoardID=Notice&intSeq=754&mcode=1"><img src="../images/new_main/jeju.gif"></a>-->
+													  	  				    <!--<img src="../images/new_main/menu/n3_banner.gif" onclick="ClickTD();" style="cursor:hand" >-->
+													  	  				    <!--<img src="../images/new_main/sp_banner1.gif" onclick="ClickTD();" onmouse="hand">-->
+													  	  				    </td>
+													  	  				  </tr>
+													  	  				  <!--<tr>
+													  	  				  	<td>											  	  														  	  				
+													  	  				     <a href="http://viewer.zmags.com/showmag.php?mid=shrdd&preview=1&_x=1#/page0/" target="_new"><img src=../images/new_main/new_catalog1.jpg border="0"></a>
+													  	  				    </td>
+													  	  				  </tr>-->
+													  	  				  <tr>
+																	  	  	 	<td >
+																	  	  	 		<table  border="0">
+																	  	  	 			<tr>
+																	  	  	 				<td width="26"></td>
+																	  	  	 				<td width="130">
+																	  	  	 					<a href="http://viewer.zmags.com/showmag.php?mid=shrdd&preview=1&_x=1#/page0/" target="_new""><img src=../images/new_main/title/catalog_081029.jpg border="0"></a>
+																	  	  	 				</td>
+																	  	  	 				<td width="1"></td>
+																	  	  	 				<td  width="130" >													  	  	 					
+																	  	  	 					 <a href="http://viewer.zmags.com/showmag.php?mid=wwtdgf&preview=1&_x=1#/page0/" target="_new""><img src=../images/new_main/title/company_081029.jpg border="0"></a>													  	  	 					
+																	  	  	 				</td>
+																	  	  	 				<td width="23"></td>
+																	  	  	 			</tr>													  	  	 			
+																	  	  	 		</table>
+																	  	  	 		
+																	  	  	 	</td>
+																	  	  	</tr>			
+													  	  				</table>
+													  	  		</td>
+													  	  	 </tr>													  	  	 
+													  	  	 <tr>
+													  	  	 	<td align="center">
+													  	  	 		<table width="380" border="0">
+													  	  	 			<tr>
+													  	  	 				<td width="26"></td>
+													  	  	 				<td width="130">
+													  	  	 					<a href="/sub/sub_board_list1.asp"><img src=../images/new_main/hall_banner.gif border="0"></a>
+													  	  	 				</td>
+													  	  	 				<td width="1"></td>
+													  	  	 				<td  width="130" >													  	  	 					
+													  	  	 					 <a href="/sub/sub_board_list.asp?Action=list&strBoardID=TSchedule&mcode=1"><img src=../images/new_main/new_schedule.jpg border="0"></a>													  	  	 					
+													  	  	 				</td>
+													  	  	 				<td width="23"></td>
+													  	  	 			</tr>													  	  	 			
+													  	  	 		</table>
+													  	  	 	</td>
+													  	  	</tr>			
+													  	    </table>
+													  	  	<!-- 사이드 END -->
+													  	  	</td>
+													  	</tr>
+													  
+													  	<tr>
+			 													<td>
+			 													<!--스폰서 START -->
+			 													
+
+<table cellpadding="0" cellspacing="0" width="400" height="40" border="0">
+  <tr>
+		<td><IMG SRC="../images/new_main/title/new_hongbo.jpg" WIDTH=400 HEIGHT=37 BORDER=0 ALT="" USEMAP="#new_hongbo_Map"></td>
+	</tr>
+	<tr>
+		<td valign="top">&nbsp;&nbsp;<img src="../images/new_main/line/dot_line_green.jpg" width="390"></td>
+	</tr>
+</table>
+<table cellpadding="0" cellspacing="0" width="400" height="160" border="0">	
+	<tr>		
+		<td>
+			<table width="110" height="155" cellpadding="0" cellspacing="0" border="0">
+				<tr>					
+					<td>
+					&nbsp;&nbsp;<a href="/sub/sub_board_list.asp?Action=view&strBoardID=sponsor&intSeq=141&mcode=1"><img src="../images/main/sponsor/g.jpg"  width="110" height="155" align="absmiddle"></a>
+					</td>
+				</tr>
+			</table>
+		</td>
+		<td width="30"></td>
+		<td>
+			<table width="275"  cellpadding="0" cellspacing="0" border="0" valign="top">
+				<tr>
+					<td height="5"></td>
+				</tr>
+				<tr>
+					<td class="s_title" valign="top"><a href="/sub/sub_board_list.asp?Action=view&strBoardID=sponsor&intSeq=141&mcode=1">Lang Ping                               </a>&nbsp;<font size="2" style="돋움"><a href="/sub/sub_board_list.asp?Action=view&strBoardID=sponsor&intSeq=141&mcode=1">(랑 핑)</a></font></td>
+				</tr>
+				<tr>
+					<td height="5"></td>
+				</tr>
+				<tr>
+					<td valign="top" class="s_s_title">
+						&nbsp;&nbsp;-&nbsp;<a href="/sub/sub_board_list.asp?Action=view&strBoardID=sponsor&intSeq=141&mcode=1">미국 여자 국가대표 감독                           </A>
+					</td>
+				</tr>
+				<tr>
+					<td height="10"></td>
+				</tr>
+				<tr>
+					<td height="120" valign="top"><font color="#535455" style="line-height:130%"><a href="/sub/sub_board_list.asp?Action=view&strBoardID=sponsor&intSeq=141&mcode=1">“나는 합숙 훈련 동안에는 노니 주스 1리터 병을 이용합니다.<br> 보통 하루 12시간 정도 일을 하는데, 집에 돌아 온 후에는 지쳐서 아무 일도 할 수가 없었습니다. 하지만 타히티안 노니 주스를 마신 후부터는 집에 와서도 에너지가 넘칩니다.” 
+...</a></font>
+					</td>
+				</tr>
+						
+			</table>
+		</td>
+		
+	</tr>
+</table>
+		
+					
+<MAP NAME="new_hongbo_Map">
+<AREA SHAPE="rect" ALT="" COORDS="354,0,398,37" HREF="/sub/sub_board_list.asp?Action=list&strBoardID=sponsor&mcode=1">
+<AREA SHAPE="rect" ALT="" COORDS="57,0,140,37" HREF="/sub/sub_board_list.asp?Action=list&strBoardID=sponsor&mcode=1">
+</MAP>			
+			 												  <!--스폰서 END -->
+			 													</td>
+			 													
+			 													<td bgcolor="#e7e7e" border="1" width="1"></td>
+			 													<td valign="top">
+													  	  	<!-- 회원검색 START -->
+													  	  	
+<table cellpadding="0" cellspacing="0" width="380" border="0">
+  <tr>
+		<td valign="top"><IMG SRC="../images/new_main/title/new_search.jpg" WIDTH=380 HEIGHT=37 BORDER=0 ALT="""></td>
+	</tr>
+	<tr>
+		<td valign="top">&nbsp;&nbsp;<img src="../images/new_main/line/dot_line_green.jpg" width="390"></td>
+	</tr>
+</table>
+<form action="../neo_main.asp" method="POST">												
+																		<table class="loginbox2" cellspacing="0" cellpadding="3" border="0" align="center">
+													
+																			<tr>
+																				<td colspan="2"><b style="font-size:14px;">IPC 검색 :</b>
+																					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+																					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+																					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+																					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+																					<font color="1B83BD">10-11-16 updated</font></td>
+																			
+																			</tr>									
+																			<tr>
+																				<td style="width:80px; font-size:12px;">
+																				주민번호:
+																				</td>
+																				<td>																	
+																				<input type=text  name="sn1" size="6" maxlength="6" style="width:80px; font-size=9pt; border:#CCCCCC 1px solid; align="left" onKeypress="onlyNumber();" onblur="if(this.value !=''){chkPatten(this)}">
+				
+																				-
+																				<input type="password"  name="sn2" size="7" maxlength="7" style="width:80px; font-size=9pt; border:#CCCCCC 1px solid; align="left" onKeypress="onlyNumber();" onblur="if(this.value !=''){chkPatten(this)}">
+																				</td>
+																			</tr>
+																			<tr>
+																				<td style="width:80px; font-size:12px;">
+																				이 름 :
+																				</td>
+																				<td>
+																				<input type=text  name="name" size="6" maxlength="6" style="width:80px; font-size=9pt; border:#CCCCCC 1px solid; align="left">&nbsp;&nbsp;&nbsp;
+																				
+																				<input type="image" id="submit" value="회원조회"  name="B1" src="../images/main/search.gif" width="60" height="18" border="0" align="top">
+																				</td>			
+																			</tr>
+																			
+																		  
+																		</table>
+																		
+																	</form>
+													  	  	<!-- 회원검색 END -->	
+													  	  	
+													  	  	</td>	
+			 												</tr>	
+													  </table>
+													</td>		
+																								
+ 												</tr>
+ 																						
+											</table>
+										</td>										
+									<!-- 내부 TABLE END -->
+									</tr>
+								</table>
+								<!-- 외곽 TABLE END -->
+										<td width="180">
+											<div id=float_banner style="position:absolute; left:855; top:105;">
+
+ 
+
+												 <!-- 배너시작 -->
+												 <table border=0 cellspacing=0 cellpadding=0 align=right width="100%">
+												 <tr><td width=100% valign=top>
+												  <table width=100% align=center border=0 cellspacing=0 cellpadding=4>
+												  <!--<tr><td><img src="../images/new_main/side_banner1.gif" WIDTH=70 HEIGHT=165 BORDER=0 ALT="" USEMAP="#side_banner1_Map"></td></tr>
+                          -->
+                          <tr>
+                          	<td>
+                          		<a href="http://www.nonioffice.com" target="_new"><img src="../images/new_main/nonioffice.gif"></a>                          
+                          	  <!--<a HREF="http://viewer.zmags.com/publication/a806c72b" target="_new"><img src="../images/new_main/rules.gif"></a> -->
+                          	  <img src="../images/new_main/email_order.gif" style=cursor:hand; onClick="MM_openBrWindow('../email/email.asp','a','width=450,height=600')">
+                          	  <!--<img src="../images/new_main/sms_order.gif">-->
+                           </td>
+                          </tr>
+												  </table>
+												 </td></tr>
+												 </table>
+												
+												 <!-- 배너끝 -->
+												
+												
+												
+												</div>
+										</td>
+									</tr>
+									
+								</table>								
+							</td>	
+							
+						</tr>
+							      
+					</table>		      
+     </table>
+		
+		<tr>
+	
+ <td>
+  <!-- bottom START -->
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="/images/main/neo_bottom.gif" height="100">
+  <!-- bottom END -->
+ </td>
+</tr>	
+	</body>
+</html>
+<MAP NAME="new_notice_Map">
+<AREA SHAPE="rect" ALT="" COORDS="53,0,135,37" HREF="/sub/sub_board_list.asp?Action=list&strBoardID=Notice&mcode=1">
+<AREA SHAPE="rect" ALT="" COORDS="354,0,400,37" HREF="/sub/sub_board_list.asp?Action=list&strBoardID=Notice&mcode=1">
+</MAP>
+<MAP NAME="side_banner1_Map">
+<AREA SHAPE="rect" ALT="" COORDS="3,91,67,163" HREF="http://viewer.zmags.com/publication/a806c72b" target="_new">
+<AREA SHAPE="rect" ALT="" COORDS="0,26,68,86" HREF="http://www.nonioffice.com" target="_new">
+</MAP>

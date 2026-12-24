@@ -1,0 +1,336 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+	<head>
+		<title>ASC Freedom</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+		<link rel="shortcut icon" href="./favicon.ico">
+		<link href="stylesheets/stylesheet.css" rel="stylesheet" type="text/css">
+
+		<script type="text/javascript" src="/scripts/jquery-1.4.2.min.js"></script>
+		<script type="text/javascript" src="/scripts/jquery.media.js"></script>
+		<script type="text/javascript" src="/scripts/jquery-latest.pack.js"></script>
+
+		<script>
+			$(document).ready(function() {
+				$(".score_table:even").css( { "background-color" : "#ffdb6f", "font-size" : "14px" } );
+				$(".score_table:odd").css( { "background-color" : "#ffffff", "font-size" : "14px" } );
+				$(".gameMenu").css( { "font-family" : "Georgia, Times New Roman, Times, serif", "font-size" : "10pt", "font-weight" : "bold", "color" : "#ffffff", "text-decoration" : "none" } );
+				$(".ageSelection").css( { "background-color" : "black" } );
+				$(".player").css( { "font-family" : "Georgia, Times New Roman, Times, serif", "font-size" : "14pt", "font-weight" : "bold", "color" : "black", "text-decoration" : "none", "text-alignment" : "center" } );
+				$(".header").css( { "font-family" : "Georgia, Times New Roman, Times, serif", "font-size" : "16pt", "font-weight" : "bold", "color" : "white", "background-color" : "black", "text-decoration" : "none", "text-alignment" : "center" } );
+
+				// Select all the <a> tag with name equal to modal.
+
+				$('a[name=modal]').click(function(e) {
+					// Cancel the link behavior.
+
+					e.preventDefault();
+
+					// Get the <a> tag.
+
+					var	id = $(this).attr('href');
+
+					// Get the screen height and width.
+
+					var	maskHeight = $(document).height();
+ 					var	maskWidth = $(window).width();
+
+					// Set height and width to mask to fill up the whole screen.
+
+					$('#mask').css({ 'width' : maskWidth, 'height' : maskHeight });
+
+					// Transition effect
+
+					$('#mask').fadeIn(1000);
+					$('#mask').fadeTo("slow", 0.8);
+
+					// Get the window height and width.
+
+					var	winH = $(window).height();
+					var	winW = $(window).width();
+
+					// Set the popup window to center.
+
+					$(id).css('top',  winH / 2 - $(id).height() / 2);
+					$(id).css('left', winW / 2 - $(id).width() / 2);
+
+					// Transition effect
+
+					$(id).fadeIn(2000);
+				});
+
+				// If close button is clicked.
+
+				$('.window .close').click(function(e) {
+					// Cancel the link behavior.
+
+					e.preventDefault();
+
+					$('#mask').hide();
+					$('.window').hide();
+				});
+
+				// If mask is clicked.
+
+				$('#mask').click(function() {
+					$(this).hide();
+					$('.window').hide();
+				});
+			});
+		</script>
+	</head>
+
+	<body>
+		<style type="text/css">
+			.slideshow { height:180px; width:180px; margin:auto; position:absolute; left:700; top:0; }
+			.slideshow img { padding:5px; background-color:#000000; }
+		</style>
+
+		<script type="text/javascript" src="scripts/jquery.cycle.all.latest.js"></script>
+
+		<script type="text/javascript">
+			$(document).ready(function() {
+				// Choose your transition type (i.e. fade, scrollUp, shuffle, etc.)
+
+				$('.slideshow').cycle({ fx : 'toss' });
+			});
+		</script>
+
+		<div id="banner">
+			<br />
+			<a href="/" style="color: black; text-decoration: none;"><img src="images/asc_banner.gif" alt=""></a>
+
+			<div class="slideshow">
+				<img src="images/banner/abbi.jpg" width="180" height="115" />
+				<img src="images/banner/chuck.jpg" width="180" height="115" />
+				<img src="images/banner/emilyF.jpg" width="180" height="115" />
+				<img src="images/banner/emilyR.jpg" width="180" height="115" />
+				<img src="images/banner/grace.jpg" width="180" height="115" />
+				<img src="images/banner/gus.jpg" width="180" height="115" />
+				<img src="images/banner/haley.jpg" width="180" height="115" />
+				<img src="images/banner/laurenP.jpg" width="180" height="115" />
+				<img src="images/banner/laurenS.jpg" width="180" height="115" />
+				<img src="images/banner/lindsay.jpg" width="180" height="115" />
+				<img src="images/banner/lizzy.jpg" width="180" height="115" />
+				<img src="images/banner/nastassia.jpg" width="180" height="115" />
+				<img src="images/banner/oey.jpg" width="180" height="115" />
+				<img src="images/banner/olivia.jpg" width="180" height="115" />
+				<img src="images/banner/rayven.jpg" width="180" height="115" />
+				<img src="images/banner/stephanie.jpg" width="180" height="115" />
+				<img src="images/banner/sydney.jpg" width="180" height="115" />
+				<img src="images/banner/taylor.jpg" width="180" height="115" />
+			</div>
+		</div>
+		<div id="left_nav">
+			<table border="2" cellspacing="2" cellpadding="2">
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php" class="navigation">Home</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=coaches" class="navigation">Coaches</a>
+					</td>
+				</tr>
+
+				<!--
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=teamProgram" class="navigation">Team Program</a>&nbsp;
+					</td>
+				</tr>
+				-->
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=games&year=u13" class="navigation">Games</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=roster" class="navigation">Roster</a>
+					</td>
+				</tr>
+
+				
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=sponsors" class="navigation">Sponsors</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="webCalendar" target="_blank" class="navigation">Calendar</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="http://www.ashburnsoccer.net" target="_blank" class="navigation">ASC</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="http://www.wagsl.com/index.html" target="_blank" class="navigation">WAGS</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="http://www.vysa.com" target="_blank" class="navigation">VYSA</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="guestbook" class="navigation">Guestbook&nbsp;&nbsp;&nbsp;</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="checkCookies.php" class="navigation">Login&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>
+					</td>
+				</tr>
+			</table>
+
+			<table width="100%">
+				<tr>
+					<td align="center">
+						<a href="http://www.facebook.com/#!/pages/Ashburn-Freedom/133884473290050" target="_blank"><img src="/images/facebook.png" alt="Ashburn Freedom"></a>
+					</td>
+				</tr>
+
+				<tr>
+					<td align="center">
+						<a href="http://www.twitter.com/ascfreedom" target="_blank"><img src="/images/twitter.png" alt="Ashburn Freedom"></a>
+					</td>
+				</tr>
+
+				<tr>
+					<td align="center">
+						<a href="http://www.rockvillesoccer.com" target="_blank"><img src="/images/sterling-soccer.png" alt="Sterling Soccer"></a>
+					</td>
+				</tr>
+			</table>
+		</div>
+ 		<div id="coaches">
+			<table border="1" cellspacing="3" cellpadding="3">
+				<tr valign="top">
+					<td bgcolor="#D8D8D8">
+						<table cellpadding="10" cellspacing="10">
+							<tr>
+								<td>
+									<h1>Freedom Coaches</h1>
+
+									<p>
+										The Freedom&rsquo;s coaches bring with them not only a tremendous mix and wealth of soccer knowledge but also many years of
+										experience as coaches, teachers, mentors and parents of young children. We strive to cultivate a player&ndash;centered learning
+										environment that is:
+
+										<ul>
+											<li><span style="font-weight:bold;">developmentally appropriate</span></li>
+											<li>encourages <span style="font-weight:bold;">self discovery</span> and <span style="font-weight:bold;">creativity</span></li>
+											<li>provides <span style="font-weight:bold;">positive feedback</span> and <span style="font-weight:bold;">encouragement</span></li>
+											<li>focuses on <span style="font-weight:bold;">long&ndash;term individual player development</span></li>
+										</ul>
+
+										The combination of these factors shapes our coaching approach and philosophy, with the goal of providing players with a positive
+										environment in which they can develop their proficiency in the game towards lasting success and a life&ndash;long love for soccer.
+									</p>
+
+									<p>
+										<h3>COACH GUS DONOLO &ndash; HEAD COACH</h3>
+										<img src="images/coaches/gus_donolo.png" align="left" border="5" hspace="10">
+										<span style="font-weight:bold;">Gustavo Donolo (Gus)</span> &ndash; has played and taught soccer to children for most of his
+										life. Born in Argentina, Gus moved to Brazil at an early age where he learned to play the exciting, fast&ndash;paced and highly
+										skilled &ldquo;Brazilian Style&rdquo; soccer.</br>
+										</br>
+										Gus began playing soccer professionally at the age of 15 and quickly rose to the top ranks of South American soccer. He played
+										on top&ndash;rated first division teams in Brazil and Argentina and was consistently one of the top scorers in league and
+										tournament play. In addition, he played for Argentina&rsquo;s National Indoor Team and Brazil&rsquo;s National Beach Soccer
+										Team.</br>
+										</br>
+										Locally, Gus has served as the head coach for the Northern Regional Olympic Development Program (ODP) Boys U&ndash;19 team. He
+										has coached several NCSL teams and WAGSL teams in addition to training various select and travel teams (to include 10 State Cup
+										Final Four, 4 State Cup and 3 Region I championships).</br>
+
+										<ul>
+											<li>In 2004&ndash;2005 Gus also served as a coach for the Super Y League (SYL) Boys U&ndash;14.</li>
+											<li>In 2007 one of his U16 players was asked to join the U&ndash;17 national Men&rsquo;s team as their center back. This is an
+											elite group of 40 players groomed to participate in the U17 2007 World Cup and was sponsored entirely by US Soccer and Nike.
+											Congratulations to Gus and Soccer the Brazilian Way to place one of our players from VA in this program.</li>
+											<li>In 2007, three of Gus&rsquo; U17 boys were selected to the 2007 National ODP.</li>
+										</ul>
+
+										Gus&rsquo; current U15 Girls D1 WAGSL team accomplishments include the 2007 VYSA State Cup and Region I titles, attaining a
+										National #1 ranking in GotSoccer.com, were champions in 2009 and finalists in 2010 at the prestigious Disney Showcase tournament
+										and in 2009&ndash;2010 was selected to participate in the US Youth Soccer National League (U15 Girls). The USYS National League
+										is an extension of the highly successful US Youth Soccer Regional Leagues (US Youth Soccer Region I Premier League, Midwest
+										Regional League, Region III Premier League and Far West Regional League). The National League provides an avenue for teams to
+										play in meaningful matches against top competition from across the country for continued development and opportunities for
+										exposure at the next level. In addition to recruiting opportunities, National League teams compete for the league title and two
+										slots to the annual US Youth Soccer National Championships.</br>
+										</br>
+										In addition to Gus&rsquo; training efforts with the ASC Freedom during the 2009&ndash;2010 season, his U13 Girls team has also
+										qualified for the VYSA State Cup Final Four in Richmond.</br>
+										</br>
+
+										<div style="text-align:center;">
+											<a href="http://www.soccerfrombrazil.com" target="_blank">www.soccerfrombrazil.com</a>
+										</div>
+									</p>
+
+									<p>
+									</p>
+
+									<p>
+										<h3>COACH CHUCK KING - ASSISTANT COACH</h3>
+										<img src="images/coaches/chuck_king.png" align="left" border="5" hspace="10">
+										<span style="font-weight:bold;">COACHING EXPERIENCE</span></br>
+										</br>
+										<span style="font-weight:bold;">Loudoun Hotshots</span></br>
+										Loudoun Hotshots Head Coach 1999&ndash;2004</br>
+										Asst. Coach of the Loudoun Hotshots under Randy May 2005&ndash;2008</br>
+										Ranked Top 10 in the Nation 2008</br>
+										Placed 15 players into Division 1 College Programs</br>
+										One National, and several State and Regional ODP players</br>
+										</br>
+										<span style="font-weight:bold;">Herndon High School</span></br>
+										Herndon High School Girls Coaching Staff 2005&ndash;2009</br>
+										</br>
+										<span style="font-weight:bold;">Loudoun Storm</span></br>
+										Head Coach of the Loudoun Storm Select Team 2004&ndash;2006</br>
+										</br>
+										<span style="font-weight:bold;">ODP District Evaluator</span></br>
+										District ODP Evaluator for the Northern Region (VA) 2004, 2005</br>
+										</br>
+										<span style="font-weight:bold;">LICENSES</span>
+
+										<ul>
+											<li>USSF &ldquo;D&rdquo; Coaching License</li>
+											<li>NSCAA &ldquo;Regional&rdquo;</li>
+											<li>National Youth License</li>
+										</ul>
+
+										<span style="font-weight:bold;">COLLEGE:</span>
+
+										<ul>
+											<li>Played for Lynchburg College</li>
+											<li>MBA, James Madison University</li>
+										</ul>
+									</p>
+								</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</body>
+</html>

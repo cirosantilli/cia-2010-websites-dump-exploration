@@ -1,0 +1,501 @@
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head id="ctl00_Head1"><title>
+	iMIS 15 - Public
+</title><meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />
+        <style type="text/css">
+            .PageTasksPanel
+            {
+            	position: absolute;
+            	bottom: 30px;
+            	left: 2px;
+            	text-align: center;
+            }
+        </style>
+        <link rel="shortcut icon" href="/imispublic/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="icon" href="/imispublic/favicon.ico" type="image/vnd.microsoft.icon" />
+
+<script type="text/javascript">
+
+
+var gDocumentTitle;
+var gPostBackFormObject;
+var gWindowOnLoad;
+var gPostBackFormProcessSubmit;
+var gUserLanguage;
+var gWebRoot;
+var gAdminWebRoot;
+var gWebsiteKey;
+var gHKey;
+var gIsPostBack;
+
+
+__Document_Head_Init();
+
+
+
+
+function __Document_Head_Init()
+{
+	if (!__CookiesEnabled())
+	  window.location.href = 'http://member.ifmaworld.com/imispublic//NoCookies.html';
+
+	gDocumentTitle = document.title;
+	gPostBackFormObject = null;
+	gWindowOnLoad = new Array();
+	gPostBackFormProcessSubmit = true;
+	
+	var alertMessage = 'In your browser options, specify a language.';
+    if (alertMessage.length != 0)
+	    { alert(alertMessage); }
+
+	gUserLanguage = 'en-US';
+	
+	gWebRoot = '/imispublic';
+	gAdminWebRoot = gWebRoot + '/Admin';
+	gWebsiteKey = '00000000-0000-0000-0000-000000000000';
+	gHKey = '';
+	gIsPostBack = false;
+
+	__CloseDisposableWindow();
+
+	
+		document.oncontextmenu = __DisableContextMenu;
+	
+	
+}
+
+function __CloseDisposableWindow()
+{
+	if (__GetCookieValue("Asi.Web.Browser.DisposableWindow.Loaded") == "true")
+	{
+		var disposableWindow = window.open("", "Asi_Web_Browser_DisposableWindow", "width=1,height=1,top=9999,left=9999,resizable=no,scrollbars=no,location=no,directories=no,status=no,menubar=no,toolbar=no");
+		disposableWindow.close();
+		document.cookie = "Asi.Web.Browser.DisposableWindow.Loaded=false;path=/";
+	}
+}
+
+function __CookiesEnabled()
+{
+	if (__GetCookieValue("Asi.Web.Browser.CookiesEnabled") != "true")
+	{
+		document.cookie = "Asi.Web.Browser.CookiesEnabled=true;path=/";
+		if (__GetCookieValue("Asi.Web.Browser.CookiesEnabled") != "true") 
+			return false;
+	}
+	return true;
+}
+
+function __GetCookieValue(cookieName) 
+{
+	if (document.cookie != null)
+	{
+		var startPos = document.cookie.indexOf(cookieName + "=");
+		if (startPos < 0)
+			return null;
+		startPos += cookieName.length + 1;
+		var endPos = document.cookie.indexOf(";", startPos);
+		if (endPos == -1) 
+			endPos = document.cookie.length;
+		return unescape(document.cookie.substring(startPos, endPos));
+	}
+	return null;
+}
+
+function __WindowOnLoad() 
+{
+    var  ic = gWindowOnLoad.length;
+	for (var i = 1; i < ic; i++) 
+	{
+	    if (gWindowOnLoad[i] && gWindowOnLoad[i] != __WindowOnLoad) {
+		    gWindowOnLoad[i]();
+		}
+	}
+}
+function SetDocumentTitle(title) 
+{ 
+	gDocumentTitle = title; 
+}
+
+function CheckCommit(customMessage) 
+{
+	if (gPostBackFormObject != null)
+	{ 
+		if (__NeedCommit()) 
+		{
+			var confirmMessage = customMessage;
+			if (confirmMessage == null || confirmMessage == "") 
+			{
+				confirmMessage = "Continue without saving changes?";
+			}
+			return confirm(confirmMessage);
+		}
+	}
+	return true;
+}
+
+function __DisableContextMenu()
+{
+	var e = event.srcElement.tagName;
+	if (e)
+	{
+		if (e.toUpperCase() == "INPUT" || e.toUpperCase() == "TEXTAREA")
+        {
+			event.returnValue = true;
+			return true;
+        }
+	}	
+	event.returnValue = false;
+	return false;
+}
+</script>
+<meta content="text/html; charset=UTF-8" http-equiv="CONTENT-TYPE" /><meta name="content-language" content="EN" /><meta name="audience" content="ALL" /><meta name="rating" content="General" /><meta name="distribution" content="Global, Worldwide" /><meta name="copyright" content="Advanced Solutions International, Inc." /><meta name="Author" content="Advanced Solutions International, Inc." /><link href="App_Themes/iMIS/01-iMIS.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/Calendar.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/CalendarSkin.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/Communities.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/Grid.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/Header.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/iMIS.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/Legacy.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/NavLeft.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/ObjectBrowser.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/Panel.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/Print.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/Public.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/WebParts.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/WelcomePage.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/zPanel.css" type="text/css" rel="stylesheet" /><link href="App_Themes/iMIS/zPublicFacing.css" type="text/css" rel="stylesheet" /><link href="/iMISpublic/WebResource.axd?d=qPKeyD-h4DzYno2dLKLRkGlHIRTVHrTr5m5-Oq7IZTYSmOCiCfaNr_tobTc5fHNn0&amp;t=633921625940000000" type="text/css" rel="stylesheet" class="Telerik_stylesheet" /><link href="/iMISpublic/WebResource.axd?d=qPKeyD-h4DzYno2dLKLRkGlHIRTVHrTr5m5-Oq7IZTZv6c3L0-mgWV-7QEYvoW1I0&amp;t=633921625940000000" type="text/css" rel="stylesheet" class="Telerik_stylesheet" /><link href="/iMISpublic/WebResource.axd?d=qPKeyD-h4DzYno2dLKLRkGlHIRTVHrTr5m5-Oq7IZTZ4e8Q5jmxl_khL3FvFl6CiVBTWRIWN_PbmMcnSeYnOoQ2&amp;t=633921625940000000" type="text/css" rel="stylesheet" class="Telerik_stylesheet" /></head>
+    <body>
+	<form name="aspnetForm" method="post" action="Default.aspx" id="aspnetForm">
+<input type="hidden" name="TemplateUserMessagesID" id="TemplateUserMessagesID" value="ctl00_TemplateUserMessages_ctl00_Messages" />
+<input type="hidden" name="PageIsDirty" id="PageIsDirty" value="true" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTAzMTAzNDcxMQ9kFgJmD2QWAgIDD2QWDgITD2QWAgIBDzwrAA0CAA8WAh4LXyFEYXRhQm91bmRnZAwUKwAEBWMwOjAsMDoxLDA6MiwxOjIsMDoyLDE6MiwwOjIsMToyLDA6MiwwOjMsMTozLDA6MywxOjMsMDozLDE6MywwOjMsMTozLDA6MywxOjMsMDozLDE6MywwOjMsMTozLDA6MywxOjMUKwACFg4eBFRleHQFEE1lbWJlciBEaXJlY3RvcnkeBVZhbHVlBRBNZW1iZXIgRGlyZWN0b3J5HgtOYXZpZ2F0ZVVybAUfL2lNSVNwdWJsaWMvQ29yZS9kaXJlY3RvcnkuYXNweB4HRW5hYmxlZGceClNlbGVjdGFibGVnHghEYXRhUGF0aAUkNDMyMWMwMDEtZTk5OS00M2ZhLWIzZGQtMGU1MTVmMjI5MTI4HglEYXRhQm91bmRnZBQrAAIWDh8BBRNFdmVudHMgUmVnaXN0cmF0aW9uHwIFE0V2ZW50cyBSZWdpc3RyYXRpb24fAwUjL2lNSVNwdWJsaWMvQ29yZS9FdmVudHMvRXZlbnRzLmFzcHgfBGcfBWcfBgUkZWExNjkxY2QtMjdkZS00YWQ0LTg1ODUtMDRmOTA4ODYyOTlhHwdnZBQrAAIWDh8BBQ5NZW1iZXIgUHJvZmlsZR8CBQ5NZW1iZXIgUHJvZmlsZR8DBS0vaU1JU3B1YmxpYy9Db3JlL0FjY291bnRNYW5hZ2VtZW50L0luZGV4LmFzcHgfBGcfBWcfBgUkOTg1MWFjOTItZTY2ZS00YjM2LThiZGEtOTAyMDQ2YTFlNTc5HwdnZGQCFQ8WAh4HVmlzaWJsZWgWAgIBD2QWAgIBD2QWAgIBDzwrAAkBAA8WAh4NTmV2ZXJFeHBhbmRlZGdkZAIhD2QWBAIDDw8WAh8IZ2QWAgIBD2QWBGYPDxYGHghDc3NDbGFzcwUVUGFuZWxIZWFkIENvbGxhcHNpYmxlHgdUb29sVGlwBSBDbGljayB0byBjb2xsYXBzZS9leHBhbmQgTG9nIE9uLh4EXyFTQgICZBYCZg8PFgYfAQUGTG9nIE9uHwoFClBhbmVsVGl0bGUfDAICZGQCAg8WEB4NQ29sbGFwc2VkVGV4dAUEU2hvdx4OQ29sbGFwc2VIZWlnaHQCAR4RQ29sbGFwc2VDb250cm9sSUQFD0xvZ09uUGFuZWxfSGVhZB8EZx4PRXhwYW5kQ29udHJvbElEBQ9Mb2dPblBhbmVsX0hlYWQeEFN1cHByZXNzUG9zdEJhY2tnHgtUZXh0TGFiZWxJRAUXTG9nT25QYW5lbF9Db2xsYXBzZVRleHQeDEV4cGFuZGVkVGV4dAUESGlkZWQCBQ9kFgRmDw8WBh8KBRVQYW5lbEhlYWQgQ29sbGFwc2libGUfCwUhQ2xpY2sgdG8gY29sbGFwc2UvZXhwYW5kIFdlbGNvbWUuHwwCAmQWAmYPDxYGHwEFB1dlbGNvbWUfCgUKUGFuZWxUaXRsZR8MAgJkZAICDxYQHw0FBFNob3cfDgIBHw8FE1dlbGNvbWVNZXNzYWdlX0hlYWQfBGcfEAUTV2VsY29tZU1lc3NhZ2VfSGVhZB8RZx8SBRtXZWxjb21lTWVzc2FnZV9Db2xsYXBzZVRleHQfEwUESGlkZWQCJw8PFgIfCGhkZAIvDw8WAh4XRW5hYmxlQWpheFNraW5SZW5kZXJpbmdoZGQCMA8PFgIfFGhkZAIxDw8WAh8UaGQWBmYPDxYCHxRoZGQCAQ8PFgIfFGhkZAICDw8WAh8UaGRkGAEFHl9fQ29udHJvbHNSZXF1aXJlUG9zdEJhY2tLZXlfXxYIBRhjdGwwMCRMb2dpblN0YXR1czEkY3RsMDEFGGN0bDAwJExvZ2luU3RhdHVzMSRjdGwwMwUlY3RsMDAkVGVtcGxhdGVCb2R5JExvZ2luU3RhdHVzMSRjdGwwMQUlY3RsMDAkVGVtcGxhdGVCb2R5JExvZ2luU3RhdHVzMSRjdGwwMwULY3RsMDAkY3RsMTcFE2N0bDAwJEdlbmVyaWNXaW5kb3cFE2N0bDAwJE9iamVjdEJyb3dzZXIFGWN0bDAwJE9iamVjdEJyb3dzZXJEaWFsb2fBD/UileNpYYLG7Z/cPBlwNa+I+g==" />
+
+
+<script src="/imispublic/AsiCommon/Scripts/ASICommon.js" type="text/javascript"></script>
+<script src="/imispublic/AsiCommon/Scripts/ASIUtility.js" type="text/javascript"></script>
+<script src="/imispublic/AsiCommon/Scripts/ContentManagement.js" type="text/javascript"></script>
+<script src="/imispublic/AsiCommon/Scripts/Debug.js" type="text/javascript"></script>
+<script src="/imispublic/AsiCommon/Scripts/System.js" type="text/javascript"></script>
+<script src="/imispublic/AsiCommon/Scripts/Asi.Web.MasterPageBase.js" type="text/javascript"></script>
+<script src="/iMISpublic/WebResource.axd?d=A00jjWGobb-LTBofhkDTSg2&amp;t=633750334290014532" type="text/javascript"></script>
+<script src="/imispublic/AsiCommon/Scripts/Asi.Web.PanelTemplateControl.js" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=0s528smVd-czJhkUVneF_P5Sq8ifR4V-SQDkdRGfOA3QNKJiJ7dT0F9SPUNu4-2CHmA7n_eN8IRkWBsF8Q5BVDHUyu5-b4XnF8oqcKzWb941&amp;t=ffffffffc365ec2f" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<script src="/iMISpublic/ScriptResource.axd?d=XpDe-fZidTVkNpFTGR_lava9A5mVPkrj4bxtmFuOhERuHA46O0HHGkkGRVlOnwXb0&amp;t=3959ecf9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XpDe-fZidTVkNpFTGR_lajTDTq5nmfepdRTEY_0pfSo8ehNANwVEctFv-KP4TlNj0&amp;t=3959ecf9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XpDe-fZidTVkNpFTGR_lava9A5mVPkrj4bxtmFuOhERYrFsZ1RHWNgqjyZ0XH1ksbyNFxSmP9znoyCJD0Rkd4A2&amp;t=3959ecf9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XpDe-fZidTVkNpFTGR_lava9A5mVPkrj4bxtmFuOhESSSGcjOandyEN4ysMSCzK82XhttzxKwu-EUehoOVRivQ2&amp;t=3959ecf9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XpDe-fZidTVkNpFTGR_lava9A5mVPkrj4bxtmFuOhETqxpGqOkkLpbPCdGHtjC6raAnezqm1JciLt-RaG3Zacg2&amp;t=3959ecf9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XpDe-fZidTVkNpFTGR_lava9A5mVPkrj4bxtmFuOhESDnKzvHn3RztYrrenDaPfObNYaqVFz8J_HdMPvLSISOe5LijN26uLrxfukqBu_p4w1&amp;t=3959ecf9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XpDe-fZidTVkNpFTGR_lahh5OE75gtxDxHxGqPWF009nLprgXmQDQNu1el4C3p50O0RpNdphafqN9Yg3flVhgQ2&amp;t=3959ecf9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XpDe-fZidTVkNpFTGR_lahh5OE75gtxDxHxGqPWF00_oNQ1_AeZd9_2PS-N8iWanB8A7keUVjxyDzy1Iircw3g2&amp;t=3959ecf9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XqOCHk8NXG6B1r1IbXs01S4dnhNqj2NAnLgbgCUpQx_Xa3QLMKSDCMwqyFEtYsMDt4vIui2Rrc-i_xoLUKX7TQ2&amp;t=27fbb2f9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XqOCHk8NXG6B1r1IbXs01S4dnhNqj2NAnLgbgCUpQx_qeueenxjmMVMrUqzE8qPVcpgbeFsNkMQCJPtL12LM2Q2&amp;t=27fbb2f9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XqOCHk8NXG6B1r1IbXs01S4dnhNqj2NAnLgbgCUpQx-Mawki7yJ9_eooihmLFpdrohd6Rq7I2fuMwlLnix3rrw2&amp;t=27fbb2f9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XqOCHk8NXG6B1r1IbXs01S4dnhNqj2NAnLgbgCUpQx-WO1Y7jOqTzrp0XsZosQuCWZdo3OMMGYCC9PMOrPo7_GrKDsErDpMJvoCzjts4Ej81&amp;t=27fbb2f9" type="text/javascript"></script>
+<script src="/iMISpublic/ScriptResource.axd?d=XqOCHk8NXG6B1r1IbXs01S4dnhNqj2NAnLgbgCUpQx_Wn1C9iYDa4lrx9oHzbF8l_X-mYLdos5YqLnNjXl89MJ_GT2Oq-XxTc8wn01jC1cliIX5_h0fxghfRlGhEvJCo0&amp;t=27fbb2f9" type="text/javascript"></script>
+	    
+        <table style="width:100%; height:100%; vertical-align:top;" border="0" cellpadding="0" cellspacing="0">
+            <tr class="NotPrinted">
+                <td style="width:100%;">
+                    <table border="2" cellpadding="0" cellspacing="0"  style="color:#0066CC; width:100%;">
+                        <tr>
+                         
+                            <td id="pagehead" style="color:#0066CC; width:100%;">
+                                <img id="ctl00_Image2" src="App_Themes/iMIS/images/header/top_logo.jpg" border="0" />
+                                <div style="color:#0066CC;">
+                                 <a id="ctl00_HyperLink1" href="http://www.ifmaworld.com">Home</a> | 
+                                    <!--<a id="ctl00_LinkToHome" href="Default.aspx">Home</a> | -->
+                                    <a id="ctl00_LoginStatus1" href="javascript:__doPostBack('ctl00$LoginStatus1$ctl02','')">Log On</a>
+                                    &nbsp;|&nbsp; |
+                                   <!-- <a id="ctl00_CreateAccountLink" href="Core/CreateAccount.aspx">Create account</a> |-->
+                                    <a id="ctl00_ContactUsLink" href="Core/ContactUs/ContactUs.aspx">Contact us</a> | 
+                                    <a id="ctl00_CartLink" href="Core/cart/MyCart.aspx"><img id="ctl00_CartImage" src="App_Themes/iMIS/images/Icons/shoppingcart.gif" border="0" style="vertical-align:bottom;" />Cart</a>&nbsp;
+                                </div>
+                            </td>
+                          
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td style="width:100%; height:100%; padding-left: 40px; padding-right: 40px;">
+                    <table style="width:100%; height:100%;" cellpadding="0" cellspacing="0">
+                        <tr class="NotPrinted">
+                            <td id="pagenav">
+                                
+                                    <a href="#ctl00_PageNavigationPlaceHolder_TopNavMenu_SkipLink"><img alt="Skip Navigation Links" src="/iMISpublic/WebResource.axd?d=lfRrT1oT_d2jpnaHib-YRw2&amp;t=633750334290014532" width="0" height="0" border="0" /></a><table id="ctl00_PageNavigationPlaceHolder_TopNavMenu" class="HTabContainer" cellpadding="0" cellspacing="0" border="0">
+	<tr>
+		<td onmouseover="Menu_HoverStatic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_PageNavigationPlaceHolder_TopNavMenun0"><table class="HTabStatic" cellpadding="0" cellspacing="0" border="0" width="100%">
+			<tr>
+				<td nowrap="nowrap"><a class="HTabStatic" href="/iMISpublic/Core/directory.aspx">Member Directory</a></td>
+			</tr>
+		</table></td><td width="3"></td><td onmouseover="Menu_HoverStatic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_PageNavigationPlaceHolder_TopNavMenun1"><table class="HTabStatic" cellpadding="0" cellspacing="0" border="0" width="100%">
+			<tr>
+				<td nowrap="nowrap"><a class="HTabStatic" href="/iMISpublic/Core/Events/Events.aspx">Events Registration</a></td>
+			</tr>
+		</table></td><td width="3"></td><td onmouseover="Menu_HoverStatic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_PageNavigationPlaceHolder_TopNavMenun2"><table class="HTabStatic" cellpadding="0" cellspacing="0" border="0" width="100%">
+			<tr>
+				<td nowrap="nowrap"><a class="HTabStatic" href="/iMISpublic/Core/AccountManagement/Index.aspx">Member Profile</a></td>
+			</tr>
+		</table></td>
+	</tr>
+</table><a id="ctl00_PageNavigationPlaceHolder_TopNavMenu_SkipLink"></a>
+                                    
+                                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="height:100%; width:100%; vertical-align: top;">
+                                <table style="height:100%; width:100%;">
+                                    <tr>
+                                        <td id="pagesubnav" class="NotPrinted">
+                                            
+                                            
+                                        </td>                                                                                                              
+                                        <td style="vertical-align: top;" id="MainPanel">
+                                                                                                                              
+                                            <div id="content">
+                                                
+                                                
+                                                <div id="ctl00_TemplatePrintDisplay">
+
+</div>
+                                                
+
+<div class="PanelColumn" id="WelcomePageStatus">
+<div id="ctl00_TemplateBody_LoginPanel" class="PanelColumn">
+	
+    <div id="ctl00_TemplateBody_LogOnPanel" class="StandardPanel">
+		<div id="ctl00_TemplateBody_LogOnPanel_Head" title="Click to collapse/expand Log On." class="PanelHead Collapsible">
+			<span id="ctl00_TemplateBody_LogOnPanel_TextLabel" class="PanelTitle">Log On</span><span id="ctl00_TemplateBody_LogOnPanel_CollapseText" class="PanelHeadCollapseText"></span>
+		</div><div id="ctl00_TemplateBody_LogOnPanel_Body" class="PanelBody">
+			
+         <p>You are not logged on <a id="ctl00_TemplateBody_LoginStatus1" href="javascript:__doPostBack('ctl00$TemplateBody$LoginStatus1$ctl02','')">Log on</a></p>
+        <div id="ctl00_TemplateBody_FindMeLinkPanel">
+				
+            <p>Don't remember your logon? <a id="ctl00_TemplateBody_FindMeLink" href="Core/FindMePage.aspx">Look it up</a>.</p>
+        
+			</div>
+      <!---  <div id="ctl00_TemplateBody_CreateAccountLinkPanel">
+				
+            <p>New to the site? <a id="ctl00_TemplateBody_CreateAccountLink" href="Core/CreateAccount.aspx">Please create a new account</a>.</p>
+        
+			</div><br/> --->
+        
+        <div id="ctl00_TemplateBody_IFMAContactUsLinkPanel">
+				
+            <p>Need IFMA Membership Information? <a href="mailto:ifma@ifmaworld.com?subject=Membership%20info%20request"> Click here.</a></p>
+        
+			</div><br/>
+    
+		</div><input type="hidden" name="ctl00$TemplateBody$LogOnPanel_CollapsiblePanelExtender_ClientState" id="ctl00_TemplateBody_LogOnPanel_CollapsiblePanelExtender_ClientState" />
+	</div>
+
+</div>
+   
+</div>
+<div class="PanelColumn" id="WelcomePageContent">
+<div id="ctl00_TemplateBody_WelcomeMessage" class="StandardPanel">
+	<div id="ctl00_TemplateBody_WelcomeMessage_Head" title="Click to collapse/expand Welcome." class="PanelHead Collapsible">
+		<span id="ctl00_TemplateBody_WelcomeMessage_TextLabel" class="PanelTitle">Welcome</span><span id="ctl00_TemplateBody_WelcomeMessage_CollapseText" class="PanelHeadCollapseText"></span>
+	</div><div id="ctl00_TemplateBody_WelcomeMessage_Body" class="PanelBody">
+		
+<p>This site makes it easy to interact with IFMA when and where it is convenient for you. </p><p>From this site you can: </p>
+<ul>
+  <li><a id="ctl00_TemplateBody_HyperLink1" href="Core/AccountManagement/Index.aspx">Manage</a> contact and profile information</li>
+  <!-- <li><a id="ctl00_TemplateBody_HyperLink2" href="Core/AccountManagement/Billing.aspx">Pay</a> for dues and subscriptions&nbsp;
+        
+</li> -->
+  <li><a id="ctl00_TemplateBody_HyperLink3" href="Core/directory.aspx">Find</a> other IFMA members.</li>
+  <li><a id="ctl00_TemplateBody_HyperLink4" href="Core/Events/events.aspx">View and register</a> for IFMA events</li>
+  <!-- <li><a id="ctl00_TemplateBody_HyperLink5" href="Core/Orders/default.aspx">Browse and purchase</a> items from our store</li>
+  <li><a id="ctl00_TemplateBody_HyperLink6" href="Core/Donations/Gift.aspx">Donate</a> to our organization!</li> -->
+</ul><br/>
+<div style="height:1px;"></div>																											
+
+	</div><input type="hidden" name="ctl00$TemplateBody$WelcomeMessage_CollapsiblePanelExtender_ClientState" id="ctl00_TemplateBody_WelcomeMessage_CollapsiblePanelExtender_ClientState" />
+</div>										  
+</div>
+
+<script type="text/javascript">
+
+	if (BrowserDetect.browser != 'Explorer')
+	{
+		resizeWelcomePageContent();
+	}
+	
+	addResizeEvent(resizeWelcomePageContent);
+	
+	function resizeWelcomePageContent()
+	{
+		//get relevant sections
+		var pageNavDiv = $get('pagenav');
+		var contentDiv = $get('content');		
+		var webPageStatusDiv = $get('WelcomePageStatus');
+		var webPageContentDiv = $get('WelcomePageContent');
+	
+		//determine relevant widths
+		var webPageStatusWidth = parseInt(webPageStatusDiv.offsetWidth);
+		var availableWidth = window.document.body.clientWidth - 80 - 10;
+		if (availableWidth<760) 
+		{
+			availableWidth = 760;
+		}
+		var newWebPageContentWidth = availableWidth - webPageStatusWidth - 30;
+		
+		//adjust widths
+		pageNavDiv.style.width = availableWidth+'px';
+		contentDiv.style.width = availableWidth+'px';
+		webPageContentDiv.style.width = newWebPageContentWidth+'px'; 
+		
+	}
+</script>
+
+
+                                                
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                         
+                    </table>
+                </td>  
+            </tr>
+            <tr class="NotPrinted">
+                <td style="width:100%">
+                    <div style="white-space:nowrap; display:inline; float:left;">
+                        
+                    </div>
+                    <div style="float:right; white-space:nowrap; margin-right: 10px; background-color:White; display:inline;">
+                          <!-- TODO: Why is this necessary? -->
+                        
+                    </div>
+                </td>
+            </tr>            
+            <tr>
+                <td>
+                    <table width="100%" cellpadding="2" cellspacing="0" >
+                        <tr>
+                            <td id="pagefootleft">
+                               <!-- <img id="ctl00_Image4" src="App_Themes/iMIS/images/footer/bottom_logo.jpg" border="0" /> -->
+                            </td>
+                            <td id="pagefoot" style="background-color:#046494">
+                               <!-- This is an <strong><i>IFMA</i></strong> website.  Visit <a href="http://www.ifmaworld.com">www.ifmaworld.com</a> -->
+                                
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                
+            </tr>
+        </table>
+        <div id="ctl00_PageTasksPanel" class="PageTasksPanel NotPrinted">
+	
+            <span style="text-align: center;">
+                
+            </span>
+        
+</div>
+	<div id="ctl00_ctl13" style="display:none;height:30px;width:75px;">
+	<img src="images/imagelibrary/wait_ani.gif" alt="Loading..." style="border-width:0px;" />
+</div><div id="ctl00_ctl15" style="display:none;background-color:LightGrey;">
+	<img src="AsiCommon/images/wait_ani.gif" alt="Loading..." style="border-width:0px;margin-top:70px;" />
+</div><div id="ctl00_ctl17" style="display:none;">
+	<!-- 2009.2.826.35 --><div id="ctl00_GenericWindow" style="display:none;">
+		<input id="ctl00_GenericWindow_ClientState" name="ctl00_GenericWindow_ClientState" type="hidden" />
+	</div><div id="ctl00_ObjectBrowser" style="display:none;">
+		<input id="ctl00_ObjectBrowser_ClientState" name="ctl00_ObjectBrowser_ClientState" type="hidden" />
+	</div><div id="ctl00_ObjectBrowserDialog" style="display:none;">
+		<input id="ctl00_ObjectBrowserDialog_ClientState" name="ctl00_ObjectBrowserDialog_ClientState" type="hidden" />
+	</div><div id="ctl00_ctl17_alerttemplate" style="display:none;">
+		<div class="rwDialogPopup radalert">			
+			<div class="rwDialogText">
+			{1}				
+			</div>
+			
+			<div>
+				<a  onclick="$find('{0}').close();"
+				class="rwPopupButton" href="javascript:void(0);">
+					<span class="rwOuterSpan">
+						<span class="rwInnerSpan">##LOC[OK]##</span>
+					</span>
+				</a>				
+			</div>
+		</div>
+		</div><div id="ctl00_ctl17_prompttemplate" style="display:none;">
+		 <div class="rwDialogPopup radprompt">			
+			    <div class="rwDialogText">
+			    {1}				
+			    </div>		
+			    <div>
+				    <script type="text/javascript">
+				    function RadWindowprompt_detectenter(id, ev, input)
+				    {							
+					    if (!ev) ev = window.event;                
+					    if (ev.keyCode == 13)
+					    {															        
+					        var but = input.parentNode.parentNode.getElementsByTagName("A")[0];					        
+					        if (but)
+						    {							
+							    if (but.click) but.click();
+							    else if (but.onclick)
+							    {
+							        but.focus(); var click = but.onclick; but.onclick = null; if (click) click.call(but);							 
+							    }
+						    }
+					       return false;
+					    } 
+					    else return true;
+				    }	 
+				    </script>
+				    <input  onkeydown="return RadWindowprompt_detectenter('{0}', event, this);" type="text"  class="rwDialogInput" value="{2}" />
+			    </div>
+			    <div>
+				    <a onclick="$find('{0}').close(this.parentNode.parentNode.getElementsByTagName('input')[0].value);"				
+					    class="rwPopupButton" href="javascript:void(0);" ><span class="rwOuterSpan"><span class="rwInnerSpan">##LOC[OK]##</span></span></a>
+				    <a onclick="$find('{0}').close(null);" class="rwPopupButton"  href="javascript:void(0);"><span class="rwOuterSpan"><span class="rwInnerSpan">##LOC[Cancel]##</span></span></a>
+			    </div>
+		    </div>				       
+		</div><div id="ctl00_ctl17_confirmtemplate" style="display:none;">
+		<div class="rwDialogPopup radconfirm">			
+			<div class="rwDialogText">
+			{1}				
+			</div>						
+			<div>
+				<a onclick="$find('{0}').close(true);"  class="rwPopupButton" href="javascript:void(0);" ><span class="rwOuterSpan"><span class="rwInnerSpan">##LOC[OK]##</span></span></a>
+				<a onclick="$find('{0}').close(false);" class="rwPopupButton"  href="javascript:void(0);"><span class="rwOuterSpan"><span class="rwInnerSpan">##LOC[Cancel]##</span></span></a>
+			</div>
+		</div>		
+		</div><input id="ctl00_ctl17_ClientState" name="ctl00_ctl17_ClientState" type="hidden" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+MasterPageBase_Init();document.getElementById('pagesubnav').style.display='none';var ctl00_PageNavigationPlaceHolder_TopNavMenu_Data = new Object();
+ctl00_PageNavigationPlaceHolder_TopNavMenu_Data.disappearAfter = 500;
+ctl00_PageNavigationPlaceHolder_TopNavMenu_Data.horizontalOffset = 0;
+ctl00_PageNavigationPlaceHolder_TopNavMenu_Data.verticalOffset = 0;
+Sys.Application.initialize();
+Sys.Application.add_init(function() {
+    $create(AjaxControlToolkit.CollapsiblePanelBehavior, {"ClientStateFieldID":"ctl00_TemplateBody_LogOnPanel_CollapsiblePanelExtender_ClientState","CollapseControlID":"ctl00_TemplateBody_LogOnPanel_Head","CollapsedSize":1,"CollapsedText":"Show","ExpandControlID":"ctl00_TemplateBody_LogOnPanel_Head","ExpandedText":"Hide","SuppressPostBack":true,"TextLabelID":"ctl00_TemplateBody_LogOnPanel_CollapseText","id":"ctl00_TemplateBody_LogOnPanel_CollapsiblePanelExtender"}, null, null, $get("ctl00_TemplateBody_LogOnPanel_Body"));
+});
+Sys.Application.add_init(function() {
+    $create(AjaxControlToolkit.CollapsiblePanelBehavior, {"ClientStateFieldID":"ctl00_TemplateBody_WelcomeMessage_CollapsiblePanelExtender_ClientState","CollapseControlID":"ctl00_TemplateBody_WelcomeMessage_Head","CollapsedSize":1,"CollapsedText":"Show","ExpandControlID":"ctl00_TemplateBody_WelcomeMessage_Head","ExpandedText":"Hide","SuppressPostBack":true,"TextLabelID":"ctl00_TemplateBody_WelcomeMessage_CollapseText","id":"ctl00_TemplateBody_WelcomeMessage_CollapsiblePanelExtender"}, null, null, $get("ctl00_TemplateBody_WelcomeMessage_Body"));
+});
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadAjaxLoadingPanel, {"initialDelayTime":0,"isSticky":true,"minDisplayTime":0,"skin":"","transparency":0,"uniqueID":"ctl00$ctl13","zIndex":90000}, null, null, $get("ctl00_ctl13"));
+});
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadAjaxLoadingPanel, {"initialDelayTime":0,"isSticky":false,"minDisplayTime":0,"skin":"","transparency":30,"uniqueID":"ctl00$ctl15","zIndex":90000}, null, null, $get("ctl00_ctl15"));
+});
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadWindow, {"behaviors":117,"clientStateFieldID":"ctl00_GenericWindow_ClientState","formID":"aspnetForm","height":"550px","iconUrl":"about:blank","left":"","minimizeIconUrl":"about:blank","modal":true,"name":"GenericWindow","navigateUrl":"","showContentDuringLoad":false,"skin":"WebBlue","top":"","visibleStatusbar":false,"width":"800px"}, null, null, $get("ctl00_GenericWindow"));
+});
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadWindow, {"behaviors":117,"clientStateFieldID":"ctl00_ObjectBrowser_ClientState","formID":"aspnetForm","height":"550px","iconUrl":"about:blank","left":"","minimizeIconUrl":"about:blank","modal":true,"name":"ObjectBrowser","navigateUrl":"","showContentDuringLoad":false,"skin":"WebBlue","top":"","visibleStatusbar":false,"width":"760px"}, null, null, $get("ctl00_ObjectBrowser"));
+});
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadWindow, {"behaviors":117,"clientStateFieldID":"ctl00_ObjectBrowserDialog_ClientState","formID":"aspnetForm","height":"400px","iconUrl":"about:blank","left":"","minimizeIconUrl":"about:blank","modal":true,"name":"ObjectBrowserDialog","navigateUrl":"","showContentDuringLoad":false,"skin":"WebBlue","top":"","visibleStatusbar":false,"width":"600px"}, null, null, $get("ctl00_ObjectBrowserDialog"));
+});
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadWindowManager, {"behaviors":117,"clientStateFieldID":"ctl00_ctl17_ClientState","formID":"aspnetForm","iconUrl":"","left":"","minimizeIconUrl":"","name":"ctl17","skin":"WebBlue","top":"","windowControls":"['ctl00_GenericWindow','ctl00_ObjectBrowser','ctl00_ObjectBrowserDialog']"}, null, {"child":"ctl00_GenericWindow"}, $get("ctl00_ctl17"));
+});
+//]]>
+</script>
+</form>
+    </body>
+</html>

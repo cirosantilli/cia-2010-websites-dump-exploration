@@ -1,0 +1,69 @@
+/*
+ * Timeline script for hover & click events. Requires jQuery to run.
+ * Author: Nathan Schmidt
+ * Date: September 4, 2009
+ * Rev:
+ * Notes:
+ */
+
+
+$(document).ready(function(){
+
+//Buttonize Effect: Change button graphic or color on mouseover of buttons - add or remove class for highlighting, check for selected tab
+   $("li.tlxera").hover(function(){
+   	if (!$(this).hasClass("tlxselected")) {
+		$(this).removeClass("tlxeraeach");
+		$(this).addClass("tlxhighlight");
+	};
+   },function(){
+   	if (!$(this).hasClass("tlxselected")) {
+		$(this).removeClass("tlxhighlight");
+		$(this).addClass("tlxeraeach");
+	};
+   });
+
+//Timeline Button Click Event
+   $("li.tlxera").click(function(){
+   	if (!$(this).hasClass("tlxselected")) {
+// a) Calculate dimensions, store as variables for use in step d, saves walking the DOM multiple times
+   	vtlwidth = ($("#tlxtimelineul").width() - 22); // 22px to compensate for 10px padding x2 and 2px border-right. If styles change, this will need to be updated.
+   	vtlcontentw = (vtlwidth - 160); // Sets width of content window. If styles change, this may need to be updated.
+   	vtlposlft = ($("#tlxtimelineul").position().left);
+   	vtlposrt = ((vtlwidth - vtlcontentw) + vtlposlft);
+   	vtlposmid = (((vtlwidth - vtlcontentw) / 2) + vtlposlft);
+   	vtlcrntpos = (($(this).position().left) - ($("#tlxtimelineul").position().left));
+// b) Reset by hiding all timeline content windows, remove selected appearance in two steps (add normal class to selected, remove selected class from all)
+	$(".tlxcontent").hide();
+	$("li.tlxera").addClass("tlxeraeach");
+	$("li.tlxera").removeClass("tlxselected");
+// c) Remove/Add class functions for highlighted tab
+	$(this).removeClass("tlxeraeach");
+	$(this).removeClass("tlxhighlight");
+	$(this).addClass("tlxselected");
+// d) Position timeline content window (calculated)
+	$('#div' + this.id).css("top", ($("#tlxtimelineul").position().top + $("#tlxtimelineul").height()));
+	if (vtlcrntpos < 100) { // Setting left boundry of timeline buttons for positioning content left
+		$('#div' + this.id).css("left", vtlposlft);
+	} else if (vtlcrntpos > 760) { // Setting left boundry of timeline buttons for positioning content right
+		$('#div' + this.id).css("left", vtlposrt);
+	} else { // Otherwise the content is positioned centered
+		$('#div' + this.id).css("left", vtlposmid);
+	};
+	$('#div' + this.id).css("width", vtlcontentw);
+// e) Make timeline content visible
+	$('#div' + this.id).show();
+	}; //close if statement
+   });
+
+//Timeline Window Close Button Click Event
+   $("a.tlxclose").click(function(event) {
+   	event.preventDefault();
+// a) Remove/Add class functions to remove selected tab
+	$(this).parents(".tlxera").addClass("tlxeraeach");
+	$(this).parents(".tlxera").removeClass("tlxselected");
+// b) Hide content window
+	$(this).parents(".tlxcontent").hide();
+	return false;
+   });
+
+}); //close document ready

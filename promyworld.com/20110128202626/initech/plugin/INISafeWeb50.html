@@ -1,0 +1,105 @@
+<html>
+<head>
+<title> INISAFE Web - Secure Frame </title>
+<meta http-equiv="Content-Type" content="text/html; charset=euc-kr">
+<meta http-equiv="Progma" content="no-cache">
+<script src="/initech/plugin/INIplugin.js"></script>
+<script src="/initech/plugin/install.js"></script>
+<script src="/initech/plugin/cert.js"></script>
+
+<script>
+	var bINIinstall = false;
+	function Init()
+	{
+		if(ModuleInstallCheck()!=null)
+		{
+			InstallModule(InstallModuleURL);
+
+			//LoadCACert(CACert);				//인증서 필터링
+			SetProperty("codepage", "949");
+			//SetLogoPath();					//이미지 URL 세팅							
+			//SetCacheTime(100)				//인증서캐쉬타임	default (360)
+			//EnableCheckCRL(true);			//공인인증서 CRL확인여부 default (false)
+			//DisableInvalidCert(true);   	//로그인창에서 페기/만료된인증서 표시여부	 default (false)
+			SetVerifyNegoTime(3600, 3600);	//인증서 유효기간 범위오차	default (0, 0)
+			if (window.location.host == "tv.initech.com") SetTVBanking(true);
+
+			if( !LoadCert(SCert))//서버인증서세팅
+			{
+				alert("서버인증서를 로드하는데 실패습니다.\r\n보안 프로그램이 동작하지 않습니다");
+				return;
+			}
+			
+			//Resession();
+			//InitCache();
+			
+			bINIinstall = true; 
+		}
+		else
+		{
+			setTimeout("Init()", 1000);
+		}
+	}
+
+	function bSupportBrowser()
+	{
+		if (navigator.appName == 'Netscape') {
+			s = navigator.userAgent.indexOf("/");
+			e = navigator.userAgent.indexOf(" ");
+			ver = navigator.userAgent.substring(s+1, s+4);
+			if (ver>=4.0) return true;
+		} else {
+			s = navigator.userAgent.indexOf("MSIE ");
+			if (s < 0) alert("버전확인불가");
+			//if (s < 0) s = navigator.userAgent.indexOf("Windows NT ");
+			tmp = navigator.userAgent.substring(s+5);
+			e = tmp.indexOf(";");
+			ver = tmp.substring(0, 3);
+			if (ver>=4.0) return true;
+		}
+
+		var msg = "지금 사용하고 계시는 브라우져는\n";
+			msg += "INISAFE Web Plugn이 지원하지 않습니다.\n";
+			msg += "최신버전으로 업그레이드 하신후 다시 접속하시기 바랍니다.\n";
+			msg += "\n\버전정보[";
+			msg += ver + "]";
+			msg += "\n\n브라우져 정보\n";
+			msg += "navigator.appName \t[" + navigator.appName + "]\n";
+			msg += "navigator.userAgent \t[" + navigator.userAgent + "]\n";
+			msg += "navigator.appCodeName \t[" + navigator.appCodeName + "]\n";
+			msg += "navigator.appVersion \t[" + navigator.appVersion + "]\n";
+			msg += "navigator.systemLanguage \t[" + navigator.systemLanguage + "]\n";
+			msg += "navigator.javaEnabled() \t[" + navigator.javaEnabled() + "]\n";
+			msg += "navigator.systemLanguage \t[" + navigator.systemLanguage + "]\n";
+			msg += "navigator.language \t\t[" + navigator.language + "]\n";
+			msg += "navigator.platform \t\t[" + navigator.platform + "]\n";
+		
+			alert(msg);
+			//history.back();
+		return false;
+	}	
+
+</script>
+
+
+</head>
+
+<body bgcolor="red" onload="Init();">
+test
+<script language=javascript>
+	if (bSupportBrowser())
+	{
+		document.write("<center><font size=2>");
+		//LoadPlugin(); 
+		CheckPlugin(); 
+		//IXP_LoadPlugin();
+		document.write("INITECH INISAFE Web Install Info - ");
+		document.write(" " + secureframename + "(" + window.location.host + ")<br>");
+		document.write(" 접속가능버전 : IE[" + ieVersion + "] NS[" + nsVersion + "]");
+		document.write(" 설치버전 : [" + GetVersion() + "]");
+		document.write(" 체크버전 : [" + CheckVersion + "]");
+		document.write("</font></center>");
+	}
+</script>
+</body>
+</html>

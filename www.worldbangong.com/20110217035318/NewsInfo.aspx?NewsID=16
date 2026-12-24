@@ -1,0 +1,587 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head id="ctl00_head1"><title>
+	青岛沃尔得办公家具有限公司&nbsp;青岛办公家具
+</title><meta http-equiv="keywords" content="Keywords" /><meta http-equiv="description" content="Description" /><meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />
+<script src="js/jquery.min.js" type="text/javascript" charset="utf-8"></script>
+<link href="Styles/Style.css" rel="stylesheet" type="text/css" />
+<script src="Scripts/swfobject_modified.js" type="text/javascript"></script>
+<style type="text/css">
+<!--
+body,td,th {
+	font-size: 12px;
+}
+body {
+	background-image: url(images/bg.jpg);
+	background-repeat: no-repeat;
+	margin: 0px;
+}
+-->
+</style>
+<style type="text/css">
+
+/*Credits: Dynamic Drive CSS Library */
+/*URL: http://www.dynamicdrive.com/style/ */
+
+.suckerdiv ul{
+margin: 0;
+padding: 0;
+list-style-type: none;
+width: 240px; /* Width of Menu Items */
+border-bottom: 1px solid #ccc;
+}
+	
+.suckerdiv ul li{
+position: relative;
+}
+	
+/*Sub level menu items */
+.suckerdiv ul li ul{
+position: absolute;
+width: 235px; /*sub menu width*/
+top: 0px;
+visibility: hidden;
+}
+
+/* Sub level menu links style */
+.suckerdiv ul li a{
+display: block;
+overflow: auto; /*force hasLayout in IE7 */
+color: #fff;
+text-decoration: none;
+background:black;
+padding: 1px 5px;
+border: 1px solid #ccc;
+border-bottom: 0;
+background:none repeat scroll 0 0 #856C3F;
+}
+
+.suckerdiv ul li a:visited{
+color: white;
+}
+
+.suckerdiv ul li a:hover{
+background-color: #402f10;
+color:white;
+}
+
+.suckerdiv .subfolderstyle{
+background: url(images/arrow-list.gif) no-repeat center right;
+color: black;
+}
+
+	
+/* Holly Hack for IE \*/
+* html .suckerdiv ul li { float: left; height: 1%; }
+* html .suckerdiv ul li a { height: 1%; }
+/* End */
+
+</style>
+
+<script type="text/javascript">
+
+//SuckerTree Vertical Menu 1.1 (Nov 8th, 06)
+//By Dynamic Drive: http://www.dynamicdrive.com/style/
+
+var menuids=["suckertree1"] //Enter id(s) of SuckerTree UL menus, separated by commas
+
+function buildsubmenus(){
+for (var i=0; i<menuids.length; i++){
+  var ultags=document.getElementById(menuids[i]).getElementsByTagName("ul")
+    for (var t=0; t<ultags.length; t++){
+    ultags[t].parentNode.getElementsByTagName("a")[0].className="subfolderstyle"
+		if (ultags[t].parentNode.parentNode.id==menuids[i]) //if this is a first level submenu
+			ultags[t].style.left=ultags[t].parentNode.offsetWidth+"px" //dynamically position first level submenus to be width of main menu item
+		else //else if this is a sub level submenu (ul)
+		  ultags[t].style.left=ultags[t-1].getElementsByTagName("a")[0].offsetWidth+"px" //position menu to the right of menu item that activated it
+    ultags[t].parentNode.onmouseover=function(){
+    this.getElementsByTagName("ul")[0].style.display="block"
+    }
+    ultags[t].parentNode.onmouseout=function(){
+    this.getElementsByTagName("ul")[0].style.display="none"
+    }
+    }
+		for (var t=ultags.length-1; t>-1; t--){ //loop through all sub menus again, and use "display:none" to hide menus (to prevent possible page scrollbars
+		ultags[t].style.visibility="visible"
+		ultags[t].style.display="none"
+		}
+  }
+}
+
+if (window.addEventListener)
+window.addEventListener("load", buildsubmenus, false)
+else if (window.attachEvent)
+window.attachEvent("onload", buildsubmenus)
+
+</script>
+</head>
+<body>
+    <form name="aspnetForm" method="post" action="NewsInfo.aspx?NewsID=16" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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h+WOu+eahOaipuaDs++8jOW4ruWKqeWtleiCsueOsOWcqOabtOWlveeahOWfjuW4gjvlvZPkuIvnmoTmoqbmg7PvvIzliJnkuLrlkI7ku6Pop6PlhrPln47luILpnaLkuLTnmoTpl67popjmj5Dkvpvnur/ntKLjgIImcmRxdW87IENhcm1lbuihqOekuu+8jOWfjuW4giZsZHF1bzvmoqbmg7MmcmRxdW875Zyo6L+Z6YeM6KKr6Kej5p6Q5Li65oCd5oOz44CB5oqA5pyv44CB56CU5Y+R77yM55Sa6Iez566A5Y2V5aaC5Lul6Ieq6KGM6L2m5oiW5YWs6L2m5Y+W5Luj6L2/6L2m55qE54K55ru05oCd6ICD44CCPC9wPg0KPHA+DQoJ44CA44CA5YyW5oq96LGh5Li65YW35L2T77yM6K6+6K6h5Zui6Zif5bCG5bGV6aaG5YiG5Li65LqU5Liq6YOo5YiG77yaJmxkcXVvO+aYjuaXpeS5i+aipiZyZHF1bzvjgIEmbGRxdW875LmM5omY6YKm5LiO5a6e6Le1JnJkcXVvO+OAgSZsZHF1bzvmnKrmnaXlsLHlnKjov5nph4wmcmRxdW8744CBJmxkcXVvO+aXoOmZkOeahOWPr+iDvSZyZHF1bzvjgIEmbGRxdW875pyq5p2l5Z+O5biC55qE5qKm5oOz5Y+v5Lul5a6e546wJnJkcXVvO+OAguWxlemmhuS7peS6kuWKqOaWueW8j++8jOihqOi+vuacquadpeWfjuW4guaYr+W7uueri+WcqOS7iuaXpeaMkeaImOeahOWfuuehgOS4iuOAgjwvcD4NCjxwPg0KCeOAgOOAgOiuvuiuoeiAheS7rOS7jui/meS6myZsZHF1bzvmoqbmg7MmcmRxdW875qih5Z2X5Lit5rGy5Y+W54G15oSf77yM57K+5b2p55qE5Y+C6KeC5Lqu54K56KKr5LiA5LiA5o6o5Ye677ya5Zyo5YWl5Y+j5aSE77yM5LiN5ZCM6IKk6Imy55qE6Z2S5bCR5bm05bCG5oiQ5Li66L+O5o6l5Y+C6KeC6ICF55qE5Lq677yM5bm25LiO5LmL5LiA5ZCM55WF5oOz5Z+O5biC5pyq5p2lO+mAmui/h+eOr+e7leW5u+eBr+eJh++8jOWPguinguiAhei/mOi/m+WFpeenkeW5u+eUteW9seS4reeahOaipuW5u+WfjuW4gjvlho3lvoDliY3ooYzvvIznrYnlvoXlj4Lop4LogIXnmoTmmK/kuIDkuKrlt6jlpKfnmoTlm77kuabppobvvIzlnKjov5nph4zpmYjliJfnnYDkuI3lkIznmoTnkIbmg7Pln47luILmqKHlnovvvIzku6XkvpvpmIXor7s75ZCM5pe277yM5Yqo5oCB55qE5Z+O5biC5b2x5YOP6L+Y5bCG5Y+C6KeC6ICF6aKG5YWl6Z2e5Yeh55qE5oSf5a6Y5L2T6aqM56m66Ze077yM5LiO5ZCE5Zyw5bGF5rCR6L+b6KGM6Zu26Led56a75Lqk5rWBJmhlbGxpcDsmaGVsbGlwOzwvcD4NCjxwIGFsaWduPSJjZW50ZXIiPg0KCTxpbWcgYm9yZGVyPSIwIiBzcmM9Imh0dHA6Ly9pbWcuZXhwbzIwMTAuY24vZXhwb2NuL3BpY3MvMTcvMTc2ODguanBnIiAvPjwvcD4NCjxwPg0KCeOAgOOAgDxzdHJvbmc+5Z+O5biC5ryr6KGM6K6wPC9zdHJvbmc+PC9wPg0KPHA+DQoJ44CA44CAJmxkcXVvO+WfjuW4gueahOacquadpeWIsOW6leWcqOWTqumHjD8mcmRxdW876L+Z5oGQ5oCV5pivQ2FybWVu5Y+K5YW25Zui6Zif5LuO5LiA5byA5aeL5o6l5Yiw6L+Z6aG56K6+6K6h5Lu75Yqh77yM5L6/6KKr5peg5pWw5qyh5o+Q5Y+K55qE6Zeu6aKY44CC6YCa6L+H5Z+O5biC5pyq5p2l6aaG77yM562U5qGI5bey57uP5ZG85LmL5qyy5Ye677ya5bCx5Zyo6L+Z6YeMITwvcD4NCjxwPg0KCeOAgOOAgOWMl+S6rOOAgeelnuaIt+OAgeW8l+i1luWgoeOAgeWgquWfueaLieOAgeWco+WcsOS6muWTpSZoZWxsaXA7JmhlbGxpcDvvvIzlh6DkuKrogLPnhp/og73or6bnmoTln47luILlsIbmiJDkuLrov5nmrrXooYznqIvnmoQmbGRxdW875Li76KeSJnJkcXVvO++8jOS4gOasoei4j+mBjeS6lOWkp+a0sueahOacquadpeWfjuW4gua8q+a4uOato+WcqOaLm+WLn+S4reOAgjwvcD4NCjxwPg0KCeOAgOOAgOeEtuiAjO+8jOS4jueOr+eQg+aXheihjOacieaJgOS4jeWQjOeahOaYr++8jOWcqOi/meS4qiZsZHF1bzvmnKrmnaXlsLHlnKjov5nph4wmcmRxdW875p2/5Z2X5Lit77yM6K6+6K6h6ICF5Lus5bu66LW35LqG5LiA5Liq5rS75Yqb5Zub5bCE55qEJmxkcXVvO+WfjuS4reS5i+WfjiZyZHF1bzvvvIzlroPmi6XmnInlpJrlj5jnmoTln47luILnvZHmoLzvvIzlubbkuJTpgJrov4fliqjmgIHmipXlvbHnrYnnp5HmioDmiYvmrrXvvIzlj6/ku6Xku7vmhI/ovazljJbmiJDlnLDnkIPkuIrnmoTkuI3lkIzln47luILjgII8L3A+DQo8cD4NCgnjgIDjgIDlkIzml7bvvIzpgJrov4fov5nmrKHotrPkuI3lh7rmiLfnmoQmbGRxdW875peF6KGMJnJkcXVvO++8jOWPguinguiAheS4jeS7heWPr+S7pemihueVpeWQhOWkp+WfjuW4gueahOmjjuWFie+8jOi/mOWwhumCgumAhei/meS6m+WfjuW4gueahCZsZHF1bzvkuLvkuromcmRxdW8777yM5LuW5Lus5oiW5piv5Z+O5biC55qE6KeE5YiS5biI77yM5oiW5piv5bu6562R5bel5Lq677yM5Z+O5biC546w54q25LiO5pyq5p2l6KeE5YiS5bCG5oiQ5Li65YWx5ZCM55qE6K+d6aKY44CCPC9wPg0KPHAgYWxpZ249ImNlbnRlciI+DQoJPGltZyBib3JkZXI9IjAiIHNyYz0iaHR0cDovL2ltZy5leHBvMjAxMC5jbi9leHBvY24vcGljcy8xNy8xNzY4OS5qcGciIC8+PC9wPg0KPHA+DQoJ44CA44CAPHN0cm9uZz4zNeexs+mrmOeahCZsZHF1bzvojIPnibnopb8mcmRxdW87PC9zdHJvbmc+PC9wPg0KPHA+DQoJ44CA44CA5Zyo5Z+O5biC5pyq5p2l6aaG5Lit77yM5pyA5aSn55qE5Lqu54K56KaB5pWw5LiA6YOo5a6P5aSn5Yi25L2c55qE5Yqo55S755S15b2x5LqG44CCPC9wPg0KPHA+DQoJ44CA44CAJmxkcXVvO+i/memDqOWKqOeUu+eahOS9nOiAheaYr+S4gOS4quW+iOS8muiusuaVheS6i+eahOS6uu+8jOinguS8l+Wwhuayiea1uOWcqOWlueS4jeWPr+aAneiurueahOaDs+ixoeS4reOAgiZyZHF1bzsg6KW/54+t54mZSU5HRU5JQXFlZOWboumYn+mAmui/h+S4juS4reWbveiJuuacr+WutuWNnOahpueahOWQiOS9nO+8jOWwhumrmOi+vjM157Gz55qE5bGV5Y6F5omT6YCg5oiQ5LiA5Liq5paR5paT55qEJmxkcXVvO+iMg+eJueilvyZyZHF1bzvkuJbnlYzvvIzmnKrmnaXlj5jlvpfop6bmiYvlj6/lj4rjgILogIzpnZLlsJHlubTku6zkuZ/lho3mrKHmiJDkuLrlj4Lop4LogIXnmoTml4XkvLTvvIzluKbpooblj4Lop4LogIXljrvmnKrmnaXmuLjljobku5bku6zmiYDnlJ/mtLvnmoTln47luILjgII8L3A+DQo8cD4NCgnjgIDjgIDkupTkuKrlr7nmnKrmnaXln47luILlsZXmnJvnmoTmlYXkuovvvIzlubbphY3lkIjkupTkuKrlnLrmma/lj5jljJbvvIzooajnjrDmnKrmnaXln47luILnmoTlkITnp43lj6/og73mgKfjgILlnKgmbGRxdW876Iqx5Zut5LmL5Z+OJnJkcXVvO++8jOWfjuW4gueahOihl+mBk+aIkOS4uuWtqeWtkOS7rOeahOi/kOWKqOWcujvlnKgmbGRxdW8755+l6K+G5LmL5Z+OJnJkcXVvO++8jOaIkeS7rOS4jeeUqOWtpuS5oOWwseiDveWkn+WtpuS8muaJgOacieefpeivhjvlnKgmbGRxdW875rC05LmL5Z+OJnJkcXVvO++8jOWfjuW4gueahOays+a1geWwseaYr+S4gOS4quawtOS4iuWFrOWbrTvlnKgmbGRxdW875aSq56m65LmL5Z+OJnJkcXVvO++8jOaIkeS7rOWcqOWkqeS4iumVv+Wkp++8jOeEtuWQjuebtOaOpeWOu+WkquepujvmnIDlkI7vvIzlnKgmbGRxdW876IO95rqQ5LmL5Z+OJnJkcXVvO++8jOWfjuW4guaxvei9puaJgOS6p+eUn+eahOiDvea6kOi2s+Wkn+S+m+W6lOaVtOS4quWfjuW4guOAgjwvcD4NCjxwPg0KCeOAgOOAgOWcqOWKqOeUu+W4g+e9ruS4i+eahCZsZHF1bzvlkozosJDlub/lnLomcmRxdW875bCG6ZqP552A5q+P5LiA5Liq5pWF5LqL77yM5pS55Y+Y5YW26IOM5ZCO55qE5bu6562R5b2x5YOP77yM5L2/5pyq5p2l5Z+O5biC55qE56eN56eN5Y+v6IO95oCn5b6X5Yiw6K+g6YeK44CCPC9wPg0KPHAgYWxpZ249ImNlbnRlciI+DQoJPGltZyBib3JkZXI9IjAiIHNyYz0iaHR0cDovL2ltZy5leHBvMjAxMC5jbi9leHBvY24vcGljcy8xNy8xNzY5MC5qcGciIC8+PC9wPg0KPHA+DQoJ44CA44CAPHN0cm9uZz7lr7nor508L3N0cm9uZz48L3A+DQo8cD4NCgnjgIDjgIDjgIrkuIrmtbfkuJbljZrjgIvvvJrku4DkuYjmoLfnmoTln47luILnu4/ljobnu5nkuojmgqjngbXmhJ8/5oKo5aaC5L2V5bCG5a6D5Lus6J6N5YWl6L+b5pyq5p2l6aaG55qE5bGV56S6PzwvcD4NCjxwPg0KCeOAgOOAgENhcm1lbiBCdWVub++8muaIkeS4quS6uuWcqOS4jeWQjOWkp+a0sueahOS4jeWQjOWfjuW4gumDveeUn+a0u+i/h+OAguaLv+S4reWbveeahOS4gOS6m+WfjuW4guadpeivtO+8jOaXouS/neeVmeS8oOe7n+mjjuiyjO+8jOWPiOaYvuW+l+eUn+acuuWLg+WLg++8jOaIkeiupOS4uuWug+S7rOW+iOacieWQr+i/quS9nOeUqOOAgueEtuiAjO+8jOi2hei2iueOsOWunueahOS4gOS6m+eUteW9seOAgeaWh+Wtl++8jOeUmuiHs+S5jOaJmOmCpu+8jOe7meS6iOaIkeS7rOmrmOS6jueOsOWunueahOeBteaEn+OAgui/meS6m+eBteaEn+aPkOS+m+S6huenjeenjeWIq+agt+eahOinhumHju+8jOavlOWmguaNouS4gOenjeaAnee7tOWOu+eci+W+heWfjuW4gu+8jOWmguS9leWOu+W7uueri+abtOeQhuaDs+eahOWfjuW4guOAgui/meS5n+ato+aYr+aIkeWcqOWPguS4juacquadpemmhuiuvuiuoeW3peS9nOaXtuaJgOi/veWvu+eahOWGheW/g+aEn+WPlyE8L3A+DQo8cD4NCgnjgIDjgIDjgIrkuIrmtbfkuJbljZrjgIvvvJrlnKgmbGRxdW875pyq5p2l5bCx5Zyo6L+Z6YeMJnJkcXVvO+adv+Wdl++8jOS4uuS7gOS5iOWRiOeOsOeahOaYr+eOsOacieeahOWfjuW4gumdouiyjD88L3A+DQo8cD4NCgnjgIDjgIBDYXJtZW4gQnVlbm/vvJrlnKjov5nkuKrpg6jliIbvvIzlj4Lop4LogIXnoa7lrp7lsIYmbGRxdW875ri45Y6GJnJkcXVvO+S4lueVjOeahOS4gOS6m+eJueiJsuWfjuW4guOAguS4uuS7gOS5iOWwhui/memDqOWIhuaUvuWcqOacquadpemmhj/mnInkuIDngrnmiJHpnIDopoHmjIflh7rnmoTmmK/vvIznm67liY3vvIzln47luILpl67popjnmoTkuJPlrrbku6zmma7pgY3ovr7miJDkuIDkuKrlhbHor4bvvJrlnKjlvZPliY3nmoTln47luILvvIzmiJHku6zlsLHlj6/ku6Xmib7liLDmnKrmnaXnmoTlvbHlrZDjgII8L3A+DQo8cD4NCgnjgIDjgIDjgIrkuIrmtbfkuJbljZrjgIvvvJrpgJrov4fmnKrmnaXppoblsZXnpLrvvIzmg7PopoHkvKDpgJLnu5nlj4Lop4LogIXmgI7moLfnmoTnkIblv7XlkozmhJ/lj5c/PC9wPg0KPHA+DQoJ44CA44CAQ2FybWVuIEJ1ZW5v77ya5oiR5Lus5biM5pyb5Lq65Lus6K6k6K+G5Yiw77ya5pS55ZaE5Z+O5biC55Sf5rS744CB5Yib5bu65pu05aW955qE5Z+O5biC77yM5bm26Z2e5piT5LqLIeWfjuW4guS9nOS4uuS4gOS4quWujOWFqOeUseS6uuexu+WIm+W7uueahOS6i+eJqe+8jOWug+aIluWlveaIluWdj++8jOmDveato+WcqOmAkOatpeaIkOS4uuS6uuexu+acgOS4u+imgeeahOagluaBr+WcsOOAguWPquacieWkp+WutumDveWPguS4ju+8jOW5tuS4lOacneedgOato+ehrueahOaWueWQke+8jOaJjeiDveaJvuWIsOWfjuW4guWPr+aMgee7reWPkeWxleeahOWHuui3r+OAgui/meaYr+acieWFs+acquadpeeahOetlOahiOOAgjwvcD5kZGTz+y7Uf6AHwPMM1YY8C9iRWQx8tA==" />
+
+    <table width="980" border="0" align="center" cellpadding="0" cellspacing="0">
+<tr>
+	<td align="right"><a href="Product.aspx">产品展示</a> |&nbsp;<a href="WebInfo.aspx?WebInfoID=2"> 联系我们</a>&nbsp;
+                    |&nbsp; <a href="GBook.aspx">客户留言板</a>&nbsp; |&nbsp; <a href="manageweb/">管理登陆</a></td>
+</tr>
+</table>
+<table width="980" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr>
+				<img src="images/logo.gif" width="550" height="60"  style=" float:left;"/>
+		</tr>
+		<tr>
+		    <td>
+<script type="text/javascript">
+<!--
+var focus_width=980
+var focus_height=250
+var text_height=0
+var swf_height = focus_height+text_height
+
+var pics='images/3.jpg|images/4.jpg|images/5.jpg'
+var links='#|#|#|#'
+var texts='|||'
+
+document.write('<object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="'+ focus_width +'" height="'+ swf_height +'">');
+document.write('<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="images/focus1.swf";><param name="quality" value="high"><param name="bgcolor" value="#DADADA">');
+document.write('<param name="menu" value="false"><param name=wmode value="opaque">');
+document.write('<param name="FlashVars" value="pics='+pics+'&links='+links+'&texts='+texts+'&borderwidth='+focus_width+'&borderheight='+focus_height+'&textheight='+text_height+'">');
+document.write('<embed  wmode="opaque" FlashVars="pics='+pics+'&links='+links+'&texts='+texts+'&borderwidth='+focus_width+'&borderheight='+focus_height+'&textheight='+text_height+'" menu="false" bgcolor="#DADADA" quality="high" width="'+ focus_width +'" height="'+ swf_height +'" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer"; />'); document.write('</object>');
+-->
+</script>
+		    </td>
+		</tr>
+</table>
+<table width="980" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr>
+					<td height="43" style="background:url(images/index_12.gif) repeat-x"><table width="98%" border="0" align="center" cellpadding="0" cellspacing="0">
+						<tr>
+							<td height="36" align="center"><a href="Default.aspx" class="nav" style="border-left:none;">首页</a></td>
+							<td align="center"><img src="images/index_15.gif" width="2" height="28"></td>
+							<td align="center"><a href="WebInfo.aspx?WebInfoID=1" class="nav">公司简介</a></td>
+							<td align="center"><img src="images/index_15.gif" width="2" height="28"></td>
+							<td align="center"><a href="News.aspx?ClassID=1" class="nav">行业新闻</a></td>
+							<td align="center"><img src="images/index_15.gif" width="2" height="28"></td>
+							<td align="center"><a href="WebInfo.aspx?WebInfoID=8" class="nav">售后服务</a></td>
+							<td align="center"><img src="images/index_15.gif" width="2" height="28"></td>
+							<td align="center"><a href="News.aspx?ClassID=24" class="nav">家居知识</a></td>
+							<td align="center"><img src="images/index_15.gif" width="2" height="28"></td>
+							<td align="center"><a href="GBook.aspx" class="nav">客户留言板</a></td>
+							<td align="center"><img src="images/index_15.gif" width="2" height="28"></td>
+							<td align="center"><a href="WebInfo.aspx?WebInfoID=2" class="nav">联系我们</a></td>
+						</tr>
+				</table>
+                        
+<div id="STATICMENU" style="z-index: 999; right: 20px; visibility: visible; width: 76px;
+    position: absolute; top: 274px; height: 148px">
+    <table border="0" cellpadding="0" cellspacing="0" width="100">
+        <tr>
+            <td colspan="3">
+                <img border="0" height="71" src="Control/images/QQ_3.gif" usemap="#Map" width="106" /></td>
+        </tr>
+        <tr bgcolor="#ffffff">
+            <td background="Control/images/QQ_8.gif" height="29" width="4">
+            </td>
+            <td align="center" width="98">
+                <table bgcolor="#ffffff" cellpadding="3" cellspacing="0" width="100%">
+                    <tr>
+                        <td width="32%">
+                            <div align="center">
+                                <img height="17" src="Control/images/QQ.gif" width="16" /></div>
+                        </td>
+                        <td width="68%">
+                            <a href="http://wpa.qq.com/msgrd?V=1&Uin=1359390275&Site=&Menu=no"
+                                target="_blank">服务咨询</a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+            <td background="Control/images/QQ_7.gif" width="4">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <img height="44" src="Control/images/QQ_12.gif" width="106" /></td>
+        </tr>
+    </table>
+    <map name="Map" id="Map">
+        <area shape="circle" coords="89,10,11" href="javascript:gogo();">
+    </map>
+
+    <script type="text/javascript">
+<!--
+var stmnGAP1 = 70; 
+var stmnGAP2 = 325; 
+var stmnBASE = 70; 
+var stmnActivateSpeed = 200;
+var stmnScrollSpeed = 10;
+
+var stmnTimer;
+
+function RefreshStaticMenu()
+{
+var stmnStartPoint, stmnEndPoint, stmnRefreshTimer;
+
+stmnStartPoint = parseInt(STATICMENU.style.top, 10);
+stmnEndPoint = document.documentElement.scrollTop + stmnGAP2;
+if (stmnEndPoint < stmnGAP1) stmnEndPoint = stmnGAP1;
+
+stmnRefreshTimer = stmnActivateSpeed;
+
+if ( stmnStartPoint != stmnEndPoint ) {
+                stmnScrollAmount = Math.ceil( Math.abs( stmnEndPoint - stmnStartPoint ) / 15 );
+                STATICMENU.style.top = parseInt(STATICMENU.style.top, 10) + ( ( stmnEndPoint<stmnStartPoint ) ? -stmnScrollAmount : stmnScrollAmount );
+                stmnRefreshTimer = stmnScrollSpeed;
+}
+
+stmnTimer = setTimeout ("RefreshStaticMenu();", stmnRefreshTimer);
+}
+
+                STATICMENU.style.top = document.body.scrollTop + stmnBASE;
+                RefreshStaticMenu();
+//-->
+    </script>
+
+    <script type="text/javascript">
+	function gogo(){
+		STATICMENU.style.display='none';
+	}
+    </script>
+
+</div>
+
+                    </td>
+		</tr>
+</table>
+<table width="980" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10px;">
+		<tr>
+				<td width="232" valign="top">
+<div class="suckerdiv">
+<span style="font-size:16px; background:url(images/1.gif); text-indent:-1000px;width:240px; height:27px;display:block;" >产品展示</span>
+<ul id="suckertree1">
+    
+            <li><a href="Product.aspx?ClassID=52">经理桌系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=53">职员桌系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=49">会议椅系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=50">经理椅系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=51">职员椅系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=29">会议桌系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=34">文件柜系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=35">接待台系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=36">屏风隔间系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=37">沙发茶几系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=38">餐用桌椅系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=39">酒店系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=40">校用系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=41">高隔墙系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=9">办公桌系列</a></li>
+    
+            <li><a href="Product.aspx?ClassID=28">办公椅系列</a></li>
+    
+</ul>
+<table border="0" width="100%" cellpadding="0" cellspacing="0" style="margin-top:20px;">
+<tr>
+    <td style="font-size:16px;font-weight:bold;background:url(images/2.gif); text-indent:-1000px;width:240px; height:27px;display:block;">联系我们</td>
+</tr>
+<tr>
+    <td><span id="ctl00_ContactForIndex1_LB_ContactForIndex"><b><font color="Red" size="3"></font></b></span>
+<div style="width:96%; text-align:left; padding: 5px;">
+    <span id="ctl00_ContactForIndex1_LB_ContactIndex"><p>
+	青岛沃尔得办公家具有限公司<br />
+	电话：0532-83083194<br />
+	传真：0532-86021230<br />
+	手&nbsp;&nbsp;&nbsp;&nbsp;机13791949879<br />
+	联系人：李经理<br />
+	QQ:1359390275<br />
+	email：<a href="mailto:worldbangong@163.com">worldbangong@163.com</a><br />
+	网址：<a href="http://www.worldbangong.com/">www.worldbangong.com</a><br />
+	地址：青岛市市北区敦化路28号海博家具城2楼<br />
+	&nbsp;</p>
+</span>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td width="23">&nbsp;</td>
+<td width="725" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+	<td>
+	    <table width="100%" border="0" cellspacing="0" cellpadding="0" style="border:11px solid #d5d5d5;">
+	        <tr>
+		        <td width="66%" height="40"><a href="Default.aspx"><span id="ctl00_lbl_Eng" class="biaoti">Information</span></a></td>
+		        <td width="34%">精工打造品位！</td>
+	        </tr>
+	    </table>
+	</td>
+</tr>
+<tr>
+	<td>
+	    <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top:30px;">
+			    <tr>
+				    <td bgcolor="#FFFFFF">
+				    <table width="100%" border="0" cellspacing="0" cellpadding="0"  style=" filter:alpha(opacity=92); -moz-opacity:0.5; -khtml-opacity: 0.5; opacity: 0.5;">
+						    <tr>
+							    <td width="18%" class="biaoti" style="border-bottom:2px solid #976857;">
+                                    <span id="ctl00_Title_Text1_LB_TitleText">行业新闻</span>
+
+                                </td>
+							    <td width="82%" style="border-bottom:2px solid dedede;">&nbsp;</td>
+						    </tr>
+						    <tr>
+							    <td colspan="2" height="500px" valign="top">
+                                    
+<br />
+    
+<script type="text/javascript">
+var currentpos,timer;
+function initialize()
+{
+timer=setInterval("scrollwindow()",10);
+}
+function sc(){
+clearInterval(timer);
+}
+function scrollwindow()
+{
+window.scrollBy(0,1);
+}
+document.onmousedown=sc
+document.ondblclick=initialize
+</script>
+<script language="javascript" type="text/javascript">
+
+var isDOM = (document.getElementById ? true : false);
+
+var isIE4 = ((document.all && !isDOM) ? true : false);
+
+var isNS4 = (document.layers ? true : false);
+
+var isNS = navigator.appName == "Netscape";
+
+function getRef(id) {
+
+ if (isDOM) return document.getElementById(id);
+
+ if (isIE4) return document.all[id];
+
+ if (isNS4) return document.layers[id];
+
+}
+
+function getSty(id) {
+
+ x = getRef(id);
+
+ return (isNS4 ? getRef(id) : getRef(id).style);
+
+}
+
+var scrollerHeight = 88;
+
+var puaseBetweenImages = 3000;
+
+var imageIdx = 0;
+
+function moveRightEdge() {
+
+ var yMenuFrom, yMenuTo, yOffset, timeoutNextCheck;
+
+ if (isNS4) {
+
+  yMenuFrom   = divMenu.top;
+
+  yMenuTo     = windows.pageYOffset + 200;
+
+ } else if (isDOM) {
+
+  yMenuFrom   = parseInt (divMenu.style.top, 10);
+
+  yMenuTo     = (isNS ? window.pageYOffset : document.body.scrollTop) + 200;
+
+ }
+
+ timeoutNextCheck = 500;
+
+ if (yMenuFrom != yMenuTo) {
+
+  yOffset = Math.ceil(Math.abs(yMenuTo - yMenuFrom) / 20);
+
+  if (yMenuTo < yMenuFrom)
+
+   yOffset = -yOffset;
+
+  if (isNS4)
+
+   divMenu.top += yOffset;
+
+  else if (isDOM)
+
+   divMenu.style.top = parseInt (divMenu.style.top, 10) + yOffset;
+
+   timeoutNextCheck = 10;
+
+ }
+
+ setTimeout ("moveRightEdge()", timeoutNextCheck);
+
+}
+
+</script>
+<div id="divMenu" style="right: 50px; VISIBILITY: visible; WIDTH: 45px; POSITION: absolute; TOP: 265px">
+<a href="#top"><img src="Control/images/top.gif" name="Image60" border="0" /></a>
+</div>
+
+<script language="javascript" type="text/javascript">
+
+<!--
+
+if (isNS4) {
+
+ var divMenu = document["divMenu"];
+
+ divMenu.top = top.pageYOffset + 50;
+
+ divMenu.visibility = "visible";
+
+ moveRightEdge();
+
+} else if (isDOM) {
+
+ var divMenu = getRef('divMenu');
+
+ divMenu.style.top = (isNS ? window.pageYOffset : document.body.scrollTop) + 50;
+
+ divMenu.style.visibility = "visible";
+
+ moveRightEdge();
+
+}
+
+//-->
+
+</script>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+        <td align="center" height="40" valign="middle">
+            <span id="ctl00_ContentPlaceHolder1_NewsInfo1_LB_Title"><b><font size="5">城市未来馆</font></b></span></td>
+    </tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="font-size:12px;">
+  <tr>
+    <td style="width: 33%; text-align: center">类别：<span id="ctl00_ContentPlaceHolder1_NewsInfo1_LB_Class">行业新闻</span></td>
+    <td style="width: 34%; text-align: center"><span id="ctl00_ContentPlaceHolder1_NewsInfo1_LB_DateTime">2010-8-2 14:07:02</span></td>
+    <td style="width: 33%; text-align: center">点击量：<span id="ctl00_ContentPlaceHolder1_NewsInfo1_LB_Hits">53</span></td>
+  </tr>
+</table>
+<div style="width:90%;height:18px;background:#FFFAF6;border:1px solid #FEE9CC;font-size:12px;text-align:center;margin:0px auto;">
+双击自动滚屏，单击停止
+</div>
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin:20px 0px;">
+    <tr>
+        <td align="center" valign="top">
+            <table border="0" cellpadding="0" cellspacing="0" width="85%">
+                <tr>
+                    <td align="left" class="font1" valign="top">
+                        <span id="ctl00_ContentPlaceHolder1_NewsInfo1_LB_Content"><p>
+	&ldquo;梦想，是我们为这个展馆安装的一个&lsquo;引擎&rsquo;，它将发动所有的思想家、技术人员和科学家与参观者一同开启通往美好未来的旅程。&rdquo;</p>
+<p>
+	　　&mdash;&mdash;西班牙INGENIAqed公司Carmen Bueno女士</p>
+<p align="center">
+	<img border="0" src="http://img.expo2010.cn/expocn/pics/17/17687.jpg" /></p>
+<p>
+	　　<strong>未来在哪里</strong></p>
+<p>
+	　　&ldquo;这将是一次穿越时空的体验。过去的梦想，帮助孕育现在更好的城市;当下的梦想，则为后代解决城市面临的问题提供线索。&rdquo; Carmen表示，城市&ldquo;梦想&rdquo;在这里被解析为思想、技术、研发，甚至简单如以自行车或公车取代轿车的点滴思考。</p>
+<p>
+	　　化抽象为具体，设计团队将展馆分为五个部分：&ldquo;明日之梦&rdquo;、&ldquo;乌托邦与实践&rdquo;、&ldquo;未来就在这里&rdquo;、&ldquo;无限的可能&rdquo;、&ldquo;未来城市的梦想可以实现&rdquo;。展馆以互动方式，表达未来城市是建立在今日挑战的基础上。</p>
+<p>
+	　　设计者们从这些&ldquo;梦想&rdquo;模块中汲取灵感，精彩的参观亮点被一一推出：在入口处，不同肤色的青少年将成为迎接参观者的人，并与之一同畅想城市未来;通过环绕幻灯片，参观者还进入科幻电影中的梦幻城市;再往前行，等待参观者的是一个巨大的图书馆，在这里陈列着不同的理想城市模型，以供阅读;同时，动态的城市影像还将参观者领入非凡的感官体验空间，与各地居民进行零距离交流&hellip;&hellip;</p>
+<p align="center">
+	<img border="0" src="http://img.expo2010.cn/expocn/pics/17/17688.jpg" /></p>
+<p>
+	　　<strong>城市漫行记</strong></p>
+<p>
+	　　&ldquo;城市的未来到底在哪里?&rdquo;这恐怕是Carmen及其团队从一开始接到这项设计任务，便被无数次提及的问题。通过城市未来馆，答案已经呼之欲出：就在这里!</p>
+<p>
+	　　北京、神户、弗赖堡、堪培拉、圣地亚哥&hellip;&hellip;，几个耳熟能详的城市将成为这段行程的&ldquo;主角&rdquo;，一次踏遍五大洲的未来城市漫游正在招募中。</p>
+<p>
+	　　然而，与环球旅行有所不同的是，在这个&ldquo;未来就在这里&rdquo;板块中，设计者们建起了一个活力四射的&ldquo;城中之城&rdquo;，它拥有多变的城市网格，并且通过动态投影等科技手段，可以任意转化成地球上的不同城市。</p>
+<p>
+	　　同时，通过这次足不出户的&ldquo;旅行&rdquo;，参观者不仅可以领略各大城市的风光，还将邂逅这些城市的&ldquo;主人&rdquo;，他们或是城市的规划师，或是建筑工人，城市现状与未来规划将成为共同的话题。</p>
+<p align="center">
+	<img border="0" src="http://img.expo2010.cn/expocn/pics/17/17689.jpg" /></p>
+<p>
+	　　<strong>35米高的&ldquo;范特西&rdquo;</strong></p>
+<p>
+	　　在城市未来馆中，最大的亮点要数一部宏大制作的动画电影了。</p>
+<p>
+	　　&ldquo;这部动画的作者是一个很会讲故事的人，观众将沉浸在她不可思议的想象中。&rdquo; 西班牙INGENIAqed团队通过与中国艺术家卜桦的合作，将高达35米的展厅打造成一个斑斓的&ldquo;范特西&rdquo;世界，未来变得触手可及。而青少年们也再次成为参观者的旅伴，带领参观者去未来游历他们所生活的城市。</p>
+<p>
+	　　五个对未来城市展望的故事，并配合五个场景变化，表现未来城市的各种可能性。在&ldquo;花园之城&rdquo;，城市的街道成为孩子们的运动场;在&ldquo;知识之城&rdquo;，我们不用学习就能够学会所有知识;在&ldquo;水之城&rdquo;，城市的河流就是一个水上公园;在&ldquo;太空之城&rdquo;，我们在天上长大，然后直接去太空;最后，在&ldquo;能源之城&rdquo;，城市汽车所产生的能源足够供应整个城市。</p>
+<p>
+	　　在动画布置下的&ldquo;和谐广场&rdquo;将随着每一个故事，改变其背后的建筑影像，使未来城市的种种可能性得到诠释。</p>
+<p align="center">
+	<img border="0" src="http://img.expo2010.cn/expocn/pics/17/17690.jpg" /></p>
+<p>
+	　　<strong>对话</strong></p>
+<p>
+	　　《上海世博》：什么样的城市经历给予您灵感?您如何将它们融入进未来馆的展示?</p>
+<p>
+	　　Carmen Bueno：我个人在不同大洲的不同城市都生活过。拿中国的一些城市来说，既保留传统风貌，又显得生机勃勃，我认为它们很有启迪作用。然而，超越现实的一些电影、文字，甚至乌托邦，给予我们高于现实的灵感。这些灵感提供了种种别样的视野，比如换一种思维去看待城市，如何去建立更理想的城市。这也正是我在参与未来馆设计工作时所追寻的内心感受!</p>
+<p>
+	　　《上海世博》：在&ldquo;未来就在这里&rdquo;板块，为什么呈现的是现有的城市面貌?</p>
+<p>
+	　　Carmen Bueno：在这个部分，参观者确实将&ldquo;游历&rdquo;世界的一些特色城市。为什么将这部分放在未来馆?有一点我需要指出的是，目前，城市问题的专家们普遍达成一个共识：在当前的城市，我们就可以找到未来的影子。</p>
+<p>
+	　　《上海世博》：通过未来馆展示，想要传递给参观者怎样的理念和感受?</p>
+<p>
+	　　Carmen Bueno：我们希望人们认识到：改善城市生活、创建更好的城市，并非易事!城市作为一个完全由人类创建的事物，它或好或坏，都正在逐步成为人类最主要的栖息地。只有大家都参与，并且朝着正确的方向，才能找到城市可持续发展的出路。这是有关未来的答案。</p></span></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+<hr style="border:1px dashed #FEE9CC;width:90%;" />
+<div style="text-align:center;font-size:12px;">
+<a href="#" onclick="javacript:window.close();"> 关闭本页</a>
+<a href="javascript:window.print()">打印本页</a>
+
+</div>
+
+
+
+
+							    </td>
+						    </tr>
+				    </table>
+				    </td>
+			    </tr>
+	    </table>
+	</td>
+</tr>
+</table></td>
+		</tr>
+</table>
+    </form>
+</body>
+</html>

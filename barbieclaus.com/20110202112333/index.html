@@ -1,0 +1,311 @@
+<html>
+<head>
+<title>Barbie Claus is coming to town...</title>
+<script language="JavaScript">
+
+function aboutzchange() {
+while(((about.style.zIndex || aboutimg.style.zIndex) <= block.style.zIndex) || ((about.style.zIndex || aboutimg.style.zIndex) <= links.style.zIndex) || ((about.style.zIndex || aboutimg.style.zIndex) <= lyrics.style.zIndex) || ((about.style.zIndex || aboutimg.style.zIndex) <= song01.style.zIndex) || ((about.style.zIndex || aboutimg.style.zIndex) <= song02.style.zIndex)){
+about.style.zIndex++;
+aboutimg.style.zIndex++;
+}
+if(about.style.zIndex <= aboutimg.style.zIndex){
+about.style.zIndex++;
+}
+about.style.left=(Math.random()*30) + '%';
+about.style.top=((Math.random()*10)+10) + '%';
+aboutimg.style.left=((Math.random()*40)+10) + '%';
+}
+
+function linkszchange() {
+while((links.style.zIndex <= block.style.zIndex) || (links.style.zIndex <= about.style.zIndex) || (links.style.zIndex <= lyrics.style.zIndex) || (links.style.zIndex <= song01.style.zIndex) || (links.style.zIndex <= song02.style.zIndex)){
+links.style.zIndex++;
+}
+links.style.left=((Math.random()*25)+50) + '%';
+}
+
+function lyricszchange() {
+while((lyrics.style.zIndex <= block.style.zIndex) || (lyrics.style.zIndex <= about.style.zIndex) || (lyrics.style.zIndex <= links.style.zIndex) || (lyrics.style.zIndex <= song01.style.zIndex) || (lyrics.style.zIndex <= song02.style.zIndex)){
+lyrics.style.zIndex++;
+}
+lyrics.style.left=((Math.random()*30)+10) + '%';
+}
+
+function song01zchange() {
+while((song01.style.zIndex <= block.style.zIndex) || (song01.style.zIndex <= about.style.zIndex) || (song01.style.zIndex <= links.style.zIndex) || (song01.style.zIndex <= lyrics.style.zIndex) || (song01.style.zIndex <= song02.style.zIndex)){
+song01.style.zIndex++;
+}
+song01.style.left=((Math.random()*5)+70) + '%';
+}
+
+function song02zchange() {
+while((song02.style.zIndex <= block.style.zIndex) || (song02.style.zIndex <= about.style.zIndex) || (song02.style.zIndex <= links.style.zIndex) || (song02.style.zIndex <= lyrics.style.zIndex) || (song02.style.zIndex <= song01.style.zIndex)){
+song02.style.zIndex++;
+}
+song02.style.left=((Math.random()*5)+75) + '%';
+}
+
+
+
+</script>
+
+
+	<style type="text/css" title="currentStyle" media="screen">
+		@import "css/default.css";
+		
+
+div.top-left-corner, div.bottom-left-corner,
+div.top-right-corner, div.bottom-right-corner
+{position:absolute; width:20px; height:20px;
+background-color:#FF99CC; overflow:hidden;}
+div.top-left-inside, div.bottom-left-inside,
+div.top-right-inside, div.bottom-right-inside
+{position:relative; font-size:150px; font-family:arial;
+color:#FF99CC; line-height: 40px;}
+div.top-left-corner { top:0px; left:0px; }
+div.bottom-left-corner {bottom:0px; left:0px;}
+div.top-right-corner {top:0px; right:0px;}
+div.bottom-right-corner {bottom: 0px; right:0px;}
+div.top-left-inside {left:-8px;}
+div.bottom-left-inside {left:-8px; top:-17px;}
+div.top-right-inside {left:-25px;}
+div.bottom-right-inside {left:-25px; top:-17px;}
+div.box-contents {
+	position: relative; padding: 8px; color:#000;
+}
+
+
+	</style>
+
+</head>
+<body>
+
+<div id="navigation">
+
+<button onClick="aboutzchange()">About</button>
+<button onClick="linkszchange()">Links</button>
+<button onClick="lyricszchange()">Lyrics</button>
+
+</div>
+
+<div id="block" style="width:1200px; height:1600px; padding:10px; margin:0 auto; text-align:justify; position:absolute; left:0%; top:60px; z-index:2; background-color:#000000; color:#000000;"></div>
+
+<div onClick="aboutzchange()" id="about" style="width:300px; height:200px; padding:10px; margin:0 auto; text-align:justify; position:absolute; left:15%; top:10%; z-index:1; background-color:#FFFF00; color:#000000;">
+
+    <!-- Corners -->
+    <div class="top-left-corner">
+        <div class="top-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-left-corner">
+        <div class="bottom-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="top-right-corner">
+        <div class="top-right-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-right-corner">
+        <div class="bottom-right-inside">
+            &bull;
+        </div>
+    </div>
+    <!-- Content -->
+    <div class="box-contents">
+Barbie Claus is about nothing.  Barbie Claus is about everything.  Inspiration is drawn from pop culture, history, and western childhood mythos to form an uncomfortable fusion of styles.  There is no message to be portrayed, no politics supported, no hate, no love, it just is.  
+    </div> <!-- end div.box-contents -->
+
+
+
+
+</div>
+
+<div onClick="linkszchange()" id="links" style="width:200px; height:200px; padding:10px; margin:0 auto; text-align:justify; position:absolute; top:10%; z-index:1; background-color:#00FF00; color:#000000;">
+
+    <!-- Corners -->
+    <div class="top-left-corner">
+        <div class="top-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-left-corner">
+        <div class="bottom-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="top-right-corner">
+        <div class="top-right-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-right-corner">
+        <div class="bottom-right-inside">
+            &bull;
+        </div>
+    </div>
+    <!-- Content -->
+    <div class="box-contents">
+<ul>
+<li><a href="http://www.soundcloud.com/barbieclaus/">Soundcloud</a></li>
+<br/> 
+<br/> 
+<br/> 
+<br/> 
+<li><a href="http://www.facebook.com/pages/Barbie-Claus/144601672240136">Facebook</a></li>
+<br/> 
+<br/> 
+</ul>
+    </div> <!-- end div.box-contents -->
+
+
+
+</div>
+
+
+<div onClick="lyricszchange()" id="lyrics" style="width:300px; height:200px; padding:10px; margin:0 auto; text-align:justify; position:absolute; left:25%; top:15%; z-index:1; background-color:#FF0000; color:#000000;">
+
+    <!-- Corners -->
+    <div class="top-left-corner">
+        <div class="top-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-left-corner">
+        <div class="bottom-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="top-right-corner">
+        <div class="top-right-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-right-corner">
+        <div class="bottom-right-inside">
+            &bull;
+        </div>
+    </div>
+    <!-- Content -->
+    <div class="box-contents">
+
+<button onClick="song01zchange()">Beachfire</button> <button onClick="song02zchange()">Princess Dreams</button>
+    </div> <!-- end div.box-contents -->
+</div>
+
+<div id="aboutimg" style="width:416px; height:720px; padding:10px; margin:0 auto; text-align:justify; position:absolute; left:40%; top:25%; z-index: 1;"><img id="barbieclausimg" src="./images/barbieclaus.jpg" /></div>
+</div>
+
+<div onClick="song01zchange()" id="song01" style="width:300px; height:700px; padding:10px; margin:0 auto; text-align:justify; position:absolute; left:15%; top:20%; z-index:1; background-color:#F52887; color:#000000;">
+
+<div class="rounded-box">
+    <!-- Corners -->
+    <div class="top-left-corner">
+        <div class="top-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-left-corner">
+        <div class="bottom-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="top-right-corner">
+        <div class="top-right-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-right-corner">
+        <div class="bottom-right-inside">
+            &bull;
+        </div>
+    </div>
+    <!-- Content -->
+    <div class="box-contents">
+like a lighthouse at night<br/>
+the flames peak in the sky<br/>
+beautiful fire pierces the darkness<br/>
+<br/>
+a beach house fire<br/>
+viable for miles<br/>
+a beach house fire<br/>
+twelve dead teens<br/>
+a beach house fire<br/>
+cause unknown<br/>
+<br/>
+like a bonfire in summer<br/>
+the crackling of dry wood<br/>
+smells of smokey pine fill the still air<br/>
+<br/>
+a beach house fire<br/>
+alluring from the distance<br/>
+a beach house fire<br/>
+the kids never had a chance<br/>
+a beach house fire<br/>
+cause unknown<br/>
+<br/>
+like a structure fire<br/>
+panicked family scurry<br/>
+screams of terror break the silence<br/>
+<br/>
+a beach house fire<br/>
+someone had to do it<br/>
+a beach house fire<br/>
+i regret nothing<br/>
+a beach house fire<br/>
+grant me my pure soul<br/>
+    </div> <!-- end div.box-contents -->
+</div> <!-- end div.rounded-box -->
+</div> <!-- end div.container -->
+
+
+<div onClick="song02zchange()" id="song02" style="width:300px; height:400px; padding:10px; margin:0 auto; text-align:justify; position:absolute; left:15%; top:20%; z-index:1; background-color:#EF8DB9; color:#000000;">
+
+<div class="rounded-box">
+    <!-- Corners -->
+    <div class="top-left-corner">
+        <div class="top-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-left-corner">
+        <div class="bottom-left-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="top-right-corner">
+        <div class="top-right-inside">
+            &bull;
+        </div>
+    </div>
+    <div class="bottom-right-corner">
+        <div class="bottom-right-inside">
+            &bull;
+        </div>
+    </div>
+    <!-- Content -->
+    <div class="box-contents">
+
+She's Pretty in Pink <br/>
+And born to be a princess <br/>
+But she's a killer in her heart <br/>
+...and she can't control her passion <br/>
+ <br/>
+She'll take your hand <br/>
+and take you out tonight <br/>
+but like a mantis in the dark <br/>
+she'll kill you while you sleep <br/>
+ <br/>
+I only feel Alive <br/>
+When the blade is in your chest <br/>
+I know you'll understand <br/>
+the need for blood and lust <br/>
+
+    </div> <!-- end div.box-contents -->
+</div> <!-- end div.rounded-box -->
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,877 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Strict//EN">
+<html>
+<head>
+<title>Woodcrest Hills HOA</title>
+<meta name="description" content="The community web site for residents of Woodcrest Hills HOA in">
+<meta name="keywords" content="Woodcrest Hills HOA,San Diego,CA, Rancho Penasquitos">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="cache-control" content="no-cache">
+<meta name="robots" content="noarchive,nofollow">
+<meta name="googlebot" content="noarchive,nofollow">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+
+
+<style type="text/css" media="screen, tv, projection">
+    /********************************************/
+    /*         HOASPACE TEMPLATE STYLES         */
+    /********************************************/
+    body {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    td {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .horizrule {
+        border-top: 1px solid #000080;
+        border: 0px;
+        height: 1px;
+        margin: 2px auto 2px 0;
+        padding:0px;
+        background-color: #000080;
+        color: #000080;
+        clear: both;
+    }
+
+    .tablehdrfont {
+        font-size: 10pt;
+        color: #FFFFFF;
+        font-family: Arial;
+    }
+
+    .smallhintfont {
+        font-size: 8pt;
+        color: #404040;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .tableborder {
+        background-color: #000080;
+    }
+
+    .tablehdrbgcolor {
+        background-color: #000080;
+    }
+
+    .tablehdrbgimage {
+        background-image: url();
+    }
+
+    .tablebgcolor {
+        background-color: #EBEBFF;
+        
+    }
+
+    .redmessage {
+        font-size: 10pt;
+        color: #800000;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+        font-weight: bold;
+    }
+
+    .fixedwidthfont {
+        font-family: Courier New, monospace;
+    }
+
+    .defaultfont {
+        font-size: 10pt;
+    }
+
+    .smallfont {
+        font-size: 8pt;
+    }
+
+    .largefont {
+        font-size: 12pt;
+    }
+
+    .centeralign {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .centeralign table
+    {
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .rightalign {
+        text-align: right;
+    }
+
+    .roundtopcorners {
+    /*
+        -moz-border-radius-topleft: 5px;
+        -moz-border-radius-topright: 5px;
+	    -webkit-border-top-left-radius: 5px;
+	    -webkit-border-top-right-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    .roundallcorners {
+    /*
+        -moz-border-radius: 5px;
+	    -webkit-border-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    div.popupoverlay {
+        position: absolute; left: ^OVERLAY_LEFT^px; top: ^OVERLAY_TOP^px;
+        width: ^OVERLAY_WIDTH^px;
+        height: ^OVERLAY_HEIGHT^px;
+        background: #EBEBFF;
+        z-index: 10001;
+    }
+
+    A { text-decoration: underline; }
+    A:hover { text-decoration: underline; color: #508CFE }
+
+    .communityname, .communityname a, .communityname a:hover {
+    	text-decoration: none;
+    }
+    /* End of HOASpace Styles */
+
+
+    /********************************************/
+    /*       ADXMENU VERTICAL MENU STYLES       */
+    /********************************************/
+
+    /* flyout menu styles */
+    .menu {
+    	margin: 0;
+    }
+
+    .menu, .menu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .menu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	word-wrap: break-word;
+    	width: 80px;
+    	display: block;
+    	position: relative;
+    	z-index: 5;
+        line-height: 1.1em;
+    }
+
+    .menu li:hover {
+    	z-index: 10000;
+    	white-space: normal;
+    	color : #508CFE;
+    	width: 80px;
+    }
+
+    .menu ul {
+    	visibility: hidden;
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;
+    	top: 0;
+    }
+
+    .menu li:hover>ul {
+    	visibility: visible;
+    	left: 100px;
+    }
+
+    .menu:after, .menu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+
+    .menu, .menu ul {
+    	min-height: 0;
+    }
+
+    .menu ul {
+    	/* background-image: url(empty.gif); */
+    	padding: 8px 8px 8px 0;
+    	margin: -12px 0 0 0px;
+    }
+
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu, .menu ul li {
+    	color: #2E45C7;
+    	background: none;
+    	padding: 1px 0 1px 0;
+     	word-wrap: break-word;
+        width: 115px;
+        padding-left: 9px;
+
+    }
+
+    .menu {
+    	width: 100px;
+    }
+
+    .menu ul {
+     	width: 115px;
+        background: #EBEBFF;
+        border: 1px;
+        border-style: solid;
+        border-color: #000080;
+    }
+
+    .menu a {
+    	text-decoration: none;
+    	color: #2E45C7;
+    	padding: 1px;
+    	display: block;
+    }
+
+    .menu a:hover, .menu li:hover>a {
+    	text-decoration: none;
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu li {
+    	border: 0;
+    }
+    .menu>li + li, .menu ul>li + li {
+    	border-top: 0;
+    }
+
+    .menu li:hover>ul {
+    	top: 5px;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: BASIC styles - - - */
+    .menu, .menu ul {
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .menu .adxmhoverUL {
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu ul a {
+    	zoom: 1;
+    }
+
+    .menu li {
+    	float: left;
+    	width: 80px !important;
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu .adxmhoverUL {
+    	top: 5px;
+    	left: 90%;
+    }
+
+    .menu li.nohighlight {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+      	width: 80px;
+    }
+
+    .menu li.nohighlight:hover {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight a {
+        cursor: default;
+    	text-decoration: none;
+    	background : none;
+        outline: none;
+    }
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: BASIC styles - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .menu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .menu, .menu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    	text-decoration: none;
+    	color : #508CFE;
+    	background : #none;
+    	width: 80px;
+    }
+
+    .menu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {	/* submenu goes to the right */
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .menu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .menu li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .menu li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {		/* li:hover>a selector */
+    	color : #508CFE;
+    	background : #none;
+    	width: 80px;
+    }
+
+    .menu .adxmhoverUL {	/* inset submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+
+
+    /********************************************/
+    /*      ADXMENU HORIZONTAL MENU STYLES      */
+    /********************************************/
+
+    /* - - - ADxMenu: BASIC styles [ MANDATORY ] - - - */
+
+    /* remove all list stylings */
+
+    .hmenu {
+    	margin: 0;
+    	padding: 0;
+    }
+
+    .hmenu, .hmenu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .hmenu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	display: block;
+    	float: left;	/* move all main list items into one row, by floating them */
+    	position: relative;	/* position each LI, thus creating potential IE.win overlap problem */
+    	z-index: 5;		/* thus we need to apply explicit z-index here... */
+    }
+
+    .hmenu li:hover {
+    	z-index: 10000;	/* ...and here. this makes sure active item is always above anything else in the menu */
+    	white-space: normal;/* required to resolve IE7 :hover bug (z-index above is ignored if this is not present)
+    							see http://www.tanfa.co.uk/css/articles/pure-css-popups-bug.asp for other stuff that work */
+    }
+
+    .hmenu li li {
+    	float: none;/* items of the nested menus are kept on separate lines */
+    }
+
+    .hmenu ul {
+    	visibility: hidden;	/* initially hide all submenus. */
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;	/* while hidden, always keep them at the top left corner, */
+    	top: 0;		/* 		to avoid scrollbars as much as possible */
+    }
+
+    .hmenu li:hover>ul {
+    	visibility: visible;	/* display submenu them on hover */
+    	top: 100%;	/* 1st level go below their parent item */
+    }
+
+    .hmenu li li:hover>ul {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* -- float.clear --
+    	force containment of floated LIs inside of UL */
+    .hmenu:after, .hmenu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+    .hmenu, .hmenu ul {	/* IE7 float clear: */
+    	min-height: 0;
+    }
+    /* -- float.clear.END --  */
+
+    /* -- sticky.submenu --
+    	it should not disappear when your mouse moves a bit outside the submenu
+    	YOU SHOULD NOT STYLE the background of the ".hmenu UL" or this feature may not work properly!
+    	if you do it, make sure you 110% know what you do */
+    .hmenu ul {
+    	background-image: url(empty.gif);	/* required for sticky to work in IE6 and IE7 - due to their (different) hover bugs */
+    	padding: 4px 4px 4px 4px;
+    	margin: 0px 0px 0px -4px;
+    	/*background: #f00;*/	/* uncomment this if you want to see the "safe" area.
+    								you can also use to adjust the safe area to your requirement */
+    }
+    .hmenu ul ul {
+    	padding: 8px 4px 8px 4px;
+    	margin: -10px 0px 0px 0px;
+    }
+
+    /* -- sticky.submenu.END -- */
+
+
+    /* - - - ADxMenu: DESIGN styles [ OPTIONAL, design your heart out :) ] - - - */
+
+    .hmenu, .hmenu ul li {
+        color: #2E45C7;
+    	padding: 1px;
+    }
+
+    .hmenu ul {
+    	width: 115px;
+        background: #EBEBFF;
+        border: 1px;
+        padding: 8px 2px;
+        border-style: solid;
+        border-color: #000080;
+    }
+
+    .hmenu a {
+    	text-decoration: none;
+    	color: #2E45C7;
+    	padding: 2px 8px;
+    	display: block;
+    	position: relative;
+        border: 0;
+        margin: 0;
+    }
+
+    .hmenu a:hover, .hmenu li:hover>a {
+    	text-decoration: none;
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .hmenu li li {	/* create borders around each item */
+        border: none; /* 1px solid #000080; */
+    }
+    .hmenu ul>li + li {	/* and remove the top border on all but first item in the list */
+    	border-top: 0;
+    }
+
+    .hmenu li li:hover>ul {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /* special colouring for "Main menu:", and for "xx submenu" items in ADxMenu
+    	placed here to clarify the terminology I use when referencing submenus in posts */
+    .hmenu>li:first-child>a, .hmenu li + li + li li:first-child>a {
+        	/* color: #567 */
+    }
+
+    /* Fix for IE5/Mac \*//*/
+    .hmenu a {
+    	float: left;
+    }
+    /* End Fix */
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: IE6 BASIC styles [MANDATORY] - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .hmenu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .hmenu, .hmenu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .hmenu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .hmenu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .hmenu .adxmhoverUL {	/* 1st-level submenu go below their parent item */
+    	top: 100%;
+    	left: 0;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .hmenu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .hmenu li li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .hmenu li li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .hmenu a:hover, .hmenu .adxmhoverA {		/* li:hover>a selector */
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+</style>
+
+<script type="text/javascript" src="http://www.whhoa.org/java/misc.1.js"></script>
+<script type="text/javascript" src="http://www.whhoa.org/java/ADxMenu.js"></script>
+<script type="text/javascript" src="http://www.whhoa.org/tiny_mce/tiny_mce.js"></script>
+<script type="text/javascript" src="http://www.whhoa.org/tiny_mce/tiny_mce_init.js"></script>
+<script type="text/javascript" src="http://www.whhoa.org/java/popups.js"></script>
+
+<script type="text/javascript">
+
+function ToggleMenuItem(item) {
+   obj = document.getElementById(item);
+   visible = (obj.style.display != "none")
+   key = document.getElementById("img_" + item);
+   if (visible) {
+     obj.style.display = "none";
+     key.innerHTML = "<img src='http://whhoa.hoaspace.com/images/plus.jpg' width=11 height=11 border=0>";
+   } else {
+     obj.style.display = "block";
+     key.innerHTML = "<img src='http://whhoa.hoaspace.com/images/minus.jpg' width=11 height=11 border=0>";
+   }
+}
+
+function closeOverlay() {
+   obj = document.getElementById('overlay_popup');
+   obj.style.display = "none";
+}
+
+</script>
+
+</head>
+
+<!-- ^CHATSCRIPT^ -->
+
+<body bgcolor="FFFFFF"   topmargin="0" leftmargin="0" rightmargin="0" marginwidth="0" marginheight="0" text="#000000" alink="#2E45C7" link="#2E45C7" vlink="#2E45C7" ^ONLOADEVENT^>
+
+
+
+
+
+
+
+<!-- Borderless table to place ad in rightmost cell -->
+<table width="654" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:654px">
+<tr>
+  <td valign=top>
+
+  <!-- Table to create border around page -->
+  <table width="643" bgcolor="#FFFFFF" border=0 cellspacing=1 cellpadding=0 style="table-layout:fixed; width:643">
+  <tr>
+    <td valign=top>
+
+    <!-- Title Image -->
+    <table width="100%" bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0>
+    <tr>
+       <td height=60 background="http://whhoa.hoaspace.com/images/title_woodcrest hills.jpg" style="background-repeat:no-repeat; padding:0; margin:0;">
+                   <div style="display:table;">
+            <table border=0 height=100% width=350 cellspacing=0 cellpadding=5 style="margin:0px; width:350px; height:100%">
+            <tr>
+              <td width=15 style="width:15px">&nbsp;</td>
+              <td style="height:auto">
+              <div class="centeralign" style="position:relative; top:0px;; text-decoration: none; font-family:Arial; color:#000000; font-size:15pt;">
+              <b> Woodcrest Hills </b>
+              </div>
+              </td>
+            </tr>
+          </table>
+          </div>
+
+       </td>
+    </tr>
+    </table>
+
+    <!-- Main Page with Menu and Content -->
+    <table width="100%" height=500 bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:100%">
+    <tr>
+
+      <!-- Side Navigation Bar -->
+      <td width="100" style="width:100px; ; " height="100%" valign="top" background="http://whhoa.hoaspace.com/images/sidebar_woodcrest hills.jpg">
+        <table height="100%" width="100" style="width:100px; " border=0 cellspacing=0 cellpadding=0>
+        <tr>
+        <td valign="top" width="100" style="width:100px; ">
+<ul class="adxm menu">
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/loginout.pl?action=login" ><b>Login</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"><b>PUBLIC AREA</b></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/index.pl" ><b>Home</b></a></span></li>
+                    <li ><span style="font-family: Arial; font-size: 8pt; color:black"><a href="#"><b>About Us&nbsp;&nbsp;<img src="http://whhoa.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/filemanager.pl?filename=aboutus.htm" ><b>About Us</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/amenities.pl" ><b>Amenities</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/contacts.pl" ><b>Contacts</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/utilities.pl" ><b>Utilities</b></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/weather.pl" ><b>Weather</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/weblinks.pl" ><b>Web Links</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/faq.pl" ><b>FAQ</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"><b>PRIVATE AREA</b></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/loginout.pl?action=login" ><b>Login</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.whhoa.org/cgi-bin/register.pl" ><b>Register</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>My Profile</b></span></a></span></li>
+                    <li ><span style="font-family: Arial; font-size: 8pt; color:black"><a href="#"><b>HOA&nbsp;&nbsp;<img src="http://whhoa.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Board</b></span></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Report a Problem</b></span></a></span></li>
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Calendar</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Classifieds</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Committees</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Discussions</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Documents</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>News</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Clubs</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Pet Registry</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Photos</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Recipes</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Links</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> Visitors: 5925</span></li>
+</ul>
+        </td>
+        </tr>
+        </table>
+      </td>
+
+      <!-- Document Body -->
+      <td width="100%" style="width:100%;" bgcolor="#FFFFFF" valign="top">
+        <table width="100%" style="width:100%; padding:0px; margin:0px" bgcolor="#FFFFFF" align=left border=0 cellspacing=0 cellpadding=0>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:0px; margin:0px">
+          <span class="defaultfont">
+        <table width=100% style="border-bottom: 1px solid #000080; margin:0px; padding:0px; width:100%; background-color:#EBEBFF">
+          <tr>
+            <td>
+<ul class="adxm hmenu">
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>What's New</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Discussions</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Newsletter</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Calendar</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Home</b></span></a></span></li>
+</ul>
+</td>
+</tr>
+</table>
+          
+          </span>
+          </td>
+        </tr>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:4px;">
+          <span class="defaultfont">
+          
+          
+          <!-- Dynamic Content -->        <span class="largefont" style="float:left; width:75%; margin:0; padding:0"><strong>Home</strong></span>
+        <span class="smallhintfont" style="float:right; margin:0; padding:0; position:relative; top:5;"></span><br>
+        <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px;">
+        <span class="defaultfont"><p mce_style="text-align:center; margin-left:auto; margin-right:auto;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><b><span style="font-size: 18pt;" mce_style="font-size: 18pt;">Woodcrest Hills Homeowners</span></b></span></p>
+<table style="text-align:center; margin-left:auto; margin-right:auto; width: 530px; height: 56px;" border="1" cellpadding="1" cellspacing="1">
+<tbody style="text-align: left;" mce_style="text-align: left;">
+<tr style="text-align: left;" mce_style="text-align: left;">
+<td style="text-align:center; margin-left:auto; margin-right:auto; width: 33%;"><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 8pt;" mce_style="font-size: 8pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-size: 10pt;" mce_style="font-size: 10pt;">Today is</span></span><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"> September 7, 2011 </span><br /><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="color: #000000;" mce_style="color: #000000;"><span style="color: #000000;" mce_style="color: #000000;"><span style="color: #000000;" mce_style="color: #000000;">You are currently not logged in.</span></span></span></span></td>
+<td style="text-align: left; width: 33%;">
+<p><span style="font-family: courier new; font-size: 8pt;" mce_style="font-size: 8pt; font-family: courier new;"><b><img src="http://www.hoaspace.com/cgi-bin/weather/hw3.cgi?config=png&forecast=hourly&alt=hwicc&pands=92129&country=us&validate=2502935131&hwvbg=EBEBFF&hwvtc=black&hwvdisplay=San Diego, CA" style="border:1px solid #000080"></b></span></p>
+</td>
+<td style="text-align: left; background-color: #ffff96; width: 33%;"><span style="font-family: arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: arial,helvetica,sans-serif;"><b>    <table class="tablehdrbgcolor roundtopcorners" border=0 cellpadding=1 cellspacing=0 style="width:200px">
+    <tr class="tablehdrbgcolor">
+        <td class="tablehdrbgcolor">
+
+        <table cellpadding=2 cellspacing=0 class="tablebgcolor" style="width:100%">
+        <tr class="tablehdrbgcolor tablehdrbgimage">
+            <td colspan=2><span class="tablehdrfont"><div class="centeralign"><b>Recent News</b></div></span></td>
+        </tr>
+                <tr>
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    5/10/2011
+                    </div>
+                    </td>
+                    <td style="width:130px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.whhoa.org/cgi-bin/news.pl?action=displaystory&storyid=1305069818&return=index.pl" alt="" title="">Brush Management</a>
+                    </div>
+                    </td>
+                </tr>
+        </table>
+        </td>
+    </tr>
+    </table>
+</b></span></td>
+</tr>
+</tbody>
+</table>
+<br />
+<p><span class="defaultfont">The next Board Meeting is scheduled for WEDNESDAY, SEPTERMBER 21, 2011 at 10:00 AM.&nbsp; Board meetings are held on the <strong>third Wednesday of each month at 10:00 am </strong>at the Scripps Ranch Community Center, 11885 Cypress Canyon Rd, right off Scripps Poway Parkway. The first 15 minutes of each meeting is set aside for residents who would like to bring any issues to the Board&rsquo;s attention. The upcoming meeting dates are listed below. The schedule may change as needed, so please check back if you plan on bringing something before the Board.&nbsp; Agendas of the board meetings are posted on the website in the Documents Section and on the bulletin board in the common area prior to the meetings.<br /><br />For minutes of the meetings please see the&nbsp;Documents page on the website.</span></p>
+<p><b>&nbsp;</b></p>
+<hr /><b>&nbsp;</b>Community Links:&nbsp;
+<p>Allure Total Management&nbsp; &nbsp;<a href="http://alluretotalmanagement.com/" target="_blank" mce_href="http://alluretotalmanagement.com/">http://alluretotalmanagement.com/ </a><br />City of San Diego-Water Dept&nbsp; <a href="http://www.sandiego.gov/water/" mce_href="http://www.sandiego.gov/water/">http://www.sandiego.gov/water/ </a><br />Water Conservation Tips&nbsp; <a href="http://www.sandiego.gov/water/conservation/tips.shtml" mce_href="http://www.sandiego.gov/water/conservation/tips.shtml">http://www.sandiego.gov/water/conservation/tips.shtml </a><br />San Diego Gas and Electric&nbsp;&nbsp; <a href="http://www.sdge.com/index/" mce_href="http://www.sdge.com/index/">http://www.sdge.com/index/ <br /></a><a href="http://www.sandiego.gov/water/conservation/tips.shtml" mce_href="http://www.sandiego.gov/water/conservation/tips.shtml"></a>Time Warner Cable - San Diego&nbsp; <a href="http://www.timewarnercable.com/sandiego-desertcities/" mce_href="http://www.timewarnercable.com/sandiego-desertcities/">http://www.timewarnercable.com/sandiego-desertcities/ </a><br />City of San Diego Website&nbsp; <a href="http://www.sandiego.gov/" mce_href="http://www.sandiego.gov/">http://www.sandiego.gov/</a><br />Rancho Penasquitos Town Council Website: <a href="http://rpcouncil.com/cms/" mce_href="http://rpcouncil.com/cms/">http://rpcouncil.com/cms/</a></p>
+<div><hr size="1" /></div>
+<div><span style="font-family: Arial,sanserif; color: #000000; font-size: 10pt;" mce_style="font-size: 10pt; color: #000000; font-family: Arial,sanserif;"><span style="font-family: Arial,sanserif; color: #000000; font-size: 10pt;" mce_style="font-size: 10pt; color: #000000; font-family: Arial,sanserif;"><span style="font-family: Arial,Tahoma,Verdana,sanserif; color: #000000; font-size: 10pt;" mce_style="font-size: 10pt; color: #000000; font-family: Arial,Tahoma,Verdana,sanserif;"><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 8pt;" mce_style="font-size: 8pt; font-family: tahoma,arial,helvetica,sans-serif;">If you own property in Woodcrest Hills and this is your first visit to this web site go to the </span><a title="Frequently Asked Questions with First-Time Login Info" href="http://www.whhoa.org/cgi-bin/faq.pl" mce_href="http://www.whhoa.org/cgi-bin/faq.pl"><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 8pt;" mce_style="font-size: 8pt; font-family: tahoma,arial,helvetica,sans-serif;">FAQs</span></a><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 8pt;" mce_style="font-size: 8pt; font-family: tahoma,arial,helvetica,sans-serif;"> and read the answer to the question regarding how to log into this site. If you need assistance, send an email to</span></span></span></span><span style="font-size: 10pt;" mce_style="font-size: 10pt;"><span style="font-size: 10pt;" mce_style="font-size: 10pt;"><span style="color: #000000;" mce_style="color: #000000;">: </span></span><span style="font-size: 8pt;" mce_style="font-size: 8pt;"><a href="mailto:webmaster@whhoa.org" mce_href="mailto:webmaster@whhoa.org"><span style="color: #000000;" mce_style="color: #000000;">webmaster@whhoa.org</span></a></span></span></div>
+<div><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><i><span style="color: #000000;" mce_style="color: #000000;"><span style="font-size: 8pt;" mce_style="font-size: 8pt;">Disclaimer: </span><span style="font-size: 8pt;" mce_style="font-size: 8pt;"><span style="font-family: arial,helvetica,sans-serif; font-size: 8pt;" mce_style="font-size: 8pt; font-family: arial,helvetica,sans-serif;">The webmaster (web site author/administrator) and the Woodcrest Hills Homeowners Associaton are not responsible for and may not be held liable for any errors on or omissions from this web site. All comments posted in the discussion forums are personal opinions provided by the original contributors and do not represent the opinions of the webmaster or operator of this site, Woodcrest Hills Homeowners Association, or its property manager, unless otherwise stated by those parties.</span></span></span></i></span></div>
+<div style="position: absolute; left: -10000px; top: 0px; width: 1px; height: 1px; overflow: hidden;" id="_mcePaste" class="mcePaste"><span class="defaultfont">Board meetings are held on the third Wednesday of each month at 10:00 am at the Scripps Ranch Community Center, 11885 Cypress Canyon Rd, right off Scripps Poway Parkway. The first 15 minutes of each meeting is set aside for residents who would like to bring any issues to the Board&rsquo;s attention. The upcoming meeting dates are listed below. The schedule may change as needed, so please check back if you plan on bringing something before the Board.&nbsp; Agendas of the board meetings are posted on the website and on the bulletin board in the common area prior to the meetings.<br /><br />For minutes of the meetings please see the&nbsp;Documents page on the website.</span></div></span>
+        <br>
+          <!-- START OF FOOTER -->
+          </span>
+          </td>
+        </tr>
+        <tr>
+          <td colspan=2><div class="centeralign"><div class="centeralign"><table width=530 border=0 cellspacing=0 cellpadding=0 style="width:530; table-layout:fixed;"><tr><td><div class="centeralign"><img src="http://whhoa.org/sponsors/images/1215376225.jpg" title="" border=0><br><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;">
+</span> 
+  The Neighborhood Watch Program draws upon the compassion of average 
+citizens, asking everyone to lend their neighbors a hand.  It is important 
+for our watch group to report suspicious persons and events and help assist our local 
+law enforcement.<p><b><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;">Call 911 to report 
+an </span>emergency.&nbsp; </b><b><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;">For non-emergency 
+calls and general information </span></b><b><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;">please call SDPD's 
+24-hour number </span></b><b><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;">: (858) 484-3154.&nbsp;&nbsp;</span></b></p><p>How to Start and Maintain a <i>Neighborhood  Watch</i> Program?&nbsp; Go to: <span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;"></span><a target="_blank" title="How to Start and Maintain a Neighborhood Watch Program" mce_href="http://www.sandiego.gov/police/prevention/neighwatch.shtml" href="http://www.sandiego.gov/police/prevention/neighwatch.shtml">http://www.sandiego.gov/police/prevention/neighwatch.shtml</a><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;">. <br></span></p> 
+  <p><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 12pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 12pt;"><br></span><b> </b></p></div></td></tr></table></div></div></td>
+        </tr>
+        </table>
+      </td>
+
+    </tr>
+    </table>  <!-- end of main page menu and content -->
+
+    <!-- Page Footer Area -->
+    <table width="100%" bgcolor="#FFFFFF" border=0>
+    <tr>
+      <td colspan=3>
+      <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px; margin-top:4px;">
+      </td>
+    </tr>
+    <tr>
+      <td width=10% valign=top>
+      
+      </td>
+      <td width=75%>
+      <span class="smallhintfont">
+      <div class="centeralign smallhintfont">An <a href="http://www.hoaspace.com" target="_blank">HOASpace.com</a> Partner.<br>&copy; 2011 Software with Brains, LLC  All Rights Reserved.<br>You are currently not logged in.</div>
+      
+      </span>
+      </td>
+      <td width=15% valign=top>
+      <span class="smallhintfont">
+      <div class="rightalign">
+      &nbsp;<a href="javascript:myVoid()" onClick="ShowPopup('http://www.whhoa.org/cgi-bin/help.pl?context=index.pl&','Help',610,450);return false"><span><img src="http://whhoa.hoaspace.com/images/helpicon.png" align="absbottom" border=0>&nbsp;Help</span></a>&nbsp;&nbsp;<br>
+      &nbsp;&nbsp;
+      </div>
+      </span>
+      </td>
+    </tr>
+    </table>
+
+    </td>
+  </tr>
+  </table> <!-- end of border table -->
+
+  </td>
+  <td width="1" valign=top><br><br><br><br><br><br><br><br><br></td>
+</tr>
+</table> <!-- end of borderless table for ad placement -->
+
+
+
+<div id="shdwdiv" style="display:none; filter:alpha(opacity=75); -moz-opacity:0.75; -khtml-opacity:0.75; opacity:0.75;"></div>
+<div id="bgdiv" style="display:none;"></div>
+<img id="imagetag" style="display:none; border-style:none" src="http://whhoa.hoaspace.com/images/blank.gif">
+<a href="" onClick="javascript:ShowImage('', '', 0, 0); return false;"><img id="closeimg" style="display:none; border-style:none" src="http://whhoa.hoaspace.com/images/closebtn.png"></a>
+<div id="popuphint" style="display:none;"></div>
+
+</body>
+</html>
+

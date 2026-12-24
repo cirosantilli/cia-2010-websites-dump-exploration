@@ -1,0 +1,888 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Strict//EN">
+<html>
+<head>
+<title>Amber Fields Home Owner Association Website</title>
+<meta name="description" content="The community web site for residents of Amber Fields in Aurora, IL">
+<meta name="keywords" content="Amber Fields">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="cache-control" content="no-cache">
+<meta name="robots" content="noarchive,nofollow">
+<meta name="googlebot" content="noarchive,nofollow">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+
+
+<style type="text/css" media="screen, tv, projection">
+    /********************************************/
+    /*         HOASPACE TEMPLATE STYLES         */
+    /********************************************/
+    body {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    td {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .horizrule {
+        border-top: 1px solid #FF9900;
+        border: 0px;
+        height: 1px;
+        margin: 2px auto 2px 0;
+        padding:0px;
+        background-color: #FF9900;
+        color: #FF9900;
+        clear: both;
+    }
+
+    .tablehdrfont {
+        font-size: 10pt;
+        color: #FFFFFF;
+        font-family: Arial;
+    }
+
+    .smallhintfont {
+        font-size: 8pt;
+        color: #404040;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .tableborder {
+        background-color: #FF9900;
+    }
+
+    .tablehdrbgcolor {
+        background-color: #FF9900;
+    }
+
+    .tablehdrbgimage {
+        background-image: url();
+    }
+
+    .tablebgcolor {
+        background-color: #FFCC66;
+    }
+
+    .redmessage {
+        font-size: 10pt;
+        color: #800000;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+        font-weight: bold;
+    }
+
+    .fixedwidthfont {
+        font-family: Courier New, monospace;
+    }
+
+    .defaultfont {
+        font-size: 10pt;
+    }
+
+    .smallfont {
+        font-size: 8pt;
+    }
+
+    .largefont {
+        font-size: 12pt;
+    }
+
+    .centeralign {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .centeralign table
+    {
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .rightalign {
+        text-align: right;
+    }
+
+    .roundtopcorners {
+    /*
+        -moz-border-radius-topleft: 5px;
+        -moz-border-radius-topright: 5px;
+	    -webkit-border-top-left-radius: 5px;
+	    -webkit-border-top-right-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    .roundallcorners {
+    /*
+        -moz-border-radius: 5px;
+	    -webkit-border-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    div.popupoverlay {
+        position: absolute; left: 0px; top: 0px;
+        width: 0px;
+        height: 0px;
+        background: #FFCC66;
+        z-index: 10001;
+    }
+
+    A { text-decoration: none }
+    A:hover {  color: #FF6600 }
+
+    .communityname, .communityname a, .communityname a:hover {
+    	text-decoration: none;
+    }
+    /* End of HOASpace Styles */
+
+
+    /********************************************/
+    /*       ADXMENU VERTICAL MENU STYLES       */
+    /********************************************/
+
+    /* flyout menu styles */
+    .menu {
+    	margin: 0;
+    }
+
+    .menu, .menu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .menu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	word-wrap: break-word;
+    	width: 88px;
+    	display: block;
+    	position: relative;
+    	z-index: 5;
+        line-height: 1.1em;
+    }
+
+    .menu li:hover {
+    	z-index: 10000;
+    	white-space: normal;
+    	color : #FF6600;
+    	width: 88px;
+    }
+
+    .menu ul {
+    	visibility: hidden;
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;
+    	top: 0;
+    }
+
+    .menu li:hover>ul {
+    	visibility: visible;
+    	left: 100px;
+    }
+
+    .menu:after, .menu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+
+    .menu, .menu ul {
+    	min-height: 0;
+    }
+
+    .menu ul {
+    	/* background-image: url(empty.gif); */
+    	padding: 8px 8px 8px 8px;
+    	margin: -12px 0 0 0px;
+    }
+
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu, .menu ul li {
+    	color: #993300;
+    	background: none;
+    	padding: 0px;
+     	word-wrap: break-word;
+        width: 115px;
+    }
+
+    .menu {
+    	width: 100px;
+    }
+
+    .menu ul {
+     	width: 115px;
+        background: #FFCC66;
+        border: 1px;
+        border-style: solid;
+        border-color: #FF9900;
+    }
+
+    .menu a {
+    	text-decoration: none;
+    	color: #993300;
+    	padding: 1px;
+    	display: block;
+    }
+
+    .menu a:hover, .menu li:hover>a {
+    	text-decoration: none;
+    	color : #FF6600;
+    	background : #none;
+    }
+
+    .menu li {
+    	border: 0;
+    }
+    .menu>li + li, .menu ul>li + li {
+    	border-top: 0;
+    }
+
+    .menu li:hover>ul {
+    	top: 5px;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: BASIC styles - - - */
+    .menu, .menu ul {
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .menu .adxmhoverUL {
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu ul a {
+    	zoom: 1;
+    }
+
+    .menu li {
+    	float: left;
+    	width: 88px !important;
+    	margin-top: -1px;
+        margin-left: 4px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {
+    	color : #FF6600;
+    	background : #none;
+    }
+
+    .menu .adxmhoverUL {
+    	top: 5px;
+    	left: 90%;
+    }
+
+    .menu li.nohighlight {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+      	width: 88px;
+    }
+
+    .menu li.nohighlight:hover {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight a {
+        cursor: default;
+    	text-decoration: none;
+    	background : none;
+        outline: none;
+    }
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: BASIC styles - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .menu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .menu, .menu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    	text-decoration: none;
+    	color : #FF6600;
+    	background : #none;
+    	width: 88px;
+    }
+
+    .menu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {	/* submenu goes to the right */
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .menu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .menu li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .menu li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {		/* li:hover>a selector */
+    	color : #FF6600;
+    	background : #none;
+    	width: 88px;
+    }
+
+    .menu .adxmhoverUL {	/* inset submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+
+
+    /********************************************/
+    /*      ADXMENU HORIZONTAL MENU STYLES      */
+    /********************************************/
+
+    /* - - - ADxMenu: BASIC styles [ MANDATORY ] - - - */
+
+    /* remove all list stylings */
+
+    .hmenu {
+    	margin: 0;
+    	padding: 0;
+    }
+
+    .hmenu, .hmenu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .hmenu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	display: block;
+    	float: left;	/* move all main list items into one row, by floating them */
+    	position: relative;	/* position each LI, thus creating potential IE.win overlap problem */
+    	z-index: 5;		/* thus we need to apply explicit z-index here... */
+    }
+
+    .hmenu li:hover {
+    	z-index: 10000;	/* ...and here. this makes sure active item is always above anything else in the menu */
+    	white-space: normal;/* required to resolve IE7 :hover bug (z-index above is ignored if this is not present)
+    							see http://www.tanfa.co.uk/css/articles/pure-css-popups-bug.asp for other stuff that work */
+    }
+
+    .hmenu li li {
+    	float: none;/* items of the nested menus are kept on separate lines */
+    }
+
+    .hmenu ul {
+    	visibility: hidden;	/* initially hide all submenus. */
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;	/* while hidden, always keep them at the top left corner, */
+    	top: 0;		/* 		to avoid scrollbars as much as possible */
+    }
+
+    .hmenu li:hover>ul {
+    	visibility: visible;	/* display submenu them on hover */
+    	top: 100%;	/* 1st level go below their parent item */
+    }
+
+    .hmenu li li:hover>ul {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* -- float.clear --
+    	force containment of floated LIs inside of UL */
+    .hmenu:after, .hmenu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+    .hmenu, .hmenu ul {	/* IE7 float clear: */
+    	min-height: 0;
+    }
+    /* -- float.clear.END --  */
+
+    /* -- sticky.submenu --
+    	it should not disappear when your mouse moves a bit outside the submenu
+    	YOU SHOULD NOT STYLE the background of the ".hmenu UL" or this feature may not work properly!
+    	if you do it, make sure you 110% know what you do */
+    .hmenu ul {
+    	background-image: url(empty.gif);	/* required for sticky to work in IE6 and IE7 - due to their (different) hover bugs */
+    	padding: 4px 4px 4px 4px;
+    	margin: 0px 0px 0px -4px;
+    	/*background: #f00;*/	/* uncomment this if you want to see the "safe" area.
+    								you can also use to adjust the safe area to your requirement */
+    }
+    .hmenu ul ul {
+    	padding: 8px 4px 8px 4px;
+    	margin: -10px 0px 0px 0px;
+    }
+
+    /* -- sticky.submenu.END -- */
+
+
+    /* - - - ADxMenu: DESIGN styles [ OPTIONAL, design your heart out :) ] - - - */
+
+    .hmenu, .hmenu ul li {
+        color: #993300;
+    	padding: 1px;
+    }
+
+    .hmenu ul {
+    	width: 115px;
+        background: #FFCC66;
+        border: 1px;
+        padding: 8px 2px;
+        border-style: solid;
+        border-color: #FF9900;
+    }
+
+    .hmenu a {
+    	text-decoration: none;
+    	color: #993300;
+    	padding: 2px 8px;
+    	display: block;
+    	position: relative;
+        border: 0;
+        margin: 0;
+    }
+
+    .hmenu a:hover, .hmenu li:hover>a {
+    	text-decoration: none;
+    	color : #FF6600;
+    	background : #none;
+    }
+
+    .hmenu li li {	/* create borders around each item */
+        border: none; /* 1px solid #FF9900; */
+    }
+    .hmenu ul>li + li {	/* and remove the top border on all but first item in the list */
+    	border-top: 0;
+    }
+
+    .hmenu li li:hover>ul {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /* special colouring for "Main menu:", and for "xx submenu" items in ADxMenu
+    	placed here to clarify the terminology I use when referencing submenus in posts */
+    .hmenu>li:first-child>a, .hmenu li + li + li li:first-child>a {
+        	/* color: #567 */
+    }
+
+    /* Fix for IE5/Mac \*//*/
+    .hmenu a {
+    	float: left;
+    }
+    /* End Fix */
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: IE6 BASIC styles [MANDATORY] - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .hmenu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .hmenu, .hmenu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .hmenu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .hmenu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .hmenu .adxmhoverUL {	/* 1st-level submenu go below their parent item */
+    	top: 100%;
+    	left: 0;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .hmenu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .hmenu li li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .hmenu li li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .hmenu a:hover, .hmenu .adxmhoverA {		/* li:hover>a selector */
+    	color : #FF6600;
+    	background : #none;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+</style>
+
+<script type="text/javascript" src="http://www.amberfieldshoa.org/java/misc.1.js"></script>
+<script type="text/javascript" src="http://www.amberfieldshoa.org/java/ADxMenu.js"></script>
+<script type="text/javascript" src="http://www.amberfieldshoa.org/tiny_mce/tiny_mce.js"></script>
+<script type="text/javascript" src="http://www.amberfieldshoa.org/tiny_mce/tiny_mce_init.js"></script>
+<script type="text/javascript" src="http://www.amberfieldshoa.org/java/popups.js"></script>
+
+<script type="text/javascript">
+
+function ToggleMenuItem(item) {
+   obj = document.getElementById(item);
+   visible = (obj.style.display != "none")
+   key = document.getElementById("img_" + item);
+   if (visible) {
+     obj.style.display = "none";
+     key.innerHTML = "<img src='http://amberfields.hoaspace.com/images/plus.jpg' width=11 height=11 border=0>";
+   } else {
+     obj.style.display = "block";
+     key.innerHTML = "<img src='http://amberfields.hoaspace.com/images/minus.jpg' width=11 height=11 border=0>";
+   }
+}
+
+function closeOverlay() {
+   obj = document.getElementById('overlay_popup');
+   obj.style.display = "none";
+}
+
+</script>
+
+</head>
+
+<!-- ^CHATSCRIPT^ -->
+
+<body bgcolor="#FFFFFF"   topmargin="0" leftmargin="0" rightmargin="0" marginwidth="0" marginheight="0" text="#000000" alink="#993300" link="#993300" vlink="#993300" >
+
+
+
+
+
+
+
+<!-- Borderless table to place ad in rightmost cell -->
+<table width="654" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:654px">
+<tr>
+  <td valign=top>
+
+  <!-- Table to create border around page -->
+  <table width="643" bgcolor="#FFFFFF" border=0 cellspacing=1 cellpadding=0 style="table-layout:fixed; width:643">
+  <tr>
+    <td valign=top>
+
+    <!-- Title Image -->
+    <table width="100%" bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0>
+    <tr>
+       <td height=115 background="http://amberfields.hoaspace.com/images/title_amber fields theme.jpg" style="background-repeat:no-repeat; padding:0; margin:0;">
+                   <div style="display:table;">
+            <table border=0 height=100% width=350 cellspacing=0 cellpadding=5 style="margin:0px; width:350px; height:100%">
+            <tr>
+              <td width=15 style="width:15px">&nbsp;</td>
+              <td style="height:auto">
+              <div class="centeralign" style="position:relative; top:0px;; text-decoration: none; font-family:Arial; color:#000000; font-size:15pt;">
+              <b> Amber Fields </b>
+              </div>
+              </td>
+            </tr>
+          </table>
+          </div>
+
+       </td>
+    </tr>
+    </table>
+
+    <!-- Main Page with Menu and Content -->
+    <table width="100%" height=500 bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:100%">
+    <tr>
+
+      <!-- Side Navigation Bar -->
+      <td width="100" style="width:100px; " height="100%" valign="top" bgcolor="#FFFFFF" background="http://amberfields.hoaspace.com/images/sidebar_amber fields theme.jpg">
+        <table height="100%" width="100" style="width:100px; " border=0 cellspacing=0 cellpadding=0>
+        <tr>
+        <td valign="top" width="100" style="width:100px; ">
+<ul class="adxm menu">
+<li class="nohighlight"><br></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.amberfieldshoa.org/cgi-bin/index.pl" ><b>Home</b></a></span></li>
+<li class="nohighlight"><br></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.amberfieldshoa.org/cgi-bin/register.pl" ><b>Register</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Profile</b></span></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.amberfieldshoa.org/cgi-bin/loginout.pl?action=login" ><b>Login</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Logout</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>News</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>FAQs</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Important Documents</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Board of Directors</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Contacts</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Report Problem or Violation</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Utilities</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Important Links</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Calendar</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Weather</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Discussions</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Photos</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Classifieds</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Pet Registry</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Recipes</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Surveys</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Members</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><br></li>
+</ul>
+        </td>
+        </tr>
+        </table>
+      </td>
+
+      <!-- Document Body -->
+      <td width="100%" style="width:100%;" bgcolor="#FFFFFF" valign="top">
+        <table width="100%" style="width:100%; padding:0px; margin:0px" bgcolor="#FFFFFF" align=left border=0 cellspacing=0 cellpadding=0>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:0px; margin:0px">
+          <span class="defaultfont">
+          
+          </span>
+          </td>
+        </tr>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:4px;">
+          <span class="defaultfont">
+          
+          
+          <!-- Dynamic Content -->        <span class="largefont" style="float:left; width:75%; margin:0; padding:0"><strong>Home</strong></span>
+        <span class="smallhintfont" style="float:right; margin:0; padding:0; position:relative; top:5;"></span><br>
+        <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px;">
+<div class="centeralign"><img src="http://amberfields.hoaspace.com/custom/afcollage.jpg" width=384></div>        <span class="defaultfont"><table>
+<tbody>
+<tr>
+<td><img mce_src="../custom/flowers.gif" height="104" width="144" src="http://www.amberfieldshoa.org/custom/flowers.gif" align="baseline" hspace="0" border="0" style="width: 144px; height: 104px;" /></td>
+<td>
+<div align="center"><em><span mce_style="FONT-SIZE: 14pt; FONT-FAMILY: " style="font-size: 14pt;"><span mce_style="COLOR: #660033; FONT-FAMILY: " style="color: #660033;"><span mce_style="FONT-FAMILY: tahoma,arial,helvetica,sans-serif" style="font-family: tahoma,arial,helvetica,sans-serif;"><strong>Welcome to the Amber Fields Home Owner </strong></span><strong><span mce_style="FONT-FAMILY: Tahoma" style="font-family: Tahoma;">Association Website!</span></strong></span></span></em></div>
+</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<div align="center"><em><span mce_style="COLOR: #990000; FONT-FAMILY: " style="color: #990000;"><span mce_style="FONT-FAMILY: Arial" style="font-family: Arial;">The goal of this website is to better serve our members by keeping them informed of Association rules, regulations and membership, to be a resource for information about our community, to provide news and announcements of local events, and provide our members the opportunity to have an active role in our community.</span></span><span mce_style="COLOR: #990000; FONT-FAMILY: Arial" style="font-family: Arial; color: #990000;">We hope you will find the information found here useful. <br /></span></em><em><span mce_style="FONT-FAMILY: Arial" style="font-family: Arial;"><em><span mce_style="COLOR: #000000; FONT-FAMILY: arial,helvetica,sans-serif" style="font-family: arial,helvetica,sans-serif; color: #000000;"><strong>Please use the features of the website responsibly and help maintain a cordial tone at all times.</strong></span></em></span></em></div>
+<div align="center">
+<div align="center">&nbsp;</div>
+</div>
+<div align="center">
+<table height="96" bgcolor="#ffcc66" width="500" cellpadding="1" cellspacing="1" style="width: 500px; height: 96px;">
+<tbody>
+<tr bgcolor="#ffcc66">
+<td colspan="2"><span mce_style="FONT-SIZE: 14pt; COLOR: #cc6600; FONT-FAMILY: arial,sanserif" style="font-family: arial,sanserif; color: #cc6600; font-size: 14pt;"><center><em><strong>News Highlights</strong></em></center></span></td>
+</tr>
+<tr bgcolor="#eaebff">
+<td mce_style="FONT-FAMILY: " align="center" width="40"><span mce_style="font-size: 10pt;" style="font-size: 10pt;">06/26/2011</span></td>
+<td>
+<div align="center"><span style="color: #173de7; text-decoration: underline;"><span mce_style="FONT-SIZE: 10pt; COLOR: #010f8f; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; font-size: 10pt;"><a target="_blank" href="http://www.amberfieldshoa.org/cgi-bin/filemanager.pl?filename=2011amberfieldssummerpartyfinal.pdf" title="Amber Fields Summer Party">Amber Fields Summer Party</a></span></span></div>
+</td>
+</tr>
+<tr bgcolor="#eaebff">
+<td align="center" width="40"></td>
+<td><span style="color: #152ae9;"><a target="_blank" href="http://www.amberfieldshoa.org/cgi-bin/filemanager.pl?filename=2011amberfieldsgaragesale2.pdf" title="2011 Garage Sale"><span mce_style="FONT-SIZE: 10pt; COLOR: #010f8f; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; font-size: 10pt;"><center><center><center><center></center></center></center></center></span></a></span></td>
+</tr>
+<tr bgcolor="#eaebff">
+<td align="center" width="40"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="font-family: Arial,Tahoma,Verdana,sanserif; font-size: 10pt;" style="font-family: Arial,Tahoma,Verdana,sanserif; font-size: 10pt;"><span mce_style="color: #1b5be3;" style="color: #1b5be3;">&nbsp;</span></span></strong></span></strong></span></strong></span></strong></span></strong></td>
+<td><span mce_style="FONT-SIZE: 10pt; COLOR: #010f8f; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #010f8f; font-size: 10pt;"><center><center><center><center>&nbsp;</center></center></center></center></span></td>
+</tr>
+<tr bgcolor="#eaebff">
+<td align="center" width="40"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;"><strong><span mce_style="font-family: Arial,Tahoma,Verdana,sanserif; font-size: 10pt;" style="font-family: Arial,Tahoma,Verdana,sanserif; font-size: 10pt;"><span mce_style="color: #1b5be3;" style="color: #1b5be3;">&nbsp;</span></span></strong></span></strong></span></strong></span></strong></span></strong></span></strong></span></strong></td>
+<td><span mce_style="FONT-SIZE: 10pt; COLOR: #010f8f; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #010f8f; font-size: 10pt;"><center><strong>&nbsp;</strong></center></span></td>
+</tr>
+<tr bgcolor="#eaebff">
+<td align="center" width="40"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;">&nbsp;</span></strong></td>
+<td><span mce_style="FONT-SIZE: 10pt; COLOR: #010f8f; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #010f8f; font-size: 10pt;"><center>&nbsp;</center></span></td>
+</tr>
+<tr bgcolor="#eaebff">
+<td align="center" width="40"><strong><span mce_style="FONT-SIZE: 10pt; COLOR: #333333; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #333333; font-size: 10pt;">&nbsp;</span></strong></td>
+<td><span mce_style="FONT-SIZE: 10pt; COLOR: #010f8f; FONT-FAMILY: Arial,Tahoma,Verdana,sanserif" style="font-family: Arial,Tahoma,Verdana,sanserif; color: #010f8f; font-size: 10pt;"><center><a mce_href="news.pl?action=displaystory&amp;storyid=1238996338&amp;viewmode=All" href="http://www.amberfieldshoa.org/cgi-bin/news.pl?action=displaystory&amp;storyid=1238996338&amp;viewmode=All"><strong></strong></a>&nbsp;</center></span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div>&nbsp;</div>
+<div align="center"><span mce_style="COLOR: #ff0000; FONT-FAMILY: " style="color: #ff0000;"><span mce_style="FONT-SIZE: 14pt; FONT-FAMILY: " style="font-size: 14pt;"><em><span style="text-decoration: underline;"><a mce_href="news.pl" href="http://www.amberfieldshoa.org/cgi-bin/news.pl"><strong>Click</strong><strong>Here for More Community News....</strong></a></span></em></span></span></div>
+<div>&nbsp;</div>
+<div align="center">&nbsp;</div>
+<div align="center"><em><span style="text-decoration: underline;"></span></em></div>
+<div align="center"><em><span style="text-decoration: underline;"></span></em></div>
+<div align="center"><img mce_src="http://www.wvi.com/~celinec/gifs/line_a_orange.gif" height="3" width="440" src="http://www.wvi.com/~celinec/gifs/line_a_orange.gif" alt="Sunset on Water" border="0" style="width: 440px; height: 3px;" /></div>
+<div align="center">&nbsp;</div>
+<div align="center"><span mce_style="COLOR: #990000; FONT-FAMILY: " style="color: #990000;"><strong><span mce_style="FONT-SIZE: 12pt; FONT-FAMILY: Arial, Helvetica, scan-serif" style="font-family: Arial, Helvetica, scan-serif; font-size: 12pt;">New Residents</span></strong></span></div>
+<div align="center"><span mce_style="FONT-SIZE: 10pt; FONT-FAMILY: Arial, Helvetica, scan-serif" style="font-family: Arial, Helvetica, scan-serif; font-size: 10pt;"><span mce_style="COLOR: #990000; FONT-FAMILY: " style="color: #990000;">Welcome to the Amber Fields subdivision! We hope you are settling into your new home with ease and meeting your neighbors. If you should have any questions regarding the subdivision or the surrounding area, feel free to<strong>&nbsp;</strong></span><a mce_href="contacts.pl" href="http://www.amberfieldshoa.org/cgi-bin/contacts.pl"><strong><span mce_style="COLOR: #ff0000; FONT-FAMILY: " style="color: #ff0000;">contact</span></strong></a><span mce_style="COLOR: #990000; FONT-FAMILY: " style="color: #990000;"> us. <br /></span>
+<div align="center"><span mce_style="COLOR: #990000; FONT-FAMILY: " style="color: #990000;">In order to keep our financial records up-to-date, please </span><a mce_href="contacts.pl" href="http://www.amberfieldshoa.org/cgi-bin/contacts.pl"><strong><span mce_style="COLOR: #ff0000; FONT-FAMILY: " style="color: #ff0000;">contact</span></strong></a><span mce_style="COLOR: #990000; FONT-FAMILY: " style="color: #990000;"><strong>&nbsp;Kristin Perconti</strong>&nbsp;at Foster Premier so that she may record your name and address for future mailings of annual dues, mailings, newsletters, etc.. <br /></span></div>
+<div align="center"><span mce_style="COLOR: #990000; FONT-FAMILY: " style="color: #990000;">Again, <strong>WELCOME!</strong></span></div>
+<div align="center"><img mce_src="http://www.wvi.com/~celinec/gifs/line_a_orange.gif" height="3" width="440" src="http://www.wvi.com/~celinec/gifs/line_a_orange.gif" alt="Sunset on Water" border="0" style="width: 440px; height: 3px;" /></div>
+<div align="left"><span mce_style="COLOR: #990000; FONT-FAMILY: " style="color: #990000;"><strong>ITEMS OF INTEREST....</strong> <br /></span></div>
+<div align="left"><a mce_href="news.pl" href="http://www.amberfieldshoa.org/cgi-bin/news.pl"><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"><img mce_src="../photos/g2_p1148576704.jpg" height="45" width="40" src="http://www.amberfieldshoa.org/photos/g2_p1148576704.jpg" align="baseline" hspace="0" border="0" style="width: 40px; height: 45px;" /></span></a><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"> The latest community news can always be found posted on the </span><a mce_href="http://www.amberfieldshoa.org/cgi-bin/news.pl" href="http://www.amberfieldshoa.org/cgi-bin/news.pl"><span mce_style="COLOR: #ff0000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #ff0000;"><strong>News</strong></span></a><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"> page. </span></div>
+<div align="left"><a mce_href="calendar.pl" href="http://www.amberfieldshoa.org/cgi-bin/calendar.pl"><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"><img mce_src="../photos/g2_p1148576808.jpg" height="53" width="43" src="http://www.amberfieldshoa.org/photos/g2_p1148576808.jpg" align="baseline" hspace="0" border="0" style="width: 43px; height: 53px;" /></span></a><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"> Be sure to check the </span><a mce_href="http://www.amberfieldshoa.org/cgi-bin/calendar.pl" href="http://www.amberfieldshoa.org/cgi-bin/calendar.pl"><span mce_style="COLOR: #ff0000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #ff0000;"><strong>Community Calendar</strong></span></a><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"> for upcoming events, meetings, or submit a community event.</span></div>
+<div align="left"><a mce_href="bbs/YaBB.pl" href="http://www.amberfieldshoa.org/cgi-bin/bbs/YaBB.pl"><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"><img mce_src="../photos/g2_p1148576865.jpg" height="39" width="41" src="http://www.amberfieldshoa.org/photos/g2_p1148576865.jpg" align="baseline" hspace="0" border="0" style="width: 41px; height: 39px;" /></span></a><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"> If you would like to learn more about the association committees or discuss community related topics, the </span><a mce_href="http://www.amberfieldshoa.org/cgi-bin/bbs/YaBB.pl" href="http://www.amberfieldshoa.org/cgi-bin/bbs/YaBB.pl"><span mce_style="COLOR: #ff0000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #ff0000;"><strong>Discussion Forums</strong></span></a><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"> are the place to be. </span></div>
+<div align="left"><a mce_href="classifieds.pl" href="http://www.amberfieldshoa.org/cgi-bin/classifieds.pl"><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"><img mce_src="../photos/g2_p1148576821.jpg" height="45" width="36" src="http://www.amberfieldshoa.org/photos/g2_p1148576821.jpg" align="baseline" hspace="0" border="0" style="width: 36px; height: 45px;" /></span></a><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;"> If you have something you would like to sell or give away, try posting an ad in the </span><a mce_href="http://www.amberfieldshoa.org/cgi-bin/classifieds.pl" href="http://www.amberfieldshoa.org/cgi-bin/classifieds.pl"><span mce_style="COLOR: #ff0000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #ff0000;"><strong>Classifieds</strong></span></a><span mce_style="COLOR: #990000; FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff" style="background-color: #ffffff; color: #990000;">. And don't forget to check them out if you're looking to buy something. </span></div>
+<div align="center">&nbsp;</div>
+<div align="center"><img mce_src="http://www.wvi.com/~celinec/gifs/line_a_orange.gif" height="3" width="440" src="http://www.wvi.com/~celinec/gifs/line_a_orange.gif" alt="Sunset on Water" border="0" style="width: 440px; height: 3px;" /></div>
+<div align="left">&nbsp;</div>
+<div align="left"><span mce_style="FONT-SIZE: 8pt; FONT-FAMILY: " style="font-size: 8pt;"><strong><em>Disclaimer:</em></strong>The author is not responsible for and may not be held liable for any errors or incorrect information provided on this web site. All comments posted in the discussion forum are personal opinions provided by their original contributors and do not represent the opinions of the author of this site, or of the developers of Amber Fields or the homebuilders unless otherwise stated.</span></div>
+<div>&nbsp;</div>
+<div align="left">&nbsp;</div>
+<div align="center"><img mce_src="http://www.wvi.com/~celinec/gifs/line_a_orange.gif" height="3" width="440" src="http://www.wvi.com/~celinec/gifs/line_a_orange.gif" alt="Sunset on Water" border="0" style="width: 440px; height: 3px;" /></div>
+</span></div>
+<div></div>
+<div>&nbsp;</div></span>
+        <br>
+          <!-- START OF FOOTER -->
+          </span>
+          </td>
+        </tr>
+        <tr>
+          <td colspan=2><div class="centeralign"></div></td>
+        </tr>
+        </table>
+      </td>
+
+    </tr>
+    </table>  <!-- end of main page menu and content -->
+
+    <!-- Page Footer Area -->
+    <table width="100%" bgcolor="#FFFFFF" border=0>
+    <tr>
+      <td colspan=3>
+      <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px; margin-top:4px;">
+      </td>
+    </tr>
+    <tr>
+      <td width=10% valign=top>
+      
+      </td>
+      <td width=75%>
+      <span class="smallhintfont">
+      <div class="centeralign smallhintfont">An <a href="http://www.hoaspace.com" target="_blank">HOASpace.com</a> Partner.<br>&copy; 2011 Software with Brains, LLC  All Rights Reserved.<br>You are currently not logged in.</div>
+      
+      </span>
+      </td>
+      <td width=15% valign=top>
+      <span class="smallhintfont">
+      <div class="rightalign">
+      &nbsp;<a href="javascript:myVoid()" onClick="ShowPopup('http://www.amberfieldshoa.org/cgi-bin/help.pl?context=index.pl&','Help',610,450);return false"><span><img src="http://amberfields.hoaspace.com/images/helpicon.png" align="absbottom" border=0>&nbsp;Help</span></a>&nbsp;&nbsp;<br>
+      &nbsp;&nbsp;
+      </div>
+      </span>
+      </td>
+    </tr>
+    </table>
+
+    </td>
+  </tr>
+  </table> <!-- end of border table -->
+
+  </td>
+  <td width="1" valign=top><br><br><br><br><br><br><br><br><br></td>
+</tr>
+</table> <!-- end of borderless table for ad placement -->
+
+
+
+<div id="shdwdiv" style="display:none; filter:alpha(opacity=75); -moz-opacity:0.75; -khtml-opacity:0.75; opacity:0.75;"></div>
+<div id="bgdiv" style="display:none;"></div>
+<img id="imagetag" style="display:none; border-style:none" src="http://amberfields.hoaspace.com/images/blank.gif">
+<a href="" onClick="javascript:ShowImage('', '', 0, 0); return false;"><img id="closeimg" style="display:none; border-style:none" src="http://amberfields.hoaspace.com/images/closebtn.png"></a>
+<div id="popuphint" style="display:none;"></div>
+
+</body>
+</html>
+

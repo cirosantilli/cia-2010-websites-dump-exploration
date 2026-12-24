@@ -1,0 +1,189 @@
+<html>
+<head>
+<title>ARCTOOLS/400 NewWorld Software purge and archive reorgwizard AS/400 or iSeries.</title>
+<META name="description" CONTENT="ARCTOOLS/400 Archiving and purge plus reorgwizard for AS/400 or iSeries">
+<META name="keywords" CONTENT="ARCTOOLS, ARCTOOLS/400, Archiving, purge, reorgwizard, as/400, iSeries">
+<META name="owner" CONTENT="NewWorld Software">
+<META name="robots" CONTENT="ALL">
+<META name="revisit-after" CONTENT="20 days">
+<meta http-equiv="imagetoolbar" content="no">
+<meta name="resource-type" content="document">
+<meta name="MSSmartTagsPreventParsing" content="TRUE">
+<meta name="distribution" content="Global">
+<meta name="rating" content="Safe For Kids">
+<meta name="author" content="www.cyberzia.com">
+<meta name="language" content="English">
+<meta name="doc-type" content="Public">
+<meta name="doc-class" content="Living Document">
+<meta name="doc-rights" content="Public Domain">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<script language="JavaScript">
+<!--
+var popUpWin=0;
+function popUpWindow(URLStr, left, top, width, height)
+{
+  if(popUpWin)
+  {
+    if(!popUpWin.closed) popUpWin.close();
+  }
+  popUpWin = open(URLStr, 'popUpWin', 'toolbar=no,location=no,directories=no,status=no,menub ar=no,scrollbar=no,resizable=no,copyhistory=yes,width='+width+',height='+height+',left='+left+', top='+top+',screenX='+left+',screenY='+top+'');
+}
+//-->
+</script> 
+<style type="text/css">
+<!--
+@import url("css/styles.css");
+.style1 {color: #FF0000}
+.style4 {font-size: 13px; text-decoration: none; font-weight: bold; font-family: Verdana, Arial, Helvetica, sans-serif;}
+-->
+</style>
+</head>
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<!-- ImageReady Slices (Untitled-1) -->
+<table width="772" border="0" align="center" cellpadding="0" cellspacing="0" id="Table_01">
+  <tr> 
+    <td> <img src="images/headers/homepage.jpg" width="772" height="147" alt=""></td>
+  </tr>
+  <tr> 
+    <td width="772" height="41" align="center" bgcolor="#BBBCC0"> <table border="0" cellspacing="0" cellpadding="4">
+        <tr align="center" class="topnav"> 
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="default.htm">Purging 
+            &amp; Archiving</a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="arctools400.htm">ARCTOOLS/400</a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="reorgwizard.htm"><font color="#CC0000">ReorgWizard</font></a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="faqs.htm">FAQs</a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="case_histories.htm">Case 
+            Histories</a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="development_history.htm">Development 
+            History</a></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr> 
+    <td> <table width="100%" border="0" cellspacing="0" cellpadding="10">
+        <tr valign="top"> 
+          <td colspan="2" bgcolor="#EEEEEE" class="maintxt"><h5>An example </h5>
+            <p>An aerospace company had a general ledger detail file with almost 
+              <strong>70 million records</strong>. The file had 1.6 million deleted 
+              records and 39 access paths built over it. A 'regular' reorg using 
+              RGZPFM took over 28 hours to run. During those 28 hours, the file 
+              was exclusively locked and users could not access the system.</p>
+            <p>The file was restored and ReorgWizard was used to reorganise. The 
+              1.6 million records were shuffled around in only 6.5 hours, during 
+              which time the file was not locked and users were not locked out 
+              of the system. To recover the deleted record space did require an 
+              exclusive lock, but this step was completed in only fifteen seconds. 
+            </p>
+            <p><strong>Just to recap, the exclusive file lock time dropped from 
+              28 HOURS to 15 SECONDS.<br>
+              </strong> </p></td>
+        </tr>
+        <tr valign="top"> 
+          <td width="50%" class="maintxt"><p> The <strong>ReorgWizardTM</strong> 
+              reorganises a physical file without locking it. The active records 
+              are moved to the front, and the deleted records are moved to the 
+              back; without making any journaled, mirrored copies of the physical 
+              file and all its logicals. The file is reorganised in place and 
+              without locking users out of the file. After the records are reorganised, 
+              deleted record space can be recovered quickly. Finally, the files 
+              can be reorganised whilst the users are active</p>
+            <p>Files that contain deleted records should be 'reorganised' periodically. 
+              This frees up wasted space, but more importantly, it makes database 
+              processing more efficient. Physical I/Os to the database bring 'pages' 
+              of data to a program. A file that has been reorganised will contain 
+              more 'active' records in each page, so fewer physical database I/Os 
+              will be required. File scans and searches will be more efficient, 
+              as they don't have to waste time looking at (or scanning past) deleted 
+              records.</p>
+            <p>In many cases files are reorganised with IBM's RGZPFM command. 
+              This command gets rid of the deleted records and rebuilds file access 
+              paths. The problem is that the file is locked for the entire process. 
+              Depending on the size of the file, this reorg could take anywhere 
+              from a few minutes to many hours to several days. A further complication 
+              is that once the RGZPFM is started, it can't be stopped without 
+              potentially serious consequences. If a RGZPFM were to be stopped 
+              mid-stream, the file would very likely have to be restored from 
+              backup and all the access paths would need to either be restored 
+              or rebuilt. If the access paths were not backed up, the RGZPFM might 
+              as well be allowed to finish, because the access paths will have 
+              to be rebuilt anyway.</p>
+            <p>These harsh realities mean that many companies do not run reorgs 
+              or don't run them as often as they should. They may not have the 
+              time (companies running systems 24x7 don't have any window, much 
+              less one big enough to run reorgs) or they may not want to risk 
+              kicking off a reorg on Saturday night if it might not be finished 
+              by Monday morning.</p>
+            <p>With ReorgWizard, you won't need to use the RGZPFM command any 
+              more. Reorgs can be run almost any time (as long as some other process 
+              doesn't need an exclusive lock on the file). Even though ReorgWizard 
+              doesn't require an exclusive lock, you may have other processes 
+              that do - such as the weekly full backup. Whereas RGZPFM can't be 
+              stopped once it's started, ReorgWizard can be run in increments 
+              &#8211; taking a break while the backup takes place. </p></td>
+          <td width="50%" class="maintxt"><p>ReorgWizard can be run for a subset 
+              of the data, or up until a pre-determined date and time. There&#8217;s 
+              no need to reorg the entire file in one go. If your file has 100 
+              million records, you can reorg the first 10 million today, the next 
+              15 million next week and so on. Alternatively, kick off the ReorgWizard 
+              on Friday afternoon and tell it to stop by Sunday at 4pm. If it's 
+              not finished, resubmit it the following weekend. When you resubmit 
+              a reorg job, it will pick up where the last one left off. In this 
+              way you can chip away at the reorg task as you see fit. Once the 
+              file is completely reorganized, the deleted record space can be 
+              recovered with only a brief exclusive file allocation. Should a 
+              process need exclusive file access after the ReorgWizard has started 
+              running, the reorg can be ended gracefully from a menu option. The 
+              reorg can then be resubmitted again later to pick up where it left 
+              off.</p>
+            <p align="center"><span class="whitesubheader style1"><a href="javascript:popUpWindow('request_demo.htm',100,100,400,400);"><font color="FF0000">Click here to request demo</font></a></span></p>
+            <p>IBM's RGZPFM rebuilds access paths from scratch. This is one of 
+              the reasons that it requires an exclusive lock on the file. ReorgWizard 
+              performs its access path maintenance while the job is running. The 
+              actual movement of the records is a fairly simple task, but left 
+              unchecked, the overhead associated with access path maintenance 
+              can utilise an excessive amount of system resources and adversely 
+              affect other work on the system.</p>
+            <p>The amazing 'throttle' function in the ReorgWizard allows the reorg 
+              job to be slowed down. This might seem counter-intuitive, but it 
+              is actually very important. Any reorg function will involve a tremendous 
+              amount of access path maintenance. This overhead can take over the 
+              system, even if the job run priority is changed to try to slow it 
+              down. The throttle feature allows the reorg to be slowed down so 
+              that other jobs on the system will not feel the effect of the reorg 
+              in progress. The throttle can be set anywhere from one record per 
+              second all the way up to 'full speed'. In this way ReorgWizard can 
+              proceed at a pace ranging from a few thousand records per hour to 
+              potentially many millions of records per hour. The reorg will take 
+              longer to process if the throttle is used to slow the job, but since 
+              the file isn't locked, that is no longer a critical issue. In short, 
+              you can reorganize the file without locking the users out of the 
+              system and without killing performance of the other work on the 
+              system</p>
+            <p><font color="#EB1344"> </font><strong>&raquo;</strong><font color="#EB1344"><strong> 
+              Download Reorgwizard PDF </strong> &#8211; <a href="pdf/1976-ReorgWizard.pdf" target="_blank"><font color="#F2002B">click 
+              here for pdf file (63kb)</font></a><br>
+              </font></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr> 
+    <td bgcolor="#F2002B"><table width="100%" border="0" cellspacing="0" cellpadding="4">
+        <tr> 
+          <td colspan="2" class="footerbig">NewWorld Software Ltd, Regus House, 
+            Central Boulevard, Blythe Valley Park, Solihull, West Midlands, B90 
+            8AG<br>
+            Tel: 01564 711255 &#8226; Fax: 01564 711323 </td>
+        </tr>
+        <tr> 
+          <td class="footersmall">ReorgWizard&#8482; and ARCTOOLS/400&#8482; &copy;1996 
+            - 2003 DCSoftware, Inc. All rights reserved. iSeries&reg; and AS/400 
+            are registered trade marks of IBM.</td>
+          <td align="right" nowrap class="footerbig"><font color="#000000">&raquo;<font color="#FFFFFF"> 
+            </font></font><a href="mailto:info@newworld-software.com">info@newworld-software.com</a></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+<!-- End ImageReady Slices -->
+<p>&nbsp;</p></body>
+</html>

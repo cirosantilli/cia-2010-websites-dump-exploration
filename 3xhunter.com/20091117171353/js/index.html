@@ -1,0 +1,22 @@
+
+
+var TN = function(b){var a=encodeURIComponent||escape;  var c= a(b).replace(/\+/g,"%2B"); 
+	
+	c = c.replace(/%2F/g,"%252F");
+	c = c.replace(/\//g," ");
+	c = c.replace(/\*/g," ");
+	c = c.replace(/%20/g,"-");
+	c = c.replace(/ /g,"-");
+	return c;
+}
+	
+function geturl(value){	
+	document.sfrm.action='http://3xhunter.com/'+'Search/'+TN(ucfirst(value))+'/';
+	return true;
+}
+
+function ucfirst (str) {
+    str += '';
+    var f = str.charAt(0).toUpperCase();
+    return f + str.substr(1);
+}

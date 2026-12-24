@@ -1,0 +1,109 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+  <html>
+    <head>
+      <style>
+	  	body {
+			margin-top: 50px;
+			text-align: center;
+			font-family: Verdana, Arial, Helvetica, sans-serif;
+			font-size: 12px;
+		}
+		.content {
+			background-image: url(/images/login_bg.jpg);
+			height: 468px;
+			width: 1024px;
+			margin: 0px auto;
+		}
+      	.loginbox {
+			margin-left: auto;
+			margin-right: auto;
+			height: 165px;
+			width: 409px;
+			padding-top: 260px;
+		}
+		.loginproperty {
+			width: 170px;
+			float: left;
+			text-align: right;
+		}
+		.usernameproperty {
+			margin-top: 15px;
+			padding-top: 5px;
+		}
+		.usernamevalue {
+			margin-top: 15px;
+		}
+		.passwordproperty {
+			margin-top: 4px;
+			padding-top: 10px;
+		}
+		.passwordvalue {
+			margin-top: 5px;
+			float: left;
+		}
+		.loginvalue {
+			float: left;
+			margin-left: 10px;
+		}
+		.loginbutton {
+			width: 409px;
+			margin-left: auto;
+			margin-right: auto;
+			padding-top: 10px;
+			clear: left;
+		}
+		.errormessage {
+			color: red;
+			margin-top: 5px;
+		}
+      </style>
+      <script type="text/javascript">
+      	function mouseOnLoginButton() {
+      		document.imgLogInButton.src = "/images/bLogin_over.jpg";
+      	}
+      	function mouseOutLoginButton() {
+      		document.imgLogInButton.src = "/images/bLogin_normal.jpg";
+      	}
+      	function loginFormSubmit() {
+      		document.loginform.submit();
+      	}
+      	function checkEnter(e) {
+      		var keynum;
+			if (window.event) { // IE
+      			keynum = e.keyCode;
+		  	} else if(e.which) { // Netscape/Firefox/Opera
+		  		keynum = e.which;
+		  	}
+			if (keynum == 13){
+				loginFormSubmit();
+			}
+      	}
+      </script>
+      <title>The Lotus Thai Massage</title>
+    </head>
+    <body>
+   	<div class='content'>
+      <table width="304" height="188" align="left">
+                  <td width="296"><p><a href="http://www.thelotusthaimassage.net/the_lotus/The_White_Elephant.html"><img src="http://thelotusthaimassage.net/the_lotus/thewhiteelephantlogo.jpg" alt="White Elephant" width="185" height="181" align="right"></a></p>
+                  <p>&nbsp;</p>
+                  <p>Click for Info</p>
+                  <p>and</p>
+                  <p>Menu</p></td>
+        </table>
+<div class="loginbox">
+    		<form action="/servlet/LoginServlet?clogin" method="post" name=loginform onKeyPress="checkEnter(event);">
+<div class='loginproperty'>                
+	              <div class='usernameproperty'>Username</div>
+	              <div class='passwordproperty'>Password</div>
+	            </div>
+	            <div class='loginvalue'>
+	              <div class='usernamevalue'><input name="textUsername" type="text" size="20" maxlength="20"></div>
+	              <div class='passwordvalue'><input name="textPassword" type="password" size="20" maxlength="20"></div>
+	            </div>
+	            <div class='loginbutton'><img name=imgLogInButton onClick="loginFormSubmit();" onMouseOver="mouseOnLoginButton();" onMouseOut="mouseOutLoginButton();" src="/images/bLogin_normal.jpg"></div>
+              <p class="errormessage"></p>
+          	</form>
+          </div>
+    	</div>
+    </body>
+  </html>

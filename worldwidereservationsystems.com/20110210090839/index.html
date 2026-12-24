@@ -1,0 +1,699 @@
+
+
+<html>
+<head>
+	<head><meta name="keywords" content="hotel, reservations, discount, online, Marriott, British, Reno, Las Vegas">
+<meta name="description" content="Worldwide lodging reservations">
+
+	<title>Hotel Reservations Online. Discount Hotel Reservations</title>
+	
+	<SCRIPT language=JavaScript>
+<!--
+
+var today = new Date(new Date().valueOf());
+
+function setDates()
+{
+  // This will populate the date dropdowns with today and tomarrow's values.
+  theForm = document.mainForm;
+  yearOffset = parseInt(theForm.inyear.options[0].value,10);
+  // getDate
+  var tomorrow = new Date(new Date().valueOf() + (24*60*60*1000));
+  var inMonth=tomorrow.getMonth();
+  var inDay=tomorrow.getDate();
+  var inYear=y2k(tomorrow.getYear());
+
+  if(isLeapYear(inYear)) { var days = new Array(31,29,31,30,31,30,31,31,30,31,30,31); }
+  else { var days = new Array(31,28,31,30,31,30,31,31,30,31,30,31); }
+
+  outMonth=inMonth;
+  outDay = inDay%days[inMonth];
+  outYear=inYear;
+  if(outDay == 0) { outMonth = (inMonth + 1) % 12; }
+  if(outDay == 0 && inMonth == 11) { outYear++; }
+
+  // Now set the select boxes to the appropriate dates:
+  theForm.inmonth.options[inMonth].selected=true;
+  theForm.inday.options[(inDay-1)].selected=true;
+  theForm.inyear.options[(inYear-yearOffset)].selected=true;
+  theForm.outmonth.options[outMonth].selected=true;
+  theForm.outday.options[outDay].selected=true;
+  theForm.outyear.options[(outYear-yearOffset)].selected=true;
+}
+// quadYear
+function y2k(number){return (number < 1000) ? number + 1900 : number;}
+
+function isLeapYear(yr)
+{
+  if (((yr % 4 == 0) && (yr % 100 != 0)) || (yr % 400 == 0)) { return true; }
+  else { return false; }
+}
+  
+function changeDates()
+{
+  theForm = document.mainForm;
+  yearOffset = parseInt(theForm.inyear.options[0].value,10);
+  var inMonth=parseInt(theForm.inmonth.options[theForm.inmonth.selectedIndex].value,10)-1;
+  var inYear=parseInt(theForm.inyear.options[theForm.inyear.selectedIndex].value,10);
+  var baseMonth=today.getMonth();
+  var baseDay=today.getDate();
+  var baseYear=y2k(today.getYear());
+
+  if(isLeapYear(inYear)) { var days = new Array(31,29,31,30,31,30,31,31,30,31,30,31); }
+  else { var days = new Array(31,28,31,30,31,30,31,31,30,31,30,31); }
+
+  var inDay=parseInt(theForm.inday.options[theForm.inday.selectedIndex].value,10);
+
+  if(inDay >= days[inMonth]) { inDay = days[inMonth]; }
+  else { inDay = inDay%days[inMonth]; }
+  theForm.inday.options[inDay-1].selected=true;
+
+  if((inMonth < baseMonth) || (inMonth == baseMonth && inDay < baseDay))
+  {
+    theForm.inyear.options[((baseYear-yearOffset)+1)].selected=true;
+    inYear = baseYear+1;
+  }
+
+  outMonth=inMonth;
+  outDay = inDay%days[inMonth];
+  outYear=inYear;
+  if(outDay == 0) { outMonth = (inMonth + 1) % 12; }
+  if(outDay == 0 && inMonth == 11) { outYear++; }
+
+  theForm.outmonth.options[outMonth].selected=true;
+  theForm.outday.options[outDay].selected=true;
+  theForm.outyear.options[(outYear-yearOffset)].selected=true;
+}
+
+function checkOutDate()
+{
+  theForm = document.mainForm;
+  yearOffset = parseInt(theForm.inyear.options[0].value,10);
+  var outMonth=parseInt(theForm.outmonth.options[theForm.outmonth.selectedIndex].value,10)-1;
+  var outYear=parseInt(theForm.outyear.options[theForm.outyear.selectedIndex].value,10);
+
+  if(isLeapYear(outYear)) { var days = new Array(31,29,31,30,31,30,31,31,30,31,30,31); }
+  else { var days = new Array(31,28,31,30,31,30,31,31,30,31,30,31); }
+
+  var outDay=parseInt(theForm.outday.options[theForm.outday.selectedIndex].value,10);
+
+  if(outDay >= days[outMonth]) { outDay = days[outMonth]; }
+  else { outDay = outDay%days[outMonth]; }
+  theForm.outday.options[outDay-1].selected=true;
+}
+// -->
+</SCRIPT>
+	
+</head>
+
+<body onLoad="setDates()">
+
+
+
+<table width=100% border=0 cellspacing="0">
+<tr><td bgcolor="#c0c0c0" valign=top colspan=2><b><font face="verdana, arial" color="000000" size="2">Welcome!</font></b></td><td bgcolor="#c0c0c0" align=right colspan=4><font face="verdana, arial" color="000000" size="1"><b>Toll Free:&nbsp;&nbsp; Hotels &nbsp;866-612-9330&nbsp;&nbsp;|&nbsp;&nbsp; Cayman Islands &nbsp;877-722-2114&nbsp;&nbsp;|&nbsp;&nbsp; Maui &nbsp;877-722-2115</b></font></td></tr>  
+<tr><td  colspan=6><font face="verdana, arial" size="6" color="#003399">W</font><font face="verdana, arial" size="5" color="#003399">orldwide
+    </font><font face="verdana, arial" size="6" color="#003399">R</font><font face="verdana, arial" size="5" color="#003399">eservation
+    </font><font face="verdana, arial" size="6" color="#003399">S</font><font face="verdana, arial" size="5" color="#003399">ystems</font></b></td></tr>
+<tr>
+  <td colspan=4><font face="verdana, arial" size="1" color="#003399">Beautiful Accommodations Around the World at your Fingertips! </font></td>
+<td colspan=2 align=right><font face="verdana, arial" size="1" color="#003399">Thursday Feb 10, 2011</font></td></tr>
+
+<tr>
+
+<td bgcolor="#003399" width=1% align=center><a href="../condos.cfm"><font face="verdana, arial" size="2" color="#FFFFFF"></font></a></td>
+
+<td bgcolor="#003399" width=17% align=center><font face="verdana, arial" size="2" color="#FFFFFF">&nbsp;&nbsp;<a href="http://www.lodging.com/affiliates/us_reservations.cgi?remote=wrs"><font face="verdana, arial" size="2" color="#FFFFFF"><b>U.S.</b></font></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.lodging.com/auto/intl_list.cgi?remote=wrs"><font face="verdana, arial" size="2" color="#FFFFFF"><b>Intl.</b></font></a></td>
+
+<td bgcolor="#003399" width=16% align=center><a href="http://lodging.com/hot-deals.cgi?remote=wrs"><font face="verdana, arial" size="2" color="#FFFFFF"><b>Hot Hotel Rates</b></font></a></td>
+
+<td bgcolor="#003399" width=16% align=center><a href="/guides.cfm"><font face="verdana, arial" size="2" color="#FFFFFF"><b>Travel Guides</b></font></a></td>
+
+
+
+<td bgcolor="#003399" width=16% align=center><a href="/faq.cfm"><font face="verdana, arial" size="2" color="#FFFFFF"><b>FAQ's</b></font></a></td>
+
+<td bgcolor="#003399" width=16% align=center><a href="/index.cfm"><font face="verdana, arial" size="2" color="#FFFFFF"><b>Home</b></font></a></td>
+</tr>
+
+<tr>
+
+<table width=100% border=0 cellspacing="0"><tr>
+
+<td bgcolor="#c0c0c0" align=center width=16%><a href="http://www.caymancondoservice.com"><font face="verdana, arial" size="2" color="#000000"><b>Cayman Islands</b></font></a></td>
+
+<td bgcolor="#c0c0c0" align=center width=16%><a href="http://www.worldwidereservationsystems.com/Maui/condos"><font face="verdana, arial" size="2" color="#000000"><b>Maui</b></font></a></td>
+
+<td bgcolor="#c0c0c0" align=center width=16%><a href="http://www.enjoyturksandcaicos.com"><font face="verdana, arial" size="2" color="#000000"><b>Turks & Caicos</b></font></a></td>
+
+<td bgcolor="#c0c0c0" align=center width=16%><a href="http://www.lodging.com/special_deals.cgi?type=Disney&remote=wrs"><font face="verdana, arial" size="2" color="#000000"><b>Disney</b></font></a></td>
+
+<td bgcolor="#c0c0c0" align=center width=16%><a href="http://www.lodging.com/special_deals.cgi?type=Golf&remote=wrs"><font face="verdana, arial" size="2"  color="#000000"><b>Golf</b></font></a></td>
+
+<td bgcolor="#c0c0c0" align=center width=16%><a href="http://www.lodging.com/skiing/index.cgi?remote=wrs"><font face="verdana, arial" size="2"  color="#000000"><b>Ski</b></font></a></td>
+
+</tr></table>
+
+
+
+</tr>
+
+</table>
+
+<bgsound src="http://www.peteandernie.com/pictures/welcome.wav">
+
+
+
+<center><table border="0" cellpadding="0" cellspacing="0" width="80%">
+<tr><td height="5"></td></tr>
+<tr><td valign=top>
+
+<center><table width=100% border=0 cellspacing=0 bordercolor="#c0c0c0">
+<tr>
+
+<td align=center valign="top"><img src="/graphics/ceo.gif" border="1"><br><font face="verdana, arial" size="1">Wm. Shimer<br>CEO<br></font><a href="../../realaudio/home_intro.ram"><font face="verdana, ariel" size="1" color="#cc3300"><b>Audio</b></font></a></font><font face="verdana, arial" size="1"> message</font> </td>
+</tr></table>
+
+<td valign="top">
+<center><table width=95% border=0>
+<tr>
+<td><font face="verdana, arial" size="1">With a <b>customized online booking service</b>, exclusive hotel partnerships and a user-friendly Web site, <b>Worldwide Reservation Systems</b> provides travelers with worldwide hotel <b>discounts</b> that can't be found elsewhere on the Net - many <b>up to 65 percent off</b>.</font></td></tr>
+</table></center>
+<td valign="top"> 
+<center>
+<table width=100% border=1 cellspacing=0 bgcolor="#ffffcc"><tr><td>
+<center><table width=95% border=0 bgcolor="#ffffcc"><tr><td>
+
+</td></tr>
+<tr><td align=center valign=top><font face=verdana, arial" size="1" color="#cc3300"><b>Random Unsolicited Comments . . .</b></font></td></tr>
+<tr><td><font face="verdana, arial" size="1" color="#000000">It may not seem far in comparison to other's journeys, but its worlds away. Thank you for opening your delightful home to my husband, my 11 month old son, my in laws(from Indianapolis) and me.  We look forward to returning often, feeling fortunate to have discovered you place (home) in the Caymans!  We don't want to leave!
+-<b> West Palm Beach, Florida</b></font><br><a href="index.cfm"><font face="verdana, arial" size="1" color="#cc3300"><b>More ...</b></font></a></td></tr>
+
+</table></center>
+</td></tr></table>
+</center>
+</td>
+</td></tr></table></center>
+
+<center><table width=80% border=0 cellpadding="0" cellspacing="0">
+<tr><td colspan=2><font face="verdana, arial" size="2"><b>Make a Reservation - Start Here >>>></b></font></td>
+
+<td align=right><a href="http://reservations.lodging.com/servlet/Cancellation?remote=wrs"><img src="../../graphics/2001-cancel-reservation.gif" border=0></a></td>
+</tr> 
+
+
+<form name="mainForm" action="http://www.lodging.com/auto/fast_search.cgi" method="post">
+<input type="hidden" name="remote" value="wrs">
+
+  <tr>
+    <td bgcolor="#003399" colspan=3>
+<table border="0" cellpadding="2" cellspacing="0">
+  <tr>
+    <td valign="middle"><font face="Arial" size="2" color="#FFFFFF"><b>Select a City:</b></font></td>
+    <td>
+      <font face="Arial" size="2">
+      <select name="city" size="1">
+	  <option value="Top">TOP DISCOUNTED DESTINATIONS</option>
+        <option value="alamogordo-nm">Alamogordo, NM</option>
+        <option value="albany-ny">Albany, NY</option>
+        <option value="albuquerque-area-nm">Albuquerque Greater Area, NM</option>
+        <option value="alexandria-la">Alexandria, LA</option>
+        <option value="anchorage-ak">Anchorage, AK</option>
+        <option value="athens-oh">Athens, OH</option>
+        <option value="atlanta-area-ga">Atlanta Greater Area, GA</option>
+        <option value="atlantic_city-area-nj">Atlantic City Greater Area, NJ</option>
+        <option value="austin-area-tx">Austin Greater Area, TX</option>
+        <option value="bakersfield-ca">Bakersfield, CA</option>
+        <option value="baltimore-area-md">Baltimore Greater Area, MD</option>
+        <option value="baton_rouge-la">Baton Rouge, LA</option>
+        <option value="beaverton-or">Beaverton, OR</option>
+        <option value="beckley-wv">Beckley, WV</option>
+        <option value="bellevue-wa">Bellevue, WA</option>
+        <option value="bethlehem-nh">Bethlehem, NH</option>
+        <option value="birmingham-area-al">Birmingham Greater Area, AL</option>
+        <option value="bloomington-il">Bloomington, IL</option>
+        <option value="boise-id">Boise, ID</option>
+        <option value="boone-nc">Boone, NC</option>
+        <option value="bossier_city-la">Bossier City, LA</option>
+        <option value="boston-area-ma">Boston Greater Area, MA</option>
+        <option value="brea-ca">Brea, CA</option>
+        <option value="brunswick-area-ga">Brunswick Greater Area, GA</option>
+        <option value="bunkie-la">Bunkie, LA</option>
+        <option value="burlington-area-vt">Burlington Greater Area, VT</option>
+        <option value="canton-ga">Canton, GA</option>
+        <option value="chandler-az">Chandler, AZ</option>
+        <option value="charleston-area-sc">Charleston Greater Area, SC</option>
+        <option value="charlotte-area-nc">Charlotte Greater Area, NC</option>
+        <option value="chicago-area-il">Chicago Greater Area, IL</option>
+        <option value="chincoteague_island-va">Chincoteague Island, VA</option>
+        <option value="chinle-az">Chinle, AZ</option>
+        <option value="cincinnati-area-oh">Cincinnati Greater Area, OH</option>
+        <option value="clearwater-area-fl">Clearwater Greater Area, FL</option>
+        <option value="cleveland-area-oh">Cleveland Greater Area, OH</option>
+        <option value="clive-ia">Clive, IA</option>
+        <option value="clute-tx">Clute, TX</option>
+        <option value="colorado_springs-co">Colorado Springs, CO</option>
+        <option value="colorado_summit-area-co">Colorado Summit Greater Area, CO</option>
+        <option value="columbia-mo">Columbia, MO</option>
+        <option value="columbus-ga">Columbus, GA</option>
+        <option value="columbus-oh">Columbus, OH</option>
+        <option value="concord-ca">Concord, CA</option>
+        <option value="conroe-tx">Conroe, TX</option>
+        <option value="corpus_christi-area-tx">Corpus Christi Greater Area, TX</option>
+        <option value="covington-ky">Covington, KY</option>
+        <option value="craig-co">Craig, CO</option>
+        <option value="cranbury-nj">Cranbury, NJ</option>
+        <option value="cypress-ca">Cypress, CA</option>
+        <option value="dallas_ft_worth-area-tx">Dallas Ft. Worth Greater Area, TX</option>
+        <option value="davenport-ia">Davenport, IA</option>
+        <option value="daytona-area-fl">Daytona Greater Area, FL</option>
+        <option value="decatur-il">Decatur, IL</option>
+        <option value="denver-area-co">Denver Greater Area, CO</option>
+        <option value="detroit-area-mi">Detroit Greater Area, MI</option>
+        <option value="downers_grove-il">Downers Grove, IL</option>
+        <option value="dunkirk-ny">Dunkirk, NY</option>
+        <option value="durango-area-co">Durango Greater Area, CO</option>
+        <option value="east_elmhurst-ny">East Elmhurst, NY</option>
+        <option value="el_paso-tx">El Paso, TX</option>
+        <option value="erlanger-ky">Erlanger, KY</option>
+        <option value="estes_park-co">Estes Park, CO</option>
+        <option value="eugene-area-or">Eugene Greater Area, OR</option>
+        <option value="fairborn-oh">Fairborn, OH</option>
+        <option value="fallbrook-ca">Fallbrook, CA</option>
+        <option value="fayetteville-nc">Fayetteville, NC</option>
+        <option value="flagstaff-area-az">Flagstaff Greater Area, AZ</option>
+        <option value="florida_keys-area-fl">Florida Keys Greater Area, FL</option>
+        <option value="frederick-md">Frederick, MD</option>
+        <option value="fresno-ca">Fresno, CA</option>
+        <option value="ft_bragg-nc">Ft. Bragg, NC</option>
+        <option value="ft_lauderdale-area-fl">Ft. Lauderdale Greater Area, FL</option>
+        <option value="ft_myers-area-fl">Ft. Myers Greater Area, FL</option>
+        <option value="gatlinburg-tn">Gatlinburg, TN</option>
+        <option value="gilroy-ca">Gilroy, CA</option>
+        <option value="grand_rapids-mi">Grand Rapids, MI</option>
+        <option value="green_bay-wi">Green Bay, WI</option>
+        <option value="greensboro-nc">Greensboro, NC</option>
+        <option value="gulf_coast-area-ms">Gulf Coast Greater Area, MS</option>
+        <option value="hartford-area-ct">Hartford Greater Area, CT</option>
+        <option value="hilton_head-area-sc">Hilton Head Greater Area, SC</option>
+        <option value="hot_springs-ar">Hot Springs, AR</option>
+        <option value="houston-area-tx">Houston Greater Area, TX</option>
+        <option value="indianapolis-area-in">Indianapolis Greater Area, IN</option>
+        <option value="irving-tx">Irving, TX</option>
+        <option value="isle_of_palms-sc">Isle Of Palms, SC</option>
+        <option value="jacksonville-area-fl">Jacksonville Greater Area, FL</option>
+        <option value="jensen_beach-fl">Jensen Beach, FL</option>
+        <option value="kansas_city-mo">Kansas City, MO</option>
+        <option value="kennesaw-ga">Kennesaw, GA</option>
+        <option value="killeen-tx">Killeen, TX</option>
+        <option value="killington-area-vt">Killington Greater Area, VT</option>
+        <option value="kingston-nc">Kingston, NC</option>
+        <option value="knoxville-area-tn">Knoxville Greater Area, TN</option>
+        <option value="kodak-tn">Kodak, TN</option>
+        <option value="la_mirada-ca">La Mirada, CA</option>
+        <option value="lancaster-pa">Lancaster, PA</option>
+        <option value="lansing-mi">Lansing, MI</option>
+        <option value="las_vegas-area-nv">Las Vegas Greater Area, NV</option>
+        <option value="lauderdale-by-the-sea-fl">Lauderdale-By-The-Sea, FL</option>
+        <option value="lebanon-pa">Lebanon, PA</option>
+        <option value="lexington-ky">Lexington, KY</option>
+        <option value="lincoln-ne">Lincoln, NE</option>
+        <option value="los_angeles-area-ca">Los Angeles Greater Area, CA</option>
+        <option value="louisville-area-ky">Louisville Greater Area, KY</option>
+        <option value="malibu-ca">Malibu, CA</option>
+        <option value="maple_shade-nj">Maple Shade, NJ</option>
+        <option value="mason-oh">Mason, OH</option>
+        <option value="mechanicsburg-pa">Mechanicsburg, PA</option>
+        <option value="memphis-area-tn">Memphis Greater Area, TN</option>
+        <option value="miami-area-fl">Miami Greater Area, FL</option>
+        <option value="milwaukee-area-wi">Milwaukee Greater Area, WI</option>
+        <option value="morgantown-pa">Morgantown, PA</option>
+        <option value="morgantown-wv">Morgantown, WV</option>
+        <option value="myrtle_beach-area-sc">Myrtle Beach Greater Area, SC</option>
+        <option value="napa-area-ca">Napa Greater Area, CA</option>
+        <option value="naples-area-fl">Naples Greater Area, FL</option>
+        <option value="nashville-area-tn">Nashville Greater Area, TN</option>
+        <option value="new_haven-area-ct">New Haven Greater Area, CT</option>
+        <option value="new_orleans-area-la">New Orleans Greater Area, LA</option>
+        <option value="new_york_city-area-ny">New York City Greater Area, NY</option>
+        <option value="newark-ca">Newark, CA</option>
+        <option value="niagara_falls-ny">Niagara Falls, NY</option>
+        <option value="oakhurst-ca">Oakhurst, CA</option>
+        <option value="oceanside-ca">Oceanside, CA</option>
+        <option value="ogden-ut">Ogden, UT</option>
+        <option value="omaha-ne">Omaha, NE</option>
+        <option value="orlando-area-fl">Orlando Greater Area, FL</option>
+        <option value="oxnard-ca">Oxnard, CA</option>
+        <option value="page-az">Page, AZ</option>
+        <option value="palm_beaches-area-fl">Palm Beaches Greater Area, FL</option>
+        <option value="palm_springs-area-ca">Palm Springs Greater Area, CA</option>
+        <option value="panama_city-area-fl">Panama City Greater Area, FL</option>
+        <option value="park_city-area-ut">Park City Greater Area, UT</option>
+        <option value="pensacola-area-fl">Pensacola Greater Area, FL</option>
+        <option value="petoskey-mi">Petoskey, MI</option>
+        <option value="philadelphia-area-pa">Philadelphia Greater Area, PA</option>
+        <option value="phoenix-scottsdale-area-az">Phoenix-Scottsdale Greater Area, AZ</option>
+        <option value="plymouth-mi">Plymouth, MI</option>
+        <option value="port_st_lucie-fl">Port St. Lucie, FL</option>
+        <option value="portland-area-or">Portland Greater Area, OR</option>
+        <option value="powell-tn">Powell, TN</option>
+        <option value="price-ut">Price, UT</option>
+        <option value="prior_lake-mn">Prior Lake, MN</option>
+        <option value="providence-ri">Providence, RI</option>
+        <option value="provo-area-ut">Provo Greater Area, UT</option>
+        <option value="pueblo-co">Pueblo, CO</option>
+        <option value="raleigh-durham-area-nc">Raleigh-Durham Greater Area, NC</option>
+        <option value="rayne-la">Rayne, LA</option>
+        <option value="reno-area-nv">Reno Greater Area, NV</option>
+        <option value="renton-wa">Renton, WA</option>
+        <option value="richmond-area-va">Richmond Greater Area, VA</option>
+        <option value="riverside-ca">Riverside, CA</option>
+        <option value="rochester-area-mn">Rochester Greater Area, MN</option>
+        <option value="rochester-ny">Rochester, NY</option>
+        <option value="sacramento-area-ca">Sacramento Greater Area, CA</option>
+        <option value="salisbury-md">Salisbury, MD</option>
+        <option value="salt_lake_city-area-ut">Salt Lake City Greater Area, UT</option>
+        <option value="san_antonio-area-tx">San Antonio Greater Area, TX</option>
+        <option value="san_bernardino-ca">San Bernardino, CA</option>
+        <option value="san_diego-area-ca">San Diego Greater Area, CA</option>
+        <option value="san_francisco-area-ca">San Francisco Greater Area, CA</option>
+        <option value="sand_springs-ok">Sand Springs, OK</option>
+        <option value="sanibel-captiva-area-fl">Sanibel-Captiva Greater Area, FL</option>
+        <option value="santa_cruz-ca">Santa Cruz, CA</option>
+        <option value="santa_fe-area-nm">Santa Fe Greater Area, NM</option>
+        <option value="sarasota-bradenton-area-fl">Sarasota-Bradenton Greater Area, FL</option>
+        <option value="savannah-area-ga">Savannah Greater Area, GA</option>
+        <option value="scranton-pa">Scranton, PA</option>
+        <option value="seattle-area-wa">Seattle Greater Area, WA</option>
+        <option value="sedona-az">Sedona, AZ</option>
+        <option value="seville-oh">Seville, OH</option>
+        <option value="sharonville-oh">Sharonville, OH</option>
+        <option value="shawnee-on-delaware-pa">Shawnee-On-Delaware, PA</option>
+        <option value="silicon_valley-area-ca">Silicon Valley Greater Area, CA</option>
+        <option value="silver_spring-md">Silver Spring, MD</option>
+        <option value="somerset-nj">Somerset, NJ</option>
+        <option value="south_lake_tahoe-area-ca">South Lake Tahoe Greater Area, CA</option>
+        <option value="space_coast-area-fl">Space Coast Greater Area, FL</option>
+        <option value="springfield-ma">Springfield, MA</option>
+        <option value="springfield-mo">Springfield, MO</option>
+        <option value="st_augustine-area-fl">St. Augustine Greater Area, FL</option>
+        <option value="st_louis-area-mo">St. Louis Greater Area, MO</option>
+        <option value="st_petersburg-area-fl">St. Petersburg Greater Area, FL</option>
+        <option value="statesville-nc">Statesville, NC</option>
+        <option value="steamboat_springs-area-co">Steamboat Springs Greater Area, CO</option>
+        <option value="stevens_point-wi">Stevens Point, WI</option>
+        <option value="stone_mountain-ga">Stone Mountain, GA</option>
+        <option value="tacoma-wa">Tacoma, WA</option>
+        <option value="tallahassee-fl">Tallahassee, FL</option>
+        <option value="tampa-area-fl">Tampa Greater Area, FL</option>
+        <option value="tannersville-pa">Tannersville, PA</option>
+        <option value="tarpon_springs-fl">Tarpon Springs, FL</option>
+        <option value="towson-md">Towson, MD</option>
+        <option value="tucson-area-az">Tucson Greater Area, AZ</option>
+        <option value="tulsa-ok">Tulsa, OK</option>
+        <option value="twin_cities-area-mn">Twin Cities Greater Area, MN</option>
+        <option value="valdosta-ga">Valdosta, GA</option>
+        <option value="virginia_beach-area-va">Virginia Beach Greater Area, VA</option>
+        <option value="volcano-hi">Volcano, HI</option>
+        <option value="waco-tx">Waco, TX</option>
+        <option value="washington_dc-area-dc">Washington DC Greater Area</option>
+        <option value="west_chester-pa">West Chester, PA</option>
+        <option value="wichita-ks">Wichita, KS</option>
+        <option value="williamsburg-area-va">Williamsburg Greater Area, VA</option>
+        <option value="wilmington-nc">Wilmington, NC</option>
+        <option value="wilsonville-or">Wilsonville, OR</option>
+        <option value="winslow-nj">Winslow, NJ</option>
+        <option value="winter_park-co">Winter Park, CO</option>
+        <option value="york-pa">York, PA</option>
+      </select>
+      </font>
+    </td>
+ 
+    <td><font face="Arial" size="2"><font color="#cc3300"><B>OR</B></font><font face="arial" size="2" color="#FFFFFF"> <b>Enter Desired City:</b></font></td>
+    <td><font face="Arial" size="2"><input size="12" type="text" name="searcharea"></font></td>
+  </tr>
+  <tr>
+    <td colspan="4"><img src="/images/clear.gif" width="5" height="3" border="0" alt=""></td>
+  </tr>
+
+
+
+  <tr>
+    <td><font face="Arial" size="2" color="#FFFFFF"><b>Preferred date of arrival:</b></font></td>
+    <td>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td>
+            <select name="inmonth" onChange="changeDates()">
+              <option value="1">January</option>
+              <option value="2">February</option>
+              <option value="3">March</option>
+              <option value="4">April</option>
+              <option value="5">May</option>
+              <option value="6">June</option>
+              <option value="7">July</option>
+              <option value="8">August</option>
+              <option value="9">September</option>
+              <option value="10">October</option>
+              <option value="11">November</option>
+              <option value="12">December</option>
+            </select>
+          </td>
+          <td align="left">
+            <select name="inday" width="3" onChange="changeDates()">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+              <option value="18">18</option>
+              <option value="19">19</option>
+              <option value="20">20</option>
+              <option value="21">21</option>
+              <option value="22">22</option>
+              <option value="23">23</option>
+              <option value="24">24</option>
+              <option value="25">25</option>
+              <option value="26">26</option>
+              <option value="27">27</option>
+              <option value="28">28</option>
+              <option value="29">29</option>
+              <option value="30">30</option>
+              <option value="31">31</option>
+            </select>
+          </td>
+          <td align="left">
+            <select name="inyear" width="3" onChange="changeDates()">
+              <option value="2004">2004</option>
+              <option value="2005">2005</option>
+              <option value="2006">2006</option>
+              <option value="2007">2007</option>
+              <option value="2008">2008</option>
+              <option value="2009">2009</option>
+              <option value="2010">2010</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </td>
+  
+    <td><font face="Arial" size="2" color="#FFFFFF"><b>Preferred date of departure:</b></font></td>
+    <td>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td>
+            <select name="outmonth" onChange="checkOutDate()">
+              <option value="1">January</option>
+              <option value="2">February</option>
+              <option value="3">March</option>
+              <option value="4">April</option>
+              <option value="5">May</option>
+              <option value="6">June</option>
+              <option value="7">July</option>
+              <option value="8">August</option>
+              <option value="9">September</option>
+              <option value="10">October</option>
+              <option value="11">November</option>
+              <option value="12">December</option>
+            </select>
+          </td>
+          <td align="left">
+            <select name="outday" width="3" onChange="checkOutDate()">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+              <option value="18">18</option>
+              <option value="19">19</option>
+              <option value="20">20</option>
+              <option value="21">21</option>
+              <option value="22">22</option>
+              <option value="23">23</option>
+              <option value="24">24</option>
+              <option value="25">25</option>
+              <option value="26">26</option>
+              <option value="27">27</option>
+              <option value="28">28</option>
+              <option value="29">29</option>
+              <option value="30">30</option>
+              <option value="31">31</option>
+            </select>
+          </td>
+          <td align="left">
+            <select name="outyear" width="3" onChange="checkOutDate()">
+              <option value="2004">2004</option>
+              <option value="2005">2005</option>
+              <option value="2006">2006</option>
+              <option value="2007">2007</option>
+              <option value="2008">2008</option>
+              <option value="2009">2009</option>
+              <option value="2010">2010</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4"><img src="/images/clear.gif" width="5" height="3" border="0" alt=""></td>
+  </tr>
+
+
+  <tr>
+    <td>
+      <font face="Arial" size="2" color="#FFFFFF"><b>Number of Rooms</b></font>
+    </td>
+    <td>
+      <select name="numrooms">
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+
+      </select>
+      <font face="Arial" size="2"></font>
+    </td>
+  
+    <td>
+      <font face="Arial" size="2" color="#FFFFFF"><b>Number of Adults</b></font>
+    </td>
+    <td>
+      <select name="numadults">
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+
+      </select>
+      <font face="Arial" size="2" color="#FFFFFF"><b>(per room)</b></font>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      <font face="Arial" size="2" color="#FFFFFF"><b>Bed Preference</b></font>
+    </td>
+    <td>
+      <select name="bedpref">
+<option value="">No Preference</option>
+<option value="KING">King</option>
+<option value="QUEEN">Queen</option>
+<option value="DOUBLE">Double</option>
+<option value="SINGLE">Single</option>
+
+      </select>
+      <font face="Arial" size="2"></font>
+    </td>
+ 
+    <td>
+      <font face="Arial" size="2" color="#FFFFFF"><b>Smoking Preference</b></font>
+    </td>
+    <td>
+      <select name="smokingpref">
+<option value="">No Preference</option>
+<option value="NSMK">Non-Smoking</option>
+<option value="SMOKE">Smoking</option>
+
+      </select>
+      <font face="Arial" size="2"></font>
+    </td>
+  </tr>
+
+</table>
+
+    </td>
+  </tr>
+  
+  <tr bgcolor="#003399">
+  <td width=40%><font face="arial" size="3" color="#FFFFFF"><b>Toll Free: (866-612-9330)</b></font></td>
+    <td width=25%><input type="submit" name="submit" value="Check Availability"></td>
+<td width=33% align=right><font face="arial" size="3" color="#FFFFFF"><b>Toll Free: (866-612-9330)</b></font></td>
+  </tr>
+  <tr><td colspan=3 bgcolor="#003399"><hr size=1 color="#FFFFFF"></td></tr>
+  <tr><td colspan=3 bgcolor="#003399" align=center><font face="arial" size="2" color="#ffffff">Can't find exactly what you are looking for? Search other destinations: </font> <a href="http://www.lodging.com/affiliates/us_reservations.cgi?remote=wrs"><font face="arial" size="2" color="#FFFFFF"><b>U.S.</b></font></a>&nbsp;&nbsp;&nbsp;<a href="http://www.lodging.com/auto/intl_list.cgi?remote=wrs"><font face="arial" size="2" color="#FFFFFF"><b>Intl.</b></font></a></td></tr>
+<tr><td colspan=3 bgcolor="#003399" height="5"></td></tr>
+</form> 
+</table></center>
+
+<center><table width=80% border=0><tr><td>
+<font face="verdana, arial" size="2" color="#cc3300">
+<b>Worldwide Reservation Systems</b></font> <font face="verdana, arial" size="2">is your source for discount hotel rates in cities worldwide. Book online through our secure server or call Toll Free (866)612-9330.<br><br> 
+
+</tr></table>
+
+
+<center><table width=80% border=0>
+
+<tr>
+<td align=center><font face="verdana, arial" size="1" color="#000000"><a href="http://www.lodging.com/affiliates/us_reservations.cgi?remote=wrs"><font face="verdana, arial" size="1" color="#000000"><b>U.S.</b></font></a> or <a href="http://www.lodging.com/auto/intl_list.cgi?remote=wrs"><font face="verdana, arial" size="1" color="#000000"><b>Intl.</b></font></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="http://www.lodging.com/hot-deals.cgi?remote=wrs"><font face="verdana, arial" size="1" color="#000000"><b>Hot Hotel Rates</b></font></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="http://www.worldwidereservationsystems.com/guides.cfm"><font face="verdana, arial" size="1" color="#000000"><b>Travel Guides</b></font></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="http://www.worldwidereservationsystems.com/faq.cfm"><font face="verdana, arial" size="1" color="#000000"><b>FAQ's</b></font></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="http://www.worldwidereservationsystems.com/index.cfm"><font face="verdana, arial" size="1" color="#000000"><b>Home</b></font></a></td>
+</tr>
+
+<tr><td align=center>
+<font face="verdana, arial" size="1" color="#000000"><a href="http://www.lodging.com/special_deals.cgi?type=Disney&remote=wrs"><font face="verdana, arial" size="1" color="#000000"><b>Disney</b></font></a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="http://www.lodging.com/special_deals.cgi?type=Golf&remote=wrs"><font face="verdana, arial" size="1" color="#000000"><b>Golf</b></font></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="http://www.lodging.com/skiing/index.cgi?remote=wrs"><font face="verdana, arial" size="1" color="#000000"><b>Ski</b></font></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="http://www.worldwidereservationsystems.com/cayman-islands"><font face="verdana, arial" size="1" color="#000000"><b>Cayman Islands</b></font></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="http://www.worldwidereservationsystems.com/bahamas"><font face="verdana, arial" size="1" color="#000000"><b>Bahamas</b></font></a>
+
+</td></tr>
+
+</table></center>
+
+
+</body>
+</html>

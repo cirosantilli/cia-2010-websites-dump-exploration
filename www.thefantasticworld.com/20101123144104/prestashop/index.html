@@ -1,0 +1,462 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+	<head>
+		<base href="http://www.thefantasticworld.com/prestashop/" />
+		<title>The Fantastic World Store</title>
+		<meta name="description" content="Shop powered by PrestaShop" />
+		<meta name="keywords" content="shop, prestashop" />
+		<meta http-equiv="Content-Type" content="application/xhtml+xml; charset=utf-8" />
+		<meta name="generator" content="PrestaShop" />
+		<meta name="robots" content="index,follow" />
+		<link rel="icon" type="image/vnd.microsoft.icon" href="/prestashop/img/favicon.ico" />
+		<link rel="shortcut icon" type="image/x-icon" href="/prestashop/img/favicon.ico" />
+		<link href="/prestashop/themes/prestashop/css/global.css" rel="stylesheet" type="text/css" media="all" />
+			<script type="text/javascript" src="/prestashop/js/tools.js"></script>
+		<script type="text/javascript">
+			var baseDir = '/prestashop/';
+			var static_token = 'adc387984072efd32ec4ca586835f8f4';
+			var token = 'c644c2486bada920ed83982729105a5d';
+			var priceDisplayPrecision = 2;
+		</script>
+		<script type="text/javascript" src="/prestashop/js/jquery/jquery-1.2.6.pack.js"></script>
+		<script type="text/javascript" src="/prestashop/js/jquery/jquery.easing.1.3.js"></script>
+		
+	</head>
+	
+	<body id="index">
+			<div id="page">
+
+			<!-- Header -->
+			<div>
+				<h1 id="logo"><a href="/prestashop/" title="The Fantastic World Store"><img src="/prestashop/img/logo.jpg" alt="The Fantastic World Store" /></a></h1>
+				<div id="header">
+					<!-- Block currencies module -->
+<script type="text/javascript" src="/prestashop/modules/blockcurrencies/blockcurrencies.js"></script>
+<div id="currencies_block_top">
+	<form id="setCurrency" action="/prestashop/index.php" method="post">
+		<ul>
+							<li class="selected">
+					<a href="javascript:setCurrency(2);" title="Dollar">$</a>
+				</li>
+							<li >
+					<a href="javascript:setCurrency(1);" title="Euro">€</a>
+				</li>
+							<li >
+					<a href="javascript:setCurrency(3);" title="Pound">£</a>
+				</li>
+					</ul>
+		<p>
+				<input type="hidden" name="id_currency" id="id_currency" value=""/>
+				<input type="hidden" name="SubmitCurrency" value="" />
+			Currency
+		</p>
+	</form>
+</div>
+<!-- /Block currencies module --><!-- Block languages module -->
+<div id="languages_block_top">
+	<ul id="first-languages">
+					<li class="selected_language">
+									<img src="/prestashop/img/l/1.jpg" alt="English (English)" />
+							</li>
+					<li >
+				<a href="/prestashop/index.php?id_lang=2" title="Français (French)">					<img src="/prestashop/img/l/2.jpg" alt="Français (French)" />
+				</a>			</li>
+			</ul>
+</div>
+<script type="text/javascript">
+	$('ul#first-languages li:not(.selected_language)').css('opacity', 0.3);
+	$('ul#first-languages li:not(.selected_language)').hover(function(){
+		$(this).css('opacity', 1);
+	}, function(){
+		$(this).css('opacity', 0.3);
+	});
+</script>
+<!-- /Block languages module -->
+<!-- Block permanent links module HEADER -->
+<ul id="header_links">
+	<li id="header_link_contact"><a href="https://www.thefantasticworld.com/prestashop/contact-form.php" title="contact">contact</a></li>
+	<li id="header_link_sitemap"><a href="/prestashop/sitemap.php" title="sitemap">sitemap</a></li>
+	<li id="header_link_bookmark">
+		<script type="text/javascript">writeBookmarkLink('http://www.thefantasticworld.com/prestashop/index.php', 'The Fantastic World Store', 'bookmark');</script>
+	</li>
+</ul>
+<!-- /Block permanent links module HEADER --><!-- Block search module HEADER -->
+<div id="search_block_top">
+	<form method="get" action="/prestashop/search.php" id="searchbox">
+	<p>
+		<label for="search_query"><!-- image on background --></label>
+		<input type="text" id="search_query" name="search_query" value="" />
+		<input type="submit" name="submit_search" value="Search" class="button" />
+	</p>
+	</form>
+</div>
+<!-- /Block search module HEADER --><!-- Block user information module HEADER -->
+<div id="header_user">
+	<p id="header_user_info">
+		Welcome,
+					<a href="https://www.thefantasticworld.com/prestashop/my-account.php">Log in</a>
+			</p>
+	<ul id="header_nav">
+		<li id="shopping_cart">
+			<a href="https://www.thefantasticworld.com/prestashop/order.php" title="Your Shopping Cart">Cart:</a>
+				<span class="ajax_cart_quantity"></span><span class="ajax_cart_product_txt hidden">product</span><span class="ajax_cart_product_txt_s hidden">products</span>
+				<span class="ajax_cart_total"></span>
+				<span class="ajax_cart_no_product ">(empty)</span>
+		</li>
+		<li id="your_account"><a href="https://www.thefantasticworld.com/prestashop/my-account.php" title="Your Account">Your Account</a></li>
+	</ul>
+</div>
+<!-- /Block user information module HEADER -->
+				</div>
+			</div>
+
+			<!-- Left -->
+			<div id="left_column" class="column">
+				<script type="text/javascript" src="/prestashop/themes/prestashop/js/tools/treeManagement.js"></script>
+
+<!-- Block categories module -->
+<div id="categories_block_left" class="block">
+	<h4>Categories</h4>
+	<div class="block_content">
+		<ul class="tree dhtml">
+											<li >
+	<a href="/prestashop/category.php?id_category=5"  title="">Curriculum</a>
+	</li>														<li >
+	<a href="/prestashop/category.php?id_category=8"  title="">Home DVDs</a>
+	</li>														<li class="last">
+	<a href="/prestashop/category.php?id_category=7"  title="T-shirts and Goody Packs">Merchandise</a>
+	</li>							</ul>
+	</div>	
+</div>
+<!-- /Block categories module --><!-- Block informations module -->
+<div id="informations_block_left" class="block">
+	<h4>Information</h4>
+	<ul class="block_content">
+					<li><a href="/prestashop/cms.php?id_cms=1" title="Delivery">Delivery</a></li>
+					<li><a href="/prestashop/cms.php?id_cms=2" title="Legal Notice">Legal Notice</a></li>
+					<li><a href="/prestashop/cms.php?id_cms=3" title="Terms and conditions">Terms and conditions</a></li>
+					<li><a href="/prestashop/cms.php?id_cms=4" title="Contact">Contact</a></li>
+			</ul>
+</div>
+<!-- /Block informations module --><!-- Block Newsletter module-->
+
+<div id="newsletter_block_left" class="block">
+	<h4>Newsletter</h4>
+	<div class="block_content">
+			<form action="/prestashop/" method="post">
+			<p><input type="text" name="email" size="21" value="your e-mail" onfocus="javascript:if(this.value=='your e-mail')this.value='';" onblur="javascript:if(this.value=='')this.value='your e-mail';" /></p>
+			<p>
+				<select name="action">
+					<option value="0" selected="selected">Subscribe</option>
+					<option value="1">Unsubscribe</option>
+				</select>
+				<input type="submit" value="ok" class="button_mini" name="submitNewsletter" />
+			</p>
+		</form>
+	</div>
+</div>
+
+<!-- /Block Newsletter module--><script type="text/javascript"><!--
+google_ad_client = "pub-7239915834281479";
+/* 120x240, created 7/12/09 */
+google_ad_slot = "5947222203";
+google_ad_width = 120;
+google_ad_height = 240;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+			</div>
+
+			<!-- Center -->
+			<div id="center_column">
+	<!-- Module Editorial -->
+<div id="editorial_block_center" class="editorial_block">
+			<img src="/prestashop/modules/editorial/homepage_logo.jpg" alt="" />		 
+			<div><p style="text-align: center;"><span style="font-size: small; font-family: arial,helvetica,sans-serif;"><strong>To use a voucher/coupon code, just click on "cart" and scroll to the bottom.</strong></span></p>
+<p style="text-align: center;"><span style="font-size: small; font-family: arial,helvetica,sans-serif;"><strong>Please let us know if your church cannot afford to pay full price for the curriculum.</strong></span></p></div></div>
+<!-- /Module Editorial --><!-- MODULE Home Featured Products -->
+<div id="featured-products_block_center" class="block products_block">
+	<h4>featured products</h4>
+			<div class="block_content">
+																		<ul style="height:1080px;">
+											<li class="ajax_block_product first_item first_item_of_line ">
+					<h5><a href="/prestashop/product.php?id_product=22" title="Adventures in Values Volume One">Adventures in Values Volume One</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=22" title="More"> Join Bill, Charles and the rest of the gang in five all new Fantastic World&nbsp;adventures.&nbsp; 
+ &nbsp; </a></p>
+					<a href="/prestashop/product.php?id_product=22" title="Adventures in Values Volume One" class="product_image"><img src="/prestashop/img/p/22-71-home.jpg" alt="Adventures in Values Volume One" height="129" width="129" /></a>
+					<p>
+						<span class="price">$75.00</span>
+						<a class="button" href="/prestashop/product.php?id_product=22" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_22" href="/prestashop/cart.php?qty=1&amp;id_product=22&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+											<li class="ajax_block_product item  ">
+					<h5><a href="/prestashop/product.php?id_product=21" title="Fantastic World Stickers">Fantastic World Stickers</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=21" title="More"> Pack of 10 high quality vinyl stickers. Approx. 4" x 4" in size. Perfect for laptops, binders or anything else! </a></p>
+					<a href="/prestashop/product.php?id_product=21" title="Fantastic World Stickers" class="product_image"><img src="/prestashop/img/p/21-70-home.jpg" alt="Fantastic World Stickers" height="129" width="129" /></a>
+					<p>
+						<span class="price">$9.99</span>
+						<a class="button" href="/prestashop/product.php?id_product=21" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_21" href="/prestashop/cart.php?qty=1&amp;id_product=21&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+											<li class="ajax_block_product item  ">
+					<h5><a href="/prestashop/product.php?id_product=20" title="Zap Pack Home Edition">Zap Pack Home Edition</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=20" title="More"> Bring the fun of Zap Pack home so your kids can watch the adventures over and over again, learning more about God's word each...</a></p>
+					<a href="/prestashop/product.php?id_product=20" title="Zap Pack Home Edition" class="product_image"><img src="/prestashop/img/p/20-69-home.jpg" alt="Zap Pack Home Edition" height="129" width="129" /></a>
+					<p>
+						<span class="price">$12.99</span>
+						<a class="button" href="/prestashop/product.php?id_product=20" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_20" href="/prestashop/cart.php?qty=1&amp;id_product=20&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+											<li class="ajax_block_product item last_item_of_line ">
+					<h5><a href="/prestashop/product.php?id_product=19" title="Zap Pack Six Week Curriculum Set">Zap Pack Six Week Curriculum Set</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=19" title="More"> Zack's world turns upside down when his family moves to a new town, then turns bizarre when he get zapped into his school...</a></p>
+					<a href="/prestashop/product.php?id_product=19" title="Zap Pack Six Week Curriculum Set" class="product_image"><img src="/prestashop/img/p/19-68-home.jpg" alt="Zap Pack Six Week Curriculum Set" height="129" width="129" /></a>
+					<p>
+						<span class="price">$88.00</span>
+						<a class="button" href="/prestashop/product.php?id_product=19" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_19" href="/prestashop/cart.php?qty=1&amp;id_product=19&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+											<li class="ajax_block_product item first_item_of_line ">
+					<h5><a href="/prestashop/product.php?id_product=18" title="The Odyssey of Tiny Pirate Home...">The Odyssey of Tiny Pirate Home...</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=18" title="More">  All your favorite Fantastic World Friends are back in four brand new adventures.  
+ &nbsp; 
+ &nbsp; 
+ &nbsp; </a></p>
+					<a href="/prestashop/product.php?id_product=18" title="The Odyssey of Tiny Pirate Home Edition" class="product_image"><img src="/prestashop/img/p/18-66-home.jpg" alt="The Odyssey of Tiny Pirate Home Edition" height="129" width="129" /></a>
+					<p>
+						<span class="price">$12.99</span>
+						<a class="button" href="/prestashop/product.php?id_product=18" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_18" href="/prestashop/cart.php?qty=1&amp;id_product=18&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+											<li class="ajax_block_product item  ">
+					<h5><a href="/prestashop/product.php?id_product=15" title="Cranky Cactus Button Package">Cranky Cactus Button Package</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=15" title="More"> This is a package of  20  Cranky Cactus Buttons. Button reads, "Jesus loves me even when I'm Cranky." Great for wives,...</a></p>
+					<a href="/prestashop/product.php?id_product=15" title="Cranky Cactus Button Package" class="product_image"><img src="/prestashop/img/p/15-64-home.jpg" alt="Cranky Cactus Button Package" height="129" width="129" /></a>
+					<p>
+						<span class="price">$19.99</span>
+						<a class="button" href="/prestashop/product.php?id_product=15" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_15" href="/prestashop/cart.php?qty=1&amp;id_product=15&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+											<li class="ajax_block_product item  ">
+					<h5><a href="/prestashop/product.php?id_product=14" title="Cranky Cactus T-Shirt">Cranky Cactus T-Shirt</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=14" title="More"> This fun shirt features everyones favorite cactus, Cranky Cactus. </a></p>
+					<a href="/prestashop/product.php?id_product=14" title="Cranky Cactus T-Shirt" class="product_image"><img src="/prestashop/img/p/14-63-home.jpg" alt="Cranky Cactus T-Shirt" height="129" width="129" /></a>
+					<p>
+						<span class="price">$14.99</span>
+						<a class="button" href="/prestashop/product.php?id_product=14" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_14" href="/prestashop/cart.php?qty=1&amp;id_product=14&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+											<li class="ajax_block_product item last_item_of_line ">
+					<h5><a href="/prestashop/product.php?id_product=12" title="Take Home Package">Take Home Package</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=12" title="More"> This package of small reminders is a cool and fun way to remind each child of the lessons learned on Sunday morning. Packages...</a></p>
+					<a href="/prestashop/product.php?id_product=12" title="Fun take home packages help your student&#039;s excitement after each lesson!" class="product_image"><img src="/prestashop/img/p/12-54-home.jpg" alt="Fun take home packages help your student&#039;s excitement after each lesson!" height="129" width="129" /></a>
+					<p>
+						<span class="price">$3.99</span>
+						<a class="button" href="/prestashop/product.php?id_product=12" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_12" href="/prestashop/cart.php?qty=1&amp;id_product=12&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+											<li class="ajax_block_product item first_item_of_line last_line">
+					<h5><a href="/prestashop/product.php?id_product=11" title="Molly Pickens and the Rainy Day...">Molly Pickens and the Rainy Day...</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=11" title="More">   
+ 
+ 
+   
+ 
+  
+  The Home Edition includes the feature film , Molly Pickens and the Rainy Day Castle , along with bonus...</a></p>
+					<a href="/prestashop/product.php?id_product=11" title="Molly Pickens and the Rainy Day Castle Home Edition" class="product_image"><img src="/prestashop/img/p/11-61-home.jpg" alt="Molly Pickens and the Rainy Day Castle Home Edition" height="129" width="129" /></a>
+					<p>
+						<span class="price">$12.99</span>
+						<a class="button" href="/prestashop/product.php?id_product=11" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_11" href="/prestashop/cart.php?qty=1&amp;id_product=11&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+											<li class="ajax_block_product last_item  last_line">
+					<h5><a href="/prestashop/product.php?id_product=10" title="Molly Pickens 10 Week Curriculum...">Molly Pickens 10 Week Curriculum...</a></h5>
+					<p class="product_desc"><a href="/prestashop/product.php?id_product=10" title="More"> 
+ 
+ 
+   
+ 
+ 
+  This 10 week curriculum course is designed for K-5th and includes film, large group scripts, and small...</a></p>
+					<a href="/prestashop/product.php?id_product=10" title="10 Week Curriculum Course" class="product_image"><img src="/prestashop/img/p/10-62-home.jpg" alt="10 Week Curriculum Course" height="129" width="129" /></a>
+					<p>
+						<span class="price">$129.00</span>
+						<a class="button" href="/prestashop/product.php?id_product=10" title="View">View</a>
+												<a class="exclusive ajax_add_to_cart_button" rel="ajax_id_product_10" href="/prestashop/cart.php?qty=1&amp;id_product=10&amp;token=adc387984072efd32ec4ca586835f8f4&amp;add" title="Add to cart">Add to cart</a>
+											</p>
+				</li>
+						</ul>
+		</div>
+	</div>
+<!-- /MODULE Home Featured Products -->				</div>
+
+<!-- Right -->
+			<div id="right_column" class="column">
+				
+<script type="text/javascript" src="/prestashop/js/jquery/iutil.prestashop-modifications.js"></script>
+<script type="text/javascript" src="/prestashop/js/jquery/ifxtransfer.js"></script>
+<script type="text/javascript">
+var CUSTOMIZE_TEXTFIELD = 1;
+var customizationIdMessage = 'Customization #';
+var removingLinkText = 'remove this product from my cart';
+</script>
+<script type="text/javascript" src="/prestashop/modules/blockcart/ajax-cart.js"></script>
+
+<!-- MODULE Block cart -->
+<div id="cart_block" class="block exclusive">
+	<h4>
+		<a href="https://www.thefantasticworld.com/prestashop/order.php">Cart</a>
+				<span id="block_cart_expand" >&nbsp;</span>
+		<span id="block_cart_collapse" class="hidden">&nbsp;</span>
+			</h4>
+	<div class="block_content">
+	<!-- block summary -->
+	<div id="cart_block_summary" class="expanded">
+		<span class="ajax_cart_quantity"></span>
+		<span class="ajax_cart_product_txt_s hidden">products</span>
+		<span class="ajax_cart_product_txt hidden">product</span>
+		<span class="ajax_cart_total"></span>
+		<span class="ajax_cart_no_product">(empty)</span>
+	</div>
+	<!-- block list of products -->
+	<div id="cart_block_list" class="collapsed">
+			<p  id="cart_block_no_products">No products</p>
+		
+				
+		<p id="cart-prices">
+			<span>Shipping</span>
+			<span id="cart_block_shipping_cost" class="price ajax_cart_shipping_cost">$0.00</span>
+			<br/>
+						<span>Total</span>
+			<span id="cart_block_total" class="price ajax_block_cart_total">$0.00</span>
+		</p>
+		<p id="cart-buttons">
+			<a href="https://www.thefantasticworld.com/prestashop/order.php" class="button_small" title="Cart">Cart</a>
+			<a href="https://www.thefantasticworld.com/prestashop/order.php?step=1" id="button_order_cart" class="exclusive" title="Check out">Check out</a>
+		</p>
+	</div>
+	</div>
+</div>
+<!-- /MODULE Block cart --><!-- MODULE Block new products -->
+<div id="new-products_block_right" class="block products_block">
+	<h4><a href="/prestashop/new-products.php" title="New products">New products</a></h4>
+	<div class="block_content">
+			<p>No new product at this time</p>
+		</div>
+</div>
+<!-- /MODULE Block new products --><!-- MODULE Block best sellers -->
+<div id="best-sellers_block_right" class="block products_block">
+	<h4><a href="/prestashop/best-sales.php">Top sellers</a></h4>
+	<div class="block_content">
+			<ul class="product_images">
+			<li><a href="/prestashop/product.php?id_product=12" title="Fun take home packages help your student's excitement after each lesson!"><img src="/prestashop/img/p/12-54-medium.jpg" alt="Fun take home packages help your student's excitement after each lesson!" /></a></li>
+			<li><a href="/prestashop/product.php?id_product=14" title="Cranky Cactus T-Shirt"><img src="/prestashop/img/p/14-63-medium.jpg" alt="Cranky Cactus T-Shirt" /></a></li>		</ul>
+		<dl>
+					<dt class="first_item"><a href="/prestashop/product.php?id_product=12" title="Take Home Package">Take Home Package</a></dt>
+			<dd class="first_item"> This package of small reminders is a cool and...</dd>					<dt class="item"><a href="/prestashop/product.php?id_product=14" title="Cranky Cactus T-Shirt">Cranky Cactus T-Shirt</a></dt>
+			<dd class="item"> This fun shirt features everyones favorite...</dd>					<dt class="item"><a href="/prestashop/product.php?id_product=10" title="Molly Pickens 10 Week Curriculum Set">Molly Pickens 10 Week Curriculum Set</a></dt>
+			<dd class="item"> 
+ 
+ 
+   
+ 
+ 
+  This 10 week curriculum...</dd>					<dt class="item"><a href="/prestashop/product.php?id_product=19" title="Zap Pack Six Week Curriculum Set">Zap Pack Six Week Curriculum Set</a></dt>
+			<dd class="item"> Zack's world turns upside down when his family...</dd>					<dt class="last_item"><a href="/prestashop/product.php?id_product=11" title="Molly Pickens and the Rainy Day Castle Home Edition">Molly Pickens and the Rainy Day Castle Home Edition</a></dt>
+			<dd class="last_item">   
+ 
+ 
+   
+ 
+  
+  The Home Edition...</dd>				</dl>
+		<p><a href="/prestashop/best-sales.php" title="All best sellers" class="button_large">All best sellers</a></p>
+		</div>
+</div>
+<!-- /MODULE Block best sellers --><!-- MODULE Block specials -->
+<div id="special_block_right" class="block products_block exclusive blockspecials">
+	<h4><a href="/prestashop/prices-drop.php" title="Specials">Specials</a></h4>
+	<div class="block_content">
+		<p>No specials at this time</p>
+	</div>
+</div>
+<!-- /MODULE Block specials -->
+			</div>
+
+<!-- Footer -->
+			<div id="footer"><!-- MODULE Block various links -->
+<ul class="block_various_links" id="block_various_links_footer">
+	<li class="first_item"><a href="/prestashop/prices-drop.php" title="">Specials</a></li>
+	<li class="item"><a href="/prestashop/new-products.php" title="">New products</a></li>
+	<li class="item"><a href="/prestashop/best-sales.php" title="">Top sellers</a></li>
+	<li class="item"><a href="https://www.thefantasticworld.com/prestashop/contact-form.php" title="">Contact us</a></li>
+			<li class="item"><a href="/prestashop/cms.php?id_cms=3" title="Terms and conditions">Terms and conditions</a></li>
+			<li class="item"><a href="/prestashop/cms.php?id_cms=4" title="Contact">Contact</a></li>
+		<li class="last_item">Powered by <a href="http://www.prestashop.com">PrestaShop</a>&trade;</li>
+</ul>
+<!-- /MODULE Block various links -->
+			<script type="text/javascript" src="/prestashop/js/pluginDetect.js"></script>
+			<script type="text/javascript">
+				plugins = new Object;
+				
+				plugins.adobe_director = (PluginDetect.getVersion("Shockwave") != null) ? 1 : 0;
+				plugins.adobe_flash = (PluginDetect.getVersion("Flash") != null) ? 1 : 0;
+				plugins.apple_quicktime = (PluginDetect.getVersion("QuickTime") != null) ? 1 : 0;
+				plugins.windows_media = (PluginDetect.getVersion("WindowsMediaPlayer") != null) ? 1 : 0;
+				plugins.sun_java = (PluginDetect.getVersion("java") != null) ? 1 : 0;
+				plugins.real_player = (PluginDetect.getVersion("RealPlayer") != null) ? 1 : 0;
+				
+				$(document).ready(
+					function() {
+						navinfo = new Object;
+						navinfo = { screen_resolution_x: screen.width, screen_resolution_y: screen.height, screen_color:screen.colorDepth};
+						for (var i in plugins)
+							navinfo[i] = plugins[i];
+						navinfo.type = "navinfo";
+						navinfo.token = "pU/XT1gAYpw=";
+						$.post("/prestashop/statistics.php", navinfo);
+					}
+				);
+			</script>
+		<script type="text/javascript">
+			var time_start;
+			$(window).load(
+				function() {
+					time_start = new Date();
+				}
+			);
+			$(window).unload(
+				function() {
+					var time_end = new Date();
+					var pagetime = new Object;
+					pagetime.type = "pagetime";
+					pagetime.token = "N0sJhYDyFy0=1W/tSCg9hOg=HsWU7e0I/Sw=";
+					pagetime.time = time_end-time_start;
+					$.post("/prestashop/statistics.php", pagetime);
+				}
+			);
+		</script>
+		<script type="text/javascript">
+			var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+			document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+		</script>
+		<script type="text/javascript">
+			var pageTracker = _gat._getTracker(" jared321");
+			pageTracker._trackPageview();
+			
+		</script></div>
+		</div>
+		</body>
+</html>

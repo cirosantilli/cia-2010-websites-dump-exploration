@@ -1,0 +1,643 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:fb="http://www.facebook.com/2008/fbml">
+<head>
+	<!-- HTTP 1.1 -->
+<meta http-equiv="Cache-Control" content="no-store"/>
+<!-- HTTP 1.0 -->
+<meta http-equiv="Pragma" content="no-cache"/>
+<!-- Prevents caching at the Proxy Server -->
+<meta http-equiv="Expires" content="0"/>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+
+<meta name="author" content="Boogiedo (admin@boogiedo.com)"/>
+<link rel="icon" href="/img/favicon.ico;jsessionid=32D657E8293502639B5D3637F96E7F78"/><title>
+	boogiedo ~Sign up</title>
+<meta name="Description" content=""/>
+<meta name="Keywords" content="boogiedo, party, party planning, party planner, party arranging, party arranger, party organiser, kids party" />
+
+<script type="text/javascript" charset="UTF-8" src="http://o.aolcdn.com/dojo/1.4.0/dojo/dojo.xd.js" djConfig="isDebug: false, parseOnLoad: true"></script>
+<script type="text/javascript" charset="UTF-8">
+	dojo.require("dijit.dijit"); // optimize: load dijit layer
+	dojo.require("dijit.form.Form");
+	dojo.require("dijit.form.Button");
+    dojo.require("dijit.form.DateTextBox");
+	dojo.require("dijit.form.ValidationTextBox");
+	dojo.require("dijit.form.CurrencyTextBox");
+
+	dojo.require("dijit.Toolbar");
+	dojo.require("dijit.Menu");
+	dojo.require("dijit.Tooltip");
+	dojo.require("dijit.Dialog");
+	dojo.require("dijit.TitlePane");
+    dojo.require("dijit.layout.ContentPane");
+
+	dojo.require("dojox.layout.ContentPane");
+
+	dojo.require("dojo.date.locale");
+
+	dojo.require("dojo.parser");
+</script>
+<style type="text/css">
+	@import "http://o.aolcdn.com/dojo/1.4.0/dojo/resources/dojo.css";
+	@import "http://o.aolcdn.com/dojo/1.4.0/dijit/themes/soria/soria.css";
+
+.dijitDialogUnderlay {
+	#background: #eee;
+	background: #000; /*ian edit fade colour*/
+	opacity: 0.5;
+}
+</style>
+<link rel="stylesheet" type="text/css" media="all" href="/styles/base.css;jsessionid=32D657E8293502639B5D3637F96E7F78" />
+<link rel="stylesheet" type="text/css" media="all" href="/styles/dispTag.css;jsessionid=32D657E8293502639B5D3637F96E7F78" />
+
+<script type="text/javascript" src="/scripts/tpo.js;jsessionid=32D657E8293502639B5D3637F96E7F78"></script>
+<script type="text/javascript" src="/scripts/global.js;jsessionid=32D657E8293502639B5D3637F96E7F78"></script>
+
+<!--[if lt IE 7]>
+<script defer type="text/javascript" src="/scripts/pngfix.js;jsessionid=32D657E8293502639B5D3637F96E7F78"></script>
+<![endif]-->
+
+<script type="text/javascript">
+	var advertHref = '/inline_display_adverts.htm;jsessionid=32D657E8293502639B5D3637F96E7F78?count=all';
+
+	function onLoad()
+	{
+		if (document.forms[0] != null)
+		{
+			//highlightFormElements();
+			var frmObj = document.forms[0];
+			for (var i = 0; i < frmObj.length; i++)
+			{
+				var element = frmObj.elements[i];
+				if (element.type != null && element.type.indexOf("text") == 0)
+				{
+					try
+					{
+						element.focus();
+					}
+					catch(exception)
+					{
+						//do nothing ie problem at times
+					}
+					break;
+				}
+			}
+		}
+		dijit.Tooltip.defaultPosition=['above', 'below'];
+		//leadin the images
+		var img1 = new Image();
+		img1.src= '/img/but_1h.gif;jsessionid=32D657E8293502639B5D3637F96E7F78';
+		var img2 = new Image();
+		img2.src= '/img/but_2h.gif;jsessionid=32D657E8293502639B5D3637F96E7F78';
+		var img3 = new Image();
+		img3.src= '/img/but_3h.gif;jsessionid=32D657E8293502639B5D3637F96E7F78';
+		var img4 = new Image();
+		img4.src= '/img/but_4h.gif;jsessionid=32D657E8293502639B5D3637F96E7F78';
+		var img5 = new Image();
+		img5.src= '/img/but_5h.gif;jsessionid=32D657E8293502639B5D3637F96E7F78';
+	}
+
+	dojo.addOnLoad(onLoad);
+
+	
+	var todayDate = '29-May-10'
+</script>
+
+    
+    
+	<script type="text/javascript" src="/scripts/validator.jsp;jsessionid=32D657E8293502639B5D3637F96E7F78"></script>
+	<script type="text/javascript" language="Javascript1.1"> 
+
+<!-- Begin 
+
+     var bCancel = false; 
+
+    function validateUser(form) {                                                                   
+        if (bCancel) 
+      return true; 
+        else 
+       return validateRequired(form) && validateEmail(form) && validateTwoFields(form); 
+   } 
+
+    function required () { 
+     this.aa = new Array("username", "username is a required field.", new Function ("varName", " return this[varName];"));
+     this.ab = new Array("password", "password is a required field.", new Function ("varName", "this.secondProperty='confirmPassword';  return this[varName];"));
+     this.ac = new Array("confirmPassword", "confirm password is a required field.", new Function ("varName", " return this[varName];"));
+     this.ad = new Array("firstName", "first name is a required field.", new Function ("varName", " return this[varName];"));
+     this.ae = new Array("lastName", "last name is a required field.", new Function ("varName", " return this[varName];"));
+     this.af = new Array("email", "e-mail (User Id) is a required field.", new Function ("varName", "this.secondProperty='confirmEmail';  return this[varName];"));
+     this.ag = new Array("confirmEmail", "confirm e-mail is a required field.", new Function ("varName", " return this[varName];"));
+     this.ah = new Array("passwordHint", "password hint is a required field.", new Function ("varName", " return this[varName];"));
+    } 
+
+    function email () { 
+     this.aa = new Array("confirmEmail", "confirm e-mail is an invalid e-mail address.", new Function ("varName", " return this[varName];"));
+    } 
+
+    function twofields () { 
+     this.aa = new Array("password", "The password field has to have the same value as the confirm password field.", new Function ("varName", "this.secondProperty='confirmPassword';  return this[varName];"));
+     this.ab = new Array("email", "The e-mail (User Id) field has to have the same value as the confirm e-mail field.", new Function ("varName", "this.secondProperty='confirmEmail';  return this[varName];"));
+    } 
+
+
+//End --> 
+</script>
+
+<script type="text/javascript">
+		var nameCheckURL = '/namecheck.htm;jsessionid=32D657E8293502639B5D3637F96E7F78?test=testvalue';
+
+		function getHelpPage()
+		{
+			return "signupHelp";
+		}
+
+        function showDialog(id)
+        {
+            dijit.byId(id + 'Dialog').show();
+        }
+
+        function closeDialog(id)
+        {
+            dijit.byId(id + 'Dialog').hide();
+        }
+
+        function acceptSignup(id)
+        {
+            dojo.byId(id).checked = true;
+            dojo.byId('_'+id).value = true;
+            closeDialog(id);
+        }
+
+        function declineSignup(id)
+        {
+            dojo.byId(id).checked = false;
+            dojo.byId('_'+id).value = false;
+            closeDialog(id);
+        }
+
+		function checkName(obj)
+		{
+            dojo.byId('username').value = obj.value;
+			var myNameCheckURL = nameCheckURL + '&userName=' + dojo.byId('username').value;
+			dojo.xhrGet({
+			// The page that parses the POST request
+				url: myNameCheckURL,
+				preventCache: true,
+
+			// Loads this function if everything went ok
+				load: function (data)
+				{
+					var result = dojo.fromJson(data);
+					if(result.available)
+					{
+						dojo.byId('userNameValid').className = "nameOk";
+					}
+					else
+					{
+                        dijit.byId("username").setValue("");
+						dojo.byId('userNameValid').className = "nameError";
+					}
+				},
+			// Call this function if an error happened
+				error: function (error)
+				{
+					alert('Error: ' + error);
+				}
+			});
+		}
+
+        var clickCheck = true;
+		function submitSignupForm(submit)
+		{
+			if(submit && clickCheck)
+			{
+                clickCheck = false;
+				dijit.byId("signupForm").validate();
+				if(dojo.byId('terms').checked && dojo.byId('privacy').checked)
+                {
+					dijit.byId("signupForm").submit();
+                }
+				else
+                {
+                    clickCheck = true;
+					alert('You must read and agree to the terms & conditions and privacy policy to use this website.');
+                }
+			}
+			else
+			{
+				location.href='/mainMenu.htm;jsessionid=32D657E8293502639B5D3637F96E7F78';	
+			}
+		}
+    </script>
+</head>
+
+<body class="soria">
+
+<div class="nav">
+<ul>
+<li><a href="mainMenu.htm">home</a></li>
+<li><a href="about.htm">about us</a></li>
+<li><a href="contact.htm">contact us</a></li>
+</ul>
+</div><!--end nav-->
+
+<div class="page">
+<div class="bk_tl"><div class="bk_tr"><div class="bk_bl"><div class="bk_br">
+
+<div class="m_tlbar" dojoType="dijit.Toolbar" >
+<span dojoType="dijit.ToolbarSeparator"></span>
+	
+	</div>
+
+<div style="float:left">
+<h1 id="logo"><a href="mainMenu.htm"><img src="images/boogie_logo.gif" alt="Boogiedo" width="314" height="137" /></a></h1>
+<h2 id="strap"><strong><i>the</i></strong> party planning and organising website</h2>
+</div>
+<div style="text-align:right;">
+<fb:like href="www.boogiedo.com" width="300"></fb:like>
+</div>
+
+<div class="client" id="client" >
+	<div class="client_main" id="client_main">
+		
+
+<div class="top_space">&nbsp;</div>
+
+<div class="form_gen">
+
+<div class="form_top">
+<img src="/img/form_top.png;jsessionid=32D657E8293502639B5D3637F96E7F78" alt="Image" width="573" height="30" /></div><!--form top-->
+
+<div class="form_middle"><div class="form_pad">
+
+<p>To become a registered boogiedo user, please complete the registration details below.<br/><br/><strong>PLEASE NOTE:</strong> Your Registered User details <strong><u>will be</u></strong> your Party Contact details. Once registered, you can amend these details by visiting 'my account'.<br/>You can add alternate Party Contact details for each party.</p>
+
+<form dojoType="dijit.form.Form" method="post" action="/signup.htm;jsessionid=32D657E8293502639B5D3637F96E7F78" name="signupForm" id="signupForm" >
+<table cellspacing="10">
+<tr><td>
+	<div dojoType="dijit.TitlePane" title="Mandatory Fields - must complete those marked *">
+	<table cellpadding="5" cellspacing="5">
+
+	<tr style="display:none">
+		<th>
+			<label for="username" class="required">* username:</label></th>
+		<td>
+			<input dojoType="dijit.form.ValidationTextBox" required="true"					   
+					   name="username" value="" id="username" />
+			</td>
+	</tr>
+	<tr>
+		<th>
+			<label for="email" class="required">* e-mail (User Id):</label>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="nameEmpty" id="userNameValid">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+		</th>
+		<td>
+			<input dojoType="dijit.form.ValidationTextBox" required="true"
+					   promptMessage="for registration, account verification and<br/>future correspondence purposes enter your<br/>email address here"
+					   name="email" value="" id="email" size="50" onblur="checkName(this)" />
+			</td>
+	</tr>
+	<tr>
+		<th>
+			<label for="confirmEmail" class="required">* confirm e-mail:</label></th>
+		<td>
+			<input dojoType="dijit.form.ValidationTextBox" required="true"
+                       validator="return this.getValue() == dijit.byId('email').getValue()"
+					   promptMessage=""
+					   name="confirmEmail" value="" id="confirmEmail" size="50"  />
+				<span dojoType="dijit.Tooltip"  showDelay="1000" connectId="user.confirmEmail.error" style="display:none">
+					</span>
+			</td>
+	</tr>
+	<tr>
+		<th>
+			<label for="password" class="required">* password:</label></th>
+		<td>
+			<input dojoType="dijit.form.ValidationTextBox" type="password" required="true"
+					   promptMessage="enter a password that you would<br/>like to use for accessing boogiedo"
+						id="password" name="password" size="40" value="" onfocus="checkName()"/>
+			</td>
+	</tr>
+	<tr>
+		<th>
+			<label for="confirmPassword" class="required">* confirm password:</label></th>
+		<td>
+			<input dojoType="dijit.form.ValidationTextBox" type="password" required="true"
+                       validator="return this.getValue() == dijit.byId('password').getValue()"
+					   promptMessage="confirm your password for accessing<br/>boogiedo by typing it again"
+					   name="confirmPassword" id="confirmPassword" value="" size="40"  />
+			</td>
+	</tr>
+	<tr>
+		<th>
+			<label for="firstName" class="required">* first name:</label></th>
+		<td>
+			<input dojoType="dijit.form.ValidationTextBox" required="true"
+					   promptMessage="your first name (used to identify you<br/>when boogiedo sends emails and invites<br/>to your friends/guests)"
+					   name="firstName" value="" id="firstName"  />
+			</td>
+	</tr>
+	<tr>
+		<th>
+			<label for="lastName" class="required">* last name:</label></th>
+		<td>
+			<input dojoType="dijit.form.ValidationTextBox" required="true"
+					   promptMessage="your surname (used to identify you<br/>when boogiedo sends emails and invites<br/>to your friends/guests)"
+					   name="lastName" value="" id="lastName"  />
+			</td>
+	</tr>
+	<tr>
+		<th>
+			<label for="passwordHint" class="required">* password hint:</label></th>
+		<td>
+			<input dojoType="dijit.form.ValidationTextBox" required="true"
+					   promptMessage="for automated password reminder purposes,<br/>enter a password hint here"
+					   name="passwordHint" value="" id="passwordHint" size="50"   />
+			</td>
+	</tr>
+	<tr>
+		<th>
+			<label for="terms"><u>accept terms</u>:</label></th>
+		<td>
+			<input type="hidden" name="_terms" id="_terms" value=""/>
+				<input type="checkbox" name="terms"
+					   id="terms"  onclick="showDialog('terms')"  />
+				<span class="fieldError"></span>
+			</td>
+	</tr>
+	<tr>
+		<th>
+			<label for="privacy"><u>view privacy</u>:</label></th>
+		<td>
+			<input type="hidden" name="_privacy" id="_privacy" value=""/>
+				<input type="checkbox" name="privacy"
+					   id="privacy" onclick="showDialog('privacy')" checked />
+				<span class="fieldError"></span>
+			</td>
+	</tr>
+<tr >
+    <td class="buttonBar" colspan="2" style="padding-top:10px" align="right">
+		<div class="controls">
+			<input type="button" name="sudo_save" onClick="javascript:submitSignupForm(true)" value="register" class="submit-input" />
+			<input type="button" name="cancel" onClick="javascript:submitSignupForm(false)" value="cancel" class="submit-input" />
+		</div>
+	</td>
+</tr>
+	</table>
+	</div>
+</td></tr>
+<tr><td>
+	<div dojoType="dijit.TitlePane" title="Important Fields - will be used for party contact info.">
+	<table cellpadding="5" cellspacing="5">
+<tr>
+    <th>
+        <label for="phoneNumber">contact number:</label></th>
+    <td>
+        <input dojoType="dijit.form.ValidationTextBox" required="false"
+				   promptMessage="<strong>RECOMMENDED</strong><br/>enter here a phone number that guests<br/>can contact you on. <strong>This will appear<br/>on your printed invites</strong>"
+				   name="phoneNumber" value="" id="phoneNumber"  />
+        </td>
+</tr>
+<tr>
+    <th>
+        <label for="mobileNumber">contact mobile no.:</label></th>
+    <td>
+        <input dojoType="dijit.form.ValidationTextBox" required="false"
+				   
+					name="mobileNumber" value="" id="mobileNumber"  />
+        </td>
+</tr>		
+<tr>
+	<th>
+        <label for="address.address1">address line 1:</label></th>
+    <td>
+        <input dojoType="dijit.form.ValidationTextBox" required="false"
+				   promptMessage="<strong>Optional</strong><br/>if you want to, enter here your<br/>address details"
+			       name="address.address1" value="" id="address.address1" size="50"  />
+		</td>
+</tr>
+<tr>
+    <th>
+        <label for="address.address2">address line 2:</label></th>
+    <td>
+        <input type="text" name="address.address2" value="" id="address.address2" size="50"  />
+            <span class="fieldError"></span>
+        </td>
+</tr>
+<tr>
+    <th>
+        <label for="address.town">town:</label></th>
+    <td>
+        <input type="text" name="address.town" value="" id="address.town" size="50"  />
+            <span class="fieldError"></span>
+        </td>
+</tr>
+<tr>
+    <th>
+        <label for="address.county">county:</label></th>
+    <td>
+        <input type="text" name="address.county" value="" id="address.county" size="50"  />
+            <span class="fieldError"></span>
+        </td>
+</tr>
+<tr>
+    <th>
+        <label for="address.postcode">postcode:</label></th>
+    <td>
+        <input type="text" name="address.postcode" value="" id="address.postcode" size="10" />
+            <span class="fieldError"></span>
+        </td>
+</tr>
+<tr >
+	<td class="buttonBar" colspan="2" style="padding-top:10px" align="right">
+		<div class="controls">
+		<input type="button" name="sudo_save1" onClick="javascript:submitSignupForm(true)" value="register" class="submit-input" />
+		<input type="button" name="cancel" onClick="javascript:submitSignupForm(false)" value="cancel" class="submit-input" />
+		</div>
+	</td>
+</tr>
+</table>
+</div>	
+</td></tr>
+</table>
+</form>
+
+</div></div><!--form middle-->
+<div class="form_bottom"><img src="/img/form_bottom.png;jsessionid=32D657E8293502639B5D3637F96E7F78" alt="Image" width="573" height="36" /></div><!--form bottom-->
+</div><!--form_gen-->
+
+<div dojoType="dijit.Dialog" id="termsDialog" title="Terms" style="display:none;overflow:hidden;">
+    <div class="signupDialog">
+<P><B><U>TERMS AND CONDITIONS</U></B>
+<P><B><U>BACKGROUND:</U></B>
+<P>This agreement applies as between you, the User of this Web Site and the boogiedo.com team, the owner(s) of this Web Site. Your agreement to comply with and be bound by these terms and conditions is deemed to occur upon your first use of the Web Site. If you do not agree to be bound by these terms and conditions, you should stop using the Web Site immediately.
+
+<P><B><U>1. Definitions and Interpretation</U></B>
+<P>In this Agreement the following terms shall have the following meanings:
+<P><B>Content</B><BR>means any text, graphics, images, audio, video, software, data compilations and any other form of information capable of being stored in a computer that appears on or forms part of this Web Site;
+<P><B>boogiedo</B><BR>means the boogiedo.com team, the developers and operators of boogiedo.com;
+<P><B>Service</B><BR>means collectively any online facilities, tools, services or information that boogiedo makes available through the Web Site either now or in the future;
+<P><B>Premises</B><BR>means our place(s) of business currently located at 33 LArbre Crescent, Whickham, Newcastle upon Tyne NE16 5YQ;
+<P><B>System</B><BR>means any online communications infrastructure that boogiedo makes available through the Web Site either now or in the future. This includes, but is not limited to, web-based email, message boards, live chat facilities and email links;
+<P><B>User / Users</B><BR>means any third party that accesses the Web Site and is not employed by boogiedo and acting in the course of their employment; and
+<P><B>Web Site</B><BR>means the website that you are currently using (boogiedo.com) and any sub-domains of this site (e.g. subdomain.www.boogiedo.co.uk) unless expressly excluded by their own terms and conditions.
+
+<P><B><U>2. Intellectual Property</U></B>
+<P>Subject to the exceptions in Clause 3 of these Terms and Conditions, all Content included on the Web Site, unless uploaded by Users, including, but not limited to, text, graphics, logos, icons, images, sound clips, video clips, data compilations, page layout, underlying code and software is the property of boogiedo, our affiliates or other relevant third parties. By continuing to use the Web Site you acknowledge that such material is protected by applicable United Kingdom and International intellectual property and other laws.
+<P>You may not reproduce, copy, distribute, store or in any other fashion re-use material from the Web Site unless otherwise indicated on the Web Site or unless given express written permission to do so by boogiedo.
+
+<P><B><U>3. Third Party Intellectual Property</U></B>
+<P>Unless otherwise expressly indicated, all Intellectual Property rights including, but not limited to, Copyright and Trademarks, in product images and descriptions belong to the manufacturers or distributors of such products as may be applicable.
+<P>You may not reproduce, copy, distribute, store or in any other fashion re-use such material unless otherwise indicated on the Web Site or unless given express written permission to do so by the relevant manufacturer or supplier.
+
+<P><B><U>4. Links to Other Web Sites</U></B>
+<P>This Web Site may contain links to other sites. Unless expressly stated, these sites are not under the control of boogiedo or that of our affiliates. We assume no responsibility for the content of such web sites and disclaim liability for any and all forms of loss or damage arising out of the use of them. The inclusion of a link to another site on this Web Site does not imply any endorsement of the sites themselves or of those in control of them.
+
+<P><B><U>5. Links to this Web Site</U></B>
+<P>Those wishing to place a link to this Web Site on other sites may do so only to the home page of the site www.boogiedo.com without prior permission. Deep linking (i.e. links to specific pages within the site) requires the express permission of boogiedo. To find out more please contact us by email at support@boogiedo.com.
+
+<P><B><U>6. Privacy</U></B>
+<P>Use of the Web Site is also governed by our Privacy Policy which can be viewed seprately to these terms and conditions by this reference. To view the Privacy Policy, please click on the accept privacy link on the registration page.
+
+<P><B><U>7. Disclaimers</U></B>
+<P>1. boogiedo makes no warranty or representation that the Web Site will meet your requirements, that it will be of satisfactory quality, that it will be fit for a particular purpose, that it will not infringe the rights of third parties, that it will be compatible with all systems, that it will be secure and that all information provided will be accurate. We make no guarantee of any specific results from the use of our Services.
+<P>2. No part of this Web Site is intended to constitute advice and the Content of this Web Site should not be relied upon when making any decisions or taking any action of any kind.
+<P>3. No part of this Web Site is intended to constitute a contractual offer capable of acceptance. No goods and / or services are sold through this Web Site and product and / or service details are provided for information purposes only.
+<P>4. Whilst every effort has been made to ensure that all graphical representations of products and / or descriptions of services available from boogiedo correspond to the actual products and / or services, boogiedo is not responsible for any variations from these descriptions.
+<P>5. boogiedo does not represent or warrant that such products and / or services will be available from us or our Premises. For this reason, please contact us prior to visiting if you wish to enquire as to the availability of any products and / or services. Any such enquiry does not give rise to any express or implied warranty that the products and / or services forming the subject matter of your enquiry will be available upon your arrival at our Premises.
+<P>6. boogiedo does not represent or warrant that the Gifts reserved by guests who use the interactive gift ideas reservation facility will be the actual gifts that will be received. It is the responsibility of the guests to fulfil the gift purchase and the giving of the gift that they reserved.
+<P>7. boogiedo does not represent or warrant that the monetary pledges made by guests who use the interactive Party Savings Fund pledge facility will be the actual amounts that will be received. It is the responsibility of the guests to fulfil the pledges made and the giving of the monetary amount that they pledged.
+
+<P><B><U>8. Availability of the Web Site</U></B>
+<P>The Service is provided as is and on an as available basis. We give no warranty that the Service will be free of defects and / or faults. To the maximum extent permitted by the law we provide no warranties (express or implied) of fitness for a particular purpose, accuracy of information, compatibility and satisfactory quality.
+<P>boogiedo accepts no liability for any disruption or non-availability of the Web Site resulting from external causes including, but not limited to, ISP equipment failure, host equipment failure, communications network failure, power failure, natural events, acts of war or legal restrictions and censorship.
+
+<P><B><U>9. Limitation of Liability</U></B>
+<P>1. To the maximum extent permitted by law, boogiedo accepts no liability for any direct or indirect loss or damage, foreseeable or otherwise, including any indirect, consequential, special or exemplary damages arising from the use of the Web Site or any information contained therein. Users should be aware that they use the Web Site and its Content at their own risk.
+<P>2. Nothing in these terms and conditions excludes or restricts boogiedos liability for death or personal injury resulting from any negligence or fraud on the part of boogiedo.
+<P>3. Whilst every effort has been made to ensure that these terms and conditions adhere strictly with the relevant provisions of the Unfair Contract Terms Act 1977, in the event that any of these terms are found to be unlawful, invalid or otherwise unenforceable, that term is to be deemed severed from these terms and conditions and shall not affect the validity and enforceability of the remaining terms and conditions. This term shall apply only within jurisdictions where a particular term is illegal.
+
+<P><B><U>10. No Waiver</U></B>
+<P>In the event that any party to these Terms and Conditions fails to exercise any right or remedy contained herein, this shall not be construed as a waiver of that right or remedy.
+
+<P><B><U>11. Previous Terms and Conditions</U></B>
+<P>In the event of any conflict between these Terms and Conditions and any prior versions thereof, the provisions of these Terms and Conditions shall prevail unless it is expressly stated otherwise.
+
+<P><B><U>12. Notices</U></B>
+<P>All notices / communications shall be given to us either by post to our Premises (see address above) or by email to support@boogiedo.com. Such notice will be deemed received 3 days after posting if sent by first class post, the day of sending if the email is received in full on a business day and on the next business day if the email is sent on a weekend or public holiday.
+
+<P><B><U>13. Law and Jurisdiction</U></B>
+<P>These terms and conditions and the relationship between you and boogiedo shall be governed by and construed in accordance with the Law of England and Wales and boogiedo and you agree to submit to the exclusive jurisdiction of the Courts of England and Wales.
+</div>
+    <div class="signupControls">
+			<div class="controls">
+				<input id="p1" type="button" class="submit-input" value="Accept" onmouseover="buttonOver(this)" onmouseout="buttonOut(this)" onclick="acceptSignup('terms');"/>
+				<input id="p2" type="button" class="submit-input" value="Decline" onmouseover="buttonOver(this)" onmouseout="buttonOut(this)" onclick="declineSignup('terms');"/>
+			</div>
+        </div>
+    </div><div dojoType="dijit.Dialog" id="privacyDialog" title="Privacy" style="display:none;overflow:hidden;">
+    <div class="signupDialog">
+<P><U><B>PRIVACY POLICY</B></U>
+
+<P>This policy covers all users who register to use the boogiedo.com website. The boogiedo.com website is committed to protecting your privacy when you are using our online services. This privacy policy only covers the boogiedo.com website at http://www.boogiedo.com. Other links within this site to other websites or framed third party sites within  www.boogiedo.com are not covered by this policy.
+
+<P>boogiedo.com will process your personal data in accordance with, data protection legislation. boogiedo.com will never sell or pass on your details to any unconnected person or organisation unless required by Law.
+
+<P><U><B>Security</B></U>
+
+<P>We take every precaution to protect your personal information.  boogiedo.com uses industry standard practices to safeguard the confidentiality of your personal identifiable information. boogiedo.com treats data as an asset that must be protected against loss and unauthorized access. However, no information transferred over the Internet or wireless network can be guaranteed to be completely secure.
+
+<P><U><B>Cookies</B></U>
+
+<P>When you visit www.boogiedo.com, we may send you a cookie. A cookie is a small file that can be placed on your computer's hard disk for record keeping purposes and we may use them to do a number of things. Cookies help us to recognise you when you next visit  www.boogiedo.com and may be used to compile anonymous statistics related to the take up or use of services, or to patterns of browsing. Information collected is aggregated for reporting purposes. No personally identifiable information is collected by this service. The use of this service assists us in measuring and improving the structure and ease of use of our website. You are not obliged to accept cookies and may modify your browser so that it will not accept cookies. Please be aware however that if you do so, certain services on  www.boogiedo.com may not be available to you.
+
+<P><U><B>Information Automatically Logged</B></U>
+
+<P>IP Numbers (Addresses), browser information and geographic data are used to help diagnose problems with our server and to administer our website. They are automatically recorded in our server log files and also logged when using certain interactive areas/functions of the website. These details are also used to provide broad demographic data without using personally identifiable information.
+
+<P><U><B>Surveys and Competitions</B></U>
+
+<P>Surveys and Competitions run on the website may ask users for unique identifiers (such as names and addresses), and demographic information (such as postcode and age). Entry into surveys and competitions is optional, although entrants may be required to register before entry to a competition or survey is granted. Contact information from the contests may be used to mail prizes and information about our company although users may opt-out of receiving future mailings. Competition winners may be required to allow the use of their name in promotions, please see individual competitions for more information.
+
+<P><U><B>Childrens Privacy</B></U>
+
+<P>The safety of children is very important to us. Whilst we will make every reasonable effort to ensure that childrens privacy and other rights are not compromised, it is ultimately the responsibility of parents to monitor their childrens Internet usage.
+
+<P><U><B>Data Protection Act 1998 (the "Act")</B></U>
+
+<P>boogiedo supports the requirements and intent of the Act and will require employee and business partner compliance with the Act.
+
+<P><U><B>What Else You Should Know About Privacy</B></U>
+
+<P>Remember to close your browser when you have finished your user session. This is to ensure that others cannot access your personal information and correspondence if you share a computer with someone else or are using a computer in a public place like a library or Internet cafe. You as an individual are responsible for the security of, and access to, your own computer.
+
+<P>Please be aware that whenever you voluntarily disclose personal information over the Internet that this information can be collected and used by others. In short, if you post personal information in publicly accessible online forums, you may receive unsolicited messages from other parties in return. Ultimately, you are solely responsible for maintaining the secrecy of your usernames and passwords and any account information. Please be careful and responsible whenever you are using the Internet.
+
+<P>If you have any questions about this privacy policy, or the use of your personal information, or if you wish to request us to stop using your information in any way, please email support@boogiedo.com.
+If you have any questions for boogiedo.com relating to privacy, please email them to this address.
+
+<P><U><B>Updating your details</B></U>
+
+<P>Please help boogiedo keep your records updated by notifying us of any changes to your personal information - either by sending an email to support@boogiedo.com. or by going to the 'my account' section on the 'logon' screen and inputting the amended information. If you email us, we will update our records as soon as reasonably practicable.
+
+<P>You can check the information that we hold about you by checking your Account details. If you find any inaccuracies, you can delete or correct them. If you want your details removed or If you have any questions/comments about privacy, please email us at support@boogiedo.com
+
+<P><U><B>Unsubscribe</B></U>
+
+<P>If you do not wish to receive any email correspondence from us please email us at support@boogiedo.com with the words "Unsubscribe" on the subject line of the email.
+
+<P><U><B>Changes to this Policy</B></U>
+
+<P>If we decide to change this privacy policy, we would post such changes on this page so that you are always aware of what information we collect, how we use it and under what circumstances we disclose it.
+
+
+<P>5th October 2008
+        </div>
+    <div class="signupControls">
+			<div class="controls">
+				<input id="p1" type="button" class="submit-input" value="Accept" onmouseover="buttonOver(this)" onmouseout="buttonOut(this)" onclick="acceptSignup('privacy');"/>
+				<input id="p2" type="button" class="submit-input" value="Decline" onmouseover="buttonOver(this)" onmouseout="buttonOut(this)" onclick="declineSignup('privacy');"/>
+			</div>
+        </div>
+</div><div class="clearboth">&nbsp;</div>
+<div class="bottom_space">&nbsp;</div>
+
+</div>
+	<div dojoType="dojox.layout.ContentPane"
+    	href='/inline_display_adverts.htm;jsessionid=32D657E8293502639B5D3637F96E7F78'
+    	preventCache="true"
+     	class="client_advert"
+     	widgitId="adverts" id="adverts" >
+	</div><!--advert-block-->
+	<div class="client_bottom_space">&nbsp;</div>
+</div>
+
+
+</div></div></div></div><!--end bk's-->
+
+</div><!--end page-->
+
+<div class="footer">
+Copyright © 2008 Boogiedo. All rights reserved. Powered by mad-ape software ltd. .&nbsp;&nbsp;/&nbsp;&nbsp;<a href="mailto:support@boogiedo.com">support@boogiedo.com</a>
+</div><!--end footer-->
+
+<div id="fb-root"></div>
+<script type="text/javascript">
+  window.fbAsyncInit = function() {
+	FB.init({appId: '128020143878001', status: true, cookie: true,
+			 xfbml: true});
+  };
+  (function() {
+	var e = document.createElement('script');
+	e.type = 'text/javascript';
+	e.src = document.location.protocol +
+	  '//connect.facebook.net/en_US/all.js';
+	e.async = true;
+	document.getElementById('fb-root').appendChild(e);
+  }());
+</script>
+</body>
+</html>

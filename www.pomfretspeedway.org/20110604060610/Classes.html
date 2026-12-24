@@ -1,0 +1,152 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:spry="http://ns.adobe.com/spry">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<title>Pomfret Speedway: Classes</title>
+<link href="global1.css" rel="stylesheet" type="text/css" />
+<link href="featured.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+<!--
+#apDiv1 {
+	position: relative;
+	width:800px;
+	height:790px;
+	z-index:1;
+	left: 10px;
+	top: 10px;
+	background-color: #000000;
+	margin-left:auto;
+	margin-right:auto;
+}
+#apDiv2 {
+	position:absolute;
+	width:800px;
+	height:125px;
+	z-index:2;
+	background-color: #000000;
+}
+-->
+</style>
+<script src="Scripts/AC_RunActiveContent.js" type="text/javascript"></script>
+<link href="pomfretstyles.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+<!--
+#apDivmenu {
+	position:absolute;
+	width:800px;
+	height:25px;
+	z-index:3;
+	top: 180px;
+	left: 0;
+}
+.style1 {
+	font-family: "Gill Sans";
+	font-size: 48px;
+	font-weight: bold;
+}
+#apDivEditable {
+	position:absolute;
+	width:800px;
+	height:640px;
+	z-index:4;
+	left: 0px;
+	top: 205px;
+	background-color: #C0C0C0;
+}
+
+-->
+</style>
+
+<script src="SpryAssets/xpath.js" type="text/javascript"></script>
+<script src="SpryAssets/SpryData.js" type="text/javascript"></script>
+<script type="text/javascript">
+<!--
+var dsClasses = new Spry.Data.XMLDataSet("PomfretJava/XMLClassServlet", "classes/cat");
+//var dsClasses = new Spry.Data.XMLDataSet("XMLClassServlet", "classes/cat");
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+//-->
+</script>
+<style type="text/css">
+<!--
+.style2 {
+	font-size: 24px;
+	font-weight: bold;
+}
+.style3 {
+	color: #0000CC;
+	font-weight: bold;
+}
+.style4 {
+	color: #000099;
+	font-weight: bold;
+}
+-->
+</style>
+
+</head>
+
+<body>
+<div id="apDiv1">
+
+<!--  <div id="apDiv2">-->
+    <table width="800" cellpadding="2" bgcolor="#000000" id="tablesmbanner">
+      <tr>
+        <td align="left" valign="middle"><img src="images/flag.gif" alt="flag" width="179" height="120" /></td>
+        <td valign="middle"><div align="center"><img src="images/pomfretlogo.gif" width="310" height="180" /></div></td>
+        <td align="right" valign="middle"><img src="images/flag.gif" alt="flag" width="179" height="120" /></td>
+      </tr>
+  </table>
+<!--</div>-->
+
+  <div id="apDivmenu">
+    <table width="800" id="tablemenu">
+      <tr>
+        <td><a href="index.html">Home</a></td>
+        <td><a href="Classes.html">Classes</a></td>
+        <td><a href="Points.html">Points</a></td>
+        <td><a href="Schedule.html">Schedule</a></td>
+        <td><a href="#" onclick="MM_openBrWindow('http://www.seraphimcreatives.smugmug.com','Photos','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes,width=850,height=800')">Photos</a></td>
+        <td><a href="About.html">About Us</a></td>
+        <td><a href="ContactUs.html">Contact Us</a></td>
+        <td><a href="Classified.html">Classified</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div id="apDivEditable">
+  <br />
+    <div align="center">
+      <p class="style2">Racing Classes<br />
+        <br />
+</p>
+    </div>
+    <div spry:region="dsClasses">
+      <table width="798" cellpadding="2" cellspacing="2" id="tableClass">
+        <tr>
+          <th width="157" spry:sort="class"><span class="style3">Class</span></th>
+          <th width="66" spry:sort="weight"><span class="style3">Weight</span></th>
+          <th width="63" spry:sort="age"><strong class="style3">Age</strong></th>
+          <th width="120"><strong>Tires</strong></th>
+          <th width="89"><strong>Scoring</strong></th>
+          <th width="110"><strong>Raptor</strong></th>
+          <th width="133"><strong>Animal</strong></th>
+        </tr>
+        <tr spry:repeat="dsClasses" spry:odd="rowOdd" spry:even="rowEven">
+          <td><div align="left">{class}</div></td>
+          <td><div align="left">{weight}</div></td>
+          <td><div align="left">{age}</div></td>
+          <td><div align="left">{tires}</div></td>
+          <td>{scoring}</td>
+          <td><div align="left">{raptor}</div></td>
+          <td><div align="left">{animal}</div></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>
+</body>
+</html>

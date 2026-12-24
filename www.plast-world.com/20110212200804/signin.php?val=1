@@ -1,0 +1,722 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<title>Join the Largest Online Plastic B2B Marketplace -  Plastic World  </title>
+
+<meta name="Description" content="Join Online B2B Plastic Marketplace for Plastic and Allied Industry  Find Upcoming Plastic Industry Trade Events, Plastic Indsutry News, Plastic Business Offers, Online Plastic Business Directory Buying Selling Leads, Business Inquiries and Free Resources Online From The Largest Global B2B Plastic Marketplace.">
+
+<meta name=" Keywords " content=" Plastic B2B Marketplace, Global B2B Plastic Trade Market, Plastic Industry Trade Events, Plastic Indsutry News, Plastic Business Offers, Online Plastic Business Directory Buying Selling Leads Plastic World, Plastic B2b, Plastic Marketplace, Plastic Trade, India, Plastics, Used Machines, Plastic Importers, Plastic Exporters, Plastic Products, Plastic Buyers & Sellers, Plastic Industry">
+
+<Meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="revisit-after" content="7 Days"/>
+<meta name="ROBOTS" content="all"/>
+
+
+<link href="css/new_style.css" rel="stylesheet" type="text/css" />
+<script language="javascript" >
+function validate()
+{
+	var iChars = "!@#$%^&*()+=-[]\\\';,./{}|\":<>?' '";
+   if(document.form3.usern.value=='')
+     {
+	  alert('Please Enter UserName');
+	  document.form3.usern.focus();
+	  return false;
+	 }
+	for (var i = 0; i < document.form3.usern.value.length; i++) 
+	{
+  		if (iChars.indexOf(document.form3.usern.value.charAt(i)) != -1) 
+		{
+	  	alert ("Your username has special characters and space. \nThese are not allowed.\n Please remove them and try again.");
+		document.getElementById('usern').focus();
+	  	return false;
+  		}
+	  }
+ 
+	 
+	 
+   if(document.form3.passw.value=='')
+     {
+	  alert('Please Enter password');
+	  document.form3.passw.focus();
+	  return false;
+	 } 
+	for (var i = 0; i < document.form3.passw.value.length; i++) 
+	{
+  		if (iChars.indexOf(document.form3.passw.value.charAt(i)) != -1) 
+		{
+	  	alert ("Your Password has special characters and space. \nThese are not allowed.\n Please remove them and try again.");
+		document.getElementById('passw').focus();
+	  	return false;
+  		}
+	  } 
+	return true;
+}
+function PopupCenter(pageURL, title,w,h) {
+var left = (screen.width/2)-(w/2);
+var top = (screen.height/2)-(h/2);
+var targetWin = window.open (pageURL, title, 'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width='+w+', height='+h+', top='+top+', left='+left);
+}
+</script>
+</head>
+
+<body>
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="slider/css/screen.css" media="screen"/>
+<link href="css/slider.css" rel="stylesheet" type="text/css" />
+<link href="css/new_style_changed.css" type="text/css" rel="stylesheet">
+<link href="css/jqueryslidemenu.css" type="text/css" rel="stylesheet">
+<script type="text/javascript" src="js/js/jquery-1.3.2.min.js"></script>
+<script type="text/javascript" src="js/jqueryslidemenu.js"></script>
+
+<script type='text/javascript'>
+function goserach()
+
+{
+
+if (document.getElementById('country').value.length < 2)
+{
+	alert("Enter Minimum 2 Charaters");
+	return false;
+}
+
+	
+
+var word = document.getElementById('country').value;
+
+var se = document.getElementById('searchBY').value;
+
+var sword = "ext";
+
+
+var cnt = 0;
+
+
+if(document.getElementById('searchcountry').value != "")
+{
+cnt = document.getElementById('searchcountry').value;
+}
+
+
+
+
+/*
+if(se == "biz")
+
+{
+
+	 window.location='biznsearch.php?kw=' + word; 
+
+}
+
+else
+
+{
+*/
+// window.location="nsearch.php?kw=" + word + "&se=" + se  + "&word=" + sword
+ window.location="nsearch.php?kw=" + word + "&se=" + se  + "&word=" + sword + "&cnt=" + cnt
+// window.open('nsearch.php?kw=' + word + '&se=' + se  + '&word=' + sword + '&cnt=' + cnt,'Search','')
+/*
+
+}
+
+ 
+*/
+}
+
+
+
+</script>
+<script type="text/javascript" src="js/ajax.js"></script>
+<script type="text/javascript" src="js/ajax-dynamic-list.js"> </script>
+</script>
+<style type="text/css">
+/* START CSS NEEDED ONLY IN DEMO */
+	
+	#mainContainer {
+	width:660px;
+	margin:0 auto;
+	text-align:left;
+	height:100%;
+	background-color:#FFF;
+	border-left:3px double #000;
+	border-right:3px double #000;
+}
+#formContent {
+	padding:5px;
+}
+/* END CSS ONLY NEEDED IN DEMO */
+	
+	
+	/* Big box with list of options */
+	#ajax_listOfOptions {
+	position:absolute;	/* Never change this one */
+	width:380px;	/* Width of box */
+	height:150px;	/* Height of box */
+	overflow:auto;	/* Scrolling features */
+	border:1px solid #317082;	/* Dark green border */
+	background-color:#EFEFEF;	/* White background color */
+	text-align:left;
+	font-size:0.9em;
+	z-index:100;
+}
+#ajax_listOfOptions div {	/* General rule for both .optionDiv and .optionDivSelected */
+	margin:1px;
+	padding:1px;
+	cursor:pointer;
+	font-size:0.9em;
+}
+#ajax_listOfOptions .optionDiv {	/* Div for each item in list */
+}
+#ajax_listOfOptions .optionDivSelected { /* Selected item in the list */
+	background-color:#CC3300;
+	color:#FFF;
+}
+#ajax_listOfOptions_iframe {
+	background-color:#F00;
+	position:absolute;
+	z-index:5;
+}
+form {
+	display:inline;
+}
+</style>
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-16992527-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+</head>
+<body>
+<div class="wrapper">
+<!-- START: Header -->
+<div class="header_bg">
+		<div class="lsize">
+				<div id="top_link">
+                
+                		<div class="fl">Welcome <b></b> to <a href="index.php">Plastic-World</a></div>
+                        <div class="fr icon_link"><a href="joinnow.php">Sign Up</a> | <a href="signin.php?val=1">Log In</a>| <a href="innermaster.php?page=summary">My World</a> | <a href="features_list.php">Services</a> | <a href="advertise_with_us.php">Advertise</a></div>
+				  <div class="clear"></div>
+				</div>
+				<div id="logo">
+						<h1><a href="index.php">plasticworld</a></h1>
+												<div class="fr"><a href="http://www.plast-world.com/features_list.php" target="_blank" ><img src="uploadedimages/banner/701527.gif" alt="Be The Foundation of www.plast-world.com"  width="550" height="70" border="0"  title="Be The Foundation of www.plast-world.com"/></a></div>
+							
+						<div class="clear"></div>
+						<!-- START: Main Menu -->
+						<div id="main_menu">
+			<div class="menu_left">
+			<div class="menu_right">
+			<div id="myslidemenu" class="jqueryslidemenu">
+			<ul>
+				<li><a href="index">Home</a></li>
+				<li><a href="Plastic-All-Categories">Browse by Industry</a>
+					<ul class="w230">
+								<li><a href="Virgin-Plastic-Raw-Material">Virgin Plastic Raw Material</a></li>
+								<li><a href="Plastic-Processing-Equipment">Plastic Processing Equipment</a></li>
+								<li><a href="Finished-&-Semi-Finished-Products">Finished & Semi Finished Products</a></li>
+								<li><a href="Plastic-Printing-Equipment">Plastic Printing Equipment</a></li>
+								<li><a href="Chemicals-&-Additives-for-Plastics">Chemicals & Additives for Plastics</a></li>
+								<li><a href="Moulds-and-Dies">Moulds and Dies</a></li>
+								<li><a href="Auxiliary-Plastic-Equipment">Auxiliary Plastic Equipment</a></li>
+								<li><a href="Spare-Parts-And-Components">Spare Parts And Components</a></li>
+								<li><a href="Post-Production-Plastic-Machinery">Post Production Plastic Machinery</a></li>
+								<li><a href="Testing-Equipment-Formulation-&-Institute">Testing Equipment Formulation & Institute</a></li>
+								<li><a href="Recycle-Plastic-Material">Recycle Plastic Material</a></li>
+								</ul>
+				</li>
+				<li><a href="Plastic-Business-Directory">Business Directory</a></li>
+				<li><a href="Plastic-Company-Links">Company Links</a></li>
+				<li><a href="Plastic-All-Offers">Trade Offers</a>
+					<ul class="w100">
+						<li><a href="Plastic-Sell-Offers">Sell Offer</a></li>
+						<li><a href="Plastic-Buy-Offers">Buy Offer</a></li>
+					</ul>
+				</li>
+				<li><a href="Plastic-Trade-Fair">Trade Fair</a></li>
+				<li><a href="Plastic-Used-Machinery">Used Machinery</a></li>
+				<li><a href="Plastic-News">News & Articles</a></li>
+				<li><a href="Plastic-Marketwatch">Market Watch</a></li>
+				<li><a href="Plastic-Association">Association</a></li>
+			</ul>
+			<div class="clear"></div>
+			</div>
+			</div>
+			</div>
+			</div>
+						<!-- END: Main Menu -->
+				</div>
+		</div>
+</div>
+<!-- END: Header -->
+<!-- START: Header Graphic -->
+<div class="light_blue border_b01">
+<div class="lsize">
+<!-- START: Search Bar -->
+<div id="searchbar">
+		<form id="form1" name="form1" method="post">
+				<img src="images/search_icon.gif" alt=" " class="marg_r01" width="30" height="26" align="top" />
+				<!-- <input type="text" size="70" / style="border:none"  id="country" name="country" value="" onkeyup="ajax_showOptions(this,'getCountriesByLetters',event)"/> -->
+				<input type="text" size="60" / style="border:1"  id="country" name="country" value="" />
+				<input type="hidden" id="country_hidden" name="country_ID">
+				&nbsp; 
+				<select name="searchBY" id="searchBY" class="length_01">
+						<option selected="selected" value="product">Product</option>
+						<option value="buy">Buy Offers</option>
+						<option value="sell">Sell Offers</option>
+						<option value="profile">Company</option>
+				</select>
+				&nbsp; 
+				<select name="searchcountry" id="searchcountry" >
+						<option selected="selected" value="">- - Select Country - -</option>
+												<option value="1">Afghanistan</option>
+												<option value="2">Albania</option>
+												<option value="3">Algeria</option>
+												<option value="4">Andorra</option>
+												<option value="5">Angola</option>
+												<option value="6">Anguilla</option>
+												<option value="7">Antigua & Barbuda</option>
+												<option value="8">Argentina</option>
+												<option value="9">Armenia</option>
+												<option value="222">Australia</option>
+												<option value="10">Austria</option>
+												<option value="11">Azerbaijan</option>
+												<option value="12">Bahamas</option>
+												<option value="13">Bahrain</option>
+												<option value="14">Bangladesh</option>
+												<option value="15">Barbados</option>
+												<option value="16">Belarus</option>
+												<option value="17">Belgium</option>
+												<option value="18">Belize</option>
+												<option value="20">Bermuda</option>
+												<option value="21">Bhutan</option>
+												<option value="19">Bnin</option>
+												<option value="22">Bolivia</option>
+												<option value="23">Bosnia and Herzegovina</option>
+												<option value="24">Botswana</option>
+												<option value="25">Brazil</option>
+												<option value="26">Brunei</option>
+												<option value="27">Bulgaria</option>
+												<option value="28">Burkina Faso</option>
+												<option value="29">Burundi</option>
+												<option value="30">Cambodia</option>
+												<option value="31">Cameroon</option>
+												<option value="32">Canada</option>
+												<option value="33">Cape Verde</option>
+												<option value="34">Cayman Islands</option>
+												<option value="35">Central African Republic</option>
+												<option value="36">Chad</option>
+												<option value="37">Chile</option>
+												<option value="38">China</option>
+												<option value="39">Colombia</option>
+												<option value="40">Comoros</option>
+												<option value="41">Congo</option>
+												<option value="42">Congo (DRC)</option>
+												<option value="43">Cook Islands</option>
+												<option value="44">Costa Rica</option>
+												<option value="45">Cote d'Ivoire</option>
+												<option value="46">Croatia (Hrvatska)</option>
+												<option value="47">Cuba</option>
+												<option value="48">Cyprus</option>
+												<option value="49">Czech Republic</option>
+												<option value="50">Denmark</option>
+												<option value="51">Djibouti</option>
+												<option value="52">Dominica</option>
+												<option value="53">Dominican Republic</option>
+												<option value="54">East Timor</option>
+												<option value="55">Ecuador</option>
+												<option value="56">Egypt</option>
+												<option value="57">El Salvador</option>
+												<option value="58">Equatorial Guinea</option>
+												<option value="59">Eritrea</option>
+												<option value="60">Estonia</option>
+												<option value="61">Ethiopia</option>
+												<option value="62">Falkland Islands</option>
+												<option value="63">Faroe Islands</option>
+												<option value="64">Fiji Islands</option>
+												<option value="65">Finland</option>
+												<option value="66">France</option>
+												<option value="67">French Guiana</option>
+												<option value="68">French Polynesia</option>
+												<option value="69">Gabon</option>
+												<option value="70">Gambia</option>
+												<option value="71">Georgia</option>
+												<option value="72">Germany</option>
+												<option value="73">Ghana</option>
+												<option value="74">Gibraltar</option>
+												<option value="75">Greece</option>
+												<option value="76">Greenland</option>
+												<option value="77">Grenada</option>
+												<option value="78">Guadeloupe</option>
+												<option value="79">Guam</option>
+												<option value="80">Guatemala</option>
+												<option value="81">Guinea</option>
+												<option value="82">Guinea-Bissau</option>
+												<option value="83">Guyana</option>
+												<option value="84">Haiti</option>
+												<option value="85">Honduras</option>
+												<option value="86">Hong Kong SAR</option>
+												<option value="87">Hungary</option>
+												<option value="88">Iceland</option>
+												<option value="89">India</option>
+												<option value="90">Indonesia</option>
+												<option value="91">Iran</option>
+												<option value="92">Iraq</option>
+												<option value="93">Ireland</option>
+												<option value="94">Israel</option>
+												<option value="95">Italy</option>
+												<option value="96">Jamaica</option>
+												<option value="97">Japan</option>
+												<option value="98">Jordan</option>
+												<option value="99">Kazakhstan</option>
+												<option value="100">Kenya</option>
+												<option value="101">Kiribati</option>
+												<option value="102">Korea</option>
+												<option value="103">Kuwait</option>
+												<option value="104">Kyrgyzstan</option>
+												<option value="105">Laos</option>
+												<option value="106">Latvia</option>
+												<option value="107">Lebanon</option>
+												<option value="108">Lesotho</option>
+												<option value="109">Liberia</option>
+												<option value="110">Libya</option>
+												<option value="111">Liechtenstein</option>
+												<option value="112">Lithuania</option>
+												<option value="113">Luxembourg</option>
+												<option value="114">Macao SAR</option>
+												<option value="115">Macedonia</option>
+												<option value="116">Madagascar</option>
+												<option value="117">Malawi</option>
+												<option value="118">Malaysia</option>
+												<option value="119">Maldives</option>
+												<option value="120">Mali</option>
+												<option value="121">Malta</option>
+												<option value="122">Martinique</option>
+												<option value="123">Mauritania</option>
+												<option value="124">Mauritius</option>
+												<option value="125">Mayotte</option>
+												<option value="126">Mexico</option>
+												<option value="127">Micronesia</option>
+												<option value="128">Moldova</option>
+												<option value="129">Monaco</option>
+												<option value="130">Mongolia</option>
+												<option value="131">Montserrat</option>
+												<option value="132">Morocco</option>
+												<option value="133">Mozambique</option>
+												<option value="134">Myanmar</option>
+												<option value="135">Namibia</option>
+												<option value="136">Nauru</option>
+												<option value="137">Nepal</option>
+												<option value="138">Netherlands</option>
+												<option value="139">Netherlands Antilles</option>
+												<option value="140">New Caledonia</option>
+												<option value="141">New Zealand</option>
+												<option value="142">Nicaragua</option>
+												<option value="143">Niger</option>
+												<option value="144">Nigeria</option>
+												<option value="145">Niue</option>
+												<option value="146">Norfolk Island</option>
+												<option value="147">North Korea</option>
+												<option value="148">Norway</option>
+												<option value="149">Oman</option>
+												<option value="150">Pakistan</option>
+												<option value="151">Panama</option>
+												<option value="152">Papua New Guinea</option>
+												<option value="153">Paraguay</option>
+												<option value="154">Peru</option>
+												<option value="155">Philippines</option>
+												<option value="156">Pitcairn Islands</option>
+												<option value="157">Poland</option>
+												<option value="158">Portugal</option>
+												<option value="159">Puerto Rico</option>
+												<option value="160">Qatar</option>
+												<option value="161">Reunion</option>
+												<option value="162">Romania</option>
+												<option value="163">Russia</option>
+												<option value="164">Rwanda</option>
+												<option value="165">Samoa</option>
+												<option value="166">San Marino</option>
+												<option value="167">Sao Tome and Principe</option>
+												<option value="168">Saudi Arabia</option>
+												<option value="169">Senegal</option>
+												<option value="170">Serbia and Montenegro</option>
+												<option value="171">Seychelles</option>
+												<option value="172">Sierra Leone</option>
+												<option value="173">Singapore</option>
+												<option value="174">Slovakia</option>
+												<option value="175">Slovenia</option>
+												<option value="176">Solomon Islands</option>
+												<option value="177">Somalia</option>
+												<option value="178">South Africa</option>
+												<option value="179">Spain</option>
+												<option value="180">Sri Lanka</option>
+												<option value="181">St. Helena</option>
+												<option value="182">St. Kitts and Nevis</option>
+												<option value="183">St. Lucia</option>
+												<option value="184">St. Pierre and Miquelon</option>
+												<option value="185">St. Vincent & Grenadines</option>
+												<option value="186">Sudan</option>
+												<option value="187">Suriname</option>
+												<option value="188">Swaziland</option>
+												<option value="189">Sweden</option>
+												<option value="190">Switzerland</option>
+												<option value="191">Syria</option>
+												<option value="192">Taiwan</option>
+												<option value="193">Tajikistan</option>
+												<option value="194">Tanzania</option>
+												<option value="195">Thailand</option>
+												<option value="196">Togo</option>
+												<option value="197">Tokelau</option>
+												<option value="198">Tonga</option>
+												<option value="199">Trinidad and Tobago</option>
+												<option value="200">Tunisia</option>
+												<option value="201">Turkey</option>
+												<option value="202">Turkmenistan</option>
+												<option value="203">Turks and Caicos Islands</option>
+												<option value="204">Tuvalu</option>
+												<option value="205">Uganda</option>
+												<option value="206">Ukraine</option>
+												<option value="207">United Arab Emirates</option>
+												<option value="208">United Kingdom</option>
+												<option value="209">Uruguay</option>
+												<option value="210">USA</option>
+												<option value="211">Uzbekistan</option>
+												<option value="212">Vanuatu</option>
+												<option value="213">Venezuela</option>
+												<option value="214">Vietnam</option>
+												<option value="215">Virgin Islands</option>
+												<option value="216">Virgin Islands (British)</option>
+												<option value="217">Wallis and Futuna</option>
+												<option value="218">Yemen</option>
+												<option value="219">Yugoslavia</option>
+												<option value="220">Zambia</option>
+												<option value="221">Zimbabwe</option>
+										</select>
+				&nbsp; 
+				<input name="Submit" type="button" class="search_btn" onClick="return goserach()" />
+ &nbsp;&nbsp;<a href="#"> Advance Search</a><br />
+		</form>
+</div>
+</body>
+</html>	<!-- END: Search Bar -->
+	
+	<!-- START: Breadcrumb -->
+	<div class="breadcrumb">
+	<ul>
+		<li><a href="#">Home</a></li><li class="active"><a href="#">Login</a></li>
+	</ul>
+	</div>
+	<!-- END: Breadcrumb -->
+		<div class="padd_b01">
+		  <div class="clear"></div>
+		</div>
+	</div>
+	</div>
+	<!-- END: Header Graphic -->
+	
+	<!-- START: Content Part -->
+	<div class="lsize">
+	<div id="content_part">
+	
+	<div class="col_05">
+	<!-- START: Welcome to plastic-world.in! -->
+	<div class="box_05">
+		<h1>Welcome to Plastic World !</h1>
+		<div class="box_02 padd_01">Entering your information below will facilitate you in navigating through exclusive portions of the largest portal on Plastic industry. Basic Membership Registration is free.</div>
+
+		<div class="clear"></div>
+	</div>
+	<!-- END: Welcome to plastic-world.in! -->
+	
+	<!-- START: Welcome to plastic-world.in! -->
+	<div class="box_05 marg_t02">
+		<h1>Welcome to plastic-world.in!</h1>
+		<div class="box_02 padd_01">Basic Registration is free and by registering, you can be ahead and avail the prime benefits, such as,<br />
+		  <br />
+		  <ul class="list_08">
+			  <li>List your company in our trade directory</li>
+			  <li>Cross connectivity between members</li>
+			  <li>View &amp; Post Trade Leads</li>
+			  <li>Create Free Web Page</li>
+			  <li>Increased knowledge base</li>
+			  <li>View Trade Fairs</li>
+		  </ul>
+		  <br />
+		  <a href="joinnow.php"><img src="images/btn_new_user_register.gif" alt=" " width="155" height="22" border="0" /></a>
+		  <br />
+		</div>
+
+		<div class="clear"></div>
+	</div>
+	<!-- END: Welcome to plastic-world.in! -->
+	</div>
+	
+	<div class="col_03">
+	<!-- START: Member Login -->
+	<div class="box_05">
+		<h1>Member Login</h1>
+		<div class="box_02">
+		 <form name="form3" method="post" action="signin.php" onsubmit="return validate();" autocomplete="off">
+         <input name="linkval" type="hidden" value="">
+		  <table width="100%" border="0" class="border_01" cellspacing="1" cellpadding="4">
+            <tr class="odd_bg">
+              <td>Username</td>
+              <td><input name="usern" type="text" id="usern" / style="border:1px solid #cdcdcd" size="30"></td>
+            </tr>
+            <tr>
+              <td>Password</td>
+              <td><input name="passw" type="password" id="passw" / style="border:1px solid #cdcdcd" size="30"></td>
+            </tr>
+            <tr class="odd_bg">
+              <td>&nbsp;</td>
+              <td><input name="login" type="submit" class="loginbuttons" value="Sign in" id="login"/>
+                  <input type="reset" name="Submit42" value="Reset" /></td>
+            </tr>
+            <tr>
+              <td colspan="2">Forgot Password ? <a href="javascript:void(0);" onClick="PopupCenter('forgot_password.php', 'myPop1',400,280);" class="blue_link"><b>Click Here</b> </a></td>
+            </tr>
+          </table>
+		</form>
+		</div>
+	</div>
+	<!-- END: Member Login -->
+
+   
+    <div class="box_05 marg_t02">
+        <h1>Membership Plans</h1>
+        <div class="box_02">
+          <table width="100%" border="0" cellspacing="0" cellpadding="4">
+            <tr>
+              <td align="center" class="border_b01"><a href="http://www.plast-world.com/features_list_platinum.php"><img src="images/platinum_member_logo.gif" alt="" width="48" height="64" border="0" /></a></td>
+              <td align="center" class="border_lb01"><a href="http://www.plast-world.com/features_list_gold.php"><img src="images/golden_member_logo.gif" alt="" width="48" height="64" border="0" /></a></td>
+            </tr>
+            <tr>
+              <td align="center"><a href="http://www.plast-world.com/features_list_silver.php"><img src="images/silver_member_logo.gif" alt="" width="48" height="64" border="0" /></a></td>
+              <td align="center" class="border_l01"><a href="index.php"><img src="images/trust_shield_logo.gif" alt="" width="50" height="64" border="0" /></a></td>
+            </tr>
+          </table>
+          <div class="more_link padd_03"><a href="joinnow.php">Free Registration Click Here</a></div>
+        </div>
+      </div>
+      
+	  </div>
+	<div class="clear"></div>
+	
+	</div>
+	<!-- END: Content Part -->
+	
+</div>
+<!-- END: Lsize -->
+
+<!-- Start: Footer -->
+
+<script language="javascript" type="text/javascript">
+
+function newsvalid()
+
+{
+
+var email=document.newsletters.mail;
+
+	if((email.value.indexOf("@") == -1)||(email.value.indexOf(".") == -1))
+
+	{	
+
+		alert('Please Enter Valid Email ID');
+
+		email.focus();
+
+		return false;
+
+	}
+
+	else
+
+	{
+
+	return true;
+
+	}
+
+}
+
+</script>
+
+<link href="css/new_style_changed.css" rel="stylesheet" type="text/css" />
+
+
+
+
+
+
+
+<br/>
+
+
+
+<!-- Start: Footer -->
+
+
+
+	<div id="footer">
+
+		<div class="lsize">
+
+		  <div class="fl">
+
+  <div class="footer_link"><a href="../index.php">Home</a>|<a href="../about.php">About us</a>|<a href="../press_center.php">Press Center</a>|<a href="../apply_for_link.php">Link Exchange</a>|<a href="../advertise_with_us.php">Advertise with Us</a>|<a href="../knowledge_base.php">Knowledge Base</a>|<a href="../features_list.php">Business Solutions</a>|<a href="faq.php">FAQ&acute;s</a>|<a href="../contact_us.php">Contact Us</a></div>
+<div style="width:550px; float:left; padding-top:25px">
+  Copyright &copy; 2010. <a href="http://www.plastic-world.in">PLASTIC WORLD</a>. All rights reserved.</div>
+  
+  </div>
+
+                       
+
+			<div class="newslatter"><b>Sign up for Newsletters</b><br />
+
+		    Email<br />
+
+			<form id="newsletters" name="newsletters" method="post" action=""/>
+
+			  <label>
+
+			  <input type="text" name="mail" id="mail" class="length_03" />
+
+			  </label>
+
+			  <label>
+
+			  <input type="submit" name="Submit2" value="Send" onclick="return newsvalid();" />
+
+			  </label>
+
+			</form>
+
+			</div>
+
+			<div class="clear"></div>
+
+		</div>
+
+	</div>
+
+<!-- END: Footer -->
+
+</div>
+
+
+
+
+
+</body>
+</html>

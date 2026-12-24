@@ -1,0 +1,1 @@
+DD_belatedPNG.fix(".PNGfix, .PNGfix img");

@@ -1,0 +1,549 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<META HTTP-EQUIV="PRAGMA" CONTENT="NO-CACHE">
+<title>Amara World Hotels | AMARA BEACH RESORT COMFORT</title>
+<link rel="shortcut icon" href="favicon.ico">
+<link href="inc/new_style.css" rel="stylesheet" type="text/css">
+<link type="text/css" href="css/amara/jquery-ui-1.8.5.custom.css" rel="stylesheet" />
+<script type="text/javascript" src="Scripts/jquery-1.4.3.min.js"></script>
+<script type="text/javascript" src="Scripts/jquery-ui-1.8.5.custom.min.js"></script>
+<script type="text/javascript" src="Scripts/jquery.easing.1.3.js"></script>
+<script type="text/javascript" src="development-bundle/ui/i18n/jquery.ui.datepicker-en.js"></script>
+<!--[if lt IE 7]>
+<script defer type="text/javascript" src="supersleight-min.js"></script>
+<![endif]-->
+<script type="text/javascript">
+//$("#"+id).css('display', ($("#"+id).css('display')=='none')?'block':'none');
+function goster(id)
+{
+	$("#"+id).css('display', 'block');
+	$("body").css('overflow-x','hidden');
+}
+function gizle(id)
+{
+	$("#"+id).css('display', 'none');
+	$("body").css('overflow-x','');
+}
+$(function() {
+			$.datepicker.setDefaults($.datepicker.regional['en']);
+			$("#gelis").datepicker({minDate: 0, maxDate: '+10M'});
+			$("#gelis").change(function() {
+				$('#gelis').datepicker('option', $.datepicker.regional[$(this).val()]);
+			});
+			$("#gidis").datepicker({minDate: 1, maxDate: '+10M'});
+		});
+</script>
+</head>
+
+<body>
+<div id="header">
+	<div id="top" class="transparent5">
+    	<div id="logo"><img name="Logo" src="images/logos/abr.png" alt="Logo" border="0"></div>
+        <div id="mainMenuDIV">
+        	
+	<ul id="mainMenuUL">
+			<li class="mainMenuLI" altMenu="0"><a href="?id=1">Home Page</a></li>
+			<li class="mainMenuLI" altMenu="1" onmouseover="goster('sub_2')" onmouseout="gizle('sub_2')"><a href="#">Hotels</a><ul class="subMenuUL transparent5" id="sub_2"><li class="subMenuLI"><a href="?id=9">Amara Dolce Vita Luxury</a></li><li class="subMenuLI"><a href="?id=10">Amara Wing Resort Comfort</a></li><li class="subMenuLI"><a href="?id=11">Amara Club Marine Nature</a></li><li class="subMenuLI"><a href="?id=12">Amara Beach Resort Comfort</a></li></ul></li>	<li class="mainMenuLI" altMenu="0"><a href="?id=3">Reservation</a></li>
+			<li class="mainMenuLI" altMenu="1" onmouseover="goster('sub_4')" onmouseout="gizle('sub_4')"><a href="#">Corporate</a><ul class="subMenuUL transparent5" id="sub_4"><li class="subMenuLI"><a href="?id=125">Company Profile</a></li><li class="subMenuLI"><a href="?id=127">Brand Philosophy</a></li><li class="subMenuLI"><a href="?id=133">Quality</a></li></ul></li>	<li class="mainMenuLI" altMenu="0"><a href="?id=5">Contact</a></li>
+			<li class="mainMenuLI" altMenu="1" onmouseover="goster('sub_6')" onmouseout="gizle('sub_6')"><a href="#">Awards</a><ul class="subMenuUL transparent5" id="sub_6"><li class="subMenuLI"><a href="?id=65">Holidaycheck</a></li><li class="subMenuLI"><a href="?id=67">TUI Holly</a></li><li class="subMenuLI"><a href="?id=68">Otelpuan</a></li><li class="subMenuLI"><a href="?id=104">Thomson Gold Medal</a></li><li class="subMenuLI"><a href="?id=119">Zoover</a></li><li class="subMenuLI"><a href="?id=120">Tophotels.ru</a></li><li class="subMenuLI"><a href="?id=121">Travelife </a></li></ul></li>	<li class="mainMenuLI" altMenu="0"><a href="?id=7">E-Brochure</a></li>
+			<li class="mainMenuLI" altMenu="0"><a href="?id=8">For Agents</a></li>
+			<li class="mainMenuLI" altMenu="0"><a href="?id=132">Human Resources</a></li>
+		</ul>
+	        </div>
+        <span style="margin-right:10px; position:absolute; top:25px; right:140px;">
+            	<a href="http://twitter.com/AmaraHotels" target="_blank"><img src="images/twitter_16.png" alt="Twitter" width="16" height="16" border="0" align="texttop"></a>
+                <a href="http://www.facebook.com/amaraworld" target="_new"><img src="images/facebook_16.png" alt="Facebook" width="16" height="16" border="0" align="texttop" ></a>
+        </span>
+		<div id="lang_other">
+        	<div id="lang_select">
+            <script type="text/javascript">
+			function dilDegistir(dil) {
+				if(document.URL.indexOf("=")=="-1") {
+					location.href = document.URL+"?lang="+dil;
+				} else {
+					if(document.URL.indexOf("lang=")=="-1") {
+						location.href = document.URL+"&lang="+dil;
+					} else {
+						location.href = document.URL.substr(0,document.URL.length-2)+dil;
+					}
+				}
+			}
+			</script>
+                <ul id="lang_selectUL">
+                    <li id="lang_selectLI"><a href="#" onclick="dilDegistir('tr')">TR</a></li>
+                    <li id="lang_selectLI"><a href="#" onclick="dilDegistir('en')">EN</a></li>
+                    <li id="lang_selectLI"><a href="#" onclick="dilDegistir('de')">DE</a></li>
+                    <li id="lang_selectLI"><a href="#" onclick="dilDegistir('ru')">PY</a></li>
+                </ul>
+			</div><br>
+          <a href="?id=65"><img src="images/odul.png" width="64" height="25" border="0" style="margin-top:10px;" /></a>
+        	<a href="?id=131"><img src="images/cevre.png" width="47" height="25" border="0" /></a>
+		</div>
+	</div>
+    <!-- check rez -->
+    	<div id="back_image_container">
+    <script type="text/javascript">
+$(document).ready(function() {
+	$("#gallery").css({"clip":function() {
+			h2 = $(window).height()/2+"px";
+			w = ($(window).width()+16)+"px";
+	  			return "rect(0 "+ w +" "+ h2 +" 0)";
+			},
+			"visibility":"visible"
+		});
+    	$('#gallery a').find('img').css('width','100%');
+		$("#gallery").css("height",function() {
+			return ($(window).height()/2)+"px";
+		});
+	$("#tbl1").css({
+		height:$(window).height()/2+"px"
+		});
+	});  
+	
+</script>
+<div id="gallery"><!-- populate from db per page -->
+<script type="text/javascript">
+var interval = 5000;
+$(document).ready(function() {
+	$("#gallery").css({"clip":function() {
+			h2 = ($(window).height()/2)-1+"px";
+			w = ($(window).width()+16)+"px";
+	  			return "rect(0 "+ w +" "+ h2 +" 0)";
+			},
+			"visibility":"visible"
+		});
+    	$('#gallery a').find('img').css('width','100%');
+		$("#gallery").css("height",function() {
+			return ($(window).height()/2)+"px"; 	
+		});
+	$('#gallery .caption').css({width: ($(window).width()+"px")});
+		slideShow();  
+	});  
+$(window).resize(function() {
+	h2 = $(window).height()/2+"px";
+	w = $(window).width()+"px";
+	$("#back_image_container").css("clip",function() {
+	  		return "rect(0px, "+ w +", "+ h2 +", 0px)";
+		});
+	$('#gallery .caption').css({width: ($(window).width()+"px")});
+	});
+function slideShow() {  
+    $('#gallery a').css({opacity: 0.0});  
+    $('#gallery a:first').css({opacity: 1.0});  
+    $('#gallery .caption').css({opacity: 0.7});  
+    $('#gallery .caption').css({width: $('#gallery a').find('img').css('width')});  
+    $('#gallery .content').html($('#gallery a:first').find('img').attr('rel'))  
+    .animate({opacity: 0.7}, 400);  
+    setInterval('gallery()',interval);  
+}  
+  
+function gallery() {  
+    var current = ($('#gallery a.show')?  $('#gallery a.show') : $('#gallery a:first'));  
+    var next = ((current.next().length) ? ((current.next().hasClass('caption'))? $('#gallery a:first') :current.next()) : $('#gallery a:first'));     
+    var caption = next.find('img').attr('rel');   
+    next.css({opacity: 0.0})  
+    .addClass('show')  
+    .animate({opacity: 1.0}, interval);  
+    current.animate({opacity: 0.0}, interval)  
+    .removeClass('show');  
+    //$('#gallery .caption').animate({opacity: 0.0}, { queue:false, duration:0 }).animate({height: '1px'}, { queue:true, duration:300 });   
+    //$('#gallery .caption').animate({opacity: 0.7},100 ).animate({height: '100px'},500 );  
+    //$('#gallery .content').html(caption);  
+}
+</script>   
+    <a href="#" class="show" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bf71de7a7.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bf7cc6881.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bf8178ddc.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bf86564a8.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bf8cd7c85.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bfc2d9ec8.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bfca3a7ff.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bfd0e5655.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bfd682d6d.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bfdd6c434.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <a href="#" class="" style="background:url(images/24-1.gif) no-repeat center center">
+    <img src="uploadedfiles/imageFader/4cd9bfe28c1bd.jpg" style="foto" alt="" title="" rel=""/> 
+    </a>  
+    <div class="caption"><div class="content"></div></div>
+</div>  
+<div class="clear"></div>    <table width="100%" border="0" cellspacing="0" cellpadding="0" style="z-index:90; position:absolute;" id="tbl1" class="tbl1">
+      <tr>
+        <td>&nbsp;</td>
+        <td id="slogan" align="right"></td>
+      </tr>
+      <tr>
+        <td width="30%" align="center" valign="bottom" id="altSlogan"><img src="images/comfort.png" align="absbottom" /></td>
+        <td align="left" valign="bottom" id="altMenu" width="70%">
+        <ul id="otelSubMenu" class="otelsubMenuUL transparent5"><li class='otelsubMenuLI'><a id='bosli' href='?id=43'>Pools & Beach</a></li><li class='otelsubMenuLI'><a id='bosli' href='?id=44'>Rooms</a></li><li class='otelsubMenuLI'><a id='bosli' href='?id=45'>Restaurants & Bars</a></li><li class='otelsubMenuLI'><a id='bosli' href='?id=46'>Activities</a></li><li class='otelsubMenuLI'><a id='bosli' href='?id=47'>Thalasso&Beauty</a></li><li class='otelsubMenuLI'><a id='bosli' href='?id=48'>Meeting</a></li><li class='otelsubMenuLI'><a id='bosli' href='?id=49'>Location</a></li><li class='otelsubMenuLI'><a id='bosli' href='?id=122'>General Views</a></li></ul>        </td>
+      </tr>
+    </table>
+    </div>
+</div>
+<div id="content_footer">
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" id="content_table">
+  <tr>
+    <td width="100" height="70" valign="middle" nowrap id="slogan1">
+		<img src="images/ed_slogan.png" />    </td>
+    <td width="5%" valign="top" nowrap style="min-width:50px;">&nbsp;</td>
+    <td width="40%" height="70" valign="middle" nowrap>
+    	<!--<h1>AMARA BEACH RESORT COMFORT</h1>-->
+        <img src="images/abr_title.png" />
+      </td>
+    <td width="5%" valign="middle" nowrap style="min-width:50px;">&nbsp;</td>
+    <td width="25%" height="70" valign="middle" nowrap>
+    	<img src="images/online_rez_en.png" />    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top">
+    <!-- gallery in hotel theme pages --><script type="text/javascript" src="Scripts/galleria.js"></script>
+<script type="text/javascript" src="Scripts/classic/galleria.classic.js"></script>
+    	<table width="340" border="0" cellspacing="0" cellpadding="0" id="openGallery" onClick="showGallery()">
+          <tr>
+            <td align="right" valign="middle" class="sag10">
+            AMARA BEACH RESORT COMFORT<br><span id='galeriYazi'>GALLERY</span>            </td>
+            <td id="imageGoesHere" width="230">&nbsp;</td>
+          </tr>
+        </table>
+    <div id="gallery_overlay"></div>
+    <div id="imgs_gallery" class="transparent5">
+    	<img src="images/close_small.png" style="position:absolute; right:10px; top:10px; cursor:pointer; z-index:251" onclick="hideGallery()" />
+    	<div class="images" style="height:550px; width:700px;">
+        	        <a href="pageFiles/12/abr-general01.jpg"><img src="pageFiles/12/t_abr-general01.jpg" alt="" title="" id="img_0" /></a>
+         	        <a href="pageFiles/12/abr-general02.jpg"><img src="pageFiles/12/t_abr-general02.jpg" alt="" title="" id="img_1" /></a>
+         	        <a href="pageFiles/12/abr-general03.jpg"><img src="pageFiles/12/t_abr-general03.jpg" alt="" title="" id="img_2" /></a>
+         	        <a href="pageFiles/12/abr-general04.jpg"><img src="pageFiles/12/t_abr-general04.jpg" alt="" title="" id="img_3" /></a>
+         	        <a href="pageFiles/12/abr-general05.jpg"><img src="pageFiles/12/t_abr-general05.jpg" alt="" title="" id="img_4" /></a>
+         	        <a href="pageFiles/12/abr-general06.jpg"><img src="pageFiles/12/t_abr-general06.jpg" alt="" title="" id="img_5" /></a>
+         	        <a href="pageFiles/12/abr-general07.jpg"><img src="pageFiles/12/t_abr-general07.jpg" alt="" title="" id="img_6" /></a>
+         	        <a href="pageFiles/12/abr-general08.jpg"><img src="pageFiles/12/t_abr-general08.jpg" alt="" title="" id="img_7" /></a>
+         	        <a href="pageFiles/12/abr-lobby02.jpg"><img src="pageFiles/12/t_abr-lobby02.jpg" alt="" title="" id="img_8" /></a>
+         	        <a href="pageFiles/12/abr-lobby03.jpg"><img src="pageFiles/12/t_abr-lobby03.jpg" alt="" title="" id="img_9" /></a>
+         	        <a href="pageFiles/12/abr-lobby04.jpg"><img src="pageFiles/12/t_abr-lobby04.jpg" alt="" title="" id="img_10" /></a>
+         	        <a href="pageFiles/12/abr-lobby05.jpg"><img src="pageFiles/12/t_abr-lobby05.jpg" alt="" title="" id="img_11" /></a>
+         	        <a href="pageFiles/12/abr-lobby06.jpg"><img src="pageFiles/12/t_abr-lobby06.jpg" alt="" title="" id="img_12" /></a>
+         	        <a href="pageFiles/12/abr-rooms06.jpg"><img src="pageFiles/12/t_abr-rooms06.jpg" alt="" title="" id="img_13" /></a>
+         	        <a href="pageFiles/12/abr-rooms07.jpg"><img src="pageFiles/12/t_abr-rooms07.jpg" alt="" title="" id="img_14" /></a>
+         	        <a href="pageFiles/12/abr-rooms08.jpg"><img src="pageFiles/12/t_abr-rooms08.jpg" alt="" title="" id="img_15" /></a>
+         	        <a href="pageFiles/12/junior Suit.jpg"><img src="pageFiles/12/t_junior Suit.jpg" alt="" title="" id="img_16" /></a>
+         	        <a href="pageFiles/12/Junior Suit..jpg"><img src="pageFiles/12/t_Junior Suit..jpg" alt="" title="" id="img_17" /></a>
+         	        <a href="pageFiles/12/Junior suit...jpg"><img src="pageFiles/12/t_Junior suit...jpg" alt="" title="" id="img_18" /></a>
+         	        <a href="pageFiles/12/royal suit.jpg"><img src="pageFiles/12/t_royal suit.jpg" alt="" title="" id="img_19" /></a>
+         	        <a href="pageFiles/12/royal suit..jpg"><img src="pageFiles/12/t_royal suit..jpg" alt="" title="" id="img_20" /></a>
+         	        <a href="pageFiles/12/abr-pools&beach01.jpg"><img src="pageFiles/12/t_abr-pools&beach01.jpg" alt="" title="" id="img_21" /></a>
+         	        <a href="pageFiles/12/abr-pools&beach02.jpg"><img src="pageFiles/12/t_abr-pools&beach02.jpg" alt="" title="" id="img_22" /></a>
+         	        <a href="pageFiles/12/abr-pools&beach03.jpg"><img src="pageFiles/12/t_abr-pools&beach03.jpg" alt="" title="" id="img_23" /></a>
+         	        <a href="pageFiles/12/abr-pools&beach04.jpg"><img src="pageFiles/12/t_abr-pools&beach04.jpg" alt="" title="" id="img_24" /></a>
+         	        <a href="pageFiles/12/abr-pools&beach05.jpg"><img src="pageFiles/12/t_abr-pools&beach05.jpg" alt="" title="" id="img_25" /></a>
+         	        <a href="pageFiles/12/abr-pools&beach06.jpg"><img src="pageFiles/12/t_abr-pools&beach06.jpg" alt="" title="" id="img_26" /></a>
+         	        <a href="pageFiles/12/abr-pools&beach07.jpg"><img src="pageFiles/12/t_abr-pools&beach07.jpg" alt="" title="" id="img_27" /></a>
+         	        <a href="pageFiles/12/pool-03.jpg"><img src="pageFiles/12/t_pool-03.jpg" alt="" title="" id="img_28" /></a>
+         	        <a href="pageFiles/12/abr-SPA01.jpg"><img src="pageFiles/12/t_abr-SPA01.jpg" alt="" title="" id="img_29" /></a>
+         	        <a href="pageFiles/12/abr-SPA02.jpg"><img src="pageFiles/12/t_abr-SPA02.jpg" alt="" title="" id="img_30" /></a>
+         	        <a href="pageFiles/12/abr-SPA03.jpg"><img src="pageFiles/12/t_abr-SPA03.jpg" alt="" title="" id="img_31" /></a>
+         	        <a href="pageFiles/12/abr-SPA04.jpg"><img src="pageFiles/12/t_abr-SPA04.jpg" alt="" title="" id="img_32" /></a>
+         	        <a href="pageFiles/12/abr-SPA05.jpg"><img src="pageFiles/12/t_abr-SPA05.jpg" alt="" title="" id="img_33" /></a>
+         	        <a href="pageFiles/12/abr-SPA06.jpg"><img src="pageFiles/12/t_abr-SPA06.jpg" alt="" title="" id="img_34" /></a>
+         	        <a href="pageFiles/12/abr-restaurants&bars01.jpg"><img src="pageFiles/12/t_abr-restaurants&bars01.jpg" alt="" title="" id="img_35" /></a>
+         	        <a href="pageFiles/12/abr-restaurants&bars02.jpg"><img src="pageFiles/12/t_abr-restaurants&bars02.jpg" alt="" title="" id="img_36" /></a>
+         	        <a href="pageFiles/12/abr-restaurants&bars03.jpg"><img src="pageFiles/12/t_abr-restaurants&bars03.jpg" alt="" title="" id="img_37" /></a>
+         	        <a href="pageFiles/12/abr-restaurants&bars04.jpg"><img src="pageFiles/12/t_abr-restaurants&bars04.jpg" alt="" title="" id="img_38" /></a>
+         	        <a href="pageFiles/12/abr-restaurants&bars06.jpg"><img src="pageFiles/12/t_abr-restaurants&bars06.jpg" alt="" title="" id="img_39" /></a>
+         	        <a href="pageFiles/12/abr-restaurants&bars07.jpg"><img src="pageFiles/12/t_abr-restaurants&bars07.jpg" alt="" title="" id="img_40" /></a>
+         	        <a href="pageFiles/12/abr-restaurants&bars08.jpg"><img src="pageFiles/12/t_abr-restaurants&bars08.jpg" alt="" title="" id="img_41" /></a>
+         	        <a href="pageFiles/12/abr-restaurants&bars09.jpg"><img src="pageFiles/12/t_abr-restaurants&bars09.jpg" alt="" title="" id="img_42" /></a>
+         	        <a href="pageFiles/12/abr-restaurants&bars10.jpg"><img src="pageFiles/12/t_abr-restaurants&bars10.jpg" alt="" title="" id="img_43" /></a>
+         	        <a href="pageFiles/12/abr-meeting01.jpg"><img src="pageFiles/12/t_abr-meeting01.jpg" alt="" title="" id="img_44" /></a>
+         	        <a href="pageFiles/12/abr-meeting02.jpg"><img src="pageFiles/12/t_abr-meeting02.jpg" alt="" title="" id="img_45" /></a>
+         	        <a href="pageFiles/12/meeting.jpg"><img src="pageFiles/12/t_meeting.jpg" alt="" title="" id="img_46" /></a>
+         	        <a href="pageFiles/12/abr-activities01.jpg"><img src="pageFiles/12/t_abr-activities01.jpg" alt="" title="" id="img_47" /></a>
+         	        <a href="pageFiles/12/abr-activities02.jpg"><img src="pageFiles/12/t_abr-activities02.jpg" alt="" title="" id="img_48" /></a>
+         	        <a href="pageFiles/12/abr-activities04.jpg"><img src="pageFiles/12/t_abr-activities04.jpg" alt="" title="" id="img_49" /></a>
+         	        <a href="pageFiles/12/abr-miniclub02.jpg"><img src="pageFiles/12/t_abr-miniclub02.jpg" alt="" title="" id="img_50" /></a>
+         	        <a href="pageFiles/12/miniclub-01.jpg"><img src="pageFiles/12/t_miniclub-01.jpg" alt="" title="" id="img_51" /></a>
+         	        <a href="pageFiles/12/activity-09.jpg"><img src="pageFiles/12/t_activity-09.jpg" alt="" title="" id="img_52" /></a>
+         	        <a href="pageFiles/12/activity-01.jpg"><img src="pageFiles/12/t_activity-01.jpg" alt="" title="" id="img_53" /></a>
+         	        <a href="pageFiles/12/abr-miniclub03.jpg"><img src="pageFiles/12/t_abr-miniclub03.jpg" alt="" title="" id="img_54" /></a>
+         	        <a href="pageFiles/12/abr-activities06.jpg"><img src="pageFiles/12/t_abr-activities06.jpg" alt="" title="" id="img_55" /></a>
+         	        <a href="pageFiles/12/miniclub-03.jpg"><img src="pageFiles/12/t_miniclub-03.jpg" alt="" title="" id="img_56" /></a>
+                 </div>
+    </div>
+    <script type="text/javascript">
+	$(document).ready(function(){
+		$('#gallery_overlay').click(function() {
+		  	hideGallery();
+		});
+		$("#gallery_overlay").css({
+				width:function() {
+					return $(window).width()+"px";
+				},
+				height:function() {
+					return $(window).height()+"px";
+				},
+				position:'absolute',
+				left:'0',
+				top:function() {
+					return (-($(window).height()/2))+"px";
+				}
+			});
+		$("#imgs_gallery").css({
+			left:function() {
+				return (($(window).width()-$("#imgs_gallery").width())/2)+"px";
+				},
+			top:function() {
+				h = $(window).height();
+				h1 = $("#imgs_gallery").height();
+				hh1b2 = (h-h1)/2;
+				hb2 = $(window).height()/2;
+				return ( hh1b2-hb2 )+"px";
+				},
+			width:"700",
+			height:"550"
+			});
+	});
+var galYap=false;
+	function showGallery()
+	{
+		$("#gallery_overlay").show();
+		$("#imgs_gallery").show();
+		if(galYap==false)
+		{
+			//Galleria.loadTheme('Scripts/classic/galleria.classic.js');
+			$('.images').galleria();
+			galYap = true;
+		}
+	}
+	function hideGallery()
+	{
+		$("#imgs_gallery").hide();
+		$("#gallery_overlay").hide();	
+	}
+	</script>
+    <style type="text/css">
+	#imageGoesHere {
+		background:url(images/gallery/abr/general.jpg) no-repeat;
+		background-size:cover;
+	}
+	#slogan1>h1 {
+		font-family: 'Edwardian';
+		text-transform:lowercase;
+		font-size:50pt;
+	}
+	</style>
+<!-- gallery in hotel theme pages end--><br><!-- slider --><script type="text/javascript" src="Scripts/easySlider1.7.js"></script>
+    <script type="text/javascript">
+	var sliderInterval = 2000;
+	$(document).ready(function(){	
+		$("#slider").easySlider({
+			controlsShow: false,
+			auto: true,
+			continuous: true,
+			speed: sliderInterval
+		});
+	});
+	</script>
+    <div id="slider" style="margin-left:35px;">
+		<ul>
+            <li>
+            	<table width="100%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td align="right" class="sag10">The Excellent Achievement of Amara World Hotels at The Tui Holly 2010 Awards</td>
+                    <td><img src="uploadedfiles/slider/01.png" /></td>
+                  </tr>
+                </table>
+            </li>
+            <li>
+            	<table width="100%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td align="right" class="sag10">Overall... For The Amara Beach Resort At The Thomson UK Awards</td>
+                    <td><img src="uploadedfiles/slider/02.png" /></td>
+                  </tr>
+                </table>
+            </li>
+            <li>
+            	<table width="100%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td align="right" class="sag10">Amara Wing Resort ready for you with its New Face On 20 February 2011</td>
+                    <td><img src="uploadedfiles/slider/03.png" /></td>
+                  </tr>
+                </table>
+            </li>
+            <li>
+            	<table width="100%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td align="right" class="sag10">Special Worlds For You At Amara World Hotels...</td>
+                    <td><img src="uploadedfiles/slider/04.png" /></td>
+                  </tr>
+                </table>
+            </li>
+            <li>
+            	<table width="100%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td align="right" class="sag10">Honeymoon at Amara World...</td>
+                    <td><img src="uploadedfiles/slider/05.png" /></td>
+                  </tr>
+                </table>
+            </li>
+            <li>
+            	<table width="100%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td align="right" class="sag10">Packages & Opportunities Especially For You</td>
+                    <td><img src="uploadedfiles/slider/06.png" /></td>
+                  </tr>
+                </table>
+            </li>
+		</ul>
+	</div><!-- slider end -->    </td>
+    <td></td>
+    <td align="left" valign="top">
+	<!--content -->
+	<p>
+<script src="tiny/themes/advanced/langs/en.js" type="text/javascript"></script>
+Amara Beach Resort Side offers you a vacation beyond your dreams with its comfortable rooms located in the main building of six blocks and with its vast choice of facilities spread over 17.200 sqm. of land right by the sea.</p>
+<p>&nbsp;</p>
+<p><a href="../3d/en.html" target="_blank">Please click here for virtual tour...</a></p>    <!--content end-->
+    </td>
+    <td></td>
+    <td align="left" valign="top">
+    <!-- rez -->
+   
+
+<form method="post" name="rezForm" id="rezForm" action="" onsubmit="javascript:return validate('rezForm','eposta');">
+    <table border="0" cellpadding="0" cellspacing="4">
+  <tr>
+    <td align="right" class="sag10">Select Hotel&nbsp;</td>
+    <td height="26" colspan="3" align="left" valign="top">
+    <script type="text/javascript">
+	var acikmi = false;
+		function otelListeGoster(o)
+		{
+			if(!acikmi)
+			{
+				$('#otel').children().css('display', 'block');
+				acikmi = true;
+			}
+			else
+			{
+				
+				/*document.getElementById("sel").innerHTML = o.innerHTML.substr(0,18);
+				document.getElementById("otelID").value = o.value;
+				$('#otelList').css('display', 'none');*/
+				acikmi = false;
+				
+			}
+		}
+		function kapat()
+		{
+			$('#otelList').css('display', 'none');
+			acikmi = false;
+		}
+		function validate(form_id,email) {
+		   var reg = /^([A-Za-z0-9_\-\.])+\@([A-Za-z0-9_\-\.])+\.([A-Za-z]{2,4})$/;
+		   var address = document.forms[form_id].elements[email].value;
+		   if(reg.test(address) == false) {
+			  alert('Invalid Email Address');
+			  return false;
+		   }
+		}
+	</script>
+    <ul id="otel">
+    	<li class="sol5" id="sel" onClick="otelListeGoster(this)"></li>
+        <ul id="otelList">
+            <li class="sol5" onClick="otelListeGoster(this)" value="1173">
+            	<a href="http://www.hoteltoweb.com/Src01.aspx?HotelID=1173" id="olink" target="_blank">AMARA DOLCE VITA LUXURY</a>
+            </li>
+            <li class="sol5" onClick="otelListeGoster(this)" value="1174">
+            	<a href="http://www.hoteltoweb.com/Src01.aspx?HotelID=1174" id="olink" target="_blank">AMARA WING RESORT COMFORT</a>
+            </li>
+            <li class="sol5" onClick="otelListeGoster(this)" value="1175">
+            	<a href="http://www.hoteltoweb.com/Src01.aspx?HotelID=1175" id="olink" target="_blank">AMARA CLUB MARINE NATURE</a>
+            </li>
+            <li class="sol5" onClick="otelListeGoster(this)" value="1172">
+            	<a href="http://www.hoteltoweb.com/Src01.aspx?HotelID=1172" id="olink" target="_blank">AMARA BEACH RESORT COMFORT</a>
+            </li>
+        </ul>
+    </ul>
+    <input type="hidden" name="otelID" id="otelID" />
+    </td>
+    </tr>
+    </table>
+    <!--  -->
+    <!--
+    <tr>
+  	<td align="right" class="sag10">E-Mail&nbsp;</td>
+  	<td colspan="3"><input type="text" id="eposta" name="eposta" class="sol5 txt_genislik" /></td>
+  </tr>
+  <tr>
+    <td align="right" class="sag10">Arrival</td>
+    <td colspan="3" align="left" valign="top"><input type="text" id="gelis" name="gelis" class="sol5 txt_genislik" /></td>
+    </tr>
+  <tr>
+    <td align="right" class="sag10">Departure</td>
+    <td colspan="3" align="left" valign="top"><input type="text" id="gidis" name="gidis" class="sol5 txt_genislik" /></td>
+    </tr>
+  <tr>
+    <td align="right" class="sag10">Adult</td>
+    <td align="left" valign="top"><input name="adult" type="text" class="sol5 kucuk_txt" id="adult" value="2" maxlength="2" /></td>
+    <td align="right">Child&nbsp;</td>
+    <td align="right" valign="top"><input name="child" type="text" class="sol5 kucuk_txt" id="child" value="0" maxlength="2" /></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td colspan="3"><button name="submit" id="submit">Continue</button></td>
+    </tr>
+</table>-->
+</form>    <!-- rez end -->
+	</td>
+  </tr>
+    </table>
+</div>
+<table border="0" cellpadding="0" cellspacing="2" id="footerTbl" name="footerTbl">
+  <tr>
+    <td align="left" id="fbLike">
+        <script src="http://connect.facebook.net/en_US/all.js#xfbml=1"></script>
+        <fb:like href="http://www.amaraworld.com/?id=12" layout="button_count"></fb:like>
+    </td>
+  </tr>
+</table>
+        <script type="text/javascript">
+		$(document).ready(function(){
+			$("#footerTbl").css({bottom:"40px",right:"250px",position:"fixed",zIndex:"250"});
+		});
+		</script>
+<style type="text/css">
+body {
+	background:url(images/pat_comfort.png) right bottom no-repeat fixed; 
+}
+</style>
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-806100-5");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+</body>
+</html>

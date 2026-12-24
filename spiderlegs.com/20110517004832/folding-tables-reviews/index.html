@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Reviews at spiderlegs.com</title>
+<meta name="google-site-verification" content="8W37WhATar18AG7FJWNJVrDLLEXRFjN42Z8d4YKxWLQ" />
+<link rel="stylesheet" href="http://spiderlegs.com/wp-content/themes/mk3/style.css" type="text/css" media="screen" title="default" />
+<link rel="alternate" type="application/rss+xml" title="spiderlegs.com RSS Feed" href="http://spiderlegs.com/feed/" />
+<link rel="pingback" href="http://spiderlegs.com/xmlrpc.php" />
+<script src="http://spiderlegs.com/wp-content/themes/mk3/ajCart/jquery.js" type="text/javascript"></script>
+<script src="http://spiderlegs.com/wp-content/themes/mk3/ajCart/jquery.form.js" type="text/javascript"></script>
+<script src="http://spiderlegs.com/wp-content/themes/mk3/ajCart/thickbox.js" type="text/javascript"></script>
+<script type="text/javascript">
+	$(document).ready(function() {
+		var CARTDIR="http://spiderlegs.com/wp-content/themes/mk3/ajCart/";
+		var PPEmail="buzz.shabram@gmail.com";
+		imgLoader.src = CARTDIR + "loadingAnimation.gif";
+		
+		   $('.crtAdd').ajaxForm({
+		   //intercept the submit event with a callback
+		   beforeSubmit:  function(formData, jqForm, options) {
+		     //serialize form data; append to the form action; tack on ThickBox params
+		     var URL = jqForm[0].action + "?" + $.param(formData);
+		     URL += "&PPEmail="+PPEmail+"&CARTDIR="+CARTDIR;
+			 
+			 var form = jqForm[0]; 
+				 if (form.shp){
+					 var shipping = form.shp.value;
+					  if (form.shp.selectedIndex==0) {          // force a selection
+						alert ("Make a shipping selection!");
+						return false;
+						}
+					
+					 var ary = shipping.split (" ");          // break apart
+					  for (j=0; j<ary.length; j++) {  
+					    if (ary[j].length < 4) continue;
+						    tok = ary[j].substring (0,3); // first 3 chars
+						    val = ary[j].substring (3);   // get data
+						    if (tok == "hn=")             // value for item handling
+						      URL += "&" + "handling=" + val;
+						    if (tok == "hc=")             // value for handling cart
+						      URL += "&" + "handling_cart=" + val;
+						    if (tok == "s1=")             // value for shipping
+						      URL += "&" + "shipping=" + val;
+						    if (tok == "s2=")             // value for shipping2
+						      URL += "&" + "shipping2=" + val;
+					  }
+				 }	  
+		     //call ThickBox directly
+		     var caption = "My Shopping Cart";
+		     var imageGroup = false;
+		     tb_show(caption,URL,imageGroup);
+		     //cancel the form submission by returning false
+		       return false;
+		   }
+		 }); 
+		 
+	});
+</script>
+<link rel="stylesheet" href="http://spiderlegs.com/wp-content/themes/mk3/ajCart/thickbox.css" type="text/css" media="screen" title="default" />
+<script src="http://spiderlegs.com/wp-content/themes/mk3/js/FancyZoom.js" type="text/javascript"></script>
+<script src="http://spiderlegs.com/wp-content/themes/mk3/js/FancyZoomHTML.js" type="text/javascript"></script>
+	<style type="text/css">
+	body { background-color: #eaf3f2; }
+	#bar { background-color: #ffffff; }
+	#nav { background-color: #fbdd64; }
+	#nav li a { color: #000000; }
+	#bar .barhead { width: 890px; }
+	#nav .navbar { width: 890px; }
+	#wrap { width: 890px; }	
+	#content .news { width: 440px; }
+	#content .products { width: 400px; }	
+	#content .products .post { width: 216px; }
+	#content .products .widgetcase { width: 375px; }	
+	#content .grid { width: 890px; }
+	/* The following is if widget sidebar is enabled */
+	//#content .grid { width: 490px; }
+	</style>
+	<link rel="stylesheet" href="http://spiderlegs.com/wp-content/plugins/i-love-social-bookmarking/includes/style.css" type="text/css" media="screen" /><style type="text/css">div.ilsb-parent , div.ilsb-child {background-color:#FFFFFF;}div.ilsb-child {border-bottom:2px solid #FFFFFF}div.ilsb-child span {display:block;}</style><link rel="alternate" type="application/rss+xml" title="spiderlegs.com &raquo; Reviews Comments Feed" href="http://spiderlegs.com/folding-tables-reviews/feed/" />
+<link rel='stylesheet' id='gdsr_style_main-css'  href='http://spiderlegs.com/wp-content/plugins/gd-star-rating/css/gdsr.css.php?t=1266637362&amp;s=a05i05m20k20c05r05%23121620243046%23121620243240%23s1pchristmas%23s1pcrystal%23s1pdarkness%23s1poxygen%23s1goxygen_gif%23s1pplain%23s1ppumpkin%23s1psoft%23s1pstarrating%23s1pstarscape%23t1pclassical%23t1pstarrating%23t1gstarrating_gif%23lsgtriangles%23lsg&#038;ver=1.8.1' type='text/css' media='' />
+<link rel='stylesheet' id='gdsr_style_xtra-css'  href='http://spiderlegs.com/wp-content/gd-star-rating/css/rating.css?ver=1.8.1' type='text/css' media='' />
+<script type='text/javascript' src='http://spiderlegs.com/wp-includes/js/jquery/jquery.js?ver=1.3.2'></script>
+<script type='text/javascript' src='http://spiderlegs.com/wp-content/plugins/gd-star-rating/script.js.php?ver=1.8.1'></script>
+<script type='text/javascript' src='http://spiderlegs.com/wp-content/plugins/i-love-social-bookmarking/includes/ilsb.js?ver=0.3'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://spiderlegs.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://spiderlegs.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='spiderlegs.com' href='http://spiderlegs.com' />
+<meta name="generator" content="WordPress 2.9.1" />
+
+<!-- All in One SEO Pack 1.6.10.1 by Michael Torbert of Semper Fi Web Design[33,68] -->
+<meta name="description" content="Spiderlegs makes folding tables that are collapsible and portable. We have a wide variety of portable folding tables and collapsable furniture." />
+<link rel="canonical" href="http://spiderlegs.com/folding-tables-reviews/" />
+<!-- /all in one seo pack -->
+<!--[if IE]><style type="text/css">.ratemulti .starsbar .gdcurrent { -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=70)"; filter: alpha(opacity=70); }</style><![endif]-->
+<script type="text/javascript" src="http://spiderlegs.com/assets/showdiv.js"></script>
+</head>
+<body onload="setupZoom()">
+<div id="bar">
+ <div class="barhead">
+  <div style="clear:both;"></div>
+  <div class="header"><object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,0,0" width="601" height="173" id="folding-tables2" align="middle">
+         <param name="wmode" value="transparent">
+	<param name="allowScriptAccess" value="sameDomain" />
+	<param name="allowFullScreen" value="false" />
+	<param name="movie" value="http://spiderlegs.com/wp-content/themes/mk3/folding-tables2.swf" /><param name="quality" value="high" /><param name="bgcolor" value="#ffffff" /><embed src="http://spiderlegs.com/wp-content/themes/mk3/folding-tables2.swf" wmode="transparent" quality="high" bgcolor="#ffffff" width="601" height="173" name="folding-tables2" align="middle" allowScriptAccess="sameDomain" allowFullScreen="false" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />
+	</object>
+</div><!-- close header div --><div class="sdl">
+    <div class="topsearchbar">
+    <img src="http://spiderlegs.com/wp-content/themes/mk3/imgs/gold_medal.jpg" width="210" height="96" border="0" />
+        <p></p>
+        <form style="margin-bottom:0;margin:0;" method="get" action="/index.php">
+          <input class="postform" type="text" name="s" value="Search our products" size="42" id="search_input" /> 
+          <input type="image" src="http://spiderlegs.com/wp-content/themes/mk3/imgs/search-magnify.gif" value="Search" alt="Search" title="Search" />
+        </form>
+<br/><div class="ilsb-parent ilsb-arial"><a href="#" class="ilsb ilsb-share"><img src="http://www.spiderlegs.com/wp-content/plugins/i-love-social-bookmarking/includes/share.png" border="0" width="260" height="20"/></a><br /><div class="ilsb-child"><span><a rel="nofollow" href="http://digg.com/submit?phase=2&amp;url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-digg" title="Add to Digg">Digg</a></span><span><a rel="nofollow" href="http://del.icio.us/post?url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-delicious" title="Add to del.icio.us">del.icio.us</a></span><span><a rel="nofollow" href="http://www.facebook.com/share.php?u=http://spiderlegs.com/folding-tables-reviews/" class="ilsb ilsb-facebook" title="Share on Facebook">Facebook</a></span><span><a rel="nofollow" href="http://www.furl.net/storeIt.jsp?u=http://spiderlegs.com/folding-tables-reviews/&amp;t=Reviews" class="ilsb ilsb-furl" title="Add to Furl">Furl</a></span><span><a rel="nofollow" href="http://ma.gnolia.com/bookmarklet/add?url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-magnolia" title="Add to Magnolia">Ma.gnolia</a></span><span><a rel="nofollow" href="http://reddit.com/submit?url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-reddit" title="Add to Reddit">Reddit</a></span><span><a rel="nofollow" href="http://www.stumbleupon.com/submit?url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-stumbleupon" title="Add to StumbleUpon">StumbleUpon</a></span></div></div>    </div></div><div style="clear:both;"></div></div></div>
+<div id="nav" style="">
+  <div class="navbar">
+    <ul>
+      <li><a href="http://spiderlegs.com">Home</a></li>
+      <li class="page_item page-item-95"><a href="http://spiderlegs.com/shop-2/" title="Shop">Shop</a></li>
+<li class="page_item page-item-21"><a href="http://spiderlegs.com/category/shop-folding-tables/custom-folding-tables/" title="Custom Tables">Custom Tables</a></li>
+<li class="page_item page-item-67 current_page_item"><a href="http://spiderlegs.com/folding-tables-reviews/" title="Reviews">Reviews</a></li>
+<li class="page_item page-item-31"><a href="http://spiderlegs.com/order-info/" title="Order Info">Order Info</a></li>
+<li class="page_item page-item-29"><a href="http://spiderlegs.com/media/" title="Media">Media</a></li>
+<li class="page_item page-item-2"><a href="http://spiderlegs.com/about/" title="About Spiderlegs">About Spiderlegs</a></li>
+<li class="page_item page-item-7"><a href="http://spiderlegs.com/contact-us/" title="Contact Us">Contact Us</a></li>
+	  <!-- The following line adds a "View Cart" link to the navigation menu. You may remove it if you don't want it shown -->
+      <li><a href="http://spiderlegs.com/wp-content/themes/mk3/ajCart/cart.php?cart=true&CARTDIR=http://spiderlegs.com/wp-content/themes/mk3/ajCart/&PPEmail=buzz.shabram@gmail.com" class="thickbox" title="My Shopping Cart">View Cart</a></li>
+      <!-- End of "View Cart" menu option-->
+    </ul>
+    <div style="clear:both;"></div>
+  </div>
+</div>
+<div style="clear:both;"></div>
+<div id="wrap">
+<div id="content">
+<div class="news2">
+  <div class="breadcrumbs">
+    <p><strong><a href="http://spiderlegs.com">
+      spiderlegs.com      </a></strong> &#8250;
+      Reviews    </p>
+  </div>
+      <div class="post" id="post-67">
+    <h2>
+      Reviews    </h2>
+    <div>
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> <strong>This table is incredibly cleverly designed</strong>, November 07, 2010</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong> Patty D.</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>This table is incredibly cleverly designed. It’s lightweight and folds up very compactly but opens up into a sturdy table that is very well made and has very solid hardware. I got a picnic-table size top with coffee-table height legs. I live in a tiny house with no dining room. When I have guests over for dinner, I set this table up in the living room and we can just pull chairs up to it or sit on the floor. Love it! </p>
+<p><br class="spacer_" /></p>
+</div>
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> <strong>I LOVE IT!!!</strong>, September 02, 2010</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong> DIANE</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>I LOVE IT!!! I saw it for sale on the Target website of all places and I didn’t think anything I might get from them would be of any great quality, but the price was right so I went ahead and I am SO glad I did. It’s just the right size, folds up in a moment, is light and easy to carry and sets up again like a breeze. I’m THRILLED!!</p>
+<p><br class="spacer_" /></p>
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> <strong>I love my Laptop table!!!</strong>, April 19, 2010</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong> Pam L.</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div>I love my Laptop table!!! I use it all the time. It is sturdier than an average TV tray and definately looks nicer in my living room. I can easily store it when I want and it doesn’t take up much space, although I tend to leave it up and use it every day. </div>
+<div> </div>
+<div> </div>
+<div> </div>
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> <strong>I use it on a daily basis&#8230;</strong>, March 31, 2010</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong> Laurel K.</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>I have owned this table for several years, and it is still in new condition! I use it on a daily basis as a second desk, and it is a great extension for my dining table. It easily fits in my car trunk, so it always goes along for picnics and camping. My game night friends often ask me to bring it with me when it is their turn to host, and I love to demonstrate how easy it is to carry, set-up, and fold away. The design is both strong and stable. My next acquisition will be a bench set. </p>
+<p> <br class="spacer_" /></p>
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> &#8230;<strong>unsurpassed TV tray</strong>, March 31, 2010</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong> Laurel K.</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>I have had two laptop tables in my apartment for several years, and they get used on a daily basis in a variety of uses. I have also taken one on car trips for quick roadside picnics. Being a baby boomer and child of the sixties, I am especially delighted that this product is an unsurpassed TV tray!<br class="spacer_" />  </p>
+<p><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> &#8230;<strong>high quality and elegant</strong>, March 16, 2010</p>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong> Kevin H.</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p> I have found these tables to be really high quality and elegant. I have this folding card table and I will use it on family game nights and also bring it out when we have large family get-togethers. It folds out easily and works great as an extra surface for food or party favors and then stores easily in our closet for next time. </p>
+<p><br class="spacer_" /></p>
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> <strong>very useful while being a college student</strong>, March 16, 2010</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong> Megan S.</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>This coffee table has been very useful while being a college student. Since I move around a lot its extremely convenient to be able to have a coffee table that folds up for transport and then opens back up with ease and looks like a fancy wooden coffee table. I have used this coffee table for everything! Right now it is in front of my couch with my laptop and an additional monitor on it. I have taken the coffee table camping and fit it into my 2 person backpacking tent so that I could study for the GRE inside my tent at night and have a flat surface to work on. It fit in there just fine and was perfect! It is my favorite piece of furniture by far!! </p>
+<p><br class="spacer_" /></p>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="0" align="right" valign="top"> </td>
+<td width="100%" align="left" valign="top">
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> <strong>So convenient!</strong>, February 2, 2010</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong>Ronnie, Glen Clove, NY</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>I love this laptop desk because I can take it anywhere in my house. It&#8217;s light, large enough for my laptop and other papers, and I can fold up up and put it away within seconds. I highly recommend it!</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br class="spacer_" /></p>
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> <strong>Outstanding design and quality</strong>, September 12, 2009</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong>Robert W. Pritchard, Savannah, GA</strong>?</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>This folding table is much nicer than the image suggests. In the picture, it looks as if the legs aren&#8217;t completely straight, but that&#8217;s not the case &#8212; the high-quality locking hinges extend fully. When in use, the table is stable and steady, and when collapsed requires very little storage space. A beautifully simple and functional alternative to wobbly aluminum TV trays, which is our use for them. Well worth the cost, and highly recommended!</p>
+<p><br class="spacer_" /></p>
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> <strong>Attractive and clever table &#8211; perfect for small apartments</strong>, October 24, 2009</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong>M.W., MA</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>This little table unfolds from what is basically a wooden suitcase that you can store anywhere &#8211; I fold it up and store it under my futon couch when I need the extra space in my tiny studio.</p>
+<p>Unfolding it to create the table, and re-folding it to put it away are both really easy. When unfolded, it is a very attractive little table &#8211; friends who have come over have been really surprised that it folds up because they didn&#8217;t even notice the small hinges on the legs! When folded up, it just looks like a small wooden box; you&#8217;d never know it&#8217;s a table.</p>
+<p>Perhaps the main caveat is that you can&#8217;t put more than 75 pounds on this table &#8211; the hinges on the legs would buckle under that kind of weight. But I put my feet up on it all the time and its no problem.</p>
+<p>This little table is a great versatile and space-saving addition to my small living space!</p>
+<p><br class="spacer_" /></p>
+<div><img src="http://g-ecx.images-amazon.com/images/G/01/x-locale/common/customer-reviews/stars-5-0._V47081849_.gif" border="0" alt="5.0 out of 5 stars" width="64" height="12" /> <strong>VERY IMPRESSIVE</strong>, August 27, 2008</div>
+<div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">By</td>
+<td><strong>DIANA LEE, San Francisco, CA</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>VERY IMPRESSIVE TABLE, FOLDS AND STORES WITH EASE. USING IN MOTORHOME NICE TABLE, GOOD DELIVERY GOOD COMPANY TO DEAL WITH.</p>
+  </div>
+  <br/><div class="ilsb-parent ilsb-arial"><a href="#" class="ilsb ilsb-share"><img src="http://www.spiderlegs.com/wp-content/plugins/i-love-social-bookmarking/includes/share.png" border="0" width="260" height="20"/></a><br /><div class="ilsb-child"><span><a rel="nofollow" href="http://digg.com/submit?phase=2&amp;url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-digg" title="Add to Digg">Digg</a></span><span><a rel="nofollow" href="http://del.icio.us/post?url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-delicious" title="Add to del.icio.us">del.icio.us</a></span><span><a rel="nofollow" href="http://www.facebook.com/share.php?u=http://spiderlegs.com/folding-tables-reviews/" class="ilsb ilsb-facebook" title="Share on Facebook">Facebook</a></span><span><a rel="nofollow" href="http://www.furl.net/storeIt.jsp?u=http://spiderlegs.com/folding-tables-reviews/&amp;t=Reviews" class="ilsb ilsb-furl" title="Add to Furl">Furl</a></span><span><a rel="nofollow" href="http://ma.gnolia.com/bookmarklet/add?url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-magnolia" title="Add to Magnolia">Ma.gnolia</a></span><span><a rel="nofollow" href="http://reddit.com/submit?url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-reddit" title="Add to Reddit">Reddit</a></span><span><a rel="nofollow" href="http://www.stumbleupon.com/submit?url=http://spiderlegs.com/folding-tables-reviews/&amp;title=Reviews" class="ilsb ilsb-stumbleupon" title="Add to StumbleUpon">StumbleUpon</a></span></div></div><br/><br/><br/><br/><br/><br/><br/>
+</div>
+<div style="clear: both"></div>
+</div>
+<div id="footer">
+<script type="text/javascript"><!--
+google_ad_client = "pub-5738302895408769";
+/* 728x90 Spiderlegs.com */
+google_ad_slot = "3019596836";
+google_ad_width = 728;
+google_ad_height = 90;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+  <div class="col1">
+    <p>Search for an item:</p>
+    <form style="margin-bottom:0;margin:0;" method="get" action="/index.php">
+      <input class="postform" type="text" name="s" value="" size="42" id="search_input" />
+      <input type="image" src="http://spiderlegs.com/wp-content/themes/mk3/imgs/sf.gif" value="Search" alt="Search" title="Search" />
+    </form>
+  </div>
+  <div class="col2">
+    <p>Have items in your cart?<br />
+      <img src="http://spiderlegs.com/wp-content/themes/mk3/imgs/calc.png"> <a href="http://spiderlegs.com/wp-content/themes/mk3/ajCart/cart.php?cart=true&CARTDIR=http://spiderlegs.com/wp-content/themes/mk3/ajCart/&PPEmail=buzz.shabram@gmail.com" class="thickbox" title="My Shopping Cart">View it now to checkout</a></p> 
+  </div>
+  <div style="clear: both"></div>
+</div>
+<div id="copyright">
+  <p>
+    <a href="http://www.portable-folding-tables.com">Home</a> | <a href="http://spiderlegs.com/shop-2/">Shop</a> | <a href="http://spiderlegs.com/category/shop-folding-tables/custom-folding-tables/">Custom Tables</a> | <a href="http://spiderlegs.com/folding-tables-reviews/">Reviews</a> | <a href="http://spiderlegs.com/order-info/">Order Info</a> | <a href="http://spiderlegs.com/media/">Media</a> | <a href="http://spiderlegs.com/about/">About</a> | <a href="http://spiderlegs.com/contact-us/">Contact Us</a> | <a href="http://spiderlegs.com/wp-content/themes/mk3/ajCart/cart.php?cart=true&CARTDIR=http://spiderlegs.com/wp-content/themes/mk3/ajCart/&PPEmail=buzz.shabram@gmail.com">View Cart</a><br/><br/>
+Copyright © 2004-2010 Spiderlegs Handcrafted Portable Tables, LP   |   US PAT. #'s 6,799,466 & 7,337,728 European Patent 1 466 644</div>
+<div style="clear: both"></div>
+</div>
+<div id="lightbox">
+<div id="lbox2">
+<p><img src="http://spiderlegs.com/assets/loader.gif" width="32" height="32" border="0" alt="Loading" align="absmiddle" class="lightimg" /><b>Please wait.</b> We're transferring your order to a secure server...</p>
+</div>
+</div>
+
+<!-- tracker added by Ultimate Google Analytics plugin v1.6.0: http://www.oratransplant.nl/uga -->
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-15146299-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script>
+</body></html>

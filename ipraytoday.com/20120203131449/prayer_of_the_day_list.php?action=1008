@@ -1,0 +1,424 @@
+
+  <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Prayer Requests - Prayer of the Day</title>
+<meta name="description" content="I Pray Today is a Prayer Request Site bringing prayer needs to prayer warriors! Post a prayer request and have it viewed on the website and answered by others who generously pray for you" />
+<meta name="keywords" content="Prayer Requests, online prayers requests, Prayer Request, prayers" />
+<meta name="robots" content="index, follow" />
+<style type="text/css">
+<!--
+body,td,th { color: #300000; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px; }
+body { background-color: #000; margin: 0; }
+
+a:link { color: #000; text-decoration: none; }
+a:visited { text-decoration: none; color: #000; }
+a:hover { text-decoration: none; }
+a:active { text-decoration: none; }
+a.bodylink { color: #009; }
+
+.black1 { color: #000; font-size: 12px; text-decoration: underline; }
+a.black1:link { color: #000; text-decoration: underline }
+a.black1:visited { color: #000; text-decoration: underline }
+a.black1:active { color: #000; text-decoration: underline }
+a.black1:hover { color: #000; text-decoration: underline; }
+.style5 { font-size: 10 }
+.style6 { color: #FFFFFF }
+.style7 { font-size: 9px }
+.leftbar { background: url("images/leftbg.png") center no-repeat; text-align:center; }
+a.leftNav { font-family: Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; letter-spacing:-1px; }
+a.leftNav:hover { color: #ff0; text-decoration: none; }
+
+.STYLE8 { color: #000000; font-weight: bold; }
+a.STYLE9:link{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:hover{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:visited{color: #FF0000; text-decoration:none; font-weight:bold}
+.STYLE9 { color: #0000FF; font-weight: bold; }
+
+a.STYLE10:link{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:hover{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:visited{color: #0000ff; text-decoration:none; font-weight:bold}
+.STYLE10 { color: #0000ff; font-weight: bold; }
+//-->
+</style>
+<script type="text/javascript">
+<!--
+function MM_preloadImages() { //v3.0
+var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+var p,i,x; if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v6.0
+var i,img,nbArr,args=MM_nbGroup.arguments;
+if (event == "init" && args.length > 2) {
+if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+nbArr[nbArr.length] = img;
+for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = args[i+1];
+nbArr[nbArr.length] = img;
+} }
+} else if (event == "over") {
+document.MM_nbOver = nbArr = new Array();
+for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = (img.MM_dn && args[i+2]) ? args[i+2] : ((args[i+1])? args[i+1] : img.MM_up);
+nbArr[nbArr.length] = img;
+}
+} else if (event == "out" ) {
+for (i=0; i < document.MM_nbOver.length; i++) {
+img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+} else if (event == "down") {
+nbArr = document[grpName];
+if (nbArr)
+for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+document[grpName] = nbArr = new Array();
+for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = (args[i+1])? args[i+1] : img.MM_up;
+nbArr[nbArr.length] = img;
+} }
+}
+
+function checkEmail(obj) {
+	var checkEmail = /^\w+((-\w+)|(\.\w+))*\@[A-Za-z0-9]+((\.|-)[A-Za-z0-9]+)*\.[A-Za-z0-9]+$/;
+	if (checkEmail.test(obj.pp_email.value) == false) {
+		alert("Please enter a valid email address!");
+		obj.pp_email.value = "";
+		obj.pp_email.focus();
+		return false;
+	}
+}
+//-->
+</script>
+</head>
+<body>
+
+<table align="center" width="80%" cellpadding="3" cellspacing="3" border="0">
+  <tr>
+    <td><iframe width="100%" height="50" frameborder="0" scrolling="no" src="scripture.php"></iframe></td>
+  </tr>
+</table>
+
+<table width="932" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+  <tr><td>&nbsp;</td></tr>
+  <tr>
+    <td>
+      <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#FF1FFF">
+        <tr>
+          <td valign="top">
+            <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#2A1FFF">
+              <tr>
+                <td width="700"><img src="http://www.ipraytoday.com/imagesnew/HEADERprayofday.jpg" width="772" height="221" alt="prayers requests" /></td>
+              </tr>
+            </table>
+
+            <table width="772" border="0" align="center" bordercolor="#2A1FFF">
+              <tr>
+                <td width="190" valign="top">
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_1.jpg" width="190" height="366" border="0" usemap="#Map2"></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_2.jpg" width="190" height="85" border="0" usemap="#Map4" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_3.jpg" width="190" height="171" border="0" usemap="#Map5" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_4.jpg" width="190" height="83" border="0" usemap="#Map6" ></td>
+                    </tr>
+                  </table>
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_Blog.jpg" width="190" height="85" border="0" usemap="#Map3"></td>
+                    </tr>
+                  </table>
+
+                  
+
+                  <table align="center" border="0" cellpadding="0" cellspacing="0">
+                    <tr><td height="10"></td></tr>
+                    <tr>
+                      <td>
+                        
+						<script type="text/javascript">
+						<!--
+						google_ad_client = "pub-3658705219559863";
+						/* 120x600, åˆ›å»ºäºŽ 10-5-3 */
+						google_ad_slot = "9028936301";
+						google_ad_width = 120;
+						google_ad_height = 600;
+						//-->
+						</script>
+						<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+						</script>						
+						
+                      </td>
+                    </tr>
+                  </table>
+				  
+				  
+				  
+
+                  <table width="100" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td height="10" valign="top"></td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="574" valign="top">
+                  <table width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td valign="top" height="525"><div style="text-align:left;padding:10px;">
+<p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">August 31, 2010, 1:03 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Dominic Jennings, Age 11, Springfield, Ohio</p>
+<p style="font-size:1.2em;text-align:justify;">Springfield, Ohio - An 11-year old boy remains in critical condition at Children’s Hospital in Dayton after being struck by a car. Dominic R. Jennings, of Springfield, was hit by a car in the 1800 block of Selma Road while playing ball with his brother. Jennings was hit by a 1995 Pontiac driven by Christopher Baker age 22.  Police are looking for possible witnesses to the accident.<br />
+<br />
+Lord, be with Dominic and his family at this critical time. Extend your healing hand upon him and all children in need of healing. Hear our prayers as we trust in your merciful love and care.<br />
+ <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17032"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">August 26, 2010, 7:04 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Ronnie Bragdon, Age 63, Elizabethtown, KY</p>
+<p style="font-size:1.2em;text-align:justify;">PANAMA CITY BEACH, FL — Ronnie Bragdon, age 63 from Kentucky is in critical condition at Bay Medical Center after he nearly drowned Wednesday afternoon in the Gulf of Mexico.<br />
+<br />
+Ronnie and his wife, Charlotte of Elizabethtown, Ky., were near the second sandbar about 2:15 p.m. when witnesses said they heard Charlotte Bragdon screaming and waving her arms. Thinking she and her husband were in distress, two bystanders swam out to their location. Charlotte Bragdon was not in distress, but Ronnie Bragdon was floating face down and had started to foam at the mouth, according to an incident report by Panama City Beach Police Department.<br />
+<br />
+Bay County Sheriff’s Deputy Ray Maulbeck, began CPR on Bragdon until EMS rescue vehicals arrived. The surf was at yellow flag conditions when the incident occurred.<br />
+<br />
+Lord, we pray for the recovery of all souls facing life threatening circumstances physical or spiritual. Come to their aid. In your mercy heal and answer our prayers according to your Divine Wisdom and perfect Will. Protect them from all unforeseen danger and continue to direct every aspect of their lives with your providential care.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=16975"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">August 24, 2010, 9:27 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">James Pfeiffer Fire Fighter Age 30, Westfield, NJ</p>
+<p style="font-size:1.2em;text-align:justify;">MOUNTAINSIDE, NJ — A decorated Westfield firefighter is dead. James Pfeiffer Jr., 30, was trimming an oak tree in front of his Mountainside home on Central Avenue around 10:30 a.m. when a branch snapped, swung down and struck the ladder he was standing on, Mountainside police Capt. Richard Osieja said today. Pfeiffer fell to the ground, landing on his head. He was rushed to University Hospital where he was pronounced dead around 9:30 p.m.<br />
+<br />
+“It’s a very somber day for us,” said Westfield fire Chief Daniel J. Kelly. “Jimmy will be remembered for his dedication, work ethic and attitude.” A member of the department since 1999, Pfeiffer descended from a long line of Westfield firefighters. He was friendly, enthusiastic and dedicated to saving lives. He received national attention and decorated for valor for saving a 16 month old boy who had fallen into a deep crevasse five years ago. Pfeiffer has a one year old daughter Carly. An honor guard will accompany the ceremony as family and friends bury their beloved brother and friend.<br />
+<br />
+Lord, grant eternal rest to James and all the faithfully departed public servants who risked their lives daily so that we might live in saftey. May his valor be long remembered and inspire all citizens to contribute to the common good by serving their local community. <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=16923"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">August 20, 2010, 11:02 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Giliseliya of Kapiza, Malawi</p>
+<p style="font-size:1.2em;text-align:justify;">Kapiza, Malawi - Giliseliya and the people of Kapiza often have only five or six months of food for a whole year. Recently Giliseliya and her neighbors have received training in how to plant crops, manage soil and grow sweet potatoes, maize and nuts. With a small amount of seed and basic farming tools they can grow enough food so that their families do not go hungry. Giliseliya and her neighbors are stopping the cycle of hunger and poverty by becoming productive farmers through training and a small amount of resources.<br />
+<br />
+Lord, help us stop the cycle of hunger and poverty one person at a time. Be generous so we can be generous. Bless those less fortunate with the help and skills they need to live in your abundance. We also pray for all those needing your assistance, especially those recovering from natural disasters. Continue to bless relief efforts during this time of crisis in Pakistan, China and the Middle East.<br />
+We trust in your mercy and Divine intervention as we pray...</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=16867"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">August 17, 2010, 9:37 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Thomas and Corren Bolin Crash Victims</p>
+<p style="font-size:1.2em;text-align:justify;">Peoria, IL - Father and daughter are fighting to recover. Two Princeton residents remain hospitalized in Peoria a week after being injured in an accident on Interstate 80 near Utica. Thomas Bolin, 37, and 14-year-old daughter Corren Bolin were taken to St. Francis Medical Center last Tuesday afternoon when their vehicle was reportedly struck from behind by a semi while stopped in backed-up traffic caused by an earlier accident.<br />
+Thomas Bolin has been upgraded to good condition. Corren remains in critical condition, according to a hospital spokesman. <br />
+<br />
+Lord, continue to heal Tom and Corren as they continue to recover from this accident. How many accidents, spiritual or physical happen when we are not attentive and fail to adjust to the signs of our times and the immediate needs of a situation. Lord, help us to be more attentive to your will and keep us safe as we journey in your love.   </p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=16827"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">August 13, 2010, 11:10 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Ronan, Age 3, Phoenix,  AZ</p>
+<p style="font-size:1.2em;text-align:justify;">Phoenix, AZ - A three year old is facing brain surgery today with a possibility of impaired or loss of vision. Ronan, age 3, earlier this week was playing and enjoying family fun as usual, as children started back to school. One physican office visit has changed everything! Everyone is in shock! Sweet little Ronan has a brain tumor with possible ocular complications.<br />
+<br />
+Today his parents, grandparents and friends are urgently asking for our prayers for a successful surgery. It seems brain turmors are occurring younger and younger. Researchers are trageting cell phones, electromagnetic fields, chemicals in our environment and food and exposure to known carcinogens, as possible links or triggers for brain tumors in young children.  <br />
+<br />
+It seems it is harder and harder to stay healthy these days with the onset of life changing illnesses happening earlier and earlier.<br />
+<br />
+We pray for Ronan and all young children battling life threatening illnesses. We especially lift up all the doctor's and nurses who attend them. We pray for Phoenix Children's Hospital and the advancement of their leading edge research and treatment of children with catastrophic illnesses. <br />
+<br />
+Lord, in your mercy heal your little ones and be with their families in their time of need. We send our heart felt prayers to all families who have asked our prayers this day. May God's healing love be with you and comfort you in the days ahead.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=16780"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">August 10, 2010, 11:34 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Dany, Age 9,  HIV Victim </p>
+<p style="font-size:1.2em;text-align:justify;">World Vision Inc, The Congo - Dany, age 9, is a Hope Child living in a community severely affected by the HIV and AIDS crisis. Dany is lucky, he attends a mission school and is hoping for a World Vision sponsor so he can continue his schooling. He carries water as part of his daily chores and says recitation is his favorite subject in school. Although he is nine, he looks half his age. His face shines with hope and trust in other's generosity.<br />
+<br />
+In the Democratic Republic of the Congo HIV has impacted the entire social structure, creating a generation of orphans and vulnerable children. Dany needs your assistance to help save his generation from the HIV and AIDS crisis. According to World Vision, poverty kills 24,000 children a day. Let us continue to be a generous people safe guarding the children of the world. They are our future and our hope.<br />
+<br />
+Lord, remember your little ones the sick, the poor, the dying, those who are suffering and have no one to pray for them. May your compassion and mercy surround them and those who serve them. Lord, in your mercy and love here and answer our prayers.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=16741"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">August 5, 2010, 4:11 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Kody King, Age 19,  Recent High School Graduate</p>
+<p style="font-size:1.2em;text-align:justify;">Newbern, TN - Kody King,age 19, a recent graduate of Dyer County High School, was discovered by two off-duty firemen on Hamer Road. The Dyer County Sheriff's Department was notified and emergency responders arrived on the scene. <br />
+<br />
+Tennessee Highway Patrol Trooper Bryan Avery said King was not wearing his seatbelt and was ejected from his 2002 Chevrolet Silverado when the accident occurred. King was the only occupant inside the vehicle and no other vehicle was said to be involved. Avery noted that deputies believed the accident happened a couple of hours before King was found. <br />
+<br />
+A fog warning prevented the Air Evac Lifeteam helicopter from taking King to the Med in Memphis and he was instead transported there by ambulance. Avery said the crash is still under investigation. <br />
+<br />
+Lord,  protect all recent graduates as they begin their new phase of their life in you. Please bring healing and comfort to Kody and his family. May your Divine Wisdom and Providence guide and direct our youth as they make life changing decisions this Fall. We thank you for Kody's life and all those search and rescue teams, who save so many lives each day. We entrust all our love ones to your providential care.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=16670"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">August 3, 2010, 3:59 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Teagan Marti,  Age 12, Florida Resident</p>
+<p style="font-size:1.2em;text-align:justify;">Wisconsin Dells - A Florida girl injured in a fall at a Wisconsin Dells Extreme Sports Park remained in critical condition today.<br />
+<br />
+Teagan Marti,age 12, plunged more than 40 feet while on a free-fall ride and was seriously injured when a safety net under the attraction failed to break her fall. She remains hospitalized at the University of Wisconsin Hospital and Clinic, according to a hospital spokeswoman.<br />
+<br />
+Lord, we pray for safe travel and blessings on all those on vacation this summer. We pray for Teagan's complete recovery and your guidance and blessing on all those involved in her care. </p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=16637"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p>
+                      </div></td>
+                    </tr>
+                  </table>
+
+                  <!-- form name="pose_page" action="/post_page.php" method="post" onsubmit="return checkEmail(this);">
+                  <table align="center" width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td align="right">Email this Page: <input type="text" name="pp_email" /></td>
+                      <td align="left"><button type="submit" name="submit" style="background-color: #fff; border: 0;"><img src="http://www.ipraytoday.com/imagesnew/envelope.jpg" alt="Send" border="0" /></button></td>
+                    </tr>
+                  </table>
+                  </form -->
+
+                </td>
+              </tr>
+            </table>
+            <img src="http://www.ipraytoday.com/imagesnew/BannerBottom.jpg" width="773" height="59" border="0" usemap="#Map">
+            <table width="773" border="0" cellpadding="0" cellspacing="0">
+              <tr><td height="13"></td></tr>
+              <tr><td align="center" valign="top">
+                <a href="https://www.purpleletter.org/letters/gallery" target="_blank"><span style="font-size: 48px; line-height:70px; text-decoration:none; font-family: Arial, Helvetica, sans-serif;"><font style="color: #CCCCCC">Your Voice,</font>   Heard!</span>   Â <img height="77" src="http://ipraytoday.com/images/image001.jpg" width="171" align="baseline" border="0" /></a>
+				
+              </td></tr>
+            </table>
+          </td>
+
+          <td width="6"></td>
+
+          <td width="150" valign="top">
+            <!-- Add Right side adv. by Louis on Nov 27th, 2008 -->
+            <table align="center" width="122" cellpadding="0" cellspacing="0" border="0">
+              <!-- tr>
+                <td>
+                  <a href="http://www.cafepress.com/ipraytoday" target="_blank"><img alt="Prayerorist" src="http://www.ipraytoday.com/imagesnew/Shirt.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                  <a href="http://www.cafepress.com/StimulateIPT" target="_blank"><img alt="Obama stickers" src="http://www.ipraytoday.com/imagesnew/Stimulate.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr -->
+			  <tr>
+                <td>
+                  <a href="http://www.purpleletter.org/" target="_blank"><img alt="the purple letter" src="http://www.ipraytoday.com/imagesnew/PurpleLetter_WindowVinyl.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  <tr>
+                <td>
+                  <a href="http://genesispure.com/blessings/" target="_blank"><img alt="Healthy Fruit Drink" src="http://www.ipraytoday.com/imagesnew/banner-2.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  
+			  <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600,  10-5-3 */
+				google_ad_slot = "0336955789";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600, åˆ›å»ºäºŽ 10-5-4 */
+				google_ad_slot = "0052923073";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              
+            </table>
+            <!-- End Add -->
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+      <script type="text/javascript">
+      _uacct = "UA-2832391-1";
+      urchinTracker();
+      </script>
+      <!-- Start of StatCounter Code -->
+      <script type="text/javascript">
+      var sc_project=3495128;
+      var sc_invisible=1;
+      var sc_partition=33;
+      var sc_security="e984c322";
+      </script>
+      <script type="text/javascript" src="http://www.statcounter.com/counter/counter_xhtml.js"></script>
+      <noscript>
+      <div class="statcounter"><a href="http://www.statcounter.com/" target="_blank"><img class="statcounter" src="http://c34.statcounter.com/3495128/0/e984c322/1/" alt="free log" ></a></div>
+      </noscript>
+      <!-- End of StatCounter Code -->
+    </td>
+  </tr>
+</table>
+
+<map name="Map">
+  <area shape="rect" coords="45,21,156,40" alt="contact prayer request website" href="contact.php" />
+  <area shape="rect" coords="180,19,303,40" alt="terms of use" href="index1.php?page=privacypolicy" />
+  <area shape="rect" coords="326,19,452,38" alt="power of prayers" href="index1.php?page=testimonials" />
+  <area shape="rect" coords="478,20,653,40" alt="prayers reqeusts website mission" href="index1.php?page=mission" />
+  <area shape="rect" coords="677,22,727,39" alt="prayers requests news" href="index1.php?page=press" alt="" />
+</map>
+
+  <map name="Map3">
+  <area shape="rect" coords="66,27,128,68" alt="Prayer Request Blog" href="http://www.ipraytoday.com/blog" />
+</map>
+
+<map name="Map2">
+  <area shape="rect" coords="65,55,130,80" alt="Prayer Requests Home" href="prayer_of_the_day.php" />
+  <area shape="rect" coords="64,131,159,179" alt="request your prayer" href="needprayer.php" />
+  <area shape="rect" coords="62,215,160,260" alt="prayers request sanctuary" href="praynow.php" />
+  <area shape="rect" coords="63,301,149,347" alt="broadcast prayer request website" href="tellfriend.php" />
+</map>
+
+<map name="Map4">
+  <area shape="rect" coords="64,22,131,63" alt="prayer ideas" href="prayerideas.php" />
+</map>
+
+<map name="Map5">
+  <area shape="rect" coords="62,23,141,71" alt="prayer request gifts" href="gifts.php" />
+  <area shape="rect" coords="64,116,145,146" alt="prayer requests sign up" href="signup.php" />
+</map>
+
+<map name="Map6">
+  <area shape="rect" coords="61,21,141,62" alt="Today's Link" href="index1.php?page=todaylink" />
+</map>
+
+</body></html>

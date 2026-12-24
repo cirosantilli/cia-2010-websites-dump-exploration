@@ -1,0 +1,142 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<HTML>
+<HEAD>
+<TITLE>whistleMe - music to your mobile!!!</TITLE>
+<link rel="stylesheet" type="text/css" href="whistleme.net.css">
+<script type="text/javascript" language="JavaScript">
+function noenter() 
+{
+  return !(window.event && window.event.keyCode == 13); 
+}
+
+
+</script>
+</HEAD>
+
+<BODY>
+
+<DIV id="front_page_header">
+<IMG SRC="images/animated.logo.760.gif
+</DIV>
+
+<DIV id="standard_page_content">
+<H2>Forgotten Password Page</H2>
+<P>If you have forgotten your password please enter your bandID or your email address used with your whistleMe account. 
+An email with your new details will be sent to you. Alternatively you can log in on the 
+<A href="http://www.whistleme.net">front page</A>.</P>
+<P>
+<DIV id="theform"><FORM name="f" id="f" action="http://www.whistleme.com/servlet/net.whistleme.ForgotPasswordResponse" method="POST">
+<TABLE>
+<TR>
+<TD><B>Magic Word</B></TD>
+<TD><input type="button" name="magic_word" id="magic_word" value="First, Click to generate the magic word." onClick="setCapWord()"></TD>
+<TD></TD>
+</TR>
+<TR>
+<TD><B>Magic 3 Letters</B></TD>
+<TD colspan="2">Enter the last 3 letters of the magic word here: <INPUT TYPE="text" NAME="form_userCap" id="form_userCap" SIZE="5" onkeypress="return noenter()" value="" maxlength="5"></TD>
+ <TD id="validate_captcha">&nbsp;</TD>
+</TR>
+<!--
+<TR>
+<TD>Magic Word</TD>
+<TD><INPUT name="form_capWord" type="text" size="30" value="Please Click the Button." readonly ></TD>
+<TD><input type="button" value="Generate the magic word." onClick="setCapWord()"></TD>
+</TR>
+<TR>
+	<TD>Magic Word Letters</TD>
+	<TD><INPUT TYPE="text" NAME="form_userCap" id="form_userCap" SIZE="5" onkeypress="return noenter()" value="" maxlength="5"> Last 3 letters from the magic word...</TD>
+	<TD>
+	</TD>
+</TR>
+-->
+<TR>
+	<TD>Band ID or Email address</TD>
+	<TD><INPUT type="text" size="20" name="b"></TD>
+	<TD><INPUT type="submit" value="Get New Password"></TD>
+</TR>
+</TABLE>
+</FORM></DIV>
+</P>
+</DIV>
+
+
+<DIV id="bottom_banner">
+<A HREF="privacy.html">Privacy Policy</A> - 
+<A HREF="terms.html">Terms and Conditions</A> - 
+<A HREF="contact.html">Contact Us</A> &copy; 2007 WhistleMe.net
+</DIV>
+
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+// Use the following variable to specify 
+// the number of random words
+var NumberOfWords = 30 ;
+
+var words = new BuildArray(NumberOfWords) ;
+
+// Use the following variables to 
+// define your random words:
+words[1] =  "bowie"
+words[2] =  "lopez"
+words[3] =  "seasonal"
+words[4] =  "gracefully"
+words[5] =  "dodecahedron"
+words[6] =  "lowlife"
+words[7] =  "freedom"
+words[8] =  "evolution"
+words[9] =  "cupidity"
+words[10] = "busker"
+words[11] = "disconcert"
+words[12] = "factotum"
+words[13] = "mahmood"
+words[14] = "coevel"
+words[15] = "erudite"
+words[16] = "riparian"
+words[17] = "ostensiable"
+words[18] = "cataract"
+words[19] = "monomania"
+words[20] = "stanch"
+words[21] = "persuasion"
+words[22] = "leaflet"
+words[23] = "grange"
+words[24] = "nintendo"
+words[25] = "librarian"
+words[26] = "wholesome"
+words[27] = "folders"
+words[28] = "nashville"
+words[29] = "leicester"
+words[30] = "russia"
+
+function BuildArray(size)
+{
+    this.length = size ;
+    for (var i = 1; i <= size; i++)
+	{
+        this[i] = null ; 
+	}
+    return this ;
+}
+
+var clicked = 0 ;
+
+function setCapWord() 
+{
+    // Generate a random number between 1 and NumberOfWords
+    var rnd = Math.ceil(Math.random() * NumberOfWords) ;
+	if( clicked == 0 )
+	{
+	    // Display the word inside the text box
+	    document.f.magic_word.value = words[rnd] ;
+		document.f.form_capWord.value = words[rnd] ;
+	}
+	clicked = 1 ;
+}
+//-->
+</SCRIPT>
+
+
+
+</BODY>
+</HTML>

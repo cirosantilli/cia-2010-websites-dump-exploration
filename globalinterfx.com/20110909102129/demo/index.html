@@ -1,0 +1,814 @@
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/main.dwt.cfm" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Forex trading - Online currency trading with Global Inter FX</title>
+<!-- InstanceEndEditable -->
+<META NAME="GENERATOR" CONTENT="">
+<meta name="keywords" content="forex, currency trading, FX, trading software, forex broker, foreign exchange trading, real time trading">
+<meta name="description" content="GlobalInterFX.com online currency trading on live foreign exchange prices.">
+<META NAME="ROBOTS" CONTENT="INDEX,FOLLOW">
+<link href="../css/common.css" rel="stylesheet" type="text/css" />
+<script type="text/JavaScript" src="../javascript/rounded_corners_lite.inc.js"></script>
+<script type="text/javascript" src="../javascript/worldclock.js"></script>
+
+<!-- InstanceBeginEditable name="head" -->
+<link href="../css/home.css" rel="stylesheet" type="text/css" media="all" />
+
+<script src="../javascript/jquery.js" type="text/javascript"></script>
+<script src="../javascript/jquery-maskedinput-1-1-2.js" type="text/javascript"></script>
+<script src="../SpryAssets/SpryValidationTextField.js" type="text/javascript"></script>
+<script src="../SpryAssets/SpryValidationConfirm.js" type="text/javascript"></script>
+<script src="../SpryAssets/SpryValidationPassword.js" type="text/javascript"></script>
+<link href="../SpryAssets/SpryValidationConfirm.css" rel="stylesheet" type="text/css" />
+<link href="../SpryAssets/SpryValidationPassword.css" rel="stylesheet" type="text/css" />
+<link href="../SpryAssets/SpryValidationTextField.css" rel="stylesheet" type="text/css" />
+<script src="../SpryAssets/SpryValidationSelect.js" type="text/javascript"></script>
+<link href="../SpryAssets/SpryValidationSelect.css" rel="stylesheet" type="text/css" />
+<script src="../javascript/casechange.js" type="text/javascript"></script>
+<script type="text/javascript" src="../javascript/prototype.js"></script>
+<script type="text/javascript" src="../javascript/effects.js"></script>
+<script type="text/javascript" src="../javascript/lightwindow.js"></script>
+<link href="../css/lightwindow.css" rel="stylesheet" type="text/css" media="all" />
+<link href="../css/form.css" rel="stylesheet" type="text/css" media="all" />
+<script type="text/JavaScript">
+  window.onload = function()
+  {
+      /*
+      The new 'validTags' setting is optional and allows
+      you to specify other HTML elements that curvyCorners
+      can attempt to round.
+      The value is comma separated list of html elements
+      in lowercase.
+      validTags: ["div", "form"]
+      The above example would enable curvyCorners on FORM elements.
+      */
+      settings = {
+          tl: { radius: 6 },
+          tr: { radius: 6 },
+          bl: { radius: 6 },
+          br: { radius: 6 },
+          antiAlias: true,
+          autoPad: true,
+          validTags: ["div"]
+      }
+      /*
+      Usage:
+      newCornersObj = new curvyCorners(settingsObj, "classNameStr");
+      newCornersObj = new curvyCorners(settingsObj, divObj1, divObj2, divObj3, . . . );
+      */
+	  var myBoxgrey = new curvyCorners(settings, "boxGreyBGborder");
+      myBoxgrey.applyCornersToAll();
+	  var myBoxGold = new curvyCorners(settings, "bggold");
+      myBoxGold.applyCornersToAll();
+	  // Spry validations
+		var sprytextfield1 = new Spry.Widget.ValidationTextField("sprytextfield1", "none", {validateOn:["blur"]});
+		var sprytextfield2 = new Spry.Widget.ValidationTextField("sprytextfield2", "none", {validateOn:["blur"]});
+		var sprytextfield3 = new Spry.Widget.ValidationTextField("sprytextfield3", "none", {validateOn:["blur"]});
+		var sprytextfield4 = new Spry.Widget.ValidationTextField("sprytextfield4", "none", {validateOn:["blur"]});
+		var spryselect1 = new Spry.Widget.ValidationSelect("spryselect1", {validateOn:["blur"]});
+		var sprytextfield5 = new Spry.Widget.ValidationTextField("sprytextfield5", "zip_code", {validateOn:["blur"]});
+		var spryselect2 = new Spry.Widget.ValidationSelect("spryselect2", {validateOn:["blur"]});
+		var sprytextfield6 = new Spry.Widget.ValidationTextField("sprytextfield6", "phone_number", {validateOn:["blur"]});
+		var sprytextfield7 = new Spry.Widget.ValidationTextField("sprytextfield7", "email", {validateOn:["blur"]});
+		var sprytextfield8 = new Spry.Widget.ValidationTextField("sprytextfield8", "none", {validateOn:["blur"]});
+		var sprypass1 = new Spry.Widget.ValidationPassword("sprypassword1", {validateOn:["blur"]});
+		var spryconf1 = new Spry.Widget.ValidationConfirm("spryconfirm1", "sprypassword1", {validateOn: ['blur']});
+		var sprytextfield9 = new Spry.Widget.ValidationTextField("sprysecuritycode");
+		var spryconf2 = new Spry.Widget.ValidationConfirm("spryconfirm2", "sprysecuritycode", {validateOn: ['blur']});	
+	  // world clock
+	  UpdateClocks();
+  }
+</script>
+<!-- InstanceEndEditable -->
+</head>
+<body>
+<div id="headWrap">
+  <div id="toprouned"><img src="../images/toprounded.jpg" width="966" height="15" /></div>
+  <div id="banner">
+    <div id="logo"><img src="../images/logo_sm.jpg" alt="Global Inter FX" width="243" height="88" border="0" longdesc="http://www.globalinterfx.com" /></div>
+    <div id="clock">
+      <table align="center" border="0" cellspacing="0" width="100%">
+        <tr>
+          <td ID="Clock0" width="26%" ><div align="center"></div></td>
+          <td ID="Clock1" width="25%" ><div align="center"></div></td>
+          <td ID="Clock2" width="26%" ><div align="center"></div></td>
+          <td ID="Clock3" width="23%" ><div align="center"></div></td>
+        </tr>
+        <tr>
+          <td ID="Clock4" width="26%" ></td>
+          <td ID="Clock5" width="25%" ></td>
+          <td ID="Clock6" width="26%" ></td>
+          <td ID="Clock7" width="23%" ></td>
+        </tr>
+      </table>
+    </div>
+    <div id="ticker2">
+    <APPLET NAME="Ticker2" CODE="Ticker.class" ARCHIVE="Ticker.jar" CODEBASE="http://java.barchart.com/ticker" HEIGHT="40" WIDTH="100%">
+      <PARAM NAME="panels"    VALUE="2">
+      <PARAM NAME="1:symbols"   VALUE="'Indices,$NASX:Nasdaq,$NYS:NYSE,$IUX:Russell,$CRB:CRB,V1Y0:30 YR T-BOND YIELD,V2Y0:10 YR T-NOTE YIELD,V3Y0:5 YR T-NOTE YIELD Cash,CLG7:Crude,V4Y0:2 YR T-NOTE YIELD$VLA:Value Line">
+      <PARAM NAME="1:scroll"    VALUE="-1, 25">
+      <PARAM NAME="1:bgcolor"   VALUE="#B7B7B7">
+      <PARAM NAME="1:fgcolor"   VALUE="#333333">
+      <PARAM NAME="1:pscolor"   VALUE="#00CC00">
+      <PARAM NAME="1:ngcolor"   VALUE="#FF3333">
+      <PARAM NAME="1:hilight"   VALUE="#FFFF00">
+      <PARAM NAME="1:font"      VALUE="Arial, bold, 12">
+      <PARAM NAME="2:symbols"   VALUE="'Stocks,MSFT:Microsoft,IBM,QQQQ,viy00,SIEB:Siebert,AAPL:Apple Computer,EBAY,YHOO:Yahoo!,GE:General Electric Co,XOM:Exxon Mobil Corp.,C:Citigroup Inc.,PG:Procter & Gamble Co.,BAC:Bank of America Corp.,JNJ:Johnson & Johnson,PFE:Pfizer Inc.,MO:Altria Group Inc.,AIG:American International Group Inc.,JPM:JPMorgan Chase & Co., CVX:Chevron Corp.,WMT:Wal-Mart Stores Inc.,WFC:Wells Fargo & Co.,PEP:PepsiCo Inc.,T:AT&T Inc.,KO:Coca-Cola Co.,HD:Home Depot Inc.,UNH:UnitedHealth Group Inc.,VZ:Verizon Communications Inc.,WB:Wachovia Corp.,HPQ:Hewlett-Packard Co.,TWX:Time Warner Inc.,COP:ConocoPhillips,MRK:Merck & Co. Inc.,MDT:Medtronic Inc.,S:Sprint Nextel Corp.,ABT:Abbott Laboratories,WYE:Wyeth,SLB:Schlumberger Ltd.,TYC:Tyco International Ltd.,AXP:American Express Co.,MS:Morgan Stanley,MER:Merrill Lynch & Co. Inc.,MOT:Motorola Inc.,USB:U.S. Bancorp,LLY:Eli Lilly & Co.,MMM:3M Co.,TXN:Texas Instruments Inc.,UTX:United Technologies Corp.,BA:Boeing Co.,BLS:BellSouth Corp.,GS:Goldman Sachs Group Inc.,LOW:Lowe's Cos.,DIS:Walt Disney Co.,UPS:United Parcel Service Inc. Cl B,WLP:WellPoint Inc.,VIA.B:Viacom Inc. Cl B,WAG:Walgreen Co.,FNM:Fannie Mae,FRE:Freddie Mac,BMY:Bristol-Myers Squibb Co.,DNA:Genentech Inc.,TGT:Target Corp.,WM:Washington Mutual Inc.,MCD:McDonald's Corp.,DD:E.I. DuPont de Nemours & Co.,DOW:Dow Chemical Co.,PRU:Prudential Financial Inc.,CAT:Caterpillar Inc.,ALL:Allstate Corp.,EXC:Exelon Corp.,LEH:Lehman Brothers Holdings Inc.,BUD:Anheuser-Busch Cos. Inc.,OXY:Occidental Petroleum Corp.,HAL:Halliburton Co.,BR:Burlington Resources Inc.,EMC:EMC Corp.,FDC:First Data Corp.,VLO:Valero Energy Corp.,STA:St. Paul Travelers Cos. Inc.,EMR:Emerson Electric Co.,SGP:Schering-Plough Corp.,NWSA:News Corp. Cl A,KRB:MBNA Corp.,GLW:Corning Inc.,FDX:FedEx Corp.,CAH:Cardinal Health Inc.,HON:Honeywell International Inc.,DVN:Devon Energy Corp.,CL:Colgate-Palmolive Co.,KMB:Kimberly-Clark Corp.,AET:Aetna Inc.,ADP:Automatic Data Processing Inc.,STI:SunTrust Banks Inc.,SO:Southern Co.,HIG:Hartford Financial Services Group Inc.,AA:Alcoa Inc.,BK:Bank of New York Co.,DUK:Duke Energy Corp.,BBT:BB&T Corp.,TXU:TXU Corp.,CCL:Carnival Corp.,ITW:Illinois Tool Works Inc.,LMT:Lockheed Martin Corp.,MET:MetLife Inc.,NCC:National City Corp.,BSX:Boston Scientific Corp.,ACL:Alcon Inc.">
+      <PARAM NAME="2:scroll"    VALUE="-1, 20">
+      <PARAM NAME="2:bgcolor"   VALUE="#E4E4E4">
+      <PARAM NAME="2:fgcolor"   VALUE="#000000">
+      <PARAM NAME="2:pscolor"   VALUE="#00AA00">
+      <PARAM NAME="2:ngcolor"   VALUE="#AA0000">
+      <PARAM NAME="2:hilight"   VALUE="#0000FF">
+      <PARAM NAME="2:font"      VALUE="Arial, 12">
+    </APPLET>
+    </div>
+  </div>
+  
+</div>
+<div id="Naviwrap">
+<!-- InstanceBeginEditable name="navigation" -->
+  <div id="navi">
+    <ul>
+      <li><a href="../index.cfm" title="Home"><span>Home</span></a></li>
+        <li><a href="../News/" title="News" class="select"><span >News</span></a></li>
+        <li><a href="../calendar/" title="Economic Calendar"><span>Economic Calendar</span></a></li>
+        <li><a href="../ForexEdu/" title="Forex Education"><span>Forex Education</span></a></li>
+        
+          <li><a href="../demo/" title="Free Demo Account" class="current"><span>Free Demo Account</span></a></li>
+        
+        <li><a href="liveaccount.cfm" title="Live Account"><span>Live Account</span></a></li>
+        <li><a href="tutorial.cfm" title="Platform Tutorials"><span>Platform Tutorials</span></a></li>
+        
+        <li><a href="../forexforums/globalinterfxforums.cfm" title="Forums"><span>Forums</span></a></li>
+        <li><a href="../contact/index.cfm" title="Contact Us"><span>Contact Us</span></a></li>
+    </ul>
+  </div>
+<!-- InstanceEndEditable -->
+</div>
+<div id="mainwrap">
+  
+  <!-- InstanceBeginEditable name="Main" -->
+  <div id="left">
+    <div id="bid_ask" class="bggold">
+      <h3 class="headh2">Live Bid &amp; Ask</h3>
+      <iframe src="http://webcharts.fxserver.com//pairs/activePairs.php?profile=CMSForexWebQuotes1-A" frameborder="0" width="189" height="345" scrolling="no"></iframe>
+    </div>
+    <p>&nbsp;</p>
+    
+    <div id="sxfx" class="boxGreyBGborder">
+      <h3 class="headh2">SXFX  Index</h3>
+      
+      <iframe border=0 marginWidth=0 marginHeight=0 frameBorder=0 scrolling=no  width='192.50000000000003px' height='231px' src='http://freeserv.dukascopy.com/sentiment/?p=0&w=175&c=2'></iframe>
+    </div>
+    <p>&nbsp;</p>
+  </div>
+  <div id="middle">
+    <div class="boxGreyBGborder">
+      
+      
+      
+      
+        <h3 class="headh2">Demo Account Sign Up &amp; Download Setup</h3>
+        <p>&nbsp;</p>
+<p>Please fill-out the information below in order to sign up for a Demo Account.<br />
+        </p>
+<p>&nbsp;</p>
+<p><strong>Remember:</strong> You need a valid e-mail address to receive an Activation 
+link & Download link from us via e-mail after you submit this form.</p>
+        <ol>
+          <li>After filling out and submitting this form,  you will receive an activation & a link from us via e-mail, click on the link to activate your Demo account, then log-in to our website as a Member.</li>
+          <li>After you login, click &quot;Download&quot; on the top of the page and follow the instructions to download the Platform to your desktop or to any location you choose in your computer local hard drive.</li>
+          <li>After download is done, the Registration form will appear. Fill out all fields of the registration form.</li>
+          <li>In the &quot;Account Type&quot; field, choose &quot;Standard&quot;</li>
+          <li>In the &quot;Currency&quot; field, choose &quot;USD&quot;</li>
+          <li>In the &quot;Leverage&quot; field, choose &quot;1:100&quot;</li>
+          <li>In the &quot;Deposit&quot; field, you can choose any amount you want between 3000 to 5000000 (we suggest that you choose any amount that equals the amount you will deposit to the Live Account in the future).</li>
+          <li>Check on &quot;I agree to subscribe to your newsletters&quot;, then click &quot;Next&quot;</li>
+          <li>A new window will appear, click &quot;Next&quot; and the last window will appear, click &quot;Finish&quot; 
+			and you're done!</li>
+        </ol>
+        <p>Next step, you need to setup your Trading Platform by inputting the indicators. We will show you how to input some popular indicators such as: SMA, Bollinger Bands, Fractal, Parabolic SAR, RSI, Stochastic Oscillator, ADX, MACD, Alligator...<br />
+        </p>
+        <p>&nbsp;</p>
+        <p class="error">
+          
+        </p>
+        <script type="text/javascript">
+			jQuery(function($){
+			   //$("#date").mask("99/99/9999");
+			   $("#phone").mask("(999) 999-9999");
+			   $("#mobile").mask("(999) 999-9999");
+			   $("#fax").mask("(999) 999-9999");
+			   //$("#tin").mask("99-9999999");
+			   //$("#ssn").mask("999-99-9999");
+			});
+        </script>
+        <form class="registerform" id="registerform" name="registerform" method="post" action="/demo/Index.cfm">
+          <fieldset class="fieldset1">
+          <legend id="test">Your Personal Information</legend>
+          <span id="sprytextfield1">
+          <label for="firstname">First Name *</label>
+          <input type="text" name="firstname" id="firstname" onChange="changeCase(this.form.firstname)" value="" />
+          <span class="textfieldRequiredMsg">First Name is required.</span></span>
+          <p><span id="sprytextfield2">
+            <label for="lastname">Last Name *</label>
+            <input type="text" name="lastname" id="lastname" onChange="changeCase(this.form.lastname)" value="" />
+            <span class="textfieldRequiredMsg">Last Name is required.</span></span></p>
+          <p>
+            <label for="company">Company</label>
+            <input type="text" name="company" id="company" onChange="changeCase(this.form.company)" value="" />
+          </p>
+          <p><span id="sprytextfield3">
+            <label for="address">Address *</label>
+            <input type="text" name="address" id="address" onChange="changeCase(this.form.address)" value="" />
+            <span class="textfieldRequiredMsg">Address is required.</span></span></p>
+          <p><span id="sprytextfield4">
+            <label for="city">City *</label>
+            <input type="text" name="city" id="city" onChange="changeCase(this.form.city)" value="" />
+            <span class="textfieldRequiredMsg">City is required.</span></span></p>
+          <p><span id="spryselect1">
+            <label for="state">State *</label>
+            <select name="state" id="state">
+              <option value="" >Choose a State</option>
+              
+                <option value="AK" >Alaska</option>
+              
+                <option value="AZ" >Arizona</option>
+              
+                <option value="AR" >Arkansas</option>
+              
+                <option value="CA" >California</option>
+              
+                <option value="CO" >Colorado</option>
+              
+                <option value="CT" >Connecticut</option>
+              
+                <option value="DE" >Delaware</option>
+              
+                <option value="DC" >District of Columbia</option>
+              
+                <option value="FL" >Florida</option>
+              
+                <option value="GA" >Georgia</option>
+              
+                <option value="HI" >Hawaii</option>
+              
+                <option value="ID" >Idaho</option>
+              
+                <option value="IL" >Illinois</option>
+              
+                <option value="IN" >Indiana</option>
+              
+                <option value="IA" >Iowa</option>
+              
+                <option value="KS" >Kansas</option>
+              
+                <option value="KY" >Kentucky</option>
+              
+                <option value="LA" >Louisiana</option>
+              
+                <option value="ME" >Maine</option>
+              
+                <option value="MD" >Maryland</option>
+              
+                <option value="MA" >Massachusetts</option>
+              
+                <option value="MI" >Michigan</option>
+              
+                <option value="MN" >Minnesota</option>
+              
+                <option value="MS" >Mississippi</option>
+              
+                <option value="MO" >Missouri</option>
+              
+                <option value="MT" >Montana</option>
+              
+                <option value="NE" >Nebraska</option>
+              
+                <option value="NV" >Nevada</option>
+              
+                <option value="NH" >New Hampshire</option>
+              
+                <option value="NJ" >New Jersey</option>
+              
+                <option value="NM" >New Mexico</option>
+              
+                <option value="NY" >New York</option>
+              
+                <option value="NC" >North Carolina</option>
+              
+                <option value="ND" >North Dakota</option>
+              
+                <option value="OH" >Ohio</option>
+              
+                <option value="OK" >Oklahoma</option>
+              
+                <option value="OR" >Oregon</option>
+              
+                <option value="PA" >Pennsylvania</option>
+              
+                <option value="RI" >Rhode Island</option>
+              
+                <option value="SC" >South Carolina</option>
+              
+                <option value="SD" >South Dakota</option>
+              
+                <option value="TN" >Tennessee</option>
+              
+                <option value="TX" >Texas</option>
+              
+                <option value="UT" >Utah</option>
+              
+                <option value="VT" >Vermont</option>
+              
+                <option value="VA" >Virginia</option>
+              
+                <option value="WA" >Washington</option>
+              
+                <option value="WV" >West Virginia</option>
+              
+                <option value="WI" >Wisconsin</option>
+              
+                <option value="WY" >Wyoming</option>
+              
+            </select>
+            <span class="selectRequiredMsg">Please select your State.</span></span></p>
+          <p><span id="sprytextfield5">
+            <label for="zip">Postal/Zip Code *</label>
+            <input type="text" name="zip" id="zip" value="" />
+            <span class="textfieldRequiredMsg">Zip Code is required.</span><span class="textfieldInvalidFormatMsg">Invalid! 5 digits Number.</span></span></p>
+          <p><span id="spryselect2">
+            <label for="country">Country *</label>
+            <select name="country" id="country">
+              <option value="" >Select One</option>
+              
+                <option value="AL" >Albania</option>
+              
+                <option value="DZ" >Algeria</option>
+              
+                <option value="AD" >Andorra</option>
+              
+                <option value="AG" >Anitqua</option>
+              
+                <option value="AN" >Antilles Netherland</option>
+              
+                <option value="AR" >Argentina</option>
+              
+                <option value="AM" >Armenia</option>
+              
+                <option value="AW" >Aruba</option>
+              
+                <option value="AU" >Australia</option>
+              
+                <option value="AT" >Austria</option>
+              
+                <option value="AZ" >Azerbaijan</option>
+              
+                <option value="BS" >Bahamas</option>
+              
+                <option value="BH" >Bahrain</option>
+              
+                <option value="BD" >Bangladesh</option>
+              
+                <option value="BB" >Barbados</option>
+              
+                <option value="BE" >Belgium</option>
+              
+                <option value="BZ" >Belize</option>
+              
+                <option value="BJ" >Benin</option>
+              
+                <option value="BM" >Bermuda</option>
+              
+                <option value="BT" >Bhutan</option>
+              
+                <option value="BO" >Bolivia</option>
+              
+                <option value="BA" >Bosnia-Herzegovina</option>
+              
+                <option value="BW" >Botswana</option>
+              
+                <option value="BR" >Brazil</option>
+              
+                <option value="VG" >British Virgin</option>
+              
+                <option value="BN" >Brunei Darussalam</option>
+              
+                <option value="BG" >Bulgaria</option>
+              
+                <option value="BF" >Burkina Faso</option>
+              
+                <option value="KH" >Cambodia</option>
+              
+                <option value="CM" >Cameroon</option>
+              
+                <option value="CA" >Canada</option>
+              
+                <option value="IC" >Canary Island</option>
+              
+                <option value="KY" >Cayman Island</option>
+              
+                <option value="CF" >Central African</option>
+              
+                <option value="TD" >Chad</option>
+              
+                <option value="CL" >Chile</option>
+              
+                <option value="CN" >China</option>
+              
+                <option value="TW" >Chinese Taipei</option>
+              
+                <option value="CO" >Colombia</option>
+              
+                <option value="CK" >Cook Islands</option>
+              
+                <option value="CR" >Costa Rica</option>
+              
+                <option value="HR" >Croatia</option>
+              
+                <option value="CY" >Cyprus</option>
+              
+                <option value="CZ" >Czech Republic</option>
+              
+                <option value="DK" >Denmark</option>
+              
+                <option value="DJ" >Djibouti</option>
+              
+                <option value="DM" >Dominica</option>
+              
+                <option value="DO" >Dominican Republic</option>
+              
+                <option value="TP" >East Timor</option>
+              
+                <option value="EC" >Ecuador</option>
+              
+                <option value="EG" >Egypt</option>
+              
+                <option value="SV" >El Salvador</option>
+              
+                <option value="GQ" >Equatorial Guinea</option>
+              
+                <option value="EE" >Estonia</option>
+              
+                <option value="ET" >Ethiopia</option>
+              
+                <option value="FO" >Faroe Islands</option>
+              
+                <option value="FJ" >Fiji Islands</option>
+              
+                <option value="FI" >Finland</option>
+              
+                <option value="FR" >France</option>
+              
+                <option value="GF" >French Guiana</option>
+              
+                <option value="GA" >Gabon Republic</option>
+              
+                <option value="GM" >Gambia</option>
+              
+                <option value="GE" >Georgia</option>
+              
+                <option value="DE" >Germany</option>
+              
+                <option value="GH" >Ghana</option>
+              
+                <option value="GI" >Gibraltar</option>
+              
+                <option value="GR" >Greece</option>
+              
+                <option value="GL" >Greenland</option>
+              
+                <option value="GD" >Grenada</option>
+              
+                <option value="GP" >Guadeloupe</option>
+              
+                <option value="GT" >Guatemala</option>
+              
+                <option value="GN" >Guinea</option>
+              
+                <option value="GY" >Guyana</option>
+              
+                <option value="HT" >Haiti</option>
+              
+                <option value="HN" >Honduras</option>
+              
+                <option value="HK" >Hong Kong</option>
+              
+                <option value="HU" >Hungary</option>
+              
+                <option value="IS" >Iceland</option>
+              
+                <option value="IN" >India</option>
+              
+                <option value="ID" >Indonesia</option>
+              
+                <option value="IE" >Ireland</option>
+              
+                <option value="IL" >Israel</option>
+              
+                <option value="IT" >Italy</option>
+              
+                <option value="JM" >Jamaica</option>
+              
+                <option value="JP" >Japan</option>
+              
+                <option value="JO" >Jordan</option>
+              
+                <option value="KZ" >Kazakhstan</option>
+              
+                <option value="KE" >Kenya</option>
+              
+                <option value="KW" >Kuwait</option>
+              
+                <option value="KG" >Kyrghyzstan</option>
+              
+                <option value="LA" >Laos</option>
+              
+                <option value="LV" >Latvia</option>
+              
+                <option value="LB" >Lebanon</option>
+              
+                <option value="LS" >Lesotho</option>
+              
+                <option value="LI" >Liechtenstein</option>
+              
+                <option value="LT" >Lithuania</option>
+              
+                <option value="LU" >Luxembourg</option>
+              
+                <option value="MO" >Macau</option>
+              
+                <option value="MK" >Macedonia</option>
+              
+                <option value="MG" >Madagascar</option>
+              
+                <option value="MW" >Malawi</option>
+              
+                <option value="MY" >Malaysia</option>
+              
+                <option value="MV" >Maldives</option>
+              
+                <option value="ML" >Mali</option>
+              
+                <option value="MT" >Malta</option>
+              
+                <option value="MQ" >Martinique</option>
+              
+                <option value="MR" >Mauritania</option>
+              
+                <option value="MU" >Mauritius</option>
+              
+                <option value="MX" >Mexico</option>
+              
+                <option value="MD" >Moldova</option>
+              
+                <option value="MC" >Monaco</option>
+              
+                <option value="MN" >Mongolia</option>
+              
+                <option value="MA" >Morocco</option>
+              
+                <option value="MZ" >Mozambique</option>
+              
+                <option value="NA" >Namibia</option>
+              
+                <option value="NR" >Nauru</option>
+              
+                <option value="NP" >Nepal</option>
+              
+                <option value="NL" >Netherlands</option>
+              
+                <option value="NC" >New Caledonia</option>
+              
+                <option value="NZ" >New Zealand</option>
+              
+                <option value="NI" >Nicaragua</option>
+              
+                <option value="NE" >Niger</option>
+              
+                <option value="NO" >Norway</option>
+              
+                <option value="OM" >Oman</option>
+              
+                <option value="PK" >Pakistan</option>
+              
+                <option value="PA" >Panama</option>
+              
+                <option value="PG" >Paqua New Guinea</option>
+              
+                <option value="PY" >Paraquay</option>
+              
+                <option value="PE" >Peru</option>
+              
+                <option value="PH" >Philippines</option>
+              
+                <option value="PL" >Poland</option>
+              
+                <option value="PT" >Portugal</option>
+              
+                <option value="QA" >Qatar</option>
+              
+                <option value="RE" >Reunion Island</option>
+              
+                <option value="RO" >Romania</option>
+              
+                <option value="RU" >Russia</option>
+              
+                <option value="RW" >Rwanda</option>
+              
+                <option value="WS" >Samoa (Western)</option>
+              
+                <option value="SM" >San Marino</option>
+              
+                <option value="SA" >Saudi Arabia</option>
+              
+                <option value="SN" >Senegal</option>
+              
+                <option value="YU" >Serbia and Montenegro</option>
+              
+                <option value="SC" >Seychelles Republic</option>
+              
+                <option value="SL" >Sierra Leone</option>
+              
+                <option value="SG" >Singapore</option>
+              
+                <option value="SK" >Slovak Republic</option>
+              
+                <option value="SI" >Slovenia</option>
+              
+                <option value="SB" >Solomon Islands</option>
+              
+                <option value="SO" >Somali Democratic Republic</option>
+              
+                <option value="ZA" >South Africa</option>
+              
+                <option value="KR" >South Korea</option>
+              
+                <option value="ES" >Spain</option>
+              
+                <option value="LK" >Sri Lanka</option>
+              
+                <option value="KN" >St. Kitts</option>
+              
+                <option value="LC" >St. Lucia</option>
+              
+                <option value="PM" >St. Pierre</option>
+              
+                <option value="VC" >St. Vincent</option>
+              
+                <option value="SR" >Surinam</option>
+              
+                <option value="SZ" >Swaziland</option>
+              
+                <option value="SE" >Sweden</option>
+              
+                <option value="CH" >Switzerland</option>
+              
+                <option value="TJ" >Tadjikistan</option>
+              
+                <option value="PF" >Tahiti</option>
+              
+                <option value="TZ" >Tanzania</option>
+              
+                <option value="TH" >Thailand</option>
+              
+                <option value="TG" >Togo</option>
+              
+                <option value="TO" >Tonga</option>
+              
+                <option value="TT" >Trinidad</option>
+              
+                <option value="TN" >Tunisia</option>
+              
+                <option value="TR" >Turkey</option>
+              
+                <option value="TM" >Turkmenistan</option>
+              
+                <option value="UG" >Uganda</option>
+              
+                <option value="UA" >Ukraine</option>
+              
+                <option value="AE" >United Arab Emirates</option>
+              
+                <option value="UK" >United Kingdom</option>
+              
+                <option value="US" >United State of America</option>
+              
+                <option value="US" >United States</option>
+              
+                <option value="UY" >Uruguay</option>
+              
+                <option value="UZ" >Uzbekistan</option>
+              
+                <option value="VU" >Vanuatu</option>
+              
+                <option value="VA" >Vatican City</option>
+              
+                <option value="VE" >Venezuela</option>
+              
+                <option value="VN" >Vietnam</option>
+              
+                <option value="YE" >Yemen</option>
+              
+                <option value="CD" >Zaire</option>
+              
+                <option value="ZM" >Zambia</option>
+              
+            </select>
+            <span class="selectRequiredMsg">Please select your country.</span></span></p>
+          <p><span id="sprytextfield6">
+            <label for="phone">Phone Number *</label>
+            <input type="text" name="phone" id="phone" value="" />
+            <span class="textfieldRequiredMsg">Phone Number is required.</span><span class="textfieldInvalidFormatMsg">Format "(555) 555-5555".</span></span></p>
+          <p>
+            <label for="mobile">Mobile Number</label>
+            <input type="text" name="mobile" id="mobile" value="" />
+          </p>
+          <p>
+            <label for="fax">Fax Number</label>
+            <input type="text" name="fax" id="fax" value="" />
+          </p>
+          <p><span id="sprytextfield7">
+            <label for="email">Email Address *</label>
+            <input type="text" name="email" id="email" value="" />
+            <span class="textfieldRequiredMsg">A value is required.</span><span class="textfieldInvalidFormatMsg">Invalid email address.</span></span></p>
+          <p>
+            <label for="newsletter"></label>
+            <input name="newsletter" type="checkbox" class="newsletter" id="newsletter" value="1"   />          
+          I'd like to subscribe to the GlobalInterFX Newsletter. </p>
+          </fieldset>
+          <fieldset class="fieldset1">
+          <legend>Login Information</legend>
+          <p>
+            
+          </p>
+          <p><span id="sprytextfield8">
+            <label for="loginname">Choose Your Login Name *</label>
+            <input type="text" name="loginname" id="loginname" value="" />
+            <span class="textfieldRequiredMsg">Login Name is required.</span></span> </p>
+          <p><span id="sprypassword1">
+            <label for="password1">Choose your password *</label>
+            <input type="password" name="password1" id="password1" />
+            <span class="passwordRequiredMsg">Password is required.</span> <span class="passwordMinCharsMsg">The minimum number of characters not met.</span> <span class="passwordMaxCharsMsg">The maximum number of characters exceeded.</span> <span class="passwordInvalidStrengthMsg">The password strength condition not met.</span> <span class="passwordCustomMsg">User defined condition not met.</span> </span></p>
+          <p><span id="spryconfirm1">
+            <label for="confirm1">Re-type your password *</label>
+            <input type="password" name="confirm1" id="confirm1" />
+            <span class="confirmRequiredMsg">Re-type password is required.</span> <span class="confirmInvalidMsg">The password doesn't match</span> </span> </p>
+          <p><span id="sprysecuritycode">
+            <label for="securitycode">Security Code</label>
+            <input type="hidden" name="securitycode" id="securitycode" value="35ap" />
+            <img src="/CFFileServlet/_cf_captcha/_captcha_img-5261241846624973948.png" alt="" height="35" width="120" />
+
+            <span class="textfieldRequiredMsg">A value is required.</span></span></p>
+          <p><span id="spryconfirm2">
+            <label for="confirm2">Enter Security Code *</label>
+            <input type="text" name="confirm2" id="confirm2" />
+            <span class="confirmRequiredMsg">Security Code is required.</span> <span class="confirmInvalidMsg">The security code doesn't match</span> </span> </p>
+          <input name="date" type="hidden" id="date" value="{ts '2011-09-09 03:21:29'}" />
+          <input name="active" type="hidden" id="active" value="0" />
+          </p>
+          <p align="center">
+            <input type="submit" name="submit" id="submit" value="Register" />
+          </p>
+          </fieldset>
+        </form>
+      
+      <p>&nbsp;</p>
+    </div>
+  </div>
+  <div id="right">
+    <div id="latestnews" class="bggold">
+      <h3 class="headh2">Why Forex?</h3>
+      <p>The Foreign Exchange market has become the world's largest financial market by offering individual retail investors access to the same 24 hour Interbank market and spreads as large financial institutions. Self-Directed traders gain access to the following through the global forex markets.</p>
+      <ul>
+        <li>World's most active and liquid market with current estimates exceeding U.S. $3.2 trillion in daily volume.</li>
+        <li>Forex trades around the clock, so you can respond to breaking news immediately.</li>
+        <li>Trend patterns are strong - recognizable and clearly-defined technical applications - comparable to those found in stock and futures trading.</li>
+        <li>Profit opportunities exist in any market condition. As with all investments there is a significant risk of loss in trading off exchange foreign currency transactions.</li>
+        <li>Higher leverage, lower margin rates, and tighter dealing spreads depending upon an investor's appetite for risk.</li>
+        <li>Once available only to banks, hedge funds, major currency dealers and the occasional high net worth individual speculator, forex markets are now easily accessible to retail investors and traders.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ClearRegion"></div>
+  <!-- InstanceEndEditable --></div>
+<div id="footerwrap">
+  <div id="fwrap">
+    <div id="copyright">
+    <p>Copyright &copy; 2011 all right reserved - GlobalInterFX.com</p>
+    </div>
+    <div id="credit">
+      <p><a href="../">Home</a> |<a href="../News/"> News</a> | <a href="../calendar/">Economic Calendar</a> | <a href="../ForexEdu/">Forex Education</a> | <a href="../demo/">Free Demo Account</a> | <a href="liveaccount.cfm">Live Account</a> | <a href="tutorial.cfm">Flatform Tutorials</a> | <a href="../forexforums/globalinterfxforums.cfm">Forums</a> | <a href="../contact/">Contact Us</a></p>
+      <p><a target="_blank" href="http://www.dukascopy.com/ad.php?ap=free1&tp=/"><img src="http://freeserv.dukascopy.com/advert/adControl.php" border="0" align="left"></a>Dukascopy: Swiss interbank <a href="http://www.dukascopy.com" target="_blank">forex</a> <a target="_blank" href="http://www.dukascopy.com/swiss/english/forex/trading/">broker</a> provides best spreads, marketplace and highest liquidity for on-line <a target="_blank" href="http://www.dukascopy.com/swiss/english/forex/trading/">forex</a> trading</p>
+    </div>
+  </div>
+</div>
+</body>
+<!-- InstanceEnd --></html>

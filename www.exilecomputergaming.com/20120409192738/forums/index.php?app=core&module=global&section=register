@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+	<html lang="en"  xmlns:fb="http://www.facebook.com/2008/fbml">
+	<head>
+		<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js"></script>
+<script type="text/javascript" src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_cache/Platform.js"></script>
+		<meta charset="UTF-8" />
+		<title>Registration Form - Exile Computer Gaming</title>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<link rel="shortcut icon" href='http://www.exilecomputergaming.com/forums/favicon.ico' />
+		<link rel="image_src" href='http://www.exilecomputergaming.com/forums/public/style_images/brave/meta_image.png' />
+		<script type='text/javascript'>
+		//<![CDATA[
+			jsDebug			= 0; /* Must come before JS includes */
+			USE_RTE			= 1;
+			DISABLE_AJAX	= parseInt(0); /* Disables ajax requests where text is sent to the DB; helpful for charset issues */
+			inACP			= false;
+			var isRTL		= false;
+			var rtlIe		= '';
+			var rtlFull		= '';
+		//]]>
+		</script>
+		
+	
+				
+	
+
+				
+	
+
+				
+	
+
+				
+	
+
+				
+	
+
+				
+	
+
+				
+	
+
+				
+	
+	
+		<link rel="stylesheet" type="text/css" media='screen,print' href="http://www.exilecomputergaming.com/forums/public/min/index.php?ipbv=5c668b9a1a37f382f987e4f6dbbdca99&amp;f=public/style_css/css_14/skinbox.css,public/style_css/css_14/calendar_select.css,public/style_css/css_14/ipb_ckeditor.css,public/style_css/css_14/ipb_common.css,public/style_css/css_14/ipb_editor.css,public/style_css/css_14/ipb_login_register.css,public/style_css/css_14/ipb_styles.css,public/style_css/css_14/ipshoutbox.css" />
+	
+
+<!--[if lte IE 7]>
+	<link rel="stylesheet" type="text/css" title='Main' media="screen" href="http://www.exilecomputergaming.com/forums/public/style_css/css_14/ipb_ie.css" />
+<![endif]-->
+<!--[if lte IE 8]>
+	<style type='text/css'>
+		.ipb_table { table-layout: fixed; }
+		.ipsLayout_content { width: 99.5%; }
+	</style>
+<![endif]-->
+
+	<style type='text/css'>
+		img.bbc_img { max-width: 100% !important; }
+	</style>
+<style type="text/css">
+	
+#ipboard_body .main_width, .width, .wrapper { width: 100% !important; min-width: 1280px !important; }
+.sb-avatar-frame, .sb-avatar-frame img { width: 40px; height: 40px; }
+.sb-avatar-frame-in-forums, .sb-avatar-frame-in-forums img { width: 40px; height: 40px; }
+.sb-avatar-frame-in-topics, .sb-avatar-frame-in-topics img { width: 40px; height: 40px; }
+
+</style>
+	
+		
+			<meta name="robots" content="noindex" />
+		
+		
+		
+	
+
+		
+			<meta name="identifier-url" content="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;amp;module=global&amp;amp;section=register" />
+		
+		
+			<meta property="og:url" content="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;amp;module=global&amp;amp;section=register" />
+		
+		
+	
+
+		<meta property="og:title" content="Registration Form"/>
+		<meta property="og:site_name" content="Exile Computer Gaming"/>
+		<meta property="og:image" content="http://www.exilecomputergaming.com/forums/public/style_images/brave/meta_image.png"/>
+		<meta property="og:type" content="article" />
+		
+		
+		<script type='text/javascript' src="http://www.exilecomputergaming.com/forums/public/style_images/brave/js/ipbforumskins.js"></script>
+		
+		<script type='text/javascript' src='http://www.exilecomputergaming.com/forums/public/min/index.php?ipbv=5c668b9a1a37f382f987e4f6dbbdca99&amp;g=js'></script>
+	
+	<script type='text/javascript' src='http://www.exilecomputergaming.com/forums/public/min/index.php?ipbv=5c668b9a1a37f382f987e4f6dbbdca99&amp;charset=UTF-8&amp;f=public/js/ipb.js,cache/lang_cache/1/ipb.lang.js,public/js/ips.hovercard.js,public/js/ips.quickpm.js,public/js/ips.register.js' charset='UTF-8'></script>
+
+
+	
+		
+			
+			
+				<link rel="alternate" type="application/rss+xml" title="Community Calendar" href="http://www.exilecomputergaming.com/forums/rss/calendar/1-community-calendar/" />
+			
+			
+			
+		
+	
+
+	
+
+
+
+		
+		<script type='text/javascript'>
+	//<![CDATA[
+		/* ---- URLs ---- */
+		ipb.vars['base_url'] 			= 'http://www.exilecomputergaming.com/forums/index.php?s=alexa=bdf3fb2a499236f55d431431c1a2cdf0_session&';
+		ipb.vars['board_url']			= 'http://www.exilecomputergaming.com/forums';
+		ipb.vars['img_url'] 			= "http://www.exilecomputergaming.com/forums/public/style_images/brave";
+		ipb.vars['loading_img'] 		= 'http://www.exilecomputergaming.com/forums/public/style_images/brave/loading.gif';
+		ipb.vars['active_app']			= 'core';
+		ipb.vars['upload_url']			= 'http://www.exilecomputergaming.com/forums/uploads';
+		/* ---- Member ---- */
+		ipb.vars['member_id']			= parseInt( 0 );
+		ipb.vars['is_supmod']			= parseInt( 0 );
+		ipb.vars['is_admin']			= parseInt( 0 );
+		ipb.vars['secure_hash'] 		= 'bb2fe024f8a71424996db6d9af08c1fc';
+		ipb.vars['session_id']			= 'alexa=bdf3fb2a499236f55d431431c1a2cdf0_session';
+		ipb.vars['twitter_id']			= 0;
+		ipb.vars['fb_uid']				= 0;
+		ipb.vars['auto_dst']			= parseInt(  );
+		ipb.vars['dst_in_use']			= parseInt(  );
+		ipb.vars['is_touch']			= false;
+		ipb.vars['member_group']		= {"g_mem_info":"1"}
+		/* ---- cookies ----- */
+		ipb.vars['cookie_id'] 			= '';
+		ipb.vars['cookie_domain'] 		= '.exilecomputergaming.com';
+		ipb.vars['cookie_path']			= '/';
+		/* ---- Rate imgs ---- */
+		ipb.vars['rate_img_on']			= 'http://www.exilecomputergaming.com/forums/public/style_images/brave/star.png';
+		ipb.vars['rate_img_off']		= 'http://www.exilecomputergaming.com/forums/public/style_images/brave/star_off.png';
+		ipb.vars['rate_img_rated']		= 'http://www.exilecomputergaming.com/forums/public/style_images/brave/star_rated.png';
+		/* ---- Uploads ---- */
+		ipb.vars['swfupload_swf']		= 'http://www.exilecomputergaming.com/forums/public/js/3rd_party/swfupload/swfupload.swf';
+		ipb.vars['swfupload_enabled']	= true;
+		ipb.vars['use_swf_upload']		= ( '' == 'flash' ) ? true : false;
+		ipb.vars['swfupload_debug']		= false;
+		/* ---- other ---- */
+		ipb.vars['highlight_color']     = "#ade57a";
+		ipb.vars['charset']				= "UTF-8";
+		ipb.vars['seo_enabled']			= 1;
+		
+		ipb.vars['seo_params']			= {"start":"-","end":"\/","varBlock":"\/page__","varSep":"__"};
+		
+		/* Templates/Language */
+		ipb.templates['inlineMsg']		= "";
+		ipb.templates['ajax_loading'] 	= "<div id='ajax_loading'><img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/ajax_loading.gif' alt='" + ipb.lang['loading'] + "' /></div>";
+		ipb.templates['close_popup']	= "<img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/close_popup.png' alt='x' />";
+		ipb.templates['rss_shell']		= new Template("<ul id='rss_menu' class='ipbmenu_content'>#{items}</ul>");
+		ipb.templates['rss_item']		= new Template("<li><a href='#{url}' title='#{title}'>#{title}</a></li>");
+		
+		ipb.templates['autocomplete_wrap'] = new Template("<ul id='#{id}' class='ipb_autocomplete' style='width: 250px;'></ul>");
+		ipb.templates['autocomplete_item'] = new Template("<li id='#{id}' data-url='#{url}'><img src='#{img}' alt='' class='ipsUserPhoto ipsUserPhoto_mini' />&nbsp;&nbsp;#{itemvalue}</li>");
+		ipb.templates['page_jump']		= new Template("<div id='#{id}_wrap' class='ipbmenu_content'><h3 class='bar'>Jump to page</h3><p class='ipsPad'><input type='text' class='input_text' id='#{id}_input' size='8' /> <input type='submit' value='Go' class='input_submit add_folder' id='#{id}_submit' /></p></div>");
+		ipb.templates['global_notify'] 	= new Template("<div class='popupWrapper'><div class='popupInner'><div class='ipsPad'>#{message} #{close}</div></div></div>");
+		
+		
+		ipb.templates['header_menu'] 	= new Template("<div id='#{id}' class='ipsHeaderMenu boxShadow'></div>");
+		
+		Loader.boot();
+	//]]>
+	</script>
+	</head>
+	<body id='ipboard_body' class=" feature-background_picker-on feature-backgrounds_in_dropdown-off feature-backgrounds_in_balloon-on feature-backgrounds_in_overlay-off">
+		<p id='content_jump' class='hide'><a href='#j_content' title='Jump to content' accesskey='m'>Jump to content</a></p>
+        
+        <div id="bg-top"><div id="bg-left"><div id="bg-right"><div id="bg-bottom">
+		<div class="width">
+		<div class="border-left"><div class="border-right">
+        
+        <div id='ipbwrapper'>
+        	<div class="coolbar"></div>
+            
+            <!-- ::: TOP BAR: Sign in / register or user drop down and notification alerts ::: -->			
+            
+                
+            <!-- ::: NAVIGATION BREADCRUMBS ::: -->
+
+            <div id='secondary_navigation' class='clearfix'>
+            
+                <ol class='breadcrumb top ipsList_inline left' id='breadcrumb'>
+                                        <li itemscope itemtype="http://data-vocabulary.org/Breadcrumb" class='first'>
+                            <a href='http://www.exilecomputergaming.com/forums/' itemprop="url">
+                                <span itemprop="title">Exile Computer Gaming</span>
+                            </a>
+                        </li>
+                        
+                    
+                        <li itemscope itemtype="http://data-vocabulary.org/Breadcrumb" >
+                             <span itemprop="title">Registration Form</span>
+                        </li>
+                        
+                    
+                </ol>
+                
+                <ul id='secondary_links' class='ipsList_inline right'>
+                    
+                    <li><a href='http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=search&amp;do=viewNewContent&amp;search_app=forums' accesskey='2'>View New Content</a></li>
+                    
+                    <li><a href="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=navigation&amp;inapp=core" rel="quickNavigation" accesskey='9' id='quickNavLaunch' title=''><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/clear.gif" alt="" data-tooltip="Open Quick Navigation" /></a></li>
+                    
+                </ul>
+            
+            </div>
+            
+            <!-- ::: BRANDING STRIP: Logo and search box ::: -->
+			<div id='branding'><div id='branding_left'><!-- div id='branding_right' -->
+            
+            	<div id='user_navigation' class='not_logged_in'>
+                        
+                        <ul class='ipsList_inline'>
+                            <li>
+                                <span class='services'>
+                                    
+                                        <a href='http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=login&amp;serviceClick=facebook'><img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/loginmethods/facebook.png' alt='Log in with Facebook' /></a>
+                                    
+                                    
+                                        <a href='http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=login&amp;serviceClick=twitter'><img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/loginmethods/twitter.png' alt='Log in with Twitter' /></a>
+                                    
+                                    
+                                </span>
+                                <a href='http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=login' title='Sign In' id='sign_in'><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/user_login.png" alt="" /> Sign In</a>
+                            </li>
+                            <li>
+                                <a href="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=register" title='Create Account' id='register_link'><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/user_register.png" alt="" /> Create Account</a>
+                            </li>
+                        </ul>
+                    </div>
+            
+                <div id='logo'>
+                    
+                        <a href='http://www.exilecomputergaming.com/forums' title='Go to community index' rel="home" accesskey='1'><img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/logo.png' alt='Logo' /></a>
+                    
+                </div>
+			</div></div></div>
+            <div id='nav_wrap' class='clearfix'>
+			<ul>
+<li id="nav_backgrounds" class="right" data-target-domballoon="bgpicker"><a href="#"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_custom/switch.png" /></a></li><div id="ptBackgroundPicker" data-domballoon="bgpicker"><div>
+	<h3>Choose a background</h3>
+	
+		<a id="bg-bg1" href="http://www.exilecomputergaming.com/forums/public/style_images/brave/_bgs/bg1.png" class="select_background" data-background 
+      data-background-repeat="no-repeat" data-background-attachment="scroll"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_cache/switcher.6dacfd3d7d262a2a2c3abc7a3c80d1b8.jpg" /></a>
+	
+
+		<a id="bg-bg2" href="http://www.exilecomputergaming.com/forums/public/style_images/brave/_bgs/bg2.png" class="select_background" data-background 
+      data-background-repeat="no-repeat" data-background-attachment="scroll"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_cache/switcher.58c11872cc7ef61f5af8d5d75fc5242f.jpg" /></a>
+	
+
+		<a id="bg-bg3" href="http://www.exilecomputergaming.com/forums/public/style_images/brave/_bgs/bg3.png" class="select_background" data-background 
+      data-background-repeat="no-repeat" data-background-attachment="scroll"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_cache/switcher.b8b54e2d5403bb64d4fe34a54a877e41.jpg" /></a>
+	
+	<!-- Irrelevant here
+	<h3>Or put your own</h3>
+	<div id="putyourown">
+		<form>
+			<input type="text" class="input_text" size="40" name="url" placeholder="URL of your background..." />
+			<input type="submit" class="input_submit" value="Set" />
+		</form>
+	</div>
+	-->
+</div></div>
+</ul>
+
+<!-- Useless here
+<div id="background"></div>
+<div id="background-above"></div>
+-->
+            
+		<!-- ::: APPLICATION TABS ::: -->
+		<div id='primary_nav' class='clearfix'>
+                <ul class='ipsList_inline' id='community_app_menu'>
+                    
+                        <li id='nav_home' class='left'><a href='http://www.exilecomputergaming.com' title='Homepage' rel="home">Home</a></li>
+                    
+                    
+                            	
+		
+			
+				
+										
+				
+
+										
+				
+			
+			
+		
+
+			
+				
+																<li id='nav_menu_1' class="left skip_moremenu ">
+							<a id='nav_menu_1_trigger' href='http://www.exilecomputergaming.com/Sponsors' title='Exile Sponsors Current &amp; Past' >Exile Sponsors <span class='dropdownIndicator'></span></a>
+							<div id='nav_menu_1_menucontent' class='submenu_container clearfix boxShadow' style='display: none'>
+									<div class="left">
+										<ul class="submenu_links">
+											
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/Pastime' title='' >Pastime Legends</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/Grimfoe' title='' >Grimfoe Games</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/RedBull' title='' >Red Bull</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/Aarons' title='' >Aarons</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/Gameskulls' title='' >Gameskulls</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/Albany%20Devils' title='' >Albany Devils</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/SilverStone' title='' >Silverstone</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/Thermaltake' title='' >ThermalTake</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/Tt%20eSPORTS' title='' >TT eSports</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsors/CyDimRuide' title='' >Cy-Dim-Ru-Ide</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Sponsor-Info' title='' >To Sponsor Exile</a></li>
+											
+										</ul>
+									</div>
+								</div>
+								<script type='text/javascript'>
+									document.observe("dom:loaded", function(){
+										//$('content').insert( $('nav_menu_1_menucontent').remove() );
+										
+										new ipb.Menu( $('nav_menu_1_trigger'), $('nav_menu_1_menucontent'), { eventType: 'mouseover', closeOnMouseout: 'nav_menu_1' } );
+									});
+								</script>
+							
+						</li>
+				
+
+										
+				
+			
+			<li id='nav_app_gallery' class="left "><a href='http://www.exilecomputergaming.com/forums/gallery/' title='Go to Photo Gallery' >Photo Gallery</a></li>
+		
+
+			
+				
+										
+				
+
+										
+				
+			
+			<li id='nav_app_forums' class="left "><a href='http://www.exilecomputergaming.com/forums/' title='Go to Forums' >Forums</a></li>
+		
+
+			
+				
+										
+				
+
+																<li id='nav_menu_2' class="left skip_moremenu ">
+							<a id='nav_menu_2_trigger' href='http://www.exilecomputergaming.com/Exile-XII' title='ExileComputerGaming&#39;s 2012 Events' >2012 Events <span class='dropdownIndicator'></span></a>
+							<div id='nav_menu_2_menucontent' class='submenu_container clearfix boxShadow' style='display: none'>
+									<div class="left">
+										<ul class="submenu_links">
+											
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Events/GrimLAN-I' title='' >GrimLAN I (Completed)</a></li>
+											
+
+												<li class='submenu_li'><a href='Working Title LAN' title='' >Working Title LAN</a></li>
+											
+
+												<li class='submenu_li'><a href='http://www.exilecomputergaming.com/Events/ExileLAN_XII' title='' >Exile XII (Sept 15-16)</a></li>
+											
+										</ul>
+									</div>
+								</div>
+								<script type='text/javascript'>
+									document.observe("dom:loaded", function(){
+										//$('content').insert( $('nav_menu_2_menucontent').remove() );
+										
+										new ipb.Menu( $('nav_menu_2_trigger'), $('nav_menu_2_menucontent'), { eventType: 'mouseover', closeOnMouseout: 'nav_menu_2' } );
+									});
+								</script>
+							
+						</li>
+				
+			
+			<li id='nav_app_nexus' class="left "><a href='http://www.exilecomputergaming.com/forums/store/' title='Go to Tickets / Store' >Tickets / Store</a></li>
+		
+	
+	
+		
+						
+		
+
+						
+		
+	
+                        
+		    <!-- li id="nav_more" data-dropdown>
+			<a href="#">More <img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_custom/dropdown_arrow.png" alt="" /></a>
+			<ul>
+				<li><a href="http://www.twitter.com/username"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_custom/icon-social_twitter.png" alt="" /> Follow Us on Twitter</a></li>
+				<li><a href="http://www.facebook.com/page"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_custom/icon-social_facebook.png" alt="" /> Like Us on Facebook</a></li>
+				<li><a href="http://www.youtube.com/page"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_custom/icon-social_youtube.png" alt="" /> Subscribe on Youtube</a></li>
+			</ul>
+	            </li -->
+                    <li id='nav_other_apps' style='display: none'>
+                        <a href='#' class='ipbmenu' id='more_apps'>More <img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/useropts_arrow.png' /></a>
+                    </li>
+                </ul>
+			<script type='text/javascript'>
+				// if( $('primary_nav') ){ ipb.global.activateMainMenu(); }
+			</script>
+		</div>	
+            </div>
+            <div class='coolbar2'></div>
+			
+			<!-- ::: MAIN CONTENT AREA ::: -->
+			<div id='content' class='clearfix'>
+				<!-- ::: CONTENT ::: -->
+				<noscript>
+					<div class='message error'>
+						<strong>Javascript Disabled Detected</strong>
+						<p>You currently have javascript disabled. Several functions may not work. Please re-enable javascript to access full functionality.</p>
+					</div>
+					<br />
+				</noscript>
+
+				
+				
+<script type='text/javascript'>
+//<![CDATA[
+	ipb.register.inSection = "mainform";
+	ipb.register.nameMaxLength = "26";
+	ipb.register.allowedChars = "";
+	ipb.templates['accept'] = "&nbsp;<span id='[id]_msg' class='reg_msg reg_accept' style='display: none'><img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/accept.png' alt='' /> [msg]</span>";
+	ipb.templates['error'] = "&nbsp;<span id='[id]_msg' class='reg_msg reg_error' style='display: none'><img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/exclamation.png' alt='' /> [msg]</span>";
+//]]>
+</script>
+<div id='register_form'>
+	<!--<h1 class='ipsType_pagetitle'>Join Our Community</h1>-->
+	<div class='ipsSteps clearfix'>
+	<ul>
+		
+		<li class='ipsSteps_active'>
+			<strong class='ipsSteps_title'>Step 1</strong>
+			<span class='ipsSteps_desc'>Your Account</span>
+			<span class='ipsSteps_arrow'>&nbsp;</span>
+			<!--Don't delete: 1-->
+		</li>
+		<li class=''>
+			<strong class='ipsSteps_title'>Step 2</strong>
+			<span class='ipsSteps_desc'>Confirmation</span>
+			<span class='ipsSteps_arrow'>&nbsp;</span>
+		</li>
+	</ul>
+</div>
+<br />
+	
+	<form action="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=register" method="post" name="REG" id='register'>
+		<input type="hidden" name="termsread" value="1" />
+		<input type="hidden" name="agree_to_terms" value="1" />
+		<input type="hidden" name="do" value="process_form" />
+		<input type="hidden" name="coppa_user" value="" />
+		<input type='hidden' name='nexus_pass' value='1' />
+		<input type='hidden' name='time_offset' id='auto_time_offset' value='0' />
+		<input type='hidden' name='dst' id='auto_dst' value='0' />
+		
+		<h3 class='maintitle'>
+			Join Our Community
+		</h3><div class='border'>
+		<div class='ipsBox removeDefault'>
+		
+			<div class='ipsBox_container ipsPad'>
+			<div class='resize_form'>
+				<div class='ipsBox_container ipsBox_notice ipsForm ipsForm_horizontal' id='external_services'>
+						<strong class='ipsField_title' id='save_time'>Want to save time?</strong>
+						<div class='ipsField_content'>
+							<ul class='ipsList_inline'>
+								
+									<li><a href="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=login&amp;serviceClick=facebook"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/facebook_login.png" alt="" /></a></li>
+								
+								
+									<li><a href="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=login&amp;serviceClick=twitter"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/twitter_login.png" alt="" /></a></li>
+								
+							</ul>
+						</div>
+					</div>
+			
+				
+				<fieldset>
+					<ul class='ipsForm ipsForm_horizontal'>
+						<li class='ipsField'>
+							<p class='ipsField_content'>
+								<span class='ipsForm_required ipsType_smaller'>* Required Information</span>
+							</p>
+						</li>
+						<li class='ipsField clear '>
+							<label for='display_name' class='ipsField_title'>Username <span class='ipsForm_required'>*</span></label>
+							<p class='ipsField_content'>
+								<input type='text' class='input_text' id='display_name' size='45' maxlength='26' value='' name='members_display_name' /><br />
+								<span class='desc primary lighter'>
+									
+									Between 3 and 26 characters
+								</span>
+							</p>
+						</li>
+						<li class='ipsField clear '>
+							<label for='email_1' class='ipsField_title'>E-mail Address <span class='ipsForm_required'>*</span></label>
+							<p class='ipsField_content'>
+								<input type='text' id='email_1' class='input_text email' size='45' maxlength='150' name='EmailAddress' value='' /><br />
+								
+							</p>
+						</li>		
+						<li class='ipsField clear '>
+							<label for='password_1' class='ipsField_title'>Password <span class='ipsForm_required'>*</span></label>
+							<p class='ipsField_content'>
+								<input type='password' id='password_1' class='input_text password' size='45' maxlength='32' value='' name='PassWord' /><br />
+								<span class='desc lighter'>Between 3 and 32 characters</span>
+							</p>
+						</li>
+						<li class='ipsField clear'>
+							<label for='password_2' class='ipsField_title'>Confirm Password <span class='ipsForm_required'>*</span></label>
+							<p class='ipsField_content'>
+								<input type='password' id='password_2' class='input_text password' size='45' maxlength='32' value='' name='PassWord_Check' /><br />
+							</p>
+						</li>
+					</ul>
+				</fieldset>
+								
+				
+				<hr />
+				<fieldset id='q_n_a'>	
+	<input type="hidden" name="qanda_id" value="4" />
+	<ul class='ipsForm ipsForm_horizontal'>
+		<li class='ipsField'>
+			<label for='qna' class='ipsField_title'>Registration Question <span class='ipsForm_required'>*</span></label>
+			<div class='ipsField_content'>
+				<strong>What is seven minus four?</strong><br />
+				<input type="text" class='input_text' size="45" maxlength="100" value="" name="qa_answer" id='qna' tabindex='0' /><br />
+				<span class='desc lighter'>This helps to protect us against spammers.</span>
+			</div>
+		</li>
+	</ul>
+</fieldset>
+				<fieldset id='captcha' class='recaptcha'>
+	<ul class='ipsForm ipsForm_horizontal'>
+		<li class='ipsField'>
+			<label class='ipsField_title'>Security Check <span class='ipsForm_required'>*</span></label>
+			<div class='ipsField_content'>
+				<script type='text/javascript'>
+						var RecaptchaOptions = { 
+												lang : 'en',
+												theme : 'blackglass'
+												};
+					</script><script type="text/javascript" src="http://www.google.com/recaptcha/api/challenge?k=6LcpWAMAAAAAAA4klDtDNuDH6LsGgBX5mBoJ3naK"></script>
+					<noscript>
+					<iframe src="http://www.google.com/recaptcha/api/noscript?k=6LcpWAMAAAAAAA4klDtDNuDH6LsGgBX5mBoJ3naK" height="300" width="500" frameborder="0"></iframe><br/>
+					<textarea name="recaptcha_challenge_field" rows="3" cols="40"></textarea>
+					<input type="hidden" name="recaptcha_response_field" value="manual_challenge"/>
+					</noscript>
+			</div>
+		</li>
+	</ul>
+</fieldset>
+				<hr />
+				<fieldset>
+					<ul class='ipsForm ipsForm_horizontal'>
+						<li class='ipsField clear ipsField_checkbox'>
+							<input type="checkbox" name="allow_admin_mail" id="allow_admin_mail" value="1" class="input_check" checked='checked' />
+							<p class='ipsField_content'>
+								<label for='allow_admin_mail'>Receive email from administrators</label>
+							</p>
+						</li>
+						<li class='ipsField clear ipsField_checkbox'>
+							<input type='checkbox' name='agree_tos' id='agree_tos' value='1' class='input_check'  />
+							<p class='ipsField_content'>
+								<label for='agree_tos' >
+									<strong>I've read and agree to the <a href='#' id='tou_link'>Terms of Use</a></strong>
+									
+								</label>	
+								<textarea id='tou' class='input_text' style='width: 350px; height: 100px; display: block;'>
+									<b>Forum Terms & Rules</b>
+<br />
+Please take a moment to review these rules detailed below. If you agree with them and wish to proceed with the registration, simply click the "Register" button below. To cancel this registration, simply hit the 'back' button on your browser.
+<br />
+Please remember that we are not responsible for any messages posted. We do not vouch for or warrant the accuracy, completeness or usefulness of any message, and are not responsible for the contents of any message.
+<br />
+The messages express the views of the author of the message, not necessarily the views of this bulletin board. Any user who feels that a posted message is objectionable is encouraged to contact us immediately by email. We have the ability to remove objectionable messages and we will make every effort to do so, within a reasonable time frame, if we determine that removal is necessary.
+<br />
+You agree, through your use of this service, that you will not use this bulletin board to post any material which is knowingly false and/or defamatory, inaccurate, abusive, vulgar, hateful, harassing, obscene, profane, sexually oriented, threatening, invasive of a person's privacy, or otherwise violative of any law.
+<br />
+You agree not to post any copyrighted material unless the copyright is owned by you or by this bulletin board.
+								</textarea>
+							</p>
+						</li>
+					</ul>
+					<script type='text/javascript'>
+						$('tou').hide();				
+					</script>
+				</fieldset></div>
+				<br />
+				<fieldset class='ipsForm_submit'>
+					<input type='submit' class='input_submit' id='register_submit' value='Create Account' />
+				</fieldset>	
+			</div>
+		</div></div><div class='catend'></div>
+	</form>
+	<script type='text/javascript'>
+		ipb.templates['registration_terms'] = new Template("<h3>Registration Terms</h3><div class='ipsPad' id='tou_popup'>#{content}</div>");
+	</script>
+	
+</div>
+				
+				<ol class='breadcrumb bottom ipsList_inline left clearfix clear'>
+											<li><a href='http://www.exilecomputergaming.com/forums/'>Exile Computer Gaming</a></li>
+							
+						
+							<li><span class='nav_sep'>&rarr;</span> Registration Form</li>
+							
+						
+
+				</ol>
+			</div>
+			<!-- ::: FOOTER (Change skin, language, mark as read, etc) ::: -->
+			<div id='footer_utilities' class='clearfix clear'>
+				<a rel="nofollow" href='#top' id='backtotop' title='Go to top'><img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/top.png' alt='' /></a>
+				<!-- Copyright Information -->
+        				  <p id='copyright'>
+        				  	<a href='http://www.invisionpower.com/products/board/' title='Community Forum Software by Invision Power Services'>Community Forum Software by IP.Board 3.3.0</a></p>
+		<!-- / Copyright -->
+				<ul class='ipsList_inline left'>
+					<li>
+						<img src='http://www.exilecomputergaming.com/forums/public/style_images/brave/feed.png' alt='RSS Feed' id='rss_feed' class='clickable' />
+					</li>
+					
+					
+					
+					<li>
+						<a href="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=help" title='View help' rel="help" accesskey='6'>Help</a>
+					</li>				
+				</ul>
+			</div>
+			<div class='branding_skin'>
+<a href="http://www.skinbox.net/" title="IPB Skins and Invision Skins at Skinbox"><strong>IPB skins</strong></a> by <a href="http://www.skinbox.net/" title="IPB Skins and Invision Skins at Skinbox"><strong>Skinbox</strong></a>
+<a href="http://www.skinbox.net" title="IPB Skins at Skinbox"><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/_custom/skinbox.png" class="branding_logo" alt="IPB Skins at Skinbox" /></a>
+</div>
+			
+			<div id='stats_div'><div><img src='http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=task' alt='' style='border: 0px;height:1px;width:1px;' /></div></div>
+			
+		</div>
+		
+		
+        
+        <div class="coolbar"></div>
+        </div>
+		</div>
+		</div>
+		</div></div></div></div>
+<div id='inline_login_form' class='sb_login' style='display: none'>
+		<form action="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=login&amp;do=process" method="post" id='login'>
+			<input type='hidden' name='auth_key' value='bb2fe024f8a71424996db6d9af08c1fc' />
+			<input type="hidden" name="referer" value="http://www.exilecomputergaming.com/forums/index.php?app=core&module=global&section=register" />
+			<h3>Sign In</h3>
+			<div class='ipsBox_notice'>
+					<ul class='ipsList_inline'>
+						
+							<li><a href="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=login&amp;serviceClick=facebook" class='ipsButton_secondary'><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/loginmethods/facebook.png" alt="Facebook" /> &nbsp; Use Facebook</a></li>
+						
+						
+							<li><a href="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=login&amp;serviceClick=twitter" class='ipsButton_secondary'><img src="http://www.exilecomputergaming.com/forums/public/style_images/brave/loginmethods/twitter.png" alt="Twitter" /> &nbsp; Use Twitter</a></li>
+						
+						
+					</ul>
+				</div>
+			
+            <div class='sb_login_row'>
+
+                <div class='sb_login_col'>
+                    <span class='right desc lighter blend_links'><a href="http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=register" title='Register now!'>Register now!</a></span>
+            		<strong><label for='ips_username'>Username</label></strong>
+                    <div class='ipsField_content'>
+                    	<input id='ips_username' type='text' class='input_text sb_login_input sb_luser' name='ips_username' placeholder="Username" size='30' tabindex='1' />
+                    </div>
+                </div>
+                
+                <div class='sb_login_col'>
+                    <span class='right desc lighter blend_links'><a href='http://www.exilecomputergaming.com/forums/index.php?app=core&amp;module=global&amp;section=lostpass' title='Retrieve password'>I've forgotten my password</a></span>
+                    <strong><label for='ips_password'>Password</label></strong>
+                    <div class='ipsField_content'>
+                        <input id='ips_password' type='password' class='input_text sb_login_input sb_lpassword' name='ips_password' placeholder="Password" size='30' tabindex='2' /><br />
+                    </div>
+                </div>
+        
+            </div>
+            
+            <div class='clearfix'>
+        
+                <div class='sb_login_col'>
+                    <input type='checkbox' id='inline_remember' checked='checked' name='rememberMe' value='1' class='input_check left' />
+                    <div style='padding-left: 20px;'>
+                        <label for='inline_remember'>
+                            <strong>Remember me</strong>
+                            <span class='desc lighter' style='display: block; padding-top: 5px;'>This is not recommended for shared computers</span>
+                        </label>
+                    </div>
+                </div>
+    
+                
+                <div class='sb_login_col'>
+                    <input type='checkbox' id='inline_invisible' name='anonymous' value='1' class='input_check left' />
+                    <div style='padding-left: 20px;'>
+                        <label for='inline_invisible'>
+                            <strong>Sign in anonymously</strong>
+                            <span class='desc lighter' style='display: block; padding-top: 5px;'>Don't add me to the active users list</span>
+                        </label>
+                    </div>
+                </div>
+                
+    
+            </div>
+            
+            <div class='ipsForm_submit ipsForm_center clear'>
+                <input type='submit' class='input_submit' value='Sign In' />
+            </div>
+
+		</form>
+	</div>
+	</body>
+</html>

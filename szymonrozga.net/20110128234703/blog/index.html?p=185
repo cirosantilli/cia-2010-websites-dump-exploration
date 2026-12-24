@@ -1,0 +1,212 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head profile="http://gmpg.org/xfn/11">
+
+<title>  Dynamic .Net Licensing | SzymonRozga/Blog</title>
+
+<meta name="author" content="Ardamis.com | http://www.ardamis.com/" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="generator" content="WordPress 2.8.4" /> <!-- leave this for stats -->
+
+<link rel="stylesheet" href="http://szymonrozga.net/blog/wp-content/themes/apricot/style.css" type="text/css" media="screen" />
+<!--[if lte IE 6]>
+<link rel="stylesheet" href="http://szymonrozga.net/blog/wp-content/themes/apricot/ie6.css" type="text/css" media="screen" />
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="SzymonRozga/Blog RSS Feed" href="http://szymonrozga.net/blog/?feed=rss2" />
+<link rel="alternate" type="application/atom+xml" title="SzymonRozga/Blog Atom Feed" href="http://szymonrozga.net/blog/?feed=atom" />
+<link rel="pingback" href="http://szymonrozga.net/blog/xmlrpc.php" />
+
+<link rel="alternate" type="application/rss+xml" title="SzymonRozga/Blog &raquo; Dynamic .Net Licensing Comments Feed" href="http://szymonrozga.net/blog/?feed=rss2&amp;p=185" />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://szymonrozga.net/blog/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://szymonrozga.net/blog/wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='SzymonRozga/Blog' href='http://szymonrozga.net/blog' />
+<link rel='start' title='First post' href='http://szymonrozga.net/blog/?p=3' />
+<link rel='prev' title='WPF UIElement caching in the ContentControl' href='http://szymonrozga.net/blog/?p=248' />
+<meta name="generator" content="WordPress 2.8.4" />
+	<link href="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Styles/SyntaxHighlighter.css" type="text/css" rel="stylesheet" />
+	
+</head>
+<body>
+
+<!--   Dynamic .Net Licensing -->
+
+<div id="page">
+
+	<div id="header">
+		
+		<p class="blogtitle"><a class="hidelink" href="http://szymonrozga.net/blog/">SzymonRozga/Blog</a></p>
+		<p class="description">Musings of a growing developer</p>
+
+	</div>
+
+	<div id="content" class="narrowcolumn">
+
+		
+		<div class="post" id="post-185">
+		
+		<!-- google_ad_section_start -->
+
+			<h1>Dynamic .Net Licensing</h1>
+				<p class="postdate">Monday, 4 October 2010 <!-- by Szymon --></p>
+
+			<div class="entry">
+				<p><a href="http://www.developer.com/net/net/article.php/3074001/Applications-Licensing-using-the-NET-Framework.htm">.Net application licensing</a> is an interesting topic. Many third party components have a run-time licensing model based on compiled license files. The idea is that you build your application executable and embed a compiled licenses resource into the assembly. During runtime, the third party components retrieve the executable assembly using <a href="http://msdn.microsoft.com/en-us/library/system.reflection.assembly.getentryassembly.aspx">Assembly.GetEntryAssembly()</a> and attempt to open the license resource. If the license inside this resource is valid, the component works fine. Otherwise, a licensing exception is thrown.</p>
+<p><strong>The problem</strong></p>
+<p>This approach to embedding licenses is static. This is ok if you are building a monolithic application. If you are working in an environment that is a bit more dynamic, for instance, anything based on a composite UI, this is not sufficient. If there is one shell executable that does not know what modules will be loaded into it and what their dependencies are, there is no way we&#8217;re going to embedded license files ahead of time. A more dynamic approach is needed.</p>
+<p><strong>Solution</strong></p>
+<p>The solution is fairly simple once a few points are made. </p>
+<ul>
+<li>The license files created by the <a href="http://msdn.microsoft.com/en-us/library/ha0k3c9f(VS.80).aspx">license compiler</a> are simply serialized Hashtable objects that map a full type name to some license value.</li>
+<li>The compiled license file is just an embedded resource with the name [exeuctableassembly].licenses.</li>
+<li>If the framework is unable to find a resource, <strong>it raises the <a href="http://msdn.microsoft.com/en-us/library/system.appdomain.resourceresolve.aspx">AppDomain.ResourceResolve</a> event</strong>. This event needs to return the Assembly that contains this resource.</li>
+</ul>
+<p>To dynamically make this work, we can:</p>
+<ol>
+<li>During startup, read in the licenses and serialize the Hashtable into a .licenses text file.</li>
+<li>Create a dynamic Assembly and embed the resource. Since dynamic assemblies do not support the GetResource methods, we save the assembly to disc and then load it as a normal assembly.</li>
+<li>Whenever the licenses file is requested and ResourceResolve is raised, return the new assembly.</li>
+</ol>
+<p>I will leave points 2 and 3 for you to solve since they are fairly straightforward, but how do we properly serialize the Hashtable? Turns out that the easiest solution it to place the license compiler into Resharper and figure out how this application does this. This approach has saved me quite a lot of time. I don&#8217;t have the code handy but send me an e-mail if you need some direction.</p>
+				
+							</div>
+			
+				<p class="postmetadata alt">
+					Tags: <a href="http://szymonrozga.net/blog/?tag=net" rel="tag">.net</a>				</p>
+				<p class="postmetadata alt">
+						The entry '<a href="http://szymonrozga.net/blog/?p=185" rel="bookmark" title="Permanent Link: Dynamic .Net Licensing">Dynamic .Net Licensing</a>' was posted
+						 
+						on October 4th, 2010 at 8:31 pm						
+												and is filed under <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a>.
+						You can follow any responses to this entry through the <a href='http://szymonrozga.net/blog/?feed=rss2&amp;p=185'>RSS 2.0</a> feed. 
+
+													You can <a href="#respond">leave a response</a>, or <a href="http://szymonrozga.net/blog/wp-trackback.php?p=185" rel="trackback">trackback</a> from your own site.
+
+						
+				</p>
+
+		</div>
+
+	
+
+   
+		<!-- If comments are open, but there are no comments. -->
+		
+	 
+
+
+<h3 id="respond">Leave a Reply</h3>
+
+
+<form action="http://szymonrozga.net/blog/wp-comments-post.php" method="post" id="commentform" class="clearfix">
+
+
+<p><input type="text" name="author" id="author" value="" size="22" tabindex="1"  />
+<label for="author"><small>Name </small></label></p>
+
+<p><input type="text" name="email" id="email" value="" size="22" tabindex="2"  />
+<label for="email"><small>Mail (will not be published) </small></label></p>
+
+<p><input type="text" name="url" id="url" value="" size="22" tabindex="3" />
+<label for="url"><small>Website</small></label></p>
+
+
+<!--<p><small><strong>XHTML:</strong> You can use these tags: &lt;a href=&quot;&quot; title=&quot;&quot;&gt; &lt;abbr title=&quot;&quot;&gt; &lt;acronym title=&quot;&quot;&gt; &lt;b&gt; &lt;blockquote cite=&quot;&quot;&gt; &lt;cite&gt; &lt;code&gt; &lt;del datetime=&quot;&quot;&gt; &lt;em&gt; &lt;i&gt; &lt;q cite=&quot;&quot;&gt; &lt;strike&gt; &lt;strong&gt; </small></p>-->
+
+<p><textarea name="comment" id="comment" cols="100%" rows="5" tabindex="4"></textarea></p>
+
+<p><input name="submit" type="submit" id="submit" tabindex="5" value="Submit Comment" />
+<input type="hidden" name="comment_post_ID" value="185" />
+</p>
+
+</form>
+
+
+	
+	<!-- google_ad_section_end -->
+
+		<div class="entry other-posts">
+					</div>
+			
+		<div class="navigation">
+			<div class="alignleft">&laquo; <a href="http://szymonrozga.net/blog/?p=248">WPF UIElement caching in the ContentControl</a></div>
+			<div class="alignright"></div>
+		</div>
+
+	
+	</div>
+
+	<ul id="sidebar">
+	
+		<li id="text-3" class="widget widget_text">			<div class="textwidget"><img src="http://szymonrozga.net/me2.jpg" />
+<br/><br/>
+<a href="http://szymonrozga.net">SzymonRozga.Net</a></div>
+		</li>
+<li id="categories-3" class="widget widget_categories"><h2 class="widgettitle">Categories</h2>
+		<ul>
+	<li class="cat-item cat-item-4"><a href="http://szymonrozga.net/blog/?cat=4" title="View all posts filed under .net">.net</a> (10)
+</li>
+	<li class="cat-item cat-item-6"><a href="http://szymonrozga.net/blog/?cat=6" title="View all posts filed under general">general</a> (1)
+</li>
+	<li class="cat-item cat-item-5"><a href="http://szymonrozga.net/blog/?cat=5" title="View all posts filed under powershell">powershell</a> (1)
+</li>
+	<li class="cat-item cat-item-3"><a href="http://szymonrozga.net/blog/?cat=3" title="View all posts filed under wpf">wpf</a> (7)
+</li>
+		</ul>
+</li>
+<li id="archives-3" class="widget widget_archive"><h2 class="widgettitle">Archives</h2>
+		<ul>
+			<li><a href='http://szymonrozga.net/blog/?m=201010' title='October 2010'>October 2010</a>&nbsp;(1)</li>
+	<li><a href='http://szymonrozga.net/blog/?m=201003' title='March 2010'>March 2010</a>&nbsp;(1)</li>
+	<li><a href='http://szymonrozga.net/blog/?m=201002' title='February 2010'>February 2010</a>&nbsp;(3)</li>
+	<li><a href='http://szymonrozga.net/blog/?m=200911' title='November 2009'>November 2009</a>&nbsp;(4)</li>
+	<li><a href='http://szymonrozga.net/blog/?m=200910' title='October 2009'>October 2009</a>&nbsp;(2)</li>
+		</ul>
+</li>
+<li id="meta-4" class="widget widget_meta"><h2 class="widgettitle">Meta</h2>
+			<ul>
+						<li><a href="http://szymonrozga.net/blog/wp-login.php">Log in</a></li>
+			<li><a href="http://szymonrozga.net/blog/?feed=rss2" title="Syndicate this site using RSS 2.0">Entries <abbr title="Really Simple Syndication">RSS</abbr></a></li>
+			<li><a href="http://szymonrozga.net/blog/?feed=comments-rss2" title="The latest comments to all posts in RSS">Comments <abbr title="Really Simple Syndication">RSS</abbr></a></li>
+			<li><a href="http://wordpress.org/" title="Powered by WordPress, state-of-the-art semantic personal publishing platform.">WordPress.org</a></li>
+						</ul>
+</li>
+		
+	</ul>
+
+<div id="footer">
+
+	<p class="inline">Location :   Dynamic .Net Licensing | SzymonRozga/Blog</p>
+
+	<p>&copy; 2011 <a href="http://szymonrozga.net/blog/">SzymonRozga/Blog</a>. All rights reserved. <br/>Disclaimer: The opinions expressed herein are my own personal opinions and do not represent my employer's view in any way. <br/><a href="http://www.ardamis.com/2007/06/03/apricot/">Apricot</a> theme designed by <a href="http://www.ardamis.com/">Ardamis.com</a>. 
+	<a href="http://validator.w3.org/check?uri=referer" title="Validate the XHTML of this page.">XHTML</a>, 
+	<a href="http://jigsaw.w3.org/css-validator/check/referer" title="Validate the CSS of this page.">CSS</a>.</p>
+	
+	<p>SzymonRozga/Blog is powered by <a href="http://wordpress.org/">WordPress</a> 2.8.4</p>
+	<p><a href="http://szymonrozga.net/blog/?feed=rss2">Entries (RSS)</a> and <a href="http://szymonrozga.net/blog/?feed=comments-rss2">Comments (RSS)</a>.</p>
+    <!-- 15 queries. 0.125 seconds. -->
+	
+</div>
+</div>
+
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shCore.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushCSharp.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushPhp.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushJScript.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushJava.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushVb.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushSql.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushXml.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushDelphi.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushPython.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushRuby.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushCss.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushCpp.js"></script>
+<script class="javascript">
+dp.SyntaxHighlighter.ClipboardSwf = 'http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/clipboard.swf';
+dp.SyntaxHighlighter.HighlightAll('code');
+</script>
+
+</body>
+</html>

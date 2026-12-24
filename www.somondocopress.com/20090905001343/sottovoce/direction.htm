@@ -1,0 +1,137 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+<head>
+	<title>Sotto Voce - Directions</title>
+	
+	<link rel="STYLESHEET" type="text/css" href="../../content.css">
+<SCRIPT LANGUAGE="JavaScript">
+
+function popUp(url) {
+sealWin=window.open(url,"win",'toolbar=0,location=0,directories=0,status=1,menubar=1,scrollbars=1,resizable=1,width=750,height=650');
+self.name = "mainWin"; }
+
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+        newWin = window.open(theURL,winName,features);
+        newWin.focus();
+}
+
+function setAddress()
+{
+    var fullAddress;
+    
+    fullAddress = document.getElementById("Address").value;
+    fullAddress += " " + document.getElementById("City").value;
+    fullAddress += " , " + document.getElementById("State").value;
+    fullAddress += " " + document.getElementById("Zip").value;
+    
+    document.getElementById("saddr").value = fullAddress;
+}
+
+</SCRIPT>	
+
+</head>
+
+<body></body>
+
+<div align="center"><table width="640"><tr><td>
+<img src="images/SottoVoceLogo.jpg" alt="" width="346" height="190" border="0"><br>
+<div align="center"><h2>Directions to the Sotto Voce Poetry Festival</h2></div>
+<p><strong>Directions (Google):</strong><br><br>
+
+<table align="center">
+    <tr>
+        <td colspan="3" style="padding-bottom: 8px" valign="top">
+            <strong>From:</strong></td>
+    </tr>
+    <tr>
+        <td colspan="3" style="padding-bottom: 8px; text-align: left; height: 52px;" valign="top">
+            <input name="Address" id="Address" type="text" style="width: 335px" alt="Address" />
+            <br />
+            Address</td>
+    </tr>
+    <tr>
+        <td valign="top" style="text-align: left">
+            <input name="City" id="City" type="text" style="width: 195px" alt="City" /><br />
+            City</td>
+        <td valign="top" style="text-align: left">
+            <input name="State" id="State" type="text" style="width: 35px" alt="State" /><br />
+            State</td>
+        <td valign="top" style="width: 115px; text-align: left;">
+            <input name="Zip" id="Zip" type="text" style="width: 82px" alt="Zip Code" />
+            <br />
+            Zip</td>
+    </tr>
+    <tr>
+        <td colspan="3" style="font-size: 12px; padding-bottom: 15px; padding-top: 8px">
+            <strong><span style="font-size: 13px">To: Sotto Voce Poetry Festival</span></strong></td>
+    </tr>
+    <tr>
+        <td colspan="3" style="font-size: 12px; padding-bottom: 8px">
+            <span style="font-size: 16pt"><strong></strong></span></td>
+    </tr>
+    <tr>
+        <form action="http://maps.google.com/maps" method="get" target="_blank">
+        </form>
+        <form action="http://maps.google.com/maps" method="get" target="_blank">
+            <input type="hidden" name="saddr" id="saddr" value="" />
+            <input type="hidden" name="daddr" value="Corner of German and Princess Streets, Shepherdstown, WV" />
+            <input type="hidden" name="hl" value="en" />
+            <td colspan="3" style="font-size: 12px; padding-bottom: 8px">
+                <input type="submit" onclick="setAddress()" value="Get Directions!" />
+            </td>
+        </form>
+    </tr>
+</table>
+<br>
+<strong>Directions (Text):</strong><Br><Br>
+<div>
+
+<strong>From Washington Dulles International Airport, Sterling, VA</strong><br>
+Depart airport to Rt 267 West to toll booth (exit from airport road is almost immediate).<br>
+(Toll - $1.85 (weekends) or 2.25 (weekdays))<br>
+From the toll booth, go:<br>
+<ul><li>12 miles W on Rt 267 - from LEFT lane, exit onto Rt 7 West (to Leesburg, VA)
+<li>4.5 miles W on Rt 7 - exit onto Rt 9 West (to Charles Town, WV)
+<li>18 miles W on Rt 9 - left turn to Rts 9 West and US 340 North (a left turn from Rt 9, around a loop onto a four-lane bypass). Four lanes turn into 2 lanes after about 2 miles.
+<li>Follow directions from Charles Town (below)</ul>
+
+<p><strong>From Reagan National Airport, Arlington, VA (formerly Washington National):</strong><br>
+Depart airport to George Washington Memorial Parkway (GW Parkway) North. Take GW Parkway north to I-495 to Rockville, MD, and take the I-270 exit to Frederick, MD.</p>
+<ul><li>30 miles W/N on I-270 - to Frederick, MD
+<li>I-70 West exit. Merges onto the LEFT lane of I-70
+<li>Immediately cross all lanes to far right lane
+<li>.5 miles Take US 340 West exit - to Charles Town, WV
+<li>27 miles US 340. Pick up Rt 9 W.
+<li>Follow directions from Charles Town (below)</ul>
+
+<p><strong>From Baltimore-Washington International Airport, Maryland:</strong><br>
+Use free shuttle service (lower level) to Consolidated Rental Car Facility</p>
+<ul><li>right turn departing rental facility onto New Ridge Road
+<li>approximately 1 mile to Route 100 West toward Ellicott City
+<li>follow to Route 29 North toward I-70
+<li>Merge onto I-70 West via Exit 25B toward Frederick
+<li>35 miles W on I-70 - merge onto US 340 West via Exit 52 toward Charles Town
+<li>27 miles S on US 340 - to Charles Town, WV. Pick up Rt 9 W
+<li>Follow directions from Charles Town (below)</ul>
+
+<p><strong>From Charles Town, WV</strong></p>
+<ul><li>9 miles W on Rt 9 - right turn at stop light at intersection of Rts 9 W and 480 N. (Sheetz Gas/Convenience store on far right corner)
+<li>5 miles N on Rt 480 - Turn RIGHT, down German Street at the intersection of German and Duke Streets
+</ul>
+
+<p><strong>From Martinsburg, WV:</strong><br>
+From I-81, take exit 16 (Rt 9 East - Edwin Miller Blvd.)</p>
+<ul><li>1.7 miles E on Rt 9 - left at light onto Rt 45 E
+<li>8.3 miles E on Rt 45 - to Shepherdstown. Proceed through ALT 480 light. Go straight through the four-way stop, down German Street.</ul>
+
+</div>
+
+<p>&nbsp;</p>
+<div align="center">
+<a href="campbell.htm">Rick Campbell</a> | <a href="friman.htm">Alice Friman</a> | <a href="plumly.htm">Stanley Plumly</a> | <a href="shumaker.htm">Peggy Shumaker</a> | <a href="stitt.htm">Peter Stitt</a><br>
+<a href="information.htm">Information</a> | <a href="schedule.htm">Festival Schedule</a> | <a href="workshops.htm">Workshops</a> | <a href="direction.htm">Directions</a> | <a href="Accommodations.htm">Accommodations</a> | <a href="index.htm">Home</a></div>
+</td></tr></table></div>
+
+</body>
+</html>

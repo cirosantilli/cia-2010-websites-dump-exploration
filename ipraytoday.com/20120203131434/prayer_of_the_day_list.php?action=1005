@@ -1,0 +1,396 @@
+
+  <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Prayer Requests - Prayer of the Day</title>
+<meta name="description" content="I Pray Today is a Prayer Request Site bringing prayer needs to prayer warriors! Post a prayer request and have it viewed on the website and answered by others who generously pray for you" />
+<meta name="keywords" content="Prayer Requests, online prayers requests, Prayer Request, prayers" />
+<meta name="robots" content="index, follow" />
+<style type="text/css">
+<!--
+body,td,th { color: #300000; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px; }
+body { background-color: #000; margin: 0; }
+
+a:link { color: #000; text-decoration: none; }
+a:visited { text-decoration: none; color: #000; }
+a:hover { text-decoration: none; }
+a:active { text-decoration: none; }
+a.bodylink { color: #009; }
+
+.black1 { color: #000; font-size: 12px; text-decoration: underline; }
+a.black1:link { color: #000; text-decoration: underline }
+a.black1:visited { color: #000; text-decoration: underline }
+a.black1:active { color: #000; text-decoration: underline }
+a.black1:hover { color: #000; text-decoration: underline; }
+.style5 { font-size: 10 }
+.style6 { color: #FFFFFF }
+.style7 { font-size: 9px }
+.leftbar { background: url("images/leftbg.png") center no-repeat; text-align:center; }
+a.leftNav { font-family: Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; letter-spacing:-1px; }
+a.leftNav:hover { color: #ff0; text-decoration: none; }
+
+.STYLE8 { color: #000000; font-weight: bold; }
+a.STYLE9:link{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:hover{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:visited{color: #FF0000; text-decoration:none; font-weight:bold}
+.STYLE9 { color: #0000FF; font-weight: bold; }
+
+a.STYLE10:link{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:hover{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:visited{color: #0000ff; text-decoration:none; font-weight:bold}
+.STYLE10 { color: #0000ff; font-weight: bold; }
+//-->
+</style>
+<script type="text/javascript">
+<!--
+function MM_preloadImages() { //v3.0
+var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+var p,i,x; if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v6.0
+var i,img,nbArr,args=MM_nbGroup.arguments;
+if (event == "init" && args.length > 2) {
+if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+nbArr[nbArr.length] = img;
+for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = args[i+1];
+nbArr[nbArr.length] = img;
+} }
+} else if (event == "over") {
+document.MM_nbOver = nbArr = new Array();
+for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = (img.MM_dn && args[i+2]) ? args[i+2] : ((args[i+1])? args[i+1] : img.MM_up);
+nbArr[nbArr.length] = img;
+}
+} else if (event == "out" ) {
+for (i=0; i < document.MM_nbOver.length; i++) {
+img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+} else if (event == "down") {
+nbArr = document[grpName];
+if (nbArr)
+for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+document[grpName] = nbArr = new Array();
+for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = (args[i+1])? args[i+1] : img.MM_up;
+nbArr[nbArr.length] = img;
+} }
+}
+
+function checkEmail(obj) {
+	var checkEmail = /^\w+((-\w+)|(\.\w+))*\@[A-Za-z0-9]+((\.|-)[A-Za-z0-9]+)*\.[A-Za-z0-9]+$/;
+	if (checkEmail.test(obj.pp_email.value) == false) {
+		alert("Please enter a valid email address!");
+		obj.pp_email.value = "";
+		obj.pp_email.focus();
+		return false;
+	}
+}
+//-->
+</script>
+</head>
+<body>
+
+<table align="center" width="80%" cellpadding="3" cellspacing="3" border="0">
+  <tr>
+    <td><iframe width="100%" height="50" frameborder="0" scrolling="no" src="scripture.php"></iframe></td>
+  </tr>
+</table>
+
+<table width="932" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+  <tr><td>&nbsp;</td></tr>
+  <tr>
+    <td>
+      <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#FF1FFF">
+        <tr>
+          <td valign="top">
+            <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#2A1FFF">
+              <tr>
+                <td width="700"><img src="http://www.ipraytoday.com/imagesnew/HEADERprayofday.jpg" width="772" height="221" alt="prayers requests" /></td>
+              </tr>
+            </table>
+
+            <table width="772" border="0" align="center" bordercolor="#2A1FFF">
+              <tr>
+                <td width="190" valign="top">
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_1.jpg" width="190" height="366" border="0" usemap="#Map2"></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_2.jpg" width="190" height="85" border="0" usemap="#Map4" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_3.jpg" width="190" height="171" border="0" usemap="#Map5" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_4.jpg" width="190" height="83" border="0" usemap="#Map6" ></td>
+                    </tr>
+                  </table>
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_Blog.jpg" width="190" height="85" border="0" usemap="#Map3"></td>
+                    </tr>
+                  </table>
+
+                  
+
+                  <table align="center" border="0" cellpadding="0" cellspacing="0">
+                    <tr><td height="10"></td></tr>
+                    <tr>
+                      <td>
+                        
+						<script type="text/javascript">
+						<!--
+						google_ad_client = "pub-3658705219559863";
+						/* 120x600, åˆ›å»ºäºŽ 10-5-3 */
+						google_ad_slot = "9028936301";
+						google_ad_width = 120;
+						google_ad_height = 600;
+						//-->
+						</script>
+						<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+						</script>						
+						
+                      </td>
+                    </tr>
+                  </table>
+				  
+				  
+				  
+
+                  <table width="100" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td height="10" valign="top"></td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="574" valign="top">
+                  <table width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td valign="top" height="525"><div style="text-align:left;padding:10px;">
+<p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">May 28, 2010, 10:58 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Sgt First Class Nathan Ross Chapman, Age 31</p>
+<p style="font-size:1.2em;text-align:justify;">So.Afghanistan - The American Military death toll reached 1000 in So. Afghanistan. An unidentified American Trooper was cited as the 1000 casualty by Nato News service. There have been 32 U.S. Military killed this month. The list began on January 4, 2002 with Sgt First Class Nathan Ross Chapman of San Antonio, Texas age 31 of the Special Forces. The conflict in Iraq has claimed nearly 4,400 American Military lives to date.<br />
+<br />
+Lord, we remember all the dead, past and present, who have given their lives in the service of our Country. We ask your divine protection on all those fighting for liberty and freedom in war torn countries. God bless them and their families, as we remember all our veterans past, present and future.  </p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=15726"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">May 25, 2010, 10:09 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Victoria Deverso, age 17 of Clay,  New York</p>
+<p style="font-size:1.2em;text-align:justify;">BRIDGEPORT, N.Y. - State police say a 17-year-old suburban Syracuse woman has died and two other women are in critical condition after a collision on a central New York road.<br />
+<br />
+Troopers say Victoria Deverso of Clay and 18-year-old Chelsea Kuss of Syracuse were traveling in a sport utility vehicle that crashed head-on into another vehicle Monday afternoon on Route 31 in Bridgeport, 10 miles northeast of Syracuse.<br />
+<br />
+Deverso died at the scene. Kuss was reported in critical condition at a Syracuse hospital, as was the 38-year-old woman driving the other vehicle.<br />
+<br />
+Lord, we ask your saving help on all those involved in this accident. Grant Victoria Deverso eternal rest and protect all teen drivers this Spring. Give them the wisdom to drive safely so they may live another day to thank and praise you for their many blessings. We place all our children this day in your tender loving care.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=15669"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">May 21, 2010, 11:05 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Fatima Khan, age 20, University of Peshawar</p>
+<p style="font-size:1.2em;text-align:justify;">Peshawar, Pakistan - Fatima Khan, age 20, and her friends Quassim and Annan face the threat of violence every day. Their dreams are on hold. They never know if they will return home when they go out. They are living in uncertain times, when playing western music in their small band could get them killed. They say the music is their way of dealing with the stress of impending terrorism. Everything they do is risky. Yet Fatima remains optimistic as she shares, "Good pictures are developed in the dark so we remain hopeful that peace will come to our region." Until then they dream of life as they once knew it and hope for better days.<br />
+<br />
+Lord, we pray for all students whose souls are under seige from terrorism or temptation. Give them the wisdom they need to survive life's trials and make good choices. We ask for your divine protection, deliverance, intervention so that they may live a blessed life according to your divine plan. We thank you for the blessing they are to us and ask you to keep them safe and in your care.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=15617"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">May 18, 2010, 8:23 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Father Michael Kamau Ithondeka, 41 Martyr for the Faith in Kenya</p>
+<p style="font-size:1.2em;text-align:justify;">Kenya - Father Michael Kamau Ithondeka, 41, had just finished saying Mass and was sitting in his car near the Eldama Ravine in eastern Kenya when his car was attacked by rebels.  Father Michael, vice-rector of St. Mathias Mulumba Senior Seminary in Tindinyo, was stoned and hacked to death. A man of peace, a man of God, had his life ended in this violent and hateful manner.  <br />
+<br />
+Unfortunately, there are just too many “martyrs for the Faith” in Kenya and other regions of the world where Christians are the minority. In Kenya, numerous families have had to seek shelter in their local churches following the destruction of their homes; hundreds of others have been killed.  Those lucky enough to still have their homes are too afraid to step out of them and widespread corruption prevents food from getting to the people who desperately need it.<br />
+<br />
+Lord, we pray for all people who suffer for their faith or who have become martyrs because of their belief in God. We ask for your divine assistance, intervention and deliverance for all your faithful. Send forth your Holy Spirit that all peoples and nations may reverence life and the many gifts you have given us. We pray for an end to the violence and persecution of your Churches and a renewal of faith, hope and love in the world.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=15561"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">May 14, 2010, 12:16 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Vincent De Sario, Age 19</p>
+<p style="font-size:1.2em;text-align:justify;">WILDWOOD, NJ — A 19-year-old Edison man is in critical condition after being beaten with a baseball bat. The suspect in the Tuesday night beating in Wildwood told police he believed the victim had been laughing at him.<br />
+<br />
+Vincent DeSario, age 19 is in the trauma unit of an Atlantic City hospital with head injuries.<br />
+<br />
+Police say Alberto Martinez, a 28-year-old homeless unemployed laborer, was arrested within minutes after fleeing the scene on a bicycle.<br />
+<br />
+Let us pray for all involved in this tragic episode of violence. Lord, may all victims of violence, poverty, abuse, natural disasters and personal economic crisis receive your saving help now and in the days ahead.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=15502"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">May 11, 2010, 10:28 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Kelsee RaeAnn Adams,  Age 15,  Missing</p>
+<p style="font-size:1.2em;text-align:justify;">Jerome, Idaho - The National Center for Missing and Exploited Children reported Kelsee Adams age 15 missing one month ago. She has scars on her right arm and the name "Adrian" tattooed on her left arm. She is a 5 foot 7 white female with brown hair and hazel eyes. She may be still in the Jerome area in the company of an adult male. Call 1-800-The-Lost if you have any information.<br />
+<br />
+Lord, there are so many of your children suffering, missing, abandoned or exploited throughout the world. We beg your help and divine intervention in bringing them home. May all children be free from harm and safe in your tender loving care. Holy Family incarnate pray for all our children and their families in crisis.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=15459"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">May 7, 2010, 3:16 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Angela L. Laurence, Age 30</p>
+<p style="font-size:1.2em;text-align:justify;">FLINT, Michigan — Angela Laurence age 30 and a 6-year-old boy were injured in a car crash around 1 p.m. Thursday near Fenton Road and Lexington Avenue.<br />
+<br />
+The two were traveling north on Fenton Road in a 1997 Dodge van when it strayed left of center and struck a bridge abutment head-on, according to police. <br />
+<br />
+The driver, 30-year-old Angela L. Laurence was transported to Hurley Medical Center where she was listed in critical condition, according to police. The boy was also taken to the hospital and listed in fair condition</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=15415"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">May 2, 2010, 9:26 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Ross Taylor, 30-Years-Old</p>
+<p style="font-size:1.2em;text-align:justify;">Knysna, South Africa - Ross Taylor has suffered from Neuroblastoma since 2000 and traveled the world seeking treatments, which would help him overcome the disease. Recently it was determined that there were no more treatments to try and the tumor growths in his body had taken over. He is in hospice care and has made the decision to purposefully die by by using his suffering to pray for others. His life on earth, however short, has been beautiful. Miraculously Ross overcame a great white shark attack in 1998. This pales in comparison to this man’s miraculous attitude about life. Let us stand by Ross and all souls who need our prayers this day.<br />
+<br />
+Lord, we ask you to bless all souls journeying home to you. In your Mercy keep them ever close to you now and for all eternity. Grant healing and comfort to them and their loved ones. Lord, help us remember that you are alway with us as our constant companion. Life in you is eternal and death is but a door to eternity with you.<br />
+<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=15342"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p>
+                      </div></td>
+                    </tr>
+                  </table>
+
+                  <!-- form name="pose_page" action="/post_page.php" method="post" onsubmit="return checkEmail(this);">
+                  <table align="center" width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td align="right">Email this Page: <input type="text" name="pp_email" /></td>
+                      <td align="left"><button type="submit" name="submit" style="background-color: #fff; border: 0;"><img src="http://www.ipraytoday.com/imagesnew/envelope.jpg" alt="Send" border="0" /></button></td>
+                    </tr>
+                  </table>
+                  </form -->
+
+                </td>
+              </tr>
+            </table>
+            <img src="http://www.ipraytoday.com/imagesnew/BannerBottom.jpg" width="773" height="59" border="0" usemap="#Map">
+            <table width="773" border="0" cellpadding="0" cellspacing="0">
+              <tr><td height="13"></td></tr>
+              <tr><td align="center" valign="top">
+                <a href="https://www.purpleletter.org/letters/gallery" target="_blank"><span style="font-size: 48px; line-height:70px; text-decoration:none; font-family: Arial, Helvetica, sans-serif;"><font style="color: #CCCCCC">Your Voice,</font>   Heard!</span>   Â <img height="77" src="http://ipraytoday.com/images/image001.jpg" width="171" align="baseline" border="0" /></a>
+				
+              </td></tr>
+            </table>
+          </td>
+
+          <td width="6"></td>
+
+          <td width="150" valign="top">
+            <!-- Add Right side adv. by Louis on Nov 27th, 2008 -->
+            <table align="center" width="122" cellpadding="0" cellspacing="0" border="0">
+              <!-- tr>
+                <td>
+                  <a href="http://www.cafepress.com/ipraytoday" target="_blank"><img alt="Prayerorist" src="http://www.ipraytoday.com/imagesnew/Shirt.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                  <a href="http://www.cafepress.com/StimulateIPT" target="_blank"><img alt="Obama stickers" src="http://www.ipraytoday.com/imagesnew/Stimulate.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr -->
+			  <tr>
+                <td>
+                  <a href="http://www.purpleletter.org/" target="_blank"><img alt="the purple letter" src="http://www.ipraytoday.com/imagesnew/PurpleLetter_WindowVinyl.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  <tr>
+                <td>
+                  <a href="http://genesispure.com/blessings/" target="_blank"><img alt="Healthy Fruit Drink" src="http://www.ipraytoday.com/imagesnew/banner-2.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  
+			  <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600,  10-5-3 */
+				google_ad_slot = "0336955789";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600, åˆ›å»ºäºŽ 10-5-4 */
+				google_ad_slot = "0052923073";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              
+            </table>
+            <!-- End Add -->
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+      <script type="text/javascript">
+      _uacct = "UA-2832391-1";
+      urchinTracker();
+      </script>
+      <!-- Start of StatCounter Code -->
+      <script type="text/javascript">
+      var sc_project=3495128;
+      var sc_invisible=1;
+      var sc_partition=33;
+      var sc_security="e984c322";
+      </script>
+      <script type="text/javascript" src="http://www.statcounter.com/counter/counter_xhtml.js"></script>
+      <noscript>
+      <div class="statcounter"><a href="http://www.statcounter.com/" target="_blank"><img class="statcounter" src="http://c34.statcounter.com/3495128/0/e984c322/1/" alt="free log" ></a></div>
+      </noscript>
+      <!-- End of StatCounter Code -->
+    </td>
+  </tr>
+</table>
+
+<map name="Map">
+  <area shape="rect" coords="45,21,156,40" alt="contact prayer request website" href="contact.php" />
+  <area shape="rect" coords="180,19,303,40" alt="terms of use" href="index1.php?page=privacypolicy" />
+  <area shape="rect" coords="326,19,452,38" alt="power of prayers" href="index1.php?page=testimonials" />
+  <area shape="rect" coords="478,20,653,40" alt="prayers reqeusts website mission" href="index1.php?page=mission" />
+  <area shape="rect" coords="677,22,727,39" alt="prayers requests news" href="index1.php?page=press" alt="" />
+</map>
+
+  <map name="Map3">
+  <area shape="rect" coords="66,27,128,68" alt="Prayer Request Blog" href="http://www.ipraytoday.com/blog" />
+</map>
+
+<map name="Map2">
+  <area shape="rect" coords="65,55,130,80" alt="Prayer Requests Home" href="prayer_of_the_day.php" />
+  <area shape="rect" coords="64,131,159,179" alt="request your prayer" href="needprayer.php" />
+  <area shape="rect" coords="62,215,160,260" alt="prayers request sanctuary" href="praynow.php" />
+  <area shape="rect" coords="63,301,149,347" alt="broadcast prayer request website" href="tellfriend.php" />
+</map>
+
+<map name="Map4">
+  <area shape="rect" coords="64,22,131,63" alt="prayer ideas" href="prayerideas.php" />
+</map>
+
+<map name="Map5">
+  <area shape="rect" coords="62,23,141,71" alt="prayer request gifts" href="gifts.php" />
+  <area shape="rect" coords="64,116,145,146" alt="prayer requests sign up" href="signup.php" />
+</map>
+
+<map name="Map6">
+  <area shape="rect" coords="61,21,141,62" alt="Today's Link" href="index1.php?page=todaylink" />
+</map>
+
+</body></html>

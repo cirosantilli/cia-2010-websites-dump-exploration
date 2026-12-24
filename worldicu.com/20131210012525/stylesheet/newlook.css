@@ -1,0 +1,113 @@
+/* world icu new look css file 01-07-2012 */
+html { font-size: 100%; overflow-y: scroll; -webkit-text-size-adjust: 100%; background: #f8fcfc; -ms-text-size-adjust: 100%; }
+body { margin: 0; font-size: 14px; line-height: 1.714; background: #f8fcfc; text-align: center; }
+body, button, input, select, textarea { font-family: "Trebuchet MS", Tahoma, Arial, sans-serif ; color: #003366; }
+
+* html body,
+.ie6 body { behavior: url("behaviour/csshover3.htc"); }
+
+.fl { float: left; }
+.fr { float: right; }
+
+a 		{ color: #003366; }
+/* a:visited { color: #8caac7; } visited should not be different */
+a:hover { color: #2978c7; }
+a:focus { outline: thin dotted; }
+a:hover, a:active { outline: 0; }
+
+ul, ol 	{ margin: 1em 0; padding: 0 0 0 40px; }
+dd 		{ margin: 0 0 0 40px; }
+img 	{ border: 0; -ms-interpolation-mode: bicubic; vertical-align: middle; display: block; }
+
+h1 		{ font-size: 32px; font-weight: normal; margin: .4em 0; }
+h2 		{ font-size: 24px; font-weight: normal; margin: .4em 0; color: #86be15; }
+
+/*
+form { margin: 0; }
+fieldset { border: 0; margin: 0; padding: 0; }
+label { cursor: pointer; }
+legend { border: 0; *margin-left: -7px; padding: 0; }
+*/
+
+.container 			{ background: #f8fcfc; width: 90%; margin: 0 auto; padding: 40px 0; text-align: left; max-width: 84em; min-width: 26em; } /* 46 */
+	* html .container,
+	.ie6 .container,
+	.ie7 .container { width: 960px; }
+	.container a 	{ text-decoration: underline; }
+
+.header 	{ }
+	.header img 		{ margin: 0 0 0 5px; display: block; }
+	* html .header img,
+	.ie6 .header img 	{ margin-bottom: 1px; }
+	.hgroup 			{ padding: 1em 9.375% 0 90px; }
+		.hgroup h1 		{ border-bottom: 1px solid #99cc33; }
+		.hgroup h2 		{ margin-bottom: 0; }
+
+/* top menu */
+	.nav 				{ display: block; margin: 0; padding: 0 0 0 80px; background: #003366; color: #ffffff; text-transform: uppercase; line-height: 1; height: 1%; }
+		.nav li 			{ display: inline-block; /* begin ie6-7 hack */ zoom: 1; *display: inline; /* end */ position: relative; padding: 3px 0; font-size: 15px; }
+			.nav li a 			{ color: #ffffff; display: block; padding: 5px 20px 5px 10px; text-decoration: none; cursor: default; }
+
+			.nav ul 			{ display: none; position: absolute; top: 100%; left: 0; margin: 0; padding: 0; min-width: 100%; background: #edf5f6; z-index: 500; }
+			* html .nav ul,
+			.ie6 .nav ul 		{ width: 12em; margin-top: 2px; }
+			.nav li:hover ul 	{ display: block; z-index: 700; }
+
+			.nav ul li 			{ display: block; padding: 0; font-size: 14px; line-height: 1.2; }
+			.nav ul li a 				{ color: #003366; cursor: pointer; padding-right: 10px; white-space: nowrap; }
+			.nav ul li a:hover 			{ background: #ffffff; color: #2978c7; }
+			.nav ul li:first-child a	{ padding-top: 10px; }
+			.nav ul li:last-child a 	{ padding-bottom: 10px; }
+
+/* top menu focus selectors for touch device support */
+			.nav > li > a:focus { background: #eaf5f6; color: #000000; }
+			.nav > li > a.drop: focus { line-height: 36px; background: #eaf5f6; }
+			.nav > li > a:focus ~ ul { display: block; }
+			.nav > li > a:focus + img { display: block; }
+			.nav ul: hover { display: block; }
+
+/* page menu */
+	.nonav
+		.nonav a 			{ color: #003366; }
+		.nonav a:visited	{ color: #003366; }
+		.nonav a:hover		{ color: #33f5f6; }
+		.nonav li a 		{ color: #003366; }
+		.nonav ul li a 		{ color: #2978c7; }
+		.nonav ul li a:visited { color: #2978c7; }
+
+.main 		{ padding: 0 9.375% 1em 90px; }
+
+	.notifications 						{ margin: 3em 0 0 0; }
+		.notifications p 				{ margin: 0; }
+		.notifications .securitycert 	{ font-size: 16px; margin: 0 0 1em 0; }
+		
+		.notifications .enabled,
+		.notifications .enabled a 		{ color: #86be15; }
+		.notifications .disabled,		
+		.notifications .disabled a		{ color: #b21c0c; }
+
+.footer 		{ background: #edf5f6; border: 1px solid #c9e5e8; margin: 5em 2% 1em 2%; padding: .3em 2%; overflow: hidden; width: 92%; color: #406b97; font-size: 13px; }
+	.footer p 	{ width: 50%; }
+	.footer .fr { text-align: right; }
+
+/* Gradients */
+body {
+height: 100%;
+background: -moz-linear-gradient(top, #edf5f6 0%, #f8fcfc 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #edf5f6), color-stop(100%, #f8fcfc)); /* Chrome, Safari4+ */
+background: -webkit-linear-gradient(top, #edf5f6 0%, #f8fcfc 100%); /* Chrome10+, Safari5.1+ */
+background: -o-linear-gradient(top, #edf5f6 0%, #f8fcfc 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(top, #edf5f6 0%, #f8fcfc 100%); /* IE10+ */
+background: linear-gradient(top, #edf5f6 0%, #f8fcfc 100%); /* W3C */
+filter: progid: DXImageTransform.Microsoft.gradient(startColorstr='#edf5f6', endColorstr='#f8fcfc', GradientType=0); /* IE6-9 */
+}
+.nav {
+background: #214d7a; /* Old browsers */
+background: -moz-linear-gradient(top, #214d7a 0%, #003366 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #214d7a), color-stop(100%, #003366)); /* Chrome, Safari4+ */
+background: -webkit-linear-gradient(top, #214d7a 0%, #003366 100%); /* Chrome10+, Safari5.1+ */
+background: -o-linear-gradient(top, #214d7a 0%, #003366 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(top, #214d7a 0%, #003366 100%); /* IE10+ */
+background: linear-gradient(top, #214d7a 0%, #003366 100%); /* W3C */
+filter: progid: DXImageTransform.Microsoft.gradient(startColorstr='#214d7a', endColorstr='#003366', GradientType=0); /* IE6-9 */	
+}

@@ -1,0 +1,523 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+
+
+
+
+
+
+
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+	<meta http-equiv="title" content="뉴스핌" />
+	<meta http-equiv="author" content="뉴스핌" />
+	<meta http-equiv="keywords" content="뉴스핌, 온라인종합경제지" />
+	<meta http-equiv="description" content="뉴스핌, 온라인종합경제지" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<title>글로벌 경제를 여는 최고의 리얼타임 뉴스</title>
+	<link rel="stylesheet" type="text/css" href="common/css/common.css" media="all" />
+	<link rel="stylesheet" type="text/css" href="common/css/news.css" media="all" />
+	<script type="text/javascript" src="common/js/jquery-1.4.2.min.js"></script>
+	<script type="text/javascript" src="common/js/jquery.jcarousel.min.js"></script>
+	<script type="text/javascript" src="common/js/jquery.timers.js"></script>
+	<script type="text/javascript" src="common/js/common.js"></script>
+	<script type="text/javascript" src="common/js/list.js"></script>
+</head>
+
+<body>
+	<div id="wrap">
+		
+
+ 
+    <div id="header_wrap">
+        <div id="logo_area">
+            <h1><a href="http://www.newspim.com/"><img src="/images/common/logo.jpg" width="224" height="91" alt="뉴스핌" /></a></h1>
+            <ul>
+                <li><a href="#" class="favorite nl" onclick="this.style.behavior='url(#default#homepage)';this.setHomePage('http://www.newspim.com'); return false;"><span>뉴스핌을 시작페이지로</span></a></li>
+            </ul>
+        </div>
+        <hr />
+        <div id="topnavi_area">
+            <iframe id="loginFrame" name="loginFrame" src="/jsps/top_minor.jsp" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0" frameborder="0" scrolling="no" height="82"></iframe>
+        </div>
+        
+        <hr />
+        <div id="search_area">
+            <h3 class="hidden">통합검색</h3>
+            <form id="search" name="search" action="http://search.newspim.com/">
+                <fieldset>
+                    <legend class="hidden">통합검색 </legend>
+                    <input id="q" name="q" type="text" tabindex="1" title="검색어 입력" />
+                    <button id="search_submit" type="submit" title="검색">
+                        <span>검색</span>
+                    </button>
+                </fieldset>
+            </form>
+        </div>
+        <hr />
+        
+        <div id="mainnavi_area">
+            <h3 class="hidden">메인메뉴</h3>
+            <ul>
+                <li class="firstMenuList first "><a href="http://www.newspim.com/news/" class="news nl"><span>NEWS</span></a>
+	                <ul class="secondMenuList newsMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010100000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010101000000">증시</a></li>
+						<li><a href="/list.jsp?categoryId=010102000000">경제</a></li>
+						<li><a href="/list.jsp?categoryId=010103000000">기업</a></li>
+						<li><a href="/list.jsp?categoryId=010104000000">금융</a></li>
+						<li><a href="/list.jsp?categoryId=010105000000">국제</a></li>
+						<li><a href="/list.jsp?categoryId=010106000000">부동산</a></li>
+						<li><a href="/list.jsp?categoryId=010107000000">CEO</a></li>
+						<li><a href="/list.jsp?categoryId=010108000000">광장</a></li>
+					</ul>
+				</li>
+                <li class="firstMenuList "><a href="http://www.newspim.com/market/" class="market nl"><span>MARKET</span></a>
+                	<ul class="secondMenuList marketMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010200000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010201000000">투자전략</a></li>
+						<li><a href="/list.jsp?categoryId=010202000000">시황&amp;일반</a></li>
+						<li><a href="/list.jsp?categoryId=010203000000">시장전망</a></li>
+						<li><a href="/list.jsp?categoryId=010204000000">이슈&amp;테마</a></li>
+						<li><a href="/list.jsp?categoryId=010205000000">종목뉴스</a></li>
+						<li><a href="/list.jsp?categoryId=010206000000">채권</a></li>
+						<li><a href="/list.jsp?categoryId=010207000000">외환</a></li>
+						<li><a href="/list.jsp?categoryId=010208000000">펀드</a></li>
+						<li><a href="/list.jsp?categoryId=010209000000">리포트</a></li>
+					</ul>
+                </li>
+                <li class="firstMenuList "><a href="http://www.newspim.com/biz/" class="biz nl"><span>BIZ</span></a>
+					<ul class="secondMenuList bizMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010300000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010301000000">재계/기업</a></li>
+						<li><a href="/list.jsp?categoryId=010302000000">자동차</a></li>
+						<li><a href="/list.jsp?categoryId=010303000000">모바일</a></li>
+						<li><a href="/list.jsp?categoryId=010304000000">IT/BT</a></li>
+						<li><a href="/list.jsp?categoryId=010305000000">생활경제</a></li>
+						<li><a href="/list.jsp?categoryId=010306000000">CEO</a></li>
+						<li><a href="/list.jsp?categoryId=010307000000">이슈분석</a></li>
+						<li><a href="/list.jsp?categoryId=010308000000">포토뉴스</a></li>
+					</ul>
+                </li>
+                <li class="firstMenuList "><a href="http://www.newspim.com/global/" class="global nl"><span>GLOBAL</span></a>
+                	<ul class="secondMenuList globalMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010400000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010401000000">글로벌이슈</a></li>
+						<li><a href="/list.jsp?categoryId=010402000000">국제경제</a></li>
+						<li><a href="/list.jsp?categoryId=010403000000">주식/기업</a></li>
+						<li><a href="/list.jsp?categoryId=010404000000">채권/외환</a></li>
+						<li><a href="/list.jsp?categoryId=010405000000">지구촌소식</a></li>
+						<li><a href="/list.jsp?categoryId=010406000000">일정/데이터</a></li>
+						<li><a href="/list.jsp?categoryId=010407000000">전문가리포트</a></li>
+					</ul>
+                </li>
+                <li class="firstMenuList "><a href="http://www.newspim.com/finance/" class="finance nl"><span>금융</span></a>
+                	<ul class="secondMenuList financeMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010500000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010501000000">은행</a></li>
+						<li><a href="/list.jsp?categoryId=010502000000">증권</a></li>
+						<li><a href="/list.jsp?categoryId=010503000000">보험</a></li>
+						<li><a href="/list.jsp?categoryId=010504000000">정책</a></li>
+						<li><a href="/list.jsp?categoryId=010505000000">2금융</a></li>
+						<li><a href="/list.jsp?categoryId=010506000000">금융상품</a></li>
+						<li><a href="/list.jsp?categoryId=010507000000">웰스매니지먼트</a></li>
+						<li><a href="/list.jsp?categoryId=010508000000">이슈분석</a></li>
+						<li><a href="/list.jsp?categoryId=010509000000">포토뉴스</a></li>
+					</ul>
+                </li>
+                <li class="firstMenuList "><a href="http://www.newspim.com/realty/" class="realty nl"><span>부동산</span></a>
+                	<ul class="secondMenuList realtyMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010600000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010601000000">부동산재테크</a></li>
+						<li><a href="/list.jsp?categoryId=010602000000">분양</a></li>
+						<li><a href="/list.jsp?categoryId=010603000000">매물/시세</a></li>
+						<li><a href="/list.jsp?categoryId=010604000000">부동산가이드</a></li>
+						<li><a href="/list.jsp?categoryId=010605000000">정책</a></li>
+					</ul>
+                </li>
+            </ul>
+        </div>
+        <hr />
+        
+<div id="top_ads_area">
+ <div id="top_ads" style="margin-top:18px;">
+ 
+ 
+  <script>flashWrite('/images/banner/daishin_1126_240x65_ds.swf','240','65','','','');</script>
+ 
+ </div>
+</div>
+    </div>
+    <hr />
+
+		<div id="container_wrap">
+			<div id="submenu_wrap" class="">
+				
+			
+				
+				<h3 class="submenu news"><span>NEWS</span></h3>
+				<ul class="submenu_list">
+					<li><a href="/list.jsp?categoryId=010100000000">전체</a></li>
+					<li><a href="/list.jsp?categoryId=010101000000">증시</a></li>
+					<li><a href="/list.jsp?categoryId=010102000000">경제</a></li>
+					<li><a href="/list.jsp?categoryId=010103000000">기업</a></li>
+					<li><a href="/list.jsp?categoryId=010104000000">금융</a></li>
+					<li><a href="/list.jsp?categoryId=010105000000">국제</a></li>
+					<li><a href="/list.jsp?categoryId=010106000000">부동산</a></li>
+					<li><a href="/list.jsp?categoryId=010107000000">CEO</a></li>
+					<li class="end"><a href="/list.jsp?categoryId=010108000000">광장</a></li>
+				</ul>
+				
+			
+				
+			</div>
+			<hr />
+			<div id="newscenter_wrap" class="">
+				<p class="history">
+					<a href="/">홈</a>
+					 &gt; <a href="list.jsp?categoryId=010100000000">News</a>
+				</p>
+				<hr />
+				<ul class="news_list">
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000479">신한지주, 1인 대표이사 체제로 변경 (상보)</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000479">[뉴스핌=배규민 기자] 신한금융지주가 그동안 유지했던 2인 대표이사 체제를 1인 체제로 바꾸기로 결정했다. 2인 대표이사 체제를 유지할 경우 갈등의 소지가 크다는 판단에서다.신한지주 윤계섭 특위위원장은 16일</a></dd>
+<dd class="date">2010-12-16&nbsp;18:33</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="photo"><a href="view.jsp?newsId=20101216000480"><img src="http://www.newspim.com/content/image/2010/12/16/20101216000074_t.jpg" border="0" width="96" height="62" alt=""></a></dt>
+<dt class="tit"><a href="view.jsp?newsId=20101216000480">[포토] 세미나에서 강연하는 신제윤 차관보</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000480">[뉴스핌=임애신기자] 신제윤 기획재정부 국제업무관리관은 16일 여의도 신한금융투자빌딩에서 뉴스핌 주최로 열린 세미나에서 'G20 이후 글로벌 자본유출입 동향과 한국경제 전망'에 대해 강연하고 있다. ▶ 글로벌</a></dd>
+<dd class="date">2010-12-16&nbsp;18:31</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="photo"><a href="view.jsp?newsId=20101216000478"><img src="http://www.newspim.com/content/image/2010/12/16/20101216000073_t.jpg" border="0" width="96" height="62" alt=""></a></dt>
+<dt class="tit"><a href="view.jsp?newsId=20101216000478">뉴스핌, 2010년 하반기 세미나 성공적 마쳐</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000478">[뉴스핌=장순환기자] 온라인 종합경제 미디어 뉴스핌이 주최한 'G20 이후 글로벌 자본유출입 동향과 한국경제 전망'에 관한  세미나가 성황리에 마쳤다.16일 신한금융투자 300홀에서 열린 이번 세미나에서는 영하 10</a></dd>
+<dd class="date">2010-12-16&nbsp;18:30</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000472">투자규제는 주식보다는 채권 분야가 우선</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000472">[뉴스핌=임애신기자] 기획재정부의 신제윤 국제업무관리관(차관보)는 내년 주요 20개국(G20) 프랑스 정상회의에서 외화표시채권, 자국통화 표시채권, 주식투자자금 등의 순으로 강한 규제에 대한 논의가 이뤄질 가능</a></dd>
+<dd class="date">2010-12-16&nbsp;18:20</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000457">한은 김재천 부총재보 "내년 물가 떨어뜨리기 위한 정책 노력 필요" (상보)</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000457">[뉴스핌=안보람기자] 김재천 한국은행 부총재보가 &quot;내년도 소비자물가를 떨어뜨리기 위한 정책적 노력이 필요하다&quot;고 말했다.김재천 부총재보는 온라인 종합경제미디어 뉴스핌이 16일 '자본유출입 규제와</a></dd>
+<dd class="date">2010-12-16&nbsp;17:50</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000455">"내년 물가, 한은  물가중심치 3%보다 상당히 높은 수준" - 김재천 한은 부총재보 (1보)</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000455">[뉴스핌=안보람기자]▶ 글로벌 투자시대의 프리미엄 마켓정보 “뉴스핌 골드 클럽”▶ 뉴스핌 Zero쿠폰 탄생! 명품증권방송 최저가 + 주식매매수수료 무료”[뉴스핌 Newspim]안보람 기자 (ggarggar@newspim.com)</a></dd>
+<dd class="date">2010-12-16&nbsp;17:39</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000447">하나은행, 인수자금용 1.9조 배당...재무구조 영향은?</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000447">[뉴스핌=한기진 기자] 하나은행이 모(母)회사인 하나금융지주에 배당하기로 결정하면서, 외환은행 인수자금조달이 구체화되고 있다. 하나은행은 16일 공시를 통해 하나금융에 총 1조 9342억원(주당 8800원)을 중간</a></dd>
+<dd class="date">2010-12-16&nbsp;17:35</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000440">"달러, 당분간 기축통화 역할할 것" -신제윤 차관보 (3보)</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000440">[뉴스핌=임애신기자] 16일 신한금융투자 300홀 뉴스핌 하반기 세미나▶ 글로벌 투자시대의 프리미엄 마켓정보 “뉴스핌 골드 클럽”▶ 뉴스핌 Zero쿠폰 탄생! 명품증권방송 최저가 + 주식매매수수료 무료”[뉴스핌 N</a></dd>
+<dd class="date">2010-12-16&nbsp;17:10</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000435">"유럽 재정위기 오래갈 것"-신제윤 차관보 (2보)</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000435">[뉴스핌=임애신기자] - 16일 신한금융투자 300홀 뉴스핌 하반기 세미나▶ 글로벌 투자시대의 프리미엄 마켓정보 “뉴스핌 골드 클럽”▶ 뉴스핌 Zero쿠폰 탄생! 명품증권방송 최저가 + 주식매매수수료 무료”[뉴스핌</a></dd>
+<dd class="date">2010-12-16&nbsp;17:07</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000427">"G20서 외화자본 위험도에 따른 규제 논의있을 것"- 신제윤 차관보 (1보)</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000427">[뉴스핌=임애신기자] 뉴스핌 'G20 이후 글로벌 자본유출입 동향과 한국경제 전망' 세미나▶ 글로벌 투자시대의 프리미엄 마켓정보 “뉴스핌 골드 클럽”▶ 뉴스핌 Zero쿠폰 탄생! 명품증권방송 최저가 + 주식매매수</a></dd>
+<dd class="date">2010-12-16&nbsp;17:01</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000423">[인사] 기획재정부 과장급 전보</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000423">△양자관세협력과장 정 병 식 △국제경제과장 한 경 호/16일자. ▶ 글로벌 투자시대의 프리미엄 마켓정보 &ldquo;뉴스핌 골드 클럽&rdquo;▶ 뉴스핌 Zero쿠폰 탄생! 명품증권방송 최저가 + 주식매매수수료 무료&rdqu</a></dd>
+<dd class="date">2010-12-16&nbsp;16:54</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000421">亞 증시 혼조 마감. 中 약세 "긴축 우려 여전"</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000421">[뉴스핌=이에라 기자] 아시아 증시가 혼조세로 장을 마쳤다. 일본 증시는 등락을 거듭하다 강보합으로 장을 마쳤고, 중국 증시는 보합권에서 움직이다 1주래 최저 부근에서 거래를 끝냈다. 대만 증시는 상승한 반면</a></dd>
+<dd class="date">2010-12-16&nbsp;16:43</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000414">현대상선, 유럽 화물 사전신고제 설명회 개최</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000414">[뉴스핌=정탁윤기자]  현대상선은 16일 주요 화주를 초청해 내년 1월 1일부터 유럽으로 향하는 수출 화물에 대해 시행되는&lsquo;유럽 화물 사전신고제도에 대한 설명회를 했다고 밝혔다.유럽 화물 사전신고제도는</a></dd>
+<dd class="date">2010-12-16&nbsp;16:20</dd>
+</dl>
+</li>
+<li>
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000367">선물환 한도 축소, 원화채 시장까지 영향</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000367">[뉴스핌=안보람 기자] 외국자본 규제의 일환으로 외국계은행 지점의 선물환 포지션 한도를 추가로 낮추면 원화채 시장까지도 악영향을 받을 수 있다는 우려가 나왔다.온라인 종합경제미디어 뉴스핌은 16일 '자본유출</a></dd>
+<dd class="date">2010-12-16&nbsp;16:00</dd>
+</dl>
+</li>
+<li class="end">
+<dl class="news_contents">
+<dt class="tit"><a href="view.jsp?newsId=20101216000382">김재천 한은 부총재보 "3% 중반의 물가상승 상당기간 지속"</a></dt>
+<dd class="cont"><a href="view.jsp?newsId=20101216000382">[뉴스핌=안보람 기자] 김재천 한국은행 부총재보가 경기회복의 지속으로 내년도 수요측 물가압력이 가중될 수 있다고 우려했다. 3%대 중반의 오름세가 상당기간 지속될 것이라는 판단이다.김재천 부총재보는 또 &quo</a></dd>
+<dd class="date">2010-12-16&nbsp;16:00</dd>
+</dl>
+</li>
+</ul>
+<hr />
+<div id="news_paging">
+<b>1</b>
+<a href="list.jsp?categoryId=010100000000&amp;page=2">2</a>
+<a href="list.jsp?categoryId=010100000000&amp;page=3">3</a>
+<a href="list.jsp?categoryId=010100000000&amp;page=4">4</a>
+<a href="list.jsp?categoryId=010100000000&amp;page=5">5</a>
+<a href="list.jsp?categoryId=010100000000&amp;page=6">6</a>
+<a href="list.jsp?categoryId=010100000000&amp;page=7">7</a>
+<a href="list.jsp?categoryId=010100000000&amp;page=8">8</a>
+<a href="list.jsp?categoryId=010100000000&amp;page=9">9</a>
+<a href="list.jsp?categoryId=010100000000&amp;page=10">10</a>
+<a href="list.jsp?categoryId=010100000000&amp;page=20" class="btn_page_arrow next">다음 10개</a>
+</div>
+
+				<tornado:component componentId=0_2010090218530474><DIV id=hd_banner1 class=hidden _fckxhtmljob="2"><A href="#" _fcksavedurl="#" _fckxhtmljob="2"></A></DIV></tornado:component>
+				<hr />
+				<tornado:component componentId=1_2010090218530474><DIV id=hd_banner2 class=hidden _fckxhtmljob="2"><A href="#" _fcksavedurl="#" _fckxhtmljob="2"></A></DIV></tornado:component>
+			</div>
+			<hr/>
+			<div id="newsright_wrap">
+				
+					
+						
+
+				<tornado:component componentId=0_2010090218550761>
+
+					
+					
+					<script>flashWrite('/images/banner/MetLife_260_205_101213.swf','260','205','','','');</script>
+					
+				</tornado:component>
+				<hr />
+			   
+
+			<tornado:component componentId=0_2010112216373542>
+<iframe src="http://www.newspim.com/goldclub/gold_right.jsp"  scrolling="no" border="0" frameborder="0" allowtransparency="no" width="260" height="170"></iframe>
+				</tornado:component>
+
+  
+ <tornado:component componentId=2_2010100114233276>
+				
+
+
+
+
+
+<div id="hyundaigroup_area">
+	<div class="title">
+		<h3 class="nl"><span>현대건설, 누구 품에?</span></h3>
+		<p><a href="/list.jsp?seriesId=011400" title="더보기" class="more nl"><span>더보기</span></a></p>
+	</div>
+	<ul class="bulletlist orange">
+<li><a href="/view.jsp?newsId=20101215000595" title="진동수 위원장 &#34;현대그룹·현대차 모두 문제&#34;">진동수 위원장 "현대그룹·현대차 모..</a></li>
+<li><a href="/view.jsp?newsId=20101215000598" title="‘MOU에 해지 권한 명시’, 채권단-현대그룹 결별수순">‘MOU에 해지 권한 명시’, 채권..</a></li>
+<li><a href="/view.jsp?newsId=20101215000530" title="&#34;현대그룹 자료 불충분&#34;, 22일 MOU 해지 결정">"현대그룹 자료 불충분", 22일..</a></li>
+<li><a href="/view.jsp?newsId=20101215000503" title="채권단 “현대그룹 자료, 법률 효력 불충분”">채권단 “현대그룹 자료, 법률 효력..</a></li>
+<li><a href="/view.jsp?newsId=20101215000462" title="&#34;현대그룹 자료 법률 검토 마쳐&#34;, 운영위 논의 개시">"현대그룹 자료 법률 검토 마쳐",..</a></li>
+</ul>
+
+</div>
+
+				</tornado:component>
+				<hr />
+				<tornado:component componentId=4_2010091718533973>
+				
+
+
+
+
+
+				</tornado:component>
+				<hr />
+
+
+
+				<div id="newsright_area" class="orangenews_area">
+					<tornado:component componentId=10_2010090216284262>
+					
+
+
+
+
+
+					</tornado:component>
+					<hr />
+					<tornado:component componentId=11_2010090216284262>
+					
+
+
+
+
+
+<div class="title hotnews">
+	<h3 class="nl"><span>HOT&nbsp;뉴스</span></h3>
+</div>
+<ul class="bulletlist orange">
+<li><a href="/view.jsp?newsId=20101216000382" title="3%중반 물가상승 상당 '지속'">3%중반 물가상승 상당 '지속'</a></li>
+<li><a href="/view.jsp?newsId=20101216000405" title="은행세 부과대상서 원화부채 제외">은행세 부과대상서 원화부채 제외</a></li>
+<li><a href="/view.jsp?newsId=20101216000420" title="LGD '3D 판도 뒤집기' 성공할까">LGD '3D 판도 뒤집기' 성공할까</a></li>
+<li><a href="/view.jsp?newsId=20101216000407" title="신흥시장 증시, 내년 성장성 둔화">신흥시장 증시, 내년 성장성 둔화</a></li>
+<li><a href="/view.jsp?newsId=20101216000383" title="美 MBA코스 1위는 '하버드'">美 MBA코스 1위는 '하버드'</a></li>
+</ul>
+
+
+					</tornado:component>
+				</div>
+				<hr />
+				<tornado:component componentId=0_2010113010103056>
+					<script>flashWrite('/images/banner/260260.swf','260','260','','','');</script>
+				</tornado:component>				
+				 <hr />
+				<tornado:component componentId=13_2010090216284262>
+				
+
+
+
+
+
+<div id="photonews_area">
+	<div class="title">
+		<h3 class="nl"><span>포토뉴스</span></h3>
+		<!--
+		<p><a href="#" title="더보기" class="more nl"><span>더보기</span></a></p>
+		-->
+	</div>
+	<p id="photonews">
+<span class="bg_title">현대차, 내년에도 시장확대 주력 - FT</span>
+<a href="/view.jsp?newsId=20101216000142"><img src="http://www.newspim.com/content/image/2010/12/16/20101216000007_p.jpg" width="230" height="145" alt="현대차, 내년에도 시장확대 주력 - FT" /></a>
+</p>
+<ul id="photo_thumbs">
+<li name="thumb01" class="on"><a href="/view.jsp?newsId=20101216000142"><img src="http://www.newspim.com/content/image/2010/12/16/20101216000007_t.jpg" width="72" height="47" alt="현대차, 내년에도 시장확대 주력 - FT" /></a></li>
+<li name="thumb02" class=""><a href="/view.jsp?newsId=20101216000341"><img src="http://www.newspim.com/content/image/2010/12/16/20101216000052_t.jpg" width="72" height="47" alt="코오롱, 이색 송년행사 '사랑과 감사의 케익.." /></a></li>
+<li name="thumb03" class="end"><a href="/view.jsp?newsId=20101216000350"><img src="http://www.newspim.com/content/image/2010/12/16/20101216000055_t.jpg" width="72" height="47" alt="오비맥주, 2PM 크리스마스 캐롤송 선봬" /></a></li>
+</ul>
+
+</div>
+
+				</tornado:component>
+					
+				
+			</div>
+		</div>
+		<hr />
+
+		
+
+		<div id="notice_wrap">
+			<div id="notice_area">
+				<h3><a href="#" class="nl"><span>공지사항</span></a></h3>
+				
+				<ul id="notice">
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=46" title="뉴스핌 ‘2010년 하반기 세미나’">뉴스핌 ‘2010년 하반기 세미나’</a></li>
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=45" title="[社告] 뉴스핌, 제8기 수습기자 모집">[社告] 뉴스핌, 제8기 수습기자 모집</a></li>
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=44" title="[社告]뉴스핌 인사">[社告]뉴스핌 인사</a></li>
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=43" title="[社告] 수습기자 모집">[社告] 수습기자 모집</a></li>
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=42" title="[社告] 뉴스핌 조직개편 및 인사">[社告] 뉴스핌 조직개편 및 인사</a></li>
+					
+				</ul>
+			</div>
+		</div>
+		<hr />
+
+		
+
+		<div id="footer_wrap">
+			<div id="copyright_area">
+				<div id="logo_foot">
+					<p><a href="/"><img src="/images/common/logo.gif" width="87" height="25" alt="로고" /></a></p>
+				</div>
+
+				<div id="policy">
+					<ul>
+						<li class="first"><a href="http://www.newspim.com/company/" class="intro nl"><span>회사소개</span></a></li>
+						<li><a href="http://www.newspim.com/company/partner.jsp" class="partner nl"><span>사업제휴</span></a></li>
+						<li><a href="http://www.newspim.com/customer/privacy.jsp" class="private nl"><span>개인정보취급방침</span></a></li>
+						<li><a href="http://www.newspim.com/customer/spam.jsp" class="email nl"><span>이메일주소수집거부</span></a></li>
+						<li><a href="http://www.newspim.com/customer/stipulation.jsp" class="guide nl"><span>이용안내</span></a></li>
+						<li><a href="http://www.newspim.com/company/requestAds.jsp" class="ads nl"><span>광고문의</span></a></li>
+						<li><a href="http://www.newspim.com/sitemap.jsp" class="sitemap nl"><span>사이트맵</span></a></li>
+						<li><a href="http://www.newspim.com/rss/" class="rss nl"><span>RSS구독</span></a></li>
+						<!--
+						<li class="family">
+							<a class="family_close nl"><span>FAMILY SITE</span></a>
+							<div id="familysite" class="familysiteWrap close">
+							<span class="rndBlock topBlock"></span>
+							<ul>
+							</ul>
+							<span class="rndBlock botBlock"></span>
+							</div>
+						</li>
+						-->
+					</ul>
+				</div>
+
+				<div id="addr">
+					<p>상호: (주)뉴스핌 | 사업자등록: 104-81-81003 | 발행인: 민병복   편집인: 이재훈</p>
+					<p>주소: 서울 영등포구 여의도동 43 미원빌딩 9층 뉴스핌 | Fax: 02-319-4406</p>
+					<p>인터넷 신문 등록번호: 서울 아 00194 | 등록일자: 2006.04.26</p>
+				</div>
+
+				<div id="copyright">
+					<p>Copyright &copy; <strong>NEWSPIM Co., LTD.</strong> All rights reserved.</p>
+					<p>Mail to newspim@newspim.com</p>
+				</div>
+			</div>
+		</div>
+
+		
+		<iframe id="loggerFrame" name="loggerFrame" src="about:blank" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0" frameborder="0" scrolling="no" width="0" height="0" style="display:none;"></iframe>
+		<script language="javascript">
+//		var referer = '';
+//		if(typeof(document.referer) != 'undefined')
+//			referer = document.referer;
+		var referer = 'http://newspim.com/list.jsp?categoryId=010100000000';
+
+		document.getElementById('loggerFrame').src = '/common/application/logger.jsp?referUrl='+escape(referer);
+		</script>
+
+		<!--WAS02-->		
+
+	</div>
+</body>
+</html>

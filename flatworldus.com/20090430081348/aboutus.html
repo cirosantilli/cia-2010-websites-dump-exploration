@@ -1,0 +1,855 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Flat World Technologies - Company</title>
+<link href="style.css" rel="stylesheet" type="text/css" />
+<script language="javascript" src="script.js">
+</script>
+
+
+
+<!--
+	1 ) Reference to the file containing the javascript.
+	This file must be located on your server.
+-->
+
+<script type="text/javascript" src="highslide/highslide-with-gallery.js"></script>
+
+<!--
+	2) Optionally override the settings defined at the top
+	of the highslide.js file. The parameter hs.graphicsDir is important!
+-->
+
+
+
+
+<script type="text/javascript">
+	hs.graphicsDir = 'highslide/graphics/';
+	hs.align = 'center';
+	hs.transitions = ['expand', 'crossfade'];
+	hs.outlineType = 'rounded-white';
+	hs.fadeInOut = true;
+	//hs.dimmingOpacity = 0.75;
+
+	// Add the controlbar
+	if (hs.addSlideshow) hs.addSlideshow({
+		//slideshowGroup: 'group1',
+		interval: 5000,
+		repeat: false,
+		useControls: true,
+		fixedControls: false,
+		overlayOptions: {
+			opacity: 1,
+			position: 'top right',
+			hideOnMouseOut: false
+		}
+	});
+</script>
+
+
+<!--
+	3) These CSS-styles are necessary for the script to work. You may also put
+	them in an external CSS-file. See the webpage for documentation.
+-->
+
+
+
+<style type="text/css">
+
+.highslide-wrapper div {
+	font-family: Verdana, Helvetica;
+	font-size: 10pt;
+}
+.highslide {
+	cursor: url(highslide/graphics/zoomin.cur), pointer;
+	outline: none;
+	text-decoration: none;
+}
+.highslide img {
+	border: 2px solid silver;
+}
+.highslide:hover img {
+	border-color: gray;
+}
+
+.highslide-active-anchor img, .highslide-active-anchor:hover img {
+	border-color: black;
+}
+.highslide-image {
+	border-width: 2px;
+	border-style: solid;
+	border-color: white;
+	background: gray;
+}
+.highslide-wrapper, .rounded-white {
+	background: white;
+}
+.highslide-image-blur {
+}
+.highslide-caption {
+	display: none;
+	border-top: none;
+	font-size: 1em;
+	padding: 5px;
+	background: white;
+}
+.highslide-heading {
+	display: none;
+	color: gray;
+	font-weight: bold;
+	height: 20px;
+	overflow: hidden;
+	cursor: default;
+	padding-left: 22px;
+	background: url(highslide/graphics/icon.gif) no-repeat 0 1px;
+}
+.highslide-dimming {
+	position: absolute;
+	background: black;
+}
+.highslide-loading {
+	display: block;
+	color: black;
+	font-size: 9px;
+	font-weight: bold;
+	text-transform: uppercase;
+	text-decoration: none;
+	padding: 3px;
+	border: 1px solid white;
+	background-color: white;
+	padding-left: 22px;
+	background-image: url(highslide/graphics/loader.white.gif);
+	background-repeat: no-repeat;
+	background-position: 3px 1px;
+}
+a.highslide-credits,
+a.highslide-credits i {
+	padding: 2px;
+	color: gray;
+	text-decoration: none;
+	font-size: 10px;
+}
+a.highslide-credits:hover,
+a.highslide-credits:hover i {
+	color: white;
+	background-color: gray;
+}
+
+
+/* Controls. See http://www.google.com/search?q=css+sprites */
+.highslide-controls {
+	width: 105px;
+	height: 20px;
+	position: relative;
+	top: -23px;
+	left: 7px;
+}
+.highslide-controls ul {
+	height: 20px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.highslide-controls li {
+	float: left;
+}
+.highslide-controls a {
+	background-image: url(highslide/graphics/controlbar-white-small.gif);
+	display: block;
+	float: left;
+	height: 20px;
+	width: 20px;
+	outline: none;
+}
+.highslide-controls a.disabled {
+	cursor: default;
+}
+.highslide-controls a span {
+	/* hide the text for these graphic buttons */
+	display: none;
+}
+.highslide-controls .highslide-move {
+	display: none;
+}
+.highslide-move a {
+	cursor: move;
+}
+
+/* The CSS sprites for the controlbar */
+.highslide-controls .highslide-previous a {
+	background-position: 0 0;
+}
+.highslide-controls .highslide-previous a:hover {
+	background-position: 0 -20px;
+}
+.highslide-controls .highslide-previous a.disabled {
+	background-position: 0 -40px !important;
+}
+.highslide-controls .highslide-play a {
+	background-position: -20px 0;
+}
+.highslide-controls .highslide-play a:hover {
+	background-position: -20px -20px;
+}
+.highslide-controls .highslide-play a.disabled {
+	background-position: -20px -40px !important;
+}
+.highslide-controls .highslide-pause a {
+	background-position: -40px 0;
+}
+.highslide-controls .highslide-pause a:hover {
+	background-position: -40px -20px;
+}
+.highslide-controls .highslide-next a {
+	background-position: -60px 0;
+}
+.highslide-controls .highslide-next a:hover {
+	background-position: -60px -20px;
+}
+.highslide-controls .highslide-next a.disabled {
+	background-position: -60px -40px !important;
+}
+.highslide-controls .highslide-full-expand a {
+	background-position: -100px 0;
+}
+.highslide-controls .highslide-full-expand a:hover {
+	background-position: -100px -20px;
+}
+.highslide-controls .highslide-full-expand a.disabled {
+	background-position: -100px -40px !important;
+}
+.highslide-controls .highslide-close a {
+	background-position: -120px 0;
+}
+.highslide-controls .highslide-close a:hover {
+	background-position: -120px -20px;
+}
+</style>
+
+
+
+
+
+
+</head>
+
+<body topmargin="0" bottommargin="0" bgcolor="#4a4a4a" >
+<table width="850" align="center" border="0"  cellspacing="0" cellpadding="0">
+  <tr>
+    <th scope="col"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+         <td colspan="3" class="h2" scope="col">317.844.6885 x135 </td>
+      </tr>
+      <tr>
+        <td width="17" rowspan="2">&nbsp;</td>
+        <td class="h2"></td>
+        <td width="17" rowspan="2">&nbsp;</td>
+      </tr>
+      <tr>
+        <td>
+		<table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <th width="18" scope="col"><img src="images/image_05.gif" width="18" height="20" /></th>
+            <th scope="col" background="images/image_06.gif">&nbsp;</th>
+            <th width="18" scope="col"><img src="images/image_08.gif" width="18" height="20" /></th>
+          </tr>
+          <tr>
+            <th width="18" rowspan="2" background="images/image_09.gif" scope="col">&nbsp;</th>
+            <th scope="col">
+			<table bgcolor="#FFFFFF" width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td scope="col"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td width="44%" align="left" valign="top" scope="col"><img src="images/image_10.gif" width="204" height="113" /></td>
+                    <td width="56%" align="right" valign="top" scope="col"><object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="450" height="110">
+                      <param name="movie" value="complete.swf" />
+                      <param name="quality" value="high" />
+					  <param name="wmode" value="transparent" />
+                      <embed src="complete.swf" wmode="transparent" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="450" height="110"></embed>
+                    </object></td>
+                  </tr>
+                </table></td>
+              </tr>
+            </table></th>
+            <td width="18" rowspan="2" background="images/image_09_01.gif" scope="col">&nbsp;</td>
+          </tr>
+          
+          <tr>
+            <th scope="col" bgcolor="#FFFFFF">&nbsp;</th>
+            </tr>
+          <tr>
+            <th width="18" align="left" valign="bottom"><img src="images/image_11.gif" width="18" height="20" /></th>
+            <th scope="col" background="images/image_14.gif">&nbsp;</th>
+            <th width="18" align="right" valign="bottom"><img src="images/image_13.gif" width="18" height="20" /></th>
+          </tr>
+          
+          <tr>
+            <th width="18" align="left" valign="bottom"><img src="images/image_05.gif" width="18" height="20" /></th>
+            <td scope="col" background="images/image_06.gif">			</td>
+            <th width="18" align="right" valign="bottom"><img src="images/image_08.gif" width="18" height="20" /></th>
+          </tr>
+          <tr>
+            <td width="18" align="left" valign="bottom" background="images/image_09.gif">&nbsp;</td>
+            <td scope="col">
+			<table bgcolor="#FFFFFF" width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td scope="col">
+	
+	
+	</td>
+  </tr>
+  <tr>
+    <td scope="col">
+	
+	
+	</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="28%" height="23" valign="top" scope="col">
+		<table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <th scope="col">&nbsp;</th>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td><img src="images/about.gif" width="265" height="257" /></td>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td align="left" class="left_side"><a href="javascript:display('1')">Back to flatworld</a></td>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+           <td align="left" class="left_side"><a href="javascript:display('2')">Flatworld Underground </a></span></td>
+          </tr>
+          <tr>
+            <td>&nbsp;</td>
+          </tr>
+		  
+		   <tr>
+           <td align="left" class="left_side"><a href="javascript:display('3')">Photo Gallery </a></td>
+          </tr>
+		  
+        </table></td>
+        <td width="3%" scope="col">&nbsp;</td>
+        <td scope="col">
+		 <div id='product1'>
+		<table border="0" cellspacing="0" cellpadding="0">
+                
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align="left" style="font-size:10px; font-weight:normal"><span class="link_b"><A href="http://flatworldus.com/">Home </A></span>// about us</td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align="left"><img src="images/image_ab_03.gif" /> </td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align="left" class="Text-Gray_1">
+				  
+Flat World Technologies (FWT) is a software services company that is <b>singularly focused</b> on product development activities for early stage and small to medium sized companies that are based in the US.<br /> <br />
+
+The idea for FWT came during a trip to India in Jan 2006 by a team of seasoned entrepreneurs, primarily inspired by one man, <a href="http://www.2mminutes.com/" target="_blank">Bob Compton</a> (read his <a href="http://www.bobcompton.typepad.com/" target="_blank">India Blog</a> here). As the team toured India, several new start-up ideas kept coming up. There were at least four distinct ideas that were compelling that the team decided to pool their requirements (for software developers) together and form a development organization in Bangalore. <br /><br />
+ 
+Having been born and raised in India, and having spent the past eighteen years in the US, Suresh (read his full background here) took the lead to formally establish FWT in Bangalore India. <br /><br />
+
+ 
+
+On return to the US, the word about this team’s desire to open a product development focused center in Bangalore spread to other small sized software companies. What began as an internally focused effort soon transformed into a compelling business opportunity in its own right.<br /><br />
+
+ 
+
+Inspired by the popular book - <a href="http://www.thomaslfriedman.com/bookshelf/the-world-is-flat-3" target="_blank">The World is Flat</a>, by Thomas Friedman, we picked the name Flat World Technologies.<br /><br />
+
+ 
+
+As entrepreneurs and small business owners, we keenly understand that the ability to setup a development center in countries like India, China and Vietnam is not easy to do. It takes several months of dedicated effort and several thousand dollars to have a complete center up and running. Aside from the infrastructure, it takes deep understanding of the culture to recruit top-tier talent and get them productive.<br /><br />
+
+ 
+
+Over the past two years, we have firmly established our business model and we have several customer case studies to prove that our unique approach to offshore product development works!  </td>
+                </tr>
+                <tr>
+                  <td align="left" class="Text-Gray_1">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align="left"><img src="images/team_03.gif" width="222" height="34" /></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                   <td class="head">Bill Johnson</td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td width="28%" align="left" valign="top" scope="col"><img src="images/billjohnson2.gif" width="154" height="149" /></td>
+                      <td width="72%" class="Text-Gray_1">Bill Johnson has over 20 years experience managing and providing technology solutions to a variety of industries. Bill began his career in selling systems for Inventory Management, and later moved into selling solutions for the engineering discipline.An early employee of Parametric Technology Corporation (PTC), Bill rose through the ranks to become Vice President of Central Operations.  </td>
+                    </tr>
+                    <tr>
+                      <td colspan="2" class="Text-Gray_1">Bill next joined Aprimo, the market leading provider of Enterprise Marketing Management and Marketing Resource Management software applications. As an early investor and the Senior Vice President of Sales, Bill launched the company's product into the marketplace. Bill has a B.S. in Marketing from Ball State University.		</td>
+                      </tr>
+                  </table></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align="left" class="head">Suresh Murthy </td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td width="28%" align="left" valign="top" scope="col"><img src="images/sureshmurthy2.gif"/></td>
+                      <td width="72%" class="Text-Gray_1">Suresh is responsible for the product development team, infrastructure and product support at Flat World. Suresh has over 17 years experience in the software industry. Suresh began his career in software consulting for companies such as Citibank, Perot Systems and Texas Instruments. </td>
+                    </tr>
+                    <tr>
+                      <td colspan="2" class="Text-Gray_1">Suresh moved into commercial software development when he joined Software Artistry and rose through the ranks to serve as Principal Engineer for Tivoli Systems after IBM's acquisition of Software Artistry. Suresh next joined Mezzia, Inc, a startup software venture focused on providing solutions to the healthcare marketplace, as the first employee, and served as Vice President of Product Development and Chief Architect.	</td>
+                      </tr>
+                  </table></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                   <td valign="top" class="head">The Flat World Advantage</td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td valign="top" class="Text-Gray_1">Flat World Technologies presents companies with tailor made, end to end off shoring solutions to cater to the diverse needs of individual companies. The idea is to provide dexterity to companies to build and operate their development teams at their convenience without the attendant hassles setting up an off shore division<br /><br />
+	
+Flat World Technologies offers its experience and in-depth knowledge of setting up, building and operating remote locations to its customer companies.		 </td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                   <td valign="top"  class="Text-Gray_1" style="color:#FF6600; font-weight:bold">The Flat World Technologies model is based on providing its customer companies</td>
+                </tr>
+                <tr>
+                  <td valign="top"  class="Text-Gray_1">
+		<ul type="square">
+		<li>Flexibility to choose the team strength based on its requirements</li>
+		<li>Experience of global executives to incubate their teams</li>
+		<li>Transparency in access to costs involved in operating their remote teams</li>
+		<li>Option for buying out its existing team for induction on to its payrolls</li>
+		<li>Access to the best talent</li></ul>		</td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+              </table>	
+			  </div>
+			  
+			  <div id='product2' style="display:none">
+			  <table border="0" cellspacing="0" cellpadding="0">
+                
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align="left" style="font-size:10px; font-weight:normal"><span class="link_b"><A href="http://flatworldus.com/">Home </A></span>// about us</td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align="left"><img src="images/underground.gif" /></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+				<tr>
+                   <td class="head">Deepak Raghav<span class="Text-Gray">- Product Development Lead (Jesubi)</span></td>
+                </tr>
+				<tr>
+                   <td>&nbsp;</td>
+                </tr>
+				<tr>
+                  <td>&nbsp;</td>
+                </tr>
+				<tr>
+                  <td>
+				  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td width="18%" align="left" valign="top" scope="col"><img src="images/deepak.jpg" /></td>
+                      <td width="82%" class="Text-Gray_1" valign="top">
+					  “Flat world now is a 2 year old company, but its spirit of a start up  a company is still there and I have enjoyed every moment of it. I love the freedom and respect given  to the employees here and the responsibilities that come along with it. 
+					  </td>
+                    </tr>
+                    <tr>
+                      <td colspan="2" class="Text-Gray_1">We have a very close relationship with our customers and they not only trust us a lot but consider us part of their family. Technologically, we are working on some cutting –edge technologies and we get ample opportunity to learn. It has been a great ride!”
+	</td>
+                      </tr>
+                  </table>			  
+				  </td>
+                </tr>
+				<tr>
+                  <td>&nbsp;</td>
+                </tr>
+				<tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                   <td class="head">Santhosh Murugan<span class="Text-Gray">- Technical Lead (GHX)</span></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td>
+				  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td width="18%" align="left" valign="top" scope="col"><img src="images/santosh.jpg" /></td>
+                      <td width="82%" class="Text-Gray_1">I have never felt FlatWorld as my employer. It is always an extended family for me. The flexible work timing and the concern for work life balance makes it a pleasant place to work. Here, I have learned to treat our customers as our business partners. We always think for best values for our customer. </td>
+                    </tr>
+                  </table>
+				  </td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+				<tr>
+                  <td>&nbsp;</td>
+                </tr>
+				<tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align="left" class="head">Vikas Rajkumar<span class="Text-Gray">- Senior Web Developer (GHX)</span></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td>
+				  
+				    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td width="18%" align="left" valign="top" scope="col"><img src="images/vikas.jpg" /></td>
+                      <td width="82%" class="Text-Gray_1" valign="top">
+					  
+					  Flatworld provides a very valuable experience by allowing its employees to be fully integrated with our clients, nurturing a long lasting relationship that stretches beyond short term projects. 
+					  </td>
+                    </tr>
+                    <tr>
+                      <td colspan="2" class="Text-Gray_1">This allows our clients to be more confident in their long term strategy by being able to depend on a reliable talent pool. Employees of Flatworld have access to all the resources of rapidly growing organization as well as established resources of their clients. This provides plenty of opportunities for shouldering responsibility and allows motivated individuals to easily acquire the skills that will help them succeed. The model allows our clients to directly benefit from such employee success as well.		</td>
+                      </tr>
+                  </table>
+				  </td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+				 <tr>
+                  <td>&nbsp;</td>
+                </tr>
+				 <tr>
+                   <td align="left" class="head">Pallavi <span class="Text-Gray">- Manager – Content Development (IMO)</span></td>
+                </tr>
+				  <tr>
+                  <td>&nbsp;</td>
+                </tr>
+				  <tr>
+                  <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td width="18%" align="left" valign="top" scope="col"><img src="images/pallavi.jpg" /></td>
+                      <td width="82%" class="Text-Gray_1">
+					 My association with FWT has been a great experience. Working in a smaller team has helped me alot in voicing my opinions. The flexible working hours has also contributed and enabled me to enjoy my work with higher productivity. Most importantly, I really feel that I'm part of the company as opposed to working for the company. The management and leadership of FWT continuously inspires me to exceed my excellence.<br /><br /></td>
+					 </tr>
+					 <tr>
+					<td colspan="2" class="Text-Gray_1"> <b>Indian Math Online : </b>	</td>
+					</tr>
+					
+					
+					<tr>
+					<td colspan="2" class="Text-Gray_1">Working with IMO has been altogether a different experience. From a novel idea two years back, today it has grown into a great product empowering students in learning mathematics more intelligently and with ease. Interacting with students from different parts of the world, understanding their needs and enabling them in achieving results has been a great experience.</td>
+					</tr>
+					<tr>
+					<td colspan="2" class="Text-Gray_1">&nbsp;</td></tr>
+					
+					
+					
+					
+					<tr>
+					<td colspan="2" class="Text-Gray_1">&nbsp;</td></tr>
+					
+					
+					
+					
+					<tr>
+					<td colspan="2" class="head">Gayathri Devi <span class="Text-Gray">- Senior QA Engineer (Policystat)
+					</span></td>
+					</tr>
+					
+					
+					<tr>
+					<td colspan="2" class="Text-Gray_1">&nbsp;</td></tr>
+					
+					
+					
+					<tr>
+                      <td scope="col" valign="top" width="18%" align="left"><img src="images/gayatri.jpg" /></td>
+                      <td class="Text-Gray_1" width="82%">
+I have been associated with Flat world for close to  2 years now. 
+We being a small team means we get more responsibilities with which we get to learn a lot more
+I also enjoy the flexibility that i get  which helps us maintain a work life balance.
+
+Policystat - Working on this particular product has been a great learning experience not only in terms of the Technology,
+ but i have also been able to update myself with knowledge about the Health Care Domain which is extremely invaluable.<br><br></td>
+					 </tr>
+					
+					
+					
+					
+					
+                  </table>
+				 </td>
+               </tr>
+			
+				  <tr>
+                  <td>&nbsp;</td>
+                </tr>
+				
+              </table>
+			  </div>
+			  
+			  
+			  
+			  <div id="product3" style="display:none">
+			  <table width="510" border="0" cellpadding="0" cellspacing="0">
+                
+                <tbody><tr>
+                  <td width="497">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="font-size: 10px; font-weight: normal;" align="left"><span class="link_b"><a href="http://flatworldus.com/">Home </a></span>// about us</td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align="left"><img src="images/text_img.jpg" /></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+				<tr>
+                   <td>
+				   
+				   
+    <table width="100%" border="0">
+      <tr>
+        <th width="36%" height="128" scope="col">
+		
+	<a href="images/phot1.jpg" class="highslide" onclick="return hs.expand(this)">	
+	<img src="images/photo1_thmb.jpg" alt="Highslide JS" title="Click to enlarge" /> </a>
+		
+		<div class="highslide-heading">
+	Bob Compton addressing team Flat World India </div>		  </th>
+		
+		
+        <th width="29%" scope="col">
+		
+		<a href="images/phot9.jpg" class="highslide" onclick="return hs.expand(this)">	
+	<img src="images/photo9_thmb.jpg" alt="Highslide JS" title="Click to enlarge" /></a>	
+		
+		
+		<div class="highslide-heading">
+	Suresh Murthy interacting with team Flat World India </div>		</th>
+		
+		
+		
+        <th width="35%" scope="col">
+		
+		
+		<a href="images/phot2.jpg" class="highslide" onclick="return hs.expand(this)">	
+	<img src="images/photo2_thmb.jpg" alt="Highslide JS" title="Click to enlarge" /></a>	
+		
+		
+		<div class="highslide-heading">
+	Bob - signing off in style</div>		</th>
+      </tr>
+	  
+	  
+	  <tr>
+        <th width="36%" height="130" scope="col">
+		
+		<a href="images/phot3.jpg" class="highslide" onclick="return hs.expand(this)">	
+	<img src="images/photo3_thmb.jpg" alt="Highslide JS" title="Click to enlarge" /></a>
+		
+		<div class="highslide-heading">
+	To 2MM team - from Flat World with love</div>		  </th>
+		
+		
+        <th width="29%" scope="col">
+		
+		<a href="images/phot4.jpg" class="highslide" onclick="return hs.expand(this)">	
+	<img src="images/photo4_thmb.jpg" alt="Highslide JS" title="Click to enlarge" /></a>	
+		
+		
+		<div class="highslide-heading">
+	Ayudha Pooja at Flat World</div>		</th>
+		
+		
+		
+        <th width="35%" scope="col">
+		
+		
+		<a href="images/phot5.jpg" class="highslide" onclick="return hs.expand(this)">	
+	<img src="images/photo5_thmb.jpg" alt="Highslide JS" title="Click to enlarge" /></a>	
+		
+		
+		<div class="highslide-heading">
+	Flat World Day Out</div>		</th>
+      </tr>
+	  
+	  
+	  <tr>
+        <th width="36%" height="130" scope="col">
+		
+		<a href="images/phot6.jpg" class="highslide" onclick="return hs.expand(this)">	
+	<img src="images/photo6_thmb.jpg" alt="Highslide JS" title="Click to enlarge" /></a>
+		
+		<div class="highslide-heading">
+	Flat World Day Out</div>		  </th>
+		
+		
+        <th width="29%" scope="col"><a href="images/phot7.jpg" class="highslide" onclick="return hs.expand(this)">
+		<img src="images/photo7_thmb.jpg" alt="Highslide JS" title="Click to enlarge" /></a>
+          <div class="highslide-heading">
+	Lunch time at Flat World</div>		</th>
+		
+		
+		
+        <th width="35%" scope="col">
+		
+		
+		<a href="images/phot8.jpg" class="highslide" onclick="return hs.expand(this)">	
+	<img src="images/photo8_thmb.jpg" alt="Highslide JS" title="Click to enlarge" /></a>	
+		
+		
+		<div class="highslide-heading">
+	Opening Ceremony of the new office</div>		</th>
+      </tr>
+    </table>				   </td>
+                </tr>
+				
+				<tr>
+                  <td><table width="100%" border="0" cellpadding="0" cellspacing="0">
+                    <tbody>
+                      <tr>
+                        <td ></td>
+                      </tr>
+                    </tbody>
+                  </table>				  </td>
+                </tr>
+				<tr>
+                  <td>&nbsp;</td>
+                </tr>
+				
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+                <tr>
+                  <td>
+				  <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                    <tbody><tr>
+                      <td scope="col" valign="top" width="18%" align="left">&nbsp;</td>
+                      </tr>
+                  </tbody></table>				  </td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                </tr>
+              </tbody></table>
+			  </div>
+			  
+			  
+			  
+			  
+			</td>
+        </tr>
+      <tr>
+        <td colspan="3">
+		  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+		   
+         </table>	
+		</td>
+      </tr>
+      
+
+    </table></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="2%" scope="col"><img src="images/sample-3_49.gif" width="18" height="18" /></td>
+        <td width="96%"><img src="images/sample-3_50.gif" width="762" height="18" /></td>
+        <td width="2%" scope="col"><img src="images/sample-3_53.gif" width="18" height="18" /></td>
+      </tr>
+      <tr>
+        <td rowspan="2" background="images/sample-3_54.gif">&nbsp;</td>
+        <td bgcolor="#6c6b6b" class="footer">© Copyright www.flatworldindia.com, All Rights Reserved.</td>
+        <td rowspan="2" background="images/sample-3_56.jpg">&nbsp;</td>
+      </tr>
+      <tr>
+        <td bgcolor="#6c6b6b">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+
+			
+			</td>
+            <td width="18" align="right" valign="bottom" background="images/image_09_01.gif">&nbsp;</td>
+          </tr>
+          </table></td>
+      </tr>
+    </table></th>
+  </tr>
+</table>
+
+
+</body>
+</html>

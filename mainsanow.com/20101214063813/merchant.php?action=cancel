@@ -1,0 +1,80 @@
+<html>
+   <head>
+      <title>Cancel Membership</title>
+      <link href="merchant.css" rel="stylesheet" type="text/css">
+	  
+   </head>
+
+<script language="javascript">
+
+function search() {
+    document.getElementById('data').style.display='none';
+    document.getElementById('search').style.display='block';
+}
+
+</script>
+
+
+   <body>
+      
+<div id="data">
+         <h1 > <img src="images/retrieve_ico.gif" width="25" height="25" alt=""/> Please Enter Your Details</h1>                   
+               
+         
+ <p style="width:400px; font-size:11px; margin:6px 0 6px 0; padding-left:10px;">Note: Please provide at least 2 fields so we can
+look up your account.</p>
+         <form method="post" style="margin:0;padding:0 ">
+         <input type="hidden" name="action" value="cancel">
+
+         <table style="font-size:12px; font-weight:normal;padding-left:10px; ">
+           <tr>
+             <td align="right"><strong>Subscription ID:</strong></td>
+             <td><input class="value::subscriptionID" name="subscription" type="text" value=""></td>
+           </tr>           
+           <tr>
+             <td align="right"><strong>E-Mail Address:</strong></td>
+             <td><input class="value::email" name="email" type="text" maxlength="50" value=""></td>
+           </tr>           
+           <tr>
+             <td align="right"><strong>Last 4 Digits of Credit Card::</strong></td>
+             <td><input class="value::card_number" name="card" type="text" maxlength="4" value=""></td>
+           </tr>           
+           <tr>
+             <td></td>
+             <td><input type="submit" value="search" onClick="search();"></td>
+           </tr>
+         </table>
+
+ <p style="width:280px; font-size:11px; margin:0; padding-left:10px;"><a href="images/sub_image.jpg" target="_blank">How do i find my Subscription ID?</a></p>
+       <br>
+
+<p style="width:340px; font-size:11px; margin:0; padding-left:10px;"><strong>Chargebacks & Cancels</strong><br>
+
+If you have made it to this website, then you should have no reason to chargeback a transaction.
+		We are here to assist you, whether you have decided you are unhappy with the product or have concerns over charges.
+		If you feel that you no longer wish to remain a member, have concerns about charges,
+		or any other inquiry,  please don’t hesitate to <a href="http://server.iad.liveperson.net/hc/88897769/?cmd=file&amp;file=visitorWantsToChat&amp;site=88897769&amp;byhref=1" onClick="javascript:window.open('http://server.iad.liveperson.net/hc/88897769/?cmd=file&amp;file=visitorWantsToChat&amp;site=88897769&amp;referrer='+escape(document.location),'chat88897769','width=472,height=320');return
+ false;" target="chat88897769">contact our support team</a> and get the service you deserve. <span style="background-color:#fefcee ">Charging back a transaction takes time, and our
+		service is available to you at no charge, no hassle, 24 hours a day, every day.</span><br /><br />
+		
+		If you do choose to chargeback any transaction, please understand that it is our <span style="background-color:#fefcee ">policy
+		to prohibit those who do from ever joining any of site we own or operate in the future.</span><br /><br />
+		
+		
+		</p>
+         </form>
+</div>
+	     </form>
+</div>
+
+
+<div id="search" style="display:none">
+         <h1><img src="images/retrieve_ico.gif" width="25" height="25" alt=""/> Subscription Search</h1> 
+ 
+         <center>Please be patient while we search for your subscription...<br>
+         <img src="images/loading.gif"></center>
+</div>
+
+
+   </body>
+</html>

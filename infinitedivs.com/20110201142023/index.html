@@ -1,0 +1,356 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>Infinite DIVs</title>
+
+	<link type="text/css" href="css/main.css" rel="stylesheet" />	
+	<link type="text/css" href="css/settings.css" rel="stylesheet" />		
+	<link type="text/css" href="css/content.css" rel="stylesheet" />
+	<link type="text/css" href="css/howtoplay.css" rel="stylesheet" />
+	<link type="text/css" href="css/smoothness/jquery-ui-1.7.2.custom.css" rel="stylesheet" />
+	
+	<script type="text/javascript">
+		// Variables that will be user-determined	
+		var obstacleAnimation = 0;
+		var targetAnimation = 0;	
+		var totalObstacles = 6;
+		var obstacleHeightLimit = 100;
+		var obstacleWidthLimit = 100;
+		var gravityLimit = 3;
+		var solarWindLimit = 3;
+		var fuelTankSize = 200;		
+	</script>	
+	
+	<script type="text/javascript" src="js/jquery/jquery-1.3.2.min.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-ui-1.7.2.custom.min.js"></script>
+	<script type="text/javascript" src="js/main.js"></script>
+	<script type="text/javascript" src="js/settings.js"></script>
+	
+	<script type="text/javascript">
+		// Initialize the setting controls with the request values.
+		$(function() {
+		
+			$("#" + spacerocksMoveJSON.prefix + "_" + obstacleAnimation).click();
+			$("#" + divMovesJSON.prefix + "_" + targetAnimation).click();
+			$("#" + numberSpacerocksJSON.prefix + "_" + totalObstacles).click();
+			$("#" + spacerockSizeJSON.prefix + "_" + obstacleHeightLimit).click();
+			$("#" + gravityJSON.prefix + "_" + gravityLimit).click();
+			$("#" + solarWindJSON.prefix + "_" + solarWindLimit).click();
+			$("#" + fuelTankSizeJSON.prefix + "_" + fuelTankSize).click();
+		
+		});
+	</script>		
+	
+</head>
+<body>
+
+<div class="headerDIV"><div class="logoText">Infinite DIVs</div></div>
+<div class="footerDIV"><div class="copyrightText">&copy;2010 CruzYourMind</div></div>
+
+<div class="navigationDIV" id="homeNav"><div class="navigationText">Home</div></div>
+<div class="navigationDIV" id="newsNav"><div class="navigationText">News</div></div>
+<div class="navigationDIV" id="aboutNav"><div class="navigationText">About</div></div>
+<div class="navigationDIV" id="instructionsNav"><div class="navigationText">How To Play</div></div>
+<div class="navigationDIV" id="contactNav"><div class="navigationText">Contact</div></div>
+<div class="navigationDIV" id="letsPlayNav"><div class="navigationText">Let's Play</div></div>
+
+<div class="informationDIV" id="homeInfo">
+	<div class="contentPosition">
+		<div class="contentHeadingDIV">The Story Thus Far...</div>
+
+		<div class="contentDIV">Theorizing that one could shorten their daily commute within their own lifetime, Sr. Developer Dax Grayson spent an entire weekend, (plus a few hours on Monday), developing the Dimensional Interstate Vortex (DIV).  Pressured to prove his theories or face yet another I-210/I-134/I-101 nightmare, Dax Grayson prematurely drove his 1990 Geo Metro into the prototype DIV, and vanished.</div>
+
+		<div class="contentDIV">He awoke to find himself in orbit around a strange planet, suffering from nothing more than a headache and facing a dying need for a cup of coffee.  Fortunately, contact was made with a group of aliens, who souped up Dax's Geo Metro with powerful thruster engines, several boxes of Twinkies, and a few kind words.  Trapped in another dimension, Dax finds himself leaping from DIV to DIV, dodging large space rocks, and hoping each time that his next DIV will be the DIV back home.</div>
+
+		<div class="newsHeadingDIV">02/16/2010 - Site Is Live</div>
+		<div class="contentDIV">Well, I started this idea exactly a month ago, and the first version is live.
+		While it's still pretty much "beta", (there might be some bugs here and there), it's good to go.</div>	
+		
+		<div class="contentDIV">By customizing the <span class="letsPlayShortcut">Let's Play</span> settings to your liking, you can play extremely easy
+		games with little-to-no Gravity and Solar Wind, a few space rocks, and a DIV that doesn't move.  If you get bored 
+		with that, just change the settings to something harder.  High Gravity, high Solar Wind, ten moving spacerocks,
+		a moving DIV, and very little fuel.  You'll be swearing at the screen in no time.</div>
+		
+		<div class="contentDIV">I'll be adding a few more settings in the future that will hopefully make the game
+		more enjoyable to play.  A "Planet Hostility" level for example.  (Volcanos and Twinkie-seeking missile launchers).  Suggestions
+		to make the game more enjoyable to play are always welcome.</div>
+		
+		<div class="contentDIV">Thanks for stopping by.<span class="moreNews">More >></span></div>	
+	</div>
+</div>
+
+<div class="informationDIV" id="newsInfo">
+	<div class="contentPosition">
+		<div class="contentHeadingDIV">The News</div>
+
+		<div class="newsHeadingDIV">02/16/2010 - Site Is Live</div>
+		<div class="contentDIV">Well, I started this idea exactly a month ago, and the first version is live.
+		While it's still pretty much "beta", (there might be some bugs here and there), it's good to go.</div>	
+		
+		<div class="contentDIV">By customizing the <span class="letsPlayShortcut">Let's Play</span> settings to your liking, you can play extremely easy
+		games with little-to-no Gravity and Solar Wind, a few space rocks, and a DIV that doesn't move.  If you get bored 
+		with that, just change the settings to something harder.  High Gravity, high Solar Wind, ten moving spacerocks,
+		a moving DIV, and very little fuel.  You'll be swearing at the screen in no time.</div>
+		
+		<div class="contentDIV">I'll be adding a few more settings in the future that will hopefully make the game
+		more enjoyable to play.  A "Planet Hostility" level for example.  (Volcanos and Twinkie-seeking missile launchers).  Suggestions
+		to make the game more enjoyable to play are always welcome.</div>
+		
+		<div class="contentDIV">Thanks for stopping by.</div>
+		<div class="contentDIV">
+			<ul>
+			<li>Finished "Your Games" stats tracking code.  See how well you're done in past games.</li>			
+			<li>Changed from a jQuery $().height() call to $().css("height").  Surprising that the first takes much longer.  Went from 500ms to 5ms.</li>
+			<li>"New Dimensions" modal so that the player can change game settings without hitting the server.</li>
+			<li>Cleanup of code and minor bug fixing.</li>			
+			</ul>
+		</div>	
+
+		<div class="newsHeadingDIV">02/07/2010 - Site Is Live (almost)</div>
+		<div class="contentDIV">I found a better way to speed up the game a bit, (cutting out the 
+		choppiness of the spaceship movement).  I've also added some code that keeps track of the stats of
+		each game a person plays.  My "ToDo" list is getting short.  Looks like I'm nearly there.</div>
+		<div class="contentDIV">
+			<ul>
+			<li>Home page "Let's Play" game settings are dynamically created now. (They used to be hardcoded DIVs.  Mucho redundant code.)</li>			
+			<li>JSP work on the home page and game page to set the configurable values, (gravity, solar wind, fuel tank, etc).</li>
+			<li>Game page now has a History feature, allowing the player to track their past gameplay.</li>
+			<li>Will need to test on FF2+, IE6+, Chrome and Safari.</li>
+			</ul>
+		</div>			
+		
+		<div class="newsHeadingDIV">01/30/2010 - It's coming together.</div>
+		<div class="contentDIV">Between the cross-browser issues, and some 'bugs' I've found with the game, it's
+		nice to see it coming along.  As I play the game, I think of ways to make it more challenging and enjoyable.
+		I've gone from creating preset levels, to just making the game 100% configurable by the player.</div>
+		<div class="contentDIV">
+			<ul>
+			<li>Don't Panic button is created.</li>
+			<li>Idea to a 'fuel' limit.</li>
+			<li>Created fuel reading using the jQuery <a href="http://t.wits.sg/jquery-progress-bar/" target="_blank">Progress</a> plugin.  Pretty powerful plugin by Gary Teo.</li>
+			<li>Refine random placement of spacerocks.</li>
+			<li>Creation of spaceship and vortex images using Gimp.</li>
+			<li>Game page will not hit the server when a new game is setup.</li>
+			<li>New game is reset using a few new jQuery methods.</li>
+			</ul>
+		</div>			
+		
+		<div class="newsHeadingDIV">01/23/2010 - Still going.</div>
+		<div class="contentDIV">It's funny how the challenge to make this game (and site) is overriding
+		the other project I've been working on.  I have to finish this up so I can get back to the other.</div>
+		<div class="contentDIV">It has, however, made me realize that my other project isn't cross-browser capable.  
+		I went to play this game on IE7 and it looked horrible.  I've learned quite a lot about DOCTYPE and other
+		HTML/CSS tricks.</div>	
+		<div class="contentDIV">
+			<ul>
+			<li>Worked on collision detection today.</li>
+			<li>Spacerocks and Vortex will move randomly, separate from the physics.</li>
+			<li>Environment and Heading labels.</li>
+			<li>End-of-Game messages should be random and based on the game outcome.</li>
+			<li>Started main home page, which will launch the game page.</li>
+			</ul>
+		</div>	
+		
+		<div class="newsHeadingDIV">01/16/2010 - I have an idea.</div>
+		<div class="contentDIV">I was searching for a solution to a problem I'm having with another project -- 
+		about to go to bed -- when I thought "I wonder if jQuery has a physics engine".  A few Google searches later
+		and I found a jQuery library written in 2008, "<a href="http://plugins.jquery.com/project/jphysics" target="_blank">jPhysics</a>".</div>	
+		<div class="contentDIV">Needless to say, I knew that I had to use that engine.  The challenge alone caused me
+		a few less hours of sleep that night as my mind was putting together the game play, controls, and seemingly
+		endless possibilities, (volcanoes, gun batteries, Twinkie-seeking missiles).  I figured it had to be similar to the asteroids game that I 
+		remember playing when I was younger.</div>
+		<div class="contentDIV">Simple yet fun to play.</div>
+	</div>
+</div>
+
+<div class="informationDIV" id="aboutInfo">
+	<div class="contentPosition">
+		<div class="contentHeadingDIV">About This Site</div>
+
+		<div class="contentDIV">One Friday night -- while searching for a Javascript solution for 
+		another project I was working on -- I stumbled upon the <a href="http://plugins.jquery.com/project/jphysics" target="_blank">jPhysics</a> library.  When I realized 
+		what the jPhysics library could do, I spent a few weekends creating the InfiniteDIV game.</div>
+
+		<div class="contentDIV">The game itself is 100% jQuery/Javascript.  I use some JSP to persist the game 
+		settings, but other than that, there is no need to install a Flash player, Java Applet, or 
+		special ActiveX object.</div>
+
+		<div class="contentDIV">I've tried to make the game runnable on IE7+, FF2+, Chrome 4, and Safari 4 (Windows version), 
+		but let me know if there are any issues and I'll have a look.</div>
+
+		<div class="contentDIV">The jQuery/HTML I developed for this game is open-source.  
+		If you want a copy of it, then just drop me a line.</div>
+
+		<div class="contentDIV">Or you could right-click and "View Page Source" to find the JS files.</div>
+
+		<div class="contentDIV">
+			<ul>
+			<li>The <a href="http://plugins.jquery.com/project/jphysics" target="_blank">jPhysics</a> library is created by Rafael C.P., and is under the GPL license.</li>
+			<li>The <a href="http://jquery.com/" target="_blank">jQuery</a> library is created by John Resig, and is dual licensed under the MIT and GPL licenses.</li>
+			<li>The jQuery <a href="http://t.wits.sg/jquery-progress-bar/" target="_blank">Progress Bar</a> plugin is created by Gary Teo. I couldn't find any license info but it's probably the same as jQuery (MIT and GPL).</li>
+			<li>The jQuery <a href="http://www.datatables.net/" target="_blank">Datatables</a> plugin is created by Allan Jardine, and is dual licensed under GPL v2 and the BSD licenses.</li>
+			<li>The icons that you see in the game, aside from the spaceship and vortex designs, were created by <a href="http://www.famfamfam.com/" target="_blank">Mark James</a>.</li>
+			</ul>
+		</div>
+
+		<div class="contentDIV">The spaceship design was a painstaking process which involved 
+		hundreds of workhours and a budget of $1.5 million.  In the end, after applying for 
+		additional funding of $2.75 million, we scrapped our work and designed the spaceship using <a href="http://www.gimp.org/" target="_blank">Gimp</a>.</div>
+
+		<div class="contentDIV">If you have any questions, feel free to email me at jondcruz 
+		(at) infiniteDIVs (dot) org</div>
+	</div>
+</div>
+
+<div class="informationDIV" id="howToPlayInfo">
+	<div class="contentPosition">	
+		<div class="contentHeadingDIV">How to play</div>
+
+		<div class="contentDIV">The InfiniteDIV game is a single-player, one-page 
+		game that will take up the entire browser window.  Each game you play is actually 
+		in another Dimension, with different Environment settings.</div>
+
+		<div class="contentDIV"><u>The Controls</u> (Lefthand or Righthand):
+
+			<div class="spacer2"></div>
+
+			<div class="contentInternalDIV">
+				<div class="controlContainer">
+					<div class="controlLabel">Left Hand Controls</div>
+					<div class="controlButton"></div>
+					<div class="controlButton">W</div>
+					<div class="controlButton"></div>
+					<div class="controlButton"></div>
+					<div class="controlButton"></div>
+					<div class="clearDIV"></div>
+					<div class="controlButton">A</div>
+					<div class="controlButton">S</div>
+					<div class="controlButton">D</div>
+					<div class="controlButton"></div>
+					<div class="controlButton">L</div>
+				</div>
+				<div class="controlContainerLegend">
+					<table>
+						<tr><td align="center">W<td><td align="center">Up Thrusters<td><td align="center"><img src="images/arrow_up.png" border="0"/><td></tr>
+						<tr><td align="center">A<td><td align="center">Left Thrusters<td><td align="center"><img src="images/arrow_left.png" border="0"/><td></tr>
+						<tr><td align="center">S<td><td align="center">Down Thrusters<td><td align="center"><img src="images/arrow_down.png" border="0"/><td></tr>
+						<tr><td align="center">D<td><td align="center">Right Thrusters<td><td align="center"><img src="images/arrow_right.png" border="0"/><td></tr>
+						<tr><td align="center">L<td><td align="center">Don't Panic Button<td><td align="center">V<td></tr>
+					</table>					
+				</div>
+				<div class="controlContainer">
+					<div class="controlLabel">Right Hand Controls</div>
+					<div class="controlButton"></div>
+					<div class="controlButton"></div>
+					<div class="controlButton"></div>
+					<div class="controlButton"><img src="images/arrow_up.png" border="0"/></div>
+					<div class="controlButton"></div>
+					<div class="clearDIV"></div>	
+					<div class="controlButton">V</div>
+					<div class="controlButton"></div>													
+					<div class="controlButton"><img src="images/arrow_left.png" border="0"/></div>
+					<div class="controlButton"><img src="images/arrow_down.png" border="0"/></div>
+					<div class="controlButton"><img src="images/arrow_right.png" border="0"/></div>
+				</div>
+			</div>
+			
+			<div class="clearDIV"></div>
+			<div class="spacer3"></div>
+
+			<div class="contentInternalDIV">The "Don't Panic" button
+				<div class="contentInternalDIV">The "Don't Panic" button is for emergency cases only, and will deplete your fuel by 10% for each use.</div>
+				<div class="contentInternalDIV">The "Don't Panic" button, when pressed, teleports the spaceship to a random location in the same Dimension you're currently in. (And hopefully not within a space rock).</div>
+				<div class="contentInternalDIV">You can use the "Don't Panic" button when you're about to be pancaked between two space rocks.  Or you're about to hit the planet.  Or you're about to fly out into the vastness of space.  Or for the sheer heck of it, (because you like to live dangerously).</div>
+			</div>
+		</div>
+
+		<div class="contentDIV"><u>The Environment</u>:
+
+			<div class="contentInternalDIV">The top, righthand corner shows two settings:
+				<div class="contentInternalDIV">Gravity:	Upward or Downward push/pull of the planet on your spaceship.</div>
+				<div class="contentInternalDIV">Solar Wind:	Sideways pull of the spaceship.</div>
+				<div class="contentInternalDIV">There will be a small arrow to the right of each setting, showing which way the spaceship will be pulled.</div>
+			</div>
+
+			<div class="contentInternalDIV">The top, lefthand corner shows your current velocity.
+				<div class="contentInternalDIV">Every engine thrust will change the X or Y values by +/-100.</div>
+				<div class="contentInternalDIV">Hint:  For better control of your spaceship, try to keep the X and Y values between -200 and 200.  While you can go as high (or low) as you want, you will start to notice that you lose control in the 1000's.</div>
+			</div>
+
+			<div class="contentInternalDIV">The top, middle shows your current fuel supply.
+				<div class="contentInternalDIV">Each thrust control will decrease your fuel reserves by 1 point.</div>
+				<div class="contentInternalDIV">When your fuel is gone, you are at the mercy of the Gravity and Solar Wind of that Dimension.  (See "What Can Happen" below)</div>
+			</div>
+		</div>
+
+		<div class="contentDIV"><u>What Can Happen</u>:
+
+			<div class="contentInternalDIV">You can-
+
+				<div class="contentInternalDIV">Hit the planet
+					<div class="contentInternalDIV">The Dimensional planet is a weird one full of creatures with big eyes, fangy teeth, and -- in some cases -- several maxed-out credit cards with incredibly high interest rates.  Lucky for you, if you manage to hit the planet, you'll be incinerated by the sheer impact of the surface, and you won't have to survive amongst such horrible, horrible creatures.</div>
+				</div>
+				<div class="contentInternalDIV">Fly out into space
+					<div class="contentInternalDIV">The cold dark Unknown.  Without life-support or fuel, you'll survive for about 2 hours.  4 hours if you have some Twinkies in the glove compartment.  That's just enough time to watch a few episodes of How I Met Your Alien Mother, Wednesdays 9pm/8pm Central on XBC.</div>
+				</div>
+				<div class="contentInternalDIV">Hit a giant space rock
+					<div class="contentInternalDIV">While not quite as fun as hitting the planet, it's just as dangerous.  Except instead of being incinerated on impact, you're just a little heap of crumpled 1990 Geo Metro, a few boxes of Twinkies, and a few empty cups of coffee.</div>
+				</div>
+				<div class="contentInternalDIV">Reach a DIV
+					<div class="contentInternalDIV">Well done.  You've successfully reached that particular Dimension's DIV.  How it got there when you had only created <i><b>one</b></i> prototype back on Earth, or why you're in another Dimension to begin with, is anybody's guess.  At least you survived this Dimension.  Maybe the next one will lead you home.</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="contentDIV"><u>Some Notes/Hints</u>:</div>
+
+			<div class="contentInternalDIV">* Each directional thrust of the engines will be marked by a red bar next to the spaceship.</div>
+
+			<div class="contentInternalDIV">* Keep in mind that you can use the Gravity and Solar Wind forces to influence your direction as well.  No fuel is used when going along with the pull of Gravity and/or the Solar Wind.</div>
+
+			<div class="contentInternalDIV">* The easiest games are when the Gravity and Solar Wind values are between -1 and 1.</div>
+
+			<div class="contentInternalDIV">* The more difficult games are when the Gravity and Solar Wind values are -7 and/or 7, (the highest you can go).</div>
+	</div>
+</div>
+
+<div class="informationDIV" id="contactInfo">
+	<div class="contentPosition">
+		<div class="contentHeadingDIV">How to Contact Me</div>
+
+		<div class="contentDIV">If you have any ideas on how to make the game more enjoyable to play, let me know.</div>
+
+		<div class="contentInternalDIV">jondcruz (at) infiniteDIVs (dot) com</div>
+
+		<div class="contentDIV">Thanks for taking the time to drop by.</div>
+	</div>
+</div>
+
+<div class="informationDIV" id="letsPlayInfo">
+	<div class="contentPosition">
+		<div class="contentHeadingDIV">Choose a Dimension</div>
+
+		<form method="post" action="game.jsp" name="mainForm" id="mainForm">
+			<input type="hidden" id="obstacleAnimation" name="obstacleAnimation"/>		
+			<input type="hidden" id="targetAnimation" name="targetAnimation"/>
+			<input type="hidden" id="totalObstacles" name="totalObstacles"/>
+			<input type="hidden" id="obstacleSizeLimit" name="obstacleSizeLimit"/>	
+			<input type="hidden" id="gravityLimit" name="gravityLimit"/>
+			<input type="hidden" id="solarWindLimit" name="solarWindLimit"/>						
+			<input type="hidden" id="fuelTankSize" name="fuelTankSize"/>
+		
+<!-- 
+	If you're looking for how the "game settings" are coded, start in the "settings.js" file,
+	under the "createSettingControl" method.  Let me know if you improve upon the code.
+	I'm always open to learning better ways of coding...
+-->	
+
+		</form>
+	</div>
+</div>
+
+<div id="startPlaying"></div>
+
+</body>
+</html>

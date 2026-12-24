@@ -1,0 +1,167 @@
+<script language="javascript">
+
+function take_to_respective_country()
+{
+   var destination=document.Country.cntry_choice.value;
+   var version = navigator.appVersion;
+   // sets variable = browser version
+   if(destination!="no_cntry")
+   {
+      if (version.indexOf("MSIE") >= -1)
+      // checks to see if using IE
+      {
+         window.location.href=destination;
+      }
+      else
+      {
+         window.open(destination, target="_self");
+      }
+   }
+}
+
+</script>
+
+
+<HTML>
+<HEAD>
+<TITLE>Welcome to State Bank of India</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<link rel="shortcut icon" href="favicon.ico" >
+<link rel="icon" type="image/gif" href="animated_favicon1.gif" >
+<META name="keywords" content="onlinesbiglobal">
+<META name="description" content="sbi nepal internet banking">
+<META name="description" content="sbi Dubai internet banking">
+</HEAD>
+<BODY BGCOLOR=#FFFFFF>
+<!-- ImageReady Slices (page with map.psd) -->
+<form name="Country">
+<TABLE WIDTH=800 BORDER=0 CELLPADDING=0 CELLSPACING=0>
+	<TR>
+		<TD>
+			<IMG SRC="images-br/page-with-map_01.jpg" WIDTH=285 HEIGHT=88></TD>
+		<TD>
+			<IMG SRC="images-br/page-with-map_02.jpg" WIDTH=356 HEIGHT=88></TD>
+		<TD>
+			<IMG SRC="images-br/page-with-map_03.jpg" WIDTH=159 HEIGHT=88></TD>
+	</TR>
+	<TR>
+		<TD>
+			<IMG SRC="images-br/page-with-map_04.jpg" WIDTH=285 HEIGHT=109></TD>
+		<TD>
+			<IMG SRC="images-br/page-with-map_05.jpg" WIDTH=356 HEIGHT=109></TD>
+		<TD>
+			<IMG SRC="images-br/page-with-map_06.jpg" WIDTH=159 HEIGHT=109></TD>
+	</TR>
+	<TR>
+		<TD>
+			<IMG SRC="images-br/page-with-map_07.jpg" WIDTH=285 HEIGHT=32></TD>
+		<TD>
+			<IMG SRC="images-br/page-with-map_08.jpg" WIDTH=356 HEIGHT=32></TD>
+		<TD background="images-br/page-with-map_09.jpg">
+<select name="cntry_choice" onChange="javascript: take_to_respective_country();" size="1">
+<option value="no_cntry" selected>Select Country&nbsp &nbsp &nbsp &nbsp &nbsp</option>
+<option value="https://www.onlinesbiglobal.com/64AU/">Australia
+</option>
+<option value="https://www.onlinesbiglobal.com/64BS">Bahamas
+</option>
+<option value="https://www.onlinesbiglobal.com/64BH/">Bahrain
+</option>
+<option value="https://www.onlinesbiglobal.com/64BD/">Bangladesh
+</option>
+<option value="https://www.onlinesbiglobal.com/64BE/">Belgium
+</option>
+<option value="https://www.onlinesbiglobal.com/64USCA/">California
+</option>
+<option value="https://www.onlinesbiglobal.com/64CA/">Canada
+</option>
+<option value="https://www.onlinesbiglobal.com/64USCH/">Chicago
+</option>
+<option value="https://www.onlinesbiglobal.com/64CN/">China
+</option>
+<option value="https://www.onlinesbiglobal.com/64DU">Dubai
+</option>
+<option value="https://www.onlinesbiglobal.com/64FR/">France
+</option>
+<option value="https://www.onlinesbiglobal.com/64DE">Germany
+</option>
+<option value="https://www.onlinesbiglobal.com/64HK/">Hongkong
+</option>
+<option value="https://www.onlinesbiglobal.com/64IL/">Israel
+</option>
+<option value="https://www.onlinesbiglobal.com/64JP/">Japan
+</option>
+<option value="https://www.onlinesbiglobal.com/64MV/">Maldives
+</option>
+<option value="https://www.onlinesbiglobal.com/64MU/">Mauritius
+</option>
+<option value="https://www.onlinesbiglobal.com/64NP/">Nepal
+</option>
+<option value="https://www.onlinesbiglobal.com/64OM/">Oman
+</option>
+<option value="https://www.onlinesbiglobal.com/64SG/">Singapore
+</option>
+<option value="https://www.onlinesbiglobal.com/64ZA/">South Africa
+</option>
+<option value="https://www.onlinesbiglobal.com/64LK/">Sri Lanka
+</option>
+<option value="https://www.onlinesbiglobal.com/64GB/">United Kingdom
+</option>
+
+</select></TD>
+	</TR>
+	<TR>
+		<TD>
+			<IMG SRC="images-br/page-with-map_10.jpg" WIDTH=285 HEIGHT=71></TD>
+		<TD>
+			<IMG SRC="images-br/page-with-map_11.jpg" WIDTH=356 HEIGHT=71></TD>
+		<TD>
+			<IMG SRC="images-br/page-with-map_12.jpg" WIDTH=159 HEIGHT=71></TD>
+	</TR>
+
+  <TR>
+		<TD>
+			<IMG SRC="images-br/page-with-map_13.jpg" WIDTH=285 HEIGHT=166></TD>
+  <TD>
+			<IMG SRC="images-br/page-with-map_14.jpg" WIDTH=356 HEIGHT=166></TD>
+		<TD background="images-br/page-with-map_15.jpg">
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p></TD>
+	</TR>
+    </TABLE>
+
+    <!-- table width="800" BORDER=0 CELLPADDING=0 CELLSPACING=0 background="images-br/pat.gif"  bgcolor="#D4D0C8"  >
+  <TR>
+		<TD>
+         <marquee><font color="#000066" face="Georgia, Times New Roman, Times, serif">The Site will Be unavailable on August 13,2008 from 11:00am IST (5:30am GMT) for Maintenance..... The Inconvenience is deeply regretted.... We will be back After 11:00pm IST (5:30pm GMT) </font></marquee>
+			</TD>
+	</TR>
+</table -->
+
+<!--    <table width="800" BORDER=0 CELLPADDING=0 CELLSPACING=0 background="images-br/pat.gif"  bgcolor="#D4D0C8"  >
+  <TR>
+		<TD>
+         <marquee><font color=RED face="Georgia, Times New Roman, Times, serif">The Website will be down for maintenance for 3 hours from 1830 GMT on 5th September 2010 (0000 Hours IST 6th September 2010). Inconvenience Regretted.</font></marquee>
+			</TD>
+	</TR>
+</table>
+-->
+
+<TABLE WIDTH=800 BORDER=0 CELLPADDING=0 CELLSPACING=0>
+	<TR>
+		<TD>
+			<IMG SRC="images-br/page-with-map_16.jpg" WIDTH=285 HEIGHT=34></TD>
+		<TD>
+			<IMG SRC="images-br/page-with-map_17.jpg" WIDTH=356 HEIGHT=34></TD>
+
+		<TD>
+			<IMG SRC="images-br/page-with-map_18.jpg" WIDTH=159 HEIGHT=34></TD>
+	</TR>
+
+</TABLE>
+</form>
+<!-- End ImageReady Slices -->
+<!--<marquee><font face=verdana size=6 color=red>The Website will be down for maintenance for 6 hrs from 1230 GMT on 14th February 2011 (i.e. 1800 Hours IST 14th Feb 2011). Inconvenience Regretted.</marquee>-->
+</BODY>
+</HTML>

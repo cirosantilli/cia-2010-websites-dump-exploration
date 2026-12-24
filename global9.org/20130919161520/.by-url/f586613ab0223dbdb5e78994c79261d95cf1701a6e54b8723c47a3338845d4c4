@@ -1,0 +1,276 @@
+/* -------------------------------------------------------------- 
+T1016 New Standard/CAF Template 
+-------------------------------------------------------------- */
+
+/* Reset
+----------------------------------------------------------------------------------------------------*/	
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, font, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td {margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent;}
+body {line-height:1;}
+ol, ul {list-style:none;}
+blockquote, q {quotes:none;}
+blockquote:before, 
+blockquote:after,
+q:before, 
+q:after {content:'';content: none;}
+:focus {outline:0;}
+ins {text-decoration:none;}
+del {text-decoration:line-through;}
+table {border-collapse:collapse;border-spacing:0;}
+
+
+/* Clear Floats
+----------------------------------------------------------------------------------------------------*/	
+.clear {clear:both;display:block;overflow:hidden;visibility:hidden;width:0;height:0;}
+.clearfix:after {clear:both;content:' ';display:block;font-size:0;line-height:0;visibility:hidden;width:0;height:0;}
+.clearfix {display:inline-block;}
+* html .clearfix {height:1%;}
+.clearfix {display:block;}
+ 
+
+/* Global  
+----------------------------------------------------------------------------------------------------*/	
+body {font-family:arial;
+      background:#fff;}
+ 
+
+/* Layout 
+----------------------------------------------------------------------------------------------------*/
+.custom_2 {}
+.container {width:800px;
+			margin:30px auto;            
+			background:#fff;}
+.header {}
+.body {margin-top:1px;}
+#results .body {margin:20px;}
+	.col1 {float:left;}
+	.col2 {float:right;}       
+.footer {}
+.custom_1 {width:800px;}
+
+/* Modules 
+----------------------------------------------------------------------------------------------------*/
+
+.pageHeaderWrap {border-bottom:30px solid #c44242}
+.pageHeader {height:32px;line-height:32px;			 
+			 background:#1b5709;
+			 border-bottom:1px solid #fff;}
+.pageHeader h1 {color:#fff;
+				font-size:18px;
+				font-family:Verdana;
+				font-weight:400;
+				text-indent:15px;}
+
+.primaryLinksWrap {width:438px;}
+
+/* Lander > Primary Links [Regular RTE] */
+.primaryLinks {float:left;
+               width:100%;
+			   background:#e2dfb8;}     
+.primaryLinks span.label {display:block;padding:2px 5px 0;
+                          background:#fafad9;}			   
+.primaryLinks span.label,
+.primaryLinks span.label a {color:#676767;
+	                        font-size:12px;
+	                        font-weight:bold;
+	                        text-decoration:none;}
+.primaryLinks ul {float:left;
+	                width:100%;
+	                margin:0;
+	                padding:0;}
+.primaryLinks li {margin:0;padding:0;}
+.primaryLinks li a,
+.primaryLinks li a:link,       
+.primaryLinks li a:visited {display:block;
+		                    width:100%;		                            
+							/* width:336px !important;width:331px; *//* IE6 and non-modern browsers */                                  
+							margin-bottom:1px;
+							padding:5px 5px 5px 50px;            									
+                            border:1px solid #fff;
+							border-width:1px 0 0;							
+							/* background:#f6f6f6 url(http://i.nuseek.com/images/Themes/T101/bullets/0007.gif) no-repeat 25px 50%; */
+							background:#fafad9 url('http://i.nuseek.com/images/Themes/T101/bullets/0006.gif') no-repeat 25px 50%;							
+							color:#476ec7;
+							font:bold 14px arial;
+							text-decoration:none;}                                                                      
+.primaryLinks li a:hover {background:#fbfbf5 url('http://i.nuseek.com/images/Themes/T101/bullets/0006.gif') no-repeat 30px 50%;
+							color:#c03625;}
+.primaryLinks li.first a {border-width:0 0 1px 0;}
+		
+
+/* Lander > Template Image */
+.imageBoxWrap {}
+.imageBox {} 
+.imageBox img {width:360px;height:321px; /* originally 318px, stretched to fit new dimensions */}
+
+
+/* Global > Search Box */
+.searchBoxWrap {height:32px;
+				position:relative;				
+				background:#c44242;}
+.searchBox {position:relative;left:450px;top:5px;}
+.searchBox input {vertical-align:middle;}
+.searchBox .sb_text {width:255px;height:18px;border:1px inset #999;padding-left:3px;color:#000;font-size:16px;}
+.searchBox .sb_button {width:60px;
+					   height:22px;														  		   
+				 	   background:transparent url('http://i.nuseek.com/images/Themes/T101/buttons/0006.gif') no-repeat;
+			     	   border:0;
+			     	   cursor:pointer;}
+																								
+
+/* Global > Footer Links */
+
+.footerLinksWrap {margin-top:1px;position:relative;                                 				  
+				  background:#1b5709; /* set background property to transparent in CAF */}		 
+.footerLinks {float:left; /* needs to be cancelled out when CAF is rendered */
+              padding:10px 12px;font-size:11px;font-family:verdana;
+              background:#1b5709;}
+.caf .footerLinks {float:none;
+                   padding:4px 12px;} /* CAF adjustment */          
+.footerLinks span.label {margin-left:10px;}
+.footerLinks span.label,         
+.footerLinks span.label a {float:left;padding-right:7px;color:#fff;font-family:verdana;font-weight:bold;font-size:11px;text-transform:uppercase;text-decoration:none;}
+.footerLinks ul {float:left;}
+.footerLinks li {float:left;}
+.footerLinks li a,
+.footerLinks li a:link,
+.footerLinks li a:visited {padding:0 7px;border-left:1px solid #fff;color:#fff;text-decoration:none;
+				           text-transform:uppercase; /* not supported by CAF */}
+.footerLinks li a:hover {color:#ff9;text-decoration:underline;}
+.footerLinks li.first a {padding:0 7px 0 0;border-left:0;}
+												  
+												 
+/* Status Feedback */
+.status p {margin:15px;padding:5px 5px 5px 30px;border:1px solid #84aec1;border-width:1px 0;
+		   background:#dff4ff url('http://i.nuseek.com/images/Misc/lib/icon_info_1.gif') no-repeat 8px center;
+		   font-size:.9em;font-weight:700;color:#000;}
+
+
+/* Result > Ads */
+
+.adsWrap {}
+
+.ads {width:550px;margin:0;}
+
+.sr {}
+.wr {padding:15px 0;}
+
+.ads h2 {margin:0;color:#aaa;font-size:14px;font-weight:normal;}
+.ads ul {margin:0 0 25px;}
+.ads li {margin-top:16px;padding-left:25px;
+		 background:transparent url('http://i.nuseek.com//images/Themes/T101/bullets/0006.gif') no-repeat 0 3px;}
+
+.title {margin-right:10px;
+        font-size:16px;
+        color:#0000cc;}
+.abstract {margin-top:4px;
+           font-size:13px;
+           color:#000;}      
+.url {position:relative;
+      margin:0;
+      padding:0;
+      color:#339933;
+      font-size:13px;
+      text-decoration:none;}
+.url .icon {position:relative;
+            top:3px;
+            width:16px;height:16px;
+            padding-right:3px;}		  
+
+/* Ad Extensions */
+.sellerRatings {margin:2px 0 0;color:#666;font-size:13px;}
+.sellerRatings a {color:#0000cc;text-decoration:none;}
+.siteLinks ul {float:left;
+			   margin:7px 15px 0 15px;			 
+			   padding:0 0 3px;
+			   border:none;}
+.siteLinks li {margin:0px;padding:0px;background:none;font-size:13px;line-height:15px;text-decoration:none;}
+.siteLinks a {color:#0000cc;text-decoration:none;}
+    /* Clear SiteLinks Floats */
+    .siteLinks:after {content:".";display:block;height:0;clear:both;visibility:hidden}
+    .siteLinks {display:inline-block}
+    .siteLinks {display:block}
+    * html .siteLinks {height:1px}
+				
+
+/******************** Results > 2 and 3 Line Ad Listings - WORKS for CAF **************************/
+.title {margin-right:10px;color:#0000cc;font-size:16px;text-decoration:underline;cursor:pointer;}
+.abstract {margin-top:4px;color:#000;font-size:13px;}    
+.url {color:#339933;font-size:13px;text-decoration:none;cursor:pointer;}
+.webResults {width:550px;margin:50px 0;}
+.webResults h2 {margin:0;color:#aaa;font-size:14px;font-weight:normal;}    
+.webResults ul {margin:0 0 25px;}
+.webResults ul:first-child li {margin-top:0;}
+
+																														   
+/* Result > Related Searches (Right Column) */
+.resultLinks {width:179px;}
+.resultLinks span.label {padding:4px 10px;}
+.resultLinks span.label,
+.resultLinks span.label a {display:block;margin:0;font-size:12px;font-weight:700;text-decoration:none;
+                           background:#1b5709;
+                           color:#fff;}                                            					  
+.resultLinks ul {margin:0 0 25px 0;padding:10px;
+                 background:#fafad9;}
+.resultLinks li {padding:3px 0;}
+.resultLinks li a,
+.resultLinks li a.link,       
+.resultLinks li a:visited {font-size:12px;text-decoration:none;
+                           color:#476ec7;}                                                               
+.resultLinks li a:hover {text-decoration:underline;}
+
+
+
+ /* [Y]-only Pagination */
+.prev-next {float:left;width:100%;margin:10px auto;}
+.prev-next span, 
+.prev-next span a {font-size:12px;text-transform:capitalize;}
+.next,
+.nextDisable {float:right;
+              padding-right:15px;
+              background:transparent url('http://i.nuseek.com/Images/Shared/next.gif') no-repeat right 50%;
+              color:#999;}
+.prev,
+.prevDisable {float:left;
+              padding-left:15px;
+              background:transparent url('http://i.nuseek.com/Images/Shared/prev.gif') no-repeat 0 50%;
+              color:#999;} 
+
+
+/* Custom Content */
+.custom_1, 
+.custom_2 {text-align:center;
+		   margin:10px auto;
+		   color:#666;
+		   font-family:verdana;
+		   font-size:11px;
+		   font-weight:normal;}
+
+
+/* Legal - gets displayed based on Ad Network */
+.legal {margin-top:255px;}
+.legal a {font-size:12px;text-decoration:none;}
+
+
+/* Renewal Instructions */
+.custom_1 {}
+  .renewalText {}
+  .renewalText p {margin:10px 0;
+                  padding:0;}
+  .renewalText a {}                  
+                          
+
+/* Color Schemes 
+
+Backgrounds
+  Primary: #162D48 (pageheader, footer links)
+  Secondary: #5C6986 (primary label, search box)
+  Tertiary: #F6F6F6 (primary links)
+----------------------------------------------------------------------------------------------------*/	

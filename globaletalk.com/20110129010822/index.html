@@ -1,0 +1,376 @@
+<html>
+<head>
+
+<title>E-Talk</title>
+<script language="javascript" type="text/javascript">
+<!--
+function ShowTooltip()
+            {
+                                
+                                    
+       	var str=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].value;
+                                    
+       	rate= str.split(',');                                  
+                                                                    
+      	var result1 = rate[0] * Math.pow(10, 4)
+                                    var result2 = Math.round(result1)
+                                    var result_uk = result2 / Math.pow(10, 4)
+                                    var result_uk = result_uk.toFixed(4)
+                                    
+                                    var result3 = rate[1] * Math.pow(10, 4)
+                                    var result4 = Math.round(result3)
+                                    var result_euro = result4 / Math.pow(10, 4)
+                                    var result_euro= result_euro.toFixed(4)
+                                    
+                                    
+                                    var result4 = rate[2] * Math.pow(10, 4)
+                                    var result5 = Math.round(result3)
+                                    var result_other = result4 / Math.pow(10, 4)
+                                    var result_other = result_other.toFixed(4)
+                                   
+                                    if (document.form1.drp_calling.options[document.form1.drp_calling.selectedIndex].value ==1){
+                                    
+                                           document.getElementById("TABLE_RATES").style.border=1;
+                                       
+                                        document.getElementById("td_country").style.color = "white";
+                                        document.getElementById("td_country").style.font.bold;
+                                        document.getElementById("td_country").innerHTML="Zone Name";
+                                        
+                                        document.getElementById("td_permin").style.color = "white";
+                                        document.getElementById("td_permin").style.font.bold;
+                                        document.getElementById("td_permin").innerHTML="Rate Per Minute";
+                                        
+                                        document.getElementById("td_country_value").style.color = "white";
+                                        document.getElementById("td_country_value").style.font.bold;
+                                        document.getElementById("td_country_value").innerHTML=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].text;
+                                        
+                                        
+                                        document.getElementById("td_permin_value").style.color = "white";
+                                        document.getElementById("td_permin_value").style.font.bold;
+                                        document.getElementById("td_permin_value").innerHTML=result_uk;
+                                    
+                                    }else if(document.form1.drp_calling.options[document.form1.drp_calling.selectedIndex].value ==2){
+                                        document.getElementById("td_country").style.color = "white";
+                                        document.getElementById("td_country").style.font.bold;
+                                        document.getElementById("td_country").innerHTML="Zone Name";
+                                        
+                                        document.getElementById("td_permin").style.color = "white";
+                                        document.getElementById("td_permin").style.font.bold;
+                                        document.getElementById("td_permin").innerHTML="Rate Per Minute";
+                                        
+                                        document.getElementById("td_country_value").style.color = "white";
+                                        document.getElementById("td_country_value").style.font.bold;
+                                        document.getElementById("td_country_value").innerHTML=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].text;
+                                        
+                                        
+                                        document.getElementById("td_permin_value").style.color = "white";
+                                        document.getElementById("td_permin_value").style.font.bold;
+                                        document.getElementById("td_permin_value").innerHTML=result_euro;
+                                    
+                                    }else if(document.form1.drp_calling.options[document.form1.drp_calling.selectedIndex].value ==3){
+                                    
+                                        document.getElementById("td_country").style.color = "white";
+                                        document.getElementById("td_country").style.font.bold;
+                                        document.getElementById("td_country").innerHTML="Zone Name";
+                                        
+                                        document.getElementById("td_permin").style.color = "white";
+                                        document.getElementById("td_permin").style.font.bold;
+                                        document.getElementById("td_permin").innerHTML="Rate Per Minute";
+                                        
+                                        document.getElementById("td_country_value").style.color = "white";
+                                        document.getElementById("td_country_value").style.font.bold;
+                                        document.getElementById("td_country_value").innerHTML=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].text;
+                                        
+                                        
+                                        document.getElementById("td_permin_value").style.color = "white";
+                                        document.getElementById("td_permin_value").style.font.bold;
+                                        document.getElementById("td_permin_value").innerHTML=result_other;  
+                                    
+                                    
+                                    
+                                    }
+                            
+                    }
+					
+					function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+//-->
+</script>
+
+            <style type="text/css">
+<!--
+.style6 {
+	font-size: 10px;
+	color: #4D4A5E;
+}
+.style44 {color: #CCCCCC}
+-->
+            </style>
+            <script src="Scripts/AC_RunActiveContent.js" type="text/javascript"></script>
+            <link href="css/style.css" rel="stylesheet" type="text/css">
+            <style type="text/css">
+<!--
+.style47 {color: #999999}
+.style53 {
+	font-size: 14px;
+	font-weight: bold;
+	color: #678DCE;
+}
+.style55 {font-size: 10px}
+.style56 {color: #678DCE}
+                .style58
+                {
+                    text-align: center;
+                }
+                .style60
+                {
+                    font-weight: bold;
+                    background-color: #FFFFFF;
+                }
+                -->
+            </style>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />           
+</head>
+<body>
+                            
+   <table width="766" border="0" cellpadding="0" cellspacing="0" style="width:100%; height:100%">
+  <tr>
+		<td style="width:50%">
+			<br style="line-height:126px" />
+			<div style="width:100%; height:222px; background:url(images/ll.gif) top right repeat-x"></div>
+		</td>
+		<td style="width:790px">
+<table  border="0" align="center" cellpadding="0" cellspacing="0" >
+	<tr>
+		<td align="left" style="width:766px; background:url(images/rr.gif) bottom left repeat-x">
+			<div style="line-height:0px; font-size:0px; margin:0px">
+			  <script type="text/javascript">
+AC_FL_RunContent( 'codebase','http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=9,0,28,0','width','766','height','348','src','swf/headerfv7_3','quality','high','pluginspage','http://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash','movie','swf/headerfv7_3' ); //end AC code
+</script><noscript><object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=9,0,28,0" width="766" height="348">
+                <param name="movie" value="swf/headerfv7_3.swf">
+                <param name="quality" value="high">
+                <embed src="swf/headerfv7_3.swf" quality="high" pluginspage="http://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash" type="application/x-shockwave-flash" width="766" height="348"></embed>
+		      </object>
+			</noscript></div></td>
+	</tr>
+	<tr>
+		<td height="287" colspan="2" style="width:780px; height:100%">
+			<table  border="0" cellpadding="0" cellspacing="0" >
+				<tr>
+					<td style="width:30px">&nbsp;</td>
+					<td align="center" valign="top" style="width:276px; height:100%; line-height:13px">
+                        <DIV class="transparent">
+                        <DIV class="transparent">
+<div align="center"></div>
+                        <div align="center">
+                          <table width="0" height="0" border="0" align="left" cellpadding="3" cellspacing="3">
+                        <tr>
+                          <td style="height: 14px; text-align: left; width: 229px;" ><br><br>
+                            <p align="justify" class="style47">By joining eTalk you will benefit from incredibly 
+                                cost effective calling packages for staying in touch with your Friends&amp;Family. 
+                                With eTalk, what you pay is what you get (WYPIWYG); there are no hidden costs or 
+                                connection charges. eTalk services are prepaid so you can stay in control of how 
+                                much you spend on your calls. To use eTalk services, there is no need to change 
+                                your phone line or number.<span class="style47"></span><p></p></td>
+                          <td style="WIDTH: 1px; height: 14px;">&nbsp;</td>
+                        </tr>
+                        <tr>
+                          <td style="height: 14px; text-align: left; width: 229px;" ><span class="style47">
+                            <script type="text/javascript">
+AC_FL_RunContent( 'codebase','http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=9,0,28,0','width','227','height','72','src','swf/banner','quality','high','pluginspage','http://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash','movie','swf/banner' ); //end AC code
+                            </script>
+                            <noscript>
+                            <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=9,0,28,0" width="227" height="72">
+                              <param name="movie" value="swf/banner.swf">
+                              <param name="quality" value="high">
+                              <embed src="swf/banner.swf" quality="high" pluginspage="http://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash" type="application/x-shockwave-flash" width="227" height="72"></embed>
+                            </object>
+                            </noscript>
+                          </span></td>
+                          <td style="WIDTH: 1px; height: 14px;">&nbsp;</td>
+                        </tr>
+                      </table>
+
+      <br />
+                            <br style="line-height:24px" />
+                        </div></td>
+						
+				  <td align="right" valign="top" style="width:474px; height:100%">
+			  <div style="width:474px">
+							<table cellpadding="0" cellspacing="0" border="0" style="width:474px; margin-left:14px">
+								<tr>
+									<td align="left" valign="top" style="width:160px">
+									<table width="145" height="220" border="0" cellpadding="0" cellspacing="0">
+                                      <tr>
+                                        <td height="220" align="center" valign="top" bgcolor="#CCCCCC">
+                                        <table width="120" border="0" cellspacing="0" cellpadding="0" style="padding-left:5px" >
+                                          <tr>
+                                            <td width="55">&nbsp;</td>
+                                          </tr>
+                                          
+                                          <tr>
+                                            <td align="center"><img src="images/sl_n.jpg" width="77" height="48"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left">&nbsp;</td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center"><span class="style53"> 2 Pence per minute</span></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left">&nbsp;</td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center"><div class="style58"><span class="style56">#</span><span class="style55"> 
+                                                2 Pence per minute to your Friends&amp;Family Flexi connections in Sri Lanka</span></div></td>
+                                          </tr>
+                                          
+                                          <tr>
+                                            <td>&nbsp;</td>
+                                          </tr>
+                                          
+                                          <tr>
+                                            <td align="center" class="cl"><span class="style55"> 
+                                                <a href='howdoes.html#SriLankahutchFlexi'> More Info</a></span></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" class="cl"><a href="uk_lk_hutch_flexi/notice.aspx">I like to Register</a></td>
+                                          </tr>
+                                          <tr>
+                                            <td class="cl">&nbsp;</td>
+                                          </tr>
+                                        </table></td>
+                                      </tr>
+                                    </table></td>  
+							    <td align="left" valign="top" style="width:182px"><table width="145" height="220" border="0" cellpadding="0" cellspacing="0">
+                      <tr>
+                                        <td align="center" bgcolor="#CCCCCC"><table height="220" border="0" cellpadding="0" 
+                                                cellspacing="0" style="width: 146px">
+                                          <tr>
+                                            <td align="center" bgcolor="#CCCCCC">
+                                            <table border="0" cellspacing="0" cellpadding="0" style="width: 131px; padding-left:5px" >
+                                                <tr>
+                                                  <td width="55">&nbsp;</td>
+                                                </tr>
+                                                
+                                                <tr>
+                                                  <td align="center"><img src="images/phil_n.jpg" width="75" height="47"></td>
+                                                </tr>
+                                                <tr>
+                                                  <td align="left">&nbsp;</td>
+                                                </tr>
+                                                <tr>
+                                                  <td align="center"><span class="style53">Unlimited Calls for <img src="images/pound.jpg" width="9" height="10">15</span></td>
+                                                </tr>
+                                                <tr>
+                                                  <td align="left">&nbsp;</td>
+                                                </tr>
+                                                <tr>
+                                                  <td align="center"><div class="style58"><span class="style56">#</span>
+                                                      <span class="style55"> Unlimited calls to your Friends&amp;Family connections in 
+                                                      philippines for £15 per month</span></div></td>
+                                                </tr>
+                                                <tr>
+                                                  <td>&nbsp;</td>
+                                                </tr>
+                                                <tr>
+                                                  <td align="center"  class="cl"><span class="style55"> 
+                                                <a href='howdoes.html#Philipphines'> More Info</a></span></td>
+                                                </tr>
+                                                <tr>
+                                                  <td align="center" class="cl"><a href="uk_phil_sun/notice.aspx" >I like to Register
+                                                </tr>
+                                                <tr>
+                                                  <td class="cl">&nbsp;</td>
+                                                </tr>
+                                            </table></td>
+                                          </tr>
+                                        </table></td>
+                                      </tr>
+                                    </table></td>
+								    <td align="left" valign="top" style="width:164px; padding-right:27px">
+								      <table width="145" height="220" border="0" cellpadding="0" cellspacing="0">
+                                        <tr>
+                                          <td align="center" bgcolor="#CCCCCC"><table width="145" height="220" border="0" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                              <td align="center" bgcolor="#CCCCCC">
+                                              <table width="120" border="0" cellspacing="0" cellpadding="0" style="padding-left:5px">
+                                                  <tr>
+                                                    <td width="55">&nbsp;</td>
+                                                  </tr>
+                                                  
+                                                  <tr>
+                                                    <td align="center"><img src="images/india_n.jpg" width="75" height="47"></td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td align="left">&nbsp;</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td align="center"><span class="style53">1,500 Minutes for <img src="images/pound.jpg" width="9" height="10">10</span></td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td align="left">&nbsp;</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td align="center"><div class="style58"><span class="style56">#</span><span class="style55"> 
+                                                        1,500 minutes to your Friends&Family connections in India for £10 per month</span></div></td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td>&nbsp;</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td align="center"  class="cl"><span class="style55"> 
+                                                <a href='howdoes.html#India'> More Info</a></span></td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td align="center" class="cl"><a href="uk_ind_aircel/notice.aspx">I like to Register</a></td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td class="cl">&nbsp;</td>
+                                                  </tr>
+                                              </table></td>
+                                            </tr>
+                                          </table></td>
+                                        </tr>
+                                      </table>								      
+                                      <br style="line-height:11px" />
+                                      							      </td>
+								</tr>
+								<tr>
+								  <td colspan="3" align="left" valign="top" style="width:150px"><table width="445" border="0" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                      <td height="20"><a href="friends.html" ><img src="images/bvl.jpg" width="445" height="20" border="0"></a></td>
+                                    </tr>
+                                    <tr>
+                                      <td height="20"  >
+                                          &nbsp;</td>
+                                    </tr>
+                                    <tr>
+                                      <td align="center"  height="20"  >
+                                          <a href="ServiceUpdate.htm#Ghana"> <span class="style60">Ghana F&F service update</span></a> <span>&nbsp;&nbsp</span> 
+                                          <a href="ServiceUpdate.htm#India"><span class="style60">&nbsp;India F&F service update </span></a></td>
+                                    </tr>
+                                  </table></td>
+							  </tr>
+							</table>
+					</div>				  </td>
+			  </tr>
+			</table>		
+			<div align="center">
+              <p align="center"><span class="style6"><span class="style44">Copyright © 2007-2008 
+                  Global Traffic Ltd . All Rights Reserved</span>. </span><br />
+              </p>
+			  <!-- End ImageReady Slices -->
+            </div></td>
+	</tr>
+</table>
+	<td style="width:30%">
+			<br style="line-height:126px" />
+			<div style="width:100%; height:222px; background:url(images/rr.gif) top left repeat-x">
+                &nbsp;</div>
+	</td>
+	</tr>
+</table>
+</body>
+</html>

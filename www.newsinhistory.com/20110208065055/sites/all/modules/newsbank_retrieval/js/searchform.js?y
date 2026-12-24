@@ -1,0 +1,25 @@
+function newsbank_retrieval_validation_anytext(form){
+	var jqform = $(form);
+	var textfields = $('input:text',form);
+	
+	// trim each input field
+	$.each(textfields, function() {
+		var t = $.trim($(this).attr('value'));
+		$(this).attr('value',t);		
+	});
+		
+	var empty_textfields =  $('input:text[value=""]',form);	
+	if(textfields.length == empty_textfields.length){	
+		var error_message = 'Please enter at least one search term and try again.';
+		var error_message_div_id = 'newsbank_retrieval_search_errors';
+		var error_message_div = $('#'+error_message_div_id);
+		empty_textfields.css('border','1px solid red');
+		if (!error_message_div.length){
+			error_message_div = $('<div class="messages error" id="'+error_message_div_id+'"></div>');
+			jqform.prepend(error_message_div);
+		}
+		error_message_div.html(error_message);		
+		return false;		
+	}	
+	return true;	
+}

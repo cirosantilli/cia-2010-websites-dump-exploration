@@ -1,0 +1,482 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head id="Head1" runat="server">
+
+    <title>E-Talk</title>
+        
+            <link href="css/style.css" rel="stylesheet" type="text/css" />
+<script src="Scripts/AC_RunActiveContent.js" type="text/javascript"></script>
+
+<script language="javascript" type="text/javascript">
+<!--
+function ShowTooltip()
+            {
+                                
+                                    
+       	var str=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].value;
+                                    
+       	rate= str.split(',');                                  
+                                                                    
+      	var result1 = rate[0] * Math.pow(10, 4)
+                                    var result2 = Math.round(result1)
+                                    var result_uk = result2 / Math.pow(10, 4)
+                                    var result_uk = result_uk.toFixed(4)
+                                    
+                                    var result3 = rate[1] * Math.pow(10, 4)
+                                    var result4 = Math.round(result3)
+                                    var result_euro = result4 / Math.pow(10, 4)
+                                    var result_euro= result_euro.toFixed(4)
+                                    
+                                    
+                                    var result4 = rate[2] * Math.pow(10, 4)
+                                    var result5 = Math.round(result3)
+                                    var result_other = result4 / Math.pow(10, 4)
+                                    var result_other = result_other.toFixed(4)
+                                   
+                                    if (document.form1.drp_calling.options[document.form1.drp_calling.selectedIndex].value ==1){
+                                    
+                                           document.getElementById("TABLE_RATES").style.border=1;
+                                       
+                                        document.getElementById("td_country").style.color = "white";
+                                        document.getElementById("td_country").style.font.bold;
+                                        document.getElementById("td_country").innerHTML="Zone Name";
+                                        
+                                        document.getElementById("td_permin").style.color = "white";
+                                        document.getElementById("td_permin").style.font.bold;
+                                        document.getElementById("td_permin").innerHTML="Rate Per Minute";
+                                        
+                                        document.getElementById("td_country_value").style.color = "white";
+                                        document.getElementById("td_country_value").style.font.bold;
+                                        document.getElementById("td_country_value").innerHTML=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].text;
+                                        
+                                        
+                                        document.getElementById("td_permin_value").style.color = "white";
+                                        document.getElementById("td_permin_value").style.font.bold;
+                                        document.getElementById("td_permin_value").innerHTML=result_uk;
+                                    
+                                    }else if(document.form1.drp_calling.options[document.form1.drp_calling.selectedIndex].value ==2){
+                                        document.getElementById("td_country").style.color = "white";
+                                        document.getElementById("td_country").style.font.bold;
+                                        document.getElementById("td_country").innerHTML="Zone Name";
+                                        
+                                        document.getElementById("td_permin").style.color = "white";
+                                        document.getElementById("td_permin").style.font.bold;
+                                        document.getElementById("td_permin").innerHTML="Rate Per Minute";
+                                        
+                                        document.getElementById("td_country_value").style.color = "white";
+                                        document.getElementById("td_country_value").style.font.bold;
+                                        document.getElementById("td_country_value").innerHTML=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].text;
+                                        
+                                        
+                                        document.getElementById("td_permin_value").style.color = "white";
+                                        document.getElementById("td_permin_value").style.font.bold;
+                                        document.getElementById("td_permin_value").innerHTML=result_euro;
+                                    
+                                    }else if(document.form1.drp_calling.options[document.form1.drp_calling.selectedIndex].value ==3){
+                                    
+                                        document.getElementById("td_country").style.color = "white";
+                                        document.getElementById("td_country").style.font.bold;
+                                        document.getElementById("td_country").innerHTML="Zone Name";
+                                        
+                                        document.getElementById("td_permin").style.color = "white";
+                                        document.getElementById("td_permin").style.font.bold;
+                                        document.getElementById("td_permin").innerHTML="Rate Per Minute";
+                                        
+                                        document.getElementById("td_country_value").style.color = "white";
+                                        document.getElementById("td_country_value").style.font.bold;
+                                        document.getElementById("td_country_value").innerHTML=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].text;
+                                        
+                                        
+                                        document.getElementById("td_permin_value").style.color = "white";
+                                        document.getElementById("td_permin_value").style.font.bold;
+                                        document.getElementById("td_permin_value").innerHTML=result_other;  
+                                    
+                                    
+                                    
+                                    }
+                            
+                    }
+
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+//-->
+</script>
+    <style type="text/css">
+        .style1
+        {
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+<form id="Form1" name="form1" runat=server>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td><div align="center">
+      <table  border="0" align="center" cellpadding="0" cellspacing="0" >
+        
+        <tr>
+          <td  style="width:780px;  bottom left repeat-x"><table width="766" border="0" cellpadding="2" cellspacing="2" bgcolor="#D4D0C8">
+            
+            <tr>
+              <td width="756"  style="width: 756px"><p align="center">
+                  </p>
+                  <br />              <table width="697" height="0" border="0">
+                    <tr>
+                      <td align="left" style="width: 693px"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                          <tr>
+                            <td><img src="images/talk.png" alt="Friends and Family" width="228" height="70" /></td>
+                            <td align="right">&nbsp;</td>
+                          </tr>
+                      </table></td>
+                    </tr>
+                    <tr>
+                      <td style="width: 693px"><div align="left"></div>
+                          <strong>
+                          <hr align="left" width="100%" size="1" />
+                        </strong></td>
+                    </tr>
+                    <tr>
+                      <td  style="width: 693px"><div align="justify">
+                          <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                              <td align="left"><div align="justify"><strong>Sri Lanka<a name="SriLanka" id="SriLanka"></a> 
+                                  Friends&amp;Family Unlimited</strong><br />
+                                      <br />
+                                      <br />
+                                <hr / color="#000000" />
+                              </div></td>
+                            </tr>
+                          </table>
+                        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                              <td><table border="0" cellspacing="0" cellpadding="0" width="100%">
+                                  <tr>
+                                    <td valign="top"><p align="justify">When you register for    eTalk Friends&amp;Family package you simply need to nominate your    Friend&amp;Family party in Sri Lanka you wish to call using eTalk    Friends&amp;Family unlimited calling package and our Network partner Etisalat    in Sri Lanka will provide Etisalat SIM connection to your Friend&amp;Family    party Free of charge. Your Friends&amp;Family party can collect their new    Etisalat SIM from the nearest Etisalat Office or Dealer Agent within two    working days. To arrange collection they must contact Etisalat Customer    Services on 0094725080800. Once Etisalat SIM connection is switched on, you    can start making unlimited calls to that number by simply dialing the    appropriate eTalk Friends&amp;Family Access number. </p>
+                                        <p align="justify"><br />
+                                          All incoming calls to    your Friends&amp;Family party&rsquo;s Etisalat Mobile connection is Free of charge,    so it doesn&rsquo;t cost your Friend&amp;Family party for receiving your calls.    However, they must make a minimum monthly Top Up of Rs 500 as a compulsory    requirement. Full value of this Top Up can be utilized for making National    and International voice calls and SMS. Cost of calls and SMS are extremely    competitive as per Etisalat tariff. If need exact tariff details, kindly    contact Etisalat Customer Services.</p>
+                                      <p align="justify"><br />
+                                        You can register any    number of Friends&amp;Family parties from Sri Lanka for making unlimited    calls and each connection will be chargeable at &pound;10 per month. If your    Friends&amp;Family party already has Etisalat Mobile connection, you can    register that number as a Friends&amp;Family connection and start calling    immediately. There is no minimum contract period. You can use the service for    a month and cancel at anytime and re-activate anytime later when you wish to    use the service again.</p>
+                                      <p align="justify"><br />
+                                        To make calls to your    registered eTalk Friends&amp;Family connections, dial one of the following    eTalk Friends&amp;Family Access Numbers (as shown below) from your registered    (CLI) phone line(s) or from any other phone line using your Account Number    &amp; Pin Number and at the welcome prompt select a pre-registered    Friends&amp;Family connections you wish to call by pressing a number from    1-to-9 on your telephone keypad.</p>
+                                      <p align="justify"><br />
+                                        eTalk    Friends&amp;Family Access Number (London) :0208-150-3200<br />
+                                        eTalk Friends&amp;Family Access Number (London) :0207-870-6300<br />
+                                        eTalk Friends&amp;Family Access Number (Leeds) : 0113-322-2490<br />
+                                        eTalk Friends&amp;Family Access Number (Sheffield) : 0114-321-0970<br />
+                                        eTalk Friends&amp;Family Access Number (Nottingham) : 0115-822-0990<br />
+                                        eTalk Friends&amp;Family Access Number (Leicester) : 0116-216-9797<br />
+                                        eTalk Friends&amp;Family Access Number (Reading) : 0118-907-0440<br />
+                                        eTalk Friends&amp;Family Access Number (Crawley) : 0129-322-0141<br />
+                                        eTalk Friends&amp;Family Access Number (Birmingham) : 0121-661-6252<br />
+                                        eTalk Friends&amp;Family Access Number (Bradford) : 0127-429-6252<br />
+                                        eTalk Friends&amp;Family Access Number (Glasgow) : 0141-404-3131<br />
+                                        eTalk Friends&amp;Family Access Number (Liverpool) : 0151-203-8787<br />
+                                        eTalk Friends&amp;Family Access Number (Luton) : 0158-234-6757<br />
+                                        eTalk Friends&amp;Family Access Number (Manchester) : 0161-870-4767<br />
+                                        eTalk Friends&amp;Family Access Number (Slough) : 0175-320-1699<br />
+                                        eTalk Friends&amp;Family Access Number (Stoke) : 0178-236-7737<br />
+                                        eTalk Friends&amp;Family Access Number (Newcastle) : 0191-406-1262<br />
+                                        eTalk Friends&amp;Family Access Number (Garston) : 0192-360-4767<br />
+                                        eTalk Friends&amp;Family Access Number (Cardiff) : 0292-002-1535</p></td>
+                                  </tr>
+                                </table>
+                                  <p align="justify">&nbsp;</p></td>
+                            </tr>
+                            <tr>
+                              <td><div align="justify"><strong>Sri Lanka<a name="SriLankahutchFlexi" id="SriLanka1"></a> 
+                                  Friends&amp;Family Flexi </a> </strong><br />
+                                      <br />
+                                <hr / color="#000000" />
+                              </div></td>
+                            </tr>
+                          </table>
+                      </div>
+                          <div align="justify">
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                              <tr>
+                                <td align="left" class="style1">
+                                    <span style="font-size:8.5pt;line-height:115%;
+font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;
+color:black;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:
+AR-SA">When you register for eTalk Friends&amp;Family Flexi package you simply need to nominate your Friend&amp;Family party 
+                                    in Sri Lanka you wish to call using eTalk Friends&amp;Family Flexi calling package 
+                                    and our Network partner Hutch in Sri Lanka will provide Hutch SIM connection to 
+                                    your Friend&amp;Family party Free of charge. Your Friends&amp;Family party can collect 
+                                    their new Hutch SIM from the nearest Hutch Office or Dealer Agent within two 
+                                    working days. To arrange collection they must contact Hutch Customer Services on 
+                                    0094785781781. Once Hutch SIM connection is switched on, you can start calling 
+                                    that number for 2pence per minute by dialing the appropriate eTalk 
+                                    Friends&amp;Family Flexi access number.<br />
+                                    <br />
+                                    <br />
+                                    Friends&amp;Family Flexi tariff<br />
+                                    <br />
+                                    <br />
+                                    Monthly recurring connection charge: £2.00 per Friends&amp;Family connection per 
+                                    month<br />
+                                    <br />
+                                    <br />
+                                    Per minute charge: 2pence per minute<br />
+                                    <br />
+                                    <br />
+                                    Billing frequency: per second billing<br />
+                                    <br />
+                                    <br />
+                                    Minimum Top Up: £10<br />
+                                    <br />
+                                    <br />
+                                    All incoming calls to your Friends&amp;Family party’s Hutch Mobile connection is 
+                                    Free of charge, so it doesn’t cost your Friend&amp;Family party for receiving your 
+                                    calls. However, they must make a minimum monthly Top Up of Rs 200 as a 
+                                    compulsory requirement. Full value of this Top Up can be utilized for making 
+                                    National and International voice calls and SMS. Cost of calls and SMS are 
+                                    extremely competitive as per Hutch tariff as follows. For further details about 
+                                    Hutch tariff kindly contact Hutch Customer Services on 0094785781781.<br />
+                                    <br />
+                                    <br />
+                                    Local calls within Sri Lanka @ Rs 1.00 per minute<br />
+                                    <br />
+                                    <br />
+                                    Local SMS within Sri Lanka @ Rs 0.25 per message<br />
+                                    <br />
+                                    <br />
+                                    You can register any number of Friends&amp;Family parties from Sri Lanka and each 
+                                    Friends&amp;family connection will be chargeable at £2 per month. If your 
+                                    Friends&amp;Family party already has Hutch Mobile connection, you can register that 
+                                    number as a Friends&amp;Family connection and start calling immediately. There is no 
+                                    minimum contract period. You can use the service for a month and cancel at 
+                                    anytime and re-activate anytime later when you wish to use the service again.<br />
+                                    <br />
+                                    <br />
+                                    When you register for the service you will have the option to register 3 x UK 
+                                    Mobile CLI numbers and 1 x UK Landline CLI numbers. You can only dial 
+                                    Friends&amp;Family Flexi access numbers from these registered CLI numbers for 
+                                    calling your Friends&amp;Family Flexi connections. You may change the CLIs only on a 
+                                    new billing date.<br />
+                                    <br />
+                                    <br />
+                                    </span>
+                                    <span style="font-size:8.5pt;line-height:115%;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;;
+mso-fareast-font-family:Calibri;mso-fareast-theme-font:minor-latin;color:black;
+mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA">To call your registered eTalk 
+                                    Friends&amp;Family Flexi connections, dial one of the following eTalk Friends&amp;Family 
+                                    Flexi access numbers (as shown below) from your registered (CLI) phone line(s) 
+                                    and at the welcome prompt select a pre-registered Friends&amp;Family Flexi 
+                                    connections you wish to call by pressing a number from 1-to-9 on your telephone 
+                                    keypad.<br />
+                                    <br />
+                                    <br />
+                                    eTalk Friends&amp;Family Flexi Access Numbers:<br />
+                                    </span><span style="font-size:
+8.5pt;line-height:115%;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;;mso-fareast-font-family:
+&quot;Times New Roman&quot;;color:black;mso-ansi-language:EN-US;mso-fareast-language:
+EN-US;mso-bidi-language:AR-SA"><br />
+                                    <br />
+                                    London: 0208-150-3241<br />
+                                    London: 0207-870-6310<br />
+                                    </span></td>
+                              </tr>
+                              <tr>
+                                <td align="left">&nbsp;</td>
+                              </tr>
+                              <tr>
+                                <td align="left">&nbsp;</td>
+                              </tr>
+                              <tr>
+                                <td align="left"><div align="justify"><strong>Ghana</strong><strong><a name="Ghana" id="Ghana"></a> 
+                                    Friends&amp;Family Unlimited</strong><br />
+                                        <br />
+                                        <br />
+                                  <hr color="#000000" />
+                                </div></td>
+                              </tr>
+                            </table>
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                              <tr>
+                                <td><p align="justify">When you register for eTalk Friends&amp;Family package you simply need to nominate your Friend&amp;Family party from Ghana you wish to call using eTalk Friends&amp;Family unlimited calling package and our Network partner Tigo Mobile in Ghana will provide a Tigo SIM connection to your Friend&amp;Family party Free of charge. Your Friends&amp;Family party can collect their new Tigo SIM from the nearest Tigo Office you have selected during registration within 2 working days. To arrange collection they must contact Tigo Customer Services on the appropriate contact number for the Tigo office you have selected. You can find these contact numbers in your welcome letter. Please note that your Friends&amp;Family party in Ghana must provide the same ID card, Driving License or Passport as you have used during registration for collecting the Tigo Mobile SIM. Once this Tigo SIM connection is switched on, you can start making unlimited calls to that number by simply dialing the appropriate eTalk Friends&amp;Family Access number. </p>
+                                    <p align="justify">All incoming calls to your Friends&amp;Family party&rsquo;s Tigo Mobile connection is Free of charge, so it doesn&rsquo;t cost your Friend&amp;Family party for receiving your calls. However, they need to Top Up their Tigo SIM with a Tigo Top Up voucher for activating their new SIM connection. The minimum Top Up they can make is GHC 1. If they want to make outgoing calls from their Tigo Mobile, they need to Top Up their Tigo Mobile with a pre-paid Tigo Top Up voucher.</p>
+                                  <p align="justify">You can register any number of Friends&amp;Family parties from Ghana for making unlimited calls to them and each connection will cost at &pound;15 per month. There is no minimum contract period. You can use the service for a month and cancel at anytime and re-activate anytime later when you wish to use the service again.<br />
+                                    Please note this service is not available for existing Tigo Mobile subscribers. If the Friends&amp;Family party in Ghana you wish to nominate and register for this service already has a Tigo Mobile connection, you can not register them for this service. This service is only aimed for customers who are not existing Tigo subscribers. If you provide false information and register existing Tigo subscriber as your Friends&amp;Family party, we will terminate your connection and no refund will be provided. It is extremely important that you do not register existing Tigo subscribers as your Friends&amp;Family parties. </p>
+                                  <p align="justify">To make calls to your registered eTalk Friends&amp;Family connections, dial one of the following eTalk Friends&amp;Family Access Numbers (as shown below) from your registered (CLI) phone line(s) or from any other phone line using your Account Number &amp; Pin Number and at the welcome prompt select a pre-registered Friends&amp;Family connections you wish to call by pressing a number from 1-to-9 on your telephone keypad.</p>
+                                  <p align="justify">eTalk Friends&amp;Family Access Number (London) :0208-150-3232<br />
+                                    eTalk Friends&amp;Family Access Number (London) :0207-870-6313<br />
+                                    eTalk Friends&amp;Family Access Number (Leeds) : 0113-322-2491<br />
+                                    eTalk Friends&amp;Family Access Number (Sheffield) : 0114-321-0971<br />
+                                    eTalk Friends&amp;Family Access Number (Nottingham) : 0115-822-0991<br />
+                                    eTalk Friends&amp;Family Access Number (Leicester) : 0116-216-9798<br />
+                                    eTalk Friends&amp;Family Access Number (Reading) : 0118-907-0441<br />
+                                    eTalk Friends&amp;Family Access Number (Crawley) : 0129-322-0142<br />
+                                    eTalk Friends&amp;Family Access Number (Birmingham) : 0121-661-6253<br />
+                                    eTalk Friends&amp;Family Access Number (Bradford) : 0127-429-6253<br />
+                                    eTalk Friends&amp;Family Access Number (Glasgow) : 0141-404-3132<br />
+                                    eTalk Friends&amp;Family Access Number (Liverpool) : 0151-203-8788<br />
+                                    eTalk Friends&amp;Family Access Number (Luton) : 0158-234-6758<br />
+                                    eTalk Friends&amp;Family Access Number (Manchester) : 0161-870-4768<br />
+                                    eTalk Friends&amp;Family Access Number (Slough) : 0175-320-1698<br />
+                                    eTalk Friends&amp;Family Access Number (Stoke) : 0178-236-7738<br />
+                                    eTalk Friends&amp;Family Access Number (Newcastle) : 0191-406-1263<br />
+                                    eTalk Friends&amp;Family Access Number (Garston) : 0192-360-4768<br />
+                                    eTalk Friends&amp;Family Access Number (Cardiff) : 0292-002-1536</p></td>
+                              </tr>
+                            </table>
+                          </div>
+                        <div align="justify">
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                              <tr>
+                                <td align="left">
+                                    <br />
+                                  </td>
+                              </tr>
+                              <tr>
+                                <td align="left"><div align="justify"><strong>India</strong><strong><a name="India" id="India"></a> 
+                                    Friends&amp;Family 
+                                    1500 </strong><br />
+                                        <br />
+                                        <br />
+                                  <hr color="#000000">
+                                </div></td>
+                              </tr>
+                            </table>
+                          <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                              <tr>
+                                <td><p align="justify">When you subscribe to eTalk Friends&amp;Family package you can 
+                                    nominate and register Three Indian mobile numbers of your Friend&amp;Family parties 
+                                    from India you wish to call in one Friends&amp;Family group. Your Friends&amp;Family in 
+                                    India must have an Indian Mobile connection from one of the Indian Mobile 
+                                    networks except from BSNL network before you can register them for this service. 
+                                    As per the Fair Usage Policy you are allowed 1,500 minutes of usage for each 
+                                    Friends&amp;Family group per month and this will be equally shared between the 3 x 
+                                    Friends&amp;Family number in the group. If you wish to register only 1 x 
+                                    Friends&amp;Family number in a group, then the total 1,500 minutes can be utilized 
+                                    for calling that 1 x Friends&amp;Family number. If you wish to register only 2 x 
+                                    Friends&amp;Family numbers in a group, then the 1,500 minutes will be equally shared 
+                                    between the 2 x Friends&amp;Family numbers. </p>
+                                    <p align="justify">If you wish to have additional groups, you may register up to 
+                                        additional 3 x Friends&amp;Family number as the second Friends&amp;Family group on the 
+                                        same eTalk account by paying additional monthly charge of £10. You will be 
+                                        entitled to 1,500 minutes for each group for equally sharing between the 
+                                        Friends&amp;Family number in those additional Friends&amp;Family groups, i.e each 
+                                        Friends&amp;Family group will get 1,500 minutes for sharing between the 
+                                        Friends&amp;Family numbers within that group for £10 monthly charge.</p>
+                                  <p align="justify">You can only add, remove or change Friends&amp;Family numbers within 
+                                      a group on a new billing date. For an example if you register 3 x Friends&amp;Family 
+                                      numbers in a group and you wish to remove 2 x Friends&amp;Family numbers from that 
+                                      group for utilising all the 1,500 minutes on 1 x Friends&amp;Family number on that 
+                                      group, you are only allowed to remove the 2 x Friends&amp;Family numbers on the next 
+                                      billing date, i.e. on a new billing date. Likewise the same condition will apply 
+                                      for adding new Friends&amp;Family numbers to an existing group or changing existing 
+                                      Friends&amp;Family numbers on a group. </p>
+                                  <p align="justify">
+                                      <span style="font-size:8.5pt;line-height:115%;
+font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;
+color:black;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:
+AR-SA">Once you have registered your Friends&amp;Family numbers, you can start making calls to those numbers by simply 
+                                      dialing the appropriate eTalk Friends&amp;Family Access number</span>.</p>
+                                  <p align="justify">To call your registered eTalk Friends&amp;Family numbers, dial one of 
+                                      the following eTalk Friends&amp;Family Access Numbers (as shown below) from your 
+                                      registered (CLI) phone line(s) and at the welcome prompt select the position of 
+                                      pre-registered Friends&amp;Family number you wish to call by pressing a number from 
+                                      1-to-9 on your telephone keypad.</p>
+                                  <p align="justify">
+                                      <span style="font-size:8.5pt;line-height:115%;
+font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;;mso-fareast-font-family:&quot;Times New Roman&quot;;
+color:black;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:
+AR-SA;mso-bidi-font-weight:bold">London: 0208-150-3243<br />
+                                      London: 0207-870-8809<br />
+                                      Birmingham: 0121-661-6257<br />
+                                      Bradford: 0127-429-6256<br />
+                                      Cardiff: 0292-002-1538<br />
+                                      Crawley: 0129-322-0145<br />
+                                      Garston: 0192-360-4766<br />
+                                      Glasgow: 0141-404-3138<br />
+                                      Leeds: 0113-322-2498<br />
+                                      Leicester: 0116-216-9796<br />
+                                      Liverpool: 0151-203-8785<br />
+                                      Luton: 0158-234-6756<br />
+                                      Manchester: 0161-870-4766<br />
+                                      Newcastle: 0191-406-1266<br />
+                                      Nottingham: 0115-822-0998<br />
+                                      Reading: 0118-907-0445<br />
+                                      Sheffield: 0114-321-0978<br />
+                                      Slough: 0175-320-1696<br />
+                                      Stoke: 0178-236-7736</span><br />
+                                  </p></td>
+                              </tr>
+                            </table>
+                        </div>
+                        <p>&nbsp;</p></td>
+                    </tr>
+                    <tr>
+                      <td  style="width: 693px"><table border="0" cellspacing="0" cellpadding="0" width="100%">
+                          <tr>
+                            <td valign="top"><p align="justify"><a name="Philipphines" id="Philipphines"></a><strong>Philippines           
+                                Friends&amp;Family Unlimited</p>
+                                <div>
+                                   <hr color="#000000" />
+                              </div></td>
+                          </tr>
+                        </table>
+                          <div align="center">
+                            <table border="0" cellspacing="0" cellpadding="0" width="100%">
+                              <tr>
+                                <td valign="top"><p align="justify">When you register for    eTalk Friends&amp;Family package you simply need to register the Sun Cellular    mobile number of your nominated Friend&amp;Family party in Philippines you    wish to call using eTalk Friends&amp;Family unlimited calling package and you    can start calling them immediately. If your Friends&amp;Family party in    Philippines don&rsquo;t have an existing Sun Cellular mobile connection, you can    ask them to first obtain a pre-pay Sun Cellular connection before you    register, or you can register by selecting the option to obtain a new Sun    Cellular mobile connection for your party through our system and our Network    partner Sun Cellular in Philippines will provide a Sun Cellular SIM    connection to your Friend&amp;Family party Free of charge. New SIM will be    couriered to your Friends&amp;Family party within three working days in    Philippines. They can contact Sun Cellular Customer Services on 395-8000    regarding any queries related to their new SIM. Once Sun Cellular SIM    connection is switched on, you can start making unlimited calls to that    number by simply dialing the appropriate eTalk Friends&amp;Family Access    number.<br />
+                                    <br />
+                                    <br />
+                                  All incoming calls to    your Friends&amp;Family party&rsquo;s Sun Cellular Mobile connection is Free of    charge, so it doesn&rsquo;t cost them anything to receive your calls. However, they    would need to Top UP their Sun Cellular mobile for making outbound calls and    sending SMS. <br />
+                                  You can register any    number of Friends&amp;Family parties from Philippines for making unlimited    calls and each connection will be chargeable at &pound;15 per month. There is no    minimum contract period. You can use the service for a month and cancel at    anytime and re-activate anytime later when you wish to use the service again.</p>
+                                  <p align="justify"><br />
+                                    To make calls to your    registered eTalk Friends&amp;Family connections, dial one of the following    eTalk Friends&amp;Family Access Numbers (as shown below) from your registered    (CLI) phone line(s) and at the welcome prompt select a pre-registered    Friends&amp;Family connections you wish to call by pressing a number from    1-to-9 on your telephone keypad.<br />
+                                    eTalk    Friends&amp;Family Access Numbers:<br />
+                                      <br />
+                                      <br />
+                                    London: 0208-150-3230<br />
+                                    London: 0207-870-6303<br />
+                                    Birmingham: 0121-661-6254<br />
+                                    Bradford: 0127-429-6258<br />
+                                    Cardiff: 0292-002-1532<br />
+                                    Crawley: 0129-322-0148<br />
+                                    Garston: 0192-360-4762<br />
+                                    Glasgow: 0141-404-3134<br />
+                                    Leeds: 0113-322-2494<br />
+                                    Leicester: 0116-216-9794<br />
+                                    Liverpool: 0151-203-8784<br />
+                                    Luton: 0158-234-6752<br />
+                                    Manchester: 0161-870-4762<br />
+                                    Newcastle: 0191-406-1268<br />
+                                    Nottingham: 0115-822-0994<br />
+                                    Reading: 0118-907-0446<br />
+                                    Sheffield: 0114-321-0974 <br />
+                                    Slough: 0175-320-1692<br />
+                                    Stoke: 0178-236-7732</p></td>
+                              </tr>
+                            </table>
+                          </div></td>
+                    </tr>
+                  </table></td>
+            </tr>
+          </table>
+              <span style="font-size: 7pt"><span style="color: #cccccc">Copyright © 2007-2008 Global
+                  Traffic Ltd . All Rights Reserved</span><span style="color: #4d4a5e">. </span></span>
+              <br />          </td>
+        </tr>
+        <tr>
+          <td colspan="2" ><div align="center">
+              <p align="center"><br />
+&nbsp;</p>
+              <!-- End ImageReady Slices -->
+          </div></td>
+        </tr>
+      </table>
+    </div></td>
+  </tr>
+  <tr>
+    <td style="height: 4px">&nbsp;</td>
+  </tr>
+</table>
+                         
+</form>
+</body>
+</html>

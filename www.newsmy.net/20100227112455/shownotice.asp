@@ -1,0 +1,1 @@
+<script language="javascript">window.top.location.href='default.asp';</script>

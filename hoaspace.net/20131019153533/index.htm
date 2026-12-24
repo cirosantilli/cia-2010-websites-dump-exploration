@@ -1,0 +1,176 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+  <meta http-equiv="content-type" content="text/html; charset=windows-1250">
+
+  <title>HOA Websites, Community Websites, and Homeowner Association Web Sites</title>
+  <meta name="description" content="HOA websites and community websites by HOASpace.com, the solution of choice for homeowners associations across the country. We provide neighborhood, community, and homeowners association web sites.">
+
+  <link href="/templates/styles.css" rel="stylesheet" type="text/css">
+
+  <script language="JavaScript" src="/java/orderpage.js"></script>
+
+  <script src="https://www.rechargebilling.com/recharge.js/v1"></script>
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+  <script type="text/javascript">
+  Recharge.setKey('^RECHARGE_PUBLIC_KEY^');
+
+	function ResponseHandler(status, response) {
+	    if (response.error) {
+	         // Show the errors on the form
+			$('.payment-errors').text(response.error.message);
+			$('.submit-button').prop('disabled', false);
+	    } else {
+	        var form$ = $("#payment-form");
+	        // token contains id, last4, and card type
+	        var token = response['id'];
+	        // insert the token into the form so it gets submitted to the server
+	        form$.append("<input type='hidden' name='paymethod' value='" + token + "'/>");
+	        // and submit
+	        form$.get(0).submit();
+	    }
+	}
+
+	$(function() {
+	  $('#payment-form').submit(function(event) {
+	    // Disable the submit button to prevent repeated clicks
+	    $('.submit-button').prop('disabled', true);
+
+	    Recharge.createToken({
+	      cardNumber: $('#card-number').val(),
+	      cvv2: $('#cvv2').val(),
+	      expDate: $('#expiration-date').val()
+	    }, ResponseHandler);
+
+	    // Prevent the form from submitting with the default action
+	    return false;
+	  });
+	});
+  </script>
+
+  </head>
+
+  <body style="width:100%; height:100%; background-attachment:fixed;; background-image:url('/images/bg_hoaspace.jpg'); background-size:100%; background-repeat:no-repeat; background-color:#404040">
+
+   <div id=menubar class="menubar roundedbottomcorners centeralign">
+     <div class="centeralign" style="display:inline;"><a href="/index.htm" class="menulink">Home</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/features.htm" class="menulink">Features</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/pricing.htm" class="menulink">Pricing</a></div>
+     <div class="centeralign" style="display:inline;"><a href="http://hoademo.net" class="menulink" target="_blank">Demo</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/testimonials.htm" class="menulink">Testimonials</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/support.htm" class="menulink">Support</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/contact.htm" class="menulink">Contact</a></div>
+     <div class="centeralign" style="display:inline; padding-right:0 !important"><a href="/order.htm" class="menulink">Sign Up</a></div>
+   </div>
+
+   <div style="width:1000px; margin:10px auto 0 auto;"><img class="headerimage" src="/images/hoaspace_header2.png"></div>
+
+   <div style="width:1000px; margin:0 auto; position: relative;">
+   <a href="https://hoaspace.com/freetrial"><img src="/images/freetrial.png" name=freetrialbtn id=freetrialbtn border=0 style="position: absolute; top: -95px; left: 860px;" title="Click here for a FREE 30 day trial web site!" alt="Click here for a FREE 30 day trial web site!" onmouseover="document.freetrialbtn.src='/images/freetrialhover.png'" onmouseout="document.freetrialbtn.src='/images/freetrial.png'"></a>
+   </div>
+
+   <div id=page class="pagearea pagefont roundedtopcorners roundedbottomcorners boxshadow">
+       <div id=body class="bodyarea bodyfont">
+
+       <!-- START OF PAGE BODY CONTENT -->
+
+        <img src="images/houses.png" align=right border=0 alt="" style="margin-right:25px; height:120px;">
+
+        <div class="defaultfont" style="font-size:12pt; text-align:justify; width:500px; margin-top:15px; margin-left:30px; line-height:1.4em;">
+        <b><span class="largefont" style="font-family:Trebuchet MS,Helvetica,sanserif; color:navy; font-size:16pt">HOASpace.com</span></b>
+        is the community and HOA website solution of choice for hundreds of homeowners associations across the country.
+        We provide neighborhood, community, condo, and homeowners association web sites that offer the features you want most.<br>
+        </div>
+
+        <div style="width:750px; height:410px; margin:30px auto 0 auto;">
+            <div class="infocontainer">
+            <div class="infobox">
+            <div class="infoboxtitle"><b>Simple Pricing</b></div>
+            <div class="infoboxbody">
+            Our <a href="pricing.htm"><u><b>affordable plans</b></u></a> come with:<br>
+            <b>no setup fees and<br>
+            no long-term contracts</b>
+            </div>
+            </div>
+
+            <div class="infobox" style="margin-top:20px;">
+            <div class="infoboxtitle"><b>Free Trial</b></div>
+            <div class="infoboxbody">
+            Start working on your own custom<br>
+            web site in <b>less than five minutes</b>!<br>
+            <a href="https://hoaspace.com/freetrial"><u><b>Get your free trial site now!</b></u></a>
+            </div>
+            </div>
+
+            <div class="infobox" style="margin-top:20px;">
+            <div class="infoboxtitle"><b>Testimonial</b></div>
+            <div class="infoboxbody">
+            "The residents and I couldn't be happier! There is absolutely no doubt in my mind that this was the best possible decision we could have made."<br>
+            <div class="smallfont" style="position:relative; top:4px;">
+            <i>&mdash; Gina McKenzie, Stonecroft New Hamburg</i><br>
+            <div align=right><span class="smallfont"><a href="testimonials.htm"><u><b>more</b></u></a>&nbsp;</font></div>
+            </div>
+            </div>
+            </div>
+            </div>
+
+            <div class="featurelist">
+            <div class="infoboxtitle"><b>Features</b></div>
+            <ul style="width:100%; line-height: 2em; list-style-image: url(images/check.png); padding-top:5px; padding-bottom:10px;">
+            <li> Customize your home page by adding community images and photos</li>
+            <li> Discuss community issues on the multi-topic discussion board</li>
+            <li> Make important documents available online 24/7</li>
+            <li> Post news bulletins to keep residents informed</li>
+            <li> Organize community activities with the event calendar</li>
+            <li> Poll the community using custom surveys</li>
+            <li> Post classified ads with photos</li>
+            <li> Create custom fill-in forms for resident feedback</li>
+            <li> Create photo galleries with thumbnail previews and slideshows</li>
+            <li> "What's New" page shows recently added content at a glance</li>
+            <li> Reservations, Recipes, Local Weather and <a href="features.htm"><u><b>more</b></u></a>...</li>
+            </ul>
+            <div class="centeralign" style="margin:0 auto; font-size:9pt">(Included features vary per plan)</div>
+            </div>
+        </div>
+
+        <div class="linkboxcontainer">
+           <div style="display:table-row;">
+              <div class="linkbox centeralign">
+                <div class="linkboximage"><a href="features.htm"><img src="images/featurelist.jpg" width=155 align=top border=0></a></div><br>
+                <span class="linkboxtitle"><b>Powerful Features</b></span><br>
+                Highly configurable,<br>yet easy to use and administer...<br>
+                <div class="rightalign smallfont"><b><a href="features.htm"><u>more</u></a></b>&nbsp;</div>
+              </div>
+              <div class="linkbox centeralign">
+                <div class="linkboximage"><a href="pricing.htm"><img src="images/savings.jpg" width=155 align=top border=0></a></div><br>
+                <span class="linkboxtitle"><b>Save Money</b></span><br>
+                With no setup fees<br>and no long-term contracts...<br>
+                <div class="rightalign smallfont"><b><a href="pricing.htm"><u>more</u></a></b>&nbsp;</div>
+              </div>
+              <div class="linkbox centeralign">
+                <div class="linkboximage"><a href="testimonials.htm"><img src="images/comments.jpg" width=155 align=top border=0></a></div><br>
+                <span class="linkboxtitle"><b>HOAs Love Us</b></span><br>
+                See what our customers<br>have to say about us...<br>
+                <div class="rightalign smallfont"><b><a href="testimonials.htm"><u>more</u></a></b>&nbsp;</div>
+              </div>
+            </div>
+        </div>
+
+       <!-- END OF PAGE BODY CONTENT -->
+       </div>
+
+       <hr class="horizrule">
+       <div id=footer class="footerarea footerfont">
+         <div class="footerlinkrow">
+         <a href="/privacy.htm" class="footerlink">Privacy Policy</a>
+         <a href="/about.htm" class="footerlink">About HOASpace.com</a>
+         <a href="/sitemap.htm" class="footerlink">Site Map</a>
+         </div>
+       </div>
+       <div class="copyright">&copy; Copyright 2013 Software with Brains, LLC</div>
+  </div>
+
+  <div id="popuphint" style="display:none;"></div>
+
+  </body>
+</html>

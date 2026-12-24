@@ -1,0 +1,695 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML lang=en dir=ltr><HEAD><TITLE>Pagina Principal</TITLE>
+<META http-equiv=Content-Type content="text/html; charset=iso-8859-1"><LINK 
+href="alta/stylesheet.css" type=text/css rel=stylesheet>
+<link rel="stylesheet" href="alta/main.css" type="text/css">
+<style type="text/css">
+<!--
+body {
+ background-image: url();
+ scrollbar-face-color: #F8F8F8;
+ scrollbar-highlight-color: #A5A5A5;
+ scrollbar-3d-light-color: #E5E5E5;
+ scrollbar-shadow-color: #E5E5E5;
+ scrollbar-dark-shadow-color: #036;
+ SCROLLBAR-BASE-COLOR: #E5E5E5;
+ SCROLLBAR-ARROW-COLOR: #888888;
+ overflow-x: hidden;
+}
+-->
+</style>
+
+<SCRIPT language=javascript><!--
+var form = "";
+var submitted = false;
+var error = false;
+var error_message = "";
+
+function check_input(field_name, field_size, message) {
+  if (form.elements[field_name] && (form.elements[field_name].type != "hidden")) {
+    var field_value = form.elements[field_name].value;
+
+    if (field_value == '' || field_value.length < field_size) {
+      error_message = error_message + "* " + message + "\n";
+      error = true;
+    }
+  }
+}
+
+function check_radio(field_name, message) {
+  var isChecked = false;
+
+  if (form.elements[field_name] && (form.elements[field_name].type != "hidden")) {
+    var radio = form.elements[field_name];
+
+    for (var i=0; i<radio.length; i++) {
+      if (radio[i].checked == true) {
+        isChecked = true;
+        break;
+      }
+    }
+
+    if (isChecked == false) {
+      error_message = error_message + "* " + message + "\n";
+      error = true;
+    }
+  }
+}
+
+function check_select(field_name, field_default, message) {
+  if (form.elements[field_name] && (form.elements[field_name].type != "hidden")) {
+    var field_value = form.elements[field_name].value;
+
+    if (field_value == field_default) {
+      error_message = error_message + "* " + message + "\n";
+      error = true;
+    }
+  }
+}
+
+function check_password(field_name_1, field_name_2, field_size, message_1, message_2) {
+  if (form.elements[field_name_1] && (form.elements[field_name_1].type != "hidden")) {
+    var password = form.elements[field_name_1].value;
+    var confirmation = form.elements[field_name_2].value;
+
+    if (password == '' || password.length < field_size) {
+      error_message = error_message + "* " + message_1 + "\n";
+      error = true;
+    } else if (password != confirmation) {
+      error_message = error_message + "* " + message_2 + "\n";
+      error = true;
+    }
+  }
+}
+
+function check_password_new(field_name_1, field_name_2, field_name_3, field_size, message_1, message_2, message_3) {
+  if (form.elements[field_name_1] && (form.elements[field_name_1].type != "hidden")) {
+    var password_current = form.elements[field_name_1].value;
+    var password_new = form.elements[field_name_2].value;
+    var password_confirmation = form.elements[field_name_3].value;
+
+    if (password_current == '' || password_current.length < field_size) {
+      error_message = error_message + "* " + message_1 + "\n";
+      error = true;
+    } else if (password_new == '' || password_new.length < field_size) {
+      error_message = error_message + "* " + message_2 + "\n";
+      error = true;
+    } else if (password_new != password_confirmation) {
+      error_message = error_message + "* " + message_3 + "\n";
+      error = true;
+    }
+  }
+}
+
+function check_form(form_name) {
+  if (submitted == true) {
+    alert("Este Formulario ya esta siendo enviado. Por favor presione Ok y espere a que el envio sea completado.");
+    return false;
+  }
+
+  error = false;
+  form = form_name;
+  error_message = "Se han encontrado errores mientras se procesaba el formulario.\n\nPor favor, haga las siguientes correcciones:\n\n";
+
+  check_radio("gender", "Por favor selecciona tu genero.");
+
+  check_input("firstname", 2, "Para poder darle mejor servicio por favor rellene su nombre real.");
+  check_input("lastname", 2, "Para poder darle mejor servicio por favor rellene su apellido real.");
+
+  check_input("dob", 8, "Debe introducir un documento de identidad valido.");
+
+  check_input("email_address", 6, "Introduzca una direccion email valida.");
+  check_input("street_address", 15, "Introduzca una direccion valida.");
+  check_input("postcode", 4, "Su codigo postal debe tener un minimo de 4 caracteres.");
+  check_input("city", 4, "Su ciudad debe tener un minimo de 4 caracteres.");
+
+  check_input("state", 4, "Su provincia debe tener un minimo de 4 caracteres.");
+
+  check_select("country", "", "Debe seleccionar un pais en la lista desplegable.");
+
+  check_input("telephone", 6, "Su numero de telefono debe ser valido.");
+
+  check_password("password", "confirmation", 5, "Su password debe tener un minimo de 5 caracteres.", "Ambos password deben cuincidir.");
+  check_password_new("password_current", "password_new", "password_confirmation", 5, "Su password debe contener un minimo de 5 caracteres.", "Su nueva password debe contener un minimo de 5 caracteres.", "Ambos password deben cuincidir.");
+
+  if (error == true) {
+    alert(error_message);
+    return false;
+  } else {
+  	if (preCheck()) {
+    	submitted = true;
+    	return true;
+	} else {
+	return false;
+	}
+  }
+}
+//--></SCRIPT>
+
+<SCRIPT  language="javascript">
+// INICIALIZAR OBJETO XMLHttpRequest
+var XMLHttpRequestObject=false;
+if (window.XMLHttpRequest) {
+	XMLHttpRequestObject=new XMLHttpRequest();
+}else if (window.ActiveXObject) {
+	XMLHttpRequestObject=new ActiveXObject("Microsoft.XMLHTTP");
+}
+var usrerror=false;
+// FIN INICIALIZAR
+
+function checkUsuario()
+{
+  	var miinput = document.getElementById("userid");
+  	if (miinput.value) {
+		getData("modulos/usuarios/existeusuario.php?username=" + miinput.value);
+	}
+  
+  
+}
+function getData(dataSource) {
+  if (XMLHttpRequestObject) {
+  	XMLHttpRequestObject.open("GET", dataSource);
+        //alert("entra");
+	XMLHttpRequestObject.onreadystatechange = function()
+	{
+		if (XMLHttpRequestObject.readyState==4 && XMLHttpRequestObject.status==200) {
+			if (XMLHttpRequestObject.responseText==" \nexiste"){
+				var targetDiv = document.getElementById("aviso");
+				targetDiv.innerHTML="ATENCION: El usuario existe";
+				usrerror=true;
+			} else if (XMLHttpRequestObject.responseText==" \nno existe"){
+				var targetDiv = document.getElementById("aviso");
+				targetDiv.innerHTML="";
+				usrerror=false;
+			} //else alert("'" + XMLHttpRequestObject.responseText + "'");
+		}
+	}
+	XMLHttpRequestObject.send(null);
+  }
+ }
+function preCheck() {
+	if (usrerror==true) {
+		alert ("No has introducido un username valido.");
+		return false;
+	} else {
+		//alert (usrerror);
+		return true;
+	}
+}
+</SCRIPT>
+
+
+</HEAD>
+<BODY LEFTMARGIN=0 TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0>
+
+<!-- TABLA PRINCIPAL .. contiene a toda la pagina -->
+<div align="center">
+
+<table width="778" height="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+  <tr>
+    <td>&nbsp;</td>
+    <td><img src="images/milogo.gif"></td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+        <TD vAlign=top width="100%">
+      <FORM 
+      action=updateusers.php?osCsid=84a415fa71185f7c5e3d88409451761d 
+      method=post name=create_account onSubmit="return check_form(create_account);" target="_blank">
+        <INPUT type=hidden value=process name=action> 
+        <INPUT type=hidden value=es name=idioma>
+      <TABLE cellSpacing=0 cellPadding=0 width="100%" border=0>
+        <TBODY>
+        <TR>
+          <TD>
+            <TABLE cellSpacing=0 cellPadding=0 width="100%" border=0>
+              <TBODY>
+              <TR>
+                <TD class=pageHeading>Alta Nuevo Usuario</TD>
+                <TD class=pageHeading align=right><a href="altaeng.html"><img src="images/uk_off.gif" width="34" height="24" border="0"></a><a href="#"><img src="images/sp_off.gif" width="34" height="24" border="0"></a></TD>
+              </TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TD><IMG height=10 alt="" src="alta/pixel_trans.gif" 
+            width="100%" border=0></TD></TR>
+        <TR>
+          <TD class=smallText><BR>
+          <FONT 
+            color=#ff0000><SMALL><B>NOTA:</B></FONT> Si usted ya tiene cuenta con nosotros, por favor regrese a la <A 
+            href="http://admon.unitele.es?language=en&osCsid=84a415fa71185f7c5e3d88409451761d" ><U>p&aacute;gina de login</U></A>.</TD>
+        </TR>
+        <TR>
+          <TD><IMG height=10 alt="" src="alta/pixel_trans.gif" 
+            width="100%" border=0></TD></TR>
+        <TR>
+          <TD>
+            <TABLE cellSpacing=0 cellPadding=2 width="100%" border=0>
+              <TBODY>
+              <TR>
+                <TD class=main><B>Detalles Personales</B></TD>
+                <TD class=inputRequirement align=right>* Informaci&oacute;n Requerida</TD>
+              </TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TD>
+            <TABLE class=infoBox cellSpacing=1 cellPadding=2 width="100%" 
+            border=0>
+              <TBODY>
+              <TR class=infoBoxContents>
+                <TD>
+                  <TABLE cellSpacing=2 cellPadding=2 border=0>
+                    <TBODY>
+                    <TR>
+                      <TD class=main>Sexo:</TD>
+                      <TD class=main><INPUT type=radio value=m 
+                        name=gender>
+                      &nbsp;&nbsp;Hombre&nbsp;&nbsp;
+                        <INPUT 
+                        type=radio value=f 
+                        name=gender>
+                        &nbsp;&nbsp;Mujer&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD>
+                    </TR>
+                    <TR>
+                      <TD class=main>Nombre:</TD>
+                      <TD class=main><INPUT name=firstname>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR>
+                    <TR>
+                      <TD class=main>Apellidos:</TD>
+                      <TD class=main><INPUT name=lastname>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR>
+                    <TR>
+                      <TD class=main>CIF/NIF/Passport:</TD>
+                      <TD class=main><INPUT name=dob>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR>
+                    <TR>
+                      <TD class=main>E-Mail :</TD>
+                      <TD class=main><INPUT name=email_address>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TD><IMG height=10 alt="" src="alta/pixel_trans.gif" 
+            width="100%" border=0></TD></TR>
+        <TR>
+          <TD class=main><B>Detalles de la empresa</B></TD>
+        </TR>
+        <TR>
+          <TD>
+            <TABLE class=infoBox cellSpacing=1 cellPadding=2 width="100%" 
+            border=0>
+              <TBODY>
+              <TR class=infoBoxContents>
+                <TD>
+                  <TABLE cellSpacing=2 cellPadding=2 border=0>
+                    <TBODY>
+                    <TR>
+                      <TD class=main>Nombre de la Empresa:</TD>
+                      <TD class=main><INPUT 
+                  name=company>&nbsp;</TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TD><IMG height=10 alt="" src="alta/pixel_trans.gif" 
+            width="100%" border=0></TD></TR>
+        <TR>
+          <TD class=main><B>Direcci&oacute;n</B></TD>
+        </TR>
+        <TR>
+          <TD>
+            <TABLE class=infoBox cellSpacing=1 cellPadding=2 width="100%" 
+            border=0>
+              <TBODY>
+              <TR class=infoBoxContents>
+                <TD>
+                  <TABLE cellSpacing=2 cellPadding=2 border=0>
+                    <TBODY>
+                    <TR>
+                      <TD class=main>Calle:</TD>
+                      <TD class=main><INPUT name=street_address>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR>
+                    <TR>
+                      <TD class=main>Local:</TD>
+                      <TD class=main><INPUT name=suburb>&nbsp;</TD></TR>
+                    <TR>
+                      <TD class=main>C&oacute;digo Postal:</TD>
+                      <TD class=main><INPUT name=postcode>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR>
+                    <TR>
+                      <TD class=main>Ciudad:</TD>
+                      <TD class=main><INPUT name=city>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR>
+                    <TR>
+                      <TD class=main>Estado/Provincia:</TD>
+                      <TD class=main><INPUT name=state>&nbsp;<SPAN 
+                        class=inputRequirement>* </SPAN></TD></TR>
+                    <TR>
+                      <TD class=main>Pais:</TD>
+                      <TD class=main><SELECT name=country><OPTION value="" 
+                          >Please Select</OPTION><OPTION 
+                          value=Afghanistan>Afghanistan</OPTION><OPTION 
+                          value=Albania>Albania</OPTION><OPTION 
+                          value=Algeria>Algeria</OPTION><OPTION value=4>American 
+                          Samoa</OPTION><OPTION value=Andorra>Andorra</OPTION><OPTION 
+                          value=Angola>Angola</OPTION><OPTION 
+                          value=Anguilla>Anguilla</OPTION><OPTION 
+                          value=Antarctica>Antarctica</OPTION><OPTION value="Antigua and Barbuda">Antigua and 
+                          Barbuda</OPTION><OPTION 
+                          value=Argentina>Argentina</OPTION><OPTION 
+                          value=Armenia>Armenia</OPTION><OPTION 
+                          value=Aruba>Aruba</OPTION><OPTION 
+                          value=Australia>Australia</OPTION><OPTION 
+                          value=Austria>Austria</OPTION><OPTION 
+                          value=Azerbaijan>Azerbaijan</OPTION><OPTION 
+                          value=Bahamas>Bahamas</OPTION><OPTION 
+                          value=Bahrain>Bahrain</OPTION><OPTION 
+                          value=Bangladesh>Bangladesh</OPTION><OPTION 
+                          value=Barbados>Barbados</OPTION><OPTION 
+                          value=Belarus>Belarus</OPTION><OPTION 
+                          value=Belgium>Belgium</OPTION><OPTION 
+                          value=Belize>Belize</OPTION><OPTION 
+                          value=Benin>Benin</OPTION><OPTION 
+                          value=Bermuda>Bermuda</OPTION><OPTION 
+                          value=Bhutan>Bhutan</OPTION><OPTION 
+                          value=Bolivia>Bolivia</OPTION><OPTION value="Bosnia and Herzegowina">Bosnia and 
+                          Herzegowina</OPTION><OPTION 
+                          value=Botswana>Botswana</OPTION><OPTION value=Bouvet>Bouvet 
+                          Island</OPTION><OPTION value=Brazil>Brazil</OPTION><OPTION 
+                          value="British Indian Ocean">British Indian Ocean 
+                          Territory</OPTION><OPTION value="Brunei Darussalam">Brunei 
+                          Darussalam</OPTION><OPTION 
+                          value=Bulgaria>Bulgaria</OPTION><OPTION value=BurkinaFaso>Burkina 
+                          Faso</OPTION><OPTION value=Burundi>Burundi</OPTION><OPTION 
+                          value=Cambodia>Cambodia</OPTION><OPTION 
+                          value=Cameroon>Cameroon</OPTION><OPTION 
+                          value=Canada>Canada</OPTION><OPTION value="Cape Verde">Cape 
+                          Verde</OPTION><OPTION value="Cayman Islands">Cayman 
+                          Islands</OPTION><OPTION value="Central African Republic">Central African 
+                          Republic</OPTION><OPTION value=Chad>Chad</OPTION><OPTION 
+                          value=Chile>Chile</OPTION><OPTION 
+                          value=China>China</OPTION><OPTION value="Christmas Island">Christmas 
+                          Island</OPTION><OPTION value="Cocos Islands">Cocos (Keeling) 
+                          Islands</OPTION><OPTION 
+                          value=Colombia>Colombia</OPTION><OPTION 
+                          value=Comoros>Comoros</OPTION><OPTION 
+                          value=Congo>Congo</OPTION><OPTION value="Cook Islands">Cook 
+                          Islands</OPTION><OPTION value="Costa Rica">Costa 
+                          Rica</OPTION><OPTION value="Cote D'Ivoire">Cote 
+                          D'Ivoire</OPTION><OPTION 
+                          value=Croatia>Croatia</OPTION><OPTION 
+                          value=Cuba>Cuba</OPTION><OPTION 
+                          value=Cyprus>Cyprus</OPTION><OPTION value="Czech Republic">Czech 
+                          Republic</OPTION><OPTION 
+                          value=Denmark>Denmark</OPTION><OPTION 
+                          value=Djibouti>Djibouti</OPTION><OPTION 
+                          value=Dominica>Dominica</OPTION><OPTION value="Dominican Republic">Dominican 
+                          Republic</OPTION><OPTION value="East Timor">East 
+                          Timor</OPTION><OPTION value=Ecuador>Ecuador</OPTION><OPTION 
+                          value=Egypt>Egypt</OPTION><OPTION value="El Salvador">El 
+                          Salvador</OPTION><OPTION value="Equatorial Guinea">Equatorial 
+                          Guinea</OPTION><OPTION 
+                          value=Eritrea>Eritrea</OPTION><OPTION 
+                          value=Estonia>Estonia</OPTION><OPTION 
+                          value=Ethiopia>Ethiopia</OPTION><OPTION value=Malvinas>Falkland 
+                          Islands (Malvinas)</OPTION><OPTION value="Faroe Islands">Faroe 
+                          Islands</OPTION><OPTION value=Fiji>Fiji</OPTION><OPTION 
+                          value=Finland>Finland</OPTION><OPTION 
+                          value=France>France</OPTION><OPTION value=France>France, 
+                          Metropolitan</OPTION><OPTION value="French Guiana">French 
+                          Guiana</OPTION><OPTION value="French Polynesia">French 
+                          Polynesia</OPTION><OPTION value=French>French Southern 
+                          Territories</OPTION><OPTION 
+                          value=Gabon>Gabon</OPTION><OPTION 
+                          value=Gambia>Gambia</OPTION><OPTION 
+                          value=Georgia>Georgia</OPTION><OPTION 
+                          value=Germany>Germany</OPTION><OPTION 
+                          value=Ghana>Ghana</OPTION><OPTION 
+                          value=Gibraltar>Gibraltar</OPTION><OPTION 
+                          value=Greece>Greece</OPTION><OPTION 
+                          value=Greenland>Greenland</OPTION><OPTION 
+                          value=Grenada>Grenada</OPTION><OPTION 
+                          value=Guadeloupe>Guadeloupe</OPTION><OPTION 
+                          value=Guam>Guam</OPTION><OPTION 
+                          value=Guatemala>Guatemala</OPTION><OPTION 
+                          value=Guinea>Guinea</OPTION><OPTION 
+                          value=Guinea-bissau>Guinea-bissau</OPTION><OPTION 
+                          value=Guyana>Guyana</OPTION><OPTION 
+                          value=Haiti>Haiti</OPTION><OPTION value="Heard and McDonald Islands">Heard and Mc 
+                          Donald Islands</OPTION><OPTION 
+                          value=Honduras>Honduras</OPTION><OPTION value=HongKong>Hong 
+                          Kong</OPTION><OPTION value=Hungary>Hungary</OPTION><OPTION 
+                          value=Iceland>Iceland</OPTION><OPTION 
+                          value=India>India</OPTION><OPTION 
+                          value=Indonesia>Indonesia</OPTION><OPTION value=Iran>Iran 
+                          (Islamic Republic of)</OPTION><OPTION 
+                          value=Iraq>Iraq</OPTION><OPTION 
+                          value=Ireland>Ireland</OPTION><OPTION 
+                          value=Israel>Israel</OPTION><OPTION 
+                          value=Italy>Italy</OPTION><OPTION 
+                          value=Jamaica>Jamaica</OPTION><OPTION 
+                          value=Japan>Japan</OPTION><OPTION 
+                          value=Jordan>Jordan</OPTION><OPTION 
+                          value=Kazakhstan>Kazakhstan</OPTION><OPTION 
+                          value=Kenya>Kenya</OPTION><OPTION 
+                          value=Kiribati>Kiribati</OPTION><OPTION value=Korea>Korea, 
+                          Democratic People's Republic of</OPTION><OPTION 
+                          value=Korea>Korea, Republic of</OPTION><OPTION 
+                          value=Kuwait>Kuwait</OPTION><OPTION 
+                          value=Kyrgyzstan>Kyrgyzstan</OPTION><OPTION value=Lao>Lao 
+                          People's Democratic Republic</OPTION><OPTION 
+                          value=Latvia>Latvia</OPTION><OPTION 
+                          value=Lebanon>Lebanon</OPTION><OPTION 
+                          value=Lesotho>Lesotho</OPTION><OPTION 
+                          value=Liberia>Liberia</OPTION><OPTION value="Libyan Arab Jamahiriya">Libyan 
+                          Arab Jamahiriya</OPTION><OPTION 
+                          value=Liechtenstein>Liechtenstein</OPTION><OPTION 
+                          value=Lithuania>Lithuania</OPTION><OPTION 
+                          value=Luxembourg>Luxembourg</OPTION><OPTION 
+                          value=Macau>Macau</OPTION><OPTION value=Macedonia>Macedonia, 
+                          The Former Yugoslav Republic of</OPTION><OPTION 
+                          value=Madagascar>Madagascar</OPTION><OPTION 
+                          value=Malawi>Malawi</OPTION><OPTION 
+                          value=Malaysia>Malaysia</OPTION><OPTION 
+                          value=Maldives>Maldives</OPTION><OPTION 
+                          value=Mali>Mali</OPTION><OPTION 
+                          value=Malta>Malta</OPTION><OPTION value="Marshall Islands">Marshall 
+                          Islands</OPTION><OPTION 
+                          value=Martinique>Martinique</OPTION><OPTION 
+                          value=Mauritania>Mauritania</OPTION><OPTION 
+                          value=Mauritius>Mauritius</OPTION><OPTION 
+                          value=Mayotte>Mayotte</OPTION><OPTION 
+                          value=Mexico>Mexico</OPTION><OPTION value=Micronesia>Micronesia, 
+                          Federated States of</OPTION><OPTION value=Moldova>Moldova, 
+                          Republic of</OPTION><OPTION 
+                          value=Monaco>Monaco</OPTION><OPTION 
+                          value=Mongolia>Mongolia</OPTION><OPTION 
+                          value=Montserrat>Montserrat</OPTION><OPTION 
+                          value=Morocco>Morocco</OPTION><OPTION 
+                          value=Mozambique>Mozambique</OPTION><OPTION 
+                          value=Myanmar>Myanmar</OPTION><OPTION 
+                          value=Namibia>Namibia</OPTION><OPTION 
+                          value=Nauru>Nauru</OPTION><OPTION 
+                          value=Nepal>Nepal</OPTION><OPTION 
+                          value=Netherlands>Netherlands</OPTION><OPTION 
+                          value="Netherlands Antilles">Netherlands Antilles</OPTION><OPTION 
+                          value="New Caledonia">New Caledonia</OPTION><OPTION value="New Zealand">New 
+                          Zealand</OPTION><OPTION 
+                          value=Nicaragua>Nicaragua</OPTION><OPTION 
+                          value=Niger>Niger</OPTION><OPTION 
+                          value=Nigeria>Nigeria</OPTION><OPTION 
+                          value=Niue>Niue</OPTION><OPTION value="Norfolk Island">Norfolk 
+                          Island</OPTION><OPTION value="Northern Mariana Island">Northern Mariana 
+                          Islands</OPTION><OPTION 
+                          value=Norway>Norway</OPTION><OPTION 
+                          value=Oman>Oman</OPTION><OPTION 
+                          value=Pakistan>Pakistan</OPTION><OPTION 
+                          value=Palau>Palau</OPTION><OPTION 
+                          value=Panama>Panama</OPTION><OPTION value="Papua New Guinea">Papua New 
+                          Guinea</OPTION><OPTION 
+                          value=Paraguay>Paraguay</OPTION><OPTION 
+                          value=Peru>Peru</OPTION><OPTION 
+                          value=Philippines>Philippines</OPTION><OPTION 
+                          value=Pitcairn>Pitcairn</OPTION><OPTION 
+                          value=Poland>Poland</OPTION><OPTION 
+                          value=Portugal>Portugal</OPTION><OPTION value="Puerto Rico">Puerto 
+                          Rico</OPTION><OPTION value=Qatar>Qatar</OPTION><OPTION 
+                          value=Reunion>Reunion</OPTION><OPTION 
+                          value=Romania>Romania</OPTION><OPTION value=Rusia>Russian 
+                          Federation</OPTION><OPTION 
+                          value=Rwanda>Rwanda</OPTION><OPTION value="Saint Kitts and Nevis">Saint Kitts 
+                          and Nevis</OPTION><OPTION value="Saint Lucia">Saint 
+                          Lucia</OPTION><OPTION value="Saint Vincent">Saint Vincent and the 
+                          Grenadines</OPTION><OPTION 
+                          value=Samoa>Samoa</OPTION><OPTION value="San Marino">San 
+                          Marino</OPTION><OPTION value="Sao Tome and Principe">Sao Tome and 
+                          Principe</OPTION><OPTION value="Saudi Arabia">Saudi 
+                          Arabia</OPTION><OPTION 
+                          value=Senegal>Senegal</OPTION><OPTION 
+                          value=Seychelles>Seychelles</OPTION><OPTION value="Sierra Leone">Sierra 
+                          Leone</OPTION><OPTION 
+                          value=Singapore>Singapore</OPTION><OPTION value=Slovakia>Slovakia 
+                          (Slovak Republic)</OPTION><OPTION 
+                          value=Slovenia>Slovenia</OPTION><OPTION value="Solomon Islands">Solomon 
+                          Islands</OPTION><OPTION 
+                          value=Somalia>Somalia</OPTION><OPTION value="South Africa">South 
+                          Africa</OPTION><OPTION value="South Georgia">South Georgia and the 
+                          South Sandwich Islands</OPTION><OPTION 
+                          value="España" selected="selected">Spain</OPTION><OPTION value="Sri Lanka">Sri 
+                          Lanka</OPTION><OPTION value="St Helena">St. 
+                          Helena</OPTION><OPTION value="St Pierre">St. Pierre and 
+                          Miquelon</OPTION><OPTION 
+                          value=Sudan>Sudan</OPTION><OPTION 
+                          value=Suriname>Suriname</OPTION><OPTION value="Svalbard and Jan Mayen Islands">Svalbard 
+                          and Jan Mayen Islands</OPTION><OPTION 
+                          value=Swaziland>Swaziland</OPTION><OPTION 
+                          value=Sweden>Sweden</OPTION><OPTION 
+                          value=Switzerland>Switzerland</OPTION><OPTION value=Syrian>Syrian 
+                          Arab Republic</OPTION><OPTION 
+                          value=Taiwan>Taiwan</OPTION><OPTION 
+                          value=Tajikistan>Tajikistan</OPTION><OPTION 
+                          value=Tanzania>Tanzania, United Republic of</OPTION><OPTION 
+                          value=Thailand>Thailand</OPTION><OPTION 
+                          value=Togo>Togo</OPTION><OPTION 
+                          value=Tokelau>Tokelau</OPTION><OPTION 
+                          value=Tonga>Tonga</OPTION><OPTION value=Trinidad>Trinidad and 
+                          Tobago</OPTION><OPTION 
+                          value=Tunisia>Tunisia</OPTION><OPTION 
+                          value=Turkey>Turkey</OPTION><OPTION 
+                          value=Turkmenistan>Turkmenistan</OPTION><OPTION value=Turks>Turks 
+                          and Caicos Islands</OPTION><OPTION 
+                          value=Tuvalu>Tuvalu</OPTION><OPTION 
+                          value=Uganda>Uganda</OPTION><OPTION 
+                          value=Ukraine>Ukraine</OPTION><OPTION value="Arab Emirates">United 
+                          Arab Emirates</OPTION><OPTION value="United Kingdom">United 
+                          Kingdom</OPTION><OPTION value="United States">United 
+                          States</OPTION><OPTION value="United States Minor Outlying Islands">United States Minor 
+                          Outlying Islands</OPTION><OPTION 
+                          value=Uruguay>Uruguay</OPTION><OPTION 
+                          value=Uzbekistan>Uzbekistan</OPTION><OPTION 
+                          value=Vanuatu>Vanuatu</OPTION><OPTION value="Vatican City">Vatican 
+                          City State (Holy See)</OPTION><OPTION 
+                          value=Venezuela>Venezuela</OPTION><OPTION value=Vietnam>Viet 
+                          Nam</OPTION><OPTION value="Virgin Islands">Virgin Islands 
+                          (British)</OPTION><OPTION value="Virgin Islands">Virgin Islands 
+                          (U.S.)</OPTION><OPTION value="Wallis and Futuna Islands">Wallis and Futuna 
+                          Islands</OPTION><OPTION value="Western Sahara">Western 
+                          Sahara</OPTION><OPTION value=Yemen>Yemen</OPTION><OPTION 
+                          value=Yugoslavia>Yugoslavia</OPTION><OPTION 
+                          value=Zaire>Zaire</OPTION><OPTION 
+                          value=Zambia>Zambia</OPTION><OPTION 
+                          value=Zimbabwe>Zimbabwe</OPTION></SELECT>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TD><IMG height=10 alt="" src="alta/pixel_trans.gif" 
+            width="100%" border=0></TD></TR>
+        <TR>
+          <TD class=main><B>Informaci&oacute;n Contacto </B></TD>
+        </TR>
+        <TR>
+          <TD>
+            <TABLE class=infoBox cellSpacing=1 cellPadding=2 width="100%" 
+            border=0>
+              <TBODY>
+              <TR class=infoBoxContents>
+                <TD>
+                  <TABLE cellSpacing=2 cellPadding=2 border=0>
+                    <TBODY>
+                    <TR>
+                      <TD class=main>N&uacute;mero Tel&eacute;fono:</TD>
+                      <TD class=main><INPUT name=telephone>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR>
+                    <TR>
+                      <TD class=main>N&uacute;mero Fax:</TD>
+                      <TD class=main><INPUT 
+                name=fax>&nbsp;</TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TD><IMG height=10 alt="" src="alta/pixel_trans.gif" 
+            width="100%" border=0></TD></TR>
+        <TR>
+          <TD class=main><B>Opciones</B></TD>
+        </TR>
+        <TR>
+          <TD>
+            <TABLE class=infoBox cellSpacing=1 cellPadding=2 width="100%" 
+            border=0>
+              <TBODY>
+              <TR class=infoBoxContents>
+                <TD>
+                  <TABLE cellSpacing=2 cellPadding=2 border=0>
+                    <TBODY>
+                    <TR>
+                      <TD class=main>Newsletter:</TD>
+                      <TD class=main><INPUT type=checkbox value=1 
+                        name=newsletter>&nbsp;</TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TD><IMG height=10 alt="" src="alta/pixel_trans.gif" 
+            width="100%" border=0></TD></TR>
+        <TR>
+          <TD class=main><B>Tu Cuenta</B></TD>
+        </TR>
+        <TR>
+          <TD>
+            <TABLE class=infoBox cellSpacing=1 cellPadding=2 width="100%" 
+            border=0>
+              <TBODY>
+              <TR class=infoBoxContents>
+                <TD>
+                  <TABLE cellSpacing=2 cellPadding=2 border=0>
+                    <TBODY>
+					
+                    <TR>
+                      <TD class=main>Userid:</TD>
+                      <TD class=main><INPUT type=input maxLength=40 
+                        name=userid onChange="checkUsuario();">&nbsp;<SPAN 
+                      class=inputRequirement>*</SPAN><Div><font color="#CC3300" id="aviso" name="aviso"></font></Div></TD></TR>					
+                    <TR>
+                      <TD class=main>Password:</TD>
+                      <TD class=main><INPUT type=password maxLength=40 
+                        name=password>&nbsp;<SPAN 
+                      class=inputRequirement>*</SPAN></TD></TR>
+                    <TR>
+                      <TD class=main>Password Confirmation:</TD>
+                      <TD class=main><INPUT type=password maxLength=40 
+                        name=confirmation>&nbsp;<SPAN 
+                        class=inputRequirement>*</SPAN></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR>
+        <TR>
+          <TD><IMG height=10 alt="" src="alta/pixel_trans.gif" 
+            width="100%" border=0></TD></TR>
+        <TR>
+          <TD>
+            <TABLE class=infoBox cellSpacing=1 cellPadding=2 width="100%" 
+            border=0>
+              <TBODY>
+              <TR class=infoBoxContents>
+                <TD>
+                  <TABLE cellSpacing=0 cellPadding=2 width="100%" border=0>
+                    <TBODY>
+                    <TR>
+                      <TD width=10><IMG height=1 alt="" 
+                        src="alta/pixel_trans.gif" width=10 
+                        border=0></TD>
+                      <TD><INPUT type=image title=" Continue " 
+                        src="images/enviar2.gif" alt=Continue border=0></TD>
+        <TD width=10><IMG height=1 alt="" 
+                        src="alta/pixel_trans.gif" width=10 
+                        border=0></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></FORM></TD><!-- body_text_eof //-->
+    <TD vAlign=top width=125>&nbsp;      </TD>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+
+<table width="778" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+	<td background="images/index_66.gif" class="t12w">&nbsp;</td>
+	<td width="102"><img src="images/index_69.jpg" width=102 height=36 alt=""></td>
+	<td width="225" background="images/index_70.gif" align="center" class="t12w"><a href="http://www.unitelexperts.com/unitel/aviso_legal.pdf" target="_blank" class="t12w"><b>Terminos/Privacidad</b></a></td>
+  </tr>
+</table>
+<!-- End CONTENIDO -->
+</td>
+<td width="40"></td>
+</tr>
+</table>
+</div>
+</BODY>
+</HTML>

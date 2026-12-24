@@ -1,0 +1,756 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml"> <head> <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> <title> YZ World Wide Online Shop</title> <meta name="keywords" content=' '> <meta name="description" content=' 海空网络&gt;&gt;百宝箱2010'> <meta name="generator" content="ShopEx 4.8.5" />  <link rel="icon" href="favicon.ico" type="image/x-icon" /> <link rel="bookmark" href="favicon.ico" type="image/x-icon" /> <link rel="stylesheet" href="statics/style.css" type="text/css" /> <script type="text/javascript">
+var Shop = {"set":{"path":"\/","buytarget":"3","dragcart":null,"refer_timeout":150},"url":{"addcart":"http:\/\/yzworld.com\/?cart-ajaxadd.html","shipping":"http:\/\/yzworld.com\/?cart-shipping.html","payment":"http:\/\/yzworld.com\/?cart-payment.html","total":"http:\/\/yzworld.com\/?cart-total.html","viewcart":"http:\/\/yzworld.com\/?cart-view.html","ordertotal":"http:\/\/yzworld.com\/?cart-total.html","applycoupon":"http:\/\/yzworld.com\/?cart-applycoupon.html","diff":"http:\/\/yzworld.com\/?product-diff.html"}};
+</script> <script type="text/javascript" src="statics/script/tools.js"></script> <script type="text/javascript" src="statics/script/goodscupcake.js"></script> <script type="text/javascript">
+
+window.addEvent('domready',function(){
+			var ReferObj =new Object();
+			$extend(ReferObj,{
+				serverTime:1296824025,
+				init:function(){				
+        			var FIRST_REFER=Cookie.get('S[FIRST_REFER]');
+					var NOW_REFER=Cookie.get('S[NOW_REFER]');				
+					var nowDate=this.time=this.serverTime*1000;						
+					if(!window.location.href.test('#r-')&&!document.referrer||document.referrer.test(document.domain))return;				
+					if(window.location.href.test('#r-'))Cookie.dispose('S[N]');	
+					if(!FIRST_REFER){
+						if(NOW_REFER){
+							this.writeCookie('S[FIRST_REFER]',NOW_REFER,this.getTimeOut(JSON.decode(NOW_REFER).DATE));
+						}else{						
+							this.setRefer('S[FIRST_REFER]',Shop.set.refer_timeout);
+						}
+					}
+					this.setRefer('S[NOW_REFER]',Shop.set.refer_timeout);
+					this.createGUID();
+				},
+				getUid:function(){
+					var lf=window.location.href,pos=lf.indexOf('#r-');
+					return pos!=-1?lf.substr(pos+4):'';	
+				},
+				getRefer:function(){
+					return document.referrer?document.referrer:'';
+				},
+				setRefer:function(referName,timeout){
+					var uid=this.getUid(),referrer=this.getRefer();
+					var data={'ID':uid,'REFER':referrer,'DATE':this.time};
+					if('S[NOW_REFER]'==referName){		
+						var refer=JSON.decode(Cookie.get('S[FIRST_REFER]'));	
+						if(uid!=''&&refer&&refer.ID==''){						
+							var fdata={'ID':uid,'REFER':refer.REFER,'DATE':refer.DATE};
+							this.writeCookie('S[FIRST_REFER]',JSON.encode(fdata),this.getTimeOut(refer.DATE));							
+						}else if(uid==''){					
+							$extend(data,{'ID':refer.ID});
+						}	
+					}	
+					Cookie.set(referName,JSON.encode(data),{duration:(Shop.set.refer_timeout||15)});
+				},				
+				getTimeOut:function(nowDate){			
+				    var timeout=nowDate+Shop.set.refer_timeout*24*3600*1000;
+					var date=new Date(timeout);
+					return date;
+		 		},
+				writeCookie:function(key,value,timeout){
+					document.cookie=key+ '=' + value+'; expires=' + timeout.toGMTString();	
+				},
+				createGUID:function(){
+					var GUID = (function(){
+						var S4=function(){
+							return (((1+Math.random())*0x10000)|0).toString(16).substring(1);
+						};
+						return (S4()+S4()+"-"+S4()+"-"+S4()+"-"+S4()+"-"+S4()+S4()+S4()).toUpperCase();
+					})();
+					Cookie.set('S[N]',GUID,{duration:3650});
+				}
+			});
+			ReferObj.init();
+});
+    
+
+  
+</script>   <link rel="stylesheet" type="text/css" href="http://yzworld.com/themes/boom/images/css.css" /> <script type="text/javascript" src="http://yzworld.com/themes/boom/images/site.js"></script> </head><body> <div class="AllWrap"> <div class="headerInfo"> <div class="logo" id="logo"><div class="border7 " id="widgets_512"> <a href="./"><img src="http://yzworld.com/images/default/20100205/c336f3b56375b7a0.png" border="0"/></a> </div></div> <div class="topMenu"><div class="border7 " id="widgets_514"> <STRONG><FONT color=#ffffff size=2>财富★沉香：945805189</FONT></STRONG><BR><STRONG><FONT color=#ffffff size=2>财富★海空：343698711</FONT></STRONG> </div></div> <div class="info"><div class="border7 " id="widgets_515"> <P><STRONG><FONT color=#ffffff size=4>1-626-617-8036</FONT></STRONG></P> </div></div> </div> <div class="header"> <div class="menu clearfix"><ul class="MenuList">  <li><a  href="http://yzworld.com/?" >首页</a></li>  <li><a  href="http://yzworld.com/?package.html">捆绑促销</a></li>  <li><a  href="http://yzworld.com/?member.html">会员中心</a></li>  <li><a  href="http://yzworld.com/?message.html">客户留言</a></li>  <li><a  href="http://yzworld.com/?link-showList.html">友情链接</a></li>  <li><a  href="http://yzworld.com/?page-helpcenter.html">帮助中心</a></li>  <li><a  href="http://yzworld.com/?page-cominfo.html">公司简介</a></li>  </ul> <script>
+if($('widgets_130_showMore')){
+	$('widgets_130_showMore').setOpacity(.8);
+}
+</script> </div> <div class="headerSearchBar"><form action="http://yzworld.com/?search-result.html" method="post" class="SearchBar"> <table cellpadding="0" cellspacing="0"> <tr> <td class="search_label"> <span>关键字：</span> <input name="name[]" size="10" class="inputstyle keywords" value="" /> </td>  <td><input type="submit" value="搜索" class="btn_search" onfocus='this.blur();'/> </td> <td><a href="http://yzworld.com/?search.html" class="btn_advsearch">高级搜索</a> </td> </tr> </table> </form> </div> <div class="loginBar">您好<span id="uname_widgets_132"></span>！  <span id="loginBar_widgets_132">  <a href="http://yzworld.com/?passport-login.html">[请登录]</a>&nbsp;&nbsp;  <a href="http://yzworld.com/?passport-signup.html">[免费注册]</a> </span>  </div> <div class="cartBar"><div class="ShopCartWrap"> <a href="http://yzworld.com/?cart.html" class="cart-container">购物车中有<b class="cart-number"> <script>document.write(Cookie.get('S[CART_COUNT]')?Cookie.get('S[CART_COUNT]'):0);</script></b>件商品</a> </div> </div> <div class="newsBar"> <div class="ArticleListWrap">  <div class="ArticleList">  <ul>  </ul>  <div class="more clearfix"><a href="http://yzworld.com/?artlist-100.html">更多...</a></div>  </div>  </div></div> </div> </div> <script>
+$E('.newsBar .more a').set('text','查看更多本站新闻')
+
+
+</script> <div class="AllWrap clearfix"> <div class="span-19 pageMain"> <div class="mainTopArea clearfix"> <div class="span-14"> <div class="bannerArea"> <script>
+
+var FxScroll=new Class({
+	Implements:[Options],
+	options:{		
+		duration:2000,
+		direction:'Left',
+		controlEvent:'mouseover'
+	},
+	initialize:function(options){
+		this.setOptions(options);
+		this.FxContain=options.FxContain;   
+		this.FxItems=$ES('li',this.FxContain);	
+		this.curClass=options.curClass;
+		if(!this.FxItems.length)return;
+		this.ItemParent=this.FxItems[0].getParent();  	
+		this.control=options.control;	
+		this.controlItems=$ES('a',this.control);	
+		this.controlEvent();		
+		this.init();
+	},	
+	init:function(){			
+		if(this.options.direction=='Left'){
+			this.ItemSpace=this.FxItems[0].offsetWidth+this.FxItems[0].getStyle('marginLeft').toInt()
+			     +this.FxItems[0].getStyle('marginRight').toInt();		
+			var ItemParentW=this.ItemSpace*this.FxItems.length;
+			this.ItemParent.setStyle('width',ItemParentW);
+		}else{
+			this.ItemSpace=this.FxItems[0].offsetHeight+this.FxItems[0].getStyle('marginTop').toInt()
+			     +this.FxItems[0].getStyle('marginBottom').toInt();	
+			var ItemParentH=this.ItemSpace*this.FxItems.length;			
+		}
+		this.controlItems[0].addClass(this.curClass);
+		this.start();
+	},
+	start:function(){			
+		this.timer=this.scroll.periodical(this.options.duration,this);
+	},
+	stop:function(){	
+		if(this.timer)$clear(this.timer);
+	},
+	controlEvent:function(){
+		var that=this;
+		this.controlItems.each(function(el,index){
+			el.addEvents({
+			'mouseover':function(e){				
+				that.stop();				
+			},		
+			'click':function(e){		
+				that.stop();
+				if(that.turnTime)$clear(that.turnTime);			
+				that.turnTime=that.scroll.delay(500,that,index);
+			},			
+			'mouseleave':function(e){				
+				that.start();					
+			}			
+			});
+		});			
+	},	
+	scroll:function(index){			
+		var space=this.FxContain.retrieve('space',this.ItemSpace);	
+		var myFx=new Fx.Scroll(this.FxContain,{'link':'cancel'});	
+		if(space>=this.FxItems.length*this.ItemSpace)space=0;					
+		if($chk(index)){space=index*this.ItemSpace;cur=index}	
+		var cur=(space/this.ItemSpace).toInt();
+		this.controlClass(cur);
+			if(this.options.direction=='Left'){var spaceY=0;var spaceX=space;}
+			else{var spaceY=space;var spaceX=0; }
+		myFx.start(spaceX,spaceY);		
+		this.FxContain.store('space',space+this.ItemSpace);				
+	},
+	controlClass:function(index){			
+		var cur=this.FxContain.retrieve('class',0);		
+        if(!this.controlItems[cur]||!this.controlItems[index])return;
+		this.controlItems[cur].removeClass(this.curClass);	
+		this.controlItems[index].addClass(this.curClass);
+		this.FxContain.store('class',index);	
+	}
+});	
+
+window.addEvent('domready', function(){
+	var options={FxContain:$('slidecontainer'),duration:'5000',direction:'',control:$('num_nav'),controlEvent:'click',curClass:'active'};
+	var vscroll=new FxScroll(options);
+});
+
+</script> <style id="slidewigetsStyle" name="3000"> #slidewigetscontrol #num_nav li{float:left; height:12px; width:25px; font-size:10px; line-height:12px; text-align:center;cursor:pointer;} #slidewigetscontrol #num_nav li a{ display:block; background:#efefef; color:#0e0e0e; text-align:center;} #slidewigetscontrol #num_nav li a.active{ background:#f90; color:#fff;} </style> <div id="slidecontainer" style="height:410px;overflow:hidden;width:550px;"> <ul class="slideWrap" style="overflow:overflow;height:410px;">  <li class="slideitem" style=""><a href="http://www.yzworld.com/?product-96.html"><img width="550" height="410" src="http://www.yzworld.com/images//20091016/552e55a1e1622259.jpg" /></a> </li>  <li class="slideitem" style=""><a href="http://www.yzworld.com/?product-97.html"><img width="550" height="410" src="http://www.yzworld.com/images//20091016/672533c08712f1a5.jpg" /></a> </li>  <li class="slideitem" style=""><a href="http://www.yzworld.com/?product-101.html"><img width="550" height="410" src="http://www.yzworld.com/images//20091016/bc4856fa458d2a45.jpg" /></a> </li>  <li class="slideitem" style=""><a href="http://www.yzworld.com/?product-110.html"><img width="550" height="410" src="http://www.yzworld.com/images//20091020/27efd0dff46c0ef0.jpg" /></a> </li>  <li class="slideitem" style=""><a href="http://www.yzworld.com/?product-114.html"><img width="550" height="410" src="http://www.yzworld.com/images//20091020/55448fdc2a07d8b9.jpg" /></a> </li>  </ul> </div> <div id="slidewigetscontrol"> <div id="play_btn"> </div> <ul id="num_nav" class="clearfix">  <li><a href="javascript:void(0)">1</a></li>  <li><a href="javascript:void(0)">2</a></li>  <li><a href="javascript:void(0)">3</a></li>  <li><a href="javascript:void(0)">4</a></li>  <li><a href="javascript:void(0)">5</a></li>  </ul> </div> <script>
+window.addEvent('domready', function() {									 
+    $('slidewigetsStyle').inject($E('link'), 'before');
+    $$('#slidewigetscontrol #num_nav ul li').setStyle('width',($('slidecontainer').getSize().x-1)/$$('#slidewigetscontrol #num_nav ul li').length)
+	
+});
+</script> </div> <div class="topPush"><style> .itemsWrap{ *display:block; float:left; overflow:hidden; } </style> <input type="hidden" name="goods_num" id="goods_num" value="5">  <div class="GoodsListWrap">  <div class="GoodsList">  <div class="itemsWrap " product="134" style="width:19%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;width:70px;height:70px;"><a href="http://yzworld.com/?product-134.html" target="_blank" title="Hexagon™ π活水沐浴滤水器"><img width="70"height="70" src="http://yzworld.com/images/goods/20100123/c69119550fd592dd.jpg" title="Hexagon™ π活水沐浴滤水器"></a></div> <h6><a href="http://yzworld.com/?product-134.html" target="_blank" title="Hexagon™ π活水沐浴滤水器">Hexagon™ π活水沐浴滤水器</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥390.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="131" style="width:19%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;width:70px;height:70px;"><a href="http://yzworld.com/?product-131.html" target="_blank" title="L'élan Vital 青春水嫩隔离乳"><img width="70"height="70" src="http://yzworld.com/images/goods/20091026/8110e9419f35cd1d.jpg" title="L'élan Vital 青春水嫩隔离乳"></a></div> <h6><a href="http://yzworld.com/?product-131.html" target="_blank" title="L&#039;élan Vital 青春水嫩隔离乳">L'élan Vital 青春水嫩隔离乳</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥99.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="113" style="width:19%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;width:70px;height:70px;"><a href="http://yzworld.com/?product-113.html" target="_blank" title="Oriyen 健美茶"><img width="70"height="70" src="http://yzworld.com/images/goods/20091020/11c899d1b5f1bd25.jpg" title="Oriyen 健美茶"></a></div> <h6><a href="http://yzworld.com/?product-113.html" target="_blank" title="Oriyen 健美茶">Oriyen 健美茶</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥95.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="112" style="width:19%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;width:70px;height:70px;"><a href="http://yzworld.com/?product-112.html" target="_blank" title="Oriyen 饱足纤纤糖"><img width="70"height="70" src="http://yzworld.com/images/goods/20091020/d5037dd76668787b.jpg" title="Oriyen 饱足纤纤糖"></a></div> <h6><a href="http://yzworld.com/?product-112.html" target="_blank" title="Oriyen 饱足纤纤糖">Oriyen 饱足纤纤糖</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥32.00</span></li> </ul>  </div> </div>  <div class="itemsWrap last" product="105" style="width:19%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;width:70px;height:70px;"><a href="http://yzworld.com/?product-105.html" target="_blank" title="Beautycode Switzerland 新赋活润唇膏"><img width="70"height="70" src="http://yzworld.com/images/goods/20091020/de6444fe9b3ff2e7.jpg" title="Beautycode Switzerland 新赋活润唇膏"></a></div> <h6><a href="http://yzworld.com/?product-105.html" target="_blank" title="Beautycode Switzerland 新赋活润唇膏">Beautycode Switzerland...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥128.00</span></li> </ul>  </div> </div>  <div class="clear"></div>  <div class="clear"></div>  </div>  </div> </div> </div> <div class="span-4 last topTenTitle clearfix"> </div> <div class="span-4 last topTen"><style> .itemsWrap{ *display:block; float:left; overflow:hidden; } </style> <input type="hidden" name="goods_num" id="goods_num" value="10">  <div class="GoodsListWrap">  <div class="GoodsList">  <div class="itemsWrap " product="143" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-143.html" target="_blank" title="精准营销专业版">精准营销专业版</a></h6>  </div> </div>  <div class="itemsWrap " product="142" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-142.html" target="_blank" title="精准营销个人版">精准营销个人版</a></h6>  </div> </div>  <div class="itemsWrap " product="141" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-141.html" target="_blank" title="国际域名">国际域名</a></h6>  </div> </div>  <div class="itemsWrap " product="140" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-140.html" target="_blank" title="专业网站托管">专业网站托管</a></h6>  </div> </div>  <div class="itemsWrap " product="139" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-139.html" target="_blank" title="个人网站托管">个人网站托管</a></h6>  </div> </div>  <div class="itemsWrap " product="138" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-138.html" target="_blank" title="企业购物网站">企业购物网站</a></h6>  </div> </div>  <div class="itemsWrap " product="137" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-137.html" target="_blank" title="专业购物网站">专业购物网站</a></h6>  </div> </div>  <div class="itemsWrap " product="136" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-136.html" target="_blank" title="个人购物网站">个人购物网站</a></h6>  </div> </div>  <div class="itemsWrap " product="135" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-135.html" target="_blank" title="智能秘书">智能秘书</a></h6>  </div> </div>  <div class="itemsWrap " product="134" style="width:99%;"> <div class="item">  <h6><a href="http://yzworld.com/?product-134.html" target="_blank" title="Hexagon™ π活水沐浴滤水器">Hexagon™ π活水沐浴滤水器</a></h6>  </div> </div>  <div class="clear"></div>  </div>  <div class="more clearfix"><a href="http://yzworld.com/?gallery---0.html">更多...</a></div>  </div> </div> </div> <div class="clearfix"> <div class="span-5 pushdown-1"> <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-89.html"><img src="http://yzworld.com/themes/boom/images/banner-11.jpg"></a>  </div> </div> <div class="span-5 pushdown-1"> <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-90.html"><img src="http://yzworld.com/themes/boom/images/banner-22.jpg"></a>  </div> </div> <div class="span-9 pushdown-1 last"> <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-93.html"><img src="http://yzworld.com/themes/boom/images/banner-33.jpg"></a>  </div> </div> </div> <div class="MainBorder"> <div class="addInfo"> <div class="ArticleListWrap">  <div class="ArticleList">  <ul>  </ul>  </div>  </div></div> <div class="top new"></div> <div class="body clearfix"> <div class="bannerArea"> <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-88.html"><img src="http://yzworld.com/themes/boom/images/mainBanner-11.jpg"></a>  </div> </div> <div class="goodsArea"><script>
+var good_list = new Class({
+    divSrc:'',
+    divSrc2:'',
+    initialize: function(div1,div2){
+      this.divSrc=div1;
+      this.divSrc2=div2;
+      
+      this.tab = 'ttp_widgets_148';
+    },
+    changeTableing:function(type,div){
+      var i;
+      for(i=0;i<4;i++){
+        if(i==type){
+          $(this.divSrc2+i).setStyles({
+            'display':''
+          });
+          
+          $('widgets_148_more_'+i).setStyles({
+            'display':''
+          });
+          $(this.tab+i).addClass('current');
+        }else{
+          $(this.divSrc2+i).setStyles({
+            'display':'none'
+          });
+          $('widgets_148_more_'+i).setStyles({
+            'display':'none'
+          });
+          $(this.tab+i).removeClass('current');
+        }
+      }
+    }
+  }); 
+
+
+  var ef_widgets_148=new good_list('top_widgets_148','widgets_148_list');
+
+</script> <style> .itemsWrap{ *display:inline; float:left; overflow:hidden; } </style>  <div id="top_widgets_148" class="GoodsList-Tabs">  <div class="current" style="float:left" id="ttp_widgets_1480" onClick ="ef_widgets_148.changeTableing(0)"><span>营养品</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1481" onClick ="ef_widgets_148.changeTableing(1,'widgets_148_more1')"><span>花洒</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1482" onClick ="ef_widgets_148.changeTableing(2,'widgets_148_more2')"><span>化妆品</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1483" onClick ="ef_widgets_148.changeTableing(3,'widgets_148_more3')"><span>塑性胸罩</span>&nbsp;</div>  </div>  <div class="GoodsListWrap">  <div class="GoodsList">  <div id="widgets_148_list0"  >  <div class="itemsWrap " product="121" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-121.html" target="_blank" title="Nn 综合营养素"><img src="http://yzworld.com/images/goods/20091025/15871251d9bfa2ce.jpg" height="60" title="Nn 综合营养素"></a></div> <h6><a href="http://yzworld.com/?product-121.html" target="_blank" title="Nn 综合营养素">Nn 综合营养素</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥295.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="118" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-118.html" target="_blank" title="Nn 有机螺旋藻"><img src="http://yzworld.com/images/goods/20091021/d4c6e41c74e8ad45.jpg" height="60" title="Nn 有机螺旋藻"></a></div> <h6><a href="http://yzworld.com/?product-118.html" target="_blank" title="Nn 有机螺旋藻">Nn 有机螺旋藻</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥165.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="88" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-88.html" target="_blank" title="Yaeyama 绿藻锭"><img src="http://yzworld.com/images/goods/20091019/3fb711b97acebdbf.jpg" height="60" title="Yaeyama 绿藻锭"></a></div> <h6><a href="http://yzworld.com/?product-88.html" target="_blank" title="Yaeyama 绿藻锭">Yaeyama 绿藻锭</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥105.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_148_more_0" class="more" style="">  <a href="http://yzworld.com/?gallery-12-tp,9_t,55,102,106-0.html">更多...</a></div>  <div id="widgets_148_list1" style="display:none" >  <div class="itemsWrap " product="98" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-98.html" target="_blank" title="用于AromaC Spa 花洒的柠檬和熏衣草滤芯"><img src="http://yzworld.com/images/goods/20091019/bfc05dcd975fa039.jpg" height="60" title="用于AromaC Spa 花洒的柠檬和熏衣草滤芯"></a></div> <h6><a href="http://yzworld.com/?product-98.html" target="_blank" title="用于AromaC Spa 花洒的柠檬和熏衣草滤芯">用于AromaC Spa...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥55.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="97" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-97.html" target="_blank" title="AromaC Spa 花洒"><img src="http://yzworld.com/images/goods/20091019/04ff43f2a28bd5e4.jpg" height="60" title="AromaC Spa 花洒"></a></div> <h6><a href="http://yzworld.com/?product-97.html" target="_blank" title="AromaC Spa 花洒">AromaC Spa 花洒</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥250.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_148_more_1" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-13-tp,10-0.html">更多...</a></div>  <div id="widgets_148_list2" style="display:none" >  <div class="itemsWrap " product="85" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-85.html" target="_blank" title="L'élan Vital 柔蜜透亮眼影"><img src="http://yzworld.com/images/goods/20091019/2d79df489820d9b7.jpg" height="60" title="L'élan Vital 柔蜜透亮眼影"></a></div> <h6><a href="http://yzworld.com/?product-85.html" target="_blank" title="L'élan Vital 柔蜜透亮眼影">L'élan Vital...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥88.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="84" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-84.html" target="_blank" title="Colour Sense 星光柔丽眼线笔"><img src="http://yzworld.com/images/goods/20091018/65bbd3c9440cfe6b.jpg" height="60" title="Colour Sense 星光柔丽眼线笔"></a></div> <h6><a href="http://yzworld.com/?product-84.html" target="_blank" title="Colour Sense 星光柔丽眼线笔">Colour Sense...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥45.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="83" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-83.html" target="_blank" title="Designer Collection 长相厮守香水"><img src="http://yzworld.com/images/goods/20091018/38d02293ca930246.jpg" height="60" title="Designer Collection 长相厮守香水"></a></div> <h6><a href="http://yzworld.com/?product-83.html" target="_blank" title="Designer Collection 长相厮守香水">Designer Collection...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥59.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_148_more_2" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-17-tp,12-0.html">更多...</a></div>  <div id="widgets_148_list3" style="display:none" >  <div class="itemsWrap " product="111" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-111.html" target="_blank" title="Ambrace 一片式无缝胸罩"><img src="http://yzworld.com/images/goods/20091020/0a7f2c8e00941d1c.jpg" height="60" title="Ambrace 一片式无缝胸罩"></a></div> <h6><a href="http://yzworld.com/?product-111.html" target="_blank" title="Ambrace 一片式无缝胸罩">Ambrace 一片式...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥198.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="110" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-110.html" target="_blank" title="Ambrace 一片式无缝胸罩"><img src="http://yzworld.com/images/goods/20091020/95aa088f742f8375.jpg" height="60" title="Ambrace 一片式无缝胸罩"></a></div> <h6><a href="http://yzworld.com/?product-110.html" target="_blank" title="Ambrace 一片式无缝胸罩">Ambrace 一片式...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥198.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="109" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-109.html" target="_blank" title="Ambrace 一片式无缝胸罩"><img src="http://yzworld.com/images/goods/20091020/56bdb102de2c132e.jpg" height="60" title="Ambrace 一片式无缝胸罩"></a></div> <h6><a href="http://yzworld.com/?product-109.html" target="_blank" title="Ambrace 一片式无缝胸罩">Ambrace 一片式...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥198.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_148_more_3" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-22-tp,13-0.html">更多...</a></div>  </div>  </div> </div> </div> <div class="bottom"></div> </div> <div class="indexBrandLogo pushdown-2"></div> <div class="MainBorder"> <div class="addInfo"> <div class="ArticleListWrap">  <div class="ArticleList">  <ul>  </ul>  </div>  </div></div> <div class="top hot"></div> <div class="body clearfix"> <div class="bannerArea"> <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-78.html"><img src="http://yzworld.com/themes/boom/images/mainBanner-22.jpg"></a>  </div> </div> <div class="goodsArea"><script>
+var good_list = new Class({
+    divSrc:'',
+    divSrc2:'',
+    initialize: function(div1,div2){
+      this.divSrc=div1;
+      this.divSrc2=div2;
+      
+      this.tab = 'ttp_widgets_151';
+    },
+    changeTableing:function(type,div){
+      var i;
+      for(i=0;i<5;i++){
+        if(i==type){
+          $(this.divSrc2+i).setStyles({
+            'display':''
+          });
+          
+          $('widgets_151_more_'+i).setStyles({
+            'display':''
+          });
+          $(this.tab+i).addClass('current');
+        }else{
+          $(this.divSrc2+i).setStyles({
+            'display':'none'
+          });
+          $('widgets_151_more_'+i).setStyles({
+            'display':'none'
+          });
+          $(this.tab+i).removeClass('current');
+        }
+      }
+    }
+  }); 
+
+
+  var ef_widgets_151=new good_list('top_widgets_151','widgets_151_list');
+
+</script> <style> .itemsWrap{ *display:inline; float:left; overflow:hidden; } </style>  <div id="top_widgets_151" class="GoodsList-Tabs">  <div class="current" style="float:left" id="ttp_widgets_1510" onClick ="ef_widgets_151.changeTableing(0)"><span>活水机</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1511" onClick ="ef_widgets_151.changeTableing(1,'widgets_151_more1')"><span>香水</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1512" onClick ="ef_widgets_151.changeTableing(2,'widgets_151_more2')"><span>纤体</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1513" onClick ="ef_widgets_151.changeTableing(3,'widgets_151_more3')"><span>鱼子精华</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1514" onClick ="ef_widgets_151.changeTableing(4,'widgets_151_more4')"><span>美白淡斑</span>&nbsp;</div>  </div>  <div class="GoodsListWrap">  <div class="GoodsList">  <div id="widgets_151_list0"  >  <div class="itemsWrap " product="134" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-134.html" target="_blank" title="Hexagon™ π活水沐浴滤水器"><img src="http://yzworld.com/images/goods/20100123/c69119550fd592dd.jpg" height="60" title="Hexagon™ π活水沐浴滤水器"></a></div> <h6><a href="http://yzworld.com/?product-134.html" target="_blank" title="Hexagon™ π活水沐浴滤水器">Hexagon™...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥390.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="87" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-87.html" target="_blank" title="Hexagon™ 高能量活水机"><img src="http://yzworld.com/images/goods/20091019/336e90150ce05573.jpg" height="60" title="Hexagon™ 高能量活水机"></a></div> <h6><a href="http://yzworld.com/?product-87.html" target="_blank" title="Hexagon™ 高能量活水机">Hexagon™...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥2700.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="78" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-78.html" target="_blank" title="Hexagon™ 8层次水净化器"><img src="http://yzworld.com/images/goods/20091015/43d991f9803d0336.jpg" height="60" title="Hexagon™ 8层次水净化器"></a></div> <h6><a href="http://yzworld.com/?product-78.html" target="_blank" title="Hexagon™ 8层次水净化器">Hexagon™...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥980.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_151_more_0" class="more" style="">  <a href="http://yzworld.com/?gallery-15-tp,7-0.html">更多...</a></div>  <div id="widgets_151_list1" style="display:none" >  <div class="itemsWrap " product="83" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-83.html" target="_blank" title="Designer Collection 长相厮守香水"><img src="http://yzworld.com/images/goods/20091018/38d02293ca930246.jpg" height="60" title="Designer Collection 长相厮守香水"></a></div> <h6><a href="http://yzworld.com/?product-83.html" target="_blank" title="Designer Collection 长相厮守香水">Designer Collection...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥59.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_151_more_1" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-26-tp,12-0.html">更多...</a></div>  <div id="widgets_151_list2" style="display:none" >  <div class="itemsWrap " product="113" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-113.html" target="_blank" title="Oriyen 健美茶"><img src="http://yzworld.com/images/goods/20091020/11c899d1b5f1bd25.jpg" height="60" title="Oriyen 健美茶"></a></div> <h6><a href="http://yzworld.com/?product-113.html" target="_blank" title="Oriyen 健美茶">Oriyen 健美茶</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥95.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="112" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-112.html" target="_blank" title="Oriyen 饱足纤纤糖"><img src="http://yzworld.com/images/goods/20091020/d5037dd76668787b.jpg" height="60" title="Oriyen 饱足纤纤糖"></a></div> <h6><a href="http://yzworld.com/?product-112.html" target="_blank" title="Oriyen 饱足纤纤糖">Oriyen 饱足纤纤糖</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥32.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_151_more_2" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-23-tp,13-0.html">更多...</a></div>  <div id="widgets_151_list3" style="display:none" >  <div class="itemsWrap " product="96" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-96.html" target="_blank" title="Beautycode Switzerland 极致鱼子精华眼霜"><img src="http://yzworld.com/images/goods/20091026/ee2eb04e5892c49c.jpg" height="60" title="Beautycode Switzerland 极致鱼子精华眼霜"></a></div> <h6><a href="http://yzworld.com/?product-96.html" target="_blank" title="Beautycode Switzerland 极致鱼子精华眼霜">Beautycode Switzerland...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥225.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="95" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-95.html" target="_blank" title="Beautycode Switzerland 极致鱼子精华滋润霜"><img src="http://yzworld.com/images/goods/20091019/6471d7a93f495b79.jpg" height="60" title="Beautycode Switzerland 极致鱼子精华滋润霜"></a></div> <h6><a href="http://yzworld.com/?product-95.html" target="_blank" title="Beautycode Switzerland 极致鱼子精华滋润霜">Beautycode Switzerland...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥250.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="94" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-94.html" target="_blank" title="Beautycode Switzerland 极致鱼子精华密集精华液"><img src="http://yzworld.com/images/goods/20091019/f5d280e92d8ffa4a.jpg" height="60" title="Beautycode Switzerland 极致鱼子精华密集精华液"></a></div> <h6><a href="http://yzworld.com/?product-94.html" target="_blank" title="Beautycode Switzerland 极致鱼子精华密集精华液">Beautycode Switzerland...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥250.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_151_more_3" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-32-tp,8-0.html">更多...</a></div>  <div id="widgets_151_list4" style="display:none" >  <div class="itemsWrap " product="92" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-92.html" target="_blank" title="Bioglo 美白靓肤淡斑面膜"><img src="http://yzworld.com/images/goods/20091019/8a611e89e1078609.jpg" height="60" title="Bioglo 美白靓肤淡斑面膜"></a></div> <h6><a href="http://yzworld.com/?product-92.html" target="_blank" title="Bioglo 美白靓肤淡斑面膜">Bioglo...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥98.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="91" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-91.html" target="_blank" title="Bioglo 驱黑美白焕采精华液"><img src="http://yzworld.com/images/goods/20091019/edc4be215dc3d3f2.jpg" height="60" title="Bioglo 驱黑美白焕采精华液"></a></div> <h6><a href="http://yzworld.com/?product-91.html" target="_blank" title="Bioglo 驱黑美白焕采精华液">Bioglo...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥148.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="90" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-90.html" target="_blank" title="Bioglo 美白淡斑遮瑕霜"><img src="http://yzworld.com/images/goods/20091019/454dbef82ff6b72a.jpg" height="60" title="Bioglo 美白淡斑遮瑕霜"></a></div> <h6><a href="http://yzworld.com/?product-90.html" target="_blank" title="Bioglo 美白淡斑遮瑕霜">Bioglo...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥115.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_151_more_4" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-29-tp,8-0.html">更多...</a></div>  </div>  </div> </div> </div> <div class="bottom"></div> </div> <div class="MainBorder"> <div class="addInfo"> <div class="ArticleListWrap">  <div class="ArticleList">  <ul>  </ul>  </div>  </div></div> <div class="top recommend"></div> <div class="body clearfix"> <div class="bannerArea"> <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-86.html"><img src="http://yzworld.com/themes/boom/images/mainBanner-33.jpg"></a>  </div> </div> <div class="goodsArea"><script>
+var good_list = new Class({
+    divSrc:'',
+    divSrc2:'',
+    initialize: function(div1,div2){
+      this.divSrc=div1;
+      this.divSrc2=div2;
+      
+      this.tab = 'ttp_widgets_154';
+    },
+    changeTableing:function(type,div){
+      var i;
+      for(i=0;i<4;i++){
+        if(i==type){
+          $(this.divSrc2+i).setStyles({
+            'display':''
+          });
+          
+          $('widgets_154_more_'+i).setStyles({
+            'display':''
+          });
+          $(this.tab+i).addClass('current');
+        }else{
+          $(this.divSrc2+i).setStyles({
+            'display':'none'
+          });
+          $('widgets_154_more_'+i).setStyles({
+            'display':'none'
+          });
+          $(this.tab+i).removeClass('current');
+        }
+      }
+    }
+  }); 
+
+
+  var ef_widgets_154=new good_list('top_widgets_154','widgets_154_list');
+
+</script> <style> .itemsWrap{ *display:inline; float:left; overflow:hidden; } </style>  <div id="top_widgets_154" class="GoodsList-Tabs">  <div class="current" style="float:left" id="ttp_widgets_1540" onClick ="ef_widgets_154.changeTableing(0)"><span>Automax</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1541" onClick ="ef_widgets_154.changeTableing(1,'widgets_154_more1')"><span>卫生棉</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1542" onClick ="ef_widgets_154.changeTableing(2,'widgets_154_more2')"><span>瘦身</span>&nbsp;</div>  <div style="float:left" id="ttp_widgets_1543" onClick ="ef_widgets_154.changeTableing(3,'widgets_154_more3')"><span>保健饰品</span>&nbsp;</div>  </div>  <div class="GoodsListWrap">  <div class="GoodsList">  <div id="widgets_154_list0"  >  <div class="itemsWrap " product="86" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-86.html" target="_blank" title="AutoMax 奈米科技环保省油剂"><img src="http://yzworld.com/images/goods/20091019/21811e17d781f163.jpg" height="60" title="AutoMax 奈米科技环保省油剂"></a></div> <h6><a href="http://yzworld.com/?product-86.html" target="_blank" title="AutoMax 奈米科技环保省油剂">AutoMax...</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥88.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_154_more_0" class="more" style="">  <a href="http://yzworld.com/?gallery-18-tp,11-0.html">更多...</a></div>  <div id="widgets_154_list1" style="display:none" >  <div class="itemsWrap " product="127" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-127.html" target="_blank" title="SC 夜用卫生棉"><img src="http://yzworld.com/images/goods/20091025/c3444b11f470f5a3.jpg" height="60" title="SC 夜用卫生棉"></a></div> <h6><a href="http://yzworld.com/?product-127.html" target="_blank" title="SC 夜用卫生棉">SC 夜用卫生棉</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥22.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="126" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-126.html" target="_blank" title="SC 日用卫生棉"><img src="http://yzworld.com/images/goods/20091025/7f5b3808b9d4d69a.jpg" height="60" title="SC 日用卫生棉"></a></div> <h6><a href="http://yzworld.com/?product-126.html" target="_blank" title="SC 日用卫生棉">SC 日用卫生棉</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥30.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_154_more_1" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-33--0.html">更多...</a></div>  <div id="widgets_154_list2" style="display:none" >  <div class="itemsWrap " product="123" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-123.html" target="_blank" title="Oriyen 玉米纤维"><img src="http://yzworld.com/images/goods/20091025/48bbf849b8632f0c.jpg" height="60" title="Oriyen 玉米纤维"></a></div> <h6><a href="http://yzworld.com/?product-123.html" target="_blank" title="Oriyen 玉米纤维">Oriyen 玉米纤维</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥160.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_154_more_2" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-14--0.html">更多...</a></div>  <div id="widgets_154_list3" style="display:none" >  <div class="itemsWrap " product="125" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-125.html" target="_blank" title="SE 能量坠饰"><img src="http://yzworld.com/images/goods/20091025/73fa26a3e64678e2.jpg" height="60" title="SE 能量坠饰"></a></div> <h6><a href="http://yzworld.com/?product-125.html" target="_blank" title="SE 能量坠饰">SE 能量坠饰</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥690.00</span></li> </ul>  </div> </div>  <div class="itemsWrap " product="124" style="width:24%;"> <div class="item"> <div class="goodsImg" style="overflow:hidden;text-align:center;vertical-align: middle;height:60px;"><a href="http://yzworld.com/?product-124.html" target="_blank" title="磁力项圈"><img src="http://yzworld.com/images/goods/20091025/c7bd89a131b4da43.jpg" height="60" title="磁力项圈"></a></div> <h6><a href="http://yzworld.com/?product-124.html" target="_blank" title="磁力项圈">磁力项圈</a></h6>  <ul> <li><span class="price0">销售价:</span><span class="price1" style="color:default;">￥198.00</span></li> </ul>  </div> </div>  <div class="clear"></div> </div> <div id="widgets_154_more_3" class="more" style="display:none;">  <a href="http://yzworld.com/?gallery-34-tp,9-0.html">更多...</a></div>  </div>  </div> </div> </div> <div class="bottom"></div> </div> <div class="footLinks pushdown-2">  </div> </div> <div class="span-5 pageSide" >  <div class="AdvBanner">  <a href="?passport.html"><img src="http://yzworld.com/themes/boom/images/btn-reg.gif"></a>  </div> <div class="border3 " id="widgets_129"> <p><span class="font20px fontcolorOrange">18971152799</span></p></div> <div class="border5 " id="widgets_156"> <div class="top"><h3>商品分类</h3></div> <div class="body"> <div class="GoodsCategoryWrap"> <ul>  <li class="c-cat-depth-1"><a href="http://yzworld.com/?gallery-15.html">活水系列</a></li>  <li class="c-cat-depth-1"><a href="http://yzworld.com/?gallery-16.html">护肤品</a>  <table class="c-cat-depth-2"> <tbody>  <tr><td>  <a href="http://yzworld.com/?gallery-31.html">新赋活</a>  |  <a href="http://yzworld.com/?gallery-32.html">鱼子精华</a>  |  <a href="http://yzworld.com/?gallery-29.html">美白淡斑</a>  </tr></td>  </tbody> </table>  </li>  <li class="c-cat-depth-1"><a href="http://yzworld.com/?gallery-17.html">化妆品</a>  <table class="c-cat-depth-2"> <tbody>  <tr><td>  <a href="http://yzworld.com/?gallery-26.html">香水</a>  |  <a href="http://yzworld.com/?gallery-27.html">彩妆</a>  </tr></td>  </tbody> </table>  </li>  <li class="c-cat-depth-1"><a href="http://yzworld.com/?gallery-12.html">营养保健</a>  <table class="c-cat-depth-2"> <tbody>  <tr><td>  <a href="http://yzworld.com/?gallery-34.html">保健</a>  |  <a href="http://yzworld.com/?gallery-25.html">维他命</a>  |  <a href="http://yzworld.com/?gallery-14.html">瘦身</a>  </tr></td>  </tbody> </table>  </li>  <li class="c-cat-depth-1"><a href="http://yzworld.com/?gallery-13.html">厨房用品</a></li>  <li class="c-cat-depth-1"><a href="http://yzworld.com/?gallery-18.html">汽车保养</a></li>  <li class="c-cat-depth-1"><a href="http://yzworld.com/?gallery-19.html">纤体</a>  <table class="c-cat-depth-2"> <tbody>  <tr><td>  <a href="http://yzworld.com/?gallery-20.html">紧身褡</a>  |  <a href="http://yzworld.com/?gallery-21.html">束腰裤</a>  |  <a href="http://yzworld.com/?gallery-22.html">塑型胸罩</a>  |  <a href="http://yzworld.com/?gallery-23.html">瘦身食品</a>  |  <a href="http://yzworld.com/?gallery-24.html">其它</a>  </tr></td>  </tbody> </table>  </li>  <li class="c-cat-depth-1"><a href="http://yzworld.com/?gallery-33.html">个人护理</a></li>  <li class="c-cat-depth-1"><a href="http://yzworld.com/?gallery-37.html">电子商务</a>  <table class="c-cat-depth-2"> <tbody>  <tr><td>  <a href="http://yzworld.com/?gallery-38.html">网站服务</a>  |  <a href="http://yzworld.com/?gallery-35.html">软件系统</a>  </tr></td>  </tbody> </table>  </li>  </ul> </div>  </div> <div class="bottom"></div> </div><div class="border6 " id="widgets_157"> <div class="top"><h3>本店最新订单</h3></div> <div class="body"> <div id="ors_widgets_157" class="OrderList" style='overflow:hidden;height:40px'> <ul>  <li>  <img src="http://yzworld.com/statics/icons/arrow_3.gif" path="icons" />  感谢<span class="OrderListName">刘刚先生</span> 于<span class="OrderListDate">2009-03-12</span>完成交易额为<span class="OrderListPrice">￥287.00</span>的订单<!--<span class="OrderListId">20090312138789</span>--> </li>  </ul> </div> <script>
+(function(){
+   if(window.roll_effect)return;
+   window.roll_effect = new Class({
+    options:{
+       viewheight:130,
+       speed:2000,
+       childTag:'li'
+    },
+    initialize: function(src,options){
+        options=options||{};
+        if(options.speed)options.speed=options.speed.limit(this.options.speed,5000);
+        if(options.viewheight)options.viewheight=options.viewheight.limit(40,700);
+        options=$extend(this.options,options);
+        var _this=this;
+        this.el=$(src);
+        if(!this.el)return;
+        this.el.effect('height').start(options.viewheight).chain(function(){
+           var sz=_this.el.getSize();
+           if(sz.y>=sz.scrollSize.y)return;
+                       _this.scEffect=new Fx.Scroll(_this.el,{duration:options.speed,link:'chain'});
+            _this.begin();
+        });
+    },
+    stop:function(){
+      this.pause=true;
+    },
+    begin:function(){
+      this.pause=false;
+      this.ref=this.start()
+    },
+    start:function(){
+      if(this.pause)return;
+      var _this=this;
+      var first=$E(this.options.childTag,this.el);
+      if(!first)return;
+      var h=$E(this.options.childTag,this.el).getSize().y;
+      this.scEffect.start(0,h).chain(function(){
+        first.injectBottom(first.getParent());
+        this.set(0,0);
+        fn.call(_this);
+      });
+      var fn= arguments.callee;
+    }
+  }); 
+
+})();
+
+</script> <script>
+  window.addEvent('domready', function(){
+    new roll_effect('ors_widgets_157',{viewheight:126,speed:100});
+  });
+</script>  </div> <div class="bottom"></div> </div><div class="border6 " id="widgets_158"> <div class="top"><h3>本店最新发货</h3></div> <div class="body"> <div id="ord_widgets_158" class="TransportList" style='overflow:hidden;height:40px'> <ul>  <li>  <img src="http://yzworld.com/statics/icons/arrow_1.gif" path="icons" />  订单<span class="TransportListId">20090312138789</span>所购物品 <!--经通过<span class="TransportListShipname">刘刚</span> -->已通过<span class="TransportListId">上海同城快递</span>发出， 请注意查收.发货单号:<span class="TransportListId">120090312000001</span> </li>  </ul> </div> <script>
+(function(){
+   if(window.roll_effect)return;
+   window.roll_effect = new Class({
+    options:{
+       viewheight:130,
+       speed:2000,
+       childTag:'li'
+    },
+    initialize: function(src,options){
+        options=options||{};
+        if(options.speed)options.speed=options.speed.limit(this.options.speed,5000);
+        if(options.viewheight)options.viewheight=options.viewheight.limit(40,700);
+        options=$extend(this.options,options);
+        var _this=this;
+        this.el=$(src);
+        if(!this.el)return;
+        this.el.effect('height').start(options.viewheight).chain(function(){
+           var sz=_this.el.getSize();
+           if(sz.y>=sz.scrollSize.y)return;
+                       _this.scEffect=new Fx.Scroll(_this.el,{duration:options.speed});
+            _this.begin();
+        });
+    },
+    stop:function(){
+      this.pause=true;
+    },
+    begin:function(){
+      this.pause=false;
+      this.ref=this.start()
+    },
+    start:function(){
+       if(this.pause)return;
+      var _this=this;
+      var first=$E(this.options.childTag,this.el);
+      if(!first)return;
+      var h=$E(this.options.childTag,this.el).getSize().y;
+      this.scEffect.start(0,h).chain(function(){
+        first.injectBottom(first.getParent());
+        this.set(0,0);
+        fn.call(_this);
+      });
+      var fn= arguments.callee;
+    }
+  }); 
+
+})();
+
+</script> <script>
+  window.addEvent('domready', function(){
+   new roll_effect('ord_widgets_158',{viewheight:90,speed:100});
+  });
+</script> </div> <div class="bottom"></div> </div><div class="border7 pushdown-2" id="widgets_159">  <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-84.html"><img src="http://yzworld.com/themes/boom/images/siderbanner-11.jpg"></a>  </div>  </div><div class="border7 pushdown-2" id="widgets_160">  <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-83.html"><img src="http://yzworld.com/themes/boom/images/siderbanner-22.jpg"></a>  </div>  </div><div class="border7 pushdown-2" id="widgets_161">  <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-82.html"><img src="http://yzworld.com/themes/boom/images/siderbanner-44.jpg"></a>  </div>  </div><div class="border7 pushdown-2" id="widgets_502">  <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-81.html"><img src="http://yzworld.com/themes/boom/images/siderbanner-33.jpg"></a>  </div>  </div><div class="border7 pushdown-2" id="widgets_162">  <div class="AdvBanner">  <a href="http://www.yzworld.com/?product-80.html"><img src="http://yzworld.com/themes/boom/images/siderbanner-55.jpg"></a>  </div>  </div> </div> </div> <div id="Foot"> <div class="AllWrap"> <div class="footArticle clearfix"> <div class="span-5"><div class="border4 " id="widgets_121"> <div class="border-top"><h3>新手上路</h3></div> <div class="border-body"><div class="TreeList">  <div class="cat2"><a href="http://yzworld.com/?page-notice.html" >顾客必读</a></div> <div class="cat2"><a href="http://yzworld.com/?page-memberrank.html" >会员等级折扣</a></div> <div class="cat2"><a href="http://yzworld.com/?page-orderstatus.html" >订单的几种状态</a></div> <div class="cat2"><a href="http://yzworld.com/?page-returngood.html" >商品退货保障</a></div> </div></div> </div></div> <div class="span-6"><div class="border4 " id="widgets_122"> <div class="border-top"><h3>购物指南</h3></div> <div class="border-body"><div class="TreeList">  <div class="cat2"><a href="http://yzworld.com/?page-nonmember.html" >非会员购物通道</a></div> <div class="cat2"><a href="http://yzworld.com/?page-service.html" >体贴的售后服务</a></div> <div class="cat2"><a href="http://yzworld.com/?page-terms.html" >网站使用条款</a></div> <div class="cat2"><a href="http://yzworld.com/?page-disclaimer.html" >网站免责声明</a></div> <div class="cat2"><a href="http://yzworld.com/?page-process.html" >简单的购物流程</a></div> </div></div> </div></div> <div class="span-6"><div class="border4 " id="widgets_123"> <div class="border-top"><h3>支付与配送</h3></div> <div class="border-body"><div class="TreeList">  <div class="cat2"><a href="http://yzworld.com/?page-payment.html" >支付方式</a></div> <div class="cat2"><a href="http://yzworld.com/?page-shipping.html" >配送方式</a></div> <div class="cat2"><a href="http://yzworld.com/?page-orderinfo.html" >订单何时出库？</a></div> <div class="cat2"><a href="http://yzworld.com/?page-onlinepayment.html" >网上支付小贴士</a></div> <div class="cat2"><a href="http://yzworld.com/?page-shippinginfo.html" >关于送货和验货</a></div> </div></div> </div></div> <div class="span-6 last"><div class="border4 " id="widgets_124"> <div class="border-top"><h3>购物条款</h3></div> <div class="border-body"><div class="TreeList">  <div class="cat2"><a href="http://yzworld.com/?page-license.html" >会员注册协议</a></div> <div class="cat2"><a href="http://yzworld.com/?page-privacy.html" >隐私保护政策</a></div> </div></div> </div></div> </div> <div class="footPicInfo clearfix">  <div class="AdvBanner">  <a href="#"><img src="http://yzworld.com/themes/boom/images/footpic-4.gif"></a>  </div>  <div class="AdvBanner">  <a href="#"><img src="http://yzworld.com/themes/boom/images/footpic-1.gif"></a>  </div>  <div class="AdvBanner">  <a href="#"><img src="http://yzworld.com/themes/boom/images/footpic-2.gif"></a>  </div>  <div class="AdvBanner">  <a href="#"><img src="http://yzworld.com/themes/boom/images/footpic-3.gif"></a>  </div>  </div> <div class="footCopyright"> <div class="border7 " id="widgets_506"> <style id="siderIMchatStyle"> #siderIMchat_widgets{ z-index:65535; position:absolute;left:0 ;} #siderIMchat_hiddenbar_widgets{ background:url(plugins/widgets/im/images/siderIM_hiddenBar.gif); width:26px; height:136px;} #siderIMchat_main_widgets{width:170px; display:none; margin:0 10px} #siderIMchat_main_widgets .top{ background:url(plugins/widgets/im/images/siderIM_title.gif); height:34px;} #siderIMchat_main_widgets .infobox{ text-align:center; background:#bdc5cb; background-image:url(plugins/widgets/im/images/siderIM_infobox.gif); background-repeat:no-repeat; padding:5px; line-height:14px; color:#000; font-weight:700;} #siderIMchat_main_widgets .bg{ background:url(plugins/widgets/im/images/siderIM_bg.gif); padding:5px;} #siderIMchat_main_widgets ul li{ float:left; margin-right:5px; margin-bottom:6px;} #siderIMchat_main_widgets .bottom{ margin-top:0px;background:url(plugins/widgets/im/images/siderIM_bottom.gif); background-repeat:no-repeat; height:9px; overflow:hidden; } </style> <div id="siderIMchat_widgets"> <div id="siderIMchat_hiddenbar_widgets"></div> <div id="siderIMchat_main_widgets"> <div class="top"></div> <div class="infobox"> 我们营业的时间:<br>全球24小时服务 </div> <div class="bg "> <ul class="clearfix">  <li>  <a target="_blank" href="tencent://message/?uin=343698711&&Site=LICENSE_ShopEx&&Menu=yes"><img border="0" src="http://wpa.qq.com/pa?p=1:343698711:1"/></a><br />财富★海空 </li>  <li>  <a target="_blank" href="tencent://message/?uin=945805189&&Site=LICENSE_ShopEx&&Menu=yes"><img border="0" src="http://wpa.qq.com/pa?p=1:945805189:1"/></a><br />财富★沉香 </li>  <li>  <a target="_blank" href="tencent://message/?uin=405997251&&Site=LICENSE_ShopEx&&Menu=yes"><img border="0" src="http://wpa.qq.com/pa?p=1:405997251:1"/></a><br />财富★麦克风 </li>  <li>  <a target="_blank" href="tencent://message/?uin=996608542 &&Site=LICENSE_ShopEx&&Menu=yes"><img border="0" src="http://wpa.qq.com/pa?p=1:996608542 :1"/></a><br />财富★蚂蚁 </li>  <li>  <a target="_blank" href="tencent://message/?uin=876621602&&Site=LICENSE_ShopEx&&Menu=yes"><img border="0" src="http://wpa.qq.com/pa?p=1:876621602:1"/></a><br />财富★Joe </li>  <li>  <a href="msnim:chat?contact=clarkzou@hotmail.com"><img width="30" height="30" border="0" src="http://im.live.com/Messenger/IM/Images/Icons/Messenger.Logo.gif"/></a><br />Tonny US </li>  <li>  <a href="callto://haikong2008"><img border="0" src="http://goodies.skype.com/graphics/skypeme_btn_small_green.gif"/></a><br />Customer Service </li>  </ul> <div class="textcenter pushdown-2"><span id="closeSiderIMchat_widgets" class="lnk">关闭在线客服</span></div> </div> <div class="bottom"></div> </div> </div> <script>
+window.addEvent('domready', function() {			
+	
+    $('siderIMchatStyle').inject($E('link'), 'before');
+	
+
+   $('siderIMchat_hiddenbar_widgets').addEvent('mouseover',function(){
+				         this.setStyle('display','none');
+						 $('siderIMchat_main_widgets').setStyle('display','block')
+				         });
+	
+   $('closeSiderIMchat_widgets').addEvent('click',function(){
+				         $('siderIMchat_main_widgets').setStyle('display','none');
+						 $('siderIMchat_hiddenbar_widgets').setStyle('display','block')
+				         })	;			
+	
+
+	
+siderIMchatWidgetsetGoTop();	
+});
+
+function siderIMchatWidgetsetGoTop(){
+	$('siderIMchat_widgets').tween('top',$E('body').getScroll().y+100)
+  }	
+	  
+window.addEvent('scroll',function(){	
+	  siderIMchatWidgetsetGoTop();
+	})	
+</script> </div> </div> </div> <img src="index.php?cron=page%3Aindex&p=" width="1" height="1" border="none" /> <div id='template-modal' style='display:none;'> <div class='dialog'> <div class='dialog-title'> <div class='title span-auto'>{title}</div> <div class='dialog-close-btn' >X</div> <div style="clear:both"></div> </div> <div class='dialog-content'> {content} </div> </div> </div>  <script>
+/*
+迷你购物车
+@author litie[aita]shopex.cn
+  [c] shopex.cn  
+*/
+ window.addEvent('domready',function(){
+     var miniCart={
+           'show':function(target){
+               var dialog  = this.dialog =$pick($('mini-cart-dialog'),new Element('div',{'class':'dialog mini-cart-dialog','id':'mini-cart-dialog'}).setStyles({width:300}).inject(document.body));
+                this.dialog.setStyles({
+                         top:target.getPosition().y+target.getSize().y,
+                         left:target.getPosition().x
+                    }).set('html',
+                  
+                  $E('#template-modal .dialog').get('html').substitute({
+                      
+                      title:'正在加入购物车',
+                      content:'正在加入购物车...'
+                  })
+                  
+               ).show();
+               
+               
+               
+               document.addEvent('click',function(){
+                  dialog.remove();
+                  document.removeEvent('click',arguments.callee);
+               });
+           
+           },
+           'load':function(){
+              var params=Array.flatten(arguments).link({
+                  'remoteURL':String.type,
+                  'options':Object.type
+              });
+              params.options.data = params.options.data?params.options.data.toQueryString()+'&mini_cart=true':'&mini_cart=true';
+              var opts=params=$extend({
+                 url:params.remoteURL,
+                 method:'post',
+                 onRequest:function(){
+                     this.dialog.getElement('.title').set('html','正在加入购物车');
+                    
+                 }.bind(this),
+                 onSuccess:function(re){
+                     this.dialog.getElement('.title').set('html','<img src="statics/icon-success.gif" />成功加入购物车');
+                     this.dialog.getElement('.dialog-content').set('html',re);
+                     $$('.cart-number').set('text',Cookie.get('S[CART_COUNT]')||0);
+                    
+                 }.bind(this),
+                 onFailure:function(xhr){
+                     this.dialog.remove();
+                     MessageBox.error("加入购物车失败.<br /><ul><li>可能库存不足.</li><li>或提交信息不完整.</li></ul>");
+                 }.bind(this)
+              },params.options||{});
+              if(!params.url)return false;
+              miniCart.show(opts.target);
+              new Request(opts).send();
+           }
+     };
+     
+        
+
+   if(formtocart=$E('form[target=_dialog_minicart]')){
+       formtocart.addEvent('submit',function(e){
+           
+           e.stop();
+           miniCart.load([{
+               url:this.action,
+               method:this.method,
+               data:this,
+               target:this.getElement('input[value=加入购物车]')
+           }]);
+       
+       });
+   };
+   /*for  goods which has specs*/
+   if(btnbuy=$E('#goods-viewer form[target=_dialog_minicart] .btn-buy')){
+      
+      btnbuy.removeEvents('click').addEvent('click',function(e){
+          e.stop();
+          if(this.retrieve('tip:text'))return false;
+          this.blur();
+          this.form.fireEvent('submit',e);
+      
+      });
+   
+   };
+   
+   if(linktocart=$$('a[target=_dialog_minicart]')){
+       if(linktocart.length){
+            linktocart.addEvent('click',function(e){
+                 e.stop();
+                 miniCart.load([{url:this.href,target:this}]);
+            });
+         
+       }
+   };
+});
+</script>  <script>
+/*
+快速 注册登陆 
+@author litie[aita]shopex.cn
+  [c] shopex.cn  
+*/
+  
+   window.addEvent('domready',function(){
+         var curLH = location.href;
+        
+         if(["-?login\.html","-?signup\.html","-?loginBuy\.html"].some(function(r){
+                return curLH.test(new RegExp(r));
+            })){return false;}
+         var MiniPassport = new Object();
+         var miniPassportDialog = new Element('div',{'class':'dialog mini-passport-dialog','id':'dialog1'}).set('html',$E('#template-modal .dialog').get('html').substitute({
+                      title:'登录',
+                      content:''
+                  })).setStyles({
+                      display:'none',
+                      width:0,
+                      height:'auto'
+                  }).adopt(new Element('iframe',{src:'javascript:void(0);',styles:{position:'absolute',
+                                                                                       zIndex:-1,
+                                                                                       border:'none',
+                                                                                       top:0,
+                                                                                       left:0,
+                                                                                       'filter':'alpha(opacity=0)'
+                                                                                       },width:'100%',height:'100%'})).inject(document.body);
+  
+         var mpdSize = {
+              loginBuy:{width:570},
+              signup:{width:600,height:'auto'},
+              login:{width:430,height:300},
+              chain:{width:450}              
+         };
+        
+         $extend(MiniPassport,{
+              
+               show:function(from,options){
+                
+                  var handle = this.handle = from;
+                  
+                  options = this.options = options ||{};
+                 
+                var remoteURL = options.remoteURL||(handle?handle.get('href'):false);
+            
+                var act ="login";
+                  
+                     act = remoteURL.match(/-([^-]*?)\.html/)[1];
+                  
+                  
+               
+                  
+                  if(miniPassportDialog.style.display=='none'){
+                        var _styles  = {display:'block'};
+                      
+                        miniPassportDialog.setStyles(_styles);
+                  }
+                  miniPassportDialog.getElement('.dialog-content').empty();
+                
+                
+                  var fxValue  = mpdSize[act];
+                  fxValue.opacity = 1;            
+                  miniPassportDialog.setStyles(fxValue).amongTo(window);
+        
+                
+                             
+               // if(window.ie6) remoteURL=(remoteURL.substring(0,4)=='http')?remoteURL:remoteURL;
+
+                  $pick(this.request,{cancel:$empty}).cancel();
+                      this.request = new Request.HTML({update:miniPassportDialog.getElement('.dialog-content').set('html','&nbsp;&nbsp;正在加载...'),onComplete:function(){
+                            MiniPassport.onload.call(MiniPassport);
+                      }}).get(remoteURL,$H({mini_passport:1}));
+                
+                  
+               },
+               hide:function(chain){
+                  
+                  miniPassportDialog.getElement('.dialog-content').empty();
+                
+                       miniPassportDialog.hide();
+                       if($type(chain)=='function'){chain.call(this)}
+                       miniPassportDialog.eliminate('chain');
+                       miniPassportDialog.eliminate('margedata');
+                      
+               },
+               onload:function(){
+                   
+                   var dialogForm = miniPassportDialog.getElement('form');
+                   
+                   miniPassportDialog.retrieve('margedata',[]).each(function(item){
+                               item.t =  item.t||'hidden';
+                              
+                               new Element('input',{type:item.t,name:item.n,value:item.v}).inject(dialogForm);
+                       });
+                    
+                       
+                   dialogForm.addEvent('submit',function(e){
+                       
+                       e.stop();
+                       var form = this;
+                       if(!MiniPassport.checkForm.call(MiniPassport))return MessageBox.error('请完善必填信息!');
+
+                       
+                       new Request({
+                        method:form.get('method'),
+                        url:form.get('action'),
+                        onRequest:function(){
+                         
+                           form.getElement('input[type=submit]').set({disabled:true,styles:{opacity:.4}});
+                       
+                       },onComplete:function(re){
+                          
+                       
+                              form.getElement('input[type=submit]').set({disabled:false,styles:{opacity:1}});
+                              var _re = [];
+                              re.replace(/\\?\{([^{}]+)\}/g, function(match){
+                                        if (match.charAt(0) == '\\') return _re.push(JSON.decode(match.slice(1)));
+                                        _re.push(JSON.decode(match));
+                              });
+                              var errormsg = [];
+                              var plugin_url;
+                              _re.each(function(item){
+                               
+                                  if(item.status =='failed'){
+                                      errormsg.push(item.msg);
+                                  }
+                                  if(item.status =='plugin_passport'){
+                                      plugin_url = item.url;
+                                  }
+                              });
+                        
+                                
+                              if(errormsg.length)return MessageBox.error(errormsg.join('<br/>'));
+							 
+                              if(plugin_url){
+                                  MiniPassport.hide.call(MiniPassport,$pick(miniPassportDialog.retrieve('chain'),function(){
+                                       MessageBox.success('正在转向...');
+                                       
+                                       location.href = plugin_url;
+
+                                  
+                                  }));
+                              }else{
+                                  MiniPassport.hide.call(MiniPassport,$pick(miniPassportDialog.retrieve('chain'),function(){
+                                       
+                                       MessageBox.success('用户登录成功,正在转向...');
+                                       location.reload();
+                                  
+                                  }));
+                              }
+                       
+                       }}).send(form);
+                   
+                   });
+                   miniPassportDialog.getElement('.close').addEvent('click',this.hide.bind(this));
+                   
+                   miniPassportDialog.amongTo(window);
+                  
+               
+               },
+               checkForm:function(){
+                    var inputs = miniPassportDialog.getFormElements();
+                    var ignoreIpts = $$(miniPassportDialog.getElements('form input[type=hidden]'),miniPassportDialog.getElements('form input[type=submit]'));
+                    ignoreIpts.each(inputs.erase.bind(inputs));
+                    
+                    if(inputs.some(function(ipt){
+                        if(ipt.value.trim()==''){
+                        
+                           ipt.focus();
+                          return true;
+                        }
+                        
+                    })){
+                    
+                       return false;
+                    }
+                    return true;
+               
+               }
+               
+         });
+   
+     
+     /*统一拦截*/
+     $(document.body).addEvent('click',function(e){
+     
+            if(Cookie.get('S[MEMBER]'))return true;
+            
+            var tgt = $(e.target);
+       
+            if(!tgt.match('a'))tgt = tgt.getParent('a');
+            
+            if((!tgt)||!tgt.match('a'))return;
+            
+            if(tgt.href.test(/-?login\.html/)||tgt.href.test(/-?signup\.html/)){
+                e.stop();
+                return MiniPassport.show(tgt);
+                 
+            }
+            if(tgt.href.test(/\/[\?]?member/i)){
+              e.stop();   
+              MiniPassport.show(tgt,{remoteURL:'http://yzworld.com/?passport-login.html'});
+              miniPassportDialog.store('chain',function(){
+                    
+                    MessageBox.success('会员认证成功,正在进入...');
+                    location.href= 'http://yzworld.com/?member.html';
+              
+              });              
+            }
+     });
+     
+     
+     
+     /*checkout*/
+     $$('form[action$=checkout.html]').addEvent('submit',function(e){
+            if(Cookie.get('S[MEMBER]'))return this.submit();
+            e.stop();
+            var form = this;
+            MiniPassport.show(this,{remoteURL:'http://yzworld.com/?cart-loginBuy.html'});
+            if(this.get('extra') == 'cart'){
+                miniPassportDialog.store('margedata',[{t:'hidden',n:'regType',v:'buy'}]);
+            }
+            miniPassportDialog.store('chain',function(){
+                    MessageBox.success('正在转入...');
+                    form.submit();
+            });        
+     });
+   
+   });
+</script>  <style id="thridpartystyle"> .thridpartyicon { background:url(statics/icons/thridparty0.gif) no-repeat left center; height:30px; line-height:30px; text-indent:35px;} #accountlogin { width:180px; border:2px solid #badbf2; position:absolute; background:#fff; padding:5px;} #accountlogin h5 { border-bottom:1px solid #e2e2e2; margin:0px 5px 10px 5px;padding:0; height:22px; line-height:22px; color:#333333; font-weight:normal;} #accountlogin .logoimg { float:left; margin-left:5px;} #accountlogin .logoimg span img { margin:6px 3px 0 3px; } #accountlogin .more { text-align:right; float:right;} #accountlogin .more a { text-decoration:underline;} .trustlogos li{ display:inline; padding:2px;} .btn-trustlogin {background:url(statics/btn-trustlogin.gif); width:87px; height:30px; margin-bottom:35px;} .trustdialog .dialog-content { padding:0px; height:320px;} .RegisterWrap {} .RegisterWrap h4 { height:30px; line-height:30px;} .RegisterWrap .more { height:30px; line-height:30px; text-align:right; font-size:14px; color:#333333;} .RegisterWrap .more a { text-decoration:underline;} .RegisterWrap .form { } .RegisterWrap #formlogin,.RegisterWrap #formthridlogin { height:160px; border:1px solid #CCCCCC; margin:10px 0; padding:15px;} .RegisterWrap .customMessages { height:40px;} .dialog-title { margin:0 5px;} .dialog-title .title { padding:10px 0 2px 10px;} .dialog-title .dialog-close-btn {font-family:Arial Black;color:#fff;background:#FF9955;border:1px #FA6400 solid;font-size:14px;cursor:pointer; width:21px; margin-top:5px; text-align:center;} .dialog-title .dialog-close-btn:hover {background:#ff6655;border-color:#ff6655;} </style> <script>
+$('thridpartystyle').inject(document.head);
+</script> <div class="themefoot"><div class="themefootText textcenter">
+<p><a href="http://www.tenpay.com/" target="_blank">
+<img src="http://www.yzworld.com//statics/copyright_tenpay.gif"></a> <a href="http://www.99bill.com/" target="_blank">
+<img src="http://www.yzworld.com//statics/pay_99bill.gif" height="30"></a> <a href="http://www.yeepay.com/" target="_blank">
+<img src="http://www.yzworld.com//statics/copyright_yeepay.gif"></a> 
+<img src="http://www.yzworld.com//statics/copyright_cmb.gif"> 
+<img src="http://www.yzworld.com//statics/copyright_icbc.gif"> 
+<img src="http://www.yzworld.com//statics/copyright_paypal.gif"> 
+<img src="http://www.yzworld.com//statics/copyright_alipay.gif"> </p>
+
+<div class="font11px">© 2008～2010 YZ World Wide, All rights reserved </div>
+<div style="LINE-HEIGHT: 22px" class="fontcolorGray">本商店顾客个人信息将不会被泄漏给其他任何机构和个人<br/>本商店logo和图片都已经申请保护，不经授权不得使用 <br/>有任何购物问题请联系我们在线客服 | 美国：1-626-617-8036 | 美国西部时间：周一至周五 9:00－18:00 </div>中国：18971152799 | 北京时间：周一至周五 9:00－18:00 | 24小时邮件联系：<a href="mailto:ecosbj@gmail.com">ecosbj@gmail.com</a></div></div><div style="font-family:Verdana;line-height:20px!important;height:auto!important;font-size:11px!important;text-align:center;overflow:none!important;text-indent:0!important;"><a href="http://store.shopex.cn/rating/store_detail.php?ref=yzworld.com&check=21e689ea5499cad9f4846f059fca522e&str=%E6%97%A0" target="_blank" style="color:#666;text-decoration:none;cursor:pointer">Powered&nbsp;by&nbsp;<b style="color:#5c719e">Shop</b><b style="color:#f39000">Ex</b></a><span style="font-size:9px;">&nbsp;v4.8.5</span><span style="color:#999;display:none">&nbsp|Gzip enabled</span>&nbsp;</div> </div> </body></html> 

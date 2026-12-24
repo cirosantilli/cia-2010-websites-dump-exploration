@@ -1,0 +1,530 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Surf News Magazine</title>
+<LINK REL="SHORTCUT ICON" HREF="favico.ico">
+<style type="text/css">
+<!--
+.style1 {color: #FAFAFA}
+#calendar { width: 540px; margin: 0 auto; }
+-->
+</style>
+<script type='text/javascript' src='script/jquery.js'></script>
+<script src="script/jquery-ui.js" type="text/javascript"></script>
+
+<script src="script/jquery.pngFix.js" type="text/javascript"></script>
+<script src="script/sito.js" type="text/javascript"></script>
+
+<link rel="stylesheet" href="script/css/lavalamp.css" type="text/css" media="screen">
+<link rel='stylesheet' href='script/css/fullcalendar.css' type='text/css' />
+<link rel="stylesheet" href="script/css/menu.css" type="text/css">
+<link rel="stylesheet" href="script/css/jquery.tooltip.css" type="text/css">
+<link rel="stylesheet" href="script/css/loopedslider.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="script/css/boxcaption.css" rel="stylesheet" type="text/css">
+
+<script type="text/javascript" src="script/jquery.easing.min.js"></script>
+<script type="text/javascript" src="script/jquery.lavalamp.js"></script>
+<script type='text/javascript' src='script/fullcalendar.js'></script>
+<script type="text/javascript" src="script/jquery.tooltip.js"></script>
+<script type="text/javascript" src="script/loopedslider.js" type="text/javascript" charset="utf-8"></script>
+<script type="text/javascript" src="script/jquery.wresize.js"></script> 
+
+<script type="text/javascript" src="script/negozio.js"></script>
+
+<script type="text/javascript" src="script/jquery.hoverIntent.minified.js"></script>
+<script type="text/javascript" src="script/menu.js"></script>
+
+<script type='text/javascript'>
+	$(document).ready(function() {
+		// skyscraper
+		impostaSkyscraper();
+	    	
+		// calendario
+		impostaCalendario();
+		jQuery('#calendar').fullCalendar({
+			draggable: false,
+			eventClick: function(event) {
+				document.location.replace("evento.aspx?id=" + event.id);
+				return false;
+			},
+			events: "loadeventi.aspx",
+			eventRender: function(calEvent, element) {
+				jQuery(element).tooltip({
+					track: true,
+					delay: 200,
+					showURL: false,
+					extraClass: "pretty", 
+				    	top: -15,
+					left: 5,
+					bodyHandler: function() {
+						var retVal = jQuery.ajax({  url: "geteventi.aspx?id=" + calEvent.id,  async: false }).responseText;
+						return retVal;
+					}
+				});
+			}
+		});
+		
+		// anteprima news
+		jQuery('.boxgrid.caption').hover(function(){
+			jQuery(".cover", this).stop().animate({top:'165px'},{queue:false,duration:160});
+		}, function() {
+			jQuery(".cover", this).stop().animate({top:'190px'},{queue:false,duration:160});
+		});
+
+		// menu
+		jQuery("#loopedSlider").loopedSlider({	
+			container: '.containerS',
+			autoStart: 6000, 
+			slidespeed: 500, 
+			containerClick: false
+		});
+		
+		//resize finestra
+		jQuery( window ).wresize( function() {
+		    impostaCalendario();
+		    impostaSkyscraper();
+		});
+	});
+	
+    function impostaCalendario(){
+	    var coordinate=jQuery("#offset").offset();
+	    jQuery("#calendar").css("top", coordinate.top);
+	    jQuery("#calendar").css("left", coordinate.left);
+    }
+	
+    function impostaSkyscraper(){
+	    var coordSky=jQuery("#offsetSky").offset();
+	    jQuery("#skyscraper").css("top", coordSky.top);
+	    jQuery("#skyscraper").css("left", coordSky.left);
+    }
+
+</script>
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v6.0
+  var i,img,nbArr,args=MM_nbGroup.arguments;
+  if (event == "init" && args.length > 2) {
+    if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+      img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+      if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+      nbArr[nbArr.length] = img;
+      for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+        if (!img.MM_up) img.MM_up = img.src;
+        img.src = img.MM_dn = args[i+1];
+        nbArr[nbArr.length] = img;
+    } }
+  } else if (event == "over") {
+    document.MM_nbOver = nbArr = new Array();
+    for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = (img.MM_dn && args[i+2]) ? args[i+2] : ((args[i+1])? args[i+1] : img.MM_up);
+      nbArr[nbArr.length] = img;
+    }
+  } else if (event == "out" ) {
+    for (i=0; i < document.MM_nbOver.length; i++) {
+      img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+  } else if (event == "down") {
+    nbArr = document[grpName];
+    if (nbArr)
+      for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+    document[grpName] = nbArr = new Array();
+    for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = img.MM_dn = (args[i+1])? args[i+1] : img.MM_up;
+      nbArr[nbArr.length] = img;
+  } }
+}
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+//-->
+</script>
+<link href="surfnews.css" rel="stylesheet" type="text/css">
+<link href="paginazione.css" rel="stylesheet" type="text/css">
+<link href="sito.css" rel="stylesheet" type="text/css">
+</head>
+
+<body class="sf_grunge" onLoad="MM_preloadImages('img/rama_mov.gif')">
+<script type='text/javascript'><!--//<![CDATA[
+   var m3_u = (location.protocol=='https:'?'https://adv.vclick.it/www/delivery/ajs.php':'http://adv.vclick.it/www/delivery/ajs.php');
+   var m3_r = Math.floor(Math.random()*99999999999);
+   if (!document.MAX_used) document.MAX_used = ',';
+   document.write ("<scr"+"ipt type='text/javascript' src='"+m3_u);
+   document.write ("?zoneid=1259");
+   document.write ('&amp;cb=' + m3_r);
+   if (document.MAX_used != ',') document.write ("&amp;exclude=" + document.MAX_used);
+   document.write (document.charset ? '&amp;charset='+document.charset : (document.characterSet ? '&amp;charset='+document.characterSet : ''));
+   document.write ("&amp;loc=" + escape(window.location));
+   if (document.referrer) document.write ("&amp;referer=" + escape(document.referrer));
+   if (document.context) document.write ("&context=" + escape(document.context));
+   if (document.mmm_fo) document.write ("&amp;mmm_fo=1");
+   document.write ("'><\/scr"+"ipt>");
+//]]>--></script><noscript><a href='http://adv.vclick.it/www/delivery/ck.php?n=a6ac6be6&amp;cb=INSERT_RANDOM_NUMBER_HERE' target='_blank'><img src='http://adv.vclick.it/www/delivery/avw.php?zoneid=1259&amp;cb=INSERT_RANDOM_NUMBER_HERE&amp;n=a6ac6be6' border='0' alt='' /></a></noscript>
+<form name="form1" method="post" action="Default.aspx" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTc1MzQ3MTY4Ng9kFgQCAQ9kFhYCAQ8WAh4EVGV4dAX1BjxkaXYgaWQ9ImJhbm5lclRvcCIgc3R5bGU9J3Bvc2l0aW9uOnJlbGF0aXZlOyc+PG9iamVjdCBjbGFzc2lkPSJjbHNpZDpEMjdDREI2RS1BRTZELTExY2YtOTZCOC00NDQ1NTM1NDAwMDAiIGNvZGViYXNlPSJodHRwOi8vZG93bmxvYWQubWFjcm9tZWRpYS5jb20vcHViL3Nob2Nrd2F2ZS9jYWJzL2ZsYXNoL3N3Zmxhc2guY2FiI3ZlcnNpb249NiwwLDI5LDAiIHdpZHRoPSI1MjMiIGhlaWdodD0iODAiIFNUWUxFPSJ6LWluZGV4OiAtMTsiPg0KIDxwYXJhbSBuYW1lPSJtb3ZpZSIgdmFsdWU9ImJhbm5lci9hZXJvZmlzaC9iYW5uZXJfdmVyUHVibGljaWRhZGUuc3dmIiAvPg0KIDxwYXJhbSBuYW1lPSJxdWFsaXR5IiB2YWx1ZT0iaGlnaCIgLz4NCiA8cGFyYW0gbmFtZT0id21vZGUiIHZhbHVlPSJ0cmFuc3BhcmVudCIgLz4NCiA8ZW1iZWQgc3JjPSJiYW5uZXIvYWVyb2Zpc2gvYmFubmVyX3ZlclB1YmxpY2lkYWRlLnN3ZiIgd21vZGU9InRyYW5zcGFyZW50IiBxdWFsaXR5PSJoaWdoIiBwbHVnaW5zcGFnZT0iaHR0cDovL3d3dy5tYWNyb21lZGlhLmNvbS9nby9nZXRmbGFzaHBsYXllciIgdHlwZT0iYXBwbGljYXRpb24veC1zaG9ja3dhdmUtZmxhc2giIHdpZHRoPSI1MjMiIGhlaWdodD0iODAiPjwvZW1iZWQ+PC9vYmplY3Q+PGEgYWxpZ249J3JpZ2h0JyBocmVmPSdnb3RvLmFzcHg/aWRCPTM1JnBhZ2luYT1EZWZhdWx0LmFzcHgnIHRhcmdldD0nX2JsYW5rJyBzdHlsZT0nd2lkdGg6NTIzcHg7IGhlaWdodDo4MHB4OyBkaXNwbGF5OmJsb2NrOyBwb3NpdGlvbjphYnNvbHV0ZTsgdG9wOjBweDsgbGVmdDowcHg7IHotaW5kZXg6IDEwMDsnPjxpbWcgc3JjPSdpbWcvbnVsbC5naWYnIHdpZHRoPSc1MjMnIGhlaWdodD0nODAnIGJvcmRlcj0nMCc+PC9hPjwvZGl2PmQCAw8WAh8ABbYhPGxpPjxpbWcgc3JjPSdmaWxlL3JvdG9yZS9yb3RvcmVfNTIuanBnJyB3aWR0aD0nODk1cHgnIGhlaWdodD0nNDM1cHgnPjxkaXYgaWQ9J21zZ1JvdG9yZSc+PHN0cm9uZz5TdXJmTmV3cyBBcHA8L3N0cm9uZz4gLSBGaW5hbG1lbnRlIGRpc3BvbmliaWxlIHN1IEFwcCBTdG9yZSBsJ2FwcGxpY2F6aW9uZSBwZXIgSS1QaG9uZSBkZWxsYSBTdXJmR3VpZGUgaXRhbGlhbmEgPGEgaHJlZj0nZGV0dGFnbGlvTmV3cy5hc3B4P2lkPTE3NCcgdGFyZ2V0PSdfdG9wJz48c3Ryb25nPmNvbnRpbnVhICZyYXF1bzs8L3N0cm9uZz48L2E+PC9kaXY+PGRpdiBpZD0nYm94Um90b3JlJz48L2Rpdj48L2xpPjxsaT48aW1nIHNyYz0nZmlsZS9yb3RvcmUvcm90b3JlXzUzLmpwZycgd2lkdGg9Jzg5NXB4JyBoZWlnaHQ9JzQzNXB4Jz48ZGl2IGlkPSdtc2dSb3RvcmUnPjxzdHJvbmc+Q0hJTkEgQ0FUIFNVTkZMT1dFUjwvc3Ryb25nPiAtIEluIGJpbGljbyB0cmEgZXNwbG9zaW9uZSBlIGZpb3JpdHVyYSwgbGUgb25kZSBkaSBXYW5uaW5nIChIYWluYW4pIGFsaW1lbnRhbm8gdW5hIGRlbGxlIHNjZW5lIHN1cmYgcGnDuSDigJxmcml6emFudGnigJ0gZGVsbOKAmUVzdHJlbW8gT3JpZW50ZS4gPGEgaHJlZj0nYXJ0aWNvbGkuYXNweD9pZD0yOTInIHRhcmdldD0nX3RvcCc+PHN0cm9uZz5jb250aW51YSAmcmFxdW87PC9zdHJvbmc+PC9hPjwvZGl2PjxkaXYgaWQ9J2JveFJvdG9yZSc+PC9kaXY+PC9saT48bGk+PGltZyBzcmM9J2ZpbGUvcm90b3JlL3JvdG9yZV81Ni5qcGcnIHdpZHRoPSc4OTVweCcgaGVpZ2h0PSc0MzVweCc+PGRpdiBpZD0nbXNnUm90b3JlJz48c3Ryb25nPk1BUkVHR0lBVEUgREVWSUFURTwvc3Ryb25nPiAtIEZldGNoIGluY3JvY2lhdGksIHN0cmV0dG9pZSBlIGNvbHBpIGRpIG1hcmU6IGNvbWUgc2ZydXR0YXJlIGFsIG1lZ2xpbyBsZSBhbm9tYWxpZSBzcGF6aW8tY2xpbWF0aWNoZSBkZWwgTWVkaXRlcnJhbmVvLiA8YSBocmVmPSdhcnRpY29saS5hc3B4P2lkPTI5MycgdGFyZ2V0PSdfdG9wJz48c3Ryb25nPmNvbnRpbnVhICZyYXF1bzs8L3N0cm9uZz48L2E+PC9kaXY+PGRpdiBpZD0nYm94Um90b3JlJz48L2Rpdj48L2xpPjxsaT48aW1nIHNyYz0nZmlsZS9yb3RvcmUvcm90b3JlXzU1LmpwZycgd2lkdGg9Jzg5NXB4JyBoZWlnaHQ9JzQzNXB4Jz48ZGl2IGlkPSdtc2dSb3RvcmUnPjxzdHJvbmc+U1RSQURFIFNFTlpBIEZJTkU8L3N0cm9uZz4gLSBJIHJlZWYgZGkgVGUgV2FpIFBvdW5hbXUsIGzigJlpc29sYSBwacO5IG1lcmlkaW9uYWxlIGRlbGxhIE51b3ZhIFplbGFuZGEuIDxhIGhyZWY9J2FydGljb2xpLmFzcHg/aWQ9Mjk0JyB0YXJnZXQ9J190b3AnPjxzdHJvbmc+Y29udGludWEgJnJhcXVvOzwvc3Ryb25nPjwvYT48L2Rpdj48ZGl2IGlkPSdib3hSb3RvcmUnPjwvZGl2PjwvbGk+PGxpPjxpbWcgc3JjPSdmaWxlL3JvdG9yZS9yb3RvcmVfNTQuanBnJyB3aWR0aD0nODk1cHgnIGhlaWdodD0nNDM1cHgnPjxkaXYgaWQ9J21zZ1JvdG9yZSc+PHN0cm9uZz5DQVNUTEVTIElOIFRIRSBTS1k8L3N0cm9uZz4gLSBJbmRpYSwgQWZyaWNhLCBWaWV0bmFtLCBJc2xhbmRhIGUgUGVyw7k6IGlsIHBpw7kgZW1vemlvbmFudGUgc3VyZi1tb3ZpZSBkZWxs4oCZYW5uby4gPGEgaHJlZj0nYXJ0aWNvbGkuYXNweD9pZD0yOTUnIHRhcmdldD0nX3RvcCc+PHN0cm9uZz5jb250aW51YSAmcmFxdW87PC9zdHJvbmc+PC9hPjwvZGl2PjxkaXYgaWQ9J2JveFJvdG9yZSc+PC9kaXY+PC9saT48bGk+PGltZyBzcmM9J2ZpbGUvcm90b3JlL3JvdG9yZV81MS5qcGcnIHdpZHRoPSc4OTVweCcgaGVpZ2h0PSc0MzVweCc+PGRpdiBpZD0nbXNnUm90b3JlJz48c3Ryb25nPk5FTCBDQU1QTyBESSBWSU5DRU5aTzwvc3Ryb25nPiAtIFJpZmxlc3Npb25pIGRpYWNyb25pY2hlIHN1aSBkaWVjaSBhbm5pIGRpIHN1cmYgZSBhcnRlIGRpIFZpbmNlbnpvIEdhbmFkdS4gPGEgaHJlZj0nYXJ0aWNvbGkuYXNweD9pZD0yODgnIHRhcmdldD0nX3RvcCc+PHN0cm9uZz5jb250aW51YSAmcmFxdW87PC9zdHJvbmc+PC9hPjwvZGl2PjxkaXYgaWQ9J2JveFJvdG9yZSc+PC9kaXY+PC9saT48bGk+PGltZyBzcmM9J2ZpbGUvcm90b3JlL3JvdG9yZV81MC5qcGcnIHdpZHRoPSc4OTVweCcgaGVpZ2h0PSc0MzVweCc+PGRpdiBpZD0nbXNnUm90b3JlJz48c3Ryb25nPlJPQkVSVE8gRCdBTUlDTzwvc3Ryb25nPiAtIElsIG5lbyBjYW1waW9uZSBpdGFsaWFubyByYWNjb250YSBsZSBzdWUgYXNwZXR0YXRpdmUuIDxhIGhyZWY9J2FydGljb2xpLmFzcHg/aWQ9Mjg5JyB0YXJnZXQ9J190b3AnPjxzdHJvbmc+Y29udGludWEgJnJhcXVvOzwvc3Ryb25nPjwvYT48L2Rpdj48ZGl2IGlkPSdib3hSb3RvcmUnPjwvZGl2PjwvbGk+PGxpPjxpbWcgc3JjPSdmaWxlL3JvdG9yZS9yb3RvcmVfNDkuanBnJyB3aWR0aD0nODk1cHgnIGhlaWdodD0nNDM1cHgnPjxkaXYgaWQ9J21zZ1JvdG9yZSc+PHN0cm9uZz5BTkdFTE8gQk9OT01FTExJPC9zdHJvbmc+IC0gRGFsIENhcmliZSBhZCBIb3NzZWdvci4gQW5nZWxvIGNpIHBhcmxhIGRlbGxhIHN1YSB0cmFzZmVydGEgZXVyb3BlYS4gPGEgaHJlZj0nYXJ0aWNvbGkuYXNweD9pZD0yOTAnIHRhcmdldD0nX3RvcCc+PHN0cm9uZz5jb250aW51YSAmcmFxdW87PC9zdHJvbmc+PC9hPjwvZGl2PjxkaXYgaWQ9J2JveFJvdG9yZSc+PC9kaXY+PC9saT48bGk+PGltZyBzcmM9J2ZpbGUvcm90b3JlL3JvdG9yZV80OC5qcGcnIHdpZHRoPSc4OTVweCcgaGVpZ2h0PSc0MzVweCc+PGRpdiBpZD0nbXNnUm90b3JlJz48c3Ryb25nPk9OREUgTk9TVFJFPC9zdHJvbmc+IC0gVW5hICJwZWxsaWNvbGEiIHN1bCBzdXJmIGluIEl0YWxpYSBkaSBMdWNhIE1lcmxpIGUgTWF0dGVvIEZlcnJhcmkuIDxhIGhyZWY9J2FydGljb2xpLmFzcHg/aWQ9MjkxJyB0YXJnZXQ9J190b3AnPjxzdHJvbmc+Y29udGludWEgJnJhcXVvOzwvc3Ryb25nPjwvYT48L2Rpdj48ZGl2IGlkPSdib3hSb3RvcmUnPjwvZGl2PjwvbGk+PGxpPjxpbWcgc3JjPSdmaWxlL3JvdG9yZS9yb3RvcmVfMzguanBnJyB3aWR0aD0nODk1cHgnIGhlaWdodD0nNDM1cHgnPjxkaXYgaWQ9J21zZ1JvdG9yZSc+PHN0cm9uZz5QSE9UTyBTUEVDSUFMIDIwMTA8L3N0cm9uZz4gLSBRdWVzdGUgMzAgaW1tYWdpbmksIGxlIG1pZ2xpb3JpIGRlbGzigJlhbm5vLCBzaSByaW5jb3Jyb25vIGNvbWUgcGVybGUgc3UgdW4gZmlsbyBkaSBzZXRhLiA8YSBocmVmPSdhcnRpY29saS5hc3B4P2lkPTI4NScgdGFyZ2V0PSdfdG9wJz48c3Ryb25nPmNvbnRpbnVhICZyYXF1bzs8L3N0cm9uZz48L2E+PC9kaXY+PGRpdiBpZD0nYm94Um90b3JlJz48L2Rpdj48L2xpPjxsaT48aW1nIHNyYz0nZmlsZS9yb3RvcmUvcm90b3JlXzMyLmpwZycgd2lkdGg9Jzg5NXB4JyBoZWlnaHQ9JzQzNXB4Jz48ZGl2IGlkPSdtc2dSb3RvcmUnPjxzdHJvbmc+U1VSRklOJ1ZFTklDRTwvc3Ryb25nPiAtIElsIHN1cmYgw6ggc2JhcmNhdG8gYSBWZW5lemlhLiA4MCBTVVBlcnMgYXR0cmF2ZXJzYW5vIGxhIGNpdHTDoC4gPGEgaHJlZj0nZGV0dGFnbGlvTmV3cy5hc3B4P2lkPTE0OCcgdGFyZ2V0PSdfdG9wJz48c3Ryb25nPmNvbnRpbnVhICZyYXF1bzs8L3N0cm9uZz48L2E+PC9kaXY+PGRpdiBpZD0nYm94Um90b3JlJz48L2Rpdj48L2xpPjxsaT48aW1nIHNyYz0nZmlsZS9yb3RvcmUvcm90b3JlXzE2LmpwZycgd2lkdGg9Jzg5NXB4JyBoZWlnaHQ9JzQzNXB4Jz48ZGl2IGlkPSdtc2dSb3RvcmUnPjxzdHJvbmc+RG92ZSBmaW5pc2NlIGwnYXJjb2JhbGVubzwvc3Ryb25nPiAtIFN0b3JpYSBkaSB1bmEgcmljb2duaXppb25lIHN1cmYgZSBkaSB1bmEgZ2VuZXJhemlvbmUgaW4gZnVnYS4gPGEgaHJlZj0nYXJ0aWNvbGkuYXNweD9pZD0yNjEnIHRhcmdldD0nX3RvcCc+PHN0cm9uZz5jb250aW51YSAmcmFxdW87PC9zdHJvbmc+PC9hPjwvZGl2PjxkaXYgaWQ9J2JveFJvdG9yZSc+PC9kaXY+PC9saT48bGk+PGltZyBzcmM9J2ZpbGUvcm90b3JlL3JvdG9yZV8yMy5qcGcnIHdpZHRoPSc4OTVweCcgaGVpZ2h0PSc0MzVweCc+PGRpdiBpZD0nbXNnUm90b3JlJz48c3Ryb25nPkFyY2hpdmlvIFN0b3JpY288L3N0cm9uZz4gLSBJIG1pZ2xpb3JpIGFydGljb2xpIGUgbGUgZm90byBwacO5IHNwZXR0YWNvbGFyaTogdHV0dG8gbCdhcmNoaXZpbyBkaSBTdXJmTmV3cyBhIHBvcnRhdGEgZGkgPHN0cm9uZz48QSBocmVmPSJodHRwOi8vd3d3LnN1cmZuZXdzLmNvbS9hcmNoaXZpby5hc3B4Ij5jbGljazwvQT48L3N0cm9uZz48L2Rpdj48ZGl2IGlkPSdib3hSb3RvcmUnPjwvZGl2PjwvbGk+ZAIFDxYCHwAFtBg8c3BhbiBjbGFzcz0idGl0b2xpX2JpZyI+U3VyZk5ld3MgODQ8L3NwYW4+PGJyPg0KPHNwYW4gY2xhc3M9InNvdHRvdGl0b2xpIj5EQUwgQ1JJTkFMRTwvc3Bhbj48YnI+DQo8dGFibGUgd2lkdGg9IjEwMCUiIGJvcmRlcj0iMCIgY2VsbHBhZGRpbmc9IjAiIGNlbGxzcGFjaW5nPSIwIiBiZ2NvbG9yPSIjQ0NDQ0NDIj4NCiAgICAgIDx0cj4NCiAgICAgICAgPHRkPjxpbWcgc3JjPSJpbWcvbnVsbC5naWYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxIj48L3RkPg0KICAgICAgPC90cj4NCjwvdGFibGU+DQo8dGFibGUgd2lkdGg9IjEwMCUiIGJvcmRlcj0iMCIgY2VsbHNwYWNpbmc9IjAiIGNlbGxwYWRkaW5nPSIwIj4NCiAgICAgIDx0cj4NCiAgICAgICAgPHRkIG5vd3JhcD48c3BhbiBjbGFzcz0iYWN1cmFkaSI+YSBjdXJhIGRpIExhIFJlZGF6aW9uZTwvc3Bhbj48L3RkPg0KICAgICAgICA8dGQgYWxpZ249InJpZ2h0Ij4NCjwhLS0gQWRkVGhpcyBCdXR0b24gQkVHSU4gLS0+DQo8c2NyaXB0IHR5cGU9InRleHQvamF2YXNjcmlwdCI+DQoJdmFyIGFkZHRoaXNfY29uZmlnID0geyAgIA0KCSAgZGF0YV90cmFja19saW5rYmFjazogdHJ1ZSwNCgkgIGRhdGFfdHJhY2tfY2xpY2tiYWNrOiB0cnVlDQoJfQ0KPC9zY3JpcHQ+DQo8YSBjbGFzcz0iYWRkdGhpc19idXR0b24iIGhyZWY9Imh0dHA6Ly93d3cuYWRkdGhpcy5jb20vYm9va21hcmsucGhwP3Y9MjUwJmFtcDtwdWI9c3VyZm5ld3MiIGFkZHRoaXM6dXJsPSJodHRwOi8vd3d3LnN1cmZuZXdzLmNvbS9tYWdhemluZS5hc3B4P2lkPTU1IiBhZGR0aGlzOnRpdGxlPSJTdXJmTmV3cyA4NCIgYWRkdGhpczpkZXNjcmlwdGlvbj0iREFMIENSSU5BTEUiPg0KPGltZyBzcmM9Imh0dHA6Ly9zNy5hZGR0aGlzLmNvbS9zdGF0aWMvYnRuL3YyL2xnLXNoYXJlLWl0LmdpZiIgd2lkdGg9IjEyNSIgaGVpZ2h0PSIxNiIgYWx0PSJDb25kaXZpZGkgU3VyZk5ld3MiIHRpdGxlPSJDb25kaXZpZGkgU3VyZk5ld3MiIHN0eWxlPSJib3JkZXI6MCIvPjwvYT4NCjxzY3JpcHQgdHlwZT0idGV4dC9qYXZhc2NyaXB0IiBzcmM9Imh0dHA6Ly9zNy5hZGR0aGlzLmNvbS9qcy8yNTAvYWRkdGhpc193aWRnZXQuanMjcHViPXN1cmZuZXdzIj48L3NjcmlwdD4NCjwhLS0gQWRkVGhpcyBCdXR0b24gRU5EIC0tPg0KCTwvdGQ+DQogICAgICA8L3RyPg0KPC90YWJsZT4NCjx0YWJsZSB3aWR0aD0iMTAwJSIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iMCIgY2VsbHBhZGRpbmc9IjAiPg0KICAgICAgPHRyPg0KICAgICAgICA8dGQ+PGltZyBzcmM9ImltZy9udWxsLmdpZiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjUiPjwvdGQ+DQogICAgICA8L3RyPg0KPC90YWJsZT4NCjx0YWJsZSB3aWR0aD0iMTAwJSIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iMCIgY2VsbHBhZGRpbmc9IjAiPg0KICAgICAgPHRyPg0KICAgICAgICA8dGQgY2xhc3M9InRlc3RvX2p1c3QiPjxpbWcgc3JjPSJmaWxlL21hZ2F6aW5lL21hZ2F6aW5lXzU1LmpwZyIgd2lkdGg9IjE5MXB4IiBoZWlnaHQ9IjI4M3B4IiBhbGlnbj0ibGVmdCIgY2xhc3M9ImZvdG9fc3giPg0KCQlJIGNpbnF1ZSBudW1lcmkgZ2nDoCB1c2NpdGkgbmVsIDIwMTAgc29ubyBkaXNwb3N0aSBhIHZlbnRhZ2xpbyBzdWwgbWlvIHRhdm9sbyBxdWkgaW4gdWZmaWNpbyBlIGlsIHBkZiBkZWwgc2VzdG8gc3RhIHBlciBsYXNjaWFyZSBsYSByZWRhemlvbmUgKGUgaSBtaWVpIHBlbnNpZXJpKSBjb24gZGVzdGluYXppb25lIHRpcG9ncmFmaWEuIEZ1b3JpIGxhIG5ldmUgaW1wZXN0YSBsYSBzdHJhZGEgZSBtYW5jYW5vIHNvbG8gcXVlc3RpIHRyZW1pbGEgY2FyYXR0ZXJpIGRpIGludHJvLCBzdG9yaWNhbWVudGUgZ2xpIHVsdGltaSBhZCB1c2NpcmUgZGFsIG1pbyBNYWMsIGFsbGEgZmluZSBkZWxs4oCZYW5uby4gRGFsIGNhb3MgcXVpZXRvIGRlbGxhIG1pYSBwb3N0YXppb25lIHBlciB1biBhdHRpbW8gaG8gdW5hIHZpc2lvbmUgZOKAmWluc2llbWUgZGVsbOKAmWl0aW5lcmFyaW8gcGVyY29yc28gaW4gcXVlc3RpIGRvZGljaSBtZXNpLCBkZWxsZSBvbmRlIHByZXNlIGUgZGkgcXVlbGxlIHBlcnNlLCBlIGRlbGxlIHByb3NwZXR0aXZlIHBlciBs4oCZYW5ubyBudW92by48YnI+PGJyPkxhIHN1cmYgZXhwbG9yYXRpb24gaGEgc2VuemEgZHViYmlvIGZhdHRvIGxhIHBhcnRlIGRlbCBsZW9uZSBhbmNoZSBxdWVzdOKAmWFubm8gc3UgU3VyZk5ld3MuIE9nbmkgdXNjaXRhIGhhIHByb3Bvc3RvIHVuYSBtZWRpYSBkaSB0cmUgZGVzdGluYXppb25pIOKAnGZyZXNjaGXigJ0gY2lvw6ggYW5jb3JhIG5vbiByYWdnaXVudGUgZGFsIHR1cmlzbW8gKHN1cmZpc3RpY28pIGRpIG1hc3NhLCBtZXRlIGNvbWUgSGFpbmFuIGUgbGEgTnVvdmEgWmVsYW5kYSAoYSBwYWcgMTggZSA0NiBkaSBxdWVzdGEgdXNjaXRhKSBvIGxhIGNvc3RhIEFsZ2VyaW5hIChjb24gY3VpIGFiYmlhbW8gYXBlcnRvIGzigJlhbm5vIG5lbCBudW1lcm8gNzkpLCBkZXN0aW5hdGUgYSBjYW1iaWFyZSBsZSByb3R0ZSBtaWdyYXRvcmllIGRlaSBzdXJmaXN0aSBuZWxs4oCZaW1tZWRpYXRvIGZ1dHVyby4gSWwgbm9zdHJvIGFwcHJvY2NpbyB2ZXJzbyBxdWVzdGUgbWV0ZSwgdmUgbmUgc2FyZXRlIGFjY29ydGksIHNpIGRpc2Nvc3RhIGRhbCB0cmVuZCDigJx2ZW5pIHZpZGkgdmljaeKAnSBkZWxsZSByaXZpc3RlIG1hcmtldC1vcmllbnRlZC4gTm9pIHBlbnNpYW1vIGNoZSwgbm9ub3N0YW50ZSBs4oCZb21vbG9nYXppb25lIGVkaXRvcmlhbGUgZGV0dGF0YSBkYWxsYSAocG9jaGUpIHN1cmYtY29tcGFueSByaXNwYXJtaWF0ZSBkYWxsYSBjcmlzaSwgaSBzdXJmaXN0aSBzaWFubyBwcmluY2lwYWxtZW50ZSDigJx2aWFnZ2lhdG9yaSBjdXJpb3Np4oCdLCBpbnRlcmVzc2F0aSAoc2Ugbm9uIGFsdHJvIHBlciBsYSBwcm9wcmlhIGluY29sdW1pdMOgKSBhIHNhcGVyZSBjb3NhIHN0aWEgc3VjY2VkZW5kbyBuZWxsZSB0ZXJyZSBkaWV0cm8gYWwgYnJlYWsgZGkgdHVybm8uPGJyPjxicj5VbmEgLi4uJm5ic3A7PGEgaHJlZj0nbWFnYXppbmUuYXNweD9pZD01NScgdGFyZ2V0PSdfdG9wJyBjbGFzcz0ndGVzdG8nPjxzdHJvbmc+Y29udGludWEgJnJhcXVvOzwvc3Ryb25nPjwvYT48L3RkPg0KICAgICAgPC90cj4NCjwvdGFibGU+ZAIHDxYCHwAFfDxhIGhyZWY9J2dvdG8uYXNweD9pZEI9MzEmcGFnaW5hPURlZmF1bHQuYXNweCcgdGFyZ2V0PSdfdG9wJz48aW1nIHNyYz0nZmlsZS9iYW5uZXIvYmFubmVyX2JveC9iYW5uZXJfMzEuZ2lmJyBib3JkZXI9JzAnPjwvYT5kAgkPFgIfAAV8PGEgaHJlZj0nZ290by5hc3B4P2lkQj0zMSZwYWdpbmE9RGVmYXVsdC5hc3B4JyB0YXJnZXQ9J190b3AnPjxpbWcgc3JjPSdmaWxlL2Jhbm5lci9iYW5uZXJfYm94L2Jhbm5lcl8zMS5naWYnIGJvcmRlcj0nMCc+PC9hPmQCCw8WAh8ABT88aW1nIHNyYz0nZmlsZS9uZXdzL3RvcC9uZXdzXzE3NS5qcGcnIHdpZHRoPSczMzAnIGhlaWdodD0nMjIwJz5kAg0PFgIfAAURUXVpa3NpbHZlciBQcm8gTllkAg8PFgIfAAVaPGEgaHJlZj0nZGV0dGFnbGlvTmV3cy5hc3B4P2lkPTE3NScgdGFyZ2V0PSdfdG9wJyBjbGFzcz0nbGlua1NsaWRpbmcnPlZhaSBhbCBkZXR0YWdsaW88L2E+ZAIRDxYCHwAFvxw8dGFibGUgd2lkdGg9IjMzMHB4IiBib3JkZXI9IjAiIGNlbGxzcGFjaW5nPSIwIiBjZWxscGFkZGluZz0iMCI+DQogPHRyPg0KICA8dGQgd2lkdGg9Ijg1cHgiPjxpbWcgc3JjPSJmaWxlL25ld3MvdGgvbmV3c18xNzQuanBnIiB3aWR0aD0iODVweCIgaGVpZ2h0PSI3NXB4Ij48L3RkPg0KICA8dGQgdmFsaWduPSJ0b3AiIGJnY29sb3I9IiMzMzMzMzMiPg0KICAgPHRhYmxlIHdpZHRoPSIxMDAlIiBib3JkZXI9IjAiIGNlbGxzcGFjaW5nPSI3IiBjZWxscGFkZGluZz0iMCI+DQogICAgPHRyPg0KICAgICAgPHRkIGNsYXNzPSJ0ZXN0b19iaWFuY28iPjxhIGhyZWY9ImRldHRhZ2xpb05ld3MuYXNweD9pZD0xNzQiIHRhcmdldD0iX3NlbGYiIGNsYXNzPSJ0ZXN0b19iaWFuY28iPlN1cmZOZXdzIEFwcCAtIEl0YWxpYW4gU3VyZkd1aWRlPC9hPg0KCTxicj48aW1nIHNyYz0naW1nL251bGwuZ2lmJyB3aWR0aD0nMTBweCcgaGVpZ2h0PSc1cHgnPjxicj4NCiAgICAgICAgPHN0cm9uZz5EaXNwb25pYmlsZSBncmF0aXMgc3UgQXBwIFN0b3JlPC9zdHJvbmc+PGJyPkRvcG8gMTUgYW5uaSBkaSDigJxjYXJ0YWNlb+KAnSwgLi4uPC90ZD4NCiAgICA8L3RyPg0KICAgPC90YWJsZT48L3RkPg0KIDwvdHI+DQo8L3RhYmxlPjx0YWJsZSB3aWR0aD0iMTAwJSIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iMCIgY2VsbHBhZGRpbmc9IjAiPg0KPHRyPg0KPHRkPjxpbWcgc3JjPSJpbWcvbnVsbC5naWYiIHdpZHRoPSIxMCIgaGVpZ2h0PSI1Ij48L3RkPg0KPC90cj4NCjwvdGFibGU+PHRhYmxlIHdpZHRoPSIzMzBweCIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iMCIgY2VsbHBhZGRpbmc9IjAiPg0KIDx0cj4NCiAgPHRkIHdpZHRoPSI4NXB4Ij48aW1nIHNyYz0iZmlsZS9uZXdzL3RoL25ld3NfMTczLmpwZyIgd2lkdGg9Ijg1cHgiIGhlaWdodD0iNzVweCI+PC90ZD4NCiAgPHRkIHZhbGlnbj0idG9wIiBiZ2NvbG9yPSIjMzMzMzMzIj4NCiAgIDx0YWJsZSB3aWR0aD0iMTAwJSIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iNyIgY2VsbHBhZGRpbmc9IjAiPg0KICAgIDx0cj4NCiAgICAgIDx0ZCBjbGFzcz0idGVzdG9fYmlhbmNvIj48YSBocmVmPSJkZXR0YWdsaW9OZXdzLmFzcHg/aWQ9MTczIiB0YXJnZXQ9Il9zZWxmIiBjbGFzcz0idGVzdG9fYmlhbmNvIj5HVUFSREEgRE9WRSBUSSBITyBQT1JUQVRPIEV4aWJpdGlvbjwvYT4NCgk8YnI+PGltZyBzcmM9J2ltZy9udWxsLmdpZicgd2lkdGg9JzEwcHgnIGhlaWdodD0nNXB4Jz48YnI+DQogICAgICAgIERhbCAxNyBhbCAyMCBub3ZlbWJyZSwgQmxvY2sxMCBpbiBjb2xsYWJvcmF6aW9uZSBjb24gVGhlIERvbiBHYWxsZXJ5IHByZXNlbnRhbm8gLi4uPC90ZD4NCiAgICA8L3RyPg0KICAgPC90YWJsZT48L3RkPg0KIDwvdHI+DQo8L3RhYmxlPjx0YWJsZSB3aWR0aD0iMTAwJSIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iMCIgY2VsbHBhZGRpbmc9IjAiPg0KPHRyPg0KPHRkPjxpbWcgc3JjPSJpbWcvbnVsbC5naWYiIHdpZHRoPSIxMCIgaGVpZ2h0PSI1Ij48L3RkPg0KPC90cj4NCjwvdGFibGU+PHRhYmxlIHdpZHRoPSIzMzBweCIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iMCIgY2VsbHBhZGRpbmc9IjAiPg0KIDx0cj4NCiAgPHRkIHdpZHRoPSI4NXB4Ij48aW1nIHNyYz0iZmlsZS9uZXdzL3RoL25ld3NfMTcyLmpwZyIgd2lkdGg9Ijg1cHgiIGhlaWdodD0iNzVweCI+PC90ZD4NCiAgPHRkIHZhbGlnbj0idG9wIiBiZ2NvbG9yPSIjMzMzMzMzIj4NCiAgIDx0YWJsZSB3aWR0aD0iMTAwJSIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iNyIgY2VsbHBhZGRpbmc9IjAiPg0KICAgIDx0cj4NCiAgICAgIDx0ZCBjbGFzcz0idGVzdG9fYmlhbmNvIj48YSBocmVmPSJkZXR0YWdsaW9OZXdzLmFzcHg/aWQ9MTcyIiB0YXJnZXQ9Il9zZWxmIiBjbGFzcz0idGVzdG9fYmlhbmNvIj5PJ05FSUxMIEhBSU5BTjwvYT4NCgk8YnI+PGltZyBzcmM9J2ltZy9udWxsLmdpZicgd2lkdGg9JzEwcHgnIGhlaWdodD0nNXB4Jz48YnI+DQogICAgICAgIDkgTm92ZW1icmUsIEhhaW5hbiwgQ2luYS4gU3BsZW5kaWRlIG9uZGUgdHJhIDIgZSA0IHBpZWRpIGhhbm5vIGFjY29tcGFnbmF0byAuLi48L3RkPg0KICAgIDwvdHI+DQogICA8L3RhYmxlPjwvdGQ+DQogPC90cj4NCjwvdGFibGU+PHRhYmxlIHdpZHRoPSIxMDAlIiBib3JkZXI9IjAiIGNlbGxzcGFjaW5nPSIwIiBjZWxscGFkZGluZz0iMCI+DQo8dHI+DQo8dGQ+PGltZyBzcmM9ImltZy9udWxsLmdpZiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjUiPjwvdGQ+DQo8L3RyPg0KPC90YWJsZT48dGFibGUgd2lkdGg9IjMzMHB4IiBib3JkZXI9IjAiIGNlbGxzcGFjaW5nPSIwIiBjZWxscGFkZGluZz0iMCI+DQogPHRyPg0KICA8dGQgd2lkdGg9Ijg1cHgiPjxpbWcgc3JjPSJmaWxlL25ld3MvdGgvbmV3c18xNzAuanBnIiB3aWR0aD0iODVweCIgaGVpZ2h0PSI3NXB4Ij48L3RkPg0KICA8dGQgdmFsaWduPSJ0b3AiIGJnY29sb3I9IiMzMzMzMzMiPg0KICAgPHRhYmxlIHdpZHRoPSIxMDAlIiBib3JkZXI9IjAiIGNlbGxzcGFjaW5nPSI3IiBjZWxscGFkZGluZz0iMCI+DQogICAgPHRyPg0KICAgICAgPHRkIGNsYXNzPSJ0ZXN0b19iaWFuY28iPjxhIGhyZWY9ImRldHRhZ2xpb05ld3MuYXNweD9pZD0xNzAiIHRhcmdldD0iX3NlbGYiIGNsYXNzPSJ0ZXN0b19iaWFuY28iPkhhaW5hbiBTY291dGluZzwvYT4NCgk8YnI+PGltZyBzcmM9J2ltZy9udWxsLmdpZicgd2lkdGg9JzEwcHgnIGhlaWdodD0nNXB4Jz48YnI+DQogICAgICAgIElsIHBvdGVuemlhbGUgZGkgSGFpbmFuIChSZXB1YmJsaWNhIFBvcG9sYXJlIENpbmVzZSkgdmFnbGlhdG8gZGEgU3VyZkV4cGxvcmUgLi4uPC90ZD4NCiAgICA8L3RyPg0KICAgPC90YWJsZT48L3RkPg0KIDwvdHI+DQo8L3RhYmxlPjx0YWJsZSB3aWR0aD0iMTAwJSIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iMCIgY2VsbHBhZGRpbmc9IjAiPg0KPHRyPg0KPHRkPjxpbWcgc3JjPSJpbWcvbnVsbC5naWYiIHdpZHRoPSIxMCIgaGVpZ2h0PSI1Ij48L3RkPg0KPC90cj4NCjwvdGFibGU+PHRhYmxlIHdpZHRoPSIzMzBweCIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iMCIgY2VsbHBhZGRpbmc9IjAiPg0KIDx0cj4NCiAgPHRkIHdpZHRoPSI4NXB4Ij48aW1nIHNyYz0iZmlsZS9uZXdzL3RoL25ld3NfMTcxLmpwZyIgd2lkdGg9Ijg1cHgiIGhlaWdodD0iNzVweCI+PC90ZD4NCiAgPHRkIHZhbGlnbj0idG9wIiBiZ2NvbG9yPSIjMzMzMzMzIj4NCiAgIDx0YWJsZSB3aWR0aD0iMTAwJSIgYm9yZGVyPSIwIiBjZWxsc3BhY2luZz0iNyIgY2VsbHBhZGRpbmc9IjAiPg0KICAgIDx0cj4NCiAgICAgIDx0ZCBjbGFzcz0idGVzdG9fYmlhbmNvIj48YSBocmVmPSJkZXR0YWdsaW9OZXdzLmFzcHg/aWQ9MTcxIiB0YXJnZXQ9Il9zZWxmIiBjbGFzcz0idGVzdG9fYmlhbmNvIj5JTkFVR1VSQVpJT05FIFNQQVJUQUNPIENTQTwvYT4NCgk8YnI+PGltZyBzcmM9J2ltZy9udWxsLmdpZicgd2lkdGg9JzEwcHgnIGhlaWdodD0nNXB4Jz48YnI+DQogICAgICAgIFNhYmF0byAzMCBPdHRvYnJlIGFsbGUgb3JlIDIxOjAwIGlsIENlbnRybyBTb2NpYWxlIFNwYXJ0YWNvIGRpIFJhdmVubmEgLi4uPC90ZD4NCiAgICA8L3RyPg0KICAgPC90YWJsZT48L3RkPg0KIDwvdHI+DQo8L3RhYmxlPmQCFQ8WAh8ABXw8YSBocmVmPSdnb3RvLmFzcHg/aWRCPTI0JnBhZ2luYT1EZWZhdWx0LmFzcHgnIHRhcmdldD0nX3RvcCc+PGltZyBzcmM9J2ZpbGUvYmFubmVyL2Jhbm5lcl9ib3gvYmFubmVyXzI0LmdpZicgYm9yZGVyPScwJz48L2E+ZAIXDxYCHwAFfDxhIGhyZWY9J2dvdG8uYXNweD9pZEI9MzEmcGFnaW5hPURlZmF1bHQuYXNweCcgdGFyZ2V0PSdfdG9wJz48aW1nIHNyYz0nZmlsZS9iYW5uZXIvYmFubmVyX2JveC9iYW5uZXJfMzEuZ2lmJyBib3JkZXI9JzAnPjwvYT5kAgMPFgIfAAXfBTxkaXYgaWQ9ImJhbm5lclRvcCIgc3R5bGU9J3Bvc2l0aW9uOnJlbGF0aXZlOyc+PHNjcmlwdCBzcmM9Imh0dHA6Ly9icy5zZXJ2aW5nLXN5cy5jb20vQnVyc3RpbmdQaXBlL2FkU2VydmVyLmJzP2NuPXJzYiZjPTI4JnBsaT0xNjY5MDI2JlBsdUlEPTAmdz0xNjAmaD02MDAmb3JkPVt0aW1lc3RhbXBdJnVjbT10cnVlJno9MCI+PC9zY3JpcHQ+DQo8bm9zY3JpcHQ+DQo8YSBocmVmPSJodHRwOi8vYnMuc2VydmluZy1zeXMuY29tL0J1cnN0aW5nUGlwZS9CYW5uZXJSZWRpcmVjdC5hc3A/RmxpZ2h0SUQ9MTY2OTAyNiZQYWdlPSZQbHVJRD0wJlBvcz04NTc4IiB0YXJnZXQ9Il9ibGFuayI+PGltZyBzcmM9Imh0dHA6Ly9icy5zZXJ2aW5nLXN5cy5jb20vQnVyc3RpbmdQaXBlL0Jhbm5lclNvdXJjZS5hc3A/RmxpZ2h0SUQ9MTY2OTAyNiZQYWdlPSZQbHVJRD0wJlBvcz04NTc4IiBib3JkZXI9MCB3aWR0aD0xNjAgaGVpZ2h0PTYwMD48L2E+DQo8L25vc2NyaXB0PjxhIGFsaWduPSdyaWdodCcgaHJlZj0nZ290by5hc3B4P2lkQj00MCZwYWdpbmE9RGVmYXVsdC5hc3B4JyB0YXJnZXQ9J19ibGFuaycgc3R5bGU9J3dpZHRoOjEyMHB4OyBoZWlnaHQ6NjAwcHg7IGRpc3BsYXk6YmxvY2s7IHBvc2l0aW9uOmFic29sdXRlOyB0b3A6MHB4OyBsZWZ0OjBweDsgei1pbmRleDogMTAwOyc+PGltZyBzcmM9J2ltZy9udWxsLmdpZicgd2lkdGg9JzEyMCcgaGVpZ2h0PSc2MDAnIGJvcmRlcj0nMCc+PC9hPjwvZGl2PmRkbJPsAGm2OuBHoj83onTxWVyAwUQ=" />
+
+<table width="967" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="11" valign="top"><img src="img/null.gif" width="11" height="10"></td>
+    <td width="945"><table width="945" border="0" align="center" cellpadding="0" cellspacing="25" bgcolor="#FFFFFF">
+        <tr>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td height="100" align="left" valign="top"><img src="img/logo.jpg" width="291" height="88"></td>
+              <td height="100" align="left" valign="top"><img src="img/null.gif" width="81" height="1"></td>
+              <td height="100" align="right" valign="top"><div id="bannerTop" style='position:relative;'><object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,29,0" width="523" height="80" STYLE="z-index: -1;">
+ <param name="movie" value="banner/aerofish/banner_verPublicidade.swf" />
+ <param name="quality" value="high" />
+ <param name="wmode" value="transparent" />
+ <embed src="banner/aerofish/banner_verPublicidade.swf" wmode="transparent" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="523" height="80"></embed></object><a align='right' href='goto.aspx?idB=35&pagina=Default.aspx' target='_blank' style='width:523px; height:80px; display:block; position:absolute; top:0px; left:0px; z-index: 100;'><img src='img/null.gif' width='523' height='80' border='0'></a></div></td>
+            </tr>
+          </table>
+	<table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td>
+		        <div id="loopedSlider">	
+			        <div class="containerS">
+				        <ul class="slides"><li><img src='file/rotore/rotore_52.jpg' width='895px' height='435px'><div id='msgRotore'><strong>SurfNews App</strong> - Finalmente disponibile su App Store l'applicazione per I-Phone della SurfGuide italiana <a href='dettaglioNews.aspx?id=174' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_53.jpg' width='895px' height='435px'><div id='msgRotore'><strong>CHINA CAT SUNFLOWER</strong> - In bilico tra esplosione e fioritura, le onde di Wanning (Hainan) alimentano una delle scene surf più “frizzanti” dell’Estremo Oriente. <a href='articoli.aspx?id=292' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_56.jpg' width='895px' height='435px'><div id='msgRotore'><strong>MAREGGIATE DEVIATE</strong> - Fetch incrociati, strettoie e colpi di mare: come sfruttare al meglio le anomalie spazio-climatiche del Mediterraneo. <a href='articoli.aspx?id=293' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_55.jpg' width='895px' height='435px'><div id='msgRotore'><strong>STRADE SENZA FINE</strong> - I reef di Te Wai Pounamu, l’isola più meridionale della Nuova Zelanda. <a href='articoli.aspx?id=294' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_54.jpg' width='895px' height='435px'><div id='msgRotore'><strong>CASTLES IN THE SKY</strong> - India, Africa, Vietnam, Islanda e Perù: il più emozionante surf-movie dell’anno. <a href='articoli.aspx?id=295' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_51.jpg' width='895px' height='435px'><div id='msgRotore'><strong>NEL CAMPO DI VINCENZO</strong> - Riflessioni diacroniche sui dieci anni di surf e arte di Vincenzo Ganadu. <a href='articoli.aspx?id=288' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_50.jpg' width='895px' height='435px'><div id='msgRotore'><strong>ROBERTO D'AMICO</strong> - Il neo campione italiano racconta le sue aspettative. <a href='articoli.aspx?id=289' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_49.jpg' width='895px' height='435px'><div id='msgRotore'><strong>ANGELO BONOMELLI</strong> - Dal Caribe ad Hossegor. Angelo ci parla della sua trasferta europea. <a href='articoli.aspx?id=290' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_48.jpg' width='895px' height='435px'><div id='msgRotore'><strong>ONDE NOSTRE</strong> - Una "pellicola" sul surf in Italia di Luca Merli e Matteo Ferrari. <a href='articoli.aspx?id=291' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_38.jpg' width='895px' height='435px'><div id='msgRotore'><strong>PHOTO SPECIAL 2010</strong> - Queste 30 immagini, le migliori dell’anno, si rincorrono come perle su un filo di seta. <a href='articoli.aspx?id=285' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_32.jpg' width='895px' height='435px'><div id='msgRotore'><strong>SURFIN'VENICE</strong> - Il surf è sbarcato a Venezia. 80 SUPers attraversano la città. <a href='dettaglioNews.aspx?id=148' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_16.jpg' width='895px' height='435px'><div id='msgRotore'><strong>Dove finisce l'arcobaleno</strong> - Storia di una ricognizione surf e di una generazione in fuga. <a href='articoli.aspx?id=261' target='_top'><strong>continua &raquo;</strong></a></div><div id='boxRotore'></div></li><li><img src='file/rotore/rotore_23.jpg' width='895px' height='435px'><div id='msgRotore'><strong>Archivio Storico</strong> - I migliori articoli e le foto più spettacolari: tutto l'archivio di SurfNews a portata di <strong><A href="http://www.surfnews.com/archivio.aspx">click</A></strong></div><div id='boxRotore'></div></li></ul>
+			        </div>
+		            <a href="#" class="previous"><img src="img/prev-slider.png" alt="" border="0"/></a>
+		            <a href="#" class="next"><img src="img/next-slider.png" alt="" border="0"/></a></div></td>
+              </tr>
+            </table>
+            <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#CCCCCC">
+              <tr>
+                <td><img src="img/null.gif" width="10" height="1"></td>
+              </tr>
+            </table>
+            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><img src="img/null.gif" width="10" height="5"></td>
+              </tr>
+            </table>
+		<table width="895px" border="0" align="center" cellpadding="0" cellspacing="0">
+		  <tr>
+		    <td height="30px">
+		        <ul class="lavaLampWithImage">
+		            <li class="selectedLava"><a href="javascript:;" class="selectedTxt">Home</a></li>
+		            <li><a href="magazine.aspx">Magazine</a></li>
+		            <li><a href="archivio.aspx">Archivio</a></li>
+		            <li><a href="meteo.aspx">Meteo</a></li>
+		            <li><a href="news.aspx">News</a></li>
+		            <li><a href="video.aspx">Video</a></li>
+		            <li id="liMenuShop"><a href="elencoArticoli.aspx">Store</a>
+		            <div id="menuShop"></div>
+		            </li>
+		            <li><a href="abbonamento.aspx">Abbonamento</a></li>
+		            <li><a href="spot.aspx">Spot</a></li>
+		            <li><a href="pubblicazioni.aspx">OndeCorte</a></li>
+		        </ul></td>
+		  </tr>
+		</table>
+            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><img src="img/null.gif" width="10" height="8"></td>
+              </tr>
+            </table>
+            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="540" valign="top">
+		<span class="titoli_big">SurfNews 84</span><br>
+<span class="sottotitoli">DAL CRINALE</span><br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#CCCCCC">
+      <tr>
+        <td><img src="img/null.gif" width="10" height="1"></td>
+      </tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td nowrap><span class="acuradi">a cura di La Redazione</span></td>
+        <td align="right">
+<!-- AddThis Button BEGIN -->
+<script type="text/javascript">
+	var addthis_config = {   
+	  data_track_linkback: true,
+	  data_track_clickback: true
+	}
+</script>
+<a class="addthis_button" href="http://www.addthis.com/bookmark.php?v=250&amp;pub=surfnews" addthis:url="http://www.surfnews.com/magazine.aspx?id=55" addthis:title="SurfNews 84" addthis:description="DAL CRINALE">
+<img src="http://s7.addthis.com/static/btn/v2/lg-share-it.gif" width="125" height="16" alt="Condividi SurfNews" title="Condividi SurfNews" style="border:0"/></a>
+<script type="text/javascript" src="http://s7.addthis.com/js/250/addthis_widget.js#pub=surfnews"></script>
+<!-- AddThis Button END -->
+	</td>
+      </tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><img src="img/null.gif" width="10" height="5"></td>
+      </tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="testo_just"><img src="file/magazine/magazine_55.jpg" width="191px" height="283px" align="left" class="foto_sx">
+		I cinque numeri già usciti nel 2010 sono disposti a ventaglio sul mio tavolo qui in ufficio e il pdf del sesto sta per lasciare la redazione (e i miei pensieri) con destinazione tipografia. Fuori la neve impesta la strada e mancano solo questi tremila caratteri di intro, storicamente gli ultimi ad uscire dal mio Mac, alla fine dell’anno. Dal caos quieto della mia postazione per un attimo ho una visione d’insieme dell’itinerario percorso in questi dodici mesi, delle onde prese e di quelle perse, e delle prospettive per l’anno nuovo.<br><br>La surf exploration ha senza dubbio fatto la parte del leone anche quest’anno su SurfNews. Ogni uscita ha proposto una media di tre destinazioni “fresche” cioè ancora non raggiunte dal turismo (surfistico) di massa, mete come Hainan e la Nuova Zelanda (a pag 18 e 46 di questa uscita) o la costa Algerina (con cui abbiamo aperto l’anno nel numero 79), destinate a cambiare le rotte migratorie dei surfisti nell’immediato futuro. Il nostro approccio verso queste mete, ve ne sarete accorti, si discosta dal trend “veni vidi vici” delle riviste market-oriented. Noi pensiamo che, nonostante l’omologazione editoriale dettata dalla (poche) surf-company risparmiate dalla crisi, i surfisti siano principalmente “viaggiatori curiosi”, interessati (se non altro per la propria incolumità) a sapere cosa stia succedendo nelle terre dietro al break di turno.<br><br>Una ...&nbsp;<a href='magazine.aspx?id=55' target='_top' class='testo'><strong>continua &raquo;</strong></a></td>
+      </tr>
+</table>
+			<br>
+                    <span class="titoli_big">Agenda</span><br>
+                    <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#CCCCCC">
+                      <tr>
+                        <td><img src="img/null.gif" width="10" height="1"></td>
+                      </tr>
+                    </table>
+			        <div id="offset" style="width:540px; height:600px; position:relative;"></div><!--calendario--></td>
+                <td width="25px"><img src="img/null.gif" width="25px" height="10px"></td>
+                <td width="330" valign="top"><table width="330" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><a href='goto.aspx?idB=31&pagina=Default.aspx' target='_top'><img src='file/banner/banner_box/banner_31.gif' border='0'></a></td>
+                      <td width="10">&nbsp;</td>
+                      <td><a href='goto.aspx?idB=31&pagina=Default.aspx' target='_top'><img src='file/banner/banner_box/banner_31.gif' border='0'></a></td>
+                    </tr>
+                  </table>
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td><img src="img/null.gif" width="10" height="10"></td>
+                      </tr>
+                    </table>
+	                <span class="titoli_big">News</span><br>
+			<table border="0" cellpadding="0" cellspacing="0">
+	                   <tr>
+	                     <td valign="top">
+				<div class="boxgrid caption">
+				    <img src='file/news/top/news_175.jpg' width='330' height='220'>
+					<div class="cover boxcaption">
+						<div id="titoloSliding">Quiksilver Pro NY</div>
+						<a href='dettaglioNews.aspx?id=175' target='_top' class='linkSliding'>Vai al dettaglio</a>
+					</div>
+				</div></td>
+                   	   </tr>
+	                      <tr>
+	                        <td><img src="img/null.gif" width="10" height="10"></td>
+	                      </tr>
+	                 </table>
+                  <table width="330px" border="0" cellspacing="0" cellpadding="0">
+ <tr>
+  <td width="85px"><img src="file/news/th/news_174.jpg" width="85px" height="75px"></td>
+  <td valign="top" bgcolor="#333333">
+   <table width="100%" border="0" cellspacing="7" cellpadding="0">
+    <tr>
+      <td class="testo_bianco"><a href="dettaglioNews.aspx?id=174" target="_self" class="testo_bianco">SurfNews App - Italian SurfGuide</a>
+	<br><img src='img/null.gif' width='10px' height='5px'><br>
+        <strong>Disponibile gratis su App Store</strong><br>Dopo 15 anni di “cartaceo”, ...</td>
+    </tr>
+   </table></td>
+ </tr>
+</table><table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td><img src="img/null.gif" width="10" height="5"></td>
+</tr>
+</table><table width="330px" border="0" cellspacing="0" cellpadding="0">
+ <tr>
+  <td width="85px"><img src="file/news/th/news_173.jpg" width="85px" height="75px"></td>
+  <td valign="top" bgcolor="#333333">
+   <table width="100%" border="0" cellspacing="7" cellpadding="0">
+    <tr>
+      <td class="testo_bianco"><a href="dettaglioNews.aspx?id=173" target="_self" class="testo_bianco">GUARDA DOVE TI HO PORTATO Exibition</a>
+	<br><img src='img/null.gif' width='10px' height='5px'><br>
+        Dal 17 al 20 novembre, Block10 in collaborazione con The Don Gallery presentano ...</td>
+    </tr>
+   </table></td>
+ </tr>
+</table><table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td><img src="img/null.gif" width="10" height="5"></td>
+</tr>
+</table><table width="330px" border="0" cellspacing="0" cellpadding="0">
+ <tr>
+  <td width="85px"><img src="file/news/th/news_172.jpg" width="85px" height="75px"></td>
+  <td valign="top" bgcolor="#333333">
+   <table width="100%" border="0" cellspacing="7" cellpadding="0">
+    <tr>
+      <td class="testo_bianco"><a href="dettaglioNews.aspx?id=172" target="_self" class="testo_bianco">O'NEILL HAINAN</a>
+	<br><img src='img/null.gif' width='10px' height='5px'><br>
+        9 Novembre, Hainan, Cina. Splendide onde tra 2 e 4 piedi hanno accompagnato ...</td>
+    </tr>
+   </table></td>
+ </tr>
+</table><table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td><img src="img/null.gif" width="10" height="5"></td>
+</tr>
+</table><table width="330px" border="0" cellspacing="0" cellpadding="0">
+ <tr>
+  <td width="85px"><img src="file/news/th/news_170.jpg" width="85px" height="75px"></td>
+  <td valign="top" bgcolor="#333333">
+   <table width="100%" border="0" cellspacing="7" cellpadding="0">
+    <tr>
+      <td class="testo_bianco"><a href="dettaglioNews.aspx?id=170" target="_self" class="testo_bianco">Hainan Scouting</a>
+	<br><img src='img/null.gif' width='10px' height='5px'><br>
+        Il potenziale di Hainan (Repubblica Popolare Cinese) vagliato da SurfExplore ...</td>
+    </tr>
+   </table></td>
+ </tr>
+</table><table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td><img src="img/null.gif" width="10" height="5"></td>
+</tr>
+</table><table width="330px" border="0" cellspacing="0" cellpadding="0">
+ <tr>
+  <td width="85px"><img src="file/news/th/news_171.jpg" width="85px" height="75px"></td>
+  <td valign="top" bgcolor="#333333">
+   <table width="100%" border="0" cellspacing="7" cellpadding="0">
+    <tr>
+      <td class="testo_bianco"><a href="dettaglioNews.aspx?id=171" target="_self" class="testo_bianco">INAUGURAZIONE SPARTACO CSA</a>
+	<br><img src='img/null.gif' width='10px' height='5px'><br>
+        Sabato 30 Ottobre alle ore 21:00 il Centro Sociale Spartaco di Ravenna ...</td>
+    </tr>
+   </table></td>
+ </tr>
+</table>
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  	                  <tr>
+                        <td width="20"><img src="img/null.gif" width="20" height="10"></td>
+                      </tr>
+                      <tr>
+                        <td align="center"><span><div class="paginazione"><span class="disabled">&#9668;</span><span class='current'>1</span><a href="/Default.aspx?page=2">2</a><a href="/Default.aspx?page=3">3</a><a href="/Default.aspx?page=4">...</a><a href="/Default.aspx?page=2">&#9658;</a></div></span></td>
+                      </tr>
+  	                  <tr>
+                        <td width="20"><img src="img/null.gif" width="20" height="10"></td>
+                      </tr>
+                    </table>
+                  <table width="330" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td><a href='goto.aspx?idB=24&pagina=Default.aspx' target='_top'><img src='file/banner/banner_box/banner_24.gif' border='0'></a></td>
+                        <td width="10">&nbsp;</td>
+                        <td><a href='goto.aspx?idB=31&pagina=Default.aspx' target='_top'><img src='file/banner/banner_box/banner_31.gif' border='0'></a></td>
+                      </tr>
+                  </table>
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  	                    <tr>
+                        <td width="20"><img src="img/null.gif" width="20" height="10"></td>
+                      </tr>
+                  </table>
+	                <span class="titoli_big">Ricerca SurfNews</span><br>
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  	                    <tr>
+  	                    <td><input type="text" name="txtRicerca" id="txtRicerca" style="width:266px"></input></td>
+                        <td width="10"><img src="img/null.gif" width="10" height="10"></td>
+                        <td><img src="img/cerca_btn.gif" width="48" height="22" onclick="gotoRicerca(); return false;"/></td>
+                      </tr>
+                  </table>
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  	              <tr>
+                        <td width="20"><img src="img/null.gif" width="20" height="2"></td>
+                      </tr>
+                  </table><br>
+<script type="text/javascript"><!--
+google_ad_client = "pub-3785135472006130";
+/* 234x60-SurfNews */
+google_ad_slot = "9501933576";
+google_ad_width = 234;
+google_ad_height = 60;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+		</td>
+              </tr>
+            </table>
+              <br>
+              <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#CCCCCC">
+                <tr>
+                  <td><img src="img/null.gif" width="10" height="1"></td>
+                </tr>
+              </table>
+            <br>
+              <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="84%" class="footer"><table width="198" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td width="84"><img src="img/logo.jpg" width="84" height="25"></td>
+                      <td width="114" align="right" nowrap>Copyright  1994-2010</td>
+                    </tr>
+                  </table>                                        <table border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td height="10" colspan="4"><img src="img/null.gif" width="10" height="10"><br>
+                        ILL COMUNICATION srl</td>
+                    </tr>
+                    <tr>
+                      <td width="415" height="10" nowrap> Sede legale: 
+Via Pellegrino Matteucci, 34<br>
+Sede operativa: 
+                    Circ.ne alla rotonda dei Goti, 12 - 
+                    48121 Ravenna<BR>
+P. IVA - Cod. Fiscale - Registro imprese Ravenna 02037210396 - REA RA 0166257<br></td>
+                      <td width="1" bgcolor="#999999"><img src="img/null.gif" width="1" height="10"></td>
+                      <td width="15" valign="top"><img src="img/null.gif" width="15" height="10"></td>
+                      <td width="156" valign="top">                        Tel. 0544 455192<br>
+                        Fax 0544 600091<br>
+                        Email: <a href="mailto:info@surfnews.com" class="footer">info@surfnews.com</a></td>
+                    </tr>
+                  </table>
+                  Capitale Sociale euro 10.500,00 i.v.</td>
+                  <td width="16%" valign="top" class="footer"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td align="right"><a href="http://www.ramanet.it" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('rama','','img/rama_mov.gif',1)"><img src="img/rama.gif" alt="RAMA internet service" title="RAMA internet service" name="rama" width="113" height="12" border="0"></a></td>
+                    </tr>
+                  </table></td>
+                </tr>
+            </table></td>
+        </tr>
+      </table>    </td>
+    <td width="11" align="right" valign="top"><table width="11" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><img src="img/null.gif" width="10" height="10"></td>
+      </tr>
+    </table>
+    <div id="offsetSky" style="width:1px; height:600px; position:relative;"></div><!--skyscraper--></td>
+  </tr>
+</table>
+</form>
+<div id='calendar' style="position:absolute;"></div>
+<div id='skyscraper' style="position:fixed;">
+<div id="bannerTop" style='position:relative;'><script src="http://bs.serving-sys.com/BurstingPipe/adServer.bs?cn=rsb&c=28&pli=1669026&PluID=0&w=160&h=600&ord=[timestamp]&ucm=true&z=0"></script>
+<noscript>
+<a href="http://bs.serving-sys.com/BurstingPipe/BannerRedirect.asp?FlightID=1669026&Page=&PluID=0&Pos=8578" target="_blank"><img src="http://bs.serving-sys.com/BurstingPipe/BannerSource.asp?FlightID=1669026&Page=&PluID=0&Pos=8578" border=0 width=160 height=600></a>
+</noscript><a align='right' href='goto.aspx?idB=40&pagina=Default.aspx' target='_blank' style='width:120px; height:600px; display:block; position:absolute; top:0px; left:0px; z-index: 100;'><img src='img/null.gif' width='120' height='600' border='0'></a></div>
+<!--<script src="http://bs.serving-sys.com/BurstingPipe/adServer.bs?cn=rsb&c=28&pli=1669026&PluID=0&w=160&h=600&ord=[timestamp]&ucm=true&z=0"></script>
+<noscript>
+<a href="http://bs.serving-sys.com/BurstingPipe/BannerRedirect.asp?FlightID=1669026&Page=&PluID=0&Pos=8578" target="_blank"><img src="http://bs.serving-sys.com/BurstingPipe/BannerSource.asp?FlightID=1669026&Page=&PluID=0&Pos=8578" border=0 width=160 height=600></a>
+</noscript>-->
+</div>
+<script type="text/javascript" src="script/slider/slider.js"></script>
+<link rel="stylesheet" href="script/slider/slider.css" rel="stylesheet" type="text/css">
+<div id="subscription_slider" class="pop_up" style="display: block; bottom: -102px; ">
+  <div class="content_holder">
+    <div id="main">
+        <a href="javascript:launchPage('abbonamento.aspx');">
+            <img src="script/slider/main.png" border="0"></a></div>
+    <div id="top_main"><img src="script/slider/top_main.png"></div>
+    <div id="hide_btn"><img src="script/slider/hide_btn.gif"></div>
+    <div id="best_offer_btn">
+        <a href="javascript:launchPage('abbonamento.aspx');">
+            <img src="script/slider/best_offer_btn.png" border="0"></a></div>
+    <div id="up_arrow" style="display: block; "><img src="script/slider/up_arrow.gif"></div>
+    <div id="down_arrow" style="display: none; "><img src="script/slider/down_arrow.gif"></div>
+  </div>
+</div>
+</body>
+</html>

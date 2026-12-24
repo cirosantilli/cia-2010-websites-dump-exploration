@@ -1,0 +1,229 @@
+<html>
+<head>
+<title>ARCTOOLS/400 NewWorld Software purge and archive reorgwizard AS/400 or iSeries.</title>
+<META name="description" CONTENT="ARCTOOLS/400 Archiving and purge plus reorgwizard for AS/400 or iSeries">
+<META name="keywords" CONTENT="ARCTOOLS, ARCTOOLS/400, Archiving, purge, reorgwizard, as/400, iSeries">
+<META name="owner" CONTENT="NewWorld Software">
+<META name="robots" CONTENT="ALL">
+<META name="revisit-after" CONTENT="20 days">
+<meta http-equiv="imagetoolbar" content="no">
+<meta name="resource-type" content="document">
+<meta name="MSSmartTagsPreventParsing" content="TRUE">
+<meta name="distribution" content="Global">
+<meta name="rating" content="Safe For Kids">
+<meta name="author" content="www.cyberzia.com">
+<meta name="language" content="English">
+<meta name="doc-type" content="Public">
+<meta name="doc-class" content="Living Document">
+<meta name="doc-rights" content="Public Domain">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">
+<!--
+@import url("css/styles.css");
+-->
+</style>
+</head>
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<!-- ImageReady Slices (Untitled-1) -->
+<table width="772" height="744" border="0" align="center" cellpadding="0" cellspacing="0" id="Table_01">
+  <tr> 
+    <td> <img src="images/headers/homepage.jpg" width="772" height="147" alt=""></td>
+  </tr>
+  <tr> 
+    <td width="772" height="41" align="center" bgcolor="#BBBCC0"> <table border="0" cellspacing="0" cellpadding="4">
+        <tr align="center" class="topnav"> 
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="default.htm">Purging 
+            &amp; Archiving</a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="arctools400.htm">ARCTOOLS/400</a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="reorgwizard.htm">ReorgWizard</a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="faqs.htm"><font color="#CC0000">FAQs</font></a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="case_histories.htm">Case 
+            Histories</a></td>
+          <td><font color="#F2002B">&raquo;&nbsp;</font><a href="development_history.htm">Development 
+            History</a></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr> 
+    <td> <table width="100%" border="0" cellspacing="0" cellpadding="10">
+        <tr valign="top"> 
+          <td width="50%" class="maintxt"><p><strong>What files can I purge with 
+              ARCTOOLS? </strong><br>
+              ARCTOOLS can purge any externally described file - including physical 
+              files, logical files, even multi-format logical files - as easily 
+              as writing a query definition. It will create non-keyed physical 
+              files in the archive library (if none exists already).</p>
+            <p><strong>Do I need any source code for the files to be archived? 
+              </strong><br>
+              No source code is required for the production files. ARCTOOLS uses 
+              a proprietary command, RTVPFSRC, which will analyse the existing 
+              physical file and create a non-keyed file in the archive library.</p>
+            <p><strong>How does ARCTOOLS work? </strong><br>
+              ARCTOOLS has three main functions: </p>
+            <ul>
+              <li>Purge without programming</li>
+              <li>Archive without programming</li>
+              <li>Add the archiving feature to existing purge programs without 
+                programming.</li>
+            </ul>
+            <p>The first two functions utilise a proprietary approach to create 
+              a custom ILE RPG program to either delete records or archive and 
+              delete records meeting the user specified criteria. The third function 
+              utilises the journaling features of the iSeries/AS400 to &#8216;undelete&#8217; 
+              records deleted by your existing purge programs.</p>
+            <p><strong>What support is available for ARCTOOLS?</strong></p>
+            <p><strong>SUPPORT</strong></p>
+            <p> There are several ways to get support for ARCTOOLS. Please check 
+              the other Frequently Asked Questions on this page in case your query 
+              is answered here.</p>
+            <p><strong> By email:</strong><br>
+              Send emails to arctools_support@newworld-software.com. </p>
+            <p><strong>By phone:</strong><br>
+              Call us on +44 (0)1564 711255. We are eager to work with you to 
+              answer any questions or resolve any issues you may have regarding 
+              your use of ARCTOOLS. Please have the following information available 
+              when you call:</p>
+            <ul>
+              <li> Your name</li>
+              <li>Your company name</li>
+              <li> Your phone and fax numbers</li>
+              <li> Your email address (if any)</li>
+              <li> The best time to call you</li>
+              <li> Details of your questions or issues</li>
+            </ul>
+            <p><strong>By fax:</strong><br>
+              Fax us at +44 (0)1564 711323.<br>
+              Please include the information listed above.</p>
+            <p><strong>By mail:</strong><br>
+              Contact us by regular mail at:<br>
+              NewWorld Software<br>
+              Regus House<br>
+              Central Boulevard<br>
+              Blythe Valley Park<br>
+              Solihull<br>
+              B90 8AG</p>
+            <p><strong>My packaged software uses the CPYF approach to purging 
+              data. Should I be worried? </strong><br>
+              Perhaps. This can be something of a &#8216;brute force&#8217; approach 
+              to purging. Some implementations of this approach to purging copy 
+              your data from the original file to a temporary file, clear the 
+              original file, then copy the data back, excluding the data to be 
+              purged. This is usually prohibitively long running and obviously 
+              requires exclusive file allocation. If the purge (or the hardware) 
+              were to fail mid-stream, results could be disastrous. Purging and 
+              archiving would be much safer using ARCTOOLS instead of these types 
+              of purges.</p>
+            <p><strong>My software doesn&#8217;t really &#8216;delete&#8217; records 
+              when it purges, it sets a flag on the records that &#8216;inactivates&#8217; 
+              the records. Can ARCTOOLS help me? </strong><br>
+              Definitely. If those records are not needed, they are wasting space 
+              and slowing down your machine. Check with your application software 
+              vendor first, but simply archiving those records to a different 
+              library can speed up your production system considerably. If your 
+              files include an &#8216;inactive record&#8217; indicator, your use 
+              of ARCTOOLS will be even easier.</p>
+            <p><strong>Does ARCTOOLS purge data from multiple files simultaneously? 
+              </strong><br>
+              Yes. ARCTOOLS can purge data from physical files, logical files, 
+              even multi-format logical files. The multi-format logical file support 
+              allows purges of order header/order detail files to be carried out 
+              quickly and easily. Using a multi-format logical, choose purge criteria 
+              based on fields on the header record. ARCTOOLS will then purge the 
+              header file and all the subordinate records.</p>
+            </td>
+          <td width="50%" class="maintxt"><p><strong>Can ARCTOOLS do referential 
+              integrity checking when purging? </strong><br>
+              YES. Purges can be set up that pull together multiple files, so 
+              very complex scenarios can be set up quickly and easily, without 
+              programming. For example, set the following criteria: purge the 
+              sales order if the order is closed, the close date is less than 
+              1/1/97, the invoice is paid, the cheque has cleared, and the customer 
+              status is set to inactive.</p>
+            <p><strong>What validations are performed by ARCTOOLS? </strong><br>
+              ARCTOOLS performs extensive validations on the purge request (field 
+              types, data &#8216;reasonableness&#8217; tests, etc). It also performs 
+              extensive file compatibility testing to ensure that the target archive 
+              file is compatible with the production file being purged. Should 
+              any compatibility problems be found, the purge or archive job is 
+              stopped and the user is notified.</p>
+            <p><strong>Is source code included for ARCTOOLS? </strong><br>
+              No.</p>
+            <p><strong>Are customised versions of ARCTOOLS available? </strong><br>
+              Custom modifications to the ARCTOOLS product can be arranged separately.</p>
+            <p><strong>How does ARCTOOLS help me keep track of my archived data? 
+              </strong><br>
+              For every purge and/or archive job run by ARCTOOLS, extensive audit 
+              trails are maintained. These audit trails include such things as 
+              the original file and library, the archive library, the number of 
+              records purged and/or archived, and the original request parameters 
+              (record selection tests, etc). Reports are included with ARCTOOLS 
+              to detail this audit trail data.</p>
+            <p><strong>If I archive my data and move it to tape, how will ARCTOOLS 
+              help me find it? </strong><br>
+              ARCTOOLS includes a utility to copy (or move) your archived data 
+              off to tape. Audit trail data is created regarding the copy or move 
+              to tape. Archive data can be copied to multiple tapes. The audit 
+              trail reports detail the tape backup information.</p>
+            <p><strong>Can ARCTOOLS help me keep my data current with respect 
+              to my packaged application software upgrades? </strong><br>
+              Quite possibly. If you archive your data consistently, then it is 
+              possible to restore all your archived data prior to a software version 
+              upgrade. If your software package includes conversion utilities, 
+              it may be possible for you to convert all your data (including your 
+              archived data), then re-purge the data after converting to the new 
+              version of the application software. Check with your application 
+              software vendor for advice on this approach.</p>
+            <p><strong>Can ARCTOOLS delete data that I want to keep? </strong><br>
+              ARCTOOLS does exactly what it&#8217;s told. Just like an RPG program, 
+              if you tell it to do something, it will do it. It is up to the user 
+              to be careful when submitting ARCTOOLS commands to ensure that the 
+              request is accurate. </p>
+            <p><strong>Can I use ARCTOOLS commands in a CL program that I write? 
+              </strong><br>
+              Some of the features can be used. You can automate the use of ARCTOOLS 
+              by building your own routine for submitting purge and archive commands. 
+              The PurgeWizard command can be built directly into a CL program. 
+              The RulesWizard and JoinWizard can be called from CL programs if 
+              the 'rules' (the file selections, record selection tests, etc) are 
+              set up ahead of time.</p>
+            <p><strong>Do I need to use journaling to use ARCTOOLS? </strong><br>
+              Journaling is required for the &#8216;add archiving to existing 
+              purge programs&#8217; feature (ARCDATA) of ARCTOOLS. The &#8216;purge 
+              without programming&#8217; and &#8216;purge and archive without 
+              programming&#8217; features of ARCTOOLS do not require journaling.</p>
+            <p>The ReorgWizard uses commitment control to ensure data integrity. 
+              This requires journaling. If your file is already journaled, great. 
+              If not, ReorgWizard will start journaling for the file at the start 
+              of the reorg and turn it off when it's finished.</p>
+            <p><strong>Will I need to run journaling all the time? </strong><br>
+              No. Journaling is only required if you are using the ARCDATA command. 
+              It is only required while your existing purge programs are being 
+              run. Utilities are included with ARCTOOLS to start and stop journaling.</p>
+            <p><strong>ReorgWizard will manage its own utilisation of journaling, 
+              if required.<br>
+              </strong> </p>
+            <p><font color="#EB1344"> </font> </p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr> 
+    <td bgcolor="#F2002B"><table width="100%" border="0" cellspacing="0" cellpadding="4">
+        <tr> 
+          <td colspan="2" class="footerbig">NewWorld Software Ltd, Regus House, 
+            Central Boulevard, Blythe Valley Park, Solihull, West Midlands, B90 
+            8AG<br>
+            Tel: 01564 711255 &#8226; Fax: 01564 711323 </td>
+        </tr>
+        <tr> 
+          <td class="footersmall">ReorgWizard&#8482; and ARCTOOLS/400&#8482; &copy;1996 
+            - 2003 DCSoftware, Inc. All rights reserved. iSeries&reg; and AS/400 
+            are registered trade marks of IBM.</td>
+          <td align="right" nowrap class="footerbig"><font color="#000000">&raquo;<font color="#FFFFFF"> 
+            </font></font><a href="mailto:info@newworld-software.com">info@newworld-software.com</a></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+<!-- End ImageReady Slices -->
+<p>&nbsp;</p></body>
+</html>

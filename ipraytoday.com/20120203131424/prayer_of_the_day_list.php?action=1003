@@ -1,0 +1,388 @@
+
+  <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Prayer Requests - Prayer of the Day</title>
+<meta name="description" content="I Pray Today is a Prayer Request Site bringing prayer needs to prayer warriors! Post a prayer request and have it viewed on the website and answered by others who generously pray for you" />
+<meta name="keywords" content="Prayer Requests, online prayers requests, Prayer Request, prayers" />
+<meta name="robots" content="index, follow" />
+<style type="text/css">
+<!--
+body,td,th { color: #300000; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px; }
+body { background-color: #000; margin: 0; }
+
+a:link { color: #000; text-decoration: none; }
+a:visited { text-decoration: none; color: #000; }
+a:hover { text-decoration: none; }
+a:active { text-decoration: none; }
+a.bodylink { color: #009; }
+
+.black1 { color: #000; font-size: 12px; text-decoration: underline; }
+a.black1:link { color: #000; text-decoration: underline }
+a.black1:visited { color: #000; text-decoration: underline }
+a.black1:active { color: #000; text-decoration: underline }
+a.black1:hover { color: #000; text-decoration: underline; }
+.style5 { font-size: 10 }
+.style6 { color: #FFFFFF }
+.style7 { font-size: 9px }
+.leftbar { background: url("images/leftbg.png") center no-repeat; text-align:center; }
+a.leftNav { font-family: Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; letter-spacing:-1px; }
+a.leftNav:hover { color: #ff0; text-decoration: none; }
+
+.STYLE8 { color: #000000; font-weight: bold; }
+a.STYLE9:link{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:hover{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:visited{color: #FF0000; text-decoration:none; font-weight:bold}
+.STYLE9 { color: #0000FF; font-weight: bold; }
+
+a.STYLE10:link{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:hover{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:visited{color: #0000ff; text-decoration:none; font-weight:bold}
+.STYLE10 { color: #0000ff; font-weight: bold; }
+//-->
+</style>
+<script type="text/javascript">
+<!--
+function MM_preloadImages() { //v3.0
+var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+var p,i,x; if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v6.0
+var i,img,nbArr,args=MM_nbGroup.arguments;
+if (event == "init" && args.length > 2) {
+if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+nbArr[nbArr.length] = img;
+for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = args[i+1];
+nbArr[nbArr.length] = img;
+} }
+} else if (event == "over") {
+document.MM_nbOver = nbArr = new Array();
+for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = (img.MM_dn && args[i+2]) ? args[i+2] : ((args[i+1])? args[i+1] : img.MM_up);
+nbArr[nbArr.length] = img;
+}
+} else if (event == "out" ) {
+for (i=0; i < document.MM_nbOver.length; i++) {
+img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+} else if (event == "down") {
+nbArr = document[grpName];
+if (nbArr)
+for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+document[grpName] = nbArr = new Array();
+for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = (args[i+1])? args[i+1] : img.MM_up;
+nbArr[nbArr.length] = img;
+} }
+}
+
+function checkEmail(obj) {
+	var checkEmail = /^\w+((-\w+)|(\.\w+))*\@[A-Za-z0-9]+((\.|-)[A-Za-z0-9]+)*\.[A-Za-z0-9]+$/;
+	if (checkEmail.test(obj.pp_email.value) == false) {
+		alert("Please enter a valid email address!");
+		obj.pp_email.value = "";
+		obj.pp_email.focus();
+		return false;
+	}
+}
+//-->
+</script>
+</head>
+<body>
+
+<table align="center" width="80%" cellpadding="3" cellspacing="3" border="0">
+  <tr>
+    <td><iframe width="100%" height="50" frameborder="0" scrolling="no" src="scripture.php"></iframe></td>
+  </tr>
+</table>
+
+<table width="932" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+  <tr><td>&nbsp;</td></tr>
+  <tr>
+    <td>
+      <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#FF1FFF">
+        <tr>
+          <td valign="top">
+            <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#2A1FFF">
+              <tr>
+                <td width="700"><img src="http://www.ipraytoday.com/imagesnew/HEADERprayofday.jpg" width="772" height="221" alt="prayers requests" /></td>
+              </tr>
+            </table>
+
+            <table width="772" border="0" align="center" bordercolor="#2A1FFF">
+              <tr>
+                <td width="190" valign="top">
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_1.jpg" width="190" height="366" border="0" usemap="#Map2"></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_2.jpg" width="190" height="85" border="0" usemap="#Map4" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_3.jpg" width="190" height="171" border="0" usemap="#Map5" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_4.jpg" width="190" height="83" border="0" usemap="#Map6" ></td>
+                    </tr>
+                  </table>
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_Blog.jpg" width="190" height="85" border="0" usemap="#Map3"></td>
+                    </tr>
+                  </table>
+
+                  
+
+                  <table align="center" border="0" cellpadding="0" cellspacing="0">
+                    <tr><td height="10"></td></tr>
+                    <tr>
+                      <td>
+                        
+						<script type="text/javascript">
+						<!--
+						google_ad_client = "pub-3658705219559863";
+						/* 120x600, åˆ›å»ºäºŽ 10-5-3 */
+						google_ad_slot = "9028936301";
+						google_ad_width = 120;
+						google_ad_height = 600;
+						//-->
+						</script>
+						<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+						</script>						
+						
+                      </td>
+                    </tr>
+                  </table>
+				  
+				  
+				  
+
+                  <table width="100" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td height="10" valign="top"></td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="574" valign="top">
+                  <table width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td valign="top" height="525"><div style="text-align:left;padding:10px;">
+<p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 30, 2010, 11:41 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Chasity Elder, 25-Years-Old</p>
+<p style="font-size:1.2em;text-align:justify;">Chatanooga, TN – Chasity Elder remains in critical condition after being burned in a house fire.  Chasity, who is six months pregnant, is being treated in the ICU at Erlanger Hospital for burns and severe smoke inhalation. We lift up Chasity in prayer and all those suffering from critical accidents on this day.  Pray for God’s healing presence on all involved.<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14835"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 30, 2010, 11:41 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Chasity Elder, 25-Years-Old</p>
+<p style="font-size:1.2em;text-align:justify;">Chatanooga, TN – Chasity Elder remains in critical condition after being burned in a house fire.  Chasity, who is six months pregnant, is being treated in the ICU at Erlanger Hospital for burns and severe smoke inhalation. We lift up Chasity in prayer and all those suffering from critical accidents on this day.  Pray for God’s healing presence on all involved.<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14834"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 26, 2010, 2:41 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Anna Mejia, 9-Years-Old</p>
+<p style="font-size:1.2em;text-align:justify;"><br />
+Allentown, PA – It is not known why Anna Mejia darted out into the street from between parked cars.  The 9 year-old was critically injured yesterday morning as she walked to Sheridan Elementary school. Lord, we ask that you provide this young girl and her family with who and what they need.  <br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14780"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 23, 2010, 2:40 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Susan Cloud, 41-Years-Old</p>
+<p style="font-size:1.2em;text-align:justify;">Brooklyn, NY – It is still unknown as to why Susan Cloud jumped off the Brooklyn Bridge shortly after the Brooklyn Bridge Park had its ribbon cutting ceremony.  It is miraculous that she survived this 120 foot drop in to the waters below.  Susan was pulled from the water by the NYPD Harbor cops.  She is in critical condition and is being treated at Bellevue Hospital.  As we trust in the power of God, Susan’s friends and family’s intentions remain focused on her complete recovery.<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14729"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 19, 2010, 8:50 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Ronny Tavarez, 27 Years-Old, Motorcycle Accident</p>
+<p style="font-size:1.2em;text-align:justify;">New York, NY – Ronny Tavarez was speeding on his motorcycle when a van turned into his path.  Tavarez slammed into the front quarter panel and sustained multiple internal injuries was left laying in the intersection after the driver fled.  He is being treated at New York Presbyterian for a broken hip, pelvis, a ruptured aorta and head injuries. Let us join Ronny’s family and friends in prayer.   Lord, you are the greatest physician.  We ask you to bless Tavarez as we remember Your mercy.  <br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14668"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 16, 2010, 8:47 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Jesse Crum Jr. - 3-Years-Old</p>
+<p style="font-size:1.2em;text-align:justify;">Amherst, OH -  — Jesse Crum Jr. has remained in critical condition for the last week after sustaining injuries while at home that left him with cranial bleeding and multiple bruises.  It is now known that this 3-year-old boy is brain-dead and will not survive.  Jesse is being kept alive on medical equipment until his organs can be harvested for donation.  Join us as we pray for Jesse and his family.<br />
+<br />
+For all those who carry heavy burdens of doubt and grief, may they feel the healing hand of God and may God’s perfect will be done in their lives.<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14626"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 12, 2010, 10:37 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Carolyn Bainco, 65-Years-Old</p>
+<p style="font-size:1.2em;text-align:justify;">Fort Lauderdale, FL – Carolyn Bianco was taken to Broward General Medical Center in critical condition with a life-threatening head injury.  She and a friend were crossing a busy street on Wednesday evening when a SUV hit them.  The driver did not stop and Carolyn’s friend Victoria Kirby suffered only minor injuries.   Lord, we ask you to grant healing where there is despair and send Carolyn who and what she needs.  <br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14575"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 9, 2010, 1:45 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Jessica Derosie, 20-Years-Old, Roll-Over Accident</p>
+<p style="font-size:1.2em;text-align:justify;">Liberty Lake, Wash. – Jessica Derosie was driving her vehicle on I-90 when she lost control of her car at speeds of around 100 miles per hour.  Derosie was not wearing a seatbelt at the time of the crash and was ejected from the vehicle when her car hit a cable barrier and rolled several times.  She is in very poor condition at Sacred Heart and is in need of our prayers.  Lord, we ask that you have mercy on the young woman. We entrust this petition to the tender heart of God, ever confident in His merciful love. <br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14529"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 3, 2010, 9:53 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Kristian Allie (15), Wanita Allie (13)</p>
+<p style="font-size:1.2em;text-align:justify;">MT. MORRIS, Michigan — A Mt. Morris police officer was responding to a call when his patrol car struck Kristian and Wanita Allie.  Kristian was pushing her wheelchair-bound mother at the time of the accident.  The two had been dressed in dark clothing and were walking along the side of the road because there were not sidewalks.  Kristian and Wanita are both in critical condition and being treated at separate hospitals.  Lord, help us better understand and accept why accidents like this happen.  We ask you to bless this mother and daughter as we place this petition in the tender care of Your mercy. <br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14450"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 2, 2010, 3:32 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Robby Mayasich</p>
+<p style="font-size:1.2em;text-align:justify;">Please pray for the safe passage of Robby Mayasich. Lord, we ask that you give his family healing and renewed strength on this day.  </p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14443"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">March 2, 2010, 12:36 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Robby Mayasich</p>
+<p style="font-size:1.2em;text-align:justify;">Phoenix, Arizona – Robby Mayasich, a Brophy College Prep Senior, was hit by a car over the weekend while participating in a running relay race (Ragnar Relay).  He was airlifted to St Joseph’s Hospital in Phoenix where he remains in critical condition.  The doctors have not given him a very good chance of recovery as he sustained such severe impact to the brain that it has almost fully compromised its ability to function.  Please pray for the comfort of Robby and his family at this time.  Lord, You are the great physician and nothing is impossible through you.  We ask you on this day for a miracle.  <br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=14440"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p>
+                      </div></td>
+                    </tr>
+                  </table>
+
+                  <!-- form name="pose_page" action="/post_page.php" method="post" onsubmit="return checkEmail(this);">
+                  <table align="center" width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td align="right">Email this Page: <input type="text" name="pp_email" /></td>
+                      <td align="left"><button type="submit" name="submit" style="background-color: #fff; border: 0;"><img src="http://www.ipraytoday.com/imagesnew/envelope.jpg" alt="Send" border="0" /></button></td>
+                    </tr>
+                  </table>
+                  </form -->
+
+                </td>
+              </tr>
+            </table>
+            <img src="http://www.ipraytoday.com/imagesnew/BannerBottom.jpg" width="773" height="59" border="0" usemap="#Map">
+            <table width="773" border="0" cellpadding="0" cellspacing="0">
+              <tr><td height="13"></td></tr>
+              <tr><td align="center" valign="top">
+                <a href="https://www.purpleletter.org/letters/gallery" target="_blank"><span style="font-size: 48px; line-height:70px; text-decoration:none; font-family: Arial, Helvetica, sans-serif;"><font style="color: #CCCCCC">Your Voice,</font>   Heard!</span>   Â <img height="77" src="http://ipraytoday.com/images/image001.jpg" width="171" align="baseline" border="0" /></a>
+				
+              </td></tr>
+            </table>
+          </td>
+
+          <td width="6"></td>
+
+          <td width="150" valign="top">
+            <!-- Add Right side adv. by Louis on Nov 27th, 2008 -->
+            <table align="center" width="122" cellpadding="0" cellspacing="0" border="0">
+              <!-- tr>
+                <td>
+                  <a href="http://www.cafepress.com/ipraytoday" target="_blank"><img alt="Prayerorist" src="http://www.ipraytoday.com/imagesnew/Shirt.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                  <a href="http://www.cafepress.com/StimulateIPT" target="_blank"><img alt="Obama stickers" src="http://www.ipraytoday.com/imagesnew/Stimulate.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr -->
+			  <tr>
+                <td>
+                  <a href="http://www.purpleletter.org/" target="_blank"><img alt="the purple letter" src="http://www.ipraytoday.com/imagesnew/PurpleLetter_WindowVinyl.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  <tr>
+                <td>
+                  <a href="http://genesispure.com/blessings/" target="_blank"><img alt="Healthy Fruit Drink" src="http://www.ipraytoday.com/imagesnew/banner-2.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  
+			  <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600,  10-5-3 */
+				google_ad_slot = "0336955789";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600, åˆ›å»ºäºŽ 10-5-4 */
+				google_ad_slot = "0052923073";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              
+            </table>
+            <!-- End Add -->
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+      <script type="text/javascript">
+      _uacct = "UA-2832391-1";
+      urchinTracker();
+      </script>
+      <!-- Start of StatCounter Code -->
+      <script type="text/javascript">
+      var sc_project=3495128;
+      var sc_invisible=1;
+      var sc_partition=33;
+      var sc_security="e984c322";
+      </script>
+      <script type="text/javascript" src="http://www.statcounter.com/counter/counter_xhtml.js"></script>
+      <noscript>
+      <div class="statcounter"><a href="http://www.statcounter.com/" target="_blank"><img class="statcounter" src="http://c34.statcounter.com/3495128/0/e984c322/1/" alt="free log" ></a></div>
+      </noscript>
+      <!-- End of StatCounter Code -->
+    </td>
+  </tr>
+</table>
+
+<map name="Map">
+  <area shape="rect" coords="45,21,156,40" alt="contact prayer request website" href="contact.php" />
+  <area shape="rect" coords="180,19,303,40" alt="terms of use" href="index1.php?page=privacypolicy" />
+  <area shape="rect" coords="326,19,452,38" alt="power of prayers" href="index1.php?page=testimonials" />
+  <area shape="rect" coords="478,20,653,40" alt="prayers reqeusts website mission" href="index1.php?page=mission" />
+  <area shape="rect" coords="677,22,727,39" alt="prayers requests news" href="index1.php?page=press" alt="" />
+</map>
+
+  <map name="Map3">
+  <area shape="rect" coords="66,27,128,68" alt="Prayer Request Blog" href="http://www.ipraytoday.com/blog" />
+</map>
+
+<map name="Map2">
+  <area shape="rect" coords="65,55,130,80" alt="Prayer Requests Home" href="prayer_of_the_day.php" />
+  <area shape="rect" coords="64,131,159,179" alt="request your prayer" href="needprayer.php" />
+  <area shape="rect" coords="62,215,160,260" alt="prayers request sanctuary" href="praynow.php" />
+  <area shape="rect" coords="63,301,149,347" alt="broadcast prayer request website" href="tellfriend.php" />
+</map>
+
+<map name="Map4">
+  <area shape="rect" coords="64,22,131,63" alt="prayer ideas" href="prayerideas.php" />
+</map>
+
+<map name="Map5">
+  <area shape="rect" coords="62,23,141,71" alt="prayer request gifts" href="gifts.php" />
+  <area shape="rect" coords="64,116,145,146" alt="prayer requests sign up" href="signup.php" />
+</map>
+
+<map name="Map6">
+  <area shape="rect" coords="61,21,141,62" alt="Today's Link" href="index1.php?page=todaylink" />
+</map>
+
+</body></html>

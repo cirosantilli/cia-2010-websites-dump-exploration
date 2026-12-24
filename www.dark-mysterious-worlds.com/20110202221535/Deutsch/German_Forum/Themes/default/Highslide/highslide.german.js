@@ -1,0 +1,25 @@
+// German language strings
+hs.lang = {
+loadingText : "Lade...",
+loadingTitle : "Lade Bild Title",
+focusTitle : "Anklicken um nach vorne zu holen",
+fullExpandTitle : "Bild in Originalgr&#246;&#223;e anzeigen",
+creditsText : "Powered by <i>Highslide JS</i>",
+creditsTitle : "Zur Highslide JS homepage",
+previousText : "Vorher",
+nextText : "N&#228;chster",
+moveText : "Move Text",
+closeText : "Schliessen",
+closeTitle : "Schliessen (Esc)",
+resizeTitle : "Bildgroesse aendern",
+playText : "Play Text",
+playTitle : "Starte Diashow",
+pauseText : "Pause",
+pauseTitle : "Pause Diashow",
+previousTitle : "Vorheriges Bild",
+nextTitle : "N&#228;chstes Bild",
+moveTitle : "Move Title",
+fullExpandText : "Ganzer Text",
+number: "Bild %1 von %2",
+restoreTitle : "Bild in urspruenglicher Groesse anzeigen"
+};

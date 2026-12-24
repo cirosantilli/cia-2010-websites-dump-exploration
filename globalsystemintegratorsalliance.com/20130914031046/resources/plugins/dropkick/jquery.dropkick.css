@@ -1,0 +1,104 @@
+.dk_container {
+	background: -webkit-gradient(linear, left top, left bottom, from(#fff), to(#ededed));
+	background: -moz-linear-gradient(top, #fff, #ededed);
+	background: -o-linear-gradient(top, #fff, #ededed);
+	background-color: #fefefe;
+	font:inherit;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	border-radius: 5px;
+}
+
+.dk_container:focus, .dk_container a {outline: 0;}
+
+.dk_container a {
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.dk_toggle {
+	background: url('arrows.png') no-repeat 95% center;
+	border: 1px solid #ccc;
+	color: #999;
+	padding: 7px 45px 7px 10px;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	border-radius: 5px;
+    -moz-box-shadow:rgba(0, 0, 0, .1) 0 1px 5px;
+    -webkit-box-shadow:rgba(0, 0, 0, .1) 0 1px 5px;
+	box-shadow:rgba(0, 0, 0, .1) 0 1px 5px;
+}
+
+.dk_open {z-index: 10;}
+
+.dk_options {
+	-moz-box-shadow:rgba(0, 0, 0, .2) 0 2px 8px;
+    -webkit-box-shadow:rgba(0, 0, 0, .2) 0 2px 8px;
+	box-shadow: rgba(0, 0, 0, .2) 0 2px 8px;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	border-radius: 5px;
+}
+
+.dk_options ul { margin: 0; }
+	
+.dk_options li a {
+	background-color:#fff;
+	color:#999;
+    border-top: 1px solid #ccc;
+    padding: 8px 10px;
+	outline:none;}
+
+.dk_options li:first-child a {border-top:none;}
+  
+.dk_options a:hover {
+    background-color: #ccc;
+    color: #fff;}
+
+/* Inner container for options, this is what makes the scrollbar possible. */
+.dk_options_inner {
+    border: 1px solid #ccc;
+    color: #999;
+    max-height: 250px;
+    border-radius: 0 0 5px 5px;
+    -moz-border-radius: 0 0 5px 5px;
+    -webkit-border-radius: 0 0 5px 5px;
+    z-index:20;
+}
+
+/* Set a max-height on the options inner */
+.dk_options_inner, .dk_touch .dk_options {max-height: 250px;}
+
+/***** Critical to the continued enjoyment of working dropdowns ******/
+
+.dk_container {
+    display: none;
+    position: relative;
+}
+  
+.dk_container a {outline: 0;}
+
+.dk_toggle {
+    display: -moz-inline-stack;
+    display: inline-block;
+    *display: inline;
+    position: relative;
+    zoom: 1;
+}
+
+.dk_open {position: relative;}
+.dk_open .dk_label {color: inherit;}
+
+.dk_options {
+    display: none;
+    margin-top: -1px;
+    position: absolute;
+    right: 0;
+    width: 100%;
+}
+  
+.dk_options a, .dk_options a:link, .dk_options a:visited, .dk_open .dk_options {display: block;}
+.dk_options_inner {overflow: auto; position: relative;}
+.dk_touch .dk_options {overflow: hidden;}
+.dk_touch .dk_options_inner {max-height: none;overflow: visible;}
+.dk_fouc select {position: relative; top: -99999em; visibility: hidden;}

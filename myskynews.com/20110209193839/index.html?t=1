@@ -1,0 +1,128 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "/dtd/html4/loose.dtd">
+<html>
+ <head>
+  <script type="text/javascript">
+
+
+function spacebarCheck(evt) {
+    evt = evt ? evt : window.event;
+    return evt.keyCode != 32;
+};
+
+function reactivateButton(elemTxt) {
+    elem = (document.getElementById) ? document.getElementById(elemTxt) 
+                                     : document.all[elemTxt];
+    elem.disabled = false;
+}
+
+function doClick(elem, timeoutSec, doSubmit) {
+    
+        
+
+    re = window["RegExp"] || eval("RegExp"); 
+    if(re && (!(new re("MSIE").test(window.navigator.userAgent)) ||
+        document.documentElement)) {
+
+        var theDate = new Date();
+
+        p = elem.parentNode;
+        while(p && p.nodeName != "FORM") {
+            p = p.parentNode;
+        };
+        elem.disabled = true;
+        elem.id = "submit_button";
+        setTimeout("reactivateButton(\"submit_button\");", 1000 * timeoutSec);
+        if (doSubmit) {
+            document.cookie="timestamp="+String(theDate.getTime() / 1000);
+            p.submit();
+        };
+    };
+}
+
+function getSubmitButton(elem) {
+    
+        
+
+    var i = 0;
+
+    if (elem.type == "submit") return elem;
+
+    for(i=0; i < elem.childNodes.length; i++) {
+        ret = getSubmitButton(elem.childNodes[i]);
+        if (ret) return ret;
+    };
+
+    return 0;
+}
+
+function checkTime() {
+    
+        
+
+
+    var search = "timestamp=";
+    var value = "";
+
+    re = window["RegExp"] || eval("RegExp"); 
+    if(re && (!(new re("MSIE").test(window.navigator.userAgent)) ||
+        document.documentElement)) {
+
+        var theDate = new Date();
+        var elem = document.body
+
+        elem = getSubmitButton(elem);
+ 
+        if (document.cookie.length > 0) {
+            offset = document.cookie.indexOf(search);
+            if (offset != -1) {
+                offset += search.length;
+                end = document.cookie.indexOf(";",offset); 
+                if (end == -1) end = document.cookie.length;
+                value = unescape(document.cookie.substring(offset, end));
+            };
+        };
+        if (elem && value != "") {
+            stime = parseInt(value) + 60;
+            diff = stime - (theDate.getTime() / 1000);
+            if (diff > 0) doClick(elem, diff, false);
+        };
+    };
+}
+
+function setInitialFocus(elem) {
+
+    
+        
+
+    var f,e,i;
+
+    if (! elem) {
+        if (document.forms.length > 0) {
+            f = document.forms[0];
+            for (i = 0; i < f.elements.length; i++) {
+                e = f.elements[i];
+                if (e.type.toLowerCase() == "text") {
+                    elem = e;
+                    break;
+                };
+            };
+        };
+    };
+
+    if (elem) {
+        elem.focus();
+    };
+};
+
+
+</script> </head>
+ <body onload="setInitialFocus();checkTime();">
+  <form method="post" action="https://myskynews.com/?cid=78fd&t=1">
+   <p align="center">
+    Promo Code: <input type="text" name="promo" size="20" maxlength="32" />
+    Location: <input type="text" name="pos" size="3" maxlength="32" />
+    <input type="submit" value="Submit" onClick="doClick(this,60,true);" onkeydown="return spacebarCheck(event);" />
+   </p>
+  </form>
+ </body>
+</html>

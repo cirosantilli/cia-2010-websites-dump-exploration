@@ -1,0 +1,36 @@
+// JavaScript Document
+////////////////////////////////////////////////////////////////////////////////////////////
+
+// ID OF IMAGE, PATH UP TO WHERE IT CHANGES, THE CHANGE IN NAME (I.E. 'up' or 'down'), Extension of the image.... simple! 
+
+function changeImage(objWhat, strPathToImageBeforeStatus, strStatus, strExtension)
+	{
+	        var $this = jQuery('#'+objWhat);	        
+	        if ($this==null)  { return; }	        	        
+	        $this.iunfixpng();
+			$this.attr('src',strPathToImageBeforeStatus + strStatus + "." + strExtension);
+			$this.ifixpng();
+	}
+	
+
+function fnSubmitForm(strWhat)
+	{
+	document.getElementById(strWhat).submit();
+	}
+	
+
+function changeTDBG(objTD, strStatus)
+	{
+	if(strStatus == "over")
+		{	
+		document.getElementById(objTD.id).style.backgroundImage = "url('/gmf/assets/png/premier_over2.gif')";
+		document.getElementById(objTD.id).style.backgroundRepeat = "no-repeat";
+		}
+	else
+		{
+		document.getElementById(objTD.id).style.backgroundImage = "url('/gmf/assets/png/blank.png')";
+		}	
+	}
+	
+
+//**************************************************PHOTOFLOW****************************************************************

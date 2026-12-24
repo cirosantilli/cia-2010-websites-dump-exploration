@@ -1,0 +1,228 @@
+<html>
+	<head>
+		<title>Member Login</title>
+		<meta content="no-cache" http-equiv="pragma"/>
+		<!-- 
+		<meta content="no-cache" http-equiv="cache-control"/>
+		 -->
+		<meta content="private" http-equiv="cache-control"/>
+		<meta content="0" http-equiv="expires"/>
+		<meta content="The Source for Honest Automotive Estimates. Never be overcharged for auto repairs again." http-equiv="description"/>
+
+		<link rel="stylesheet"
+			href="/css/main_hae.css" />
+		<link rel="shortcut icon"
+			href="/images/favicon.ico"
+			type="image/x-icon" />
+		 <script type="text/javascript"  
+				src="/js/jquery-1.2.6.min.js">/*jq*/</script>
+		
+				<script language='JavaScript' type='text/javascript' src='http://oxa.honestautoestimates.com/adx.js'>/*oxad*/</script>
+			
+		
+<meta content="main" name="layout"/>
+
+<style type='text/css' media='screen'>
+#login {
+	margin:15px 0px; padding:0px;
+	text-align:center;
+}
+#login .inner {
+	width:300px;
+	margin:0px auto;
+	text-align:left;
+	padding:10px;
+	background-color:#EEF;
+}
+#login .inner .fheader {
+	padding:4px;margin:3px 0px 3px 0;color:#2e3741;font-size:14px;font-weight:bold;
+}
+#login .inner .cssform p {
+	clear: left;
+	margin: 0;
+	padding: 5px 0 8px 0;
+	padding-left: 105px;
+	
+	margin-bottom: 10px;
+	height: 1%;
+}
+#login .inner .cssform input[type='text'] {
+	width: 120px;
+}
+#login .inner .cssform label {
+	font-weight: bold;
+	float: left;
+	margin-left: -105px;
+	width: 120px;
+}
+#login .inner .login_message {color:red;}
+#login .inner .text_ {width:120px;}
+#login .inner .chk {height:12px;}
+</style>
+
+
+		<script type="text/javascript">
+			$(document).ready(function() {
+			 	if(document.getElementById("raddoff") != null){
+			 		$("#right_content").remove();
+			 	}
+			 	
+			});
+		</script>
+		<script type="text/javascript" src="/js/application.js"></script>
+
+	</head>
+	<body>
+		<div id="main">
+		<div id="logo"></div>
+		<div id="infinity"></div>
+		
+			<div id="nav">
+				<ul>
+					<li>
+						<a href="/">Home</a>
+					</li>
+					&nbsp;|&nbsp;
+					<li>
+						 <span id="nav_startest"><a href="http://www.honestautoestimates.com/estimate/">Start Verified Estimate</a> </span>
+					</li>
+					&nbsp;|&nbsp;
+					<li>
+						<a href="/aboutus.html">About Us</a>
+					</li>
+					&nbsp;|&nbsp;
+					<li>
+						<a href="/faq.html">FAQ</a>
+					</li>
+					&nbsp;|&nbsp;
+					<li>
+						<a href="/contactus.html">Contact Us</a>
+					</li>
+					&nbsp;|&nbsp;
+					<li>
+						<a href="http://blog.honestautoestimates.com">Blog</a>
+					</li>
+					&nbsp;|&nbsp;
+					<li>
+						<a href="http://honestautoestimates.com/ur">Member Log In</a>
+					</li>
+				</ul>
+			</div>
+			<div id="main_content">
+				
+	<div id='login'>
+		<div class='inner'>
+			
+			<div class='fheader'>Please Login.. or <a href="../register">Register</a></div>
+			<form action='/j_spring_security_check' method='POST' id='loginForm' class='cssform'>
+				<p>
+					<label for='j_username'>Email Address</label>
+					<input type='text' class='text_' name='j_username' id='j_username' value='' />
+				</p>
+				<p>
+					<label for='j_password'>Password</label>
+					<input type='password' class='text_' name='j_password' id='j_password' />
+				</p>
+				<p>
+					<label for='remember_me'>Remember me</label>
+					<input type='checkbox' class='chk' name='_spring_security_remember_me' id='remember_me'
+					 />
+				</p>
+				<p>
+					<input type='submit' value='Login' />
+				</p>
+				<a href="recover.gsp">Forgot Password?</a>
+			</form>
+		</div>
+	</div>
+<script type='text/javascript'>
+<!--
+(function(){
+	document.forms['loginForm'].elements['j_username'].focus();
+})();
+// -->
+</script>
+
+
+				<div id="addlower" class="addText" style="margin-top: 2%">
+					
+				<div id="zone1">
+				<script language='JavaScript' type='text/javascript'>
+				<!--
+				   if (!document.phpAds_used) document.phpAds_used = ',';
+				   phpAds_random = new String (Math.random()); phpAds_random = phpAds_random.substring(2,11);
+				   
+				   document.write ("<" + "script language='JavaScript' type='text/javascript' src='");
+				   document.write ("http://oxa.honestautoestimates.com/adjs.php?n=" + phpAds_random);
+				   document.write ("&amp;what=zone:1&amp;withText=1");
+				   document.write ("&amp;exclude=" + document.phpAds_used);
+				   if (document.referrer)
+				      document.write ("&amp;referer=" + escape(document.referrer));
+				   document.write ("'><" + "/script>");
+				//-->
+				</script><noscript><a href='http://oxa.honestautoestimates.com/adclick.php?n=a888d88e' target='_blank'><img src='http://oxa.honestautoestimates.com/adview.php?what=zone:1&amp;n=a888d88e' border='0' alt=''></a></noscript>
+				
+				</div>
+			   
+				</div>
+
+				<div id="footer">
+					<hr />
+					Copyright &#169; 2008 by Honestautoestimates.com Inc. |
+					<a href="/jobs.html">Jobs</a>
+					 | <a href="/fleet.html">Fleet Services</a>
+					 | <a href="/register/index">Become a Verified Shop</a>
+					
+				</div>
+			</div>
+			<div id="left_content">
+
+			</div>
+
+			<div id="right_content" class="addText">
+				
+			<div id="zone2">
+			<script language='JavaScript' type='text/javascript'>
+			<!--
+			   if (!document.phpAds_used) document.phpAds_used = ',';
+			   phpAds_random = new String (Math.random()); phpAds_random = phpAds_random.substring(2,11);
+			   
+			   document.write ("<" + "script language='JavaScript' type='text/javascript' src='");
+			   document.write ("http://oxa.honestautoestimates.com/adjs.php?n=" + phpAds_random);
+			   document.write ("&amp;what=zone:2&amp;withText=1");
+			   document.write ("&amp;exclude=" + document.phpAds_used);
+			   if (document.referrer)
+			      document.write ("&amp;referer=" + escape(document.referrer));
+			   document.write ("'><" + "/script>");
+			//-->
+			</script><noscript><a href='http://oxa.honestautoestimates.com/adclick.php?n=aff3f366' target='_blank'><img src='http://oxa.honestautoestimates.com/adview.php?what=zone:2&amp;n=aff3f366' border='0' alt=''></a></noscript>
+			
+			</div>
+			
+				
+			<div id="zone3">
+			<script language='JavaScript' type='text/javascript'>
+			<!--
+			   if (!document.phpAds_used) document.phpAds_used = ',';
+			   phpAds_random = new String (Math.random()); phpAds_random = phpAds_random.substring(2,11);
+			   
+			   document.write ("<" + "script language='JavaScript' type='text/javascript' src='");
+			   document.write ("http://oxa.honestautoestimates.com/adjs.php?n=" + phpAds_random);
+			   document.write ("&amp;what=zone:3&amp;withText=1");
+			   document.write ("&amp;exclude=" + document.phpAds_used);
+			   if (document.referrer)
+			      document.write ("&amp;referer=" + escape(document.referrer));
+			   document.write ("'><" + "/script>");
+			//-->
+			</script><noscript><a href='http://oxa.honestautoestimates.com/adclick.php?n=af38a25b' target='_blank'><img src='http://oxa.honestautoestimates.com/adview.php?what=zone:3&amp;n=af38a25b' border='0' alt=''></a></noscript>
+			
+			</div>
+			
+			</div>
+
+		</div>
+
+		<script type="text/javascript">var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));</script><script type="text/javascript">var pageTracker = _gat._getTracker("UA-4080885-1");pageTracker._initData();pageTracker._trackPageview();</script>
+
+	</body>
+</html>

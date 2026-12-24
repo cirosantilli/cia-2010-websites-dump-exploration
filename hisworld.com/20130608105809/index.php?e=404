@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>hisworld.com</title>
+<link rel="stylesheet" href="http://picturemapping.com/caf-themes/parking-templates-new/desktop/css/style.css" ;/>
+
+<script type="text/javascript"
+	src="http://www.google.com/adsense/domains/caf.js"></script>
+<script type="text/javascript">
+
+//    var seto;
+    var caf_params = {"click_url":"http:\/\/hisworld.com\/tracking\/click-track.php","adtest":"off","images_path":"http:\/\/picturemapping.com\/caf-themes\/parking-templates-new\/desktop\/images\/","google_img_path":"http:\/\/afs.googleusercontent.com\/dp-sphere\/parking-templates-new_","base_url":"http:\/\/hisworld.com\/search.php"};
+    var channel = {"ADULT_AFD":"000804,000006,100015","AFS":"000804,000006,100004","AFD":"000804,100014,000006","ADULT_AFS":"000804,100000,000006"};
+    var pubid = {"ADULT_AFD":"ca-dp-sphere10_3ph_adult_js","AFS":"dp-sphere_js","ADULT_AFS":"dp-sphere-adult3_js","AFD":"ca-dp-sphere_related_xml"};
+    var general_settings = {"GENERAL_SETTINGS":{"drid":"as-drid-2498933931669728"}};
+    var general = general_settings.GENERAL_SETTINGS;
+    var terms = '';
+    if('landing' != 'noads') {
+    var optimizeTerms = true;
+    var rsnumber ='10';
+    }
+    var bdf = 'Y';
+    var page = 'landing';
+    var not_in_plc = true;
+
+    // pageLoadCallback [start]
+    function pageCallback(requestAccepted, status) {
+        var is_adult = (undefined != status.adult && true == status.adult) ? true : false;
+
+        if (!requestAccepted) {
+            if (undefined != status.faillisted && true == status.faillisted) {
+                not_in_plc = false;
+                var data = {'type':'FAILLISTED','reason':status.faillist_reason,'domain_name':'hisworld.com'};
+                data = 'data=' + JSON.stringify(data);
+                sendRequest('GET', '/tracking/gadbad.php', data, false, zholResponse, null, 'text', 30);
+                return;
+            }
+
+            if (undefined != status.needsreview && true == status.needsreview) {
+                not_in_plc = false;
+                var data = {'type':'NEEDSREVIEW','reason':'Need to review the domain','domain_name':'hisworld.com'};
+                data = 'data=' + JSON.stringify(data);
+                sendRequest('GET', '/tracking/gadbad.php', data, false, zholResponse, null, 'text', 30);
+                return;
+            }
+
+            if ((undefined != status.error_code && status.error_code > 0) || (undefined != status.blocked && true == status.blocked)) {
+                not_in_plc = false;
+                var data = {'type':'BLOCKED','reason':'Error code: '+status.error_code,'domain_name':'hisworld.com'};
+                data = 'data=' + JSON.stringify(data);
+                sendRequest('GET', '/tracking/gadbad.php', data, false, zholResponse, null, 'text', 30);
+                return;
+            }
+        }
+        else {
+            if ('landing' == page) {
+                if ('N' == bdf && true == is_adult) {
+                    window.location = '/index.php?a=1&fna=1';
+                }
+                else if ('Y' == bdf && !is_adult) {
+                    window.location = '/index.php?na=1&fa=1';
+                }
+            }
+        } // else
+        document.body.style.visibility = 'visible';
+//        clearTimeout(seto);
+    };
+    // pageLoadCallback [end]
+
+
+    function showAds(ads,adsLoaded) {
+        if (!adsLoaded && not_in_plc) {
+            var qs = '';
+//    seto = setTimeout(function() {alerm('setTimeout');showAds(false,status);}, 5000);
+            if ('Y' == bdf) { qs = '?a=1'; }
+            window.location = '/noads.php' + qs;
+        }
+    };
+
+    function zholResponse(response) {
+        window.location = 'http://toptrafficsource.com/?domain=hisworld.com';
+        return;
+    }
+    </script>
+</head>
+<body style="visibility: hidden;">
+	<noscript>
+		<meta http-equiv="refresh"
+			content="0;url=http://toptrafficsource.com/?domain=hisworld.com">
+	</noscript>   	 <div class="form-cont">
+  <fieldset>
+  <div class="center">&nbsp;</div>
+  
+  </fieldset>
+</div>
+<div class="header">
+  <fieldset>
+  <h1>
+  <a href="/">
+  hisworld.com  </a>
+  </h1>
+  <div id="searchbox_header">
+ 	 	 </div>
+  
+  </fieldset>
+</div> 	 		 <div class="content">
+  <fieldset>
+   <div class="right"> 	    
+ 	    <div id="rs" class="twoRelatedCol">
+ 	    </div>
+</div>
+  <div class="center">
+    <div class="border">
+    <div id="ads" class="border"></div>
+        <script text="text/javascript">
+          var domain = caf_params.base_url + '?caf&partner_param=param';
+          var bullet_img = caf_params.images_path + 'bullet.gif';
+
+          var pageOptions = {
+            // Required params.
+            'pubId' :  pubid.AFD,
+            'channel' : channel.AFD,
+            'domainRegistrant' :  general.drid,
+            'resultsPageBaseUrl' : domain,
+            // Optional params.
+//            'fontFamily' : 'verdana',
+            'kw' : '',
+            'hl' : 'en',
+           'terms' : terms,
+            'optimizeTerms' : optimizeTerms,
+//            'maxTermLength' : 4000,
+            'adtest' : caf_params.adtest,
+           'clicktrackUrl' : caf_params.click_url,            
+            'pageLoadedCallback' : function(requestAccepted, status) {
+              // Show whole page after CAF ads come back.
+
+              if (!requestAccepted) {
+                // Handle blocked requests, for example backfill with other ads.
+                 console.log(status.error_code);
+                 window.location = '/';
+              }
+              else {
+                  if (undefined != status.adult && true == status.adult) {
+                      window.location = '/index.php?a=1';
+                  }
+                  else {
+                      document.body.style.visibility = 'visible';
+                      doAjax('/tracking/index', status, function() {});
+                  }
+              }
+            }
+          };
+
+          var adblock1 = {
+        		// Required params.
+       	 	 		            'container' : 'ads',
+       	 	 		            'type' : 'ads',
+       	 	 		            // Optional params.
+       	 	 		            'fontFamily' : 'arial',
+       	 	 		            'linkTarget' : '_blank',
+       	 	 		            'colorBackground' :'transparent',
+       	 	 		//            'rolloverLinkBold' : true,
+       	 	 		       //     'adIconPageUrl' : 'http://dmcdn.216mall.com/caf-themes/hundjob-95/images/arrow1.png',
+       	 	 		            //'adIconPageWidth' : 10,
+       	 	 		         //   'adIconPageHeight' : 10,
+       	 	 		            'titleBold':true,
+       	 	 		            'fontSizeTitle' : 20,
+       	 	 		            'fontSizeAttribution' :13,
+       	 	 		            'fontSizeDescription' : 16,
+       	 	 		           // 'attributionText' : 'Sponsored Ads',
+       	 	 		            'lineHeightTitle' : 22,
+       	 	 		       //    'lineHeightDescription' : 17,
+       	 	 		        //    'lineHeightDomainLink' : 17,
+       	 	 		            'colorTitleLink' : '#1122CC',
+       	 	 		            'colorText' : '#000000',
+       	 	 		            'lines' : 3,
+       	 	 		            'fontSizeDomainLink' : 16,
+       	 	 		           // 'colorDomainLink' : '#009933',
+       	 	 		 'adLoadedCallback' : function(ads,adsLoaded) {
+       	 	 		  if(!adsLoaded){
+       	 	 		
+       	 	 		 document.location.href = '../noads';
+       	 	 	  }
+       	 	 		  },
+       	 	 		            //'noTitleUnderline' : true,
+       	 	 		            'verticalSpacing' : 15,
+       	 	 		            'number' : 10,
+       	 	 		//            'attributionText' : 'Ads',
+       	 	 		            'colorAttribution' : '#7B7F7E',
+       	 	 		            'fontSizeAttribution' : 12,
+       	 	 		            'attributionBold': false,
+       	 	 		            'fontFamilyAttribution' : 'arial',
+          };
+
+          var searchboxBlockHeader = {
+       	 	 		            // Required params.
+       	 	 	            'container' : 'searchbox_header',
+       	 	 	           'type' : 'searchbox',
+       	 	 	         // 'colorSearchButton' : '#732E67',
+       	 	 	         // 'colorSearchButtonText' : '#FFF',
+       	 	 		//            'hideSearchButtonBorder' : true,
+       	 	 		//            'hideSearchInputBorder' : true,
+       	 	 		            'fontSizeSearchInput' : 13,
+       	 	 		            'fontSizeSearchButton' : 12
+       	 	 	           };
+           var searchboxBlockFooter = {
+            // Required params.
+            'container' : 'searchbox_footer',
+            'type' : 'searchbox',
+//            'hideSearchButtonBorder' : true,
+//            'hideSearchInputBorder' : true,
+            'fontSizeSearchInput' : 13,
+            'fontSizeSearchButton' : 12
+           };
+
+          var rsblock = {
+        		// Required params.
+       	 	 		            'container' : 'rs',
+       	 	 	            'type' : 'relatedsearch',
+       	 	 		            // Optional params.
+       	 	 	            'number' : rsnumber,
+       	 	 		          // 'rolloverLinkColor' : '#00000',
+       	 	 	            'fontSizeTitle' : 16,
+       	 	 	            'colorTitleLink' : '#1122CC',
+       	 	 		            'noTitleUnderline' : true,
+       	 	 		        //    'adIconPageUrl' : 'http://dmcdn.216mall.com/caf-themes/hundjob-95/images/arrow1.png',
+       	 	 	            'adIconPageWidth' : 10,
+       	 	 		            'adIconPageHeight' : 10,
+       	 	 	            //'clicktrackUrl' : 'http://www.mamtacaf.com/click/bullet.gif',
+       	 	 		            'colorBackground' : 'transparent',
+       	 	 		//            'attributionText' : 'Ads',
+       	 	 		            'colorAttribution' : '#7B7F7E',
+       	 	 		            'fontSizeAttribution' : 13,
+       	 	 	            'attributionBold': false,
+       	 	 		            'fontFamilyAttribution' : 'Arial'
+       	 	 		//            'verticalSpacing' : 2
+          };
+
+          new google.ads.domains.Caf(pageOptions, adblock1, searchboxBlockHeader, searchboxBlockFooter, rsblock);
+
+</script>      </div>
+  </div>
+  </fieldset>
+</div>
+ <div class="footer">
+  <fieldset>
+  <div id="searchbox_footer">
+ 	 	 </div>  
+  <a href="privacy-policy.php" class="" target="_blank">Privacy Policy</a> <a target="_blank" class="advertise" href="http://advertise-buydomain.com/advertise.php">Advertise</a> <a target="_blank" class="buydomain" href="http://advertise-buydomain.com/buydomain.php">Buy this Domain</a>  
+  </fieldset>
+</div>
+ 	 	 	 	 
+ 	     <script type="text/javascript">
+    function createXMLHttpRequest() {
+        try { return new ActiveXObject('Msxml2.XMLHTTP'); } catch(e) {}
+        try { return new ActiveXObject('Microsoft.XMLHTTP'); } catch(e) {}
+        try { return new XMLHttpRequest(); } catch(e) {}
+        return null;
+    }
+
+    function sendRequest(mode, url, args, async, callback, cArgs, resp_type, timeout) {
+        // create object
+        var http_request = createXMLHttpRequest();
+
+        // object creation fail?
+        if (! http_request) {
+            alerm("Error: unable to create httpRequest object");
+            return false;
+        }
+
+        // if GET with arguments append query string to url
+        if ('GET' == mode && args.length ) {url += '?' + args;}
+
+        // establish connection
+        http_request.open(mode, url, async);
+
+        // boolean timedOut; start out true
+        // the response handler sets to false on success
+        var timedOut = true;
+
+        // create a timer to check the value of timedOut in (timeout) seconds;
+        // if timedOut is true, abort the request and clean up
+        setTimeout( function() {
+            // timedOut true?
+            if (timedOut) {
+                http_request.abort(); // abort request
+                alerm("Error: ajax request timed out");
+            }
+            // nullify httpRequest
+            http_request = null;
+        }, timeout * 1000 );
+
+        // if POST, set necessary request headers
+        if ('POST' == mode) {
+            http_request.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+            http_request.setRequestHeader('Content-Length', args.length);
+        }
+
+        // assign callback method via anonymous function
+        http_request.onreadystatechange = function() {
+            try {
+                // response ready?
+                if ( http_request.readyState == 4 ) {
+                    // request successful?
+                    if ( http_request.status == 200 ) {
+                        // set timedOut to false
+                        timedOut = false;
+                        // set response
+                        var response = resp_type == 'xml' ?
+                            http_request.responseXML :
+                            http_request.responseText;
+                        // pass to callback method
+                        cArgs != null ?
+                            callback(response, cArgs) :
+                            callback(response);
+                    }
+                }
+            } catch(e) { alerm("Error: communication exception"); }
+        };
+        // send request
+        http_request.send(args);
+    }
+
+//    function isMobile() {
+//        var mobile = false;
+//        if (navigator.userAgent.match(/(iphone|android|blackberry|ipod|opera mini|symbian|webos)/i)) {
+//          mobile = true;
+//        }
+//        return mobile;
+//    }
+
+    function doAjax(url, data, callback_function, method, data_type, async) {
+        return;
+    }
+
+    // Generic function to show Alert Messages
+    var alerm = function(msg) {
+        //alert('ALERT:' + msg); //disable on prod
+        console.log(msg);
+    };
+    </script>
+    </body>
+</html>

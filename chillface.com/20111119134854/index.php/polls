@@ -1,0 +1,393 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" dir="ltr">
+<head>
+  <base href="http://chillface.com/" />
+
+  
+    
+
+      <title>Chillface - Connecting people with friends and families</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="Content-Language" content="en-US" />
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<link rel="icon" href="fmbutton/images/chill_1.png" type="image/png">
+
+      <link href="/application/css.php?request=application/themes/bamboo/theme.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/favicon.ico" rel="favicon" type="image/x-icon" />
+<link href="application/modules/Socialdna/externals/scripts/moofacebox/moofacebox.css" media="screen" rel="stylesheet" type="text/css" />
+  
+
+    
+    <script type="text/javascript">
+      </script>
+  
+  <script type="text/javascript" src="/externals/mootools/mootools-1.2.4-core-yc.js"></script>
+<script type="text/javascript" src="/externals/mootools/mootools-1.2.4.4-more-yc.js"></script>
+<script type="text/javascript" src="/externals/chootools/chootools.js"></script>
+<script type="text/javascript" src="/application/modules/Core/externals/scripts/core.js"></script>
+<script type="text/javascript" src="/application/modules/User/externals/scripts/core.js"></script>
+<script type="text/javascript" src="/externals/smoothbox/smoothbox4.js"></script>
+<script type="text/javascript">
+    //<![CDATA[
+
+    en4.orientation = 'ltr';
+
+    en4.core.language.setLocale('en');
+
+    Date.setServerOffset('Sat, 19 Nov 2011 13:48:56 +0000');
+
+    en4.core.loader = new Element('img', {src: 'application/modules/Core/externals/images/loading.gif'});
+    
+    en4.core.setBaseUrl('/index.php/');
+
+            if( false ) {
+      en4.core.dloader.attach();
+    }
+        //]]>
+</script>
+<script type="text/javascript">
+    //<![CDATA[
+en4.core.language.addData({"now":"now","in a few seconds":"in a few seconds","a few seconds ago":"a few seconds ago","%s minute ago":["%s minute ago","%s minutes ago"],"in %s minute":["in %s minute","in %s minutes"],"%s hour ago":["%s hour ago","%s hours ago"],"in %s hour":["in %s hour","in %s hours"],"%s at %s":"%s at %s"});    //]]>
+</script>
+<script type="text/javascript" src="application/modules/Activity/externals/scripts/core.js"></script>
+<script type="text/javascript" src="application/modules/Semods/externals/scripts/semods.js"></script>
+<script type="text/javascript" src="application/modules/Socialdna/externals/scripts/socialdna.js"></script>
+<script type="text/javascript" src="application/modules/Socialdna/externals/scripts/moofacebox/moofacebox.js"></script>
+<style type="text/css">
+#top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  width: 100%;
+  height: 23px;
+}
+
+* html #top-bar {
+  position: absolute;
+}
+
+#topbar-inner {
+  height: 14px;
+  background: #bbb;
+}
+
+* html #topbar-inner {
+  margin-right: 17px;
+}
+
+</style>
+</head>
+<body id="global_page_poll-index-browse">
+ <div id="top-bar"> 
+  <div id="topbar-inner">
+  <object type="application/x-shockwave-flash" width="100%" height="20"
+data="fmbutton/ltplayer/pl_chill/chill_pad/chill_pad.swf?playlist_url=fmbutton/mp_pplayer/u_playlists/mmzzziccdduu/mainchillrad.xml?&autoplay=false&autoresume=1&shuffle=1&">
+<param name="movie" 
+value="fmbutton/ltplayer/pl_chill/chill_pad/cill_pad.swf?playlist_url=fmbutton/mp_pplayer/u_playlists/mmzzziccdduu/mainchillrad.xml?&autoplay=false&autoresume=1&shuffle=1&" />
+</object>
+  
+  </div>
+</div>
+ 
+ 
+ 
+ <div id="global_header">
+    <div class="layout_page_header">
+<div class="generic_layout_container layout_main">
+<div class="generic_layout_container layout_core_menu_mini">
+<div id='core_menu_mini_menu'>
+    <ul>
+              <li><a  href="/index.php/login">Sign In</a></li>
+           <li><a  href="/index.php/signup">Sign Up</a></li>
+             </ul>
+</div>
+
+
+<script type='text/javascript'>
+  var notificationUpdater;
+
+  en4.core.runonce.add(function(){
+    new OverText($('global_search_field'), {
+      poll: true,
+      pollInterval: 500,
+      positionOptions: {
+        position: ( en4.orientation == 'rtl' ? 'upperRight' : 'upperLeft' ),
+        edge: ( en4.orientation == 'rtl' ? 'upperRight' : 'upperLeft' ),
+        offset: {
+          x: ( en4.orientation == 'rtl' ? -4 : 4 ),
+          y: 2
+        }
+      }
+    });
+
+    if($('notifications_markread_link')){
+      $('notifications_markread_link').addEvent('click', function() {
+        //$('notifications_markread').setStyle('display', 'none');
+        en4.activity.hideNotifications('0 Updates');
+      });
+    }
+
+      });
+
+
+  var toggleUpdatesPulldown = function(event, element, user_id) {
+    if( element.className=='updates_pulldown' ) {
+      element.className= 'updates_pulldown_active';
+      showNotifications();
+    } else {
+      element.className='updates_pulldown';
+    }
+  }
+
+  var showNotifications = function() {
+    en4.activity.updateNotifications();
+    new Request.HTML({
+      'url' : en4.core.baseUrl + 'activity/notifications/pulldown',
+      'data' : {
+        'format' : 'html',
+        'page' : 1
+      },
+      'onComplete' : function(responseTree, responseElements, responseHTML, responseJavaScript) {
+
+        if(responseHTML){
+          // hide loading icon
+          if($('notifications_loading')) $('notifications_loading').setStyle('display', 'none');
+
+          $('notifications_menu').innerHTML = responseHTML;
+          $('notifications_menu').addEvent('click', function(event){
+            event.stop(); //Prevents the browser from following the link.
+
+            var current_link = event.target;
+            var notification_li = $(current_link).getParent('li');
+
+            // if this is true, then the user clicked on the li element itself
+            if (notification_li.id == 'core_menu_mini_menu_update') notification_li = current_link;
+
+            var forward_link;
+            if(current_link.get('href')){
+              forward_link = current_link.get('href');
+            }
+            else{
+              forward_link = $(current_link).getElements('a:last-child').get('href');
+            }
+
+            if(notification_li.get('class')=='notifications_unread'){
+              notification_li.removeClass('notifications_unread');
+              en4.core.request.send(new Request.JSON({
+                url : en4.core.baseUrl + 'activity/notifications/markread',
+                data : {
+                  format     : 'json',
+                  'actionid' : notification_li.get('value')
+                },
+                onSuccess : window.location = forward_link
+              }));
+            }
+            else window.location = forward_link;
+          });
+        }
+        else $('notifications_loading').innerHTML = 'You have no new updates.';
+      }
+    }).send();
+  };
+
+  /*
+  function focusSearch() {
+    if(document.getElementById('global_search_field').value == 'Search') {
+      document.getElementById('global_search_field').value = '';
+      document.getElementById('global_search_field').className = 'text';
+    }
+  }
+  function blurSearch() {
+    if(document.getElementById('global_search_field').value == '') {
+      document.getElementById('global_search_field').value = 'Search';
+      document.getElementById('global_search_field').className = 'text suggested';
+    }
+  }
+  */
+</script></div>
+
+<div class="generic_layout_container layout_core_menu_logo"><a href="index.php/members/home"><img src="fmbutton/images/chill_3c.jpg" align="middle" /></a>
+<a  href="/index.php/"></a></div>
+
+<div class="generic_layout_container layout_core_menu_main">
+<ul class="navigation">
+    <li>
+        <a class="menu_core_main core_main_home" href="/index.php/">Home</a>
+    </li>
+    <li>
+        <a class="menu_core_main core_main_album" href="/index.php/albums">Albums</a>
+    </li>
+    <li class="active">
+        <a class="menu_core_main core_main_poll" href="/index.php/polls">Polls</a>
+    </li>
+</ul></div>
+</div>
+</div>
+  </div>
+  <div id='global_wrapper'>
+    <div id='global_content'>
+            
+<div class="headline">
+  <h2>
+    Polls  </h2>
+  <div class="tabs">
+    <ul class="navigation">
+    <li class="active">
+        <a class="menu_poll_main poll_main_browse" href="/index.php/polls">Browse Polls</a>
+    </li>
+</ul>  </div>
+</div>
+
+<script type="text/javascript">
+  var searchPolls = function() {
+    $('filter_form').submit();
+  }
+</script>
+
+<div class='layout_right'>
+  <form id="filter_form" class="global_form_box" method="get" action="/index.php/polls"><div><div><div class="form-elements">
+<div id="search-wrapper" class="form-wrapper"><div id="search-label" class="form-label"><label for="search" class="optional">Search Polls:</label></div>
+<div id="search-element" class="form-element">
+<input type="text" name="search" id="search" value="" /></div></div>
+<div id="show-wrapper" class="form-wrapper"><div id="show-label" class="form-label"><label for="show" class="optional">Show</label></div>
+<div id="show-element" class="form-element">
+<select name="show" id="show" onchange="searchPolls();">
+    <option value="1" label="Everyone's Polls">Everyone's Polls</option>
+    <option value="2" label="Only My Friends' Polls">Only My Friends' Polls</option>
+</select></div></div>
+<div id="closed-wrapper" class="form-wrapper"><div id="closed-label" class="form-label"><label for="closed" class="optional">Status</label></div>
+<div id="closed-element" class="form-element">
+<select name="closed" id="closed" onchange="searchPolls();">
+    <option value="" label="All Polls">All Polls</option>
+    <option value="0" label="Only Open Polls">Only Open Polls</option>
+    <option value="1" label="Only Closed Polls">Only Closed Polls</option>
+</select></div></div>
+<div id="order-wrapper" class="form-wrapper"><div id="order-label" class="form-label"><label for="order" class="optional">Browse By:</label></div>
+<div id="order-element" class="form-element">
+<select name="order" id="order" onchange="searchPolls();">
+    <option value="recent" label="Most Recent">Most Recent</option>
+    <option value="popular" label="Most Popular">Most Popular</option>
+</select></div></div></div></div></div></form>
+  </div>
+
+<div class='layout_middle'>
+
+  
+    <ul class="polls_browse">
+            <li id="poll-item-1">
+        <a  href="/index.php/polls/view/1/who-is-best" class="polls_browse_photo"><img src="/public/user/1000000/1000/1/12.jpg" alt="sheikhatif" class="thumb_icon item_photo_user  thumb_icon" /></a>        <div class="polls_browse_info">
+          <h3>
+            <a  href="/index.php/polls/view/1/who-is-best">who is best</a>          </h3>
+          <div class="polls_browse_info_date">
+            Posted by <a  href="/index.php/profile/sheikhatif">sheikhatif</a>            <span title="Thu, 13 Jan 2011 22:05:52 +0000" class="timestamp">January 13</span>            -
+            2 votes            -
+            97 views          </div>
+                  </div>
+      </li>
+          </ul>
+  
+  
+
+
+
+</div>
+          </div>
+  </div>
+  <div id="global_footer">
+    <div class="layout_page_footer">
+<div class="generic_layout_container layout_main">
+<div class="generic_layout_container layout_core_menu_footer">
+Copyright &copy;2011  &nbsp;-&nbsp; <a  href="/index.php/help/privacy" class="menu_core_footer core_footer_privacy">Privacy</a>  &nbsp;-&nbsp; <a  href="/index.php/help/terms" class="menu_core_footer core_footer_terms">Terms of Service</a>  &nbsp;-&nbsp; <a  href="/index.php/help/contact" class="menu_core_footer core_footer_contact">Contact</a>
+</div>
+
+
+
+<!-- boot facebook -->
+
+<script type="text/javascript">
+  var openidconnect_primary_network = 'facebook';
+
+  var openidconnect_facebook_api_key = "2730bbcf822450b609f41de2c24a981d";
+  var openidconnect_facebook_user_id = "0";
+  
+  var openidconnect_autologin_url = "/index.php/socialdna/login";
+  var openidconnect_logout_url = "/index.php/logout";
+  var openidconnect_relay_url = "http://";
+  var openidconnect_fbe = "1";
+  var openidconnect_base_url = '/index.php/';
+  var openidconnect_base_path = /^(.+?)index[.]php/i.test(openidconnect_base_url) ? openidconnect_base_url.match(/^(.+?)index[.]php/i)[1] : openidconnect_base_url;
+</script>
+
+<script type="text/javascript">
+var fbHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://static.ak.");
+document.write(unescape("%3Cscript src='" + fbHost + "connect.facebook.com/js/api_lib/v0.4/FeatureLoader.js.php/en_US' type='text/javascript'%3E%3C/script%3E"));
+</script>
+
+
+
+
+
+
+
+
+<div id="openidconnect_autologin_prompt" style="display:none; padding: 10px">
+
+  <div id='form_div' class="form_div">
+
+    <div style="border-bottom: 1px solid #DDD; margin-bottom: 10px; padding-bottom: 5px; color: #555">
+      <img style="float:left; padding-right: 5px; width: 16px" src="application/modules/Socialdna/externals/images/brands/logo_facebook_mini.gif"> &nbsp; <span style="font-size: 14px">Login via Facebook?</span>
+    </div>
+    
+    <br/>
+
+
+    <div style="position: relative; text-align: center;">
+    
+      <div style="margin: 0px auto;width: 500px; color: #555">
+        You are currently logged in to Facebook. Would you like to login to the network?      </div>
+
+    </div>
+
+    <br/>
+    <br/>
+      
+      <table cellpadding='0' cellspacing='0' style="margin: 0px auto">
+      <tr>
+      <td><button type='submit' style="width: 150px" class='button openidconnect_autologin_prompt_confirmed' onclick="openidconnect_autologin_confirmed()">Login</button>&nbsp;&nbsp;</td>
+      <td style="padding-left: 10px; color: #555"> or <a class="openidconnect_autologin_prompt_cancel"  href="javascript:void(0)" onclick="openidconnect_autologin_cancel()">Cancel</a>&nbsp;&nbsp;</td>
+      </tr>
+      <tr>
+      <td style="padding-top: 5px">
+
+        <input class="openidconnect_autologin_remember" type='checkbox' style="vertical-align:middle">&nbsp;&nbsp;<label for='openidconnect_autologin_remember' style="vertical-align:middle; float: left; color: #555">Remember my choice</label>
+
+      </td>
+      <td> &nbsp; </td>
+      </tr>
+      </table>
+
+    <br/>
+
+  </div>
+  
+</div>
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+  SEMods.B.register_onload( function() { openidconnect_facebook_onload( { 'user_exists' : '0', 'hook_logout' : '1', 'autologin' : '1', 'request_connect' : '0' } ); } );
+  //en4.core.runonce.add( function() { openidconnect_facebook_onload( { 'user_exists' : '0', 'hook_logout' : '1', 'autologin' : '1', 'request_connect' : '0' } ); } );
+</script>
+</div>
+</div>
+  </div>
+</body>
+</html>

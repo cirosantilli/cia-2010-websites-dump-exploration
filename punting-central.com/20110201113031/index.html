@@ -1,0 +1,58 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<meta name="description" content="My gallery description" />
+<meta name="keywords" content="my,gallery,keywords" />
+<title>Punting Central</title>
+<script type="text/javascript">
+   function Set_Cookie( name, value, expires, path, domain, secure ) 
+   {
+   var today = new Date();
+   today.setTime(today.getTime());
+   var expires_date = new Date(today.getTime() + (expires ? expires * 1000 * 60 * 60 * 24 : 0));
+   document.cookie = name + "=" +escape(value) + (expires ? ";expires=" + expires_date.toGMTString() : "" ) + (path ? ";path=" + path : "" ) +(domain ? ";domain=" + domain : "" ) + (secure ? ";secure" : "");
+   }
+   function checkForm() 
+   {
+      if (checkboxFunc()) 
+      {
+         Set_Cookie('puntingcentral', 'true', '365');
+         window.location.reload();
+      }
+   }
+   function checkboxFunc()
+   {
+      if (terms_accepted=="")
+      {
+         alert("\You must accept the Terms of Service before you can enter!");
+      } else {
+         return true;
+      }
+   }
+   var terms_accepted="";
+</script>
+</head>
+
+
+<body>
+      <form action="GET">
+  <textarea class="textarea" name="S1" cols="80" rows="18" style="text-align:justify; " readonly="readonly">TERMS OF SERVICE:
+*****************
+
+Please take a moment to fully read the terms and conditions set out below. If you agree with them, then you may proceed with entering this website.
+
+This websit contains materials of an adult nature. If you are under the age of 18 in some countries and or states 21 or if it is illegal to view adult material in your community, please leave now.
+
+I cannot be held responsible for your actions. I am not acting in any way to send you this information; you are choosing to receive it! By accempting these terms and entering this site means that you understand and accept responsibility for your own actions, thus releasing the creator of this web site and myself from all liability.
+
+I strongly support parental controls on the Internet. These web pages are not intended to be viewed by minors. Under no circumstances does the creator of this site or myself consent to or has knowledge of any illegal activity committed by anyone associated with this website.</textarea>
+  <input id="accepted" onclick="terms_accepted='accepted'" type="checkbox" value="ON" />
+  <label for="accepted"><b>I have read and understood this agreement and agree to be bound by all its terms.</b></label>
+<a href="http://google.com"><img src="assets/images/site/disagree.png" alt="Decline" /></a>
+  <a href=""><img src="assets/images/site/agree.png" onclick="checkForm()" alt="Agree" /></a>
+</form>
+<p>&copy; 2009 Punting Central</p>
+
+</body>
+</html>

@@ -1,0 +1,797 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head profile="http://gmpg.org/xfn/11">
+
+<title>SzymonRozga/Blog</title>
+
+<meta name="author" content="Ardamis.com | http://www.ardamis.com/" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="generator" content="WordPress 2.8.4" /> <!-- leave this for stats -->
+
+<link rel="stylesheet" href="http://szymonrozga.net/blog/wp-content/themes/apricot/style.css" type="text/css" media="screen" />
+<!--[if lte IE 6]>
+<link rel="stylesheet" href="http://szymonrozga.net/blog/wp-content/themes/apricot/ie6.css" type="text/css" media="screen" />
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="SzymonRozga/Blog RSS Feed" href="http://szymonrozga.net/blog/?feed=rss2" />
+<link rel="alternate" type="application/atom+xml" title="SzymonRozga/Blog Atom Feed" href="http://szymonrozga.net/blog/?feed=atom" />
+<link rel="pingback" href="http://szymonrozga.net/blog/xmlrpc.php" />
+
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://szymonrozga.net/blog/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://szymonrozga.net/blog/wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='SzymonRozga/Blog' href='http://szymonrozga.net/blog' />
+<meta name="generator" content="WordPress 2.8.4" />
+	<link href="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Styles/SyntaxHighlighter.css" type="text/css" rel="stylesheet" />
+	
+</head>
+<body>
+
+<!--  -->
+
+<div id="page">
+
+	<div id="header">
+		
+		<p class="blogtitle"><a class="hidelink" href="http://szymonrozga.net/blog/">SzymonRozga/Blog</a></p>
+		<p class="description">Musings of a growing developer</p>
+
+	</div>
+
+	<div id="content" class="narrowcolumn">
+
+			
+						
+			<div class="post multipost" id="post-185">
+				<h2><a href="http://szymonrozga.net/blog/?p=185" rel="bookmark" title="Permanent link to 'Dynamic .Net Licensing'">Dynamic .Net Licensing</a></h2>
+				<p class="postdate">Monday, 4 October 2010 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p><a href="http://www.developer.com/net/net/article.php/3074001/Applications-Licensing-using-the-NET-Framework.htm">.Net application licensing</a> is an interesting topic. Many third party components have a run-time licensing model based on compiled license files. The idea is that you build your application executable and embed a compiled licenses resource into the assembly. During runtime, the third party components retrieve the executable assembly using <a href="http://msdn.microsoft.com/en-us/library/system.reflection.assembly.getentryassembly.aspx">Assembly.GetEntryAssembly()</a> and attempt to open the license resource. If the license inside this resource is valid, the component works fine. Otherwise, a licensing exception is thrown.</p>
+<p><strong>The problem</strong></p>
+<p>This approach to embedding licenses is static. This is ok if you are building a monolithic application. If you are working in an environment that is a bit more dynamic, for instance, anything based on a composite UI, this is not sufficient. If there is one shell executable that does not know what modules will be loaded into it and what their dependencies are, there is no way we&#8217;re going to embedded license files ahead of time. A more dynamic approach is needed.</p>
+<p><strong>Solution</strong></p>
+<p>The solution is fairly simple once a few points are made. </p>
+<ul>
+<li>The license files created by the <a href="http://msdn.microsoft.com/en-us/library/ha0k3c9f(VS.80).aspx">license compiler</a> are simply serialized Hashtable objects that map a full type name to some license value.</li>
+<li>The compiled license file is just an embedded resource with the name [exeuctableassembly].licenses.</li>
+<li>If the framework is unable to find a resource, <strong>it raises the <a href="http://msdn.microsoft.com/en-us/library/system.appdomain.resourceresolve.aspx">AppDomain.ResourceResolve</a> event</strong>. This event needs to return the Assembly that contains this resource.</li>
+</ul>
+<p>To dynamically make this work, we can:</p>
+<ol>
+<li>During startup, read in the licenses and serialize the Hashtable into a .licenses text file.</li>
+<li>Create a dynamic Assembly and embed the resource. Since dynamic assemblies do not support the GetResource methods, we save the assembly to disc and then load it as a normal assembly.</li>
+<li>Whenever the licenses file is requested and ResourceResolve is raised, return the new assembly.</li>
+</ol>
+<p>I will leave points 2 and 3 for you to solve since they are fairly straightforward, but how do we properly serialize the Hashtable? Turns out that the easiest solution it to place the license compiler into Resharper and figure out how this application does this. This approach has saved me quite a lot of time. I don&#8217;t have the code handy but send me an e-mail if you need some direction.</p>
+				</div>
+		
+				<p class="postmetadata alt">Tags: <a href="http://szymonrozga.net/blog/?tag=net" rel="tag">.net</a><br /> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a> |   <a href="http://szymonrozga.net/blog/?p=185#respond" title="Comment on Dynamic .Net Licensing">No Comments &#187;</a></p>
+			</div>
+	
+						
+			<div class="post multipost" id="post-248">
+				<h2><a href="http://szymonrozga.net/blog/?p=248" rel="bookmark" title="Permanent link to 'WPF UIElement caching in the ContentControl'">WPF UIElement caching in the ContentControl</a></h2>
+				<p class="postdate">Friday, 12 March 2010 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p>In a <a href="http://szymonrozga.net/blog/?p=235">previous post</a> I outlined an approach to abstract away the creation of a View for a ViewModel. I find this approach very elegant and we have successfully used it on a project. However, you can run into an issue with it because of how WPF&#8217;s ContentControl caches View instances.</p>
+<p>Let&#8217;s assume that we are using the approach specified in the post. We are creating a clock application. We have a View called <i>ClockView</i> and a corresponding view model called <i>ClockViewModel</i>. Our main Window.xaml is the following:</p>
+<pre>
+&lt;Window ...&gt;
+    &lt;Window.Resources&gt;
+        &lt;DataTemplate DataType="{x:Type app:ClockViewModel}"&gt;
+            &lt;app:ClockView /&gt;
+        &lt;/DataTemplate&gt;
+    &lt;/Window.Resources&gt;
+
+    &lt;ContentControl x:Name="MainContent" /&gt;
+&lt;/Window&gt;
+</pre>
+<p>Our Window.xaml.cs contains:</p>
+<pre name="code" class="csharp">
+MainContent.Content = new ClockViewModel();
+</pre>
+<p>In this scenario, the ContentControl will correctly render the View. However, if at any time we assign the ContentControl&#8217;s Content property to be a new instance of the ClockViewModel class, the constructor for ClockView <b>WILL NOT</b> be called. A new instance is not created. Instead, the first View is recycled.</p>
+<p>Why does this occur? It is useful to examine the <a href="http://msdn.microsoft.com/en-us/library/system.windows.datatemplate.aspx">DataTemplate</a> class. The class is a container for a visual tree of objects to create. The visual tree is stored in the <a href="http://msdn.microsoft.com/en-us/library/system.windows.frameworktemplate.visualtree(v=VS.90).aspx">DataTemplate.VisualTree</a> property; the type if a <a href="http://msdn.microsoft.com/en-us/library/system.windows.frameworkelementfactory.aspx">FrameworkElementFactory</a>. When the method <a href="http://msdn.microsoft.com/en-us/library/system.windows.datatemplate.loadcontent(VS.95).aspx">DataTemplate.LoadContent</a>, is called, an instance of the Visual Tree is created. ContentControl calls this method only once for the corresponding DataTemplate. This is why we see he ClockView be constructed only once.</p>
+<p>If the Content of the ContentControl is changed at runtime, the same View will be reused. If state is stored in both the ViewModel and the View, the screen may become out of sync. There are a few approaches to solving this issue:</p>
+<ol>
+<li>The ViewModel should contain the entire state of the screen. Every UI element in the View should derive its properties through bindings. This approach is in line with the zero-codebehind approach. This can certainly be taken too far as we don&#8217;t want logic and properties that belong to the View (such as details of animations, etc) to end up in the ViewModel.</li>
+<li>Since the first approach might not always make sense, the UserControl should correctly handle the <a href="http://msdn.microsoft.com/en-us/library/system.windows.frameworkelement.datacontextchanged.aspx">DataContextChanged </a>event. In the handler, the View should properly refresh its inner state form the new DataContext.</li>
+</ol>
+				</div>
+		
+				<p class="postmetadata alt"> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a>,  <a href="http://szymonrozga.net/blog/?cat=3" title="View all posts in wpf" rel="category">wpf</a> |   <a href="http://szymonrozga.net/blog/?p=248#respond" title="Comment on WPF UIElement caching in the ContentControl">No Comments &#187;</a></p>
+			</div>
+	
+						
+			<div class="post multipost" id="post-235">
+				<h2><a href="http://szymonrozga.net/blog/?p=235" rel="bookmark" title="Permanent link to 'Creating ViewModel to View mappings'">Creating ViewModel to View mappings</a></h2>
+				<p class="postdate">Wednesday, 24 February 2010 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p>One of my favorite approaches to creating View/ViewModel pairs in WPF it to use data templates. Say you have a ViewModel called <i>MyViewModel</i> and it should be displayed in the UI as the View <i>MyView</i>.</p>
+<p>We can create a fairly straightforward DataTemplate defined as:</p>
+<pre>
+&lt;DataTemplate DataType="{x:Type local:MyViewModel}"&gt;
+  &lt;local:MyView /&gt;
+&lt;/DataTemplate&gt;
+</pre>
+<p>Whenever we add the ViewModel instance into a Window or a ContentControl, it will render using the DataTemplate, which just happens to be the View.</p>
+<p>If we ever run into a dynamic scenario in which we are unable to easily add static XAML as a resource dictionary into an existing resource dictionary, as we might in a Prism module scenario, we can use the following method instead. Just declare it in our MainWindow or Application and expose it through an interface inside that can be accessed through a service container.</p>
+<pre name="code" class="csharp">
+public void RegisterViewModelToViewMapping<TViewModel, TView>()
+{
+    DataTemplate template = new DataTemplate(typeof(TViewModel));
+    template.VisualTree = new FrameworkElementFactory(typeof(TView));
+
+    DataTemplateKey key = new DataTemplateKey(typeof(TViewModel));
+    Resources.Add(key, template);
+}
+</pre>
+				</div>
+		
+				<p class="postmetadata alt"> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a>,  <a href="http://szymonrozga.net/blog/?cat=3" title="View all posts in wpf" rel="category">wpf</a> |   <a href="http://szymonrozga.net/blog/?p=235#respond" title="Comment on Creating ViewModel to View mappings">No Comments &#187;</a></p>
+			</div>
+	
+						
+			<div class="post multipost" id="post-228">
+				<h2><a href="http://szymonrozga.net/blog/?p=228" rel="bookmark" title="Permanent link to 'WPFying DataRow'">WPFying DataRow</a></h2>
+				<p class="postdate">Wednesday, 24 February 2010 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p>Our team encountered a strange issue recently. We have a strongly typed DataSet. We observed inconsistent behavior when binding our UI to DataRow objects or the DataRowView for those rows. In particular, WPF did not appear to refresh all the bindings when the DataRow&#8217;s column values changed. We also observed that property change notification on the DataRowView class did not work as expected.</p>
+<p>We came up with a quick solution: <i>WPFify</i> the DataRow object. By this, we mean, have our DataRow class implement the INotifyPropertyChanged interface. Since the generated strongly typed DataRow is declared using partials, we are able to extend the class in another file. The fix is to simply handle the Table.ColumnChanged event and raise the corresponding INotifyPropertyChanged.PropertyChanged event.</p>
+<pre name="code" class="csharp">
+        partial class MyDataRow : DataRow
+        {
+            ........... // auto generated contents
+        }
+
+        partial class MyDataRow : INotifyPropertyChanged
+        {
+            public void Wpfify()
+            {
+                Table.ColumnChanged += new DataColumnChangeEventHandler(HandleColumnChanged);
+            }
+
+            private void HandleColumnChanged(object sender, DataColumnChangeEventArgs e)
+            {
+                if (e.Row == this)
+                {
+                    OnPropertyChanged(e.Column.ColumnName);
+                }
+            }
+
+            public event PropertyChangedEventHandler PropertyChanged;
+            protected void OnPropertyChanged(string propertyName)
+            {
+                var ev = PropertyChanged;
+                if (ev != null)
+                {
+                    ev(this, new PropertyChangedEventArgs(propertyName));
+                }
+            }
+        }
+</pre>
+<p>For our purposes, this has behaved well and has gotten rid of our problems with DataRow notifications.</p>
+				</div>
+		
+				<p class="postmetadata alt"> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a>,  <a href="http://szymonrozga.net/blog/?cat=3" title="View all posts in wpf" rel="category">wpf</a> |   <a href="http://szymonrozga.net/blog/?p=228#respond" title="Comment on WPFying DataRow">No Comments &#187;</a></p>
+			</div>
+	
+						
+			<div class="post multipost" id="post-164">
+				<h2><a href="http://szymonrozga.net/blog/?p=164" rel="bookmark" title="Permanent link to 'WPF Dispatcher Frames'">WPF Dispatcher Frames</a></h2>
+				<p class="postdate">Sunday, 7 February 2010 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p>A few months ago, I read into some advanced WPF threading topics. One that had been particularly confusing to me is the idea of a DispatcherFrame. I hope that this article can shed some light on what it is, how they can be used and why we should care.</p>
+<p><strong>Message Loops</strong></p>
+<p>Win32 applications revolve around the concept of a message loop. Any interaction that occurs with it, be it a a mouse over, a keyboard event or a paint message, is queued up and the application needs to process it. The UI thread is responsible for retrieving the operation from a queue and correctly executing it. HIstorically speaking, the concept of an event loop has been around for a long time. For more background on the Win32 message loop, see <a href="http://www.winprog.org/tutorial/message_loop.html">here</a>.</p>
+<p>A sample message loop in Win32 looks like this:</p>
+<pre name="code" class="c">
+int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance,
+                    LPSTR lpCmdLine, int nCmdShow)
+{
+    MSG msg;
+    while (GetMessage(&#038;msg, NULL, 0, 0) > 0) {
+        TranslateMessage(&#038;msg);
+        DispatchMessage(&#038;msg);
+    }
+
+    return msg.wParam;
+}
+</pre>
+<p>The message loop is a central concept in the Win32 API. Frameworks like Windows Forms and WPF attempt to abstract these concepts as much as possible: WinForms is just a managed wrapper around this. Although WPF is a step into the managed world, it still revolves around the concept of a message loop. </p>
+<p><strong>The Dispatcher</strong></p>
+<p>Any WPF application has a Dispatcher object associated with it. A Dispatcher object is a wrapper around the application&#8217;s message loop. In fact, with a little bit of exploration, you can find this little gem:</p>
+<pre name="code" class="csharp">
+while (/* intentionally left out for now*/)
+{
+   if (!this.GetMessage(ref msg, IntPtr.Zero, 0, 0))
+   {
+       break;
+   }
+   this.TranslateAndDispatchMessage(ref msg);
+}
+</pre>
+<p>The queue of DispatcherOperations is processed from this queue. A method like <a href="http://msdn.microsoft.com/en-us/library/ms591206.aspx">Dispatcher.BeginInvoke</a> simply inserts a DispatcherOperaton into the loop.</p>
+<p><strong>So what are these frames?</strong></p>
+<p>A <a href="http://msdn.microsoft.com/en-us/library/system.windows.threading.dispatcherframe.aspx">DispatcherFrame</a> is a message loop inside the Dispatcher. The Dispatcher essentially has a stack of DispatcherFrames that it uses the execute the queue of DispatcherOperations. The topmost frame is the frame responsible for the current queue processing. The only way for a frame to terminate is if its <a href="http://msdn.microsoft.com/en-us/library/system.windows.threading.dispatcherframe.continue.aspx">Continue</a> property is set to false. </p>
+<p>The main functionality a DispatcherFrame provides is the ability to block a UI operation, while the system can continue to process UI events. The blocking call is the call to <a href="http://msdn.microsoft.com/en-us/library/system.windows.threading.dispatcher.pushframe.aspx">Dispatcher.PushFrame(DispatcherFrame)</a>.</p>
+<p>Let&#8217;s reveal another part of the gem mentioned above:</p>
+<pre name="code" class="csharp">
+public static void PushFrame(DispatcherFrame frame)
+{
+    ...
+
+    while (frame.Continue)
+    {
+        if (!this.GetMessage(ref msg, IntPtr.Zero, 0, 0))
+        {
+            break;
+        }
+        this.TranslateAndDispatchMessage(ref msg);
+    }
+
+    ...
+}
+</pre>
+<p>Pushing a frame starts a new message loop inside the current message loop. So we aren&#8217;t looking really at some internal Stack&lt;DispatcherFrame&gt;, but rather at a stack of PushFrame method calls. To reiterate, PushFrame blocks the current call but keeps on processing other GUI events. </p>
+<p>The implementation of Dispatcher.Run is pretty clear:</p>
+<pre name="code" class="csharp">
+PushFrame(new DispatcherFrame());
+</pre>
+<p><strong>So what?</strong></p>
+<p>Why do we need nested loops to execute our UI? There are few examples out there. A while go, Kent Boogaart <a href="http://kentb.blogspot.com/2008/04/dispatcher-frames.html">wrote an interesting post</a> in which he illustrates one such case.</p>
+<p>I&#8217;m not entirely sold on whether this is the only approach to this problem. One certainly has the ability to use Window.ShowDialog() though the blocking of the Main Window might be an issue. If you are executing a method on the UI thread and this method requires message pumping, then PushFrame is what you are looking for.</p>
+<p>There are other things that can be done with PushFrame, like something similar to <a href="http://msdn.microsoft.com/en-us/library/system.windows.threading.dispatcher.pushframe.aspx">Application.DoEvents as described in the MSDN docs</a>.</p>
+<p>I hope that this article has provided some clarity on this rarely used part of the WPF Threading model.</p>
+				</div>
+		
+				<p class="postmetadata alt"> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a>,  <a href="http://szymonrozga.net/blog/?cat=3" title="View all posts in wpf" rel="category">wpf</a> |   <a href="http://szymonrozga.net/blog/?p=164#respond" title="Comment on WPF Dispatcher Frames">No Comments &#187;</a></p>
+			</div>
+	
+						
+			<div class="post multipost" id="post-60">
+				<h2><a href="http://szymonrozga.net/blog/?p=60" rel="bookmark" title="Permanent link to 'Controlling UI using power shell (part 1)'">Controlling UI using power shell (part 1)</a></h2>
+				<p class="postdate">Thursday, 19 November 2009 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p>Ever since <a href="http://www.microsoft.com/windowsserver2003/technologies/management/powershell/default.mspx">PowerShell</a> was released, I&#8217;ve been very interested in the technology. Coming from a linux background, I love the command line. And, let&#8217;s face it, <em>cmd</em> is shameful. </p>
+<p>I have been imagining a UI environment in which at any point, anyone can enter into a command line and have access to all of the objects in the application. If you are following the <a href="http://msdn.microsoft.com/en-us/magazine/dd419663.aspx">MVVM design pattern</a>, you could get an instance of the view model and change properties on it or invoke commands.</p>
+<p><img src="http://szymonrozga.net/blog/wp-content/uploads/2009/11/PowerShellMVVM.png" alt="PowerShellMVVM" title="PowerShellMVVM" width="675" height="375" class="alignnone size-full wp-image-80" /></p>
+<p>Using the PowerShell 2.0 SDK, this is possible. There are a number of ways of implementing this functionality. In this and a few additional posts, I will cover a large amount of the PowerShell 2.0 SDK, and a few implementations of the desired functionality.</p>
+<p><strong>What is PowerShell</strong></p>
+<p><a href="http://www.microsoft.com/windowsserver2003/technologies/management/powershell/default.mspx">PowerShell</a> is Microsoft&#8217;s new command line shell and scripting environment. It&#8217;s better than cmd in many ways and inherits a lot of ideas from unix shells. The thing that attracted me most to the shell is that it is based on the .Net framework. Scripts and commands in PowerShell don&#8217;t return text, but, they return <strong>.Net objects</strong>.</p>
+<p><strong>PowerShell SDK: basics</strong></p>
+<p>PowerShell 2.0 includes the <a href="http://msdn.microsoft.com/en-us/library/ms714469(VS.85).aspx">PowerShell SDK</a>. There are a number of classes in the System.Automation.Management Assembly that allow you to build various custom features. For example, you can create custom PowerShell commands known as <a href="http://msdn.microsoft.com/en-us/library/ms714395(VS.85).aspx">Cmdlets</a> and you can also implement <a href="http://msdn.microsoft.com/en-us/library/ms714636(VS.85).aspx">PowerShell Providers</a>. PowerShell then allows you to create a <a href="http://msdn.microsoft.com/en-us/library/ms714437(VS.85).aspx">custom PowerShell SnapIn</a>. Activating a PowerShell SnapIn in a PowerShell instance will expose all Cmdlets and Providers registered in the snap to the PowerShell instance.</p>
+<p>There is an additional set of PowerShell classes under the System.Management.Automation.Runspaces that allow us to programmatically create an in-memory instance of PowerShell. The developer would create a <a href="http://msdn.microsoft.com/en-us/library/ms714459(VS.85).aspx">Runspace</a>, which is a factory for execution <a href="http://msdn.microsoft.com/en-us/library/system.management.automation.runspaces.pipeline(VS.85).aspx">Pipelines</a>. Each pipeline is able to execute scripts or commands.</p>
+<p>An interesting point about Runspaces, is that they support programmatic addition of SpanIns. You can register your Cmdlets with your Runspace and use scripts that invoke your Cmdlets. Runspaces also support registering variables.</p>
+<p><strong>A first attempt</strong></p>
+<p>My first attempt at a integrated UI and PowerShell environment was based on the knowledge of the SDK above. <em>This approach is not horribly wrong, but does not work in numerous cases. I will explain further in my next post.</em> The final result was a WPF user control called PowerShell.Wpf. The image in the beginning of this post illustrates a session in this control. I register my ViewModel as the variable &#8220;vm&#8221; in the Runspace. It is then exposed in the instance and I can use it and modify it. In the sample above, I have changed the Data property of the view model. This change is reflected in the UI itself.</p>
+<p>The rest of this article describes the implementation of the PowerShell control.</p>
+<p><strong>PowerShell.Wpf implementation</strong></p>
+<p>The user control is implemented as a MVVM component. The View is simply a readonly TextBox in which we show the commands invoked and their output. Below, is a single row TextBox that allows us to insert commands. The control supports 3 commands: Execute, LoadPrevious and LoadNext. LoadPrevious and LoadNext allow us to use the up and down arrow keys to navigate over the command history. The Execute command executes the PowerShell command.</p>
+<p>Each command executed in the UI is represented by the <strong>PowerShellCommand</strong> class. This class stores the original command string, the time when it was executed and the result. For the implementation of command history, a command can also be based on a previous command. </p>
+<p>The <strong>CommandHistoryManager</strong> class is able to manage the history of all executed commands and its string representation, which is the string that is displayed in the output TextBox.</p>
+<p><strong>PowerShellSessionManager</strong> is the meat of the implementation. The constructor opens up the Runspace in which every command will execute and there is a method that allows clients to register session variables with the Runspace.</p>
+<pre name="code" class="csharp">
+public PowerShellSessionManager()
+{
+    Runspace = RunspaceFactory.CreateRunspace();
+    Runspace.Open();
+}
+
+...
+
+public void RegisterSessionData(string name, object value)
+{
+    Runspace.SessionStateProxy.SetVariable(name, value);
+}
+</pre>
+<p>When a script is ready to be executed, we the ExecuteCommand(PowerShellCommand) method is called.</p>
+<pre name="code" class="csharp">
+public string ExecuteCommand(PowerShellCommand command)
+{
+    var pipeline = Runspace.CreatePipeline();
+
+    System.Collections.ObjectModel.Collection&lt;PSParseError&gt; parseErrors =
+        new System.Collections.ObjectModel.Collection&lt;PSParseError&gt;();
+
+    var parsedTokens = PSParser.Tokenize(command.Command, out parseErrors);
+
+    if (parseErrors.Count > 0)
+    {
+        var report = BuildErrorReport(parseErrors);
+        Debug.WriteLine(report);
+        return report;
+    }
+
+    Command c = new Command(command.Command, true);
+    pipeline.Commands.Add(c);
+
+    IEnumerable&lt;PSObject&gt; result = null;
+    try
+    {
+        result = pipeline.Invoke();
+    }
+    catch (RuntimeException e)
+    {
+        string message = string.Format("Found error while trying to invoke command.\n{0}", e.ToString());
+        Debug.WriteLine(message);
+        return message;
+    }
+
+    var resultStr = BuildResultOutput(result);
+    return resultStr;
+}
+
+private string BuildResultOutput(IEnumerable&lt;PSObject&gt; result)
+{
+    var builder = new StringBuilder();
+
+    foreach (PSObject resultObj in result)
+    {
+        if (resultObj == null)
+        {
+            builder.AppendLine("[null]");
+        }
+        else
+        {
+            var temp = resultObj.ToString();
+            builder.AppendLine(temp);
+        }
+    }
+
+    var resultStr = builder.ToString();
+    return resultStr;
+}
+</pre>
+<p>A few useful points:</p>
+<ul>
+<li>The <a href="http://msdn.microsoft.com/en-us/library/system.management.automation.psparser.tokenize(VS.85).aspx">PSParser.Tokenize</a> method can be used to verify whether there are any syntax errors in your script.</li>
+<li>There are a few ways to create <a href="http://msdn.microsoft.com/en-us/library/system.management.automation.runspaces.command.command(VS.85).aspx">Command</a> objects to execute commands. The object can be constructed with just the command name and each parameter/argument must be passed in using the object model. This is a lot of work and involves parsing the string. Fortunately, the class supports any input string as long as the second boolean argument is set to true to indicate that the string is a script.</li>
+</ul>
+<p>The full code for the PowerShell.Wpf control and the sample can be found <a href="http://szymonrozga.net/blog/wp-content/uploads/2009/11/PowerShell.Wpf.zip">here</a>.</p>
+				</div>
+		
+				<p class="postmetadata alt">Tags: <a href="http://szymonrozga.net/blog/?tag=powershell" rel="tag">powershell</a>, <a href="http://szymonrozga.net/blog/?tag=wpf" rel="tag">wpf</a><br /> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a>,  <a href="http://szymonrozga.net/blog/?cat=5" title="View all posts in powershell" rel="category">powershell</a> |   <a href="http://szymonrozga.net/blog/?p=60#respond" title="Comment on Controlling UI using power shell (part 1)">No Comments &#187;</a></p>
+			</div>
+	
+						
+			<div class="post multipost" id="post-136">
+				<h2><a href="http://szymonrozga.net/blog/?p=136" rel="bookmark" title="Permanent link to 'A WPF Splash Screen'">A WPF Splash Screen</a></h2>
+				<p class="postdate">Thursday, 12 November 2009 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p>When I was first looking into displaying a splash screen in a WPF app, I found a large number of examples using some managed code. I then found some samples using .Net 3.5 Sp1&#8217;s WPF Splash Screen implementation. None of these really suited my requirements. We weren&#8217;t looking for only displaying an image. We were looking to display some sort of status for the users and, quite frankly, for ourselves. We wanted the flexibility to display any WPF content and, more importantly, we had other initialization logic that needed to execute on the UI thread! </p>
+<p><strong>The motivation</strong></p>
+<p>The UI was a composite UI and we were initializing numerous plugins. At first, the shell displayed the Main Window and then we called the Initialize() logic for each plugin. The problem was that plugins were able to do anything in the initialize code, including calling services, initializing controls, etc. The resulting behavior was a window that was unresponsive and looked frozen until all plugins were initialized. Even if they did not do things on the UI thread, initializing over 8 plugins was not seamless (load from disk, JIT some code, etc). We decided that we did not want to suffer the <em>frozen main window on startup</em> curse. Instead, let&#8217;s initialize everything first and only show the window once everything is good to go.</p>
+<p>Only now we had nothing on the screen for some time. The solution: a splash screen that can display messages and allow execution to occur on the UI thread. Since there was one large initialization method executing on the main UI thread, we did not want to bring in a complex splash screen that needs message pumping on the same thread.</p>
+<p><strong>Solution</strong></p>
+<p>The solution is fairly simple. A WPF app has one main UI thread. However, we are able to create any number of separate, independent UI threads. The solution is to create a new STA thread in which we run a separate Dispatcher that hosts the splash screen window. In retrospect, this would have been a perfect place to use the power of <a href="http://msdn.microsoft.com/en-us/library/system.windows.threading.dispatcherframe.aspx">DispatcherFrame</a>s, but I&#8217;ll address this in a future post.</p>
+<p>Our client code should be something like this:</p>
+<pre name="code" class="csharp">
+using (ISplashScreen splashScreen = SplashScreenManager.CreateSplashScreen())
+{
+    // do lots of work on UI thread
+}
+</pre>
+<p>with ISplashScreen defined as:</p>
+<pre name="code" class="csharp">
+/// <summary>
+/// Contract through which client application can talk to the splash screen
+/// </summary>
+public interface ISplashScreen : IDisposable
+{
+    /// <summary>
+    /// The text message being displayed in the splash screen
+    /// </summary>
+    string Message { get; set; }
+
+    /// <summary>
+    /// The content object displayed in the splash screen window
+    /// </summary>
+    /// <remarks>
+    /// This method sets the Content element in the Splash Screen. Cannot
+    /// accept an object because any UI element needs to be initialized in
+    /// the splash screen's UI thread.</remarks>
+   void SetContentObject(Type objectType);
+}
+</pre>
+<p>The idea behind SetContentType is that we are unable to set the Content of the screen directly, since the UI element would need to be created in the same thread and the splash screen. For simplicity, we assume the content object is static (maybe an image) and simply have the splash screen manager initialize the type.</p>
+<p>The magic behind CreateSplashScreen is pretty straightforward.</p>
+<pre name="code" class="csharp">
+public class SplashScreenManager
+{
+    private static object mutex = new object();
+
+    public static ISplashScreen CreateSplashScreen()
+    {
+        lock (mutex)
+        {
+            SplashScreenWindowViewModel vm = new SplashScreenWindowViewModel();
+
+            AutoResetEvent ev = new AutoResetEvent(false);
+
+            Thread uiThread = new Thread(() =>
+            {
+                vm.Dispatcher = Dispatcher.CurrentDispatcher;
+                ev.Set();
+
+                Dispatcher.CurrentDispatcher.BeginInvoke((Action)delegate()
+                {
+                    SplashScreenWindow splashScreenWindow = new SplashScreenWindow();
+                    splashScreenWindow.DataContext = vm;
+                    splashScreenWindow.Show();
+                });
+
+                Dispatcher.Run();
+            });
+
+            uiThread.SetApartmentState(ApartmentState.STA);
+            uiThread.IsBackground = true;
+            uiThread.Start();
+            ev.WaitOne();
+
+            return vm;
+        }
+    }
+}
+</pre>
+<p>The result is a splash screen with its own UI thread. We use the <a href="http://msdn.microsoft.com/en-us/magazine/dd419663.aspx">MVVM</a> pattern in the background. The SplashScreenViewModel object is the Window&#8217;s ViewModel and implements the ISplashScreen interface for clients.</p>
+<p>The CreateSplashScreen method creates a new Background STA thread. This thread queues up the SplashScreenWindow initialization code and runs the Dispatcher on the thread. As soon as the Dispatcher is ready, the splash screen will show up. The ViewModel&#8217;s Dispatcher object must be set before we can call SetContentObject(Type) on it (this method needs to create the Type using the Dispatcher object), so we synchronize between the calling thread and the splash screen initialization thread so that Dispatcher will always be set when the ISplashScreen instance is returned.</p>
+<p>The library currently only supports a rectangular window with static content. It should be fairly easily to modify this library to support non-rectangular windows and dynamic content, as long as all UI operations are somehow executed on the splash screen&#8217;s Dispatcher.</p>
+<p><strong>Notes</strong></p>
+<ul>
+<li>Performance is not a real consideration for this approach to the splash screen. The idea here is not to shave milliseconds off, but rather provide some feedback to the user. We prefer to display something live to the user as soon as possible rather than worry about milliseconds during start up. On a fast machine, the extra time spent to spin off a new thread and display the splash screen is not significant.</li>
+<li>At one point, we had our UI initialization logic spread across two <a href="http://msdn.microsoft.com/en-us/library/system.appdomain.aspx">AppDomain</a>s. In that case, the splash screen manager class inherited from <a href="http://msdn.microsoft.com/en-us/library/system.marshalbyrefobject.aspx">MarshalByRef</a> and we were able to share one instance across multiple AppDomains.</li>
+</ul>
+<p>You can download the library <a href='http://szymonrozga.net/blog/wp-content/uploads/2009/11/WpfSplashScreen.zip'>here</a>.</p>
+				</div>
+		
+				<p class="postmetadata alt">Tags: <a href="http://szymonrozga.net/blog/?tag=net" rel="tag">.net</a>, <a href="http://szymonrozga.net/blog/?tag=wpf" rel="tag">wpf</a><br /> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a>,  <a href="http://szymonrozga.net/blog/?cat=3" title="View all posts in wpf" rel="category">wpf</a> |   <a href="http://szymonrozga.net/blog/?p=136#respond" title="Comment on A WPF Splash Screen">No Comments &#187;</a></p>
+			</div>
+	
+						
+			<div class="post multipost" id="post-151">
+				<h2><a href="http://szymonrozga.net/blog/?p=151" rel="bookmark" title="Permanent link to 'Referencing generic types in XAML'">Referencing generic types in XAML</a></h2>
+				<p class="postdate">Wednesday, 11 November 2009 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p>This post is an elaboration of my answer on StackOverflow to a <a href="http://stackoverflow.com/questions/1706123/how-to-reference-a-generic-type-in-the-datatype-attribute-of-a-hierarchicaldatate">question about referencing a generic type in XAML</a>. The first responder had a good idea on how to approach the problem. It did not solve the question for the author, so I went ahead and elaborated on his approach and created a generic solution.</p>
+<p><strong>The problem</strong></p>
+<p>If we want to create a generic type in C#, we have to write the following code:</p>
+<pre name="code" class="csharp">Type t = typeof(System.Collections.Generic.List&lt;&gt;);
+Type listOfInts = t.MakeGenericType(typeof(int));</pre>
+<p>However, this approach is not possible using the <a href="http://msdn.microsoft.com/en-us/library/ms753322.aspx">x:Type Markup Extension</a> since it can only get a type based on string.</p>
+<p>Even though the type List&lt;int&gt; can be represented using the string:<br />
+<em>System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]</em>, the x:Type markup extension is unable to parse this since it includes invalid XML.</p>
+<p><strong>A custom markup extension</strong></p>
+<p>The solution is a custom <a href="http://msdn.microsoft.com/en-us/library/ms747254.aspx">MarkupExtension</a>.We will call it <strong>GenericType</strong>. Looking back at the first piece of code, we need two pieces of information to build the correct concrete Type object: the base generic type and the parameter types. One of the main observations here is that we <strong>can</strong> retrieve the base generic type in XAML using the ` syntax.</p>
+<p>For example, System.Collections.Generic.List&lt;&gt; can be represented as the string <strong>System.Collections.Generic.List`1</strong>. The character ` tells .Net that it is a generic type and the number is the amount of Type parameters that the type takes. Dictionary&lt;K,V&gt; could be referred to as <strong>System.Collections.Generic.Dictionary`2</strong>. XAML supports this syntax. Assuming the xml namespace <em>coll</em> maps to System.Collections.Generic, we can retrieve the generic types using the <a href="http://msdn.microsoft.com/en-us/library/ms753322.aspx">x:Type Markup Extension</a> as follows:</p>
+<pre name="code" class="xml">...
+&lt;obj Type="{x:Type TypeName=coll:List`1}" /&gt;
+...</pre>
+<p>The resulting class is:</p>
+<pre name="code" class="csharp">public class GenericType : MarkupExtension
+{
+    public Type BaseType { get; set; }
+    public Type[] InnerTypes { get; set; }
+
+    public GenericType() { }
+    public GenericType(Type baseType, params Type[] innerTypes)
+    {
+        BaseType = baseType;
+        InnerTypes = innerTypes;
+    }
+
+    public override object ProvideValue(IServiceProvider serviceProvider)
+    {
+        Type result = BaseType.MakeGenericType(InnerTypes);
+        return result;
+    }
+}</pre>
+<p>That&#8217;s all! We can now support any kind of generic type in our XAML.</p>
+<pre name="code" class="xml">    &lt;Window.Resources&gt;
+        &lt;x:Array Type="{x:Type sys:Type}"
+                     x:Key="TypeParams"&gt;
+            &lt;x:Type TypeName="sys:Int32" /&gt;
+        &lt;/x:Array&gt;
+
+        &lt;local:GenericType BaseType="{x:Type TypeName=coll:List`1}"
+                               InnerTypes="{StaticResource TypeParams}"
+                               x:Key="ListOfInts" /&gt;
+
+        &lt;x:Array Type="{x:Type sys:Type}"
+                     x:Key="DictionaryParams"&gt;
+            &lt;x:Type TypeName="sys:Int32" /&gt;
+            &lt;local:GenericType BaseType="{x:Type TypeName=coll:List`1}"
+                                   InnerTypes="{StaticResource TypeParams}" /&gt;
+        &lt;/x:Array&gt;
+
+        &lt;local:GenericType BaseType="{x:Type TypeName=coll:Dictionary`2}"
+                               InnerTypes="{StaticResource DictionaryParams}"
+                               x:Key="DictionaryOfIntsToListOfInts" /&gt;
+    &lt;/Window.Resources&gt;</pre>
+<p>If we call the following in our code behind:</p>
+<pre name="code" class="csharp">Type customGenericType = (Type)Resources["DictionaryOfIntsToListOfInts"];</pre>
+<p>the result is:</p>
+<p><em>System.Collections.Generic.Dictionary`2[[System.Int32, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]</em></p>
+<p>or quite simply: <em>Dictionary&lt;int, List&lt;int&gt;&gt;</em>.</p>
+<p>The resulting XAML can be somewhat verbose if you get into deeply nested generic types. Another solution to this problem is to write a MarkupExtension that will accept a string and just simply parse the string. That approach can lead to some issues with regards to type resolution and parsing. Instead of dealing with that, I decided to use this approach.</p>
+				</div>
+		
+				<p class="postmetadata alt">Tags: <a href="http://szymonrozga.net/blog/?tag=net" rel="tag">.net</a>, <a href="http://szymonrozga.net/blog/?tag=wpf" rel="tag">wpf</a><br /> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a>,  <a href="http://szymonrozga.net/blog/?cat=3" title="View all posts in wpf" rel="category">wpf</a> |   <a href="http://szymonrozga.net/blog/?p=151#respond" title="Comment on Referencing generic types in XAML">No Comments &#187;</a></p>
+			</div>
+	
+						
+			<div class="post multipost" id="post-33">
+				<h2><a href="http://szymonrozga.net/blog/?p=33" rel="bookmark" title="Permanent link to 'Custom Resolver'">Custom Resolver</a></h2>
+				<p class="postdate">Friday, 6 November 2009 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p>In my <a href="http://szymonrozga.net/blog/?p=7">previous post</a>, I explained a problem that we have encountered with .Net, WPF and custom Assembly redirection.</p>
+<p>In this post, I will explain how to build a custom resolver class that can attach to an AppDomain and redirect the assembly requests to whatever assembly you would like it to. Recall that if the .Net runtime is unable to locate a particular assembly, it will raise the AppDomain&#8217;s <a href="http://msdn.microsoft.com/en-us/library/system.appdomain.assemblyresolve.aspx">AssemblyResolve event</a>. If the handler for this event returns an Assembly, .Net will bind to it. We will use this event to implement the resolver.</p>
+<p><strong>Requirements</strong></p>
+<p>The resolver should be able to:</p>
+<ol>
+<li>Load an Assembly from anywhere on the local desktop</li>
+<li>Redirect a request from an Assembly to any other Assembly</li>
+</ol>
+<p><strong>Representing the problem</strong></p>
+<p>The main class we are going to work with is <strong>Resolver</strong>. This class will attach to an AppDomain&#8217;s AssemblyResolve event. We will need some configuration objects to configure the <strong>Resolver</strong>. For simplicity, the resolver object will be immutable. </p>
+<p>We require the concept of a path from which .Net can load the Assemblies. In .Net, this is known as a probing path. However, for security reasons (more on this later), .Net is unable to bind to Assemblies anywhere on the desktop. Our resolver will allow this feature and the paths will be represented by the <strong>ProbingPath</strong> class.</p>
+<p>We also need the concept of a <strong>RedirectionItem</strong>. In our problem, we will have two kinds of redirection items:</p>
+<ul>
+<li><strong>VersionRedirectionItem</strong>, which redirects from one version to another version of a single Assembly Name.</li>
+<li><strong>AssemblyRedirectionItem</strong>, which redirection from one Assembly version to any other Assembly.</li>
+</ul>
+<p>The sample below utilizes inheritance to represent the redirection items, though other approaches may be more appropriate.</p>
+<p>These classes will fulfill our requirements.</p>
+<p><strong>Executing the redirection and probing</strong></p>
+<p>A <strong>Resolver</strong> is just a collection of <strong>ProbingPath</strong>s and <strong>RedirectionItem</strong>s. The AssemblyResolve handler will check if the AssemblyName being looked for needs to be redirected using the redirection item collection. There is a possibility for multiple redirections and circular dependencies so our code should be able to handle this in a recursive manner (&#8230; I love recursive code).</p>
+<pre name="code" class="csharp">
+public AssemblyName GetAssemblyNameToLoad(AssemblyName currentName)
+{
+    List&lt;RedirectionAction&gt; visitedActions = new List&lt;RedirectionAction&gt;();
+    AssemblyName name = GetAssemblyNameToLoad(currentName, visitedActions);
+    return name;
+}
+
+private AssemblyName GetAssemblyNameToLoad(AssemblyName currentName,
+        List&lt;RedirectionAction&gt; visitedActions)
+{
+    var actions = this[currentName.Name];
+    AssemblyName nextAssemblyName = null;
+
+    foreach (var action in actions)
+    {
+        if (action.ShouldRedirectAssembly(currentName))
+        {
+            if (visitedActions.Contains(action))
+            {
+                throw new Exception(string.Format("Circular dependency path detected. {0}", action.ToString()));
+            }
+
+            visitedActions.Add(action);
+            nextAssemblyName = action.GetRedirectedAssembly(currentName);
+
+            break;
+        }
+    }
+
+    if(nextAssemblyName == null) return currentName;
+
+    nextAssemblyName = GetAssemblyNameToLoad(nextAssemblyName, visitedActions);
+    return nextAssemblyName;
+}
+</pre>
+<p>The logic for the Resolve method is simply:</p>
+<pre name="code" class="csharp">
+public Assembly Resolve(string assemblyName)
+{
+    Assembly asm = null;
+    var name = new AssemblyName(assemblyName);
+    AssemblyName assemblyToGet = null;
+
+    if (name.Version != null)
+    {
+        assemblyToGet = GetAssemblyNameToLoad(name);
+    }
+
+    foreach (var input in probingPaths)
+    {
+        if (!input.ContainsAssembly(assemblyToGet.Name))
+            continue;
+
+        if (assemblyToGet.Version == null) { asm = input.Load(assemblyToGet.Name); }
+        else
+        {
+            asm = input.Load(assemblyToGet.Name, assemblyToGet.Version);
+            if (asm != null)
+                break;
+        }
+    }
+
+    return asm;
+}
+</pre>
+<p><strong>Implications</strong></p>
+<p>With regards to performance, each assembly load takes about 10ms. The difference between this and the .Net binding engine is insignificant. The probing path objects cache the contents of the path so there is 0 I/O operations when it comes to finding the proper assembly to load.</p>
+<p>One thing to be careful of. All of this logic executes after the four steps specified by the <a href="http://msdn.microsoft.com/en-us/library/yx7xezcf(VS.71).aspx">How the Runtime Loads Assemblies</a> document. This means that if .Net finds the originally requested assembly in the GAC or through some sort of private probing path or assembly binding redirection, this logic will never kick in. This code does not have logic to deal with the GAC. Additionally, if the assembly is found in the working directory, the AssemblyResolve event will never kick in. This means that if your application is built against LibA.dll v 1.0.0.0 and you&#8217;d like to redirect the app to LibA.dll v 2.0.0.0, the 1.0.0.0 Assembly should not exist int he working directory.</p>
+<p>This code is not meant to be secure but rather to illustrate the mechanisms through which .Net binds assemblies. In fact, as long as the .Net can&#8217;t bind to an assembly using its standard binding mechanisms, the resolver could be used to execute any arbitrary .Net code.</p>
+<p><strong>The Sample</strong></p>
+<p>You can find a sample implementation ResolverSample <a href="http://szymonrozga.net/blog/wp-content/uploads/2009/11/ResolverSample.zip">here</a>. This code is a quick and dirty demo of the redirection concepts. The RedirectionItem and subclasses and the Version Range classes should most likely implement IComparable<T>. In addition, the ResolverConfiguration class should make sure no duplicate probing paths or redirection items are inserted.</p>
+<p>The idea in the sample is the following. I have two libraries that define the type: Lib.Class1. The two assemblies are: Lib1 and Lib2. There are two versions of each library: 1.0.0.0 and 2.0.0.0. All 4 builds print out &#8220;AssemblyName Version&#8221;, so: Lib1 1.0.0.0 will print out &#8220;Lib1 1.0.0.0&#8243;, Lib2 2.0.0.0 will print out &#8220;Lib2 2.0.0.0&#8243;, etc.</p>
+<p>By default, the sample application is built against Lib1 version 1.0.0.0. </p>
+<pre name="code" class="csharp">
+static void Main(string[] args)
+{
+    List&lt;string&gt; probingPaths = new List&lt;string&gt;();
+    probingPaths.Add(@"Library\lib1\1.0.0.0");
+    probingPaths.Add(@"Library\lib1\2.0.0.0");
+    probingPaths.Add(@"Library\lib2\1.0.0.0");
+    probingPaths.Add(@"Library\lib2\2.0.0.0");
+
+    VersionRedirectionItem lib1from1to2 =
+       new VersionRedirectionItem("Lib1", VersionRange.CreateVersionRange("1.0.0.0"), new Version("2.0.0.0"));
+
+    AssemblyRedirectionItem lib1tolib2_1 =
+       new AssemblyRedirectionItem("Lib1",VersionRange.CreateVersionRange("1.0.0.0"),
+                                               "Lib2", new Version("1.0.0.0"));
+    AssemblyRedirectionItem lib1tolib2_2 =
+       new AssemblyRedirectionItem("Lib1", VersionRange.CreateVersionRange("1.0.0.0"),
+                                               "Lib2", new Version("2.0.0.0"));
+
+    List&lt;RedirectionItem&gt; redirection = new List&lt;RedirectionItem&gt;();
+
+    // By default, the output of the program will be: Lib1 1.0.0.0
+
+    // If you uncomment this, the output will be: Lib1 2.0.0.0
+    // redirection.Add(lib1from1to2);
+
+    // If you uncomment this, the output will be: Lib2 1.0.0.0
+    //redirection.Add(lib1tolib2_1);
+
+    // If you uncomment this, the output will be: Lib2 2.0.0.0
+    //redirection.Add(lib1tolib2_2);
+
+    ResolverConfiguration config = new ResolverConfiguration(probingPaths, redirection);
+
+    using (Resolver.Resolver resolver = Resolver.ResolverFactory.CreateResolver(config))
+    {
+        Runner runner = new Runner();
+        runner.Run();
+    }
+}
+</pre>
+<p>The directory in which the sample.exe lives has a Library folder with both Lib1 and Lib2 versions in the sub folder structures passed into the probing paths configuration entry. Depending on which redirection item we pass into the ResolverConfiguration, we will see different outputs from the Run() method.</p>
+<p>In this sample, the redirection is inserted programmatically but there is no reason we can&#8217;t deserialize the configuration from any external config file.</p>
+<p>I hope this post helps clarify how the .Net framework binds Assemblies at runtime.</p>
+				</div>
+		
+				<p class="postmetadata alt"> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a> |   <a href="http://szymonrozga.net/blog/?p=33#respond" title="Comment on Custom Resolver">No Comments &#187;</a></p>
+			</div>
+	
+						
+			<div class="post multipost" id="post-7">
+				<h2><a href="http://szymonrozga.net/blog/?p=7" rel="bookmark" title="Permanent link to 'Redirection to an Assembly with a different name (and why it might not work in WPF)'">Redirection to an Assembly with a different name (and why it might not work in WPF)</a></h2>
+				<p class="postdate">Wednesday, 28 October 2009 <!-- by Szymon --></p>
+				
+				<div class="entry">
+					<p>The .Net framework allows a great deal of flexibility when it comes to loading assemblies. In our composite UI framework, we build strongly named assemblies in which versions matter. <a href="http://msdn.microsoft.com/en-us/library/wd40t7ad.aspx">Strong naming</a> a .Net assembly does a number of things, but, for the purposes of this post, it allows us to build applications against specific versions of a dependent assembly.</p>
+<p>For example: our core library CompositeUICore.dll has gone through numerous iterations and on every release, we increment the version. We&#8217;ve gone through 1.0.0.0, 1.1.0.0, 1.2.0.0, 1.3.0.0, 1.3.1.0 and 1.4.0.0. Any application that consumes the CompositeUICore assembly is built against a specific version of the assembly. If, during runtime, the specific version is not found, a runtime exception is raised because .Net cannot load the assembly.</p>
+<p><strong>Assembly Binding Redirection</strong></p>
+<p>.Net supports something called <a href="http://msdn.microsoft.com/en-us/library/7wd6ex19(VS.71).aspx">Assembly Binding Redirection</a>. This feature allows us to tell the .Net runtime that any Assembly that binds to some version of Assembly A, should redirect to a different version. For example, we can build an application against CompositeUICore.dll 1.0.0.0 but using an entry in the app.config file, we can tell .Net Fusion binding engine to bind to CompositeUICore.dll 1.3.1.0. .Net will do the binding, but if there&#8217;s an API break, a runtime exception will occur (In the same way if we replaced a non-strong named assembly). This technique is <em>ok</em> for simple, static redirection but bad for dynamic scenarios in which we may want to redirect based on some parameters.</p>
+<p>If you have a composite UI and your redirection options will depend on which plugins you are loading and you want to dynamically set up the redirection, a static configuration in the app.config file is not ideal.</p>
+<p><strong>A more complex problem</strong></p>
+<p>We had an interesting scenario in our composite UI the past month. We work with the Infragistics WPF controls. We&#8217;ve been using version 9.1 of the controls but they recently came out with version 9.2. Since the plugin ecosystem for our shell is ever-growing, we try to avoid having everyone rebuild their UIs against the new version. However, if we can dynamically redirect all plugins to the new version, we&#8217;d just have to ask them to test their UIs. Less work for our client developers is always better.</p>
+<p>Our first roadblock was that Infragistics has a strange way of versioning their WPF libraries. Every major release of their product has the version embedded in the assembly name. For example, 9.1 libraries were named <strong>Infragistics3.Wpf.9.1.*</strong> and 9.2 libraries are <strong>Infragistics3.Wpf.9.2.*</strong>. However, both libraries have the same namespaces and the API is, for the most part, backwards compatible. </p>
+<p><strong>Enter AssemblyResolve</strong></p>
+<p>The problem with a changing assembly name is that we cannot use Assembly Binding Redirection because the assembly names are different. So how can we do the redirection seamlessly? To answer this question, we need to take a step back and examine how the .Net fusion engine binds to assemblies. <a href="http://msdn.microsoft.com/en-us/library/yx7xezcf(VS.71).aspx">.Net locates an assembly through 4 steps</a>:</p>
+<ol>
+<li><a href="http://msdn.microsoft.com/en-us/library/8f6988ab(VS.71).aspx">Determines the correct assembly version</a></li>
+<li><a href="http://msdn.microsoft.com/en-us/library/aa98tba8(VS.71).aspx">Checks whether the assembly name has been bound to before</a> and, if so, uses the previously loaded assembly.</li>
+<li><a href="http://msdn.microsoft.com/en-us/library/4a9t8a9a(VS.71).aspx">Checks the global assembly cache</a></li>
+<li><a href="http://msdn.microsoft.com/en-us/library/15hyw9x3(VS.71).aspx">Probes for the assembly</a></li>
+</ol>
+<p>Given these steps, we are not really able to redirect to an Assembly with a different name. So where do we go from here? One thing that the documentation fails to mention, is that if the assembly is not found after all of these steps, the current AppDomain&#8217;s <a href="http://msdn.microsoft.com/en-us/library/system.appdomain.assemblyresolve.aspx">AssemblyResolve event</a> is raised. An event handler receives the full Assembly name that .Net is trying to load and should return an instance of an Assembly. If the return value is null, .Net throws an exception. On the other hand, if we return a valid assembly, .Net accepts it.</p>
+<p>The mechanics of the event are simple. .Net doesn&#8217;t know where the assembly is, so here&#8217;s some IoC. .Net says, <em>you</em> find it if you want it that badly! Our plan of attack is simple then. If we are asked for an assembly with name Infragistics3.Wpf.9.1.dll, we call Assembly.Load(&#8221;Infragistics3.Wpf.9.2&#8243;) and return the result.</p>
+<p><strong>The problem with WPF</strong></p>
+<p>However, this will not work in WPF. Let&#8217;s say you have a UserControl with the following XAML:</p>
+<pre>
+&lt;UserControl xmlns:igDP="http://infragistics.com/DataPresenter" ... &gt;
+    &lt;igDP:XamDataGrid ... /&gt;
+&lt;/UserControl&gt;</pre>
+<p>When this XAML is built, it will bind to the referenced Infragistics dll. In our sample, this will be version 9.1. Interestingly enough, WPF has a set of assembly loading helpers that do not allow the AssemblyResolve event to redirect to differently named assemblies <em>more than once</em>.</p>
+<p>The WPF system will try to load the Assembly. If it has not been loaded before, it calls Assembly.Load(&#8230;). Our AssemblyResolve handler kicks in and resolves the assembly just fine. WPF caches the <a href="http://msdn.microsoft.com/en-us/library/system.reflection.assemblyname.aspx">AssemblyName</a> to load and the resulting Assembly instance. So, on the first time your UserControl requests the assembly, this works.</p>
+<p>If you try to load another UserControl that also references Infragistics 9.1, you will be in trouble. The WPF system will notice that it has cached the Assembly. Instead of just returning it, it will verify that the AssemblyName that is requested and the AssemblyName that we have cached <em>match</em>. The match is actually a comparison of the Assembly&#8217;s short name. In the case above, it will notice that <strong>Infragistics3.Wpf.9.1</strong> and<strong> Infragistics3.Wpf.9.2</strong> are not equal strings, so it will throw an exception.</p>
+<p><strong>So&#8230;</strong></p>
+<p>Our conclusion is that WPF adds an extra check to the Assembly name that it is loading matches the Assembly name requested. This logic will break dynamic assembly redirection to a differently named Assembly when using the Assembly Resolve event. At this moment, I am not aware of a work around to this issue.</p>
+<p>In a future post, I will show you how to use the AssemblyResolve event to implement custom redirection and probing.</p>
+				</div>
+		
+				<p class="postmetadata alt">Tags: <a href="http://szymonrozga.net/blog/?tag=net" rel="tag">.net</a>, <a href="http://szymonrozga.net/blog/?tag=wpf" rel="tag">wpf</a><br /> Posted in <a href="http://szymonrozga.net/blog/?cat=4" title="View all posts in .net" rel="category">.net</a>,  <a href="http://szymonrozga.net/blog/?cat=3" title="View all posts in wpf" rel="category">wpf</a> |   <a href="http://szymonrozga.net/blog/?p=7#respond" title="Comment on Redirection to an Assembly with a different name (and why it might not work in WPF)">No Comments &#187;</a></p>
+			</div>
+	
+		
+	
+	</div>
+
+	<ul id="sidebar">
+	
+		<li id="text-3" class="widget widget_text">			<div class="textwidget"><img src="http://szymonrozga.net/me2.jpg" />
+<br/><br/>
+<a href="http://szymonrozga.net">SzymonRozga.Net</a></div>
+		</li>
+<li id="categories-3" class="widget widget_categories"><h2 class="widgettitle">Categories</h2>
+		<ul>
+	<li class="cat-item cat-item-4"><a href="http://szymonrozga.net/blog/?cat=4" title="View all posts filed under .net">.net</a> (10)
+</li>
+	<li class="cat-item cat-item-6"><a href="http://szymonrozga.net/blog/?cat=6" title="View all posts filed under general">general</a> (1)
+</li>
+	<li class="cat-item cat-item-5"><a href="http://szymonrozga.net/blog/?cat=5" title="View all posts filed under powershell">powershell</a> (1)
+</li>
+	<li class="cat-item cat-item-3"><a href="http://szymonrozga.net/blog/?cat=3" title="View all posts filed under wpf">wpf</a> (7)
+</li>
+		</ul>
+</li>
+<li id="archives-3" class="widget widget_archive"><h2 class="widgettitle">Archives</h2>
+		<ul>
+			<li><a href='http://szymonrozga.net/blog/?m=201010' title='October 2010'>October 2010</a>&nbsp;(1)</li>
+	<li><a href='http://szymonrozga.net/blog/?m=201003' title='March 2010'>March 2010</a>&nbsp;(1)</li>
+	<li><a href='http://szymonrozga.net/blog/?m=201002' title='February 2010'>February 2010</a>&nbsp;(3)</li>
+	<li><a href='http://szymonrozga.net/blog/?m=200911' title='November 2009'>November 2009</a>&nbsp;(4)</li>
+	<li><a href='http://szymonrozga.net/blog/?m=200910' title='October 2009'>October 2009</a>&nbsp;(2)</li>
+		</ul>
+</li>
+<li id="meta-4" class="widget widget_meta"><h2 class="widgettitle">Meta</h2>
+			<ul>
+						<li><a href="http://szymonrozga.net/blog/wp-login.php">Log in</a></li>
+			<li><a href="http://szymonrozga.net/blog/?feed=rss2" title="Syndicate this site using RSS 2.0">Entries <abbr title="Really Simple Syndication">RSS</abbr></a></li>
+			<li><a href="http://szymonrozga.net/blog/?feed=comments-rss2" title="The latest comments to all posts in RSS">Comments <abbr title="Really Simple Syndication">RSS</abbr></a></li>
+			<li><a href="http://wordpress.org/" title="Powered by WordPress, state-of-the-art semantic personal publishing platform.">WordPress.org</a></li>
+						</ul>
+</li>
+		
+	</ul>
+
+<div id="footer">
+
+	<p class="inline">Location : </p>
+	<h1>SzymonRozga/Blog</h1>
+
+	<p>&copy; 2011 <a href="http://szymonrozga.net/blog/">SzymonRozga/Blog</a>. All rights reserved. <br/>Disclaimer: The opinions expressed herein are my own personal opinions and do not represent my employer's view in any way. <br/><a href="http://www.ardamis.com/2007/06/03/apricot/">Apricot</a> theme designed by <a href="http://www.ardamis.com/">Ardamis.com</a>. 
+	<a href="http://validator.w3.org/check?uri=referer" title="Validate the XHTML of this page.">XHTML</a>, 
+	<a href="http://jigsaw.w3.org/css-validator/check/referer" title="Validate the CSS of this page.">CSS</a>.</p>
+	
+	<p>SzymonRozga/Blog is powered by <a href="http://wordpress.org/">WordPress</a> 2.8.4</p>
+	<p><a href="http://szymonrozga.net/blog/?feed=rss2">Entries (RSS)</a> and <a href="http://szymonrozga.net/blog/?feed=comments-rss2">Comments (RSS)</a>.</p>
+    <!-- 9 queries. 0.191 seconds. -->
+	
+</div>
+</div>
+
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shCore.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushCSharp.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushPhp.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushJScript.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushJava.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushVb.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushSql.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushXml.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushDelphi.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushPython.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushRuby.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushCss.js"></script>
+<script class="javascript" src="http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/shBrushCpp.js"></script>
+<script class="javascript">
+dp.SyntaxHighlighter.ClipboardSwf = 'http://szymonrozga.net/blog/wp-content/plugins/google-syntax-highlighter/Scripts/clipboard.swf';
+dp.SyntaxHighlighter.HighlightAll('code');
+</script>
+
+</body>
+</html>

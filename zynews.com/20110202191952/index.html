@@ -1,0 +1,1313 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+<title>中原网--国家一类新闻网站--中原地区最大的新闻门户网站</title>
+<link href="tplimg/favicon.ico" rel="shortcut icon"/>
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<link href="tplimg/zynews_index_2010_v007.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" language="javascript" src="tplimg/10y_dzMarquee.js"></script>
+<script type="text/javascript" language="javascript" src="tplimg/swfobject.js"></script>
+<script type='text/javascript' src='http://ad1.zynews.com/www/delivery/spcjs.php?id=3&amp;target=_blank'></script>
+<script type="text/javascript">
+ function loadScript(src, callback) { 
+ var script = document.createElement("script");
+ script.charset = 'utf-8';
+ if(script.addEventListener)
+ script.addEventListener("load", callback, false);
+ else if(script.attachEvent)
+ script.attachEvent("onreadystatechange", function() { loadScript.callbackIE(callback); }); 
+ script.src = src;
+ document.getElementsByTagName("head")[0].appendChild(script);
+ }
+ loadScript.callbackIE = function(callback) {
+ var target = window.event.srcElement;
+ if(target.readyState == "loaded" || target.readyState == "interactive" || target.readyState == "complete")
+ callback.call(target);
+ };
+ var url = "http://bbs.zynews.com";
+ function init() {
+ 
+ loadScript( url + "/getuserinfo.aspx", function(){ 
+ stoptry();
+ if(clickLoginButton){
+ tryCount++;
+ } 
+ if(ssoUser.userid != -1) {
+ var loginbar = window.document.getElementById("loginbar");
+ var s = "<font class=\"userpw\">中原网通行证 </font> <font class=font_j>欢迎您！</font> ";
+ s += "<a href=\"" + url + "/userinfo-" + ssoUser.userid + ".aspx\" target=_blank class=font_j2>" + ssoUser.username + "</a>";
+ s += "<A href=\"" + url + "/usercp.aspx\" target=_blank class=font_j>用户中心</A><FONT class=font_j2>|</FONT> ";
+ s += "<A href=\"" + url + "/usercpspacemanageblog.aspx\" target=_blank class=font_j>博客</A><FONT class=font_j2>|</FONT> ";
+ s += "<A href=\"" + url + "/usercpspacegrouplist.aspx\" target=_blank class=font_j>圈子</A><FONT class=font_j2>|</FONT> ";
+ s += "<A href=\"" + url + "/logout.aspx?userkey=" + ssoUser.userkey +"&reurl=website.aspx\" class=font_j>退出</A>"; 
+ loginbar.innerHTML = s;
+ stoptry(); 
+ }else if(clickLoginButton){
+ if(tryCount < 3){
+ intervalID = window.setInterval(init, 1000);
+ }else{
+ window.document.getElementById("loginBtn").disabled = false;
+ tryCount = 0;
+ }
+ }
+ });
+ }
+ var intervalID = null;
+ var tryCount = 0;
+ var clickLoginButton = false
+ function stoptry(){
+ if(intervalID != null){
+ window.clearInterval(intervalID);
+ }
+ }
+ 
+ function login(){
+ clickLoginButton = true
+ var form = document.getElementById('loginform');
+ window.document.getElementById("loginBtn").disabled = true;
+ form.submit();
+ form.reset();
+ intervalID = window.setInterval(init, 1000);
+ } 
+</script>
+<style type="text/css">
+<!--
+img{ border:0px;}
+.lvbohuidaojishi {
+	height: 50px;
+	width: 960px;
+	background-image: url(shijielvyoulanmybeijing.jpg);
+	background-repeat: no-repeat;
+	position:relative;
+	margin:0 auto;
+}
+.lvbohuidaojishishuzi {
+	font-size: 36px;
+	font-weight: bold;
+	color: #ff0000;
+	position: absolute;
+	left: 455px;
+	width: 65px;
+	height: 29px;
+	top: 60px;
+	z-index: 8;
+	text-align: center;
+}
+.links_ad{width: 100%;height: 100%; display:block;}
+.link {
+	position: absolute;
+	width: 960px;
+	height: 50px;
+	z-index: 1;
+}-->
+</style>
+<style type="text/css">
+
+.zuoyfentu {
+	height: 75px;
+	width: 741px;
+	
+	float: left;	
+}
+.zubiang {
+	float: left;
+	height: 75px;
+	width: 362px;
+	
+}
+
+.yobianhuanf1 {	float: right;
+	height: 75px;
+	width: 372px;
+	
+}
+</style>
+ <!--10元秒杀对联广告 css开始 -->
+ <style type="text/css">
+.ad_float_left,.ad_float_right{float:right;position:fixed;top:350px;z-index:300;}
+* html .ad_float_left,* html .ad_float_right{
+position:absolute;top:expression(offsetParent.scrollTop+350);
+}
+.ad_float_left{left:5px;}
+.ad_float_right{right:5px;}
+.ad_couplebanner{top:300px}
+* html .ad_couplebanner{top:expression(offsetParent.scrollTop+5);}
+ </style>
+ <!--10元秒杀对联广告 css结束 -->
+</head>
+<!--[if IE 6]> 
+<link href="tplimg/zynews_index_2010_ie6_v001.css" rel="stylesheet" type="text/css" /> 
+<![endif]-->
+<!--[if IE 7]> 
+<link href="tplimg/zynews_index_2010_ie7_v002.css" rel="stylesheet" type="text/css" /> 
+<![endif]--> 
+<body onload="init()">
+<div style="margin:0 auto; width:960px; height:auto" id="top_ad">
+<DIV id="ad3top" style="margin-left:auto;margin-right:auto;text-align:center;display:block;overflow:hidden;height:100px;"><a href="special/node_4757.htm" target="_blank"><IMG src="http://ad1.zynews.com/images/zyjjq.gif" border="0"></a></DIV>
+</div>
+<div class="warp">
+<div class="top_menu">
+ <div class="time">
+ <script>time()</script>
+ </div>
+<div class="loginbar" id="loginbar">
+ <form method="post" enctype="multipart/form-data" accept-charset="utf-8" action="http://bbs.zynews.com/login.aspx?loginsubmit=true" id="loginform" name="loginform" onsubmit="document.charset='utf-8'">
+ <span class="userpw">中原网通行证 </span>
+ <input type="hidden" value="http://www.zynews.com" name="referer" />
+ <input type="hidden" value="true" name="iframe" />
+ <font>用户名：</font>
+ <input type="text" value="" class="input_jtext" name="username" id="username" />
+ <font>密码：</font>
+ <input type="password" value="" class="input_jtext" name="password" id="password" />
+ <input type="image" class="input_jbtn" id="loginBtn" value="登录" src="tplimg/aniu.gif" />
+ <a class="zhuce" title="注册" target="_blank" href="http://bbs.zynews.com/register.aspx">注册</a>
+ </form>
+ </div>
+ </div>
+ <div class="header">
+ <div class="logo"> <img src="tplimg/2010_zynews_logo2.gif" width="175" height="96" /> </div>
+ <div class="nav"> <a href="news" target="_blank">新 闻</a><a href="zhuanti" target="_blank">专 题</a><a href="http://bbs.zynews.com" target="_blank">论 坛</a><a href="http://blog.zynews.com" target="_blank">博 客</a><a href="news/node_754.htm" target="_blank">网 评</a><a href="http://www.zynews.com/" target="_blank">民生通</a><a href="http://mq.zynews.com" target="_blank" id="bg_nav2">民情E站</a><a href="http://house.zynews.com" target="_blank">房 产</a><a href="http://auto.zynews.com" target="_blank">汽 车</a><a href="http://9.zynews.com" target="_blank" id="bg_nav2">醉美中原</a><a href="http://zzrb.zynews.com" target="_blank" id="bg_nav">郑州日报</a><a href="news/node_3398.htm" target="_blank">视 频</a><a href="http://photo.zynews.com" target="_blank">图 片</a><a href="news/node_665.htm" target="_blank">情 感</a><a href="http://women.zynews.com" target="_blank">丽 人</a><a href="go/node_4303.htm" target="_blank">时 尚</a><a href="http://health.zynews.com" target="_blank">健&nbsp;&nbsp;康</a><a href="go/node_4311.htm" target="_blank" id="bg_nav2">旅&nbsp;&nbsp;游</a><a href="http://3c.zynews.com" target="_blank">3 C</a><a href="http://zy.zynews.com" target="_blank">教 育</a><a href="http://finance.zynews.com" target="_blank" id="bg_nav2">中原财经</a><a href="http://zzwb.zynews.com" target="_blank" id="bg_nav">郑州晚报</a><a href="http://ent.zynews.com/" target="_blank">娱 乐</a><a href="soc" target="_blank">社 会</a><a href="news/node_4267.htm" target="_blank">文 化</a><a href="news/node_4266.htm" target="_blank">史 海</a><a href="http://house.zynews.com" target="_blank">家 居</a><a href="http://campus.zynews.com" target="_blank">校&nbsp;&nbsp;园</a><a href="go/node_4288.htm" target="_blank" id="bg_nav2">百事通</a><a href="http://www.24quan.com/zz" target="_blank" id="new_link">24券团</a><a href="http://tour.zynews.com/" target="_blank">商 旅</a><a href="http://wmeet.zynews.com/" target="_blank" id="bg_nav2">中原网盟</a><a href="http://zysjb.zynews.com" target="_blank" id="bg_nav">手机报</a> </div>	
+ <div class="weather">
+	<!--天气预报-->
+ <script src="http://tool.zynews.com/w.js"></script>
+	 <!--天气预报-->
+</div>
+ </div>
+ <div class="top_fpad">
+
+ <div class="top_ad_text">
+ <a href=news/2011-01/11/content_795550.htm target="_blank">郑州道路绿化评级</a> <a href=http://www.caipiao3g.com target="_blank">河南福利彩票</a> <a href=http://www.yourjob.com.cn/newjob/tswc/ target="_blank">郑州市人才交流网</a> <a href=http://shuju.taobao.com target="_blank">淘宝数据平台</a> 
+ </div>
+ 
+ <div id="FP_M">
+ <!--翻牌广告begin-->
+ <script type='text/javascript'><!--// <![CDATA[
+ OA_show(23);
+// ]]> --></script>
+<!--翻牌广告end-->
+</div>
+ 
+ <div class="top_ad_text" style="margin-left:5px;">
+ <a href=special/huashan.htm target="_blank">郑州华山医院</a> <a href=news/node_684.htm target="_blank">独家责任</a> <a href=http://www.ha.chinamobile.com target="_blank">河南移动G3社区</a> <a href=news/2010-12/14/content_786808.htm target="_blank">中原网虚假信息举报</a> 
+ </div> 
+
+
+</div>
+ 
+ <div class="top_bignews">
+ <h1>
+ <a href=news/2011-02/01/content_802517.htm target="_blank"><img src=images/2011-02/01/xin_100208011000493545715.jpg border=0 width=740 height=49></a> <a href=news/2011-02/01/content_802517.htm target="_blank">市委书记连维良、市长赵建才向郑州网友拜年了</a>
+ </h1>
+ <div class="touti"><span>
+ <a href=news/2011-02/01/content_802517.htm><A href="news/2011-02/01/content_802517.htm" target=_blank>【感谢网友"顶"力推动】【称网友倾力而"顶",成为最独特的"年度记忆"】【衷心希望网友对郑州发展一"网"情深】</A><A href="http://bbs.zynews.com/showtopic-70525.aspx" target=_blank>【网评】</A></a>
+ </span><font><a href="news/node_681.htm" target="_blank">更多头题>></a></font></div>
+ </div>
+ <div class="search">
+ <h2>新闻检索:</h2>
+<SCRIPT language=javascript type=text/javascript>
+function check_keyword()
+{
+	if(document.all.searchText.value == "")
+	{
+		alert("请先输入关键词");
+		document.all.searchText.focus();
+		window.event.returnValue = false;
+	}
+	else
+	{
+		window.event.returnValue = true;
+	}
+}
+</SCRIPT>
+ <form name="zynews_search" action="http://search.zynews.com/search.jsp" method=post target="_blank">
+ <input name="searchText" id="kw" type="text" class="input_searchtext" onClick="javascript:if(this.value=='请输关键词')this.value='';" value="请输关键词"/>
+ <input type="image" class="input_search" value="搜 索" src="tplimg/aniu.gif" onclick="javascript:check_keyword()" id="result" />
+	 <INPUT value=new type=hidden name=op>
+ </form>
+ </div>
+ <div class="content_left m_t">
+ <div id="zynews_focus">
+ <ul> <li><a href=news/2011-02/02/content_802610.htm target="_blank"><img src=images/2011-02/02/xin_2802080211271701694032.jpg border=0 width="360" height="278"></a><p><FONT COLOR=#FF0000>郑州过年去哪儿玩?民俗庙会时间地点查</FONT></p></li> <li><a href=news/2011-02/02/content_802618.htm target="_blank"><img src=images/2011-02/02/xin_5802080211223893236828.jpg border=0 width="360" height="278"></a><p>首架搭载滞留埃及同胞飞机抵京</p></li> <li><a href=news/2011-02/02/content_802617.htm target="_blank"><img src=images/2011-02/02/xin_210208021115311909025.jpg border=0 width="360" height="278"></a><p>郑州特警街头武装巡逻 每天将出动近百名警力</p></li> <li><a href=news/2011-02/02/content_802621.htm target="_blank"><img src=images/2011-02/02/xin_0802080211330452483137.jpg border=0 width="360" height="278"></a><p>成都双流机场遭遇大雾袭击 机场关闭4小时</p></li> <li><a href=news/2011-02/01/content_802559.htm target="_blank"><img src=images/2011-02/01/xin_44020801155112571503.jpg border=0 width="360" height="278"></a><p>市委常委、宣传部部长丁世显给网友拜年</p></li> </ul>
+ </div>
+	<script language="javascript" type="text/javascript">
+var s=function(){
+var interv=3000; //切换间隔时间
+var interv2=10; //切换速速
+var opac1=70; //文字背景的透明度
+var source="zynews_focus" //焦点轮换图片容器的id名称
+var first=true;
+//获取对象
+function getTag(tag,obj){if(obj==null){return document.getElementsByTagName(tag)}else{return obj.getElementsByTagName(tag)}}
+function getid(id){return document.getElementById(id)};
+var opac=0,j=0,t=63,num,scton=0,timer,timer2,timer3,timer4;
+var id=getid(source);
+//id.removeChild(getTag("div",id)[0]);
+var li=getTag("li",id);
+var div=document.createElement("div");
+var title=document.createElement("div");
+var span=document.createElement("span");
+var button=document.createElement("div");
+button.className="button";
+span.className="fontdes";
+for(var i=0;i<li.length;i++)
+{var a=document.createElement("a");
+a.innerHTML=i+1;
+a.onclick=function(){
+clearTimeout(timer);
+clearTimeout(timer2);
+clearTimeout(timer3);
+j=parseInt(this.innerHTML)-1;
+scton=0;
+t=63;
+opac=0;
+fadeon();};
+a.className="b1";
+a.onmouseover=function(){this.className="b2";}
+a.onmouseout=function(){this.className="b1";sc(j)};
+button.appendChild(a);}
+//控制图层透明度
+function alpha(obj,n){if(document.all){obj.style.filter="alpha(opacity="+n+")";}else{obj.style.opacity=(n/100);}}
+//控制焦点按钮
+function sc(n){
+for(var i=0;i<li.length;i++)
+{button.childNodes[i].className="b1";}
+button.childNodes[n].className="b2";
+}
+title.className="num_list";
+//title.appendChild(span);
+alpha(title,opac1);
+id.className="d1";
+div.className="d2";
+id.appendChild(div);
+id.appendChild(title);
+id.appendChild(button);
+id.appendChild(span);
+
+div.onmouseover=function(){
+clearTimeout(timer);
+clearTimeout(timer2);
+clearTimeout(timer3);
+clearTimeout(timer4);
+};
+div.onmouseout=function(){
+scton=0;
+t=63;
+opac=0;
+if(j<li.length-1)
+{j++;}
+else{j=0;}
+timer4=setTimeout(fadeon,1000);};
+//渐显
+var fadeon=function(){
+if(first)
+{
+	first=false;
+	opac=90;
+}
+opac+=5;
+div.innerHTML=li[j].innerHTML;
+span.innerHTML=getTag("p",li[j])[0].innerHTML;
+alpha(div,opac);
+if(scton==0){sc(j);num=-2;scrolltxt();scton=1};
+if(opac<100){timer=setTimeout(fadeon,interv2)}else{timer2=setTimeout(fadeout,interv);};}
+//渐隐
+var fadeout=function(){opac-=5;div.innerHTML=li[j].innerHTML;alpha(div,opac);
+
+if(scton==0){num=2;scrolltxt();scton=1};
+if(opac>0){timer=setTimeout(fadeout,interv2)}else{if(j<li.length-1){j++}else{j=0};fadeon()};}
+//滚动文字
+var scrolltxt=function(){t+=num;span.style.bottom=(-t+6)+"px";
+if(num<0&&t>3){timer3=setTimeout(scrolltxt,interv2)}else if(num>0&&t<62){timer3=setTimeout(scrolltxt,interv2)}else{scton=0}
+};
+fadeon();
+}
+s();
+</script>
+ <div class="zynews_bbs">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="http://bbs.zynews.com/" target="_blank">中原论坛</a></h2>
+ </div>
+ <span><a href="http://bbs.zynews.com/" target="_blank">更多</a></span> </div>
+ <script src="http://go.zynews.com/d/js/js/1281954917.js"></script>
+ <div class="clear"></div> 
+ <dl>
+ <dt style="height:48px"><a href="http://bbs.zynews.com/" target="_blank"><img src="tplimg/gonggao.gif" width="28" height="48" />[公 告]</a></dt>
+	 <dd id="gg1"></dd>
+	 <dd id="gg2"></dd>
+ <script src="http://go.zynews.com/d/js/js/1281677807.js"></script>
+ <script language=javascript type=text/javascript> 
+<!--
+
+ var ttlarry = {};
+ var aarry={};
+ var t=document.getElementById("gonggaoinfo");
+ var len=t.rows.length;
+ 
+ for(var i=0;i<len;i++){
+ try{
+	 aarry[i]=t.rows[i].cells[1].innerHTML;
+	 ttlarry[i]=t.rows[i].cells[0].innerHTML;
+	 }
+	catch(e){ }
+ } 
+if (aarry[0].length<11)
+{
+	ttlarry[0]=ttlarry[0]+"&nbsp;"+ttlarry[1];
+	if(aarry[2].length<11)
+	ttlarry[2]=ttlarry[2]+"&nbsp;"+ttlarry[3];
+
+}
+else
+{
+	if(aarry[1].length<11)
+	{
+		ttlarry[2]=ttlarry[1]+"&nbsp;"+ttlarry[2];
+	}
+	else
+	{
+		ttlarry[2]=ttlarry[1];
+	}
+}
+document.getElementById("gg1").innerHTML=ttlarry[0];
+document.getElementById("gg2").innerHTML=ttlarry[2];
+ //-->
+</script>
+ <div class="clear"></div>
+ </dl>
+ <dl>
+ <dt><a href="http://bbs.zynews.com/showforum-106.aspx" target="_blank"><img src="tplimg/baoguangtai.gif" width="28" height="65" />[曝光台]</a></dt>
+ <script src="http://go.zynews.com/d/js/js/1281678061.js"></script>
+ <div class="clear"></div>
+ </dl>
+ <div class="tabh">
+ <div class="tabh_left">
+ <h2><a href="/news/node_4741.htm" target="_blank">中原网·独家报道</a></h2>
+ </div>
+ <span><a href="/news/node_4741.htm" target="_blank">更多</a></span> </div> 
+ <ul class="content_left_newslist"> <li><a href=news/2011-02/01/content_802562.htm target="_blank">·郑州铁路局微博"粉丝"达31万 央视称赞"温暖回家路"</a></li><li><a href=news/2011-02/01/content_802559.htm target="_blank">·市领导春节前夕慰问郑州日报社一线员工 送祝福</a></li><li><a href=news/2011-01/31/content_802075.htm target="_blank">·河南新郑市澄清改名轩辕市之说称改名言论无事实根据</a></li><li><a href=news/2011-01/28/content_801379.htm target="_blank">·郑州市政府办公厅公布2011年春节放假时间安排（图）</a></li> </ul>
+ <div class="ad2"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(24);
+// ]]> --></script></div>
+ </div>
+ </div>
+ <div class="content_middle m_t">
+ <div class="jishixinwen">
+ <div class="jishixinwen_left"></div>
+ <div class="jishixinwen_right">
+ <div id="jishixinwen_news">
+ <ul> <li><a href=news/2011-01/25/content_799880.htm target="_blank">[重庆希尔顿酒店股东组织数百妇女卖淫2200余次]</a></li> <li><a href=news/2011-01/25/content_799858.htm target="_blank">[北京至汉口票面价840元两张火车票被炒到1400元]</a></li> <li><a href=news/2011-01/25/content_799841.htm target="_blank">[莫斯科机场爆炸已致35人遇难 机场安全存在漏洞]</a></li> <li><a href=news/2011-01/25/content_799713.htm target="_blank">[平顶山一微粉厂内10多吨硫酸泄出 致5人烧伤无人管/图]</a></li> <li><a href=news/2011-01/25/content_799690.htm target="_blank">[为敛财文科按理科收费 河南10所学校负责人被诫勉谈话]</a></li> <li><a href=news/2011-01/25/content_799857.htm target="_blank">[信阳火车站售票电脑半夜"罢工" 旅客滞留无法回家/图]</a></li> </ul>
+ </div>
+ </div>
+ </div>
+ <div class="top_news">
+ <h1 class="big"><a href=news/2011-02/02/content_802594.htm target="_blank"><FONT COLOR=#FF0000>中共中央国务院在京举行2011春节团拜会(组图)</FONT></a></h1> 
+ <h1 class="f_songti"><a href=news/2011-02/02/content_802616.htm target="_blank">河南省规定：违规燃放烟花爆竹、孔明灯将受行政拘留</a></h1> <h1 class="f_songti"><a href=news/2011-02/02/content_802604.htm target="_blank">节日期间拒付加班费可随时举报 投诉热线24小时开通 </a></h1> <h1 class="f_songti"><a href=news/2011-02/02/content_802603.htm target="_blank">河南省高速公路和干线公路春节期间免收两天通行费</a></h1> 
+ </div>
+ <div class="top_news">
+ <h1 class="big"><a href=news/2011-02/02/content_802596.htm target="_blank"><FONT COLOR=#FF0000>大年三十晚20：00央视兔年春晚观看指南</FONT></a></h1> 
+ <h1 class="f_songti"><a href=news/2011-02/02/content_802609.htm target="_blank">降水稀少 旱情持续 河南省2089万亩冬小麦受干旱</a></h1> <h1 class="f_songti"><a href=news/2011-02/02/content_802599.htm target="_blank">全国两会节后3月3日起召开 新闻中心26日开展工作</a></h1> <h1 class="f_songti"><a href=news/2011-02/02/content_802595.htm target="_blank">2010年我国个税收入增长逾20% 车购税猛增长达54%</a></h1> 
+ </div>
+<div class="top_news">
+ <h1 class="big"><a href=news/2011-02/02/content_802610.htm target="_blank"><FONT COLOR=#FF0000>郑州过年去哪儿玩?民俗庙会时间地点查</FONT></a></h1> 
+ <h1 class="f_songti"><a href=news/2011-02/02/content_802629.htm target="_blank">宁波“送粥奶奶”打动人心 网友反响热烈呼吁送温暖</a></h1> <h1 class="f_songti"><a href=news/2011-02/02/content_802628.htm target="_blank">晒春节花费：九成职场人过年成本涨 四成人用去俩月工资</a></h1> <h1 class="f_songti"><a href=news/2011-02/02/content_802627.htm target="_blank">匿名老板连续5年给敬老院发红包 称尽孝心不用留名</a></h1> 
+ </div>
+	<div class="top_news" id="bn">
+ <h1 class="big"><a href=news/2011-02/02/content_802593.htm target="_blank"><FONT COLOR=#FF0000>春运期间代买实名火车票无须身份证原件</FONT></a></h1> 
+ <h1 class="f_songti"><a href=news/2011-02/02/content_802620.htm target="_blank">百日不降雪洗车业生意“干旱” 生意下降为三到五成 </a></h1> <h1 class="f_songti"><a href=news/2011-02/02/content_802602.htm target="_blank">春节期间食品安全警示 防食源性疾病避免生熟交叉感染</a></h1> <h1 class="f_songti"><a href=news/2011-02/02/content_802600.htm target="_blank">周杰伦表演魔术？林志玲成兔年除夕春晚最神秘王牌</a></h1> 
+ </div>
+	 <div class="zz_henan_news">
+	 <div class="zhengzhou"><a title="点击进入" href="news/index.htm#zhengzhou" target="_blank"><span>更多</span></a></div>
+ <div class="henan"><a title="点击进入" href="news/index.htm#henan" target="_blank"><span>更多</span></a></div>
+ </div>
+<div class="main_news">
+ <h1 class="content_middle_topnews"><a href=news/2011-02/02/content_802613.htm target="_blank">·李娜WTA世界第七 收入已超刘翔【组图】</a></h1> 
+ <ul class="content_middle_newslist"> <li><a href=news/2011-02/02/content_802641.htm target="_blank">·中国志愿者18日模拟登陆火星 将停留约30天</a></li> <li><a href=news/2011-02/02/content_802640.htm target="_blank">·新北川举行开城庆典 2020年人口将增至7万(图)</a></li> <li><a href=news/2011-02/02/content_802626.htm target="_blank">·日本雾岛山新燃岳火山再次喷发 </a></li> <li><a href=news/2011-02/02/content_802621.htm target="_blank">·成都双流机场遭遇大雾袭击 机场关闭4小时</a></li> </ul> 
+ <h1 class="content_middle_topnews"><a href=news/2011-02/02/content_802633.htm target="_blank">·“钱云会案”一审判决 肇事司机获刑3年6个月</a></h1> 
+ <ul class="content_middle_newslist" style="border:none; padding:0px; margin-bottom:0px;"> <li><a href=news/2011-02/02/content_802643.htm target="_blank">·大学毕业生另类创业：替人扫墓上香30元1个 </a></li> <li><a href=news/2011-02/02/content_802642.htm target="_blank">·老赖拖欠租金36万拒偿还 被限制离境无奈还款</a></li> <li><a href=news/2011-02/02/content_802631.htm target="_blank">·姚晨被曝新欢是摄影师 爆料人称不想有人背黑锅</a></li> <li><a href=news/2011-02/02/content_802630.htm target="_blank">·少妇和公公偷情丈夫愤而出走 寻夫三个多月无果</a></li> <li><a href=news/2011-02/02/content_802625.htm target="_blank">·悍妻将丈夫逐出家门 只因嫌弃其没本事挣钱太少</a></li> </ul>
+ </div>
+ </div>
+ <div class="content_right m_t">
+ <div class="redianzhuanti">
+ <div class="tab2">
+ <div class="tab2_left"></div>
+ <h2><a href="zhuanti/" target="_blank">热点专题</a></h2>
+ </div>
+ <h1>
+ <a href=http://bbs.zynews.com/e/index.htm target="_blank"><img src=images/2011-02/01/xin_290208011530552124872.jpg border=0 width="200" height="67" /></a> <a href=http://bbs.zynews.com/e/index.htm target="_blank">全国温馨感人帖文大展贴启动</a>
+ </h1>
+ <ul> <li><a href=special/node_4764.htm target="_blank">郑州委局的2010-市药监局</a></li> <li><a href=http://119.china.com.cn/ztbd/node_521689.htm target="_blank" class="gray_bg">家庭消防安全自查表</a></li> <li><a href=zhuanti/2011-01/04/content_793162.htm target="_blank">【专栏】党史上的今天</a></li> <li><a href=special/node_4795.htm target="_blank" class="gray_bg">郑州委局的2010—火车站管委会</a></li> <li><a href=special/node_4757.htm target="_blank">全面解读郑州市委经济工作会议</a></li> <li><a href=special/node_4683.htm target="_blank" class="gray_bg">郑州自来水主管7年11爆</a></li> <li><a href=special/node_4769.htm target="_blank">郑州委局的2010—市房管局</a></li> <li><a href=special/node_4751.htm target="_blank" class="gray_bg">现代科学技术知识词典有奖题</a></li> <li><a href=http://bbs.zynews.com/e/index.htm target="_blank">全国温馨感人帖文大展贴启动</a></li> <li><a href=http://zhufu.people.com.cn/ target="_blank" class="gray_bg">辞旧迎新祝福接力短信作品征集</a></li> <li><a href=special/node_4748.htm target="_blank">中原经济区网络作品征集</a></li> <li><a href=special/node_4742.htm target="_blank" class="gray_bg">"旭日阳刚 加油"郑州演唱会</a></li> <li><a href=special/node_4646.htm target="_blank">辉煌"十一五"展望"十二五"</a></li> <li><a href=special/node_4649.htm target="_blank" class="gray_bg">全国文明城市大考郑州位列第8</a></li> <li><a href=news/2010-12/14/content_786826.htm target="_blank">中原网诚招战略合作伙伴</a></li> <li><a href=zhuanti/2010-11/20/content_778897.htm target="_blank" class="gray_bg">行政执法人员文明执法承诺书</a></li> <li><a href=special/node_4716.htm target="_blank">郑州市委九届二十次全会</a></li> <li><a href=special/node_4714.htm target="_blank" class="gray_bg">郑州市直机关干部下基层</a></li> <li><a href=special/node_4660.htm target="_blank">郑州供暖 说说家里"热"的事儿</a></li> <li><a href=http://photo.zynews.com/news/2010-11-11/content_5003.htm target="_blank" class="gray_bg">网友影像定格最完美的郑州</a></li> <li><a href=special/node_4619.htm target="_blank">天津副教授性爱日记风波</a></li> <li><a href=http://news.dahe.cn/2010/1230/100471565/index.html target="_blank" class="gray_bg">中原经济区高层研讨会专题</a></li> <li><a href=http://wenming.people.com.cn/GB/index.html target="_blank">千人参与共建和谐网上征文</a></li> <li><a href=http://photo.zynews.com/news/2010-09-03/content_4634.htm target="_blank" class="gray_bg">真实记录郑州瞬间心酸与感动</a></li> <li><a href=special/node_4577.htm target="_blank">纪念抗日战争胜利65周年</a></li> <li><a href=http://www.xinzheng.gov.cn/web/zt/ymaz/index.jsp target="_blank" class="gray_bg">图片纪实：丹江移民迁安新郑</a></li> <li><a href=special/node_4555.htm target="_blank">天地之中历史建筑群申遗成功</a></li> <li><a href=news/2010-07/30/content_739893.htm target="_blank" class="gray_bg">世界各国依法监管互联网</a></li> <li><a href=http://act3.gongyi.qq.com/4750/ target="_blank">2010第二届寻找中华十大慈孝人物</a></li> <li><a href=special/node_4489.htm target="_blank" class="gray_bg">2010南非世界杯直击</a></li> <li><a href=special/node_4511.htm target="_blank">郑州市基层党委书记谈党建</a></li> <li><a href=special/node_4501.htm target="_blank" class="gray_bg">2010河南高招专题</a></li> <li><a href=special/node_4497.htm target="_blank">高考作文《众猫吃鱼不捉鼠》观点汇总</a></li> <li><a href=special/node_4381.htm target="_blank" class="gray_bg">新世纪郑州十年大型专题</a></li> <li><a href=special/node_4458.htm target="_blank">北京天上人间涉黄被查</a></li> <li><a href=special/node_4464.htm target="_blank" class="gray_bg">冯思广架机避市区英勇牺牲</a></li> <li><a href=special/node_4440.htm target="_blank">赵作海冤案刑讯逼供真相</a></li> <li><a href=special/node_4405.htm target="_blank" class="gray_bg">郑煤机IPO通过证监会审查</a></li> <li><a href=special/node_4375.htm target="_blank">青海省玉树县发生7.1级强震</a></li> <li><a href=special/node_4361.htm target="_blank" class="gray_bg">山西王家岭煤矿透水事故</a></li> <li><a href=special/node_4343.htm target="_blank">中原网特派记者图文直击旱情</a></li> <li><a href=special/node_4656.htm target="_blank" class="gray_bg">网友炮轰郑州非法营运机动车</a></li> <li><a href=special/node_4610.htm target="_blank">透视花二军涉黑始末</a></li> <li><a href=special/node_4523.htm target="_blank" class="gray_bg">畅通郑州 我们在行动</a></li> <li><a href=special/node_4337.htm target="_blank">郑州西流湖惨遭灭顶之灾</a></li> <li><a href=special/node_4332.htm target="_blank" class="gray_bg">山西问题疫苗真相始末</a></li> <li><a href=http://12580jt.zynews.com/ target="_blank">12580交通知识宣传月</a></li> <li><a href=special/node_4327.htm target="_blank" class="gray_bg">央视女记者救人被撞身亡</a></li> <li><a href=special/node_4322.htm target="_blank"><FONT face=宋体 color=#ff0000><STRONG>邓丽欣火爆艳照外泄事件</STRONG></FONT></a></li> <li><a href=special/node_4283.htm target="_blank" class="gray_bg">陕西山体滑坡44人被埋</a></li> <li><a href=special/node_4246.htm target="_blank">宋丰强胡大白对话温总理</a></li> <li><a href=special/node_4223.htm target="_blank" class="gray_bg">2010年全国“两会”</a></li> <li><a href=special/node_4243.htm target="_blank">背母上班感动网友</a></li> <li><a href=special/node_4218.htm target="_blank" class="gray_bg"><FONT COLOR=#0000FF>广西“局长日记门”事件</FONT></a></li> <li><a href=special/node_4213.htm target="_blank">内蒙古煤矿透水事故</a></li> <li><a href=special/node_4204.htm target="_blank" class="gray_bg">网络红人兽兽王然凤姐</a></li> <li><a href=http://www.zzfdc.gov.cn/sw/photoCompetition/zhuanti.html target="_blank">第一届“郑州楼市”杯和谐人居摄影大赛</a></li> <li><a href=special/node_4199.htm target="_blank" class="gray_bg">车模兽兽不雅视频谜踪</a></li> <li><a href=special/node_4168.htm target="_blank"><FONT color=#ff0000 face=宋体>沈战东生命诠释特警精神</FONT></a></li> <li><a href=special/node_4278.htm target="_blank" class="gray_bg">湖北省长抢录音笔风波</a></li> <li><a href=special/node_4194.htm target="_blank">胡锦涛微博与网友心连心</a></li> <li><a href=special/node_4188.htm target="_blank" class="gray_bg">解读郑州市委经济会议</a></li> <li><a href=special/node_4163.htm target="_blank">两岁男童被父亲殴打致死</a></li> <li><a href=http://chunyun.zynews.com/e/DoInfo/AddInfo.php?classid=7&mid=1 target="_blank" class="gray_bg">分享回家故事赢取话费</a></li> <li><a href=special/node_4135.htm target="_blank">2010年郑州两会</a></li> <li><a href=special/node_4115.htm target="_blank" class="gray_bg">河南发现曹操高陵</a></li> <li><a href=http://diaocha.zynews.com/v/Survey/userdata/u20/result1231.aspx?sid=311 target="_blank">河南十大"三农"新闻人物评选</a></li> <li><a href=special/node_4078.htm target="_blank" class="gray_bg"><FONT COLOR=#FF0000>2009年度经济人物评选</FONT></a></li> <li><a href=special/node_4071.htm target="_blank">拯救花季生命 我们在行动</a></li> <li><a href=special/node_4053.htm target="_blank" class="gray_bg"><FONT COLOR=#FF0000>电视剧《康百万》专题</FONT></a></li> <li><a href=09bangyang target="_blank">2009年度郑州通信盛典</a></li> <li><a href=http://www.zhengzhou.org.cn/dflz/index.htm target="_blank" class="gray_bg">加强党风廉政建设 构建和谐郑州</a></li> <li><a href=09travel target="_blank">2009年度旅游“榜中榜”</a></li> <li><a href=special/node_4024.htm target="_blank" class="gray_bg">绿城今冬首降大雪</a></li> <li><a href=special/node_4014.htm target="_blank">旅游产业发展论坛</a></li> <li><a href=2009shijia target="_blank" class="gray_bg"><FONT COLOR=#FF0000>年度郑州职业道德“双十佳”</FONT></a></li> <li><a href=gtry target="_blank"><FONT COLOR=#FF0000>郑州网上成就展</FONT></a></li> <li><a href=http://diaocha.zynews.com/v/Survey/userdata/u20/s309.aspx target="_blank" class="gray_bg"><FONT COLOR=#FF0000>"感动中原十大年度人物"评选</FONT></a></li> <li><a href=2009honor target="_blank">2009年度郑州金融盛典</a></li> <li><a href=http://www.hncw.cn/px.aspx target="_blank" class="gray_bg">2009年度中原车市总评榜</a></li> <li><a href=special/node_3733.htm target="_blank">抗击甲型H1N1流感</a></li> <li><a href=special/node_3978.htm target="_blank" class="gray_bg">公民道德论坛</a></li> <li><a href=special/node_3949.htm target="_blank">河南双60评选</a></li> <li><a href=special/node_3887.htm target="_blank" class="gray_bg">社科知识大篷车进基层</a></li> <li><a href=special/node_3781.htm target="_blank">优秀科技图书推介</a></li> <li><a href=http://www.jac-car.com.cn/market/hy_marathon/index.htm target="_blank" class="gray_bg">爱中国 和悦一起跑</a></li> <li><a href=special/node_3945.htm target="_blank">2009国际旅游小姐冠军总决赛</a></li> <li><a href=special/node_3903.htm target="_blank" class="gray_bg">郑州北上南下大招商</a></li> <li><a href=zhengwu/2009-08/15/content_638386.htm target="_blank">荥阳全民慈善获肯定</a></li> <li><a href=special/node_3777.htm target="_blank" class="gray_bg">高温热浪“袭”郑州</a></li> <li><a href=special/node_3773.htm target="_blank">李灵——最美乡村女教师</a></li> <li><a href=special/node_3712.htm target="_blank" class="gray_bg">郑州地铁一号线开建</a></li> <li><a href=special/node_3681.htm target="_blank">创建国家环保模范城</a></li> <li><a href=special/node_3767.htm target="_blank" class="gray_bg">关注09郑州中招</a></li> <li><a href=http://meet.zynews.com target="_blank">中原技术研讨会</a></li> <li><a href=special/node_3410.htm target="_blank" class="gray_bg">商都讲坛</a></li> <li><a href=special/node_3702.htm target="_blank">《朝阳沟》之父杨兰春逝世</a></li> <li><a href=special/node_3706.htm target="_blank" class="gray_bg"><FONT COLOR=#FF0000>高考：我的大学与梦想</FONT></a></li> <li><a href=special/node_3716.htm target="_blank">罗京：斯人已逝 音容犹存</a></li> <li><a href=special/node_3698.htm target="_blank" class="gray_bg">百年通用 倒在101岁</a></li> <li><a href=special/node_3694.htm target="_blank">聚焦郑州BRT</a></li> <li><a href=special/node_3656.htm target="_blank" class="gray_bg">郑州市市长赵建才做客中原网谈创建文明城市</a></li> <li><a href=special/node_3660.htm target="_blank">第八届网上看河南采风活动</a></li> <li><a href=news/2009-05/15/content_608640.htm target="_blank" class="gray_bg">龙同胜谈应急管理和防灾减灾</a></li> <li><a href=zhuanti/2009-11/30/content_664524.htm target="_blank"><FONT COLOR=#FF0000>招标公告</FONT></a></li> <li><a href=special/node_3615.htm target="_blank" class="gray_bg">郑州日报社赴四大名校揽英才</a></li> <li><a href=special/node_3431.htm target="_blank">保增长保民生保增长专题</a></li> <li><a href=http://hdz.zznet.com.cn/ target="_blank" class="gray_bg">2009郑州科技活动周</a></li> <li><a href=special/node_3441.htm target="_blank">防灾减灾宣传周专题开通</a></li> <li><a href=http://www.huangdinet.cn/ target="_blank" class="gray_bg">己丑年黄帝故里拜祖大典</a></li> <li><a href=2009-03/18/content_581953.htm target="_blank">王仁民做客中原网谈炎黄文化</a></li> <li><a href=huodong/2009-03/10/content_550139.htm target="_blank" class="gray_bg">丁世显谈己丑年黄帝故里拜祖大典筹备情况</a></li> <li><a href=special/node_3180.htm target="_blank">2009年郑州两会特别报道</a></li> <li><a href=2009-02/10/content_541779.htm target="_blank" class="gray_bg">万枚烟花绽放郑州夜空 点亮元宵夜</a></li> <li><a href=special/node_3169.htm target="_blank">抗击旱灾 我们在行动</a></li> <li><a href=http://2009.zynews.com target="_blank" class="gray_bg">携手2009 祝福郑州</a></li> <li><a href=special/node_3077.htm target="_blank">继续解放思想 加快推进跨越式发展</a></li> <li><a href=http://mq.zynews.com/publish/wokanzhengzhou.do?&pageid=1 target="_blank" class="gray_bg">我看郑州</a></li> <li><a href=special/node_3164.htm target="_blank">整治网络低俗之风 创建和谐文明网络</a></li> <li><a href=SPECIAL/NODE_3131.htm target="_blank" class="gray_bg">纪念郑州解放60周年</a></li> <li><a href=special/node_3752.htm target="_blank">郑州日报社60周年庆</a></li> <li><a href=2009-01/18/content_538182.htm target="_blank" class="gray_bg">迎新春促消费</a></li> <li><a href=http://2009.zynews.com/DianRanChunJie.html target="_blank">点燃祝福 明星大拜年</a></li> <li><a href=special/node_2966.htm target="_blank" class="gray_bg">为中国喝彩 纪念改革开放三十周年</a></li> <li><a href=special/node_2992.htm target="_blank">万众一心 众志成城 抗震救灾</a></li> <li><a href=special/node_2920.htm target="_blank" class="gray_bg">积极投入百日会战 创建文明城市</a></li> <li><a href=special/node_3000.htm target="_blank">郑州市节能减排千里行</a></li> <li><a href=special/node_2936.htm target="_blank" class="gray_bg">2008旅交会</a></li> <li><a href=special/node_3070.htm target="_blank">人间真情刘保山</a></li> <li><a href=special/node_2992.htm target="_blank" class="gray_bg">众志成城 抗震救灾</a></li> <li><a href=special/node_2889.htm target="_blank">众志成城抗冻灾</a></li> </ul>
+ </div>
+ <div class="baishitong">
+ <div class="tab2">
+ <div class="tab2_left"></div>
+ <h2><a href="go/node_4288.htm" target="_blank">百事通</a></h2>
+ </div>
+	 <ul class="baishitong_list">
+ <li id="baishitong_dt">[租房买房]</li>
+		 <li><a href=go/2010-08/08/content_742774.htm target="_blank">刘光宇：房租暴涨的10大严重后果</a></li> <li><a href=go/2010-08/03/content_741074.htm target="_blank">工薪族如何量力选房？</a></li> 
+ <div class="clear"></div>
+ </ul>
+ <ul class="baishitong_list">
+ <li id="baishitong_dt">[家装论坛]</li>
+ <li><a href=go/2010-08/08/content_742778.htm target="_blank">下半年家具购买旺季，消费全攻略</a></li> <li><a href=go/2010-08/03/content_741086.htm target="_blank">手绘背景墙画 打造家装好风景</a></li> 
+ <div class="clear"></div>
+ </ul>
+ <ul class="baishitong_list">
+ <li id="baishitong_dt">[买车卖车]</li>
+ <li><a href=http://bbs.zynews.com/showtopic-32805.aspx target="_blank">4S店维修潜规则：1万元的故障花6倍的价格</a></li> <li><a href=go/2010-08/08/content_742752.htm target="_blank">加价10-20万元 谁才是豪华车市场加价之王？</a></li> 
+ <div class="clear"></div>
+ </ul>
+ <ul class="baishitong_list">
+ <li id="baishitong_dt">[寻医问药]</li>
+ <li><a href=go/2010-08/05/content_741848.htm target="_blank">网友发帖称近视手术系阴谋 若干年后会致盲引争议</a></li> <li><a href=go/2010-06/15/content_726841.htm target="_blank">生吃泥鳅致病者陡增 多为寄生虫感染</a></li> 
+ <div class="clear"></div>
+ </ul>
+ <ul class="baishitong_list">
+ <li id="baishitong_dt">[生活论坛]</li>
+ <li><a href=go/2010-12/28/content_791350.htm target="_blank">千龙网企业频道南方新闻中心全新改版升级上线</a></li> <li><a href=go/2010-12/28/content_791327.htm target="_blank">真情关爱，架起理解与沟通的桥梁</a></li> 
+ <div class="clear"></div>
+ </ul>
+ <div class="clear"></div> 
+ <div class="ad2_l"><a href="http://2010.photo.zynews.com/" target="_blank"><img src="tplimg/sheyingzhan201101101733.jpg" width="210" height="72" /></a></div>
+	 <div class="ad2_l"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(25);
+// ]]> --></script></div>
+ <div class="ad2_l"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(26);
+// ]]> --></script></div>
+ <div class="ad2_l"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(38);
+// ]]> --></script></div>
+ </div>
+ </div>
+
+<div class="tushuotianxia">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="http://photo.zynews.com/" target="_blank">图片频道</a></h2>
+ </div>
+ <span><a href="http://photo.zynews.com/" target="_blank">更多</a></span> </div>
+ <ul>
+ <li> <a href=news/2011-02/01/content_802580.htm target="_blank"><img src=images/2011-02/01/xin_150208011442093128457.jpg border=0 width="160" height="108"></a> <p><a href=news/2011-02/01/content_802580.htm target="_blank">山木集团女员工制服曝光</a></p> </li> <li> <a href=news/2011-02/01/content_802560.htm target="_blank"><img src=images/2011-02/01/xin_30020801084956714895.jpg border=0 width="160" height="108"></a> <p><a href=news/2011-02/01/content_802560.htm target="_blank">印尼陈冠希“艳照门”女主角曝</a></p> </li> <li> <a href=news/2011-02/01/content_802520.htm target="_blank"><img src=images/2011-02/01/xin_500208011004910299523.jpg border=0 width="160" height="108"></a> <p><a href=news/2011-02/01/content_802520.htm target="_blank">姚晨离婚摄影师cy被人肉</a></p> </li> <li> <a href=news/2011-02/01/content_802497.htm target="_blank"><img src=images/2011-02/01/xin_0902080109329713084138.jpg border=0 width="160" height="108"></a> <p><a href=news/2011-02/01/content_802497.htm target="_blank">凌潇肃与唐一菲结情瞬间曝光!</a></p> </li> <li> <a href=news/2011-02/01/content_802484.htm target="_blank"><img src=images/2011-02/01/xin_450208010918485505722.jpg border=0 width="160" height="108"></a> <p><a href=news/2011-02/01/content_802484.htm target="_blank">网游监护工程3月起启动 </a></p> </li> 
+</div>
+ <div class="clear"></div>
+ <div class="ad8">
+<div class="zuoyfentu">
+ <div class="zubiang"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(79);
+// ]]> --></script></div>
+ <div class="yobianhuanf1"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(80);
+// ]]> --></script></div>
+ </div>
+ <div class="ad8_2">
+<script type='text/javascript'><!--// <![CDATA[
+ OA_show(28);
+// ]]> --></script>
+<!--ad28--></div>
+ </div>
+ <div class="content_left">
+<div class="duchashi">
+ <div class="tab4">
+ <div class="tab4_left">
+ <h2><a href="http://ducha.zynews.com/" target="_blank">中原网督查室</a></h2>
+ </div>
+ </div>
+	 <div class="shortcut"> <a href="http://ducha.zynews.com/?type=2" target="_blank" class="tousu">投诉</a><a href="http://ducha.zynews.com/?type=1" target="_blank" class="zixun">咨询</a><a href="http://ducha.zynews.com/?type=3" target="_blank" class="jianyi">建议</a><a href="http://ducha.zynews.com/?type=5" target="_blank" class="jubao">举报</a><a href="http://ducha.zynews.com/?type=4" target="_blank" class="biaoyang">表扬</a> </div>
+ <h3 class="small_tab1" id="No_a"><span><a href="http://ducha.zynews.com/all/hjws/" target="_blank">更多</a></span>市容环境卫生曝光台</h3>
+ <script type="text/javascript">
+	var zydcsOnload=window.onload;
+	window.onload = function(){ //页面所有元素加载完毕
+	if(typeof zydcsOnload == "function")
+	{
+		zydcsOnload();
+	}
+	var item = document.getElementById("list_bg");			//获取id为tb的元素(table)
+	var ul = item.getElementsByTagName("ul")[0];	//获取表格的第一个ul元素
+	var li = ul.getElementsByTagName("li");	 //获取ul元素下的所有li元素
+	for(var i=0;i < li.length;i++){//循环tr元素		
+		
+		if(i%2==0){ //取模. (取余数.比如 0%2=0 , 1%2=1 , 2%2=0 , 3%2=1)
+			li[i].style.backgroundColor = "#f3f3f3"; // 改变 符合条件的li元素 的背景色.
+		}
+	}			
+}
+</script>
+ <div id="list_bg">
+ <p class="biaoti1"><span>编号</span><em>标题内容</em></p>
+ <ul class="list1">
+ <script src="http://ducha.zynews.com/d/js/js/1288331557.js"></script>
+ </ul>
+ <h3 class="small_tab2" id="No_b"><span><a href="http://ducha.zynews.com/all/" target="_blank">更多</a></span>网民议事厅</h3>
+ <ul class="list2">
+		 <script src="http://ducha.zynews.com/d/js/js/1288663506.js"></script>
+ </ul>
+ <h3 class="small_tab3" id="No_c">最新回复</h3>
+ <div class="News_reply">
+ <ul> <li class="G_no_1"><a href=http://ducha.zynews.com/e/action/ShowInfo.php?classid=3&id=534 target="_blank">关于网友建议12路车增加湖光苑站的问题回复</a></li> <li class="G_no_2"><a href=http://ducha.zynews.com/e/action/ShowInfo.php?classid=2&id=551 target="_blank">关于中原第一微粉厂变废品站清理完反弹的问题回复<br></a></li> <li class="G_no_3"><a href=http://bbs.zynews.com/showtopic-69780.aspx target="_blank">关于网友反映纬五路乱停车严重的问题回复<br></a></li> <li class="G_no_4"><a href=http://bbs.zynews.com/showtopic-69767.aspx target="_blank">关于市国资委地下停车场变身职工食堂的问题回复</a></li> <li class="G_no_5"><a href=http://bbs.zynews.com/showtopic-69779.aspx target="_blank">关于网友反映最短的公交车线路-90路的问题回复</a></li> <li class="G_no_6"><a href=http://bbs.zynews.com/showtopic-69764.aspx target="_blank">关于房管局办事查询窗口电话没人接听的问题回复</a></li> </ul>
+ </div>
+ <div class="clear"></div> 
+ </div>
+ </div>
+	</div>
+ <div class="content_middle">
+ <div class="zhengzhouxinwen">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="ms/node_4644.htm" target="_blank">原汁民生</a></h2>
+ </div>
+ <span><a href="ms/node_4644.htm" target="_blank">更多</a></span> </div>
+ <div class="content_middle_news">
+ <h1 class="content_middle_topnews"><a href=http://bbs.zynews.com/showtopic-69772.aspx target="_blank">·[原创]参加“郑州首次市民座谈会”所感</a></h1> 
+ <ul class="content_middle_newslist"> <li><a href=http://bbs.zynews.com/showtopic-69589.aspx target="_blank">·[讨论]郑州春节庙会启动，你会去吗？</a></li> <li><a href=http://bbs.zynews.com/showtopic-68411.aspx target="_blank">·[总结] 在郑州败北的商场, 超市, 酒店......有哪些?</a></li> <li><a href=http://bbs.zynews.com/showtopic-68758.aspx target="_blank">·[建议]郑州火车站一片，真该改造一下了!~</a></li> <li><a href=http://bbs.zynews.com/showtopic-68756.aspx target="_blank">·[原汁]郑州现在的天气可以自制冰淇淋吗？</a></li> </ul>
+ <h1 class="content_middle_topnews"><a href=http://bbs.zynews.com/showtopic-68794.aspx target="_blank">·[建议]恢复城市管理手段，如门前三包、吐痰罚五元等</a></h1> 
+ <ul class="content_middle_newslist" style="border:none; padding:0px; margin-bottom:0px;"> <li><a href=http://bbs.zynews.com/showtopic-68788.aspx target="_blank">·[建议]这些可以做为郑州 "小街道" 的绿化标准来推广</a></li> <li><a href=http://bbs.zynews.com/showtopic-67546.aspx target="_blank">·[疑问]中牟县如果改区,和"郑州新区"重叠吗？</a></li> <li><a href=http://bbs.zynews.com/showtopic-67949.aspx target="_blank">·[建议]郑州部分道路，应该考虑"亮化"人行道了</a></li> <li><a href=http://bbs.zynews.com/showtopic-67941.aspx target="_blank">·[原汁]这张郑州， 很有都市感! 动感!~~~</a></li> </ul>
+ </div>
+ </div>
+	<div class="henanxinwen">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="ms/node_4645.htm" target="_blank">网友爆料</a></h2>
+ </div>
+ <span><a href="ms/node_4645.htm" target="_blank">更多</a></span> </div>
+ <div class="content_middle_news" style="margin-bottom:6px;">
+ <h1 class="content_middle_topnews"><a href=http://bbs.zynews.com/showtopic-69668.aspx target="_blank">·[爆料]触目惊心的室内污染！！你家里有吗？</a></h1> 
+ <ul class="content_middle_newslist"> <li><a href=http://bbs.zynews.com/showtopic-70174.aspx target="_blank">·[关注]郑州不要埋怨出租车了，公交车也开始拒载了</a></li> <li><a href=http://bbs.zynews.com/showtopic-69029.aspx target="_blank">·[询问]郑州市人社局到管城区公选干部的若干问题？</a></li> <li><a href=http://bbs.zynews.com/showtopic-69005.aspx target="_blank">·[爆料]大家评评理交通事故交警五大队这样处理公道吗 </a></li> <li><a href=http://bbs.zynews.com/showtopic-69001.aspx target="_blank">·[讨论]郑州交通枢纽公路客运站今年年底通车运营</a></li> </ul>
+ <h1 class="content_middle_topnews"><a href=http://bbs.zynews.com/showtopic-69441.aspx target="_blank">·[爆料]家乐福欺骗消费者低标价高结算被处50万罚款</a></h1> 
+ <ul class="content_middle_newslist" class="content_middle_newslist" style="border:none; padding:0px; margin-bottom:0px;"> <li><a href=http://bbs.zynews.com/showtopic-68994.aspx target="_blank">·[爆料]郑州火车站两成电话订票无人领取</a></li> <li><a href=http://bbs.zynews.com/showtopic-68641.aspx target="_blank">·[爆料]家里的集中供热不管用，今天搬家了！</a></li> <li><a href=http://bbs.zynews.com/showtopic-67907.aspx target="_blank">·[爆料]素质问题：BRT站台上的随地吐痰</a></li> <li><a href=http://bbs.zynews.com/showtopic-67452.aspx target="_blank">·[询问] 郑州地铁的车辆 "停车场" 在哪里</a></li> </ul>
+ </div>
+ </div>
+ <div class="henanxinwen">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="news/node_4275.htm" target="_blank">网友推荐</a></h2>
+ </div>
+ <span><a href="news/node_4275.htm" target="_blank">更多</a></span> </div>
+ <div class="content_middle_news" id="m_t3">
+ <h1 class="content_middle_topnews"><a href=news/2011-01/16/content_795664.htm target="_blank">·<FONT COLOR=#FF0000>【好消息】《现代科学技术知识词典》有奖竞答活动启动</FONT></a></h1> 
+ <ul class="content_middle_newslist" style="border:none;padiing:0px;"> <li><a href=news/2011-02/01/content_802592.htm target="_blank">·【图文】《宫锁心玉》网络版权卖高价 杨幂冯绍峰主演 《宫》剧情介绍 </a></li> <li><a href=news/2011-02/01/content_802591.htm target="_blank">·【图文】甄子丹与老婆汪诗诗向来恩爱 曾送汪诗诗价值百万女装名表</a></li> <li><a href=news/2011-02/01/content_802590.htm target="_blank">·【图文】2011春节祝福短信大全 春节祝福语大全 幽默搞笑真不少（还有中英文对照） </a></li> <li><a href=news/2011-02/01/content_802588.htm target="_blank">·【图文】曾强保地窖强奸两少女590天获死刑 遗落饭卡牵出骇人大案</a></li> <li><a href=news/2011-02/01/content_802587.htm target="_blank">·【图文】“印尼陈冠希”阿里尔色情视频网上流传获刑3年半 事件详情再现</a></li> </ul>
+ </div>
+ </div>
+ </div>
+ <div class="content_right">
+ <div class="zhengwuzhitongche">
+ <div class="tab4">
+ <div class="tab4_left">
+ <h2><a href="ms/node_4647.htm" target="_blank">网友问题回复</a></h2>
+ </div>
+ </div>
+ <h3 class="small_tab4" id="No_d">你反映 我催办</h3>
+	 <dl> <dt><a href=http://ducha.zynews.com/e/action/ShowInfo.php?classid=3&id=540 target="_blank"><img src=images/2011-01/28/xin_49010828163498438984.jpg width="95" height="65" class="pic1" /></a> <h4 class="pic1_biaoti"> <a href=http://ducha.zynews.com/e/action/ShowInfo.php?classid=3&id=540 target="_blank">关于网友反映西站路上的送变电社区的问题回复</a></h4> </dt> <dd>社区干部进行批评和自我批评，以此为戒，做到有则改之，无则加勉，从而提高工作人员的服务意识以及工作态度...<span><a href=http://ducha.zynews.com/e/action/ShowInfo.php?classid=3&id=540 class="more" target="_blank">[更多]</a></span></dd> </dl> <dl> <dt><a href=http://bbs.zynews.com/showtopic-69781.aspx target="_blank"><img src=images/2011-01/28/xin_420108281617531324152.jpg width="95" height="65" class="pic1" /></a> <h4 class="pic1_biaoti"> <a href=http://bbs.zynews.com/showtopic-69781.aspx target="_blank">关于科技市场中关大厦和百脑汇路边乱停车的问题回复</a></h4> </dt> <dd>针对科技市场中关大厦和百脑汇门前的乱停车问题，辖区大队一是加大宣传力度，对科技市场、百脑汇周边商户及市场管理人员发放温馨提示...<span><a href=http://bbs.zynews.com/showtopic-69781.aspx class="more" target="_blank">[更多]</a></span></dd> </dl> <dl> <dt><a href=http://bbs.zynews.com/showtopic-69515.aspx target="_blank"><img src=images/2011-01/27/xin_200108270945828280244.jpg width="95" height="65" class="pic1" /></a> <h4 class="pic1_biaoti"> <a href=http://bbs.zynews.com/showtopic-69515.aspx target="_blank">关于网友建议整治小LED电子灯箱的问题回复<br></a></h4> </dt> <dd>帖子反映情况客观、真实。经研究，决定把小LED电子灯箱整治列入下一步中心城区户外广告整治内容一并整治<br>...<span><a href=http://bbs.zynews.com/showtopic-69515.aspx class="more" target="_blank">[更多]</a></span></dd> </dl> <dl> <dt><a href=http://ducha.zynews.com/e/action/ShowInfo.php?classid=2&id=516 target="_blank"><img src=images/2011-01/27/xin_25010827093918754822.jpg width="95" height="65" class="pic1" /></a> <h4 class="pic1_biaoti"> <a href=http://ducha.zynews.com/e/action/ShowInfo.php?classid=2&id=516 target="_blank">关于兴华北街57中路段中午道路拥堵的问题回复</a></h4> </dt> <dd>辖区大队高度重视，立即安排专人对兴华北街五十七中周边机动车违法乱停进行集中治理。...<span><a href=http://ducha.zynews.com/e/action/ShowInfo.php?classid=2&id=516 class="more" target="_blank">[更多]</a></span></dd> </dl> 
+ <h3 class="small_tab4" id="No_d">联动平台</h3>
+ <a href="http://ducha.zynews.com/" target="_blank" class="mayor_email">留言入口</a>
+ <div class="clear"></div>
+ </div> 
+ </div>
+ <div class="clear"></div>
+ <div class="ad1"> 
+ <!--ad 29-->
+ <script type='text/javascript'><!--// <![CDATA[
+ OA_show(29);
+// ]]> --></script>
+</div>
+ <div class="content_left m_t">
+ <div class="yule">
+ <div class="tab1">
+ <div id=tabnewsNumber_1 class="tabnewsmuen_on">
+ <h2><a class=tabnewsmuen_1 href="http://ent.zynews.com/" id="tabs_text1" target="_blank"><font>娱乐频道</font></a></h2>
+ </div>
+ <div id=tabnewsNumber_2 class="tabnewsmuen_off">
+ <h2><a id="tab_text2" class=tabnewsmuen_2 href="news/node_665.htm" target="_blank"><font>情感密码</font></a></h2>
+ </div>
+ </div>
+ <DIV id=tabnews_1>
+ <div id="yule_fousc"></div>
+ <div style="display:none" id="entfpic"> <a href=news/2011-01/26/content_800456.htm target="_blank" name="aFilters1" id="aFilters1" style="display:"><img src=images/2011-01/26/xin_560108261041390451129.jpg border=0 width="20" height="20" name="imgFilters1" id="imgFilters1"></a><div id=t1>巨胸车模车内全裸艳照曝光</div> <a href=http://ent.zynews.com/focus/2011-01-24/content_6368.htm target="_blank" name="aFilters2" id="aFilters2" style="display:"><img src=images/2011-01/24/xin_4601082417003461568826.jpg border=0 width="20" height="20" name="imgFilters2" id="imgFilters2"></a><div id=t2>伊能静化身美艳“吸血鬼”</div> <a href=news/2011-01/18/content_797799.htm target="_blank" name="aFilters3" id="aFilters3" style="display:"><img src=images/2011-01/18/xin_4401081815342502190425.jpg border=0 width="20" height="20" name="imgFilters3" id="imgFilters3"></a><div id=t3>杨幂变身巨胸女【组图】</div> </div>
+ <SCRIPT language=javascript type=text/javascript>
+var imag=new Array();
+var link=new Array();
+var text=new Array();
+for(var i=1;i<4;i++){
+ try{
+ imag[i]=document.getElementById("imgFilters"+i).src;
+ link[i]=document.getElementById("aFilters"+i).href;
+ text[i]=document.getElementById("t"+i).innerHTML;
+ }
+ catch(e){
+ }	 } 
+var titles = text[1]+'|'+text[2]+'|'+text[3];
+var imgs=imag[1]+'|'+imag[2]+'|'+imag[3];
+var urls=link[1]+'|'+link[2]+'|'+link[3];
+
+var pw = 228;
+var ph = 239;
+var sizes = 12;
+var Times = 3800;
+var umcolor = 0xFFFFFF;
+var btnbg =0xFF7E00;
+var txtcolor =0xFFFFFF;
+var txtoutcolor = 0x000000;
+var flash = new SWFObject('flash/2010focus.swf', 'mymovie', pw, ph, '3', '');
+flash.addParam('allowFullScreen', 'true');
+flash.addParam('allowScriptAccess', 'always');
+flash.addParam('quality', 'high');
+flash.addParam('wmode', 'Transparent');
+flash.addVariable('pw', pw);
+flash.addVariable('ph', ph);
+flash.addVariable('sizes', sizes);
+flash.addVariable('umcolor', umcolor);
+flash.addVariable('btnbg', btnbg);
+flash.addVariable('txtcolor', txtcolor);
+flash.addVariable('txtoutcolor', txtoutcolor);
+flash.addVariable('urls', urls);
+flash.addVariable('Times', Times);
+flash.addVariable('titles', titles);
+flash.addVariable('imgs', imgs);
+flash.write('yule_fousc');
+</SCRIPT>
+ <div class="yule_pic">
+ <a href=news/2011-01/15/content_797054.htm target="_blank"><img src=images/2011-01/15/xin_3601081514594461667821.jpg border=0 width="108" height="72"></a> <a href=news/2011-01/11/content_795494.htm target="_blank"><img src=images/2011-01/11/xin_380108110844703418814.jpg border=0 width="108" height="72"></a> <a href=news/2010-12/27/content_790933.htm target="_blank"><img src=images/2010-12/27/xin_311207271620593276125.jpg border=0 width="108" height="72"></a> 
+ </div>
+ <div class="clear"></div>
+ 
+ </DIV>
+ <DIV style="display:none;" id=tabnews_2 >
+ <dl class="pic_biaoti m_t2">
+ <dt> <a href=news/2010-12/21/content_789234.htm target="_blank"><img src=images/2010-12/29/xin_001207291503437235937.jpg border=0 width="130" height="88" /></a> <p><a href=news/2010-12/21/content_789234.htm target="_blank">裸聊被偷拍</a></p>
+ </dt>
+ <dd><a href=news/2011-02/01/content_802543.htm target="_blank">·这10种面相的男人不出轨</a></dd> <dd><a href=news/2011-01/31/content_802053.htm target="_blank">·婚前同居离婚率高一倍</a></dd> <dd><a href=news/2011-01/30/content_801758.htm target="_blank">·到底有多少婚姻是在将错就错</a></dd> <dd><a href=news/2011-01/28/content_801396.htm target="_blank">·我要不要嫁给性无能的富豪男</a></dd> 
+ </dl>
+<ul class="content_left_newslist2" id="m_t_b"> <li><a href=news/2011-02/02/content_802639.htm target="_blank">·小心 有10个举动会让男人反感你</a></li> <li><a href=news/2011-02/02/content_802638.htm target="_blank">·聊天 女人不要带老公入场</a></li> <li><a href=news/2011-02/02/content_802637.htm target="_blank">·口述：父母说只要我肯回家过年就不再逼婚</a></li> <li><a href=news/2011-02/02/content_802636.htm target="_blank">·剩女：相亲男只是和我约会吃饭 很少发短信</a></li> <li><a href=news/2011-02/02/content_802635.htm target="_blank">·一位男医生的“剩女”日记</a></li> </ul>
+ </DIV>
+ 
+ </div>
+ <div class="wenhua">
+ <div class="tab1">
+ <div id=zywh_tabnewsNumber_1 class="tabnewsmuen_on">
+ <h2><a class=zywh_tabnewsNumber_1 id="tabs_text1" href="news/node_4267.htm" target="_blank"><font>中原文化</font></a></h2>
+ </div>
+ <div id=zywh_tabnewsNumber_2 class="tabnewsmuen_off">
+ <h2><a id="tab_text2" class=zywh_tabnewsNumber_2 href="news/node_4266.htm" target="_blank"><font>史海钩沉</font></a></h2>
+ </div>
+ </div>
+ <DIV id=zywh_tabnews_1>
+ <div class="pic_biaoti2">
+ <a href=news/2010-11/26/content_781205.htm target="_blank"><img src=images/2010-11/26/xin_011107261156968245952.JPG border=0 width="133" height="140" /></a> <p><a href=news/2010-11/26/content_781205.htm target="_blank">解密狮身人面像千年之谜</a></p>
+ </div>
+ <div class="pic_biaoti2_newslist">
+ <ul> <li><a href=news/2011-01/31/content_802347.htm target="_blank">·“过年”遗存的三大古俗</a></li> <li><a href=news/2011-01/31/content_802345.htm target="_blank">·年俗是这样“俗”起来的</a></li> <li><a href=news/2011-01/26/content_800461.htm target="_blank">·世界最高餐厅在迪拜开张</a></li> <li><a href=news/2011-01/24/content_799549.htm target="_blank">·巧克力雕刻的世界名胜</a></li> <li><a href=news/2011-01/24/content_799536.htm target="_blank">·东京新地标"天空树"突破559米高度</a></li> <li><a href=news/2011-01/24/content_799535.htm target="_blank">·墨西哥免费宴请三千人</a></li> <li><a href=news/2011-01/19/content_798153.htm target="_blank">·状元 榜眼 探花是怎么来的</a></li> </ul>
+ </div>
+ </DIV>
+ <DIV style="display:none;" id=zywh_tabnews_2 >
+ <div class="pic_biaoti2"> 
+ <a href=news/2010-11/26/content_781186.htm target="_blank"><img src=images/2010-11/26/xin_55110726114771823831.JPG border=0 width="133" height="140" /></a> <p><a href=news/2010-11/26/content_781186.htm target="_blank">唐代中后期湘南人口逃亡略说</a></p>
+ </div>
+ <div class="pic_biaoti2_newslist">
+ <ul> <li><a href=news/2011-01/31/content_802351.htm target="_blank">·南朝皇后玩的“两性游戏” </a></li> <li><a href=news/2011-01/26/content_800466.htm target="_blank">·解读赵氏孤儿经历</a></li> <li><a href=news/2011-01/24/content_799585.htm target="_blank">·隋唐五代男子盛行的"人妖妆"</a></li> <li><a href=news/2011-01/19/content_798162.htm target="_blank">·揭秘唐代红灯区</a></li> <li><a href=news/2011-01/19/content_798161.htm target="_blank">·揭秘三毛死亡原因</a></li> <li><a href=news/2011-01/18/content_797726.htm target="_blank">·再论秦始皇的功过是非</a></li> <li><a href=news/2011-01/13/content_796564.htm target="_blank">·陪慈禧打麻将能得多少好处</a></li> </ul>
+ </div>
+ </DIV>
+ </div>
+ <div class="liren">
+ <div class="tab1">
+ <div id=zylr_tabnewsNumber_1 class="tabnewsmuen_on">
+ <h2><a class=zylr_tabnewsNumber_1 id="tabs_text1" href="http://women.zynews.com" target="_blank"><font>中原丽人</font></a></h2>
+ </div>
+ <div id=zylr_tabnewsNumber_2 class="tabnewsmuen_off" >
+ <h2><a id="tab_text2" class=zylr_tabnewsNumber_2 href="go/node_4303.htm" target="_blank"><font>购物时尚</font></a></h2>
+ </div>
+ </div>
+ <DIV id=zylr_tabnews_1>
+ <div class="pic_biaoti2"> 
+ <a href=http://women.zynews.com/hot/consume/2010-09-03/2938.htm target="_blank"><img src=images/2010-09/03/xin_56090703102303101391.jpg border=0 width="133" height="140" /></a> <p><a href=http://women.zynews.com/hot/consume/2010-09-03/2938.htm target="_blank">李小璐：80后轻熟女 仍待怒放 </a></p>
+ </div>
+ <div class="pic_biaoti2_newslist">
+ <ul> <li><a href=go/2011-01/17/content_797301.htm target="_blank">·连天红?中国红：美女店员涌动红色浪潮</a></li> <li><a href=go/2011-01/11/content_795697.htm target="_blank">·帮妮温暖客户 赢在售后服务 </a></li> <li><a href=http://women.zynews.com/hot/clothes/2010-09-30/2956.htm target="_blank">·天天加法不停顿对抗“秋老虎” </a></li> <li><a href=http://women.zynews.com/hot/clothes/2010-09-30/2955.htm target="_blank">·吃什么食物可以预防口唇干裂 </a></li> <li><a href=http://women.zynews.com/hot/affect/2010-09-30/2954.htm target="_blank">·4种抗皱物质 年轻10岁必吃 </a></li> <li><a href=go/2010-09/12/content_756616.htm target="_blank">·“安全套”成为女人包里常备物品！</a></li> <li><a href=go/2010-09/12/content_756615.htm target="_blank">·婚前他选择了逃避 我该何去何从？</a></li> </ul>
+ </div>
+ </DIV>
+ <DIV style="display:none;" id=zylr_tabnews_2 >
+ <div class="pic_biaoti2"> 
+ <a href=http://women.zynews.com/hot/clothes/2010-09-30/2957.htm target="_blank"><img src=images/2010-09/30/xin_280907301613359111186.jpg border=0 width="133" height="140" /></a> <p><a href=http://women.zynews.com/hot/clothes/2010-09-30/2957.htm target="_blank">换季不妨穿高帮休闲鞋 </a></p>
+ </div>
+ <div class="pic_biaoti2_newslist">
+ <ul> <li><a href=go/2011-01/24/content_799487.htm target="_blank">·连天红?中国红：挥斥方遒 铺店战略让红木家具文化红遍中国</a></li> <li><a href=go/2011-01/19/content_798194.htm target="_blank">·用喜来健爱饮净水器 喝健康干净的水 </a></li> <li><a href=go/2010-11/24/content_780206.htm target="_blank">·泸州首开“泸州老酒坊杯”村长论坛</a></li> <li><a href=go/2010-12/30/content_792277.htm target="_blank">·红木界泰斗造访连天红 资深专家对家具赞不绝口</a></li> <li><a href=go/2010-12/16/content_787606.htm target="_blank">·紫荆花漆揭开家居2.0时代——追求国际品质 深入中国洞察</a></li> <li><a href=go/2010-12/10/content_785943.htm target="_blank">·颜色改变生活，美居梦想幸福成真！</a></li> <li><a href=go/2011-01/11/content_795652.htm target="_blank">·阿里网货会扩大规模 六场盛会贯穿全年</a></li> </ul>
+ </div>
+ </DIV>
+ </div>
+ </div>
+ <div class="content_middle m_t">
+ <div class="zonghexinwen">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="soc" target="_blank">综合新闻</a></h2>
+ </div>
+ <span><a href="soc" target="_blank">更多</a></span> </div>
+ <div class="content_middle_news" style="margin-top:10px;margin-bottom:10px;">
+ <h1 class="content_middle_topnews">
+ <a href=news/2011-01/31/content_802368.htm target="_blank">·“黑炮”凶猛围城 天价烟花爆竹利益链追踪</a> 
+ </h1>		 
+ <ul class="content_middle_newslist"> <li><a href=news/2011-02/01/content_802577.htm target="_blank">·沈阳警方成功端掉猪肉黑窝点 查扣病死猪58头</a></li> <li><a href=news/2011-02/01/content_802576.htm target="_blank">·光天化日之下　一男子抱起押款车款箱扭头就跑 </a></li> <li><a href=news/2011-02/01/content_802579.htm target="_blank">·老板自称质量没问题 变质香肠抓起就吞</a></li> <li><a href=news/2011-02/01/content_802578.htm target="_blank">·广西龙州边防破获特大贩毒案缴毒1403克</a></li> <li><a href=news/2011-02/01/content_802554.htm target="_blank">·偷车被车主发现 女贼当街脱光衣服与车主撕扯</a></li> <li><a href=news/2011-02/01/content_802545.htm target="_blank">·荒唐少妇和公公偷情 苦寻出走丈夫回家过年</a></li> <li><a href=news/2011-02/01/content_802525.htm target="_blank">·“大忽悠”拿亿元招商项目骗走医院财物61万</a></li> </ul> 
+ <h1 class="content_middle_topnews"> <a href=news/2011-02/02/content_802605.htm target="_blank">·29个节目4个半小时 央视春晚节目单提前曝光 </a> </h1>
+ <ul class="content_middle_newslist">
+ <li><a href=news/2011-02/02/content_802634.htm target="_blank">·爱徒贾玲春晚节目被砍 冯巩夫妇送大闸蟹慰问</a></li> <li><a href=news/2011-02/02/content_802631.htm target="_blank">·姚晨被曝新欢是摄影师 爆料人称不想有人背黑锅</a></li> <li><a href=news/2011-02/02/content_802613.htm target="_blank">·李娜WTA世界第七 收入已超刘翔【组图】</a></li> <li><a href=news/2011-02/02/content_802600.htm target="_blank">·周杰伦表演魔术?林志玲成除夕夜春晚最神秘牌</a></li> <li><a href=news/2011-02/02/content_802596.htm target="_blank">·2月2日20：00央视兔年春晚直播 观看指南</a></li> <li><a href=news/2011-02/01/content_802503.htm target="_blank">·印尼当红男歌星传播性爱录像被判刑三年半(图文)</a></li> <li><a href=news/2011-02/01/content_802502.htm target="_blank">·赌王家族争产一波三折 女儿超仪再抛“大鳄论”(图文)</a></li> 
+ </ul>
+ <h1 class="content_middle_topnews"> <a href=news/2011-02/01/content_802509.htm target="_blank">·2011年兔年春节祝福短信大全【100条精选】</a> </h1>
+ <ul class="content_middle_newslist">
+ <li><a href=news/2011-02/01/content_802501.htm target="_blank">·经纪人否认姚晨另结新欢买豪宅 春节回老家过年</a></li> <li><a href=news/2011-02/01/content_802499.htm target="_blank">·周杰伦轻松亮相央视春晚彩排 林志玲紧张问不停(图文)</a></li> <li><a href=news/2011-02/01/content_802496.htm target="_blank">·全泰秀为涉嫌酒后袭警公开道歉 称已深刻反省</a></li> <li><a href=news/2011-02/01/content_802495.htm target="_blank">·《开天辟地》公布角色照 陈建斌版李大钊曝光(组图)</a></li> 
+ </ul>
+ <h1 class="content_middle_topnews"> <a href=news/2011-02/01/content_802543.htm target="_blank">·宽印堂薄嘴唇 这10种面相的男人不出轨</a> </h1>
+ <ul class="content_middle_newslist" style="border:none; padding:0px; margin-bottom:0px;">
+ <li><a href=news/2011-02/02/content_802639.htm target="_blank">·小心 有10个举动会让男人反感你</a></li> <li><a href=news/2011-02/02/content_802638.htm target="_blank">·聊天 女人不要带老公入场</a></li> <li><a href=news/2011-02/02/content_802637.htm target="_blank">·口述：父母说只要我肯回家过年就不再逼婚</a></li> <li><a href=news/2011-02/02/content_802636.htm target="_blank">·剩女：相亲男只是和我约会吃饭 很少发短信</a></li> 
+ </ul>
+ </div>
+ </div>
+ </div>
+ <div class="content_right m_t">
+ <div class="zy_bolg">
+ <div class="tab2">
+ <div class="tab2_left"></div>
+ <h2><a href="news/node_4410.htm" target="_blank">网友点击</a></h2>
+ </div>
+ <ul class="content_right_newslist"> <li><a href=news/2011-01/29/content_801639.htm target="_blank">长春市供水主管线断裂街道结成“冰场”</a></li> <li><a href=news/2011-01/14/content_796968.htm target="_blank">做有道德的二七人演讲比赛</a></li> <li><a href=news/2011-01/12/content_796210.htm target="_blank">媒体要有公信力</a></li> <li><a href=news/2011-01/12/content_796139.htm target="_blank">完美公司5年内实现产值40个亿</a></li> <li><a href=news/2011-01/11/content_795562.htm target="_blank">郑州市道路绿化达标分级长效管理考核办法</a></li> <li><a href=news/2011-01/11/content_795561.htm target="_blank">郑州市道路绿化达标分级标准</a></li> <li><a href=news/2011-01/10/content_795287.htm target="_blank">评：苏紫紫系列裸行的背后</a></li> <li><a href=news/2010-12/21/content_789239.htm target="_blank">美国一网站造谣郑州新区是中国最大鬼城</a></li> <li><a href=news/2010-12/21/content_789237.htm target="_blank">美国某商业网站竟造谣郑州新区是中国最大鬼城</a></li> <li><a href=news/2010-12/21/content_789133.htm target="_blank">2011华山跨年钜献 整形嘉年华</a></li> </ul> 
+ <div class="ad2"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(39);
+// ]]> --></script></div>
+ </div>
+ <div class="touzilicai">
+ <div class="tab2">
+ <div class="tab2_left"></div>
+ <div id=tzlc_tabnewsNumber_1 class="tabnewsmuen2_on">
+ <h2><a class=tzlc_tabnewsNumber_1 id="tabs_text1" href="go/node_4304.htm" target="_blank"><font>投资理财</font></a></h2>
+ </div>
+ <div id=tzlc_tabnewsNumber_2 class="tabnewsmuen2_off">
+ <h2><a id="tab_text2" class="tzlc_tabnewsNumber_2" href="go/node_4312.htm" target="_blank"><font>法律咨询</font></a></h2>
+ </div>
+ </div>
+ <div id=tzlc_tabnews_1>
+ <ul class="content_right_newslist"> <li><a href=go/2010-12/20/content_788843.htm target="_blank">周小川：货币政策出台会考虑资本市场反应</a></li> <li><a href=go/2010-10/25/content_769363.htm target="_blank">联通3G正式商用一周年 多项"第一"确立行业领导地位</a></li> <li><a href=go/2010-10/22/content_768607.htm target="_blank">澳门连体钞之35连体整版钞投资分析浅谈</a></li> <li><a href=http://finance.zynews.com/focus/2010/09-10/content_2166.htm target="_blank">银行账单需定期检查和修改</a></li> <li><a href=go/2010-09/08/content_755384.htm target="_blank">王冉：关于国美纷争的12个观点</a></li> <li><a href=go/2010-09/06/content_754579.htm target="_blank">黄光裕最后的绝杀：意欲收回372间门面店</a></li> <li><a href=http://finance.zynews.com/focus/2010/09-03/content_2109.htm target="_blank">深鸿基澄清公告澄而不清 避而不谈遭掏空质疑</a></li> </ul> 
+ </div>
+ <DIV style="display:none;" id=tzlc_tabnews_2 >
+ <ul class="content_right_newslist"> <li><a href=go/2010-09/05/content_754364.htm target="_blank">女友遭调戏男子讨说法被多人围殴打死</a></li> <li><a href=go/2010-09/05/content_754363.htm target="_blank">藏獒从女业主怀里抢走小狗咬死</a></li> <li><a href=go/2010-09/03/content_753988.htm target="_blank">男子跑到女厕内抢包 为防追赶脱事主裤子</a></li> <li><a href=http://women.zynews.com/hot/clothes/2010-09-01/2933.htm target="_blank">黑客联手收银员盗走网吧20万</a></li> <li><a href=http://women.zynews.com/hot/affect/2010-09-01/2932.htm target="_blank">女老板失踪26天后遗体被发现 凶手系其生前朋友</a></li> <li><a href=go/2010-08/29/content_751087.htm target="_blank">男子盗走姑父尸首敲诈表哥200万</a></li> <li><a href=go/2010-08/29/content_751083.htm target="_blank">姐姐让弟弟为酒后驾车撞死行人同事顶罪</a></li> </ul> 
+ </div>
+ </div>
+ <div class="chaxu">
+ <dl>
+ <dt>生活一点通</dt>
+ <dd><a href=http://www.wolai.com/in/zhengzhou/newhouse/ target="_blank">郑州楼盘</a></dd> <dd><a href=http://www.hnoscar.com/ target="_blank">黄金院线</a></dd> <dd><a href=http://www.henanfucai.com target="_blank">福彩体彩</a></dd> <dd><a href=http://zhengzhou.bitauto.com/ target="_blank">郑州购车</a></dd> <dd><a href=http://www.ip138.com/weizhang.htm target="_blank">交通违章</a></dd> <dd><a href=http://china.findlaw.cn/ target="_blank">法律咨询</a></dd> <dd><a href=http://www.zhengzhoubus.com/ target="_blank">公交查询</a></dd> <dd><a href=http://www.zzhcz.com/ target="_blank">火车查询</a></dd> <dd><a href=http://piaowu.shangdu.com/ target="_blank">航空查询</a></dd> <dd><a href=http://www.bm8.com.cn/ target="_blank">便民查询</a></dd> <dd><a href=http://www.jz365.cn/ target="_blank">家政服务</a></dd> <dd><a href=http://www.chinahr.com/index.htm target="_blank">求职招聘</a></dd> 
+ </dl>
+ </div>
+ </div>
+ <div class="clear"></div>
+ <div class="ad1">
+ <script type='text/javascript'><!--// <![CDATA[
+ OA_show(32);
+// ]]> --></script>
+</div>
+ <div class="content_left">
+ <div class="fangchan">
+ <div class="tab1">
+ <div id=zyfctabnewsNumber_1 class=tabnewsmuen_on>
+ <h2><a id="tabs_text1" class=zyfcttabnewsmuen_1 href="http://house.zynews.com/" target="_blank"><font>中原房产</font></a></h2>
+ </div>
+ <div id=zyfctabnewsNumber_2 class=tabnewsmuen_off>
+ <h2><a id="tab_text2" class=zyfcttabnewsmuen_2 href="http://house.zynews.com/" target="_blank"><font>家 居</font></a></h2>
+ </div>
+ </div>
+ <DIV id=zyfctabnews_1>
+ <dl class="pic_biaoti">
+ <dt> 
+ <a href=go/2010-11/01/content_772656.htm target="_blank"><img src=images/2010-11/01/xin_5811070119260252281815.jpg border=0 width="130" height="88" /></a> <p><a href=go/2010-11/01/content_772656.htm target="_blank">房贷七折落幕、地王问鼎与楼市入冬 </a></p>
+ 
+ <dd><a href=http://house.zynews.com/house/2010-08-11/1094995.html target="_blank">·楼市拐点若隐若现</a></dd> <dd><a href=http://house.zynews.com/house/2010-08-11/100341.html target="_blank">·7月全国房价涨幅回落</a></dd> <dd><a href=go/2010-08/08/content_742749.htm target="_blank">·房贷压力测试不代表政策变动</a></dd> <dd><a href=go/2010-08/03/content_740919.htm target="_blank">·调控放缓 海南楼市10月或将反弹</a></dd> 
+ </dl>
+ <ul class="content_left_newslist">
+ <li><a href=http://house.zynews.com/house/2010-09-12/9574464.html target="_blank">·8月份70个大中城市房价上涨9.3%</a></li> <li><a href=http://house.zynews.com/house/2010-09-12/9561073.html target="_blank">·房价统计改革方案基本完成 统计局未透露方案细节</a></li> <li><a href=go/2010-09/11/content_756524.htm target="_blank">·二手成交量持续回升 皆因“网签在即”？ </a></li> <li><a href=go/2010-09/11/content_756523.htm target="_blank">·8月全国房价继续原地踏步 调控力度或再加强 </a></li> <li><a href=go/2010-09/11/content_756522.htm target="_blank">·刚需爆发沪楼市量价齐升 单周成交创5月新高 </a></li> 
+ </ul>
+ </DIV>
+ <DIV style="display:none;" id=zyfctabnews_2 >
+ <dl class="pic_biaoti">
+ <dt>
+ <a href=http://house.zynews.com/house/2010-06-30/1042919.html target="_blank"><img src=images/2010-06/30/xin_5406073010484372199110.jpg width="130" height="88" /></a> <p><a href=http://house.zynews.com/house/2010-06-30/1042919.html target="_blank">“厦门凤姐”要嫁富二代 大晒豪华婚房</a></p>
+ </dt>
+ <dd><a href=http://house.zynews.com/house/2010-06-29/18182858.html target="_blank">·玻璃茶几 触摸冰凉夏季</a></dd> <dd><a href=http://house.zynews.com/house/2010-06-29/17414997.html target="_blank">·家居装修倍受80后追捧的彩色卫浴</a></dd> <dd><a href=http://house.zynews.com/house/2010-06-04/1803770.html target="_blank">·创业板上市公司财务安全评级排行榜</a></dd> <dd><a href=http://house.zynews.com/house/2010-06-04/1716365.html target="_blank">·吸引热钱的房地产股票下跌 热钱转投美元</a></dd> 
+</dl>
+ <ul class="content_left_newslist"> <li><a href=http://house.zynews.com/house/2010-08-09/1656245.html target="_blank">·电线水管要科学改造 二手房装修设计别浪费</a></li> <li><a href=http://house.zynews.com/house/2010-06-29/17463380.html target="_blank">·炫彩壁纸瞬间让爱家旧貌换新颜 </a></li> <li><a href=http://house.zynews.com/house/2010-06-29/1811662.html target="_blank">·波普风格进行时 家居也波普</a></li> <li><a href=http://house.zynews.com/house/2010-06-29/1833373.html target="_blank">·家居设计冰爽一夏 三招炎夏房间巧变清凉</a></li> <li><a href=http://house.zynews.com/house/2010-06-04/18355147.html target="_blank">·李连杰媳妇低调炒房赚大钱 </a></li> </ul>
+ </DIV>
+ 
+ </div>
+ <div class="clear"></div>
+ <div class="ad3"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(33);
+// ]]> --></script></div>
+ <div class="zhengqun">
+ <div class="tab1">
+ <div class="tab1_left"><h2><a href="http://finance.zynews.com" target="_blank">中原财经</a></h2></div> 
+ </div>
+ <dl class="pic_biaoti">
+ <dt>
+ <a href=http://finance.zynews.com/focus/2011/02-01/content_2886.htm target="_blank"><img src=images/2011-02/01/xin_00020801094043777192.jpg width="130" height="88" /></a> <p><a href=http://finance.zynews.com/focus/2011/02-01/content_2886.htm target="_blank">淘汰落后产能上报</a></p>
+</dt>
+ <dd> <a href=http://finance.zynews.com/focus/2011/02-01/content_2884.htm target="_blank">·减肥产品含违禁物质</a></dd> <dd> <a href=http://finance.zynews.com/focus/2011/01-26/content_2862.htm target="_blank">·天价牛肉面无人问津</a></dd> <dd> <a href=http://finance.zynews.com/focus/2011/01-19/content_2830.htm target="_blank">·昔日央视标王今破产重组</a></dd> <dd> <a href=http://finance.zynews.com/focus/2011/01-10/content_2788.htm target="_blank">·红塔集团涉嫌变相烟草广告</a></dd> 
+ </dl>
+ <ul class="content_left_newslist"> <li><a href=http://finance.zynews.com/focus/2011/02-01/content_2885.htm target="_blank">·癌症镇痛药达宁有毒副作用 将逐步撤出我国市场</a></li> <li><a href=go/2011-01/26/content_800433.htm target="_blank">·证监会:QFII获准参与期指交易 不得境外发行衍生品</a></li> <li><a href=http://finance.zynews.com/focus/2011/01-26/content_2861.htm target="_blank">·房地产中介“吃差价”分割出租等行为将被处罚</a></li> <li><a href=http://finance.zynews.com/focus/2011/01-24/content_2846.htm target="_blank">·金融业不只是“钱袋子” 更要作为新兴产业来培育</a></li> <li><a href=http://finance.zynews.com/focus/2011/01-19/content_2827.htm target="_blank">·2011年审计工作三大新亮点:摸家底 保民生 反腐败</a></li> </ul>
+ </div>
+ <div class="qiche">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="http://campus.zynews.com" target="_blank">青青校园</a></h2>
+ </div>
+ </div>
+ <dl class="pic_biaoti">
+
+ <dt> <a href=go/2010-11/05/content_774147.htm target="_blank"><img src=images/2010-11/05/xin_071107051621781187853.JPG border=0 width="130" height="88" /></a> <p><a href=go/2010-11/05/content_774147.htm target="_blank">亲子小超人运动会</a></p> </dt>
+ <dd><a href=go/2010-09/28/content_762404.htm target="_blank">·萌翻了！真人版阿拉蕾 组图</a></dd> <dd><a href=http://campus.zynews.com/in/tuya/2010/09-06/content_3988.htm target="_blank">·全世界最炫酷的大学实验室 组图</a></dd> <dd><a href=go/2010-09/09/content_755744.htm target="_blank">·教师节送礼？家长很纠结</a></dd> <dd><a href=http://campus.zynews.com/z/news/2010/09-06/content_3987.htm target="_blank">·苏格兰一学校学生配iPad代替书本 图</a></dd> 
+ </dl>
+ <ul class="content_left_newslist"> <li><a href=http://bbs.zynews.com/showtopic-42589.aspx target="_blank">·中国最性感美女教师<br></a></li> <li><a href=http://bbs.zynews.com/showtopic-45333.aspx target="_blank">·郑州经贸职业学院新校区6000学生无宿舍住 没热水喝<br></a></li> <li><a href=go/2010-10/06/content_764213.htm target="_blank">·2010年诺贝尔奖今起揭晓 获奖名单</a></li> <li><a href=go/2010-10/06/content_764212.htm target="_blank">·教育部:高校新生不得申请国家奖学金</a></li> <li><a href=go/2010-09/28/content_762407.htm target="_blank">·北京四中将组织高中生赴南极科考 团费近10万</a></li> </ul> 
+ </div>
+ </div>
+ <div class="content_middle">
+ <div class="xiaoyuan">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="http://auto.zynews.com" target="_blank">汽 车</a></h2>
+ </div>
+ </div>
+ <dl class="pic_biaoti">
+ <dt><a href=http://huodong.auto.zynews.com/ target="_blank"><img src=images/2011-02/01/xin_330208011002484299434.gif border=0 width="130" height="88" /></a> <p><a href=http://huodong.auto.zynews.com/ target="_blank"><FONT COLOR=#FF0000>郑州车商大拜年</FONT></a></p></dt>
+ <dd><a href=http://auto.zynews.com/article/15/14573.html target="_blank">·新车过新年 雅力士最给力</a></dd> <dd><a href=http://auto.zynews.com/article/15/14583.html target="_blank">·朔龙新车到店, 期待您的光临</a></dd> <dd><a href=http://auto.zynews.com/article/15/14491.html target="_blank">·迎新春 河南瑞通团购节</a></dd> <dd><a href=http://auto.zynews.com/article/15/14461.html target="_blank">·圆通奔腾40台限量钜惠车</a></dd> 
+ </dl>
+ <ul class="content_left_newslist"> <li><a href=http://www.zhongyuanauto.com/article/15/14590.html target="_blank">·华沃万元贺新年 开金刚金鹰车大吉大利伴您启程！</a></li> <li><a href=http://auto.zynews.com/article/15/14581.html target="_blank">·英伦汽车新春亮新颜，河南华沃万元倾惠中原！</a></li> <li><a href=http://auto.zynews.com/article/15/14585.html target="_blank">·“全能家轿”普力马，郑州天时春节热卖</a></li> <li><a href=http://auto.zynews.com/article/15/14587.html target="_blank">·全球鹰GX2河南新汇通拉风上市</a></li> <li><a href=http://auto.zynews.com/article/15/14497.html target="_blank">·东风悦达起亚“新年送红包 来店赢iPhone4”</a></li> </ul> 
+ </div>
+ <div class="clear"></div>
+ <div class="ad3"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(34);
+// ]]> --></script></div>
+ <div class="keji">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="http://3c.zynews.com" target="_blank">3C</a></h2>
+ </div>
+ <span><!--<a href="#" target="_blank">3 G</a><a href="#" target="_blank">数 码</a><a href="#" target="_blank">家 电</a></span>--> </div>
+ <dl class="pic_biaoti">
+ <dt><a href=go/2010-12/22/content_789608.htm target="_blank"><img src=images/2011-01/18/xin_27010818105989029441.jpg border=0 width="130" height="88" /></a> <p><a href=go/2010-12/22/content_789608.htm target="_blank">手机看电视渐成3G娱乐新潮流</a></p></dt>
+ <dd><a href=3c/yangtian.htm target="_blank">·联想扬天商促活动专题</a></dd> <dd><a href=go/2010-11/30/content_782975.htm target="_blank">·联通iPhone4抢占亚运商机众多应用服务观赛观众</a></dd> <dd><a href=go/2010-11/18/content_778196.htm target="_blank">·腾讯首获国家专利金奖 </a></dd> <dd><a href=go/2010-10/28/content_771633.htm target="_blank">·联通沃门户手机电视业务全面升级</a></dd> 
+ </dl>
+ 
+ <ul class="content_left_newslist"> <li><a href=go/2011-01/20/content_798549.htm target="_blank">·联通3G门槛降低 或成用户增长利器</a></li> <li><a href=go/2011-01/18/content_797746.htm target="_blank">·当当网上市后开始新一轮百货业务跑马圈地 </a></li> <li><a href=go/2011-01/12/content_796102.htm target="_blank">·联通推出"沃家庭"AB计划 合账缴费方便用户</a></li> <li><a href=go/2010-12/14/content_786815.htm target="_blank">·360当庭承认隐私保护器造假行为 不正当竞争将受法律制裁</a></li> <li><a href=go/2010-11/24/content_780412.htm target="_blank">·联想扬天商促 中小企业PC升级觅得良机</a></li> </ul> 
+ </div>
+ <div class="jiankang">
+ <div class="tab1">
+ <div class="tab1_left">
+ <h2><a href="http://health.zynews.com" target="_blank">健 康</a></h2>
+ </div>
+ </div>
+ <dl class="pic_biaoti">
+ <dt><a href=go/2010-11/01/content_772659.htm target="_blank"><img src=images/2010-11/01/xin_581107011936900574417.jpg border=0 width="130" height="88" /></a> <p><a href=go/2010-11/01/content_772659.htm target="_blank">养生大师上岗将持证</a></p></dt>
+ <dd><a href=http://women.zynews.com/hot/clothes/2010-09-05/2947.htm target="_blank">·秋季养生需知四防四补（组图） </a></dd> <dd><a href=go/2010-09/04/content_754259.htm target="_blank">·十大食物让黄牙变白</a></dd> <dd><a href=go/2010-09/04/content_754258.htm target="_blank">·海鲜+维C 是不是砒霜中毒</a></dd> <dd><a href=http://women.zynews.com/hot/affect/2010-09-03/2939.htm target="_blank">·女性这些情况应暂停性生活 </a></dd> 
+ </dl>
+ 
+ <ul class="content_left_newslist"> <li><a href=go/2011-01/25/content_799869.htm target="_blank">·华药2011新头孢营销战略推介会在京举行</a></li> <li><a href=go/2011-01/25/content_799824.htm target="_blank">·开启新起点 再创新辉煌</a></li> <li><a href=go/2011-01/24/content_799480.htm target="_blank">·低碳生活 女性从预防妇科疾病开始</a></li> <li><a href=go/2010-12/17/content_787983.htm target="_blank">·脊椎健康问题值得都市人重视</a></li> <li><a href=go/2010-12/06/content_784519.htm target="_blank">·宁波康复医院填补了宁波市康复专科医院的“空白”</a></li> </ul> 
+ </div>
+ </div>
+ <div class="content_right">
+ <div class="meishi">
+ <div class="tab2">
+ <div class="tab2_left"></div>
+ <div id=meishi_tabnewsNumber_1 class="tabnewsmuen2_on">
+ <h2><a class=meishi_tabnewsNumber_1 id="tabs_text1" href="go/node_4307.htm" target="_blank"><font>美 食</font></a></h2>
+ </div>
+ <div id=meishi_tabnewsNumber_2 class="tabnewsmuen2_off">
+ <h2><a id="tab_text2" class=meishi_tabnewsNumber_2 href="go/node_4316.htm" target="_blank"><font>醉美中原</font></a></h2>
+ </div>
+ </div>
+ <div id=meishi_tabnews_1>
+ <div class="content_right_picbiaoti">
+ <a href=go/2010-09/12/content_756602.htm target="_blank"><img src=images/2010-09/12/xin_25090712095148482374.jpg border=0 width="190" height="82" /></a> <p><a href=go/2010-09/12/content_756602.htm target="_blank">最适合睡前吃的养颜食物</a></p>
+ </div>
+ <ul class="content_right_newslist2">
+ <li><a href=go/2010-09/12/content_756602.htm>10种最适合睡前吃的养颜食物</a></li> <li><a href=go/2010-09/12/content_756599.htm>秋季健康食物状元排行榜</a></li> <li><a href=go/2010-09/12/content_756597.htm>豆浆小米粥：营养互补助睡眠<br></a></li> <li><a href=go/2010-09/12/content_756596.htm>养血补气的三款家常菜：补血最好的食品</a></li> <li><a href=go/2010-07/31/content_740016.htm>夏天吃西瓜太多了当心会发胖</a></li> <li><a href=go/2010-07/21/content_737027.htm>女星年轻的秘密饮食</a></li> 
+ </ul>
+ </div>
+ <div id=meishi_tabnews_2 style="display:none">
+ <div class="content_right_picbiaoti"> <a href=go/2011-01/14/content_796874.htm target="_blank"><img src=images/2011-01/14/xin_270108141114968154814.jpg border=0 width="190" height="82" /></a> <p><a href=go/2011-01/14/content_796874.htm target="_blank">名优品质行天下 振兴豫酒“六朵金花”</a></p>
+ </div>
+ <ul class="content_right_newslist2">
+ <li><a href=go/2011-01/14/content_796874.htm>名优品质行天下 振兴豫酒“六朵金花”</a></li> <li><a href=go/2011-01/12/content_796099.htm>中国联通推出沃家庭AB计划 五大创新优惠吸引用户入网</a></li> <li><a href=go/2011-01/06/content_794020.htm>为保证健康，喝水要喝直饮水 </a></li> <li><a href=go/2010-12/28/content_791262.htm>连天红PK报社引热议 媒体应为不实报道道歉？</a></li> <li><a href=go/2010-12/23/content_790019.htm>勤劳和善良成就喜来健事业</a></li> <li><a href=go/2010-12/22/content_789611.htm>手机电视成3G时代最潮旅行装备</a></li> 
+ </ul>
+ </div>
+ </div>
+ <div class="clear"></div>
+ <div class="ad3"><script type='text/javascript'><!--// <![CDATA[
+ OA_show(35);
+// ]]> --></script></div>
+ <div class="bianming">
+ <div class="tab2">
+ <div class="tab2_left"></div>
+ <div id=shbm_tabnewsNumber_1 class="tabnewsmuen2_on">
+ <h2><a class=shbm_tabnewsNumber_1 id="tabs_text1" href="go/node_4308.htm" target="_blank"><font>生活便民</font></a></h2>
+ </div>
+ <div id=shbm_tabnewsNumber_2 class="tabnewsmuen2_off">
+ <h2><a id="tab_text2" class=shbm_tabnewsNumber_2 href="go/node_4309.htm" target="_blank"><font>二手转让</font></a></h2>
+ </div>
+ </div>
+ <div id=shbm_tabnews_1>
+ <div class="content_right_picbiaoti"> <a href=http://finance.zynews.com/focus/2010/12-16/content_2692.htm target="_blank"><img src=images/2010-12/16/xin_37120716142418710966.jpg border=0 width="190" height="82" /></a> <p><a href=http://finance.zynews.com/focus/2010/12-16/content_2692.htm target="_blank">"超级网银"上线百日仍冷清</a></p>
+ </div>
+ <ul class="content_right_newslist2">
+ <li><a href=go/2011-01/12/content_796103.htm>联通"沃家庭"AB计划实现优惠共享</a></li> <li><a href=http://finance.zynews.com/focus/2010/12-16/content_2692.htm>"超级网银"上线百日仍冷清 银行间利益无法平衡</a></li> <li><a href=go/2010-12/06/content_784613.htm>冬季天然气安全不可“小视”</a></li> <li><a href=go/2010-11/08/content_774653.htm>秒杀渐成网上商城标配 秒杀师职业前景看好</a></li> <li><a href=go/2010-10/25/content_769516.htm>关爱老人，从现在做起，从身边做起</a></li> <li><a href=go/2010-10/15/content_767302.htm>网络兼职需谨慎 58同城帮支招 </a></li> 
+ </ul>
+ </div>
+ <div id=shbm_tabnews_2 style="display:none">
+ <div class="content_right_picbiaoti"> <a href=go/2010-06/30/content_731042.htm target="_blank"><img src=images/2010-06/30/xin_3306073010556561408211.jpg border=0 width="190" height="82" /></a> <p><a href=go/2010-06/30/content_731042.htm target="_blank">二手车市场“易进难出”</a></p>
+ </div>
+ <ul class="content_right_newslist2">
+ <li><a href=http://finance.zynews.com/focus/2010/09-04/content_2114.htm>二手房评估方法注意事项</a></li> <li><a href=go/2010-08/30/content_751723.htm>不想交中介费 你需要比中介更“勤劳”</a></li> <li><a href=http://finance.zynews.com/focus/2010/08-29/content_2062.htm>买二手房遇落户难题 "老户口"不挪窝"新户口"干着急</a></li> <li><a href=http://house.zynews.com/house/2010-08-11/10485837.html>多角度看“宅难”住宅从商 千亿资本大挪移</a></li> <li><a href=http://house.zynews.com/house/2010-08-09/1656245.html>电线水管要科学改造 二手房装修设计别浪费</a></li> <li><a href=http://house.zynews.com/house/2010-08-08/1055428.html>财政收支紧张矛盾仍突出 全国税收征管力度加强</a></li> 
+ </ul>
+ </div>
+ </div>
+ <div class="zhichang">
+ <div class="tab2">
+ <div class="tab2_left"></div>
+ <div id=zc_tabnewsNumber_1 class="tabnewsmuen2_on">
+ <h2><a class=zc_tabnewsNumber_1 id="tabs_text1" href="go/node_4310.htm" target="_blank"><font>职 场</font></a></h2>
+ </div>
+ <div id=zc_tabnewsNumber_2 class="tabnewsmuen2_off" >
+ <h2><a id="tab_text2" class=zc_tabnewsNumber_2 href="go/node_4320.htm" target="_blank"><font>保 健</font></a></h2>
+ </div>
+ <div id=zc_tabnewsNumber_3 class="tabnewsmuen2_off">
+ <h2><a id="tab_text3" class=zc_tabnewsNumber_3 href="go/node_4311.htm" target="_blank"><font>旅 游</font></a></h2>
+ </div>
+ </div>
+ <div id=zc_tabnews_1>
+ <div class="content_right_picbiaoti"> <a href=go/2010-05/24/content_718371.htm target="_blank"><img src=images/2010-05/24/xin_290507241659312191372.jpg border=0 width="190" height="82" /></a> <p><a href=go/2010-05/24/content_718371.htm target="_blank">工资条例背后的道德负重</a></p>
+ </div>
+ <ul class="content_right_newslist2">
+ <li><a href=go/2010-11/02/content_772872.htm>河南省山顶房地产开发有限公司高薪诚聘</a></li> <li><a href=go/2010-10/25/content_769395.htm>《走进北部湾》一书亮相博览会 吸引中外嘉宾</a></li> <li><a href=go/2010-09/08/content_755380.htm>求职难？你只需主动"亮剑"</a></li> <li><a href=go/2010-08/27/content_750809.htm>为什么房租上涨部分白领支出却不升反降？</a></li> <li><a href=go/2010-07/21/content_737073.htm>2010年现首批30岁80后 近5成人无房无车</a></li> <li><a href=http://campus.zynews.com/z/news/2010/07-21/content_3768.htm>护士的职业报告：一天9元护理费不及发廊洗头钱</a></li> 
+ </ul>
+ </div>
+ <div id=zc_tabnews_2 style="display:none">
+ <div class="content_right_picbiaoti"> <a href=go/2010-05/24/content_718321.htm target="_blank"><img src=images/2010-05/24/xin_17050724153359319751.jpg border=0 width="190" height="82" /></a> <p><a href=go/2010-05/24/content_718321.htm target="_blank">8种常见果蔬的科学吃法</a></p>
+ </div>
+ <ul class="content_right_newslist2">
+ <li><a href=go/2010-05/24/content_718356.htm>外阴瘙痒可能是患了糖尿病</a></li> <li><a href=go/2010-05/24/content_718354.htm>止痛药会导致慢性头痛</a></li> <li><a href=go/2010-05/23/content_717896.htm>夏季吃三黎鱼最补虚(图) </a></li> <li><a href=go/2010-05/23/content_717895.htm>惊！七大最不靠谱的减肥秘诀(组图) </a></li> <li><a href=go/2010-05/22/content_717629.htm>养生热的冷思考：养生怪论何以流行</a></li> <li><a href=go/2010-05/22/content_717628.htm>研究证实：手机没增加脑瘤风险</a></li> 
+ </ul>
+ </div>
+ <div id=zc_tabnews_3 style="display:none">
+ <div class="content_right_picbiaoti"> <a href=go/2010-07/09/content_733660.htm target="_blank"><img src=images/2010-07/09/xin_040707091627671124696.jpg border=0 width="190" height="82" /></a> <p><a href=go/2010-07/09/content_733660.htm target="_blank">女优诱惑：日本奢靡夜生活歌舞伎一条街</a></p>
+ </div>
+ <ul class="content_right_newslist2">
+ <li><a href=go/2011-01/18/content_797775.htm>黄帝故里景区第三届“拜始祖爱祖国”敬香祈福年会公告</a></li> <li><a href=http://www.yznews.com.cn/yznews2010/2010ybh.html>2010年中国.扬州第四届世界运河名城博览会开幕</a></li> <li><a href=go/2010-07/31/content_740017.htm>广州亚运会和亚残会开闭幕式门票开始销售<br></a></li> <li><a href=中国经济网>酷热七月 细数国内十大赏荷地</a></li> <li><a href=go/2010-07/13/content_734728.htm>美国权威消费者报告：iPhone 4信号接收有问题</a></li> <li><a href=go/2010-07/13/content_734725.htm>花样游泳 水下的燃脂塑形运动</a></li> 
+ </ul>
+ </div>
+ </div>
+ </div>
+ <div class="clear"></div>
+ <div class="zywangmeng" >
+ <div class="tab3">
+ <div class="tab3_left">
+ <h2><a href="wangmeng" target="_blank">中原网盟</a></h2>
+ </div>
+ </div>
+ <div id="rollImg">
+ <table>
+ <tr>
+ <td id="rollImg01"><table width="756">
+ <tr>
+ <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.01ny.cn/ target="_blank"><img src=images/2010-12/23/xin_001207231040875244692.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.01ny.cn/ target="_blank">南阳网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.wnnews.cn/index.html target="_blank"><img src=images/2010-08/18/xin_530807181706421246582.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.wnnews.cn/index.html target="_blank">渭南新闻网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.rznews.cn/ target="_blank"><img src=images/2010-08/17/xin_050807171622718269582.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.rznews.cn/ target="_blank">日照新闻网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.newshs.com/ target="_blank"><img src=images/2010-06/24/xin_230607241734312301782.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.newshs.com/ target="_blank">黄山新闻网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.hynews.net/ target="_blank"><img src=images/2010-06/12/xin_53060712172329600242.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.hynews.net/ target="_blank">淮安新闻网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.sqdaily.com/ target="_blank"><img src=images/2010-06/01/xin_11060701174881226901.gif border=0 width="120" height="70" /></a> <p><a href=http://www.sqdaily.com/ target="_blank">宿迁新闻网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.ln632.com/ target="_blank"><img src=images/2010-05/26/xin_08050726104131210571.gif border=0 width="120" height="70" /></a> <p><a href=http://www.ln632.com/ target="_blank">鲁南在线</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.xtrb.cn/ target="_blank"><img src=images/2010-04/14/xin_220407141513078308844.gif border=0 width="120" height="70" /></a> <p><a href=http://www.xtrb.cn/ target="_blank">邢台网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.jn001.com target="_blank"><img src=images/2010-04/14/xin_170407141452765270202.gif border=0 width="120" height="70" /></a> <p><a href=http://www.jn001.com target="_blank">东方圣城网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.lhrb.com.cn/ target="_blank"><img src=images/2010-08/23/xin_020807231008421192002.gif border=0 width="120" height="70" /></a> <p><a href=http://www.lhrb.com.cn/ target="_blank">漯河名城网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.zynews.com target="_blank"><img src=images/2010-05/10/xin_470507101752281272722.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.zynews.com target="_blank">中原网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.zmdw.org.cn target="_blank"><img src=images/2010-03/11/xin_020307111635671754534.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.zmdw.org.cn target="_blank">驻马店网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.lcxw.cn/ target="_blank"><img src=images/2010-03/11/xin_4803071116123901667033.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.lcxw.cn/ target="_blank">聊城网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.bozhou.cn/ target="_blank"><img src=images/2010-03/11/xin_2103071116071563138832.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.bozhou.cn/ target="_blank">亳州网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.jcnews.com.cn/ target="_blank"><img src=images/2010-03/11/xin_5203071115588121653931.gif border=0 width="120" height="70" /></a> <p><a href=http://www.jcnews.com.cn/ target="_blank">晋城新闻网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.ayrbs.com/ target="_blank"><img src=images/2010-04/13/xin_2604071308308121576810.jpeg border=0 width="120" height="70" /></a> <p><a href=http://www.ayrbs.com/ target="_blank">安阳网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.sz.js.cn target="_blank"><img src=images/2010-03/11/xin_1003071115202032155029.gif border=0 width="120" height="70" /></a> <p><a href=http://www.sz.js.cn target="_blank">苏州热线</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.zhld.com/ target="_blank"><img src=images/2010-03/11/xin_2303071115103122369428.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.zhld.com/ target="_blank">中华龙都网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.21xc.com/ target="_blank"><img src=images/2010-08/17/xin_39080717162215648574.png border=0 width="120" height="70" /></a> <p><a href=http://www.21xc.com/ target="_blank">许昌网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.xxrb.com.cn/ target="_blank"><img src=images/2010-03/11/xin_4203071114081252892224.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.xxrb.com.cn/ target="_blank">新乡日报</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.sqrb.com.cn/ target="_blank"><img src=images/2010-04/12/xin_2804071211515002065711.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.sqrb.com.cn/ target="_blank">商丘新闻网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.pyxww.com/ target="_blank"><img src=images/2010-03/26/xin_15030726103231255452.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.pyxww.com/ target="_blank">濮阳网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.pdsxww.com/ target="_blank"><img src=images/2010-03/11/xin_1003071113567181241118.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.pdsxww.com/ target="_blank">平顶山新闻网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.lyd.com.cn/ target="_blank"><img src=images/2010-03/11/xin_370307111347906549714.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.lyd.com.cn/ target="_blank">洛阳网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.xyw.gov.cn/ target="_blank"><img src=images/2010-03/11/xin_370307111341812563912.gif border=0 width="120" height="70" /></a> <p><a href=http://www.xyw.gov.cn/ target="_blank">信阳网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.kf.cn/ target="_blank"><img src=images/2010-03/11/xin_190307111331265098810.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.kf.cn/ target="_blank">开封网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.jyrb.cn/ target="_blank"><img src=images/2010-03/11/xin_18030711132948426638.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.jyrb.cn/ target="_blank">济源新闻网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.jzrb.com/ target="_blank"><img src=images/2010-03/11/xin_180307111325562131486.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.jzrb.com/ target="_blank">焦作网</a></p></div></td></tr></tbody></table></td> <td width="120" height="80"><table class="diarytab" cellspacing="3" cellpadding="3"> <tbody><tr><td width="120" height="80"><div class="renwus"><a href=http://www.hj.cn/ target="_blank"><img src=images/2010-03/11/xin_160307111313656324782.jpg border=0 width="120" height="70" /></a> <p><a href=http://www.hj.cn/ target="_blank">汉江传媒网</a></p></div></td></tr></tbody></table></td> 
+ </tr>
+ </table></td>
+ <td id="rollImg02"></td>
+ </tr>
+ </table>
+ </div>
+ <script type="text/javascript">
+//调用向左滚动
+toleft("rollImg","rollImg01","rollImg02",15,"visc")
+function $pgid(id){return document.getElementById(id)}
+//向左滚动函数，rollImg包含rollImg01与rollImg02,speed是滚动速度，flag一个网页内有多个时设置为不同的任意字符。
+function toleft(rollImg,rollImg01,rollImg02,speed,flag){
+rollImg=$pgid(rollImg);rollImg01=$pgid(rollImg01);rollImg02=$pgid(rollImg02)
+rollImg02.innerHTML=rollImg01.innerHTML
+function Marquee(){
+if(rollImg02.offsetWidth-rollImg.scrollLeft<=0){
+rollImg.scrollLeft-=rollImg01.offsetWidth
+}
+else{
+rollImg.scrollLeft++
+}
+}
+flag=setInterval(Marquee,speed)
+rollImg.onmouseover=function(){clearInterval(flag);}
+rollImg.onmouseout=function(){flag=setInterval(Marquee,speed);}
+}
+ </script>
+ </div>
+ <DIV class=chain><A class=aImg 
+href="http://www.runsky.com/homepage/main/ccwa/members.htm" target=_blank><IMG 
+
+alt=城市网盟 src="http://www.zynews.com/tplimg/09__img_24.gif" /></A>
+ <P><A href="http://www.sznews.com/" target=_blank>深圳新闻网</A><FONT 
+size=+0>|</FONT><A href="http://www.runsky.com/" target=_blank>大连天健网 </A><FONT 
+size=+0>|</FONT> <A href="http://www.qingdaonews.com/" 
+target=_blank>青岛新闻网</A><FONT size=+0>|</FONT> <A 
+href="http://www.cnnb.com.cn/gb/node2/node112/index.html" 
+target=_blank>中国宁波网</A><FONT size=+0>|</FONT> <A 
+
+href="http://www.dayoo.com/" 
+target=_blank>广州大洋网</A><FONT size=+0>|</FONT> <A 
+
+href="http://www.cqnews.net/" 
+target=_blank>重庆华龙网</A><FONT size=+0>|</FONT> <A 
+
+href="http://sjzdaily.com.cn/" 
+target=_blank>石家庄新闻网</A><FONT size=+0>|</FONT> <A href="http://www.tynews.com.cn/index/index.htm" target=_blank>太原新闻网 </A><FONT size=+0>|</FONT> <A href="http://www.syd.com.cn/" target=_blank>沈阳网</A> <BR />
+ <A href="http://www.longhoo.net/gb/longhoo/index.html" target=_blank>南京龙虎网 </A><FONT 
+size=+0>|</FONT> <A href="http://www.syd.com.cn/" target=_blank>长春信息港 </A><FONT 
+size=+0>|</FONT> <A href="http://www.hangzhou.com.cn/" 
+target=_blank>杭州网</A><FONT size=+0>|</FONT> <A href="http://www.cjn.cn/" 
+target=_blank>武汉长江网</A><FONT size=+0>|</FONT> <A 
+href="http://www.csonline.com.cn/" target=_blank>星辰在线</A><FONT 
+
+size=+0>|</FONT> <A href="http://www.hf365.com/" target=_blank>合肥报业网</A><FONT 
+
+size=+0>|</FONT> <A 
+href="http://www.232100.cn/" target=_blank>江淮在线</A><FONT size=+0>|</FONT> <A 
+href="http://www.gywb.com.cn/" target=_blank>金阳时讯</A><FONT size=+0>|</FONT> <A 
+href="http://www.jiaodong.net/" target=_blank>胶东在线</A> <FONT size=+0>|</FONT> <A 
+href="http://www.bzcm.net/" target=_blank>滨州传媒网</A><BR />
+ <A 
+href="http://www.ycen.com.cn/" target=_blank>银川新闻网</A><FONT size=+0>|</FONT> <A 
+href="http://www.hkwb.net/" target=_blank>海口晚报</A><FONT size=+0>|</FONT> <A 
+href="http://www.ucatv.com.cn/" target=_blank>乌鲁木齐信息港</A><FONT 
+
+size=+0>|</FONT> <A href="http://www.newgx.com.cn/" target=_blank>广西新闻网</A><FONT 
+
+size=+0>|</FONT> <A href="http://www.xmnn.cn/" target=_blank>厦门网</A><FONT size=+0>|</FONT> <A 
+href="http://www.xiancn.com/" target=_blank>西安新闻网</A><FONT size=+0>|</FONT> <A 
+href="http://www.harbinnews.com/" target=_blank>哈尔滨日报网</A><FONT 
+
+size=+0>|</FONT> <A href="http://www.e23.cn/Main/" target=_blank>济南舜网</A><FONT 
+
+size=+0>|</FONT> <A href="http://www.66wz.com/" target=_blank>温州网</A> </P>
+ <A class=aChain 
+title="" href="http://www.runsky.com/homepage/main/ccwa/members.htm" 
+target=_blank>申请加盟</A></DIV>
+ <div class="zynewlink">
+ <div class="menu_title2"><span id="label8_link_1" class="tabnewsmuen_on"><a class="label8_link1" href="javascript:void(0);" id="tabs_text1" >新闻网站</a></span> <span id="label8_link_2" class="tabnewsmuen_off"><a href="javascript:void(0);" id="tabs_text2" class="label8_link2">友情链接</a></span> <span id="label8_link_3" class="tabnewsmuen_off"><a href="javascript:void(0);" id="tabs_text3" class="label8_link3">商务链接</a></span> <span id="label8_link_4" class="tabnewsmuen_off"><a href="javascript:void(0);" id="tabs_text3" class="label8_link3">吉卜力导航</a></span><span id="label8_link_5" class="tabnewsmuen_off"><a href="javascript:void(0);" id="tabs_text3" class="label8_link3">众心链接</a></span><span id="label8_link_6" class="tabnewsmuen_off"><a href="javascript:void(0);" id="tabs_text3" class="label8_link3">新传播</a></span></div>
+ <!--新闻网站-begin-->
+ <div id="link_tabnews_1">
+ <div class="clear"></div>
+	 <iframe frameborder="0" scrolling="no" src="http://www.zynews.com/link/news/node_4011.htm"></iframe>
+ </div>
+ <!--新闻网站链接-end-->
+ <!--其他链接-begin-->
+ <div id="link_tabnews_2" style="display:none;">
+ <div class="clear"></div>
+	 <iframe frameborder="0" scrolling="no" src="http://www.zynews.com/link/friend/node_4012.htm"></iframe>
+ </div>
+ <div id="link_tabnews_3" style="display: none;" >
+ <div class="clear"></div>
+ <div class="zyfooterlinks">
+ <ul> <li><a href=http://www.22zw.cn/DS/45I386DI8/ target="_blank">吞噬星空</a></li> <li><a href=http://99xsw.cn/ target="_blank">异世邪君 </a></li> <li><a href=http://www.tingmeineiyi.org target="_blank">婷美官网 </a></li> <li><a href=http://www.style247.cn target="_blank">她时尚</a></li> <li><a href=http://www.yzuu.com target="_blank">小说阅读网</a></li> </ul>
+ </div>
+ </div>
+	<div id="link_tabnews_4" style="display: none;" >
+ <div class="clear"></div>
+ <div class="zyfooterlinks">
+ <ul> <li><a href=http://www.ljbang.com target="_blank">淘宝皇冠店铺</a></li> <li><a href=http://www.18dx.cn target="_blank">短信营销</a></li> <li><a href=http://www.new-more.com target="_blank">时尚牛魔网</a></li> <li><a href=http://www.xkzw.com/book/3458/ target="_blank">斗破苍穹</a></li> <li><a href=http://www.86696.com/doupocangqiong/ target="_blank">斗破苍穹</a></li> <li><a href=http://www.6hai.com target="_blank">快播电影 </a></li> <li><a href=http://www.22zw.cn/XH/91H53969KX/ target="_blank">斗破苍穹</a></li> <li><a href=http://www.11467.com/ target="_blank">114企业黄页</a></li> <li><a href=http://www.hailang.com/ target="_blank">酒店查询 </a></li> <li><a href=http://www.2kan8.com target="_blank">电视剧</a></li> <li><a href=http://www.hss123.com/ target="_blank">管材切割网</a></li> <li><a href=http://www.poososo.com target="_blank">台州生活网</a></li> <li><a href=http://www.qicaispace.com target="_blank">七彩空间 </a></li> <li><a href=http://www.fkiv.com target="_blank">金华妇科医院</a></li> <li><a href=http://www.qianzai.com/Html/Book/19/19003/Index.shtml target="_blank">斗破苍穹</a></li> <li><a href=http://www.96096055.com target="_blank">华夏美容整形网</a></li> <li><a href=http://www.xkzw.com target="_blank">吞噬星空</a></li> <li><a href=http://www.dabeizi.com/ target="_blank">淘宝促销</a></li> <li><a href=http://www.xsd-gz.com target="_blank">国珍松花粉</a></li> <li><a href=http://www.yuanshengzangao.com target="_blank">藏獒</a></li> <li><a href=http://www.jiancai365.cn target="_blank">中国建材采购网</a></li> <li><a href=http://www.lit123.com/brand-2-c0.html target="_blank">香奈儿中文官网</a></li> <li><a href=http://www.xs111.com/ target="_blank">异世邪君</a></li> <li><a href=http://www.kk07.com target="_blank">卡拉ok歌曲下载</a></li> <li><a href=http://www.fxyj.cc/ target="_blank">钰佳国际</a></li> <li><a href=http://law.b2cedu.com/ target="_blank">华慧司法考试网</a></li> <li><a href=http://www.99kt.com/product-list-485.html target="_blank">阿拉斯加康力士</a></li> <li><a href=http://www.huisou.com target="_blank">会搜</a></li> <li><a href=http://www.yzuu.com/look/23466/ target="_blank">异世邪君</a></li> <li><a href=http://www.dushuge.net target="_blank">永生</a></li> <li><a href=http://www.huisou.com target="_blank">会搜</a></li> <li><a href=http://www.99kt.com target="_blank">营养保健品网 </a></li> <li><a href=http://www.edu5a.com/zhuanti/dly/ target="_blank">新东方冬令营</a></li> <li><a href=http://www.qilumovie.com target="_blank">免费电影</a></li> <li><a href=http://www.fkzlw.com target="_blank">子宫肌瘤</a></li> <li><a href=http://www.3ait.net target="_blank">综合布线 </a></li> <li><a href=http://www.cx160.com.cn/ target="_blank">双色球</a></li> <li><a href=http://www.baidianfeng120.net/ target="_blank">白癜风</a></li> <li><a href=http://abcwx.com/ target="_blank">ABC文学网</a></li> <li><a href=http://www.bdf120.org target="_blank">牛皮癣</a></li> <li><a href=http://www.yts88.com/ target="_blank">昆明旅游</a></li> <li><a href=http://www.chinababy365.com/ target="_blank">天下宝贝</a></li> </ul>
+ </div>
+ </div>
+		<!--众心链接 start-->
+	<div id="link_tabnews_5" style="display: none;" >
+ <div class="clear"></div>
+ <div class="zyfooterlinks">
+ <ul> <li><a href=http://www.xianb.com target="_blank">西安在线</a></li> <li><a href=http://box.4399.com target="_blank">单机游戏</a></li> <li><a href=http://jf.zhulang.com target="_blank">剑风战记</a></li> <li><a href=http://www.szjzfbj.com target="_blank">深圳搬家公司</a></li> <li><a href=http://www.jiamei123.com target="_blank">佳美整形美容网</a></li> <li><a href=http://www.7k7k.la target="_blank">7k7k小游戏</a></li> <li><a href=http://www.zentuan.com target="_blank">团购网站大全</a></li> <li><a href=http://wyj.cc target="_blank">天文望远镜</a></li> <li><a href=http://www.bj999.cc target="_blank">癫痫病</a></li> <li><a href=http://www.tv848.com target="_blank">搞笑电影</a></li> <li><a href=http://www.wed6.net target="_blank">西安婚嫁网</a></li> <li><a href=http://www.xinxunwang.com target="_blank">新讯网</a></li> <li><a href=http://www.852hotel.hk target="_blank">香港酒店</a></li> <li><a href=http://www.d8xs.com target="_blank">天珠变</a></li> <li><a href=http://www.0425.com/ target="_blank">葫芦娃威客网</a></li> <li><a href=http://www.5200tv.com/ target="_blank">女人潮女性网</a></li> <li><a href=http://www.61121.com target="_blank">61121音乐网</a></li> <li><a href=http://www.zgweb.com target="_blank">济南网站建设</a></li> <li><a href=http://www.fl78.com target="_blank">免费发布信息网</a></li> <li><a href=http://www.youxi777.com target="_blank">单机游戏下载</a></li> <li><a href=http://www.mrkou.com/ target="_blank">缩阴产品</a></li> <li><a href=http://www.pipiflash.com target="_blank">7k7k小游戏</a></li> <li><a href=http://www.31005888.com/wpyc/main/index.php target="_blank">外地牌照上海验车</a></li> <li><a href=http://www.dmding.com target="_blank">秒杀网</a></li> <li><a href=http://www.2144youxi.com target="_blank">2144小游戏</a></li> <li><a href=http://www.fangnaier.tv target="_blank">芳奈儿</a></li> <li><a href=http://www.outlets365.com target="_blank">淘宝网</a></li> <li><a href=http://www.handu.cn target="_blank">南阳汉都网</a></li> <li><a href=http://www.98ceo.com target="_blank">陈安之翟鸿燊视频</a></li> <li><a href=http://www.ywmrw.com target="_blank">义乌阳光整形</a></li> <li><a href=http://td.zhulang.com target="_blank">傲视天地</a></li> <li><a href=http://yx.zhulang.com target="_blank">3366小游戏</a></li> <li><a href=http://www.douxie.com target="_blank">单机游戏下载</a></li> <li><a href=http://www.skin68.com target="_blank">寻麻疹</a></li> <li><a href=http://www.xhd-ielts.com target="_blank">新航道雅思</a></li> <li><a href=http://www.dongmenjie.com target="_blank">深圳团购网</a></li> <li><a href=http://www.xs01.com target="_blank">气冲星河</a></li> <li><a href=http://www.qc188.com/ target="_blank">汽车网</a></li> <li><a href=http://www.3d3d.net/ target="_blank">双色球</a></li> <li><a href=http://www.yxdown.com/ target="_blank">单机游戏</a></li> </ul>
+ </div>
+ </div>
+	<!--众心链接 end--> 
+	<!--新传播 start-->
+	<div id="link_tabnews_6" style="display: none;" >
+ <div class="clear"></div>
+ <div class="zyfooterlinks">
+ <ul> <li><a href=http://www.tuanchina.cn target="_blank">团购网站大全</a></li> <li><a href=http://www.tuanyuan.com target="_blank">团购导航</a></li> <li><a href=http://www.sinolining.cn target="_blank">伟德亚洲</a></li> <li><a href=http://www.99920.com target="_blank">团购网站大全</a></li> <li><a href=http://jiandandian.com target="_blank">进口食品批发</a></li> <li><a href=http://www.justonline.cn target="_blank">淘宝</a></li> <li><a href=http://www.6340.cn target="_blank">搭配网</a></li> <li><a href=http://www.beautybestshop.com target="_blank">化妆品代销</a></li> <li><a href=http://www.55224.com/ target="_blank">7k7k小游戏</a></li> <li><a href=http://www.xxdm.com target="_blank">火影忍者全集</a></li> <li><a href=http://www.333ba.com/ target="_blank">成人小游戏</a></li> <li><a href=http://gpu.pcpop.com target="_blank">泡泡显卡</a></li> <li><a href=http://virtual.it168.com target="_blank">IT168虚拟化</a></li> <li><a href=http://www.gptzlc.com target="_blank">俺去也</a></li> <li><a href=http://www.goodmetals-al.com/ target="_blank">铝板</a></li> <li><a href=http://quote.591hx.com/Company/600671.html target="_blank">天目药业 </a></li> <li><a href=http://www.hfpfb.com/pifubing/niupixuan target="_blank">牛皮癣治疗方法</a></li> <li><a href=http://www.ytzw.net/files/article/html/19/19441/ target="_blank">仙逆</a></li> <li><a href=http://taobao.27.cn/ target="_blank">淘宝网</a></li> <li><a href=http://www.120f.net/ target="_blank">北京最好的肛肠医院</a></li> <li><a href=http://www.sonhoo.com target="_blank">商虎中国</a></li> <li><a href=http://www.dinodirect.cn target="_blank">大龙网</a></li> <li><a href=http://www.54tz.com target="_blank">团购</a></li> <li><a href=http://www.kuaibo520.com target="_blank">海贼王</a></li> <li><a href=http://www.dsfk.com/news/zgjb/ target="_blank">治疗子宫肌瘤</a></li> <li><a href=http://www.paojiao.cn target="_blank">泡椒网手机软件</a></li> <li><a href=http://www.dhgate.com target="_blank">敦煌网</a></li> <li><a href=http://bbs.szdushi.com.cn/ target="_blank">苏州论坛</a></li> <li><a href=http://www.szdushi.com.cn/ target="_blank">苏州都市网</a></li> <li><a href=http://www.ieltsol.com/ target="_blank">雅思培训</a></li> <li><a href=http://www.4933.cn target="_blank">儿童小游戏</a></li> <li><a href=http://www.kk4466.com/ target="_blank">华仁视频娱乐</a></li> <li><a href=http://www.xungou.com/ target="_blank">返利网</a></li> <li><a href=http://www.weike114.com target="_blank">威客</a></li> <li><a href=http://www.xinchuanbo.com/ target="_blank">新传播</a></li> <li><a href=http://www.lianjie.net target="_blank">链接交易</a></li> <li><a href=http://www.rrhjz.com target="_blank">自助建站</a></li> <li><a href=http://www.51tianqiyubao.com target="_blank">天气预报</a></li> </ul>
+ </div>
+ </div>
+	<!--新传播 end--> 
+ <!--其他链接-end-->
+ </div>
+ <div class="clear"></div>
+ <div class="foot">
+ <div class="links"></div>
+ <div class="footer">
+ <div class="infoot">
+ <p class="p_j01"><span class="span_j02"><a href="static/aboutus.htm" title="" target="_blank">关于我们 </a><font>|</font><a href="static/sitemap.htm" title="" target="_blank"> 网站地图</a><font> |</font> <a href="static/service.htm" title="" target="_blank">广告合作</a> <font>| </font><a href="static/bqsm.htm" title="" target="_blank">版权声明</a><font> | </font><a href="static/contactus.htm" title="" target="_blank">联系我们</a><font> |</font><a href="static/link.htm" title="" target="_blank"> 友情链接</a></span></p>
+ <p class="p_j02"><span class="span_j04"><A href="http://202.111.153.27/infoCategoryListAction.do?act=init" target="_blank" style="border:0"> <IMG border="0" 
+src="http://www.zynews.com/images/bj.gif" width="37" height="46" /> </A><a href=http://www.hnwljc.com\><img src="http://www.zynews.com/tplimg/cs.gif" width="34" height="48" /></a> </span> <span class="span_j03">新闻热线：0371-67655076 Email:zywxwzx@163.com 广告合作：0371-67655056/67655509 Email:zynews@163.com 豫ICP备05009317号<br />
+ 中原网 版权所有，未经书面授权禁止使用&nbsp;&nbsp;&nbsp;<span style="font-family:Arial, Helvetica, sans-serif">Copyright&copy;2008-2009 By www.zynews.com All Rights Reserved </span></span></p>
+ </div>
+ </div>
+ </div>
+</div>
+<script type="text/javascript">
+var tabOnload=window.onload;
+window.onload=function(){
+	if (typeof tabOnload == 'function')
+	{
+		tabOnload();
+	}	
+	var oscroller=new zyscroller({_id:'jishixinwen_news',_speed:180,_direction:"left",_visible:2});
+	oscroller.qMarquee();
+	var ozytab1=new zytab({tabheadid:"tabnewsNumber",tabcontentid:"tabnews",tabnum:2,auto:true,classnameon:"tabnewsmuen_on",tabspeed:8000,classnameoff:"tabnewsmuen_off"});
+	$getid("tabnewsNumber_1").onmouseover=function(){ ozytab1.tabmouseover(1);};
+	$getid("tabnewsNumber_2").onmouseover=function(){ ozytab1.tabmouseover(2);};
+
+	$getid("tabnewsNumber_1").onmouseout=function(){ ozytab1.tabmouseout();};
+	$getid("tabnewsNumber_2").onmouseout=function(){ ozytab1.tabmouseout();};
+
+	$getid("tabnews_1").onmouseover=function(){ ozytab1.tabmouseover();};
+	$getid("tabnews_2").onmouseover=function(){ ozytab1.tabmouseover();};
+
+	$getid("tabnews_1").onmouseout=function(){ ozytab1.tabmouseout();};
+	$getid("tabnews_2").onmouseout=function(){ ozytab1.tabmouseout();};
+	ozytab1.start();
+
+	var ozytab2=new zytab({tabheadid:"zywh_tabnewsNumber",tabcontentid:"zywh_tabnews",tabnum:2,auto:false,classnameon:"tabnewsmuen_on",classnameoff:"tabnewsmuen_off"});
+	$getid("zywh_tabnewsNumber_1").onmouseover=function(){ ozytab2.tabmouseover(1);};
+	$getid("zywh_tabnewsNumber_2").onmouseover=function(){ ozytab2.tabmouseover(2);};
+
+	$getid("zywh_tabnewsNumber_1").onmouseout=function(){ ozytab2.tabmouseout();};
+	$getid("zywh_tabnewsNumber_2").onmouseout=function(){ ozytab2.tabmouseout();};
+
+	$getid("zywh_tabnews_1").onmouseover=function(){ ozytab2.tabmouseover();};
+	$getid("zywh_tabnews_2").onmouseover=function(){ ozytab2.tabmouseover();};
+
+	$getid("zywh_tabnews_1").onmouseout=function(){ ozytab2.tabmouseout();};
+	$getid("zywh_tabnews_2").onmouseout=function(){ ozytab2.tabmouseout();};
+	ozytab2.start();
+
+	
+	var ozytab3=new zytab({tabheadid:"zylr_tabnewsNumber",tabcontentid:"zylr_tabnews",tabnum:2,auto:false,classnameon:"tabnewsmuen_on",classnameoff:"tabnewsmuen_off"});
+	$getid("zylr_tabnewsNumber_1").onmouseover=function(){ ozytab3.tabmouseover(1);};
+	$getid("zylr_tabnewsNumber_2").onmouseover=function(){ ozytab3.tabmouseover(2);};
+
+	$getid("zylr_tabnewsNumber_1").onmouseout=function(){ ozytab3.tabmouseout();};
+	$getid("zylr_tabnewsNumber_2").onmouseout=function(){ ozytab3.tabmouseout();};
+
+	$getid("zylr_tabnews_1").onmouseover=function(){ ozytab3.tabmouseover();};
+	$getid("zylr_tabnews_2").onmouseover=function(){ ozytab3.tabmouseover();};
+
+	$getid("zylr_tabnews_1").onmouseout=function(){ ozytab3.tabmouseout();};
+	$getid("zylr_tabnews_2").onmouseout=function(){ ozytab3.tabmouseout();};
+	ozytab3.start();
+
+	var ozytab4=new zytab({tabheadid:"zyfctabnewsNumber",tabcontentid:"zyfctabnews",tabnum:2,auto:false,classnameon:"tabnewsmuen_on",classnameoff:"tabnewsmuen_off"});
+	$getid("zyfctabnewsNumber_1").onmouseover=function(){ ozytab4.tabmouseover(1);};
+	$getid("zyfctabnewsNumber_2").onmouseover=function(){ ozytab4.tabmouseover(2);};
+
+	$getid("zyfctabnewsNumber_1").onmouseout=function(){ ozytab4.tabmouseout();};
+	$getid("zyfctabnewsNumber_2").onmouseout=function(){ ozytab4.tabmouseout();};
+
+	$getid("zyfctabnews_1").onmouseover=function(){ ozytab4.tabmouseover();};
+	$getid("zyfctabnews_2").onmouseover=function(){ ozytab4.tabmouseover();};
+
+	$getid("zyfctabnews_1").onmouseout=function(){ ozytab4.tabmouseout();};
+	$getid("zyfctabnews_2").onmouseout=function(){ ozytab4.tabmouseout();};
+	ozytab4.start();
+
+	var ozytab5=new zytab({tabheadid:"tzlc_tabnewsNumber",tabcontentid:"tzlc_tabnews",tabnum:2,auto:false,classnameon:"tabnewsmuen2_on",classnameoff:"tabnewsmuen2_off"});
+	$getid("tzlc_tabnewsNumber_1").onmouseover=function(){ ozytab5.tabmouseover(1);};
+	$getid("tzlc_tabnewsNumber_2").onmouseover=function(){ ozytab5.tabmouseover(2);};
+
+	$getid("tzlc_tabnewsNumber_1").onmouseout=function(){ ozytab5.tabmouseout();};
+	$getid("tzlc_tabnewsNumber_2").onmouseout=function(){ ozytab5.tabmouseout();};
+
+	$getid("tzlc_tabnews_1").onmouseover=function(){ ozytab5.tabmouseover();};
+	$getid("tzlc_tabnews_2").onmouseover=function(){ ozytab5.tabmouseover();};
+
+	$getid("tzlc_tabnews_1").onmouseout=function(){ ozytab5.tabmouseout();};
+	$getid("tzlc_tabnews_2").onmouseout=function(){ ozytab5.tabmouseout();};
+	ozytab5.start();
+
+	var ozytab8=new zytab({tabheadid:"meishi_tabnewsNumber",tabcontentid:"meishi_tabnews",tabnum:2,auto:false,classnameon:"tabnewsmuen2_on",classnameoff:"tabnewsmuen2_off"});
+	$getid("meishi_tabnewsNumber_1").onmouseover=function(){ ozytab8.tabmouseover(1);};
+	$getid("meishi_tabnewsNumber_2").onmouseover=function(){ ozytab8.tabmouseover(2);};
+
+	$getid("meishi_tabnewsNumber_1").onmouseout=function(){ ozytab8.tabmouseout();};
+	$getid("meishi_tabnewsNumber_2").onmouseout=function(){ ozytab8.tabmouseout();};
+
+	$getid("meishi_tabnews_1").onmouseover=function(){ ozytab8.tabmouseover();};
+	$getid("meishi_tabnews_2").onmouseover=function(){ ozytab8.tabmouseover();};
+
+	$getid("meishi_tabnews_1").onmouseout=function(){ ozytab8.tabmouseout();};
+	$getid("meishi_tabnews_2").onmouseout=function(){ ozytab8.tabmouseout();};
+	ozytab8.start();	
+var ozytab81=new zytab({tabheadid:"shbm_tabnewsNumber",tabcontentid:"shbm_tabnews",tabnum:2,auto:false,classnameon:"tabnewsmuen2_on",classnameoff:"tabnewsmuen2_off"});
+	$getid("shbm_tabnewsNumber_1").onmouseover=function(){ ozytab81.tabmouseover(1);};
+	$getid("shbm_tabnewsNumber_2").onmouseover=function(){ ozytab81.tabmouseover(2);};
+
+	$getid("shbm_tabnewsNumber_1").onmouseout=function(){ ozytab81.tabmouseout();};
+	$getid("shbm_tabnewsNumber_2").onmouseout=function(){ ozytab81.tabmouseout();};
+
+	$getid("shbm_tabnews_1").onmouseover=function(){ ozytab81.tabmouseover();};
+	$getid("shbm_tabnews_2").onmouseover=function(){ ozytab81.tabmouseover();};
+
+	$getid("shbm_tabnews_1").onmouseout=function(){ ozytab81.tabmouseout();};
+	$getid("shbm_tabnews_2").onmouseout=function(){ ozytab81.tabmouseout();};
+	ozytab81.start();
+	
+	var ozytab82=new zytab({tabheadid:"zc_tabnewsNumber",tabcontentid:"zc_tabnews",tabnum:3,auto:false,classnameon:"tabnewsmuen2_on",classnameoff:"tabnewsmuen2_off"});
+	$getid("zc_tabnewsNumber_1").onmouseover=function(){ ozytab82.tabmouseover(1);};
+	$getid("zc_tabnewsNumber_2").onmouseover=function(){ ozytab82.tabmouseover(2);};
+	$getid("zc_tabnewsNumber_3").onmouseover=function(){ ozytab82.tabmouseover(3);};
+
+	$getid("zc_tabnewsNumber_1").onmouseout=function(){ ozytab82.tabmouseout();};
+	$getid("zc_tabnewsNumber_2").onmouseout=function(){ ozytab82.tabmouseout();};
+	$getid("zc_tabnewsNumber_3").onmouseout=function(){ ozytab82.tabmouseout();};
+
+	$getid("zc_tabnews_1").onmouseover=function(){ ozytab82.tabmouseover();};
+	$getid("zc_tabnews_2").onmouseover=function(){ ozytab82.tabmouseover();};
+	$getid("zc_tabnews_3").onmouseover=function(){ ozytab82.tabmouseover();};
+
+	$getid("zc_tabnews_1").onmouseout=function(){ ozytab82.tabmouseout();};
+	$getid("zc_tabnews_2").onmouseout=function(){ ozytab82.tabmouseout();};
+	$getid("zc_tabnews_3").onmouseout=function(){ ozytab82.tabmouseout();};
+	ozytab82.start();
+	
+	
+var ozytab83=new zytab({tabheadid:"label8_link",tabcontentid:"link_tabnews",tabnum:6,auto:false,classnameon:"tabnewsmuen_on",classnameoff:"tabnewsmuen_off"});
+	$getid("label8_link_1").onmouseover=function(){ ozytab83.tabmouseover(1);};
+	$getid("label8_link_2").onmouseover=function(){ ozytab83.tabmouseover(2);};
+	$getid("label8_link_3").onmouseover=function(){ ozytab83.tabmouseover(3);};
+	$getid("label8_link_4").onmouseover=function(){ ozytab83.tabmouseover(4);};
+	$getid("label8_link_5").onmouseover=function(){ ozytab83.tabmouseover(5);};
+	$getid("label8_link_6").onmouseover=function(){ ozytab83.tabmouseover(6);};
+
+	$getid("label8_link_1").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("label8_link_2").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("label8_link_3").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("label8_link_4").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("label8_link_5").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("label8_link_6").onmouseout=function(){ ozytab83.tabmouseout();};
+	
+	$getid("link_tabnews_1").onmouseover=function(){ ozytab83.tabmouseover();};
+	$getid("link_tabnews_2").onmouseover=function(){ ozytab83.tabmouseover();};
+	$getid("link_tabnews_3").onmouseover=function(){ ozytab83.tabmouseover();};
+	$getid("link_tabnews_4").onmouseover=function(){ ozytab83.tabmouseover();};
+	$getid("link_tabnews_5").onmouseover=function(){ ozytab83.tabmouseover();};
+	$getid("link_tabnews_6").onmouseover=function(){ ozytab83.tabmouseover();};
+	
+	$getid("link_tabnews_1").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("link_tabnews_2").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("link_tabnews_3").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("link_tabnews_4").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("link_tabnews_5").onmouseout=function(){ ozytab83.tabmouseout();};
+	$getid("link_tabnews_6").onmouseout=function(){ ozytab83.tabmouseout();};
+	ozytab83.start();
+	
+}
+</script>
+<script type="text/javascript" src="http://js.tongji.linezing.com/1043900/tongji.js"></script><noscript><a href="http://www.linezing.com"><img src="http://img.tongji.linezing.com/1043900/tongji.gif"/></a></noscript>
+</body>
+</html>

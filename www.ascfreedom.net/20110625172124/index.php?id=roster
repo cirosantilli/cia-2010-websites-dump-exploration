@@ -1,0 +1,1029 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+	<head>
+		<title>ASC Freedom</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+		<link rel="shortcut icon" href="./favicon.ico">
+		<link href="stylesheets/stylesheet.css" rel="stylesheet" type="text/css">
+
+		<script type="text/javascript" src="/scripts/jquery-1.4.2.min.js"></script>
+		<script type="text/javascript" src="/scripts/jquery.media.js"></script>
+		<script type="text/javascript" src="/scripts/jquery-latest.pack.js"></script>
+
+		<script>
+			$(document).ready(function() {
+				$(".score_table:even").css( { "background-color" : "#ffdb6f", "font-size" : "14px" } );
+				$(".score_table:odd").css( { "background-color" : "#ffffff", "font-size" : "14px" } );
+				$(".gameMenu").css( { "font-family" : "Georgia, Times New Roman, Times, serif", "font-size" : "10pt", "font-weight" : "bold", "color" : "#ffffff", "text-decoration" : "none" } );
+				$(".ageSelection").css( { "background-color" : "black" } );
+				$(".player").css( { "font-family" : "Georgia, Times New Roman, Times, serif", "font-size" : "14pt", "font-weight" : "bold", "color" : "black", "text-decoration" : "none", "text-alignment" : "center" } );
+				$(".header").css( { "font-family" : "Georgia, Times New Roman, Times, serif", "font-size" : "16pt", "font-weight" : "bold", "color" : "white", "background-color" : "black", "text-decoration" : "none", "text-alignment" : "center" } );
+
+				// Select all the <a> tag with name equal to modal.
+
+				$('a[name=modal]').click(function(e) {
+					// Cancel the link behavior.
+
+					e.preventDefault();
+
+					// Get the <a> tag.
+
+					var	id = $(this).attr('href');
+
+					// Get the screen height and width.
+
+					var	maskHeight = $(document).height();
+ 					var	maskWidth = $(window).width();
+
+					// Set height and width to mask to fill up the whole screen.
+
+					$('#mask').css({ 'width' : maskWidth, 'height' : maskHeight });
+
+					// Transition effect
+
+					$('#mask').fadeIn(1000);
+					$('#mask').fadeTo("slow", 0.8);
+
+					// Get the window height and width.
+
+					var	winH = $(window).height();
+					var	winW = $(window).width();
+
+					// Set the popup window to center.
+
+					$(id).css('top',  winH / 2 - $(id).height() / 2);
+					$(id).css('left', winW / 2 - $(id).width() / 2);
+
+					// Transition effect
+
+					$(id).fadeIn(2000);
+				});
+
+				// If close button is clicked.
+
+				$('.window .close').click(function(e) {
+					// Cancel the link behavior.
+
+					e.preventDefault();
+
+					$('#mask').hide();
+					$('.window').hide();
+				});
+
+				// If mask is clicked.
+
+				$('#mask').click(function() {
+					$(this).hide();
+					$('.window').hide();
+				});
+			});
+		</script>
+	</head>
+
+	<body>
+		<style type="text/css">
+			.slideshow { height:180px; width:180px; margin:auto; position:absolute; left:700; top:0; }
+			.slideshow img { padding:5px; background-color:#000000; }
+		</style>
+
+		<script type="text/javascript" src="scripts/jquery.cycle.all.latest.js"></script>
+
+		<script type="text/javascript">
+			$(document).ready(function() {
+				// Choose your transition type (i.e. fade, scrollUp, shuffle, etc.)
+
+				$('.slideshow').cycle({ fx : 'toss' });
+			});
+		</script>
+
+		<div id="banner">
+			<br />
+			<a href="/" style="color: black; text-decoration: none;"><img src="images/asc_banner.gif" alt=""></a>
+
+			<div class="slideshow">
+				<img src="images/banner/abbi.jpg" width="180" height="115" />
+				<img src="images/banner/chuck.jpg" width="180" height="115" />
+				<img src="images/banner/emilyF.jpg" width="180" height="115" />
+				<img src="images/banner/emilyR.jpg" width="180" height="115" />
+				<img src="images/banner/grace.jpg" width="180" height="115" />
+				<img src="images/banner/gus.jpg" width="180" height="115" />
+				<img src="images/banner/haley.jpg" width="180" height="115" />
+				<img src="images/banner/laurenP.jpg" width="180" height="115" />
+				<img src="images/banner/laurenS.jpg" width="180" height="115" />
+				<img src="images/banner/lindsay.jpg" width="180" height="115" />
+				<img src="images/banner/lizzy.jpg" width="180" height="115" />
+				<img src="images/banner/nastassia.jpg" width="180" height="115" />
+				<img src="images/banner/oey.jpg" width="180" height="115" />
+				<img src="images/banner/olivia.jpg" width="180" height="115" />
+				<img src="images/banner/rayven.jpg" width="180" height="115" />
+				<img src="images/banner/stephanie.jpg" width="180" height="115" />
+				<img src="images/banner/sydney.jpg" width="180" height="115" />
+				<img src="images/banner/taylor.jpg" width="180" height="115" />
+			</div>
+		</div>
+		<div id="left_nav">
+			<table border="2" cellspacing="2" cellpadding="2">
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php" class="navigation">Home</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=coaches" class="navigation">Coaches</a>
+					</td>
+				</tr>
+
+				<!--
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=teamProgram" class="navigation">Team Program</a>&nbsp;
+					</td>
+				</tr>
+				-->
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=games&year=u13" class="navigation">Games</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=roster" class="navigation">Roster</a>
+					</td>
+				</tr>
+
+				
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="index.php?id=sponsors" class="navigation">Sponsors</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="webCalendar" target="_blank" class="navigation">Calendar</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="http://www.ashburnsoccer.net" target="_blank" class="navigation">ASC</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="http://www.wagsl.com/index.html" target="_blank" class="navigation">WAGS</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="http://www.vysa.com" target="_blank" class="navigation">VYSA</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="guestbook" class="navigation">Guestbook&nbsp;&nbsp;&nbsp;</a>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						&nbsp;<img src="images/sm_soccer.gif">&nbsp;<a href="checkCookies.php" class="navigation">Login&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>
+					</td>
+				</tr>
+			</table>
+
+			<table width="100%">
+				<tr>
+					<td align="center">
+						<a href="http://www.facebook.com/#!/pages/Ashburn-Freedom/133884473290050" target="_blank"><img src="/images/facebook.png" alt="Ashburn Freedom"></a>
+					</td>
+				</tr>
+
+				<tr>
+					<td align="center">
+						<a href="http://www.twitter.com/ascfreedom" target="_blank"><img src="/images/twitter.png" alt="Ashburn Freedom"></a>
+					</td>
+				</tr>
+
+				<tr>
+					<td align="center">
+						<a href="http://www.rockvillesoccer.com" target="_blank"><img src="/images/sterling-soccer.png" alt="Sterling Soccer"></a>
+					</td>
+				</tr>
+			</table>
+		</div>
+ 		<div id="boxes">
+			<div id="ER" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								EMILY
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/players/emilyR/player_card.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2007-Present</li>
+								<li><strong>Number:</strong> #17</li>
+								<li><strong>Position:</strong> Defender</li>
+								<li><strong>Hometown:</strong> Ashburn, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									When Emily isn&rsquo;t on the soccer pitch with her Freedom teammates, she swims with the Aqua
+									Jets swim team, plays recreational basketball, and plays the flute. She also enjoys reading,
+									writing, drawing, riding horses and playing with her pug, Cosmo.<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="SP" class="window">
+				<div class="moduleWrap playerBioHeader clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								SYDNEY
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/players/sydney/player_card.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2010-Present</li>
+								<li><strong>Number:</strong> #21</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Glenwood, MD</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="GK" class="window">
+				<div class="moduleWrap playerBioHeader clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								GRACE
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2008-Present</li>
+								<li><strong>Number:</strong> #1</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Herndon, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									Grace loves spending time with her friends on and off the soccer field. Soccer and basketball
+									are her favorite sports. She enjoys going to the beach, playing on the computer and reading a
+									great book. Her best moments are spent with her Boston Terrier.
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="HB" class="window">
+				<div class="moduleWrap playerBioHeader clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								HALEY
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/players/haley/player_card.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2006-Present</li>
+								<li><strong>Number:</strong> #2</li>
+								<li><strong>Position:</strong> Defender</li>
+								<li><strong>Hometown:</strong> Ashburn, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									Haley is compassionate, yet very competitive in everything she does. She swims competitively on
+									the Ashburn Farm swim team. She also enjoys playing basketball. She is an &ldquo;A&rdquo; honor
+									roll student and loves to read. She likes to spend time with her family outdoors riding her bike
+									and playing at the creek.
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div id="mask"></div>
+		</div>
+
+		<div id="boxes">
+			<div id="SA" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								STEPHANIE
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2006-Present</li>
+								<li><strong>Number:</strong> #8</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Ashburn, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="OO" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								OLIVIA (OEY)
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2008-Present</li>
+								<li><strong>Number:</strong> #10</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Leesburg, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="RC" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								RAYVEN
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2006-Present</li>
+								<li><strong>Number:</strong> #13</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Ashburn, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="EL" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								ELIZABETH
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2008-Present</li>
+								<li><strong>Number:</strong> #14</li>
+								<li><strong>Position:</strong> Defender</li>
+								<li><strong>Hometown:</strong> Leesburg, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="TC" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								TAYLOR
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2009-Present</li>
+								<li><strong>Number:</strong> #15</li>
+								<li><strong>Position:</strong> Goalkeeper</li>
+								<li><strong>Hometown:</strong> Fairfax, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="AF" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								ABIGAIL (ABBI)
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2008-Present</li>
+								<li><strong>Number:</strong> #19</li>
+								<li><strong>Position:</strong> Defender</li>
+								<li><strong>Hometown:</strong> Leesburg, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="LP" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								LAUREN
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2006-Present</li>
+								<li><strong>Number:</strong> #20</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Hamilton, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="AA" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								AYAN
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2006-Fall 2009, Spring 2011-Present</li>
+								<li><strong>Number:</strong> #99</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Ashburn, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="CT" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								CASEY
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Spring 2011-Present</li>
+								<li><strong>Number:</strong> #5</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Manassas, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="LS" class="window">
+				<div class="moduleWrap playerBioHeader clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								LAUREN
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/players/laurenS/player_card.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2010-Present</li>
+								<li><strong>Number:</strong> #18</li>
+								<li><strong>Position:</strong> Defender</li>
+								<li><strong>Hometown:</strong> Leesburg, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									Lauren loves the challenge of playing travel soccer. It has been her only chosen sport since she
+									was nine. She consistently excels in the classroom and is everyone&rsquo;s friend. Lauren spends
+									her downtime playing with her friends and dog, Ollie.
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="EF" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								EMILY
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2010-Present</li>
+								<li><strong>Number:</strong> #28</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Ashburn, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="LG" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								LINDSAY
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2010-Present</li>
+								<li><strong>Number:</strong> #3</li>
+								<li><strong>Position:</strong> Midfielder</li>
+								<li><strong>Hometown:</strong> Ashburn, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="OC" class="window">
+				<div class="moduleWrap playerBioHeader clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								OLIVIA
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/players/oliviaC/player_card.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2010-Present</li>
+								<li><strong>Number:</strong> #9</li>
+								<li><strong>Position:</strong> Goalkeeper</li>
+								<li><strong>Hometown:</strong> Potomac Falls, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									Olivia is new to the Freedom since the Fall 2010 season and has felt at home with all the girls
+									since the first day she trained with the team. She is a dedicated athlete who enjoys spending
+									time both on the soccer field and the volleyball court. Her commitment to being the best she can
+									towards her schoolwork, friends, and family is what helps make her the passionate athlete she is.
+									Olivia loves being with her friends and visiting her family at the beach in California whenever
+									she can. In her spare time she loves just being a teenager &ndash; listening to music, going to
+									the movies and community events with friends, and spending as much time as she can with her dog
+									Charlie!
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="boxes">
+			<div id="NT" class="window">
+				<div class="moduleWrap clear">
+					<div class="moduleContentOuter">
+						<div class="genericModuleHeader">
+							<h4 style="font-weight:bold; font-size:20px; line-height:18px; margin:0; padding:0;">
+								NASTASSIA
+							</h4>
+
+							<div id="bioMainImage">
+								<img src="images/blank.jpg" width="333" height="333" alt="" />
+							</div>
+
+							<ul id="bioMainData">
+								<li><strong>Club:</strong> Ashburn Soccer Club</li>
+								<li><strong>Team:</strong> ASC Freedom</li>
+								<li><strong>Years:</strong> Fall 2010-Present</li>
+								<li><strong>Number:</strong> #23</li>
+								<li><strong>Position:</strong> Forward</li>
+								<li><strong>Hometown:</strong> Centreville, VA</li>
+								<li>
+									<strong>Personal:</strong><br />
+									<br />
+									<br />
+									<br />
+									<br />
+									<a href="#" class="close"/>[Click to close]</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		
+		<div id="players">
+			<h1 align="center" class="header">Ashburn Freedom 2010&ndash;2011 Roster</h1>
+
+			<hr color="black" />
+
+			<table align="center" cellpadding="0" cellspacing="0" width="750">
+				<tr class="header" bgcolor="black">
+					<td class="header" colspan="2">&nbsp;&nbsp;Players&nbsp;&nbsp;</td>
+					<td class="header" align="center">&nbsp;&nbsp;No.&nbsp;&nbsp;</td>
+					<td class="header">&nbsp;&nbsp;Position&nbsp;&nbsp;</td>
+					<td class="header">&nbsp;&nbsp;Home&nbsp;Town&nbsp;&nbsp;</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#ER" name="modal" class="player"><img src="images/players/emilyR/emily.png" alt="Emily" height="50" width="50"></a></td>
+					<td>Emily</td>
+					<td align="center">#17</td>
+					<td>Defender</td>
+					<td>Ashburn, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#SP" name="modal" class="player"><img src="images/players/sydney/sydney.png" alt="Sydney" height="50" width="50"></a></td>
+					<td>Sydney</td>
+					<td align="center">#21</td>
+					<td>Midfielder</td>
+					<td>Glenwood, MD</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#GK" name="modal" class="player"><img src="images/players/grace/grace.png" alt="Grace" height="50" width="50"></a></td>
+					<td>Grace</td>
+					<td align="center">#1</td>
+					<td>Midfielder</td>
+					<td>Herndon, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#HB" name="modal" class="player"><img src="images/players/haley/haley.png" alt="Haley" height="50" width="50"></a></td>
+					<td>Haley</td>
+					<td align="center">#2</td>
+					<td>Defender</td>
+					<td>Ashburn, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#SA" name="modal" class="player"><img src="images/players/stephie/stephie.png" alt="Stephanie" height="50" width="50"></a></td>
+					<td>Stephanie</td>
+					<td align="center">#8</td>
+					<td>Midfielder</td>
+					<td>Ashburn, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#OO" name="modal" class="player"><img src="images/players/oey/oey.png" alt="Olivia" height="50" width="50"></a></td>
+					<td>Olivia (Oey)</td>
+					<td align="center">#10</td>
+					<td>Midfielder</td>
+					<td>Leesburg, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#RC" name="modal" class="player"><img src="images/players/rayven/rayven.png" alt="Rayven" height="50" width="50"></a></td>
+					<td>Rayven</td>
+					<td align="center">#13</td>
+					<td>Midfielder</td>
+					<td>Ashburn, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#EL" name="modal" class="player"><img src="images/players/lizzy/lizzy.png" alt="Elizabeth" height="50" width="50"></a></td>
+					<td>Elizabeth</td>
+					<td align="center">#14</td>
+					<td>Defender</td>
+					<td>Leesburg, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#TC" name="modal" class="player"><img src="images/players/taylor/taylor.png" alt="Taylor" height="50" width="50"></a></td>
+					<td>Taylor</td>
+					<td align="center">#15</td>
+					<td>Goalkeeper</td>
+					<td>Fairfax, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#AF" name="modal" class="player"><img src="images/players/abby/abby.png" alt="Abigail" height="50" width="50"></a></td>
+					<td>Abigail (Abbi)</td>
+					<td align="center">#19</td>
+					<td>Defender</td>
+					<td>Leesburg, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#LP" name="modal" class="player"><img src="images/players/laurenP/lauren.png" alt="Lauren" height="50" width="50"></a></td>
+					<td>Lauren</td>
+					<td align="center">#20</td>
+					<td>Midfielder</td>
+					<td>Hamilton, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#LS" name="modal" class="player"><img src="images/players/laurenS/laurenS.png" alt="Lauren" height="50" width="50"></a></td>
+					<td>Lauren</td>
+					<td align="center">#18</td>
+					<td>Defender</td>
+					<td>Leesburg, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#OC" name="modal" class="player"><img src="images/players/oliviaC/oliviaC.png" alt="Olivia" height="50" width="50"></a></td>
+					<td>Olivia</td>
+					<td align="center">#9</td>
+					<td>Goalkeeper</td>
+					<td>Potomac Falls, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#AA" name="modal" class="player"><img src="images/blank.jpg" alt="Ayan" height="50" width="50"></a></td>
+					<td>Ayan</td>
+					<td align="center">#99</td>
+					<td>Midfielder</td>
+					<td>Ashburn, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#CT" name="modal" class="player"><img src="images/blank.jpg" alt="Ayan" height="50" width="50"></a></td>
+					<td>Casey</td>
+					<td align="center">#5</td>
+					<td>Midfielder</td>
+					<td>Manassas, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#EF" name="modal" class="player"><img src="images/blank.jpg" alt="Emily" height="50" width="50"></a></td>
+					<td>Emily</td>
+					<td align="center">#28</td>
+					<td>Midfielder</td>
+					<td>Ashburn, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#LG" name="modal" class="player"><img src="images/blank.jpg" alt="Lindsay" height="50" width="50"></a></td>
+					<td>Lindsay</td>
+					<td align="center">#3</td>
+					<td>Midfielder</td>
+					<td>Ashburn, VA</td>
+				</tr>
+
+				<tr class="player">
+					<td><a href="#NT" name="modal" class="player"><img src="images/blank.jpg" alt="" height="50" width="50"></a></td>
+					<td>Nastassia</td>
+					<td align="center">#23</td>
+					<td>Forward</td>
+					<td>Centreville, VA</td>
+				</tr>
+
+							</table>
+		</div>
+	</body>
+</html>

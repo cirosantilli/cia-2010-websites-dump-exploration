@@ -1,0 +1,452 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "DTD/xhtml1-transitional.dtd">
+<HTML>
+<HEAD>
+<TITLE>CameraWorld.com - Order Status</TITLE>
+<LINK REL="stylesheet" HREF="/css/common.css" TYPE="text/css">
+<SCRIPT LANGUAGE="JavaScript">
+	function stripSpaces(stringStrippedOfSpaces) {
+		for (var i = 0; i < stringStrippedOfSpaces.length; i++)
+			if (stringStrippedOfSpaces.substring(i, i + 1) == " ")
+				stringStrippedOfSpaces = stringStrippedOfSpaces.substring(0,i) + stringStrippedOfSpaces.substring(i + 1, stringStrippedOfSpaces.length);
+
+		return stringStrippedOfSpaces;
+	}
+
+	function validate() {
+		document.OrderStatus.orderId.value = stripSpaces(document.OrderStatus.orderId.value);
+
+		if (document.OrderStatus.orderId.value == "") {
+			alert("Please enter your order number.");
+
+			return false;
+		}
+
+		if (document.OrderStatus.lastName.value == "") {
+			alert("Please enter your last name.");
+
+			return false;
+		}
+	}
+</SCRIPT>
+</HEAD>
+<BODY>
+<!--robin--><script src="/ga.js" type="text/javascript"></script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-30384-4");
+pageTracker._setDomainName(".cameraworld.com");
+pageTracker._setCookieTimeout("2592000");
+pageTracker._initData();
+pageTracker._trackPageview();
+} catch (err) {}
+function trackEvent(category, action, opt_label, opt_value) {
+pageTracker._trackEvent(category, action, opt_label, opt_value);
+}
+function trackPageview(opt_pageURL) {
+pageTracker._trackPageview(opt_pageURL);
+}
+</script>
+<script type="text/javascript">
+	var defaultHost = "www.cameraworld.com";
+</script>
+<script type="text/javascript" src="/etc/js/common.js"></script>
+<script type="text/javascript" src="/etc/js/jquery-1.4.2.min.js"></script>
+<script type="text/javascript" src="/etc/js/jquery.hoverIntent.minified.js"></script>
+<script type="text/javascript" src="/etc/js/jquery-ui-1.8.1.custom.min.js"></script>
+<script type="text/javascript" src="/etc/js/menus.js"></script>
+<!--[if lt IE 7]>
+<script type="text/javascript">
+	//Disable IE6 flicker
+	document.execCommand("BackgroundImageCache", false, true);
+</script>
+<![endif]-->
+<script type="text/javascript" src="/etc/js/international_cameraworld.js"></script>
+<script type="text/javascript">
+	jQuery.noConflict();
+	(function($) {$(document).ready(function() {setCartCount(10151, 10001, -1);});})(jQuery);
+	(function($) {$(document).ready(function() {
+		$("#searchInput").autocomplete({
+			source: "http://www.cameraworld.com/webapp/wcs/stores/servlet/SearchView?storeId=10151&catalogId=10001&langId=-1&autocomplete=true",
+			minLength: 2,
+			select: function(event, ui) {
+trackEvent("Search Box", "Autocomplete", ui.item.value);
+				document.search.keyword.value = ui.item.value;
+				document.search.submit();
+			}
+		});
+	});})(jQuery);
+</script>
+<style type="text/css">
+	#headerNav {background: url('http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/cameraworld/navigation/CW_topnavbar_cyan2.gif') top left no-repeat;}
+	#headerNav a.tab {background: url('http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/cameraworld/navigation/CW_topnavbar_cyan2.gif') top left no-repeat;}
+	#searchBar {background-image: url('http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/navigation/09/searchbar_back.jpg');}
+</style>
+<div id="mainFixed">
+<div id="headerLogo"><a href="http://www.cameraworld.com/" title="CameraWorld.com Homepage" onClick="trackEvent('Header', 'Logo');"><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/cameraworld/logos/cw_sitelogo.gif" width="163" height="82" border="0" alt="CameraWorld.com" /></a></div>
+<div id="headerMain">
+<ul id="headerMainLinks">
+<li><h2><a href="http://www.cameraworld.com/help/" onClick="trackEvent('Header', 'Help & Info');">Help &amp; Info</a></h2></li>
+<li class="col2"><h2><a href="http://www.cameraworld.com/webapp/wcs/stores/servlet/OrderItemDisplay?storeId=10151&catalogId=10001&langId=-1&orderId=." onClick="trackEvent('Header', 'Shopping Cart');" rel="nofollow"><span id="headerShoppingCartLink">Shopping Cart</span><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/navigation/09/redcart2.gif" width="21" height="15" border="0" /><span id="cartCount"></span></a></h2></li>
+<li class="col3"><h2><a href="http://www.cameraworld.com/webapp/wcs/stores/servlet/TrackOrderStatus?storeId=10151&catalogId=10001&langId=-1" onClick="trackEvent('Header', 'Order Status');" rel="nofollow">Order Status</a></h2></li>
+</ul>
+<div class="clear"></div>
+<div id="headerSubLinks">
+<ul>
+<li><h3><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/navigation/09/smarrow_ptright.gif" width="4" height="8" class="headerArrow" /><a href="http://www.cameraworld.com/weekly-deals-ce.htm" onClick="trackEvent('Header', 'Weekly Deals');">Weekly Deals</a></h3></li>
+<li><h4><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/navigation/09/smarrow_ptright.gif" width="4" height="8" class="headerArrow" /><a href="http://www.cameraworld.com/help/rebates.htm" onClick="trackEvent('Header', 'Rebates & Coupons');">Rebates & Coupons</a></h4></li>
+</ul>
+<ul id="headerSubLinksC2">
+<li><h3><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/navigation/09/smarrow_ptright.gif" width="4" height="8" class="headerArrow" /><a href="http://www.cameraworld.com/gift-certificates.htm" onClick="trackEvent('Header', 'Gift Cards');">Gift Cards</a></h3></li>
+<li><h4><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/navigation/09/smarrow_ptright.gif" width="4" height="8" class="headerArrow" /><a href="http://www.cameraworld.com/help/international.htm" onClick="trackEvent('Header', 'Canada / International');">Canada / International</a></h4></li>
+</ul>
+<ul id="headerSubLinksC3">
+<li><h3><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/navigation/09/smarrow_ptright.gif" width="4" height="8" class="headerArrow" /><a href="http://www.cameraworld.com/static/nlsignup/NLsignup_CWZ.html" onClick="trackEvent('Header', 'Email Deals');">Email Deals</a></h3></li>
+<li><h4><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/navigation/09/smarrow_ptright.gif" width="4" height="8" class="headerArrow" /><a href="http://www.trade-in-center.com/cameraworld/" onClick="trackEvent('Header', 'Trade In'); trackPageview('trade-in-center.com');" target="_blank">Trade In</a></h4></li>
+</ul>
+</div>
+<div class="clear"></div>
+<div id="headerShipping"><a href="http://www.cameraworld.com/help/shopping/Shopping.htm#anchor4" onClick="trackEvent('Header', 'Free Shipping');" rel="nofollow"><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/promotions/freeshipnotax09.gif" width="413" height="24" border="0" class="hide4Intl" /></a></div>
+</div>
+<div class="clear"></div>
+<div id="headerNav">
+<ul class="tabs">
+<li class="mainTab tab0"><h2><a href="http://www.cameraworld.com/cameras-and-camcorders.htm" onClick="trackEvent('Menus', 'Digital Cameras & Camcorders', 'Digital Cameras & Camcorders');" class="tab">Digital Cameras & Camcorders</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/slr-digital-cameras.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Digital SLR');" >Digital SLR</a></li>
+<li><a href="http://www.cameraworld.com/compact-digital-cameras.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Compact Cameras');" >Compact Cameras</a></li>
+<li><a href="http://www.cameraworld.com/waterproof-digital-cameras.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Waterproof Cameras');" >Waterproof Cameras</a></li>
+<li><a href="http://www.cameraworld.com/camera-accessory.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Digital Camera Accessories');" >Digital Camera Accessories</a></li>
+<li><a href="http://www.cameraworld.com/flashes.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Camera Flash Units');" >Camera Flash Units</a></li>
+<li><a href="http://www.cameraworld.com/film-cameras-and-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Film Cameras & Accessories');" >Film Cameras & Accessories</a></li>
+<li><a href="http://www.cameraworld.com/camcorders-and-video.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Camcorders & Video Accessories');" >Camcorders & Video Accessories</a></li>
+<li><a href="http://www.cameraworld.com/studio-lighting.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Studio Lighting');" >Studio Lighting</a></li>
+<li><a href="http://www.cameraworld.com/battery-power.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Batteries');" >Batteries</a></li>
+<li><a href="http://www.cameraworld.com/digital-picture-frames.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Digital Photo Frames');" >Digital Photo Frames</a></li>
+<li><a href="http://www.cameraworld.com/lomography.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Lomography');" >Lomography</a></li>
+<li><a href="http://www.cameraworld.com/used-cameras.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Used Cameras');" >Used Cameras</a></li>
+<li><a href="http://www.cameraworld.com/clearance.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Camera & Electronics Clearance');" >Camera & Electronics Clearance</a></li>
+<li><a href="http://www.cameraworld.com/weekly-deals-ce.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicameras-and-camcorders'); trackEvent('Menus', 'Digital Cameras & Camcorders', 'Weekly Deals');" >Weekly Deals</a></li>
+</ul>
+</li>
+<li class="mainTab tab1"><h2><a href="http://www.cameraworld.com/lenses-for-digital-cameras.htm" onClick="trackEvent('Menus', 'Camera Lenses & Optics', 'Camera Lenses & Optics');" class="tab">Camera Lenses & Optics</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/slr-lens.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcilenses-for-digital-cameras'); trackEvent('Menus', 'Camera Lenses & Optics', 'SLR Lenses');" >SLR Lenses</a></li>
+<li><a href="http://www.cameraworld.com/auxillary-lenses.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcilenses-for-digital-cameras'); trackEvent('Menus', 'Camera Lenses & Optics', 'Auxillary Photo Lenses');" >Auxillary Photo Lenses</a></li>
+<li><a href="http://www.cameraworld.com/slr-teleconverters-adapter-mounts.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcilenses-for-digital-cameras'); trackEvent('Menus', 'Camera Lenses & Optics', 'Teleconverters');" >Teleconverters</a></li>
+<li><a href="http://www.cameraworld.com/binoculars-and-telescopes.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcilenses-for-digital-cameras'); trackEvent('Menus', 'Camera Lenses & Optics', 'Binoculars & Telescopes');" >Binoculars & Telescopes</a></li>
+</ul>
+</li>
+<li class="mainTab tab2"><h2><a href="http://www.cameraworld.com/televisions.htm" onClick="trackEvent('Menus', 'TV & Home Theatre', 'TV & Home Theatre');" class="tab">TV & Home Theatre</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/lcd-tvs.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcitelevisions'); trackEvent('Menus', 'TV & Home Theatre', 'LCD TVs');" >LCD TVs</a></li>
+<li><a href="http://www.cameraworld.com/plasmas.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcitelevisions'); trackEvent('Menus', 'TV & Home Theatre', 'Plasma TVs');" >Plasma TVs</a></li>
+<li><a href="http://www.cameraworld.com/led-tvs.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcitelevisions'); trackEvent('Menus', 'TV & Home Theatre', 'LED TVs');" >LED TVs</a></li>
+<li><a href="http://www.cameraworld.com/portable-dvd-and-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcitelevisions'); trackEvent('Menus', 'TV & Home Theatre', 'Portable DVD Players & Accessories');" >Portable DVD Players & Accessories</a></li>
+<li><a href="http://www.cameraworld.com/combo-units.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcitelevisions'); trackEvent('Menus', 'TV & Home Theatre', 'TV / DVD Player Combo Units');" >TV / DVD Player Combo Units</a></li>
+<li><a href="http://www.cameraworld.com/home-theater-projectors.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcitelevisions'); trackEvent('Menus', 'TV & Home Theatre', 'Home Theater Projectors');" >Home Theater Projectors</a></li>
+<li><a href="http://www.cameraworld.com/tv-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcitelevisions'); trackEvent('Menus', 'TV & Home Theatre', 'TV Accessories');" >TV Accessories</a></li>
+<li><a href="http://www.cameraworld.com/home-audio-video.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcitelevisions'); trackEvent('Menus', 'TV & Home Theatre', 'Home Audio / Video');" >Home Audio / Video</a></li>
+</ul>
+</li>
+<li class="mainTab tab3"><h2><a href="http://www.cameraworld.com/computers.htm" onClick="trackEvent('Menus', 'Computers & Netbooks', 'Computers & Netbooks');" class="tab">Computers & Netbooks</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/notebooks-category.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Laptop Computers');" >Laptop Computers</a></li>
+<li><a href="http://www.cameraworld.com/pc-tablets.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Tablets');" >Tablets</a></li>
+<li><a href="http://www.cameraworld.com/netbooks-category.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Netbooks');" >Netbooks</a></li>
+<li><a href="http://www.cameraworld.com/desktops.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Desktop Computers');" >Desktop Computers</a></li>
+<li><a href="http://www.cameraworld.com/servers.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Computer Servers');" >Computer Servers</a></li>
+<li><a href="http://www.cameraworld.com/pda-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'PDAs & Accessories');" >PDAs & Accessories</a></li>
+<li><a href="http://www.cameraworld.com/monitors.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Computer Monitors');" >Computer Monitors</a></li>
+<li><a href="http://www.cameraworld.com/projectors.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Projectors');" >Projectors</a></li>
+<li><a href="http://www.cameraworld.com/storage.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Computer Storage');" >Computer Storage</a></li>
+<li><a href="http://www.cameraworld.com/networking.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Networking Hardware');" >Networking Hardware</a></li>
+<li><a href="http://www.cameraworld.com/components-hardware.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Components / Hardware');" >Components / Hardware</a></li>
+<li><a href="http://www.cameraworld.com/input-peripherals.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Computer Peripherals');" >Computer Peripherals</a></li>
+<li><a href="http://www.cameraworld.com/software.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcicomputers'); trackEvent('Menus', 'Computers & Netbooks', 'Software');" >Software</a></li>
+</ul>
+</li>
+<li class="mainTab tab4"><h2><a href="http://www.cameraworld.com/gps.htm" onClick="trackEvent('Menus', 'GPS', 'GPS');" class="tab">GPS</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/gps-automotive.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcigps'); trackEvent('Menus', 'GPS', 'Automotive GPS');" >Automotive GPS</a></li>
+<li><a href="http://www.cameraworld.com/gps-fitness.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcigps'); trackEvent('Menus', 'GPS', 'Fitness GPS');" >Fitness GPS</a></li>
+<li><a href="http://www.cameraworld.com/gps-handheld-portable.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcigps'); trackEvent('Menus', 'GPS', 'Handheld / Portable GPS');" >Handheld / Portable GPS</a></li>
+<li><a href="http://www.cameraworld.com/gps-marine.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcigps'); trackEvent('Menus', 'GPS', 'Marine GPS');" >Marine GPS</a></li>
+<li><a href="http://www.cameraworld.com/gps-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcigps'); trackEvent('Menus', 'GPS', 'GPS Accessories');" >GPS Accessories</a></li>
+</ul>
+</li>
+<li class="mainTab tab5"><h2><a href="http://www.cameraworld.com/mp3-and-portable-devices.htm" onClick="trackEvent('Menus', 'MP3 & Portable', 'MP3 & Portable');" class="tab">MP3 & Portable</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/mp3-players-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'MP3 Players and Accessories');" >MP3 Players and Accessories</a></li>
+<li><a href="http://www.cameraworld.com/ipod-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'iPod Accessories');" >iPod Accessories</a></li>
+<li><a href="http://www.cameraworld.com/personal-media-players.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'Personal Media Players');" >Personal Media Players</a></li>
+<li><a href="http://www.cameraworld.com/satellite-radio.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'Satellite Radio');" >Satellite Radio</a></li>
+<li><a href="http://www.cameraworld.com/portable-dvd-and-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'Portable DVD Players & Accessories');" >Portable DVD Players & Accessories</a></li>
+<li><a href="http://www.cameraworld.com/headphones.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'Headphones');" >Headphones</a></li>
+<li><a href="http://www.cameraworld.com/pda-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'PDAs & Accessories');" >PDAs & Accessories</a></li>
+<li><a href="http://www.cameraworld.com/bluetooth-headsets.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'Bluetooth Headsets');" >Bluetooth Headsets</a></li>
+<li><a href="http://www.cameraworld.com/mobile-audio-video.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'Mobile Audio / Video');" >Mobile Audio / Video</a></li>
+<li><a href="http://www.cameraworld.com/cd-mp3-players.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'CD-MP3 Players / Boomboxes');" >CD-MP3 Players / Boomboxes</a></li>
+<li><a href="http://www.cameraworld.com/cd-dvd-cases.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'CD / DVD Storage');" >CD / DVD Storage</a></li>
+<li><a href="http://www.cameraworld.com/personal-travel-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimp3-and-portable-devices'); trackEvent('Menus', 'MP3 & Portable', 'Personal Travel Accessories');" >Personal Travel Accessories</a></li>
+</ul>
+</li>
+<li class="mainTab tab6"><h2><a href="http://www.cameraworld.com/video-games.htm" onClick="trackEvent('Menus', 'Gaming', 'Gaming');" class="tab">Gaming</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/sony-playstation-store.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcivideo-games'); trackEvent('Menus', 'Gaming', 'Sony Playstation Store');" >Sony Playstation Store</a></li>
+<li><a href="http://www.cameraworld.com/xbox.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcivideo-games'); trackEvent('Menus', 'Gaming', 'Microsoft Xbox Store');" >Microsoft Xbox Store</a></li>
+<li><a href="http://www.cameraworld.com/nintendo-store.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcivideo-games'); trackEvent('Menus', 'Gaming', 'Nintendo Store');" >Nintendo Store</a></li>
+<li><a href="http://www.cameraworld.com/pc-gaming-store.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcivideo-games'); trackEvent('Menus', 'Gaming', 'PC Gaming Store');" >PC Gaming Store</a></li>
+<li><a href="http://www.cameraworld.com/pc-games.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcivideo-games'); trackEvent('Menus', 'Gaming', 'PC Games');" >PC Games</a></li>
+<li><a href="http://www.cameraworld.com/portable-gaming-devices.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcivideo-games'); trackEvent('Menus', 'Gaming', 'Portable Gaming');" >Portable Gaming</a></li>
+</ul>
+</li>
+<li class="mainTab tab7"><h2><a href="http://www.cameraworld.com/memory.htm" onClick="trackEvent('Menus', 'Digital Memory Cards & Readers', 'Digital Memory Cards & Readers');" class="tab">Digital Memory Cards & Readers</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/compactflash-memory-cards.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimemory'); trackEvent('Menus', 'Digital Memory Cards & Readers', 'Compact Flash Memory Cards');" >Compact Flash Memory Cards</a></li>
+<li><a href="http://www.cameraworld.com/multimedia-sd-memory-cards.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimemory'); trackEvent('Menus', 'Digital Memory Cards & Readers', 'Secure Digital/SD Memory Cards');" >Secure Digital/SD Memory Cards</a></li>
+<li><a href="http://www.cameraworld.com/multimedia-mini-micro-sd-memory-cards.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimemory'); trackEvent('Menus', 'Digital Memory Cards & Readers', 'Mini/Micro SD Cards');" >Mini/Micro SD Cards</a></li>
+<li><a href="http://www.cameraworld.com/xd-memory-cards.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimemory'); trackEvent('Menus', 'Digital Memory Cards & Readers', 'xD Memory Cards');" >xD Memory Cards</a></li>
+<li><a href="http://www.cameraworld.com/memory-stick-memory-cards.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimemory'); trackEvent('Menus', 'Digital Memory Cards & Readers', 'Memory Stick');" >Memory Stick</a></li>
+<li><a href="http://www.cameraworld.com/memory-card-readers.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimemory'); trackEvent('Menus', 'Digital Memory Cards & Readers', 'Memory Card Readers');" >Memory Card Readers</a></li>
+<li><a href="http://www.cameraworld.com/memory-card-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimemory'); trackEvent('Menus', 'Digital Memory Cards & Readers', 'Memory Card Cases');" >Memory Card Cases</a></li>
+<li><a href="http://www.cameraworld.com/storage.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcimemory'); trackEvent('Menus', 'Digital Memory Cards & Readers', 'Computer Storage');" >Computer Storage</a></li>
+</ul>
+</li>
+<li class="mainTab tab8"><h2><a href="http://www.cameraworld.com/photo-printers-and-scanners.htm" onClick="trackEvent('Menus', 'Photo Printers', 'Photo Printers');" class="tab">Photo Printers</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/usb-cables.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'USB Cables');" >USB Cables</a></li>
+<li><a href="http://www.cameraworld.com/all-photo-printers.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'Photo Printers');" >Photo Printers</a></li>
+<li><a href="http://www.cameraworld.com/laser-printer.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'Laser Printers');" >Laser Printers</a></li>
+<li><a href="http://www.cameraworld.com/multifunction-printers.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'All-In-One / Multifuntion Printers');" >All-In-One / Multifuntion Printers</a></li>
+<li><a href="http://www.cameraworld.com/ink-jet-printers.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'Ink Jet Printers');" >Ink Jet Printers</a></li>
+<li><a href="http://www.cameraworld.com/image-scanners.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'Scanners');" >Scanners</a></li>
+<li><a href="http://www.cameraworld.com/label-printer.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'Label Printers');" >Label Printers</a></li>
+<li><a href="http://www.cameraworld.com/dye-sublimation-printers.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'Dot Matrix Printers');" >Dot Matrix Printers</a></li>
+<li><a href="http://www.cameraworld.com/printer-inks-and-paper.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'Ink, Toner & Paper');" >Ink, Toner & Paper</a></li>
+<li><a href="http://www.cameraworld.com/print-servers.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciphoto-printers-and-scanners'); trackEvent('Menus', 'Photo Printers', 'Print Servers');" >Print Servers</a></li>
+</ul>
+</li>
+<li class="mainTab tab9"><h2><a href="http://www.cameraworld.com/home-office-phones.htm" onClick="trackEvent('Menus', 'Home & Office', 'Home & Office');" class="tab">Home & Office</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/office-electronics.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Office Electronics');" >Office Electronics</a></li>
+<li><a href="http://www.cameraworld.com/home-kitchen.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Home & Kitchen');" >Home & Kitchen</a></li>
+<li><a href="http://www.cameraworld.com/cell-camera-phones.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Wireless Store');" >Wireless Store</a></li>
+<li><a href="http://www.cameraworld.com/telephones-home-office.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Telephones');" >Telephones</a></li>
+<li><a href="http://www.cameraworld.com/home-security.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Home Security');" >Home Security</a></li>
+<li><a href="http://www.cameraworld.com/musical-instruments-equipment.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Musical Instruments & Equipment');" >Musical Instruments & Equipment</a></li>
+<li><a href="http://www.cameraworld.com/toys-games.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Toys / Games');" >Toys / Games</a></li>
+<li><a href="http://www.cameraworld.com/digital-picture-frames.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Digital Photo Frames');" >Digital Photo Frames</a></li>
+<li><a href="http://www.cameraworld.com/outdoor-living.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Outdoor Living');" >Outdoor Living</a></li>
+<li><a href="http://www.cameraworld.com/home-fitness.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Home Fitness Equipment');" >Home Fitness Equipment</a></li>
+<li><a href="http://www.cameraworld.com/home-lighting.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Home Lighting & Magnifiers');" >Home Lighting & Magnifiers</a></li>
+<li><a href="http://www.cameraworld.com/ceiling-fans.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Ceiling Fans');" >Ceiling Fans</a></li>
+<li><a href="http://www.cameraworld.com/safes.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Personal Safes');" >Personal Safes</a></li>
+<li><a href="http://www.cameraworld.com/personal-travel-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bcihome-office-phones'); trackEvent('Menus', 'Home & Office', 'Personal Travel Accessories');" >Personal Travel Accessories</a></li>
+</ul>
+</li>
+<li class="mainTab tab10"><h2><a href="http://www.cameraworld.com/scrapbooking.htm" onClick="trackEvent('Menus', '20% Off Scrapbooking', '20% Off Scrapbooking');" class="tab">20% Off Scrapbooking</a></h2>
+<ul>
+<li><a href="http://www.cameraworld.com/memory-albums.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Memory Albums & Frames');" >Memory Albums & Frames</a></li>
+<li><a href="http://www.cameraworld.com/die-cutters-and-accessories.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Die Cutters & Accessories');" >Die Cutters & Accessories</a></li>
+<li><a href="http://www.cameraworld.com/cardstock-and-paper.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Scrapbooking Paper & Cardstock');" >Scrapbooking Paper & Cardstock</a></li>
+<li><a href="http://www.cameraworld.com/embellishments.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Embellishments');" >Embellishments</a></li>
+<li><a href="http://www.cameraworld.com/stickers.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Scrapbooking Stickers');" >Scrapbooking Stickers</a></li>
+<li><a href="http://www.cameraworld.com/tools.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Craft Tools');" >Craft Tools</a></li>
+<li><a href="http://www.cameraworld.com/organizers.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Organizers For Scrapbooking & Crafts');" >Organizers For Scrapbooking & Crafts</a></li>
+<li><a href="http://www.cameraworld.com/rubber-stamping.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Stamping, Chalks, & Embossing');" >Stamping, Chalks, & Embossing</a></li>
+<li><a href="http://www.cameraworld.com/digital-scrapbooking.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Digital Scrapbooking');" >Digital Scrapbooking</a></li>
+<li><a href="http://www.cameraworld.com/coordinating-programs.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Coordinating Items');" >Coordinating Items</a></li>
+<li><a href="http://www.cameraworld.com/additional-crafts-materials.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'General Arts & Crafts');" >General Arts & Crafts</a></li>
+<li><a href="http://www.cameraworld.com/wedding-party-planning.htm" onClick="this.href += getValidatedBCT(this.href, '&bct=%3Bciscrapbooking'); trackEvent('Menus', '20% Off Scrapbooking', 'Wedding & Party Planning');" >Wedding & Party Planning</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div id="searchBar">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+<form method="get" name="search" action="http://www.cameraworld.com/webapp/wcs/stores/servlet/SearchView" onSubmit="trackEvent('Search Box', 'Search', document.search.keyword.value);">
+<input type="hidden" name="storeId" value="10151">
+<input type="hidden" name="catalogId" value="10001">
+<input type="hidden" name="langId" value="-1">
+<tr>
+<td style="padding-left: 5px; padding-right: 5px;"><input type="text" name="keyword" maxlength="256" id="searchInput" autocomplete="off"></td>
+<td><input type="image" src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/navigation/09/search09.gif" width="73" height="31" border="0"></td>
+<td id="headerPhoneNumber">Call anytime! <NOBR>1-800-226-3721</NOBR> or Click for <a href="#LiveChat" onClick="newWindow('https://admin.instantservice.com/links/5790/12323', 'no', 'yes', 'no', 'no', 'no', 630, 180); trackEvent('Header', 'Live Chat'); return false;">Live Chat!</a></td>
+</tr>
+</form>
+</table>
+</div>
+<div id="headerPromo"><table width="974" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td><a href="/static/bml/BML25off250.htm"><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/ritzcamera/homepage/spotlight/6moSAC25off250.gif" border="0"></a></td>
+ </tr>
+  </table></div>
+<div>
+<!-- end sidebar -->
+<BR>
+
+<DIV ALIGN="CENTER">
+<A NAME="orderHistory"></A>
+<H1>Where's My Order?</H1><BR><B>Please allow up to one hour for your order status to be updated.<BR><BR>To check the status of an order, please enter:</B><BR><BR>
+</DIV>
+
+<TABLE CELLPADDING="2" CELLSPACING="2" BORDER="0" ALIGN="CENTER">
+<TR>
+<TD VALIGN="TOP">
+<FORM NAME="LOOKUP" ACTION="TrackOrderStatus#orderHistory" METHOD="POST">
+<INPUT TYPE="HIDDEN" NAME="storeId" VALUE="10151">
+<INPUT TYPE="HIDDEN" NAME="catalogId" VALUE="10001">
+<INPUT TYPE="HIDDEN" NAME="langId" VALUE="-1">
+<TABLE CELLPADDING="2" CELLSPACING="0" BORDER="0">
+<TR><TD ALIGN="RIGHT"><B>E-Mail:</B></TD><TD><INPUT TYPE="TEXT" NAME="email" SIZE="20" MAXLENGTH="256"></TD></TR>
+<TR><TD ALIGN="RIGHT"><B>Zip Code:</B></TD><TD><INPUT TYPE="TEXT" NAME="zipCode" SIZE="20" MAXLENGTH="40"></TD></TR>
+<TR><TD></TD><TD ALIGN="CENTER"><INPUT TYPE="IMAGE" SRC="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/ritzcamera/buttons/retrieveorderstatus.gif" WIDTH="122" HEIGHT="18" BORDER="0"></TD></TR>
+
+</TABLE>
+</FORM>
+</TD>
+<TD VALIGN="TOP"><BR><BR>&nbsp;&nbsp;<B>OR</B>&nbsp;&nbsp;</TD>
+<TD VALIGN="TOP">
+<FORM NAME="OrderStatus" ACTION="TrackOrderStatus" METHOD="POST" onSubmit="return validate()">
+<INPUT TYPE="HIDDEN" NAME="storeId" VALUE="10151">
+<INPUT TYPE="HIDDEN" NAME="catalogId" VALUE="10001">
+<INPUT TYPE="HIDDEN" NAME="langId" VALUE="-1">
+<TABLE CELLPADDING="2" CELLSPACING="2" BORDER="0">
+<TR><TD ALIGN="RIGHT"><B>Order Number:</B></TD><TD><INPUT TYPE="TEXTBOX" NAME="orderId" MAXLENGTH="254"></TD></TR>
+<TR><TD ALIGN="RIGHT"><B>Last Name:</B></TD><TD><INPUT TYPE="TEXTBOX" NAME="lastName" MAXLENGTH="25"></TD></TR>
+
+<TR><TD COLSPAN="2" ALIGN="RIGHT"><B>This order number is from:</B></TD></TR>
+<TR><TD ALIGN="RIGHT"><INPUT TYPE="RADIO" NAME="type" VALUE="" CHECKED></TD><TD><A HREF="#void" onClick="document.OrderStatus.type[0].checked=true; return false;">CameraWorld.com</A></TD></TR>
+<TR><TD ALIGN="RIGHT"><INPUT TYPE="RADIO" NAME="type" VALUE="GOO"></TD><TD><A HREF="#void" onClick="document.OrderStatus.type[1].checked=true; return false;">Google Checkout</A></TD></TR>
+<TR><TD></TD><TD ALIGN="CENTER"><INPUT TYPE="IMAGE" SRC="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/ritzcamera/buttons/retrieveorderstatus.gif" WIDTH="122" HEIGHT="18" BORDER="0"></TD></TR>
+</TABLE>
+</FORM>
+</TD>
+</TR>
+</TABLE>
+<div align="center"><b>International Orders:</b> <a href="TrackOrderStatus?storeId=10151&catalogId=10001&langId=-1&international=true">click here</a>.</div><!-- start footer --><table width="100%" border="0" cellpadding="0" cellspacing="0" align="center"><tr><td>  	  
+<table width="100%" border="0" cellpadding="0" cellspacing="2" align="center"><tr><td><div align="center"></div></td></tr></table>
+</td></tr></table>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr bgcolor="#006699"> 
+    <td>&nbsp;&nbsp;&nbsp;</td>
+    <td width="18%"><strong><font size="1" face="Verdana, Arial, Helvetica, sans-serif">
+	<a href="/help/Why+Shop+Here+RC.htm" onClick="pageTracker._trackPageview('Why Shop Here Site Footer');">
+    <font color="#FFFFFF">Why Shop Here</font></a></font></strong></td>
+    <td><strong><font size="1">&nbsp;&nbsp;</font></strong></td>
+    <TD STYLE="width: 2%; padding: 1px; vertical-align: top; border-right: solid; border-right-color: #FFFFFF; border-right-width: 1px;"><strong><font size="1">&nbsp;</font></strong></td>
+    <td><strong><font size="1">&nbsp;&nbsp;&nbsp;</font></strong></td>
+    <td width="18%"><strong><font size="1" face="Verdana, Arial, Helvetica, sans-serif">
+	<a href="/help/Customer+Services+Page+RC.htm" onClick="pageTracker._trackPageview('Customer Service Site Footer');"><font color="#FFFFFF">Customer Services</font></a></font></strong></td>
+    <td><strong><font size="1">&nbsp;&nbsp;&nbsp;</font></strong></td>
+    <TD STYLE="width: 2%; padding: 1px; vertical-align: top; border-right: solid; border-right-color: #FFFFFF; border-right-width: 1px;"><strong><font size="1">&nbsp;</font></strong></td>
+    <td><strong><font size="1">&nbsp;&nbsp;</font></strong></td>
+    <td width="18%"><strong><font size="1" face="Verdana, Arial, Helvetica, sans-serif">
+	<a href="/help/Company+Services+CW.htm" onClick="pageTracker._trackPageview('Company Service Site Footer');"><font color="#FFFFFF">Company Services</font></a></font></strong></td>
+    <td><strong><font size="1">&nbsp;&nbsp;</font></strong></td>
+    <TD STYLE="width: 2%; padding: 1px; vertical-align: top; border-right: solid; border-right-color: #FFFFFF; border-right-width: 1px;"><strong><font size="1">&nbsp;</font></strong></td>
+    <td><strong><font size="1">&nbsp;&nbsp;&nbsp;</font></strong></td>
+    <td width="18%"><strong><font size="1" face="Verdana, Arial, Helvetica, sans-serif">
+	<a href="/help/Just+For+Fun+RC.htm" onClick="pageTracker._trackPageview('Just for Fun Site Footer');">
+    <font color="#FFFFFF">Just for FUN</font></a></font></strong></td>
+    <td><strong><font size="1">&nbsp;&nbsp;</font></strong></td>
+    <TD STYLE="width: 2%; padding: 1px; vertical-align: top; border-right: solid; border-right-color: #FFFFFF; border-right-width: 1px;"><strong><font size="1">&nbsp;</font></strong></td>
+    <td><strong><font size="1">&nbsp;&nbsp;&nbsp;</font></strong></td>
+    <td width="18%"><strong><font size="1" face="Verdana, Arial, Helvetica, sans-serif">
+	<a href="/help/Featured+Partners+Page+RC.htm" onClick="pageTracker._trackPageview('Featured Partners Site Footer');"><font color="#FFFFFF">Featured Partners</font></a></font></strong></td>
+    <td>&nbsp;&nbsp;</td>
+  </tr>
+</table><script src="http://cts.channelintelligence.com/11332_landing.js"></script>
+<script type="text/javascript">var lc_aid;</script>
+<script type="text/javascript" src="http://www.linkconnector.com/member/JS/traffic_link_client.php?mid=49813&cid=4543"></script>
+<script type="text/javascript">
+	if (lc_aid > "") {
+		var exdate = new Date();
+		exdate.setTime(exdate.getTime() + (30*24*60*60*1000));
+		document.cookie="source=LCNL01; expires=" + exdate.toUTCString() + "; path=/";
+		document.cookie="sourcecode=LCNL01; path=/";
+	}
+</script>
+<script type="text/javascript" src="http://px.owneriq.net/anst/s/rtzwor.js"></script>
+<script type="text/javascript">
+oiq_doTag();
+</script>
+
+<div id="footer">
+<BR>
+<table align="center" cellpadding="5" cellspacing="10"><tr>
+    <td><a href="http://www.facebook.com/photo.php?pid=856590&id=1294858360#!/CameraWorlds?ref=ts" target="_blank"><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/general/facebook.gif" width="121" height="38" border="0"></a><a href="http://twitter.com/CameraWorldcom" target="_blank"><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/general/twitter.gif" width="122" height="38" border="0"></a></td>
+    <td><img src="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/general/verticleline.gif" width="1" height="60"></td>
+<td>
+<script language="JavaScript" src="http://www.trustlogo.com/trustlogo/javascript/trustlogo.js" type="text/javascript">
+</script>
+
+<TABLE BORDER="0" ALIGN="CENTER" CELLPADDING="2" CELLSPACING="2">
+  <TR> 
+    <TD><table align="center">
+        <tr align="center" valign="bottom"> 
+          <td align="center" valign="bottom"> 
+            <!--
+TrustLogo Html Builder Code:
+Shows the logo at URL http://www.ritzcamera.com/graphics/partners/secure_site4.gif
+Logo type is  ("SC4")
+Not Floating
+//-->
+            <a href="http://www.instantssl.com" id="comodoTL">SSL</a> <script type="text/javascript">TrustLogo("http://www.ritzcamera.com/graphics/partners/secure_site4.gif", "SC4", "none");</script> 
+            <IMG SRC="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/clear.gif" WIDTH="6" HEIGHT="1"> </td>
+<td>
+            
+            <!-- BEGIN: BizRate Medal (125x73 pixels) -->
+            <a href="http://www.bizrate.com/ratings_guide/cust_reviews__mid--18714.html" target="_blank"> 
+            <img src="http://medals.bizrate.com/medals/dynamic/18714_medal.gif" alt="BizRate Customer Certified (GOLD) Site - CameraWorld.com Reviews at Bizrate" width="125" height="73" align="top" border="0" ></a> 
+            <!-- END: BizRate Medal (125x73 pixels) -->
+<IMG SRC="http://a1672.g.akamai.net/7/1672/116/20110301/www.ritzcamera.com/graphics/clear.gif" WIDTH="6" HEIGHT="1"> 
+
+</td>
+
+
+
+        </tr>
+      </table></TD>
+  </TR>
+</TABLE>
+</td></tr></table>
+<a href="http://www.cameraworld.com/sitemap.htm" onClick="trackEvent('Footer', 'Site Map');">Site Map</A>
+&nbsp;|&nbsp;
+<a href="http://www.cameraworld.com/help/" onClick="trackEvent('Footer', 'Help');" rel="nofollow">Help</A>
+&nbsp;|&nbsp;
+<a href="http://www.cameraworld.com/webapp/wcs/stores/servlet/TrackOrderStatus?storeId=10151&catalogId=10001&langId=-1" onClick="trackEvent('Footer', 'Order Status');" rel="nofollow">Order Status</A>
+&nbsp;|&nbsp;
+<a href="http://www.cameraworld.com/storelocator/" onClick="trackEvent('Footer', 'Store Locator');" rel="nofollow">Store Locator</A>
+&nbsp;|&nbsp;
+<a href="http://www.ritzinteractive.com" onClick="trackEvent('Footer', 'About Us'); trackPageview('ritzinteractive.com');" target="_blank">About Us</A>
+&nbsp;|&nbsp;
+<a href="http://www.cameraworld.com/" onClick="trackEvent('Footer', 'Home');">Home</A>
+&nbsp;|&nbsp;
+<a href="http://www.cameraworld.com/compact-digital-cameras.htm" onClick="trackEvent('Footer', 'Point and Shoot Digital Cameras');">Point and Shoot Digital Cameras</A>
+&nbsp;|&nbsp;
+<a href="http://ritzpix.com/net/Referral.aspx?referralID=cameraworld" onClick="trackEvent('Footer', 'Digital Photo Printing'); trackPageview('ritzpix.com');" target="_blank">Digital Photo Printing</A>
+&nbsp;|&nbsp;
+<a href="http://www.scrapbookingalley.com/" onClick="trackEvent('Footer', 'Scrapbooking'); trackPageview('scrapbookingalley.com');" target="_blank">Scrapbooking</A>
+&nbsp;|&nbsp;
+<a href="http://www.flipflopshops.com/" onClick="trackEvent('Footer', 'Flip Flops'); trackPageview('flipflopshops.com');" target="_blank">Flip Flops</A>
+&nbsp;|&nbsp;
+<a href="http://www.cameraworld.com/gift-certificates.htm" onClick="trackEvent('Footer', 'Gift Cards');">Gift Cards</a><br />
+<a href="http://www.cameraworld.com/help/privacy/Privacy+Security.htm" onClick="trackEvent('Footer', 'Privacy Policy');" rel="nofollow">Privacy Policy</a>
+&nbsp;|&nbsp;
+<a href="http://www.cameraworld.com/help/Legal+Notices.htm" onClick="trackEvent('Footer', 'Terms of Use');" rel="nofollow">Terms of Use</a>
+&nbsp;|&nbsp;
+<a href="http://www.ritzinteractive.com/" onClick="trackEvent('Footer', 'Ritz Interactive'); trackPageview('ritzinteractive.com');" target="_blank">&copy;2002-2011 Ritz Interactive, Inc.</a><br />
+</div>
+
+</div>
+</div>
+
+<script type="text/javascript">
+	displayIntlPricing();
+</script>
+
+</BODY>
+</HTML>

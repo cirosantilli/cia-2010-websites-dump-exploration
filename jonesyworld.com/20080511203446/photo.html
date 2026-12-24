@@ -1,0 +1,240 @@
+<html>
+<head>
+<title>Jonesy's Photo Gallery</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<!-- ImageReady Preload Script (photo800.psd) -->
+<script type="text/javascript">
+<!--
+
+function newImage(arg) {
+	if (document.images) {
+		rslt = new Image();
+		rslt.src = arg;
+		return rslt;
+	}
+}
+
+function changeImages() {
+	if (document.images && (preloadFlag == true)) {
+		for (var i=0; i<changeImages.arguments.length; i+=2) {
+			document[changeImages.arguments[i]].src = changeImages.arguments[i+1];
+		}
+	}
+}
+
+var preloadFlag = false;
+function preloadImages() {
+	if (document.images) {
+		main1_home_over = newImage("images/main1-home_over.jpg");
+		main2_home_over = newImage("images/main2-home_over.jpg");
+		home_over = newImage("images/home-over.jpg");
+		about_over = newImage("images/about-over.jpg");
+		gallery_over = newImage("images/gallery-over.jpg");
+		contact_gallery_over = newImage("images/contact-gallery_over.jpg");
+		contact_over = newImage("images/contact-over.jpg");
+		main3_contact_over = newImage("images/main3-contact_over.jpg");
+		preloadFlag = true;
+	}
+}
+
+// -->
+</script>
+<!-- End Preload Script -->
+<style type="text/css">
+<!--
+body,td,th {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFFFFF;
+}
+BODY {
+	scrollbar-face-color:#63695F;
+	scrollbar-highlight-color:#8C9284;
+	scrollbar-3dlight-color:#5A6056;
+	scrollbar-darkshadow-color:#262823;
+	scrollbar-shadow-color:#40453E;
+	scrollbar-arrow-color:#7E8476;
+	scrollbar-track-color:#40453E;
+	background-color: #41463F;
+	margin-left: 60px;
+	margin-top: 20px;
+	margin-right: 0px;
+	margin-bottom: 10px;
+}
+input { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10 px; color: #56524A; text-decoration: none; background-color: #747A6E; border-color: black black black; border-style: outset; border-top-width: 1 px; border-right-width: 1 px; border-bottom-width:  1 px; border-left-width: 1 px
+}
+a:link {
+	color: #CCCCCC;
+	text-decoration: underline;
+}
+a:visited {
+	text-decoration: underline;
+	color: #666666;
+}
+a:hover {
+	text-decoration: none;
+	color: #FFFFFF;
+}
+a:active {
+	text-decoration: underline;
+	color: #333333;
+}
+h2 {
+	font-size: large;
+	color: #9DA598;
+	text-decoration: underline;
+}
+h3 {
+	font-size: medium;
+	color: #9DA598;
+	text-decoration: underline;
+}
+.style4 {font-size: 8px}
+-->
+</style></head>
+<body onLoad="preloadImages();">
+<!-- ImageReady Slices (photo800.psd) -->
+<table id="Table_01" width="801" height="681" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td rowspan="9">
+			<img name="main1" src="images/main1.jpg" width="205" height="256" alt=""></td>
+		<td>
+			<img name="main2" src="images/main2.jpg" width="85" height="59" alt=""></td>
+		<td colspan="4" rowspan="4">
+			<img src="images/main5.jpg" width="510" height="108" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="59" alt=""></td>
+	</tr>
+	<tr>
+		<td>
+			<a href="index.html"
+				onmouseover="window.status='home'; changeImages('main1', 'images/main1-home_over.jpg', 'main2', 'images/main2-home_over.jpg', 'home', 'images/home-over.jpg'); return true;"
+				onmouseout="window.status=''; changeImages('main1', 'images/main1.jpg', 'main2', 'images/main2.jpg', 'home', 'images/home.jpg'); return true;"
+				onmousedown="changeImages('main1', 'images/main1-home_over.jpg', 'main2', 'images/main2-home_over.jpg', 'home', 'images/home-over.jpg'); return true;"
+				onmouseup="changeImages('main1', 'images/main1-home_over.jpg', 'main2', 'images/main2-home_over.jpg', 'home', 'images/home-over.jpg'); return true;">
+				<img name="home" src="images/home.jpg" width="85" height="17" border="0" alt="home"></a></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="17" alt=""></td>
+	</tr>
+	<tr>
+		<td>
+			<a href="music.html"
+				onmouseover="window.status='about'; changeImages('about', 'images/about-over.jpg'); return true;"
+				onmouseout="window.status=''; changeImages('about', 'images/about.jpg'); return true;"
+				onmousedown="changeImages('about', 'images/about-over.jpg'); return true;"
+				onmouseup="changeImages('about', 'images/about-over.jpg'); return true;">
+				<img name="about" src="images/about.jpg" width="85" height="21" border="0" alt="Music"></a></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="21" alt=""></td>
+	</tr>
+	<tr>
+		<td rowspan="2">
+			<a href="photo.html"
+				onmouseover="window.status='gallery'; changeImages('gallery', 'images/gallery-over.jpg', 'contact', 'images/contact-gallery_over.jpg'); return true;"
+				onmouseout="window.status=''; changeImages('gallery', 'images/gallery.jpg', 'contact', 'images/contact.jpg'); return true;"
+				onmousedown="changeImages('gallery', 'images/gallery-over.jpg', 'contact', 'images/contact-gallery_over.jpg'); return true;"
+				onmouseup="changeImages('gallery', 'images/gallery-over.jpg', 'contact', 'images/contact-gallery_over.jpg'); return true;">
+				<img name="gallery" src="images/gallery.jpg" width="85" height="21" border="0" alt="Photo"></a></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="11" alt=""></td>
+	</tr>
+	<tr>
+		<td rowspan="4">
+			<img src="images/main4.jpg" width="33" height="147" alt=""></td>
+		<td colspan="2" rowspan="3" background="images/wel1.jpg"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="40">&nbsp;</td>
+          </tr>
+          <tr>
+            <td><form action="/hushhush/login.php" method="post" name="login" target="_blank" id="login">
+			  <div align="center">
+			    <input type="submit" name="Submit" value="Praise Service log in">
+		        </div>
+            </form>            </td>
+          </tr>
+        </table></td>
+		<td rowspan="3">
+			<img src="images/wel3.jpg" width="214" height="146" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="10" alt=""></td>
+	</tr>
+	<tr>
+		<td><a href="realtime.html"
+				onMouseOver="window.status='contact'; changeImages('contact', 'images/contact-over.jpg', 'main3', 'images/main3-contact_over.jpg'); return true;"
+				onMouseOut="window.status=''; changeImages('contact', 'images/contact.jpg', 'main3', 'images/main3.jpg'); return true;"
+				onMouseDown="changeImages('contact', 'images/contact-over.jpg', 'main3', 'images/main3-contact_over.jpg'); return true;"
+				onMouseUp="changeImages('contact', 'images/contact-over.jpg', 'main3', 'images/main3-contact_over.jpg'); return true;"><img name="contact" src="images/contact.jpg" width="85" height="19" border="0" alt="Real Time"></a></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="19" alt=""></td>
+	</tr>
+	<tr>
+		<td rowspan="2">
+			<img name="main3" src="images/main3.jpg" width="85" height="118" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="117" alt=""></td>
+	</tr>
+	<tr>
+	  <td colspan="3" rowspan="3" background="images/photo800_12.jpg"><iframe src="http://www.jonesyworld.com/photos" name="iframe" width="425" marginwidth="0" height="320" marginheight="0" scrolling="auto" id="iframe" style="position:absolute; left: 384px; top: 258px; visibility: visible; background-image: url(images/photo800_12.jpg); layer-background-image: url(images/photo800_12.jpg); border: 1px none #000000; height: 307px; width: 475px;">For browsers that do not display iframes, go to <a href="http://www.jonesyworld.com/photos">http://www.jonesyworld.com/photos</a></iframe></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="1" alt=""></td>
+	</tr>
+	<tr>
+		<td colspan="2" rowspan="2">
+			<img src="images/photo800_13.jpg" width="118" height="335" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="1" alt=""></td>
+	</tr>
+	<tr>
+		<td>
+			<img src="images/photo800_14.jpg" width="205" height="334" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="334" alt=""></td>
+	</tr>
+	<tr>
+		<td colspan="4">
+			<img src="images/down.jpg" width="324" height="21" alt=""></td>
+		<td colspan="2" background="images/photo800_16.jpg">&nbsp;</td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="21" alt=""></td>
+	</tr>
+	<tr>
+		<td colspan="6" valign="top" background="images/b_links.jpg"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          
+          <tr>
+            <td valign="bottom"><img src="images/spacer.gif" width="1" height="1">&copy; 2005-2007
+              JonesyWorld.com </td>
+            <td><div align="center">
+              <h2>Links</h2>
+            </div></td>
+            <td>&nbsp;</td>
+          </tr>
+          <tr>
+            <td width="37%"><div align="center"><span class="style4">designed based by <a href="http://www.templatesbox.com" target="_blank">Templatesbox</a></span></div></td>
+            <td width="39%"><div align="center"><a href="index.html">Home</a> | <a href="music.html">Music</a> | <a href="realtime.html">Real
+            Time</a> | <a href="hushhush">Praise Service </a></div></td>
+            <td width="24%">&nbsp;</td>
+          </tr>
+          
+        </table></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="69" alt=""></td>
+	</tr>
+	<tr>
+		<td>
+			<img src="images/spacer.gif" width="205" height="1" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="85" height="1" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="33" height="1" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="1" height="1" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="262" height="1" alt=""></td>
+		<td>
+			<img src="images/spacer.gif" width="214" height="1" alt=""></td>
+		<td></td>
+	</tr>
+</table>
+<!-- End ImageReady Slices -->
+</body>
+</html>

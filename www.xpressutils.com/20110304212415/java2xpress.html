@@ -1,0 +1,821 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+<meta http-equiv="Content-Language" content="en" />
+<meta name="author" content="XpressUtils.com" />
+<meta name="description" content="Helping Identity Management professionals to improve their day-to-day productivity, work better and faster with Xpress - The business process language for Sun IDM. Use utilities like Java2Xpress, Articles / Forum, Import-All, Task-Validator, Xpress-Bugs, Config-Editor and more" />
+<meta name="keywords" content="Java2Xpress - Convert Java code to Xpress WF_ACTION_ERROR Password Policy Access Manager Active Directory UserForm Sun Identity Management Self Service com.waveset.ui.PageNavigation Import XML Resource Adapter" />
+
+<title>
+	
+			XpressUtils - Java2Xpress - Convert Java code to Xpress</title>
+
+<link rel="stylesheet" type="text/css" href="css/styles.css" />
+<link rel="stylesheet" type="text/css" href="css/round_tables.css" />
+
+<!-- javascript for typing-text -->
+<script type="text/javascript" src="js/typing_text/typing_text.js"></script>
+<script type="text/javascript" src="js/typing_text/typing_text_init.js"></script>
+
+<!-- javascript for ajax calls -->
+<script type="text/javascript" src="js/ajax/ajax_core.js"></script>
+
+<!-- javascript for ajax calls related to comments, polls -->
+<script type="text/javascript" src="js/comments/comments.js"></script>
+<script type="text/javascript" src="js/polls/polls.js"></script>
+
+<!-- stylesheets and javascript for modal messages -->
+<link rel="stylesheet" href="css/modal-message/modal-message.css" type="text/css" />
+<script type="text/javascript" src="js/modal-message/ajax.js"></script>
+<script type="text/javascript" src="js/modal-message/modal-message.js"></script>
+<script type="text/javascript" src="js/modal-message/ajax-dynamic-content.js"></script>
+<script type="text/javascript" src="js/modal-message/modal_message_init.js"></script>
+
+<!-- stylesheets and javascript for lightbox (image viewer) -->
+<script type="text/javascript" src="js/lightbox/prototype.js"></script>
+<script type="text/javascript" src="js/lightbox/scriptaculous.js?load=effects"></script>
+<script type="text/javascript" src="js/lightbox/lightbox.js"></script>
+<link rel="stylesheet" href="css/lightbox/lightbox.css" type="text/css" media="screen" />
+
+<!-- javascript for miscellaneous use -->
+<script type="text/javascript" src="js/misc/misc.js"></script>
+<script type="text/javascript" src="js/misc/round_tables.js"></script>
+
+</head>
+
+
+<body> <table align="center" border="0" cellpadding="0" cellspacing="0">
+
+	<tr style="background-color:#CCCCCC;">
+	<td width="30" style="background-image:url('/images/common/header-left-outer.jpg'); background-repeat:no-repeat;">&nbsp;</td>
+	<td width="12" style="background-image:url('/images/common/header-left-inner.jpg'); background-repeat:no-repeat;">&nbsp;</td>
+	<td width="916" height="127" style="background-image:url('/images/common/header-center.jpg');">
+		<table width="100%" height="127" border="0" cellspacing="0" cellpadding="0">
+			<tr>
+				<td width="100%">
+					<a href="/"><img src="/images/xpressutils-logo.jpg" style="position:relative; left:-2px; top:39px;" alt="XpressUtils - Helping Sun Identity Management Professionals" /></a>
+				</td>
+
+				</tr>
+		</table>
+	</td>
+	<td width="11" style="background-image:url('/images/common/header-right-inner.jpg'); background-repeat:no-repeat;">&nbsp;</td>
+	<td width="30" style="background-image:url('/images/common/header-right-outer.jpg'); background-repeat:no-repeat;">&nbsp;</td>
+</tr>
+<!-- Body -->
+	<tr>
+		<td width="30" style="background-image: url('/images/common/content-left.jpg');">&nbsp;</td>
+		<td colspan="3">
+			<table border="0" width="940" cellpadding="0" cellspacing="0" style="background: #FFFFFF;">
+
+				<!-- Top Menu -->
+				<tr>
+					<td colspan="2">
+						<!-- Top Menu -->
+<div id="top-menu">
+<ul>
+	<li id="current" ><a href="/">Home</a></li>
+	<li  ><a href="/services.html">Services</a></li>
+	<li  ><a href="/help.html">Help</a></li>
+	<li  ><a href="/about-us.html">About us</a></li>
+</ul>
+</div>
+</td>
+				</tr>
+
+				<tr>
+					<!-- Side bar -->
+					<td>
+						<table width="200">
+							<!-- Utilities -->
+<tr>
+	<td class="heading_bar">Utilities</td>
+</tr>
+<tr>
+	<td class="left-box">
+		<ul class="sidemenu">
+			<li class="current">
+				<a href="/java2xpress.html">Java2Xpress</a>
+			</li>
+			<li >
+				<a href="/import-all.html">Import-All</a>
+			</li>
+			<li >
+				<a href="/task-validator.html">Task-Validator</a>
+			</li>
+			<li >
+				<a href="/xpress-bugs.html">Xpress Bugs</a>
+			</li>
+			<li >
+				<a href="/config-editor.html">Config-Editor</a>
+			</li>
+			<li >
+				<a href="/rule-tester.html">Rule-Tester</a>
+			</li>
+			<li >
+				<table width="100%" cellpadding="0" cellspacing="0">
+					<tr>
+						<td>
+							<a href="/handy-tools.html">Handy Tools</a>
+						</td>
+						<td align="right" style="color:red; font-weight:bold;">
+							<label title="RegExp-Test, now with hints on test-failures!">-- Updated!</label>
+						</td>
+					</tr>
+				</table>
+			</li>
+		</ul>
+	</td>
+</tr>
+<!-- Other Interests -->
+<tr>
+	<td class="heading_bar">Tech Talk</td>
+</tr>
+<tr>
+	<td class="left-box">
+		<ul class="sidemenu">
+			<li >
+				<a href="/articles.html">Articles / Forum</a>
+			</li>
+			<li >
+				<a href="/news.html">IDM News</a>
+			</li>
+			<li >
+				<a href="/tutorials.html">Video Tutorials</a>
+			</li>
+			</ul>
+	</td>
+</tr>
+<!-- Tip of the day -->
+<tr>
+	<td class="heading_bar">Tip of the day</td>
+</tr>
+<tr>
+	<td class="left-box">
+		Rules for similar functionality should be grouped into RuleLibraries.<font class="fine_print"><br/><br/></font>
+	</td>
+</tr>
+<!-- Current Poll -->
+	<tr>
+		<td class="heading_bar">
+			
+					Current Poll
+				</td>
+	</tr>
+	<tr>
+		<td class="left-box">
+			Is your organization willing/planning to move to <a href="http://blogs.oracle.com/idtone/2009/06/role_of_identity_management_in_1.html" target="_blank">Identity Management in the cloud</a>?<br/><br/>
+			
+			<table width="100%" cellpadding="0" cellspacing="0">
+			<tr>
+					<td><input type="radio" value="1" name="poll_10" /></td>
+					<td>We have already moved</td>
+				</tr>
+			<tr>
+					<td><input type="radio" value="2" name="poll_10" /></td>
+					<td>Yes, we are planning to</td>
+				</tr>
+			<tr>
+					<td><input type="radio" value="3" name="poll_10" /></td>
+					<td>May be, after a ROI analysis</td>
+				</tr>
+			<tr>
+					<td><input type="radio" value="4" name="poll_10" /></td>
+					<td>Certainly not!</td>
+				</tr>
+			<tr>
+					<td><input type="radio" value="5" name="poll_10" /></td>
+					<td>We are not yet sure</td>
+				</tr>
+			</table>
+
+			
+			<p>
+				Comments:
+				<br/><input type="text" id="pollComment_10" name="pollComment_10" size="25" maxlength="200" />
+			</p>
+			<div id="div_process_pollResponse_response_10">
+				<input type="button" id="cmd_submit_pollResponse" name="cmd_submit_pollResponse" value="Submit" onclick="javascript: processPollResponse_SendRequest('Submit', 10, getRadioValue(document.getElementsByName('poll_10')), document.getElementById('pollComment_10').value, 'jFWVKsmBNo6JwQfUYfNwymZQuLh88Q==');" />
+			</div>
+		</td>
+	</tr>
+	
+	<tr>
+		<td>
+			<a href="polls.html"><font class="tooltip_box">View previous poll results</font></a>
+		</td>
+	</tr>
+
+<!-- Ads -->
+<tr><td>
+		<hr width="100%" />
+	</td></tr>
+	<tr><td>
+			<script type="text/javascript"><!--
+google_ad_client = "pub-4899471174423374";
+/* 120x600, created 7/19/08 */
+google_ad_slot = "5699932101";
+google_ad_width = 120;
+google_ad_height = 600;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td></tr>
+	</table>
+					</td>
+
+					
+					<!-- Content -->
+					<td>
+						<table border="0" width="100%" cellpadding="0" cellspacing="0">
+			
+							<tr>
+									<td>
+										<span class="adbriteinline"> <!-- javascript for java2xpress -->
+<script type="text/javascript" src="js/java2xpress/java2xpress.js"></script>
+
+<table width="100%">
+	<tr>
+		<td colspan="3">
+			<table width="100%">
+			<tr>
+				<td>
+					<h3>Java2Xpress - Convert Java code to Xpress</h3>
+					<table border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td>
+			<ul>
+				<li>Are you an Identity Management professional?</li>
+				<li>Have you been a Java programmer and now coding in Xpress - Sun
+				Identity Manager's Business process language?</li>
+				<li>Ever wondered how you could code faster in Xpress?</li>
+				<li>Do you plan to port your existing Identity
+				Management system to Sun IDM?</li>
+			</ul>
+		</td>
+		<td width="160">
+			<font color="red">We have a downloadable exe for you too!</font>
+			<font class="fine_print">(for Windows OS only)<br/><br/></font>
+
+			<a href="javascript:void(0);" class="no_underline" title="Download Java2Xpress" 
+				onclick="javascript: downloadDialogWithDetails('java2xpress-download.html', 'Java2Xpress', 0, 0, 0);">
+				<img src="images/misc/download.jpg" alt="Download Java2Xpress" />
+				&nbsp;<b>Download now!</b>
+			</a>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			If you answer yes to any of the above questions, you would find Java2Xpress a breeze to work with.
+			Java2Xpress is a utility that would be loved by java programmers. 
+			Code in Java and get the equivalent code in Xpress = <b>Java to Xpress</b>!
+		</td>
+	</tr>
+	</table>
+<p>
+					<table>
+						<tr>
+						<td>
+							Find out for yourself! Use the menu bar below to perform various actions. 
+							If you have any questions, comments or feedback, please use the form <a href="#submit_comment">below</a> or feel free to <a href="/contact-us.html">contact us</a>.
+						</td>
+						<td class="small_print">
+							<a href="/help-java2xpress.html" title="FAQ's">
+								<img src="/images/common/faq.jpg" alt="FAQ's" title="FAQ's" />
+								<br/>FAQ's
+							</a>
+						</td>
+					</table>
+					</p>
+				</td>
+			</tr>
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="3">
+			<a name="java2xpress_menu"></a>
+
+			<table border="0" width="100%" cellpadding="0" cellspacing="0">
+<tr>
+	<td>
+	<!-- javascript for menubar -->
+	<script type="text/javascript" src="js/menu_bar/menu_bar.js"></script>
+	<script type="text/javascript" src="js/menu_bar/menu_bar_init.js"></script>
+
+	<ul id="menuBar_Java2Xpress">
+		<li id="5000"><a href="#">File</a>
+		<ul width="150">
+			<li id="500001"><a href="java2xpress.html?new_project=true" title="Start a new conversion">New Conversion</a></li>
+
+			<li id="500003" itemtype="separator"></li>
+			<li id="500004" title="Select and open a java file from your computer" itemicon="images/java2xpress/open.gif"><a href="javascript:openFileDialog('formMain', 'open-java-file.html', 'fileOpen');">Open File</a></li>
+			<li id="500005" title="Save Java code on your computer" itemicon="images/java2xpress/disk.gif"><a href="javascript:submitForm('formMain', 'JavaFile.java');">Save Java code</a></li>
+			<li id="500006" title="Save Xpress code on your computer" itemicon="images/java2xpress/disk.gif"><a href="javascript:submitForm('formMain', 'XmlFile.xml');">Save Xpress code</a></li>
+
+			<li id="500008" itemtype="separator"></li>
+			<li id="500009"><a href="java2xpress.html" title="Go to Java2Xpress Home">Java2Xpress Home</a></li>
+		</ul>
+		</li>
+
+		<li id="5001"><a href="#">Java</a>
+		<ul width="150">
+			<li id="500104" title="Load java code templates"><a href="#">Load Template</a>
+			<ul width="150">
+				<li id="50010401"><a href="java2xpress.html?load_template=if">If block</a></li>
+				<li id="50010402"><a href="java2xpress.html?load_template=while">While loop</a></li>
+				<li id="50010403"><a href="java2xpress.html?load_template=for">For loop</a></li>
+			</ul>
+			</li>
+			<li id="500105" title="Load sample java code"><a href="#">Load Sample</a>
+			<ul width="150">
+				<li id="50010501"><a href="java2xpress.html?load_sample=helloworld">Hello world!</a></li>
+				<li id="50010502"><a href="java2xpress.html?load_sample=fibonacci">Fibonacci series</a></li>
+			</ul>
+			</li>
+		</ul>
+		</li>
+
+		<li id="5002"><a href="#">Xpress</a>
+		<ul width="200">
+			<li id="500201" title="Convert Java to Xpress"><a href="javascript: return java2xpress_submit(formMain);">Convert Java to Xpress</a></li>
+		</ul>
+		</li>
+
+		<li id="5004"><a href="#">Help</a>
+		<ul width="160">
+			<li id="500401"><a href="help.html">Help</a></li>
+			<li id="500405"><a href="java2xpress-features.html">Supported features</a></li>
+			<li id="500402"><a href="articles.html">Articles / Forums</a></li>
+
+			<li id="500406" itemtype="separator"></li>
+			<li id="500407"><a href="/contact-us.html">Contact us</a></li>
+		</ul>
+		</li>
+	</ul>
+	
+	
+	<div id="div_menuBar_Java2Xpress"></div>
+	<script type="text/javascript">
+		<!--
+			initMenubar('menuBar_Java2Xpress');
+		-->
+	</script>
+	</td>
+</tr>
+</table>
+</td>
+	</tr>
+	<tr>
+		<td>
+			<form id="formMain" name="formMain" action="java2xpress.html#java2xpress_menu" method="post">
+			<table width="100%">
+			<tr>
+				<td valign="top" width="100%">
+					<div id="javaCode" name="javaCode" style="width:100%; height:260px; border:1px solid; border-style: inset inset;">
+								
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="../../css/styles.css">
+</head>
+<body>
+	<table>
+		<tr>
+			<td>
+				<h3><u>Java input</u></h3>		
+				<p>
+					Please write any code-snippet in Java language here. <br/>
+					To calculate an equivalent code in Xpress, click on the <input type="button" value="Convert" disabled="disabled" /> button below (or use the menubar).
+					<br/><br/>
+					To begin, click on the File menu -> 
+					<a href="java2xpress.html?new_project=true#java2xpress_menu" target="_top">New Conversion</a> in the menubar above.
+					<br/>
+					To load a sample or template of code or perform other tasks, click on the menubar above. 
+					<br/><b>Happy coding!!</b>
+					<br/><br/>
+					<a href="/java2xpress-features.html" target="_top">Supported features</a> <br/>
+					<a href="/java2xpress-features.html#restrictions" target="_top">Java2Xpress restrictions</a> <br/>
+					<a href="help.html#java2xpress" target="_top">Help</a> <br/>
+				</p>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>
+</div>
+						</td>
+			</tr>
+			<tr>
+				<td width="4%" align="center">
+					<script type="text/javascript">
+					<!-- 
+						function java2xpress_submit(formMain) {
+
+							if (formMain.javaCode.value.length > 3600 || navigator.userAgent.indexOf('MSIE')>=0) { 
+								formMain.action='java2xpress.html#java2xpress_menu'; 
+								formMain.target='_self'; 
+								formMain.targetContentType.value=''; 
+								formMain.colorXml.value='true'; 
+								return true;
+
+							} else { 
+								java2xpressSource_SendRequest(formMain.javaCode.value);
+								return false;
+							}
+						}
+					-->
+					</script>
+					<div id="div_cmdSubmit" name="div_cmdSubmit" style="display:inline;">
+						<input id="cmdSubmit" name="cmdSubmit" type="submit" value="Convert" title="Convert Java to Xpress" onclick="javascript: return java2xpress_submit(formMain);" />
+					</div>
+					<div id="div_cmdSubmit_processing" name="div_cmdSubmit_processing" style="display:none;">
+						<img src="images/common/processing.gif" alt="Processing.." />
+					</div>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" width="100%">
+					<div id="xmlCode" name="xmlCode" style="width:100%; height:260px; border:1px solid; border-style: inset inset;">
+								
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="../../css/styles.css">
+</head>
+<body>
+	<table>
+		<tr>
+			<td>
+				<h3><u>Xpress output</u></h3>
+				<p>
+					This is the Xpress side of the <b>Java2Xpress</b> code conversion process.<br/>
+					This section contains the converted state of the Java code-snippet written above.<br/>
+					<br/>
+					<a href="help.html#java2xpress_benefits" target="_top">Benefits?</a> <br/>
+					<a href="/contact-us.html" target="_top">Report a bug</a> <br/>
+					<a href="#submit_comment" target="_top">Feedback</a> <br/>
+				</p>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>
+</div>
+						</td>
+			</tr>
+			</table>
+			</form>
+		</td>
+	</tr>
+	
+	<tr>
+		<td>
+			<p>
+				<font style="color:Blue; font-weight:bold;">New in Java2Xpress:</font>
+				<br/>1. Cleaner non-wrapping xml output, that is easy to copy & paste
+				<br/>2. Color-coded xml makes it easier to read and understand
+				<br/>3. "Collapsable view" option opens browser-rendered xml in a new window
+				(only in IE and Firefox.. <a href="http://www.w3schools.com/xml/xml_view.asp" target="_blank">why?</a>)
+			</p>
+		</td>
+	</tr>
+</table>
+</form>
+</span>
+									</td>
+								</tr>
+							<tr>
+								<td>
+									<hr width="100%" align="left" />
+									<script type="text/javascript"><!--
+google_ad_client = "pub-4899471174423374";
+/* 728x90, created 4/8/09 */
+google_ad_slot = "7862058067";
+google_ad_width = 728;
+google_ad_height = 90;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td>
+							</tr>
+							<!-- Comments section -->
+								<tr>
+									<td>
+										<table border="0" width="100%" cellpadding="2" cellspacing="2">
+
+	<tr>
+		<td>
+			<hr width="100%" align="left" />
+			<img src="/images/comments/feedback-medium.jpg" alt="Feedback" style="float: right;"/>
+	<h3>Feedback / Comments:</h3>
+	
+	We value comments from XpressUtils users!
+	We strive to make this site better for you each day, so all constructive comments are appreciated. 
+	<br/>
+	Please feel free to <a href="#submit_comment">send us your feedback</a>!
+	<br/>
+</td>
+	</tr>
+
+	<!-- Existing comments -->
+	<tr>
+			<td>&nbsp;</td>
+		</tr>
+
+		<!-- Display Comments -->
+		<tr>
+			<td>
+				<table border="0" width="100%">
+					<tr><td>
+						<div id="div_comments_display"><table border="1" width="100%" cellpadding="0" cellspacing="0" style="border-color: #EEEEEE;">
+<tr>
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>adi</b></td>
+				<td class="small_print" align="right">Feb 27,  05:55 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					i am very need IDM for down load sing a song and film.thank you.</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Chandrabhushan Singh</b></td>
+				<td class="small_print" align="right">Jan 05,  06:54 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					Thanks,its really a good tutorial of express.</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	<tr>
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Hemant</b></td>
+				<td class="small_print" align="right">Dec 23,  08:57 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					use code below to sort list
+
+<script>
+	importPackage(Packages.java.util);
+	importPackage(Package<span id="div_display_full_comment_112" style="display:none">s.java.lang);
+	var list = new ArrayList();
+	list.add("z");
+	list.add("a");
+	list.add("C");
+	list.add("A");
+	list.add("d");
+	list.add("B");
+	list.add("b");
+	Collections.sort(list, java.lang.String.CASE_INSENSITIVE_ORDER);
+	print("1......"+list);
+  </script></span>
+						<a id="a_display_full_comment_112" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_112').style.display='inline'; document.getElementById('a_display_full_comment_112').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>gaurav</b></td>
+				<td class="small_print" align="right">Dec 03,  05:43 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					This has definately helped me in my project work.</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	<tr>
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Carlos Carney</b></td>
+				<td class="small_print" align="right">Nov 26,  07:23 PM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					We offer quality Search Engine Optimization / SEO Services and Internet Marketing Solutions. Our ded<span id="div_display_full_comment_110" style="display:none">icated team of SEO Professionals ensures Top 10 search engine rankings. Our SEO Processes are designed in view of the SEO guidelines, and white hat SEO techniques are strictly followed to ensure that our clients from world over get the best SEO services. Please reply to this email so we can send you</span>
+						<a id="a_display_full_comment_110" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_110').style.display='inline'; document.getElementById('a_display_full_comment_110').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Praveen</b></td>
+				<td class="small_print" align="right">Nov 24,  02:46 PM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					I am trying to create a role via workflow.  Very similar to what is defined above.  I am having prob<span id="div_display_full_comment_109" style="display:none">lems assigning the RoleAttribute to the Role object.  Specifically, The RoleAttribute object is created, the attribute, value, and Resource are set but I am not able to set the attributeRequirement.  I have tried several ways. The attributeRequirment is a Static inner class of RoleAttribute and defi</span>
+						<a id="a_display_full_comment_109" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_109').style.display='inline'; document.getElementById('a_display_full_comment_109').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	<tr>
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>jogidas purnalia</b></td>
+				<td class="small_print" align="right">Nov 19,  12:59 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					no</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Senthil</b></td>
+				<td class="small_print" align="right">Oct 11,  07:10 PM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					I need to add the AdminRole to a user. I am checking out a User using the account ID and creating th<span id="div_display_full_comment_107" style="display:none">e objectRef for the AdminRole and add to the view. But I am not seeing the AdminRole for the user.
+Here is the code.
+<invoke name='addMemberObjectGroup'>
+                                <ref>currentuser.accounts[Lighthouse].adminRoles</ref>
+                                <ref>addRoleObjRef</ref>
+  </span>
+						<a id="a_display_full_comment_107" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_107').style.display='inline'; document.getElementById('a_display_full_comment_107').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	<tr>
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Recon Issue</b></td>
+				<td class="small_print" align="right">Oct 06,  03:49 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					whenever i do full/incremental reconciliation in SUN IdM 8.1, i am getting all the users under the s<span id="div_display_full_comment_106" style="display:none">ituation DELETED. When i checked the trace, the values are properly fetching from Target system. Did anyone face same issue. If so pls suggest me how to solve it.
+
+regards,
+Dinesh
+</span>
+						<a id="a_display_full_comment_106" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_106').style.display='inline'; document.getElementById('a_display_full_comment_106').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>jagadishm</b></td>
+				<td class="small_print" align="right">Sep 29,  07:01 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					what is the applicability of this in academics?</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	</table>
+
+<table width="100%">
+		<tr>
+			<td colspan="2" align="right">
+				<a href="/all-comments.html">View all  comments >></a>
+			</td>
+		</tr>
+	</table>
+</div>
+					</td></tr>
+				</table>
+			</td>
+		</tr>
+	<!-- New Comments -->
+	<tr>
+		<td>
+			<!-- New Comments -->
+	<a name="submit_comment"></a>
+	<h3>Submit a comment:</h3>
+
+	<table border="0">
+	<tr>
+	<td>
+		<form id="formComment" name="formComment" action="submit-comment.html">
+		<table cellpadding="4">
+			<tr>
+				<td>Name:</td>
+				<td><input type="text" id="comment_name" name="comment_name" size="40" maxlength="60" /><img src="images/comments/required.gif" alt="required" /></td>
+			</tr>
+			<tr>
+				<td>E-mail:</td>
+				<td><input type="text" id="comment_email" name="comment_email" size="40" maxlength="60" /><img src="images/comments/required.gif" alt="required" /></td>
+			</tr>
+			<tr>
+				<td>Comments:</td>
+				<td><textarea id="comment_text" name="comment_text" rows="5" cols="35"></textarea><img src="images/comments/required.gif" alt="required" /></td>
+			</tr>
+			<tr>
+				<td>
+					<input type="hidden" id="commentProcessStatus" name="commentProcessStatus" value="0" />
+					<a href="javascript:void(0);" onclick="javascript:submitComment_SendRequest(formComment.comment_name, formComment.comment_email, formComment.comment_text);">
+					<img src="images/comments/submit_button.png" alt="Submit Comments" /></a>
+				</td>
+				<td>
+					<span id="div_submit_comments_response"></span>	
+				</td>
+			</tr>
+		</table>
+		</form>
+	</td>
+
+	<td valign="top" width="300">
+		<table id="table_comments_hint" style="background: #FFFF99">
+			<tr>
+				<td class="small_print">
+					<b>Tip: </b>If you have a question related to programming in Xpress 
+					or some functionality in IDM, please post it as a new article in the 
+					<a href="articles.html">Articles</a> section. 
+					<br/><br/>It's quick, easy and does not require you to sign-up too! 
+				</td>
+			</tr>
+		</table>
+		<script type="text/javascript">
+			<!--
+			roundTable("table_comments_hint", "100%");
+			-->
+		</script>
+	</td>
+	</tr>
+	</table>
+	</td>
+	</tr>
+	
+</table>
+</td>
+								</tr>
+							</table>
+					</td>
+
+				</tr>
+			
+			</table>
+		</td>
+		<td width="30" style="background-image: url('/images/common/content-right.jpg');">&nbsp;</td>
+	</tr>
+
+	<tr>
+	<td style="background-image: url('/images/common/footer-left-outer.jpg'); background-repeat:no-repeat; background-color:#CCCCCC;" height="36">&nbsp;</td>
+	<td style="background-image: url('/images/common/footer-left-inner.jpg'); background-repeat:no-repeat; background-color:#CCCCCC;" height="36">&nbsp;</td>
+	<td style="background-image: url('/images/common/footer-center.jpg'); background-color:#CCCCCC;" height="36" align="center">
+		<a href="/">Home</a> | 
+		<a href="/terms-of-use.html">Terms of use</a> |
+		<a href="/contact-us.html">Contact us</a> |
+		<a href="/help.html">Help</a>
+	</td>
+	<td style="background-image: url('/images/common/footer-right-inner.jpg'); background-repeat:no-repeat; background-color:#CCCCCC;" height="36">&nbsp;</td>
+	<td style="background-image: url('/images/common/footer-right-outer.jpg'); background-repeat:no-repeat; background-color:#CCCCCC;" height="36">&nbsp;</td>
+</tr>
+
+
+<tr>
+	<td colspan="2">&nbsp;</td>
+	<td class="small_print" align="right">Copyright &copy; 2008-2009 XpressUtils.com. All rights reserved.</td>
+	<td colspan="2">&nbsp;</td>
+</tr>
+</table>
+
+</body>
+
+</html>

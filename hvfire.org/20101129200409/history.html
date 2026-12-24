@@ -1,0 +1,198 @@
+<html>
+    <head>
+        <TITLE>History of Huntingdon Valley Fire Company #1</TITLE>
+        <META NAME="Author" CONTENT="Alex Polyakov">
+        <META NAME="Keywords" CONTENT="Huntingdon Valley Fire, Lower Moreland, HVFC, Bryn Athyn, Philadelphia, Station 8, Montgomery County, Huntingdon Valley">
+        <META NAME="Description" CONTENT="Huntingdon Valley Fire Company Web Site">
+    </head>
+
+    <!-- link to stylesheet -->
+    <link rel="stylesheet" type="text/css" href="js/preview/preview.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+    <link rel="stylesheet" type="text/css" href="js/lightbox2.02/css/lightboxEx.css" media="screen"/>
+    <script type="text/javascript" src="js/lightbox2.02/js/prototype.js"></script>
+    <script type="text/javascript" src="js/lightbox2.02/js/scriptaculous.js"></script>
+    <script type="text/javascript" src="js/lightbox2.02/js/effects.js"></script>
+    <script type="text/javascript" src="js/lightbox2.02/js/Sound.js"></script>
+    <script type="text/javascript" src="js/lightbox2.02/js/lightboxEx2.02.js"></script>
+    <script type="text/javascript" src="js/functions.js"></script>
+    <script type="text/javascript" src="js/xhr.js"></script>
+    <script type="text/javascript" src="js/ajaxRoutines.js"></script>
+    <script type="text/javascript" src="js/login.js"></script>
+    <script type="text/javascript" src="js/style/style.js"></script>
+    <script type="text/javascript" src="js/menu/dropdownMenu.js"></script>
+    <script type="text/javascript" src="js/menu/memberMenu.js"></script>
+    <script type="text/javascript" src="js/webtoolkit/webtoolkit.sha1.js"></script>
+    <script type="text/javascript" src="js/cookies.js"></script>
+
+    <script type="text/javascript">
+        <!--
+        var previews = new Array();
+        previews[0] = new Array('images/2wheelcart.jpg', 'Two-Wheel Cart', ' This is a first of Huntingdon Valley fire apparatus');
+        previews[1] = new Array('images/1929hahn500gmppump.jpg', '1929 Hahn 500gpm Pumper', '1929 Hahn 500gpm Pumper purchased in July 2, 1929 for $5,750');
+        previews[2] = new Array('images/1929hahnchem.jpg', '1929 Hahn Chemical Truck', '1929 Chemical Truck was purchased in 1929 for $3,600');
+        previews[3] = new Array('images/1947brockway.jpg', '1947 Brockway 500gpm Pumper', '1947 Brockway 500gpm Pumper that was delivered on July 10, 1947 at a cost of $7,263');
+        previews[4] = new Array('images/1948mack.jpg', '1948 Mack 750gpm Pumper', '1948 Mack 750gpm Two-Stage Pumper was delivered on November 18, 1949 at a cost of $15,000');
+        previews[5] = new Array('images/1950intdelivery.jpg', '1950 International Delivery', 'On December 9, 1954, A 1950 International Delivery pedestal seat panel truck was purchased for $200');
+        previews[6] = new Array('images/1952Firehouse.jpg', '1953 Firehouse', 'New Firehouse was complete by May 20, 1953 at a cost of $60,000');
+        previews[7] = new Array('images/1957chevy.jpg', '1957 Chevrolet Panel Truck', 'On January 9, 1968, a 1957 Chevrolet Panel Truck was purchased for $1,300 from the Bryn Athyn Fire Company');
+        previews[8] = new Array('images/1959dodge.jpg', '1959 Dodge Truck', 'On March 12, 1959 the Fire Company purchased a 1959 Dodge truck.  The Ladies Auxiliary paid for this truck at a cost of $3,300 for the chassis and $3,101 for the body.');
+        previews[9] = new Array('images/1961_3qtrjeep.jpg', '1961 3 Quater Ton Jeep', ' On December 14, 1961 the Ladies Auxiliary purchased a 1961, 3 quater ton Jeep field truck for $3,000.');
+        previews[10] = new Array('images/1961maxim.jpg', '1961 Maxim 1,000gpm Two-Stage Pumper', '1969 Maxim came with a 1,000gpm Two-Stage Pump and a price tag of $26,248. The engine went into service On May 13, 1961 at the 50th Anniversary Parade Fire Company.');
+        previews[11] = new Array('images/1967hahn.jpg', '1967 Hahn 1000gpm Single-Stage Pumper', 'On June 8,1967 a new 1967 Hahn 1000gpm Single-Stage Pumper was purchased for $34,952.');
+        previews[12] = new Array('images/1970gmcpickup.jpg', '1970 GMC One-Ton Pickup Truck', 'The Ladies Auxiliary purchased a new 1970 GMC One-Ton Pickup Truck for $8,572.  The truck was equipped with ground sprayers, 150 gallon booster tank, PTO and booster hose reel.  This truck served the Fire Company until 1980');
+        previews[13] = new Array('images/1974snorkel.jpg', '1974 Snorkel with a Rear-Mounted 85ft Aerial Platform', 'On January 10, 1974, the company acquired  1974 Snorkel with a Rear-Mounted 85 foot Aerial Platform for a cost of $99,400. This truck was much larger than any previous ones in the fleet and required an addition to the firehouse bay, which was completed in 1973.');
+        previews[14] = new Array('images/1975fordf600.jpg', '1975 Ford F-600', 'On May 12, 1978, a 1975 Ford F-600 chassis was purchased for $7,665.82. The body from the 1958 Dodge rescue was reused and mounted on the Ford chassis for $4,093.');
+        previews[15] = new Array('images/1976maxim.jpg', '1976 Maxim, 1500gpm Two-Stage Pumper', 'On July 31, 1976 the Company took delivery of a new 1976 Maxim 1500gpm Two-Stage Pumper. The cost of this truck was $79,923 making the total number of station vehicles to eight.');
+        previews[16] = new Array('images/1978fordf350.jpg', '1978 Ford F-350 Crew Cab Fire Police Truck', 'On September 27, 1978, a 1978 Ford F-350 Crew Cab Fire Police Truck was purchased for $8,728.');
+        previews[17] = new Array('images/1981mack.jpg', '1981 MC Series Mack', 'On June 22, 1981 the two identical Mack Fire Trucks were delivered at the cost of $197,250');
+        previews[18] = new Array('images/1988mackrescue.jpg', '1988 Mack Rescue', ' 1988 Mack Rescue was received on August 11, 1988 and cost $193,566.');
+        previews[19] = new Array('images/1993fordexplorersport.jpg', '1993 Ford Explorer Sport, 4-wheel drive SUV', 'On June 25, 2001 a local resident donated a 1993 Ford Explorer Sport, 4-wheel drive SUV to the Fire Company.  This vehicle became "Chief 8".');
+        previews[20] = new Array('images/1995kme.jpg', '1995 KME 1500gpm Pumper', 'On November 23, 1995 a new 1995 KME 1500gpm Pumper was purchased at a cost of $317,000.');
+        previews[21] = new Array('images/2001kmeaerialcat.jpg', '2001 KME "Aerialcat", 95 foot Mid-Mount Tower Ladder', '2001 KME "Aerialcat", 95 foot Mid-Mount Tower Ladder with a 1500gpm pump and 300 gallon booster tank came with a hefty $660,000 bill.');
+        previews[22] = new Array('images/2002fordexcursion.jpg', '2002 Ford Excursion Fire Police Unit', 'On June 17, 2002 the Fire Company purchased a 2002 Ford Excursion to be utilized by the Fire Police Unit');
+        previews[23] = new Array('images/barn.jpg', 'First Firehouse Building', 'Today first firehouse - "the barn" is still standing, just up the street from the present firehouse');
+        previews[24] = new Array('images/Firehouse.jpg', '1913 Firehouse',
+                'This photo was taken during demolition in 1913.  The building was raised to make way ' +
+                'for what is currentely The Huntingdon Valley Federal Savings Bank, located at' +
+                ' the intersection of Huntingdon Pike and Red Lion Road.');
+        previews[25] = new Array('images/horsewagon.jpg', 'Four Wheeled Horse Drawn Wagon', 'On January 22, 1912, the cart was remodeled into a four wheeled, horse drawn wagon at a cost of $200.');
+        previews[26] = new Array('images/locomotive_tire.jpg', 'Locomotive tire - a historical symbol that still hangs in front of the fire house', ' During this time the Midvale Steel Company donated an old locomotive tire to the company. The tire was used to sound the alarm by hammering it with a sledgehammer. This locomotive tire still hangs on supports in front of the firehouse.');
+        previews[27] = new Array('images/oldschem.jpg', '1915 Oldsmobile Chemical chassis with soda/acid tanks', 'An Oldsmobile Chemical chassis with soda/acid tanks was the first motorized fire apparatus. It was put into service on April 20, 1916.');
+        previews[28] = new Array('images/piercearrowchassis.jpg', '1920 Pierce Arrow Chassis', 'On February 10, 1920 a Pierce Arrow Chassis was purchased at a cost of $650. The chassis was then built into a fire truck and used as a pumper at a cost of $4,000.');
+
+        var chainedOnload = window.onload;
+        window.onload = function(){
+            init_preview();
+            init();
+
+            if (chainedOnload!=null){ // if previous onload event was set, call it here.
+                chainedOnload();
+            }
+        }
+
+        //-->
+    </script>
+    <!-- reusing the preview javascript functions -->
+    <script type="text/javascript" src="js/preview/preview.js"></script>
+
+    <body>
+        <table class="pgtbl" cellpadding="0" cellspacing="0">
+            <tr>
+                <td align="center" valign="middle">
+                    <table class="layouttbl" cellspacing="0" cellpadding="0">
+                        <tr valign="top">
+                            <td colspan="2" class="sitebgcolor">
+                                <img src="images/hvfc5b.jpg" alt="Huntingdon Valley Fire Company"/>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" align="right" class="sitebgcolor">
+                                <div id="logindiv">&nbsp;</div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="leftpane">
+                                <table cellspacing="0" cellpadding="0" class="leftpanemenutbl">
+                                    <tr>
+                                        <td align="center">
+                                            <table border="0" cellspacing="2" cellpadding="0">
+                                                <tr><td align="center">&nbsp;</td></tr>
+                                                <tr><td align="center"><a href="index.html" class="menulink">Home</a></td></tr>
+                                                <tr><td align="center"><a href="statistics.html" class="menulink">Run Statistics</a></td></tr>
+                                                <tr><td align="center"><a href="history.html" class="menulink">History</a></td></tr>
+                                                <tr><td align="center"><a href="fireprevention.html" class="menulink">Fire Prevention & Safety</a></td></tr>
+                                                <tr><td align="center"><a href="personnel.html" class="menulink">Personnel</a></td></tr>
+                                                <tr><td align="center"><a href="apparatus.html" class="menulink">Apparatus</a></td></tr>
+                                                <tr><td align="center"><a href="gallery.html" class="menulink">Photo Gallery</a></td></tr>
+                                                <tr><td align="center"><a href="guestbook.html" class="menulink">Guestbook</a></td></tr>
+                                                <tr><td align="center"><a href="contact.html" class="menulink">Contact Us</a></td></tr>
+                                                <tr><td align="center"><a href="links.html" class="menulink">Links</a></td></tr>
+                                                <tr><td align="center">&nbsp;</td></tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">636 Red Lion Rd</td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">Huntingdon Valley</td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">PA 19006</td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">(215)947-2454</td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">
+                                                        <a href="mailto:info@hvfire.org">info@hvfire.org</a>
+                                                    </td>
+                                                </tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td class="contentpane" valign="top">
+                                <hr color="#FBD818">
+                                <span class="v18"><b>History of Huntingdon Valley Fire Company #1</b></span>
+                                <hr color="#FBD818">
+                                <p class="v12">Our history begins in a small farming town north of Philadelphia, Pennsylvania with about 1000 people.  The year was 1911.  A group of men decided to organize a fire company because the closest one at that time was about six miles away.   The first meeting was on June 9, 1911, and was held in the Old Fellows Hall, a local meeting place in the center of town.  The speaker of the evening was Chief Meyers from the Southampton Volunteer Fire Company.  After the meeting with Chief Meyers, the decision was made to start a volunteer fire company.
+                                <p class="v12">The first thing that they needed was some firefighting equipment.   They would need coats, boots, helmets, apparatus and a place to keep it all.   They also needed a way of sounding the alarm.  A resident, Mr. C.G. Hoffman, heard about the situation and gave permission to house the new equipment in his barn.  Today <a href="http://hvfire.org/images/barn.jpg" onmouseover="doTooltip(event,'images/barn.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/barn.jpg');" caption="History of <br>Huntingdon Valley Fire Company #1">the barn</a> is standing, just up the street from the present firehouse.  To help with the startup of a new-sprung fire company, it was decided to have carnivals, ministerial shows and dances.   During this time the Midvale Steel Company donated an old <a href="http://hvfire.org/images/locomotive_tire.jpg" onmouseover="doTooltip(event,'images/locomotive_tire.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/locomotive_tire.jpg');">locomotive tire</a> to the company.  The tire was used to sound the alarm by hammering it with a sledgehammer.   This locomotive tire still hangs on supports in front of the firehouse.
+                                <p class="v12">The first piece of apparatus was purchased on October 11, 1911 at a cost of $550.  This <a href="http://hvfire.org/images/2wheelcart.jpg" onmouseover="doTooltip(event,'images/2wheelcart.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/2wheelcart.jpg');">two-wheeled cart</a>, which was pulled by two to four men, had two chemical tanks and 500 feet of hose.  It did not take long to figure out that pulling the hose cart up some of the hills around town was very taxing on the people pulling it.  They learned quickly that after pulling some of the hills, the men had nothing left with which to fight a fire. On January 22, 1912, the cart was remodeled into a <a href="http://hvfire.org/images/horsewagon.jpg" onmouseover="doTooltip(event,'images/horsewagon.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/horsewagon.jpg');">four wheeled horse drawn wagon</a> at a cost of $200.   Now when the fire alarm was sounded, the pair of horses nearest the barn were unhooked from their wagon and taken to the "firehouse" to be harnessed to the fire wagon.  The horses most often used were from the local lumberyard or Erwin?s general store.  Now that the cart had been remodeled, the barn was too small.  The members then set out to find a new location for the horse-drawn wagon.   This new location was a garage in the back of the general store, which happened to be near the fire alarm locomotive tire.
+                                <p class="v12">The first alarm was at the residence of Mrs. Hallowell on June 29, 1912.
+                                <p class="v12">On November 25, 1912, plans for the <a href="http://hvfire.org/images/Firehouse.jpg" onmouseover="doTooltip(event,'images/Firehouse.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/Firehouse.jpg');">new firehouse</a> were approved.  The 20x28 foot building with terra cotta walls and slate roof would cost $1,556.  The first meeting was held in the new firehouse on April 13, 1913.  More hose, helmets and rubber coats were purchased.  The cost of each new helmet was $3.60 and the rubber coats cost $4.75 each.
+                                <p class="v12">On June 9, 1913, after two years of work, a charter was documented with 15 members signing.  The official name of the company would be The Huntingdon Valley Volunteer Fire Company #1.
+                                <p class="v12">On December 9, 1915 a decision was reached to purchase a motorized fire truck for $475 to replace the horse-drawn wagon.  The new fire truck will be an <a href="http://hvfire.org/images/oldschem.jpg" onmouseover="doTooltip(event,'images/oldschem.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/oldschem.jpg');">Oldsmobile Chemical</a> chassis with soda/acid tanks.  It was put into service on April 20, 1916.
+                                <p class="v12">On February 10, 1920 a <a href="http://hvfire.org/images/piercearrowchassis.jpg" onmouseover="doTooltip(event,'images/piercearrowchassis.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/piercearrowchassis.jpg')">Pierce Arrow Chassis</a> was purchased at a cost of $650.  The chassis was then built into a fire truck and used as a pumper at a cost of $4,000.  The Fire Company also purchased an additional 1000? of 2 ?" hose, ($1.00 per foot), one electric siren ($500), 12 rubber coats ($100), 12 pairs of boots ($75), six gas masks ($60) and one 2 ?" "Y" hose adapter ($35).
+                                <p class="v12">On March 12, 1926 an addition was added to the firehouse to make room for the second engine.  The addition was built and paid for by the members of the Fire Company.
+                                <p class="v12">The growth of the community in 1928 was such that there was a need for a modern piece of apparatus.  Again, the residents were solicited for funds and on April 22, 1928 the decision was made to purchase a new, <a href="http://hvfire.org/images/1929hahnchem.jpg" onmouseover="doTooltip(event,'images/1929hahnchem.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1929hahnchem.jpg');">1929 Hahn Chemical</a> truck at a cost of $3,600. The 1929 Hahn replaced the 1915 Oldsmobile.  Now with the new Hahn chemical truck in place, the idea was to replace the 1920 Pierce Arrow.  And on July II, 1929, a new <a href="http://hvfire.org/images/1929hahn500gmppump.jpg" onmouseover="doTooltip(event,'images/1929hahn500gmppump.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1929hahn500gmppump.jpg');"> 1929 Hahn 500 GPM pumper</a> was delivered at a cost of $5,750.  The advantages of the Hahn Pumper quickly came to light.  So on March 14, 1935 the chemical truck was refitted with a 500 -gallon booster tank and a 500 GPM Hale pump at a cost of $875.
+                                <p class="v12">The Township was growing rapidly and so was vehicular traffic.   The members saw the need for traffic direction around the fire apparatus.  On May 9, 1946, the first fire police group was organized.
+                                <p class="v12">The Hahn (chemical) pumper was replaced with a <a href="http://hvfire.org/images/1947brockway.jpg" onmouseover="doTooltip(event,'images/1947brockway.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1947brockway.jpg');">1947 Brockway 500 GPM pumper</a> that was delivered on July 10, 1947 at a cost of $7,263.
+                                <p class="v12">With the primary income for the Fire Company being carnivals, ministerial shows and dances, the Fire Company approached the township supervisors and requested the levy of a 3% fire tax.  The understanding was that the holding of carnivals and such would be discontinued.  The question was placed on the ballot for the township electors to decide.  Most of the township residents were members of the Fire Company, so the decision was favorable to add the fire tax on April 10, 1948.
+                                <p class="v12">The age of the other 1929 Hahn pumper was of some concern to the Fire Company.  On July 20, 1948 the decision was made to purchase a new fire truck from the Mack Fire Truck Division.  The <a href="http://hvfire.org/images/1948mack.jpg" onmouseover="doTooltip(event,'images/1948mack.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1948mack.jpg');">new 1948 Mack 750 GPM</a> two-stage pumper was delivered on November 18, 1949 at a cost of $15,000.  The Fire Company now has two modern fire trucks, but no way to communicate with the Firehouse or the other truck.  The addition of two-way radios in each truck and the firehouse was done on August 17, 1948.  This also enabled the Fire Company to communicate with other fire companies in the surrounding area.
+                                <p class="v12">On April 12, 1952, plans were discussed with the township commissioners to build a <a onmouseover="doTooltip(event,'images/1952Firehouse.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1952Firehouse.jpg');">new firehouse</a> at a cost of approximately $60,000.  The new firehouse will have one large bay door.  The width of the door could accommodate three fire engines abreast. There was also a tower for drying and storing fire hose and a large meeting room.  The contract was awarded to Fred Herwig of Huntingdon Valley and the building was complete by May 20, 1953.
+                                <p class="v12">With the township continuing to grow, the Fire Company came to the realization that an equipment truck was needed.  On December 9, 1954, A <a href="http://hvfire.org/images/1950intdelivery.jpg" onmouseover="doTooltip(event,'images/1950intdelivery.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1950intdelivery.jpg');">1950 International Delivery</a> pedestal seat panel truck was purchased for $200.  The truck belonged to a diaper service so some improvements needed to be made.
+                                <p class="v12">As the Fire Company grew, so too did the need for a larger equipment truck.  On March 12, 1959 the Fire Company purchased a <a href="http://hvfire.org/images/1959dodge.jpg" onmouseover="doTooltip(event,'images/1959dodge.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1959dodge.jpg');">1959 Dodge truck.</a>  The Ladies' Auxiliary paid for this truck at a cost of $3,300 for the chassis and $3,101 for the body.
+                                <p class="v12">As the community grew during the 1960's the Fire Company decided that it was time for another new truck.  On May 24, 1960, the order was placed for a new 1961 Maxim, to replace the Brockway.  The new Maxim would have a 1,000 GPM, two-stage pump and a price tag of $26,248.  The dedication of the <a href="http://hvfire.org/images/1961maxim.jpg" onmouseover="doTooltip(event,'images/1961maxim.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1961maxim.jpg');">new 1961 Maxim</a> fire truck was held on May 13, 1961.  This was also the 50th Anniversary parade and celebration of the Fire Company.
+                                <p class="v12">There was also an increase in field fires around this time.  On December 14, 1961 The Ladies' Auxiliary purchased a <a href="http://hvfire.org/images/1961_3qtrjeep.jpg" onmouseover="doTooltip(event,'images/1961_3qtrjeep.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1961_3qtrjeep.jpg');">1961 3 quater ton Jeep</a> field truck for $3,000.  The fire company members installed a four cylinder Wisconsin engine to power the high pressure John Bean pump and a 150 gallon booster tank.
+                                <p class="v12">On June 8,1967 a <a href="http://hvfire.org/images/1967hahn.jpg" onmouseover="doTooltip(event,'images/1967hahn.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1967hahn.jpg');">new 1967 Hahn 1000 GPM</a> single-stage pumper was purchased for $34,952.  This pumper had a prototype high-side compartment body style and the ladders were carried in-board.  This truck was an addition to the other trucks and brought the total number of pumpers to three.
+                                <p class="v12">Our fire police unit then found itself in need of a vehicle.   On January 9, 1968, a <a href="http://hvfire.org/images/1957chevy.jpg"  onmouseover="doTooltip(event,'images/1957chevy.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1957chevy.jpg');">1957 Chevrolet</a> panel truck was purchased for $1,300 from the Bryn Athyn Fire Company.
+                                <p class="v12">As 1970 rolled around, there were still many field fires, so The Ladies' Auxiliary purchased a <a href="http://hvfire.org/images/1970gmcpickup.jpg" onmouseover="doTooltip(event,'images/1970gmcpickup.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1970gmcpickup.jpg');">new 1970 GMC</a> one-ton pickup truck for $8,572.  The truck was equipped with ground sprayers, 150 gallon booster tank, PTO and booster hose reel.  This truck served the Fire Company until 1980.
+                                <p class="v12">Also during this time, the township witnessed the construction of its first multi-story residential buildings.  The Fire Company was now in need of equipment to reach the upper floors of these buildings.  The new truck, which was delivered January 10, 1974, was a <a href="http://hvfire.org/images/1974snorkel.jpg" onmouseover="doTooltip(event,'images/1974snorkel.jpg');" onmouseout="hideTip();"  rel="lightbox[history]" title="javascript:getImagetxt('images/1974snorkel.jpg');">1974 Snorkel</a> rear mounted 85? aerial platform that cost $99,400.  This truck was much larger than any other that they had at the time and an addition to the firehouse was needed to house it.  The addition was completed on April 12, 1973.
+                                <p class="v12">In 1976 the Fire Company saw the need for a fourth fire truck pumper.  On July 31, 1976 the Company took delivery of a <a href="http://hvfire.org/images/1976maxim.jpg" onmouseover="doTooltip(event,'images/1976maxim.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1976maxim.jpg');">new 1976 Maxim, 1500 GPM</a> two-stage pumper. The cost of this truck was $79,923.  This brought the total number of vehicles to eight.
+                                <p class="v12">On May 12, 1978, the 1958 Dodge rescue truck was replaced.  A <a href="http://hvfire.org/images/1975fordf600.jpg" onmouseover="doTooltip(event,'images/1975fordf600.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1975fordf600.jpg');">1975 Ford F-600</a> chassis was purchased for $7,665.82.   The body from the 1958 Dodge rescue was reused and mounted on the Ford chassis for $4,093.
+                                <p class="v12">On September 27, 1978, a <a href="http://hvfire.org/images/1978fordf350.jpg" onmouseover="doTooltip(event,'images/1978fordf350.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1978fordf350.jpg');">1978 Ford F-350</a> crew cab Fire Police truck was purchased for $8,728 to replace the 1957 Chevrolet panel truck.
+                                <p class="v12">Due to the development in the township in the late seventies, there were no longer enough fields to justify the need for a special field truck.  On June 23, 1980 the GMC field truck was sold.  A truck committee was formed to discuss the purchase of a new engine.  The decision by the truck committee was to purchase two identical <a href="http://hvfire.org/images/1981mack.jpg" onmouseover="doTooltip(event,'images/1981mack.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1981mack.jpg');">1981 Mack MC</a> series trucks from the Mack Motor Company.  To make way for the twins, the 1961 Maxim and the 1967 Hahn fire trucks were sold.  On June 22, 1981 the two Mack fire trucks were delivered at the cost of $197,250.
+                                <p class="v12">With the addition of "The Jaws of Life" as well as other rescue equipment in the early eighties, the 1977 Ford rescue truck was too light to carry the load.  The new <a href="http://hvfire.org/images/1988mackrescue.jpg" onmouseover="doTooltip(event,'images/1988mackrescue.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1988mackrescue.jpg');">1988 Mack Rescue</a> truck was received on August 11, 1988 and cost $193,566.
+                                <p class="v12">On June 29, 1992 the Fire Company received its first Chief's Car.  The Township gave us a 1989 Chevrolet Caprice, previously used by the Lower Moreland Police Department.
+                                <p class="v12">By 1995 our 1976 Maxim pumper needed to be replaced.  On November 23, 1995 a new <a href="http://hvfire.org/images/1995kme.jpg" onmouseover="doTooltip(event,'images/1995kme.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1995kme.jpg');">1995 KME</a> 1500 GPM pumper was purchased at a cost of $317,000.
+                                <p class="v12">With the turn of the century came the purchase of a new aerial truck.  The truck committee decided to purchase a <a href="http://hvfire.org/images/2001kmeaerialcat.jpg" onmouseover="doTooltip(event,'images/2001kmeaerialcat.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/2001kmeaerialcat.jpg');">2001 KME "Aerialcat"</a>, 95? mid-mount tower ladder.  The new truck, complete with a 1500 GPM pump and 300 gallon booster tank, would come with a hefty $660,000 bill.  In an effort to help offset the cost of this new truck, both the 1974 Snorkel and one of the twin Macks were sold.
+                                <p class="v12">On June 25, 2001 a local resident donated a <a href="http://hvfire.org/images/1993fordexplorersport.jpg" onmouseover="doTooltip(event,'images/1993fordexplorersport.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/1993fordexplorersport.jpg');">1993 Ford Explorer Sport</a>, 4-wheel drive SUV to the Fire Company.  This vehicle was repainted and was placed into service as a chief's car.  The 1989 Chevrolet Caprice then became the Deputy Chief's car.
+                                <p class="v12">Also in 2001, the Fire Company decided to have trading cards made of all of the trucks that the Fire Company has owned since 1911.  The 24 truck trading cards are now available by contacting the firehouse at 215-947-2454 or by E-Mail to info@hvfire.org.
+                                <p class="v12">On June 17, 2002 the Fire Company purchased a <a href="http://hvfire.org/images/2002fordexcursion.jpg" onmouseover="doTooltip(event,'images/2002fordexcursion.jpg');" onmouseout="hideTip();" rel="lightbox[history]" title="javascript:getImagetxt('images/2002fordexcursion.jpg');">2002 Ford Excursion</a> to be utilized by the Fire Police Unit.   The vehicle was purchased largely from funds donated by the residents of Lower Moreland Township.  The old Fire Police truck was retained by the company and went into service as Utility 8.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer" colspan="3">
+                                <table class="footertbl" cellspacing="0" cellpadding="2">
+                                    <tr>
+                                        <td align="left" class="v10c">&copy;www.hvfire.org 2007</td>
+                                        <td align="right" class="v10c">
+                                            designed and developed by <a href="http://www.edgeisle.com" style="color:#FBD818">Alex Polyakov</a>&nbsp;<a href="http://www.edgeisle.com" style="color:#FBD818">www.edgeisle.com</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <div id="tipDiv"></div>
+    </body>
+</html>

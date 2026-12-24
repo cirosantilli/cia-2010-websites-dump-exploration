@@ -1,0 +1,600 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>China Leading Freight Forwarder,3PL Logistics Provider-Online marketplace for freight forwarders</title>
+<meta name="description" content="Online marketplace for freight forwarders to find thousands of Cargo leads, freight rates, request for agencies, and breaking news.Global Logistics Solution For Your Buisness!" />
+<meta name="keywords" content="China freight forwarder,FCL,LCL,Break Bulk,Air Cargo,Hazardous,Inland cargo,Warehouse,Express,freight rate,container rate,vessel rate" />
+<link href="/templets/default/123/index.css" rel="stylesheet" media="screen" type="text/css" />
+<link href="/templets/default/css/style.css" rel="stylesheet" media="screen" type="text/css" />
+
+<script language="javascript" type="text/javascript" src="/include/dedeajax2.js"></script>
+<script language="javascript" type="text/javascript" src="/images/js/j.js" ></script>
+<script language="javascript" type="text/javascript" src="/images/js/logo.js" ></script>
+<script language="javascript" type="text/javascript" src="/templets/default/js/pic_scroll.js"></script>
+<script language="javascript" type="text/javascript" src="/templets/default/js/jquery.cookie.js"></script>
+<script language="javascript" type="text/javascript" src="/templets/default/js/changeSkin.js"></script>
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type='text/javascript' src='js/jquery.autocomplete.js'></script>
+<script type='text/javascript' src='js/localdata.js'></script>
+<link rel="stylesheet" type="text/css" href="js/jquery.autocomplete.css" />
+<script language="javascript" type="text/javascript">
+<!--
+	$(function(){
+		$("dl.tbox dt span.label a[_for]").mouseover(function(){
+			$(this).parents("span.label").children("a[_for]").removeClass("thisclass").parents("dl.tbox").children("dd").hide();
+			$(this).addClass("thisclass").blur();
+			$("#"+$(this).attr("_for")).show();
+		});
+		$("a[_for=uc_member]").mouseover();
+	});
+	
+	function check(){
+		if(document.formsearch.searchtype.value=="")
+		document.formsearch.action="http://www.google.cn/custom"
+		else
+		document.formsearch.action="/plus/search.php"
+	} 
+
+-->
+</script>
+<script type="text/javascript">
+$().ready(function() {
+	function formatItem(row) {
+		return row[0] + " (<strong>id: " + row[1] + "</strong>)";
+	}
+	function formatResult(row) {
+		return row[0].replace(/(<.+?>)/gi, '');
+	}
+	
+
+	$("#keyword").autocomplete(city13, {
+		minChars: 0,
+		max: 20,
+		width: 182,
+		matchContains: "word",
+		autoFill: false,
+		formatItem: function(row, i, max) {
+			//return i + "/" + max + ": \"" + row.name + "\" [" + row.to + "]";
+			return row.name + " [" + row.to + "]";
+		},
+		formatMatch: function(row, i, max) {
+			return row.name + " " + row.to;
+		},
+		formatResult: function(row) {
+			return row.to;
+		}
+	});	
+	$("#city2").autocomplete(city2, {
+		minChars: 0,
+		max: 12,
+		autoFill: true,
+		mustMatch: true,
+		matchContains: false,
+		scrollHeight: 220,
+		formatItem: function(data, i, total) {
+			// don't show the current month in the list of values (for whatever reason)
+			if ( data[0] == city2[new Date().getMonth()] ) 
+				return false;
+			return data[0];
+		}
+	});
+	$("#keyword1").autocomplete(city14, {
+		minChars: 0,
+		width: 182,
+		max: 20,
+		matchContains: "word",
+		autoFill: false,
+		formatItem: function(row, i, max) {
+			//return i + "/" + max + ": \"" + row.name + "\" [" + row.to + "]";
+			return row.name + " [" + row.to + "]";
+		},
+		formatMatch: function(row, i, max) {
+			return row.name + " " + row.to;
+		},
+		formatResult: function(row) {
+			return row.to;
+		}
+	});	
+	
+	$("#qyg").focus().autocomplete(qyg);
+	
+	$("#mdg").focus().autocomplete(mdg);
+	
+	$("#keyword2").focus().autocomplete(hkCompany);
+	
+	$("#kdCompany").focus().autocomplete(kdCompany);
+});
+
+</script>
+</head>
+<body>
+
+<div id="head">
+    <div class="divhi">
+    	<ul>
+        <li>
+        <div class="head_link">
+        <a id="t0" href="/">Home</a>
+        <a id="t1" href="/data/sitemap.html" target="_blank">Sitemap</a>
+        <a id="t2"ref="javascript:window.external.AddFavorite('http://www.global-forwarder.com/','China Leading Freight Forwarder,3PL Logistics Provider-Online marketplace for freight forwarders')">Add to Favorites</a>
+        <a id="t3" rel="nofollow" href="mailto:sale8@fordexgroup.com">Email</a>
+        </div>
+        </li>
+        <li>
+        <h1>One stop logistics & freight forwarder service,Directory of Freight Forwarding Services,all freight forwarding services are located here.</h1>
+        </li></ul></div>
+<div class="logo"><a href="http://www.global-forwarder.com/"><h2><img src="/templets/default/images/logo.jpg" height="66" width="220" alt="China Leading Freight Forwarder,3PL Logistics Provider-Online marketplace for freight forwarders"/></h2></a></div><br />
+	
+</div>
+<div id="nav">
+	<div class="nav_left"></div>
+	<div class="nav_center">
+		<ul>
+             <li><a href="/">Home</a></li>
+         
+		
+      	  <li><a href='/About-Us/'  rel='dropmenu17' >About Us</a></li>
+      	
+      	  <li><a href='/Air-Freight/'  >Airfreight Rate</a></li>
+      	
+      	  <li><a href='/Express-Freight/'  >Express Freight</a></li>
+      	
+      	  <li><a href='/Airline-Price/'  >Airline Price</a></li>
+      	
+             <li><a href="/Freight-Directory">Freight Directory</a></li>
+             <li><a href="/plus/guestbook.php">Cargo Lead</a></li>
+             <li><a href="/plus/booking.php?aid=1">Booking</a></li>
+             <li style="width:1px;"></li>
+		</ul>
+	</div>
+	<div class="nav_right"></div>
+</div>
+
+<div id="mian">
+  
+     <div class="flashnews">
+   <!-- size: 280px * 192px -->
+   <script language='javascript'>
+linkarr = new Array();
+picarr = new Array();
+textarr = new Array();
+var swf_width=970;
+var swf_height=190;
+//文字颜色|文字位置|文字背景颜色|文字背景透明度|按键文字颜色|按键默认颜色|按键当前颜色|自动播放时间|图片过渡效果|是否显示按钮|打开方式
+var configtg='0xffffff|0|0x3FA61F|5|0xffffff|0xC5DDBC|0x000033|4|3|1|_blank';
+var files = "";
+var links = "";
+var texts = "";
+//这里设置调用标记
+linkarr[1] = "http://www.forwarderexpress.com/Air_Charter_Service.html";
+picarr[1]  = "/uploads/120604/1-1206041P200939.jpg";
+textarr[1] = "SHENZHEN";
+linkarr[2] = "http://www.forwarderexpress.com";
+picarr[2]  = "/uploads/banner/120226/1-120226115151U2.jpg";
+textarr[2] = "SHENZHEN";
+linkarr[3] = "http://www.forwarderexpress.com/Air_Freight_Service.html";
+picarr[3]  = "/uploads/banner/120226/1-120226121042100.jpg";
+textarr[3] = "SHENZHEN";
+
+for(i=1;i<picarr.length;i++){
+if(files=="") files = picarr[i];
+else files += "|"+picarr[i];
+}
+for(i=1;i<linkarr.length;i++){
+if(links=="") links = linkarr[i];
+else links += "|"+linkarr[i];
+}
+for(i=1;i<textarr.length;i++){
+if(texts=="") texts = textarr[i];
+else texts += "|"+textarr[i];
+}
+document.write('<object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="'+ swf_width +'" height="'+ swf_height +'">');
+document.write('<param name="movie" value="/templets/default/images/bcastr3.swf"><param name="quality" value="high">');
+document.write('<param name="menu" value="false"><param name=wmode value="opaque">');
+document.write('<param name="FlashVars" value="bcastr_file='+files+'&bcastr_link='+links+'&bcastr_config='+configtg+'">');
+document.write('<embed src="/templets/default/images/bcastr3.swf" wmode="opaque" FlashVars="bcastr_file='+files+'&bcastr_link='+links+'&bcastr_title='+texts+'&bcastr_config='+configtg+'&menu="false" quality="high" width="'+ swf_width +'" height="'+ swf_height +'" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />'); document.write('</object>');
+</script>
+  </div>
+  <!-- /flashnews -->
+    
+  <div class="mian_left">
+    <div ></div>
+  
+    <DIV id=content1_left>
+      <DIV id=content1_left_bt><img src="/templets/default/123/AirSearch.jpg"
+/></DIV>
+      <FORM id=kyyj  autocomplete="on" method=post name=kyyj action=plus/Search.php?channeltype=2&TypeID=13&searchtype=title>
+        <DIV id=content1_left_wenben>
+          <INPUT id=mdgcode value=yj type=hidden 
+name=mdgcode>
+          <UL>
+            <LI><SPAN>POL:</SPAN>
+              <INPUT id=keyword name=keyword>
+            <LI><SPAN>POD:</SPAN>
+              <INPUT id=keyword1 name=keyword1>
+            <LI><SPAN>Carrier:</SPAN>
+              <INPUT id=keyword2 name=keyword2>
+            </LI>
+          </UL>
+        </DIV>
+        <DIV id=content1_left_shousuo>
+          <button type="submit" class="search-submit">Search</button>
+        </DIV>
+      </FORM>
+      <DIV id=content1_left_bt><IMG src="/templets/default/123/ExpressSearch.jpg"></DIV>
+      <FORM id=kyyj autocomplete="on" method=post name=kyyj action=plus/Search.php?channeltype=3&TypeID=12&searchtype=title>
+        <DIV id=content1_left_wenben>
+          <INPUT id=mdgcode value=yj type=hidden 
+name=mdgcode>
+          <UL>
+            <LI><SPAN>Departure:</SPAN>
+              <INPUT id=qyg name=qyg>
+            <LI><SPAN>Destination:</SPAN>
+              <INPUT id=mdg name=mdg>
+            <LI><SPAN>Courier:</SPAN>
+              <INPUT id=kdCompany name=kdCompany>
+            </LI>
+          </UL>
+        </DIV>
+        <DIV id=content1_left_shousuo>
+          <button type="submit" class="search-submit">Search</button>
+        </DIV>
+      </FORM>
+    </DIV>
+  
+   
+    <div>
+      <ul class="cert">
+        <li>
+        	<div id="rightAD1" style="margin:5px auto"><img src="/images/banner02.jpg" width="203" height="270" /></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="mian_center">
+    <div class="center_cont">
+      <div id="content1_center">
+        <div id="content1_center_zxhxtj">
+          <div id="content1_center_zxhxtj_biaoti">
+            <div id="content1_center_zxhxtj_more"><a href="/Airline-Price/"><img 
+src="/templets/default/123/more.png" width="38" height="13" /></a></div>
+          </div>
+          <div id="content1_center_zxhxtj_news">
+            <div id="content1_center_zxhxtj_news1">
+              <script language="JavaScript" type="text/javascript">
+            function stopitnew(obj){
+            obj.stop();}
+            function startitnew(obj){
+            obj.start();}
+            </script>
+              <ul>
+                <marquee id="marq" onmouseover="stopitnew(this)" onmouseout="startitnew(this)" 
+  dataformatas="html" direction="up" height="113" scrollamount="1" scrolldelay="1">
+                <li><img src="/templets/default/123/content1_center_jiantou.jpg" width="8" height="7" /> &nbsp;<a href='/Airline-Price/2012/0606/2176.html'>BSI-FX freight rates dropped si</a> </li>
+<li><img src="/templets/default/123/content1_center_jiantou.jpg" width="8" height="7" /> &nbsp;<a href='/Airline-Price/2012/0606/2172.html'>Promotion Freight from Shenzhen</a> </li>
+<li><img src="/templets/default/123/content1_center_jiantou.jpg" width="8" height="7" /> &nbsp;<a href='/Airline-Price/2012/0105/142.html'>航线特价[ID:15</a> </li>
+
+                </marquee>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="Tab1">
+        <div id="biaoti2"><img src="/templets/default/123/01.jpg" width="540" height="32" /></div>
+        <div id="leirong"><img src="/templets/default/123/Air.jpg" width="540" height="27" /></div>
+        <div class="Contentbox2">
+          <div id="con_two_1">
+            <ul class="right">
+              <li><a class="right_list"   href="/Air-Freight/GUANGZHOU_2496.html">GUANGZHOU -- MILAND </a> <span>7.21 </span> <span>5.94</span> <span>4.94</span> <span>4.70</span> <span>3.66</span> <span><a   href="plus/guestbook.php?aid=2496"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a></span> </li>
+<li><a class="right_list"   href="/Air-Freight/GUANGZHOU_2495.html">GUANGZHOU -- MALE </a> <span>7.21 </span> <span>5.94</span> <span>4.94</span> <span>4.70</span> <span>3.66</span> <span><a   href="plus/guestbook.php?aid=2495"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a></span> </li>
+<li><a class="right_list"   href="/Air-Freight/GUANGZHOU_2494.html">GUANGZHOU -- DUBAI </a> <span>6.58 </span> <span>5.30</span> <span>4.30</span> <span>4.22</span> <span>3.50</span> <span><a   href="plus/guestbook.php?aid=2494"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a></span> </li>
+<li><a class="right_list"   href="/Air-Freight/GUANGZHOU_2493.html">GUANGZHOU -- MALE </a> <span>6.58 </span> <span>5.30</span> <span>4.30</span> <span>4.22</span> <span>3.50</span> <span><a   href="plus/guestbook.php?aid=2493"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a></span> </li>
+<li><a class="right_list"   href="/Air-Freight/GUANGZHOU_2492.html">GUANGZHOU -- MALE </a> <span>5.30 </span> <span>3.87</span> <span>2.87</span> <span>2.79</span> <span>2.07</span> <span><a   href="plus/guestbook.php?aid=2492"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a></span> </li>
+
+            </ul>
+          </div>
+        </div>
+      
+      </div>
+      <div id="content3_center">
+        <div id="content3_center_bt">
+          <div id="content3_center_more"><a href="plus/guestbook.php"><img 
+src="/templets/default/123//more.png" width="38" height="13" border="0" /></a></div>
+        </div>
+        <div id="content3_center_btbj">
+          <div id="content3_center_btwz">
+            <table border="0" width="480">
+              <tbody>
+                <tr>
+                  <td class="content3_center_btwz1" width="135">title </td>
+                  <td class="content3_center_btwz2" width="85">CargoName</td>
+                  <td class="content3_center_btwz3" width="48">Soc </td>
+                  <td class="content3_center_btwz3" width="71">Dest </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div id="content3_center_list">
+          <table border="0" width="480">
+            <tbody>
+              <tr>
+                <td valign="top" colspan="5" align="left"><!--顶部结束-->
+                  <div  style="Z-INDEX: 10; BORDER-BOTTOM: #999999 1px solid; POSITION: absolute; BORDER-LEFT: #999999 1px solid; WIDTH: 300px; BACKGROUND: #ffffff; VISIBILITY: hidden; BORDER-TOP: #999999 1px solid; BORDER-RIGHT: #999999 1px solid; LEFT: 10px" 
+      id="mm"></div>
+                  <ul>
+                    <table border="0" cellspacing="0" cellpadding="0" width="100%" height="100%">
+                      <tbody>
+                        <tr>
+                          <td class="content3_center_list1"  align="left"><a class="right_list"   href="plus/guestbook.php?id=43"> Germany2580/5975</a></td>
+                          <td class="content3_center_list2"  align="left">blades and cutter</td>
+                          <td class="content3_center_list3"  align="left">Shenzhen</td>
+                          <td class="content3_center_list4"  align="left">DUS</td>
+                        
+                        </tr>
+                      </tbody>
+                    </table><table border="0" cellspacing="0" cellpadding="0" width="100%" height="100%">
+                      <tbody>
+                        <tr>
+                          <td class="content3_center_list1"  align="left"><a class="right_list"   href="plus/guestbook.php?id=13"> CHINA42/756</a></td>
+                          <td class="content3_center_list2"  align="left">Statue</td>
+                          <td class="content3_center_list3"  align="left">shenzhen</td>
+                          <td class="content3_center_list4"  align="left">MIAMI</td>
+                        
+                        </tr>
+                      </tbody>
+                    </table>
+                  </ul></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div id="Tab2">
+        <div id="biaoti2"><img src="/templets/default/123/02.jpg" width="540" height="32" /></div>
+        <div id="leirong2"><img src="/templets/default/123/pic02.jpg" width="540" height="27" /></div>
+        <div class="Contentbox2">
+          <div id="con_two_9">
+            <ul class="right">
+              <li><a class="right_list"    href="/Express-Freight/SHENZHEN_1729.html">SHENZHEN -- URUGUAY </a> <span>
+                50.98
+                </span> <span>
+                9.20
+                </span> <span>
+                13.47
+                </span> <span>
+                12.80
+                </span> <span>
+                12.38
+                </span> <span><a   href="plus/guestbook.php?aid=1729"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a><a   href="#"   target="_blank"></a></span> </li>
+<li><a class="right_list"    href="/Express-Freight/SHENZHEN_1728.html">SHENZHEN -- URUGUAY </a> <span>
+                51.57
+                </span> <span>
+                9.10
+                </span> <span>
+                13.47
+                </span> <span>
+                12.80
+                </span> <span>
+                12.38
+                </span> <span><a   href="plus/guestbook.php?aid=1728"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a><a   href="#"   target="_blank"></a></span> </li>
+<li><a class="right_list"    href="/Express-Freight/SHENZHEN_1727.html">SHENZHEN -- JAMAICA </a> <span>
+                50.98
+                </span> <span>
+                9.20
+                </span> <span>
+                13.47
+                </span> <span>
+                12.80
+                </span> <span>
+                12.38
+                </span> <span><a   href="plus/guestbook.php?aid=1727"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a><a   href="#"   target="_blank"></a></span> </li>
+<li><a class="right_list"    href="/Express-Freight/SHENZHEN_1726.html">SHENZHEN -- JAMAICA </a> <span>
+                51.57
+                </span> <span>
+                9.10
+                </span> <span>
+                13.47
+                </span> <span>
+                12.80
+                </span> <span>
+                12.38
+                </span> <span><a   href="plus/guestbook.php?aid=1726"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a><a   href="#"   target="_blank"></a></span> </li>
+<li><a class="right_list"    href="/Express-Freight/SHENZHEN_1725.html">SHENZHEN -- CUBA </a> <span>
+                50.98
+                </span> <span>
+                9.20
+                </span> <span>
+                13.47
+                </span> <span>
+                12.80
+                </span> <span>
+                12.38
+                </span> <span><a   href="plus/guestbook.php?aid=1725"   target="_blank"><img src="templets/default/images/index_71.gif" width="17" height="15" /></a><a   href="#"   target="_blank"></a></span> </li>
+
+            </ul>
+          </div>
+        </div>
+        <!-- 海外代理图片 -->
+      </div>
+    </DIV>
+  </div>
+  <div class="mian_right">
+    <div ><IMG src="/templets/default/123/content1_right_jrhq.jpg"></div>
+    <div class="right_cont"  style="height:170px; border: 1px solid #ccc;">
+      <div class="track">
+					
+					<form id="form1" name="form1" method="get" action="http://www.dhl.com/publish/g0/en/eshipping/track.high.html" target="_blank">
+					<ul>
+						<li>
+							<select id="gType" onChange="getlogo(this); " class="s_a">
+								<option value="DHL">DHL</option>
+								<option value="UPS">UPS</option>
+								<option value="TNT">TNT</option>
+								<option value="Fedex">Fedex</option>
+								<option value="Cargo">Air Cargo</option>
+								<option value="DB">DB Schenker USA</option>
+								<option value="DHLG">DHL G. F.</option>
+								<option value="Post">Post/EMS</option>
+								<option value="Container">Container</option>
+								<option value="Bill">Bill Of Lading</option>
+								
+							</select>
+						
+							</li>
+							<li class="li_img"><img src="/themes/alwu/en/images/ads/dhl.gif" id="imgsrc" align="absmiddle" /></li>
+							<li>Tracking No：</li>
+							<li>
+							<!--<textarea id="gNumber" name="AWB"></textarea>-->
+							<input type="text" name="pre" id="pre" style="display:none;" /><input type="text" name="AWB" id="gNumber"/>
+							<input type="hidden" value="T" name="TypeOfInquiryNumber" id="TypeOfInquiryNumber">
+                            <input type="hidden" value="main" name="page" id="page">
+                            <input type="hidden" value="" name="options" id="options">
+                            <input type="hidden" value="E" name="v" id="v">
+							</li>
+							
+				  <li>
+							
+							<input type="submit" name="submit" value="Submit" class="btn_a" />
+							
+							<!--a href="#">
+							<img src="{--$themeDir--}images/index_chaxun.jpg" alt="查询" class="btn_a" onClick="searchgz();" />
+							</a></li-->
+
+				</ul>
+				</form>						
+		  </div>  
+				  <!--end track-->  
+    </div>
+    <div ><img src="/templets/default/123/content4_right.jpg"  /></div>
+    <div class="right_cont">
+      <ul style="border: 1px solid #ccc; padding-left:5px; ">
+       
+		<li><a href='/Services/Air_Freight/'>Air Freight</a></li>
+		<li><a href='/Services/Shipping_Container/'>Shipping Container</a></li>
+		<li><a href='/Services/International-Courier/'>International Courier</a></li>
+		<li><a href='/Services/Next_Flight_Courier/'>Next Flight Courier</a></li>
+		<li><a href='/Services/Pacific_Islands_Freight/'>Pacific Islands Freight</a></li>
+		<li><a href='/Services/Air_Cargo_Charter/'>Air Cargo Charter</a></li>
+		<li><a href='/Services/Sea_Freight/'>Sea Freight</a></li>
+		<li><a href='/Services/Logistics/'>Logistics</a></li>
+		<li><a href='/Services/Moving_Overseas/'>Moving Overseas</a></li>
+		<li><a href='/Services/freight_forwarder/'>freight forwarder</a></li>
+      </ul>
+    </div>
+    <div ><IMG src="/templets/default/123/content4_right.jpg"></div>
+    <div class="right_cont" >
+      <ul style="height:200px; border: 1px solid #ccc;  padding-left:5px;">
+	
+		<li><a href='/About-Us/Introduction/'>Location</a></li>
+		<li><a href='/About-Us/SiteMap/'>SiteMap</a></li>
+		<li><a href='/About-Us/Apply_For_Ads/'>Apply For Ads</a></li>
+		<li><a href='/About-Us/Contact_Us/'>Contact Us</a></li>
+		<li><a href='/About-Us/Jobs___Career/'>Jobs & Career</a></li>
+		<li><a href='/About-Us/Important_Milestones/'>Environmental</a></li>
+		<li><a href='/About-Us/Our_Honor/'>Social Responsibility</a></li>
+		<li><a href='/About-Us/Events/'>Our Honor</a></li>
+		<li><a href='/About-Us/Status_Quo_Projection/'>Business Mode</a></li>
+      </ul>
+    </div>
+    
+    <div id="rightAD1" style="margin:5px auto"><img src="/images/ad2.jpg" width="210" height="110" /></div>
+  </div>
+</div>
+
+<!-- change -->
+
+
+  <DIV class=footer>
+  <DIV class=column>
+   <H1><a href="/ABOUT/">GLOBAL-FORWARDER.COM</a></H1>
+    <UL>
+		
+		<li><a href='/ABOUT/Introduction/'>Introduction</a></li>
+		<li><a href='/ABOUT/SiteMap/'>SiteMap</a></li>
+		<li><a href='/ABOUT/Business_Mode/'>Business Mode</a></li>
+		<li><a href='/ABOUT/Our_Culture/'>Our Culture</a></li>
+		<li><a href='/ABOUT/Our_Honor/'>Our Honor</a></li>    
+    </UL>
+   
+  </DIV>
+  <DIV class=column>
+    <H1><a href="/LOGISTICS/">FORDEX SERVICE</a></H1>
+    <UL>
+    	
+		<li><a href='/LOGISTICS/LOGISTICS_DIRETORIES/'>Logistics Directories</a></li>
+		<li><a href='/LOGISTICS/Freight_Rate_Enquiry/'>Freight Rate Enquiry</a></li>
+		<li><a href='/LOGISTICS/Free_Pree_Release/'>Free Pree Release</a></li>
+		<li><a href='/LOGISTICS/Freight_Free_Quotation/'>Freight Free Quotation</a></li>
+		<li><a href='/LOGISTICS/Cargo_Insurance/'>Cargo Insurance</a></li> 
+    
+     
+    </UL>
+  </DIV>
+  <DIV class=column>
+   <H1><a href="/SUPPLIERS/">FORDEX F.A.Q.</a></H1>
+    <UL>
+       
+    </UL>
+  </DIV>
+  <DIV class=column>
+   <H1><a href="/SUPPLIERS/">FORDEX F.A.Q.</a></H1>
+    <UL>
+       
+    </UL>
+  </DIV>
+  <DIV class="column col2">
+   <H1><a href="/TOOLS/">LOGISTICS TOOLS</a></H1>
+    <UL>
+             </UL>
+  </DIV>
+  <DIV style="CLEAR: both"></DIV>
+</DIV>
+
+<div class="flinkbox">	  
+	  <ul class="f5">
+		<li><a href='http://www.forwarderexpress.com' target='_blank'><img src='/uploads/flink/1203071513174138.gif' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060936293408.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060937112619.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060937473932.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060938276187.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060940137816.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060940517488.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060941178120.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060942575066.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060943184528.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060944144774.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060944408837.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060954233506.jpg' width='115' height='56' border='0'></a> </li><li><a href='http://www.forwarderexpress.com/' target='_blank'><img src='/uploads/flink/1206060935216024.jpg' width='115' height='56' border='0'></a> </li>
+      </ul>
+</div>
+
+<script type="text/javascript"><!--
+google_ad_client = "ca-pub-0539779097133941";
+/* 728 x 90 google ads */
+google_ad_slot = "2264409370";
+google_ad_width = 728;
+google_ad_height = 90;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+
+<div id="bottom">
+	<ul class="ul_bottom">
+	 	<li id="bottomli">China Leading Freight Forwarder,3PL Logistics Provider-Online marketplace for freight forwarders</li>
+		<li>Sales Tel: +86-755-86101646 / 86590605   Fax: +86-755-86101451</li>
+		<li>Technical Support: +86-755-86100478    Feedback: +86- 15920088918</li>
+		<li>Add: RM 1520 - 1526, HongFa Center Building, The Xinhu and Chuangye Road Interchange, N5 Zone, BaoAn Center District, Shenzhen, China 518101</li>
+		<li>Copy Rights @ 1998 - 2015 FordEx Group All Rights Reserved</li>
+	</ul>
+</div>
+
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-3851768-12']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head><title>
+	GBA网站后台管理系统
+</title><link href="images/Login.css" type="text/css" rel="stylesheet" /></head>
+<body>
+    <form name="form1" method="post" action="default.aspx" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJNzYxODM2MjExZBgBBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WAQUQSUJ0bl9Mb2dpblN1Ym1pdODvGRBAioznKOzRQjagiPp79LF2" />
+
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEWBQKzgJdBAoW22acGArKGlPoDAqOlsOcNArD++vgHUHWKad/YF3nO9yBFbn7OWFs+w/0=" />
+    <div>
+        <div>
+            <div id="adminboxall">
+            <div class="adminboxtop">
+            <br />
+               <span id="LB_Login"><b><font color="Yellow" size="4"></font></b></span></div>
+            <div id="adminboxmain">
+                <div class="menu">
+                    <input type="image" name="IBtn_LoginSubmit" id="IBtn_LoginSubmit" src="images/admin_menu.gif" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;IBtn_LoginSubmit&quot;, &quot;&quot;, true, &quot;IBtn_LoginSubmit&quot;, &quot;&quot;, false, false))" border="0" /> 
+                </div>
+            </div>
+            <div class="adminboxbottom">
+                <div id="login">
+                    <ul>
+                        <li class="text">用户名：<br />
+                            <div class="box1">
+                            <input name="TB_LoginName" type="text" id="TB_LoginName" border="0" /></div>&nbsp;</li><li class="text">密 码：<br />
+                            <div class="box2">
+                          <input name="TB_LoginPassword" type="password" id="TB_LoginPassword" border="0" /></div>
+            &nbsp;</li><li class="textCode">验证码：<br />
+                            <div class="box4">
+                  <input name="TB_ValidateCode" type="text" id="TB_ValidateCode" border="0" />&nbsp;
+                  &nbsp;&nbsp;&nbsp;
+            &nbsp;</div>
+                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                 <img src="ValidateCode.aspx" height="20" width="50" alt="" /></li></ul>
+                </div>
+            </div>
+            <div class="clearbox">
+            </div>
+        </div>
+        <span id="ValrUserName" style="display: none; color: red"></span><span id="ValrPassword"
+            style="display: none; color: red"></span><span id="ValrAdminValidateCode" style="display: none;
+                color: red"></span><span id="ValrValidateCode" style="display: none; color: red">&nbsp;
+                </span>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

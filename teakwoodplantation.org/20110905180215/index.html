@@ -1,0 +1,999 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Strict//EN">
+<html>
+<head>
+<title>Teakwood Plantation HOA</title>
+<meta name="description" content="The community web site for Teakwood Plantation Homeowners Association members">
+<meta name="keywords" content="Teakwood Plantation Homeowners Association HOA Anderson SC Lake Hartwell">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="cache-control" content="no-cache">
+<meta name="robots" content="noarchive,nofollow">
+<meta name="googlebot" content="noarchive,nofollow">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+
+
+<style type="text/css" media="screen, tv, projection">
+    /********************************************/
+    /*         HOASPACE TEMPLATE STYLES         */
+    /********************************************/
+    body {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    td {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .horizrule {
+        border-top: 1px solid #008000;
+        border: 0px;
+        height: 1px;
+        margin: 2px auto 2px 0;
+        padding:0px;
+        background-color: #008000;
+        color: #008000;
+        clear: both;
+    }
+
+    .tablehdrfont {
+        font-size: 10pt;
+        color: #F0F0FF;
+        font-family: Arial;
+    }
+
+    .smallhintfont {
+        font-size: 8pt;
+        color: #404040;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .tableborder {
+        background-color: #008000;
+    }
+
+    .tablehdrbgcolor {
+        background-color: #008000;
+    }
+
+    .tablehdrbgimage {
+        background-image: url();
+    }
+
+    .tablebgcolor {
+        background-color: #EBEBD6;
+        
+    }
+
+    .redmessage {
+        font-size: 10pt;
+        color: #800000;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+        font-weight: bold;
+    }
+
+    .fixedwidthfont {
+        font-family: Courier New, monospace;
+    }
+
+    .defaultfont {
+        font-size: 10pt;
+    }
+
+    .smallfont {
+        font-size: 8pt;
+    }
+
+    .largefont {
+        font-size: 12pt;
+    }
+
+    .centeralign {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .centeralign table
+    {
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .rightalign {
+        text-align: right;
+    }
+
+    .roundtopcorners {
+    /*
+        -moz-border-radius-topleft: 5px;
+        -moz-border-radius-topright: 5px;
+	    -webkit-border-top-left-radius: 5px;
+	    -webkit-border-top-right-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    .roundallcorners {
+    /*
+        -moz-border-radius: 5px;
+	    -webkit-border-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    div.popupoverlay {
+        position: absolute; left: ^OVERLAY_LEFT^px; top: ^OVERLAY_TOP^px;
+        width: ^OVERLAY_WIDTH^px;
+        height: ^OVERLAY_HEIGHT^px;
+        background: #EBEBD6;
+        z-index: 10001;
+    }
+
+    A { text-decoration: underline; }
+    A:hover { text-decoration: underline; color: #D00000 }
+
+    .communityname, .communityname a, .communityname a:hover {
+    	text-decoration: none;
+    }
+    /* End of HOASpace Styles */
+
+
+    /********************************************/
+    /*       ADXMENU VERTICAL MENU STYLES       */
+    /********************************************/
+
+    /* flyout menu styles */
+    .menu {
+    	margin: 0;
+    }
+
+    .menu, .menu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .menu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	word-wrap: break-word;
+    	width: 110px;
+    	display: block;
+    	position: relative;
+    	z-index: 5;
+        line-height: 1.1em;
+    }
+
+    .menu li:hover {
+    	z-index: 10000;
+    	white-space: normal;
+    	color : #D00000;
+    	width: 110px;
+    }
+
+    .menu ul {
+    	visibility: hidden;
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;
+    	top: 0;
+    }
+
+    .menu li:hover>ul {
+    	visibility: visible;
+    	left: 130px;
+    }
+
+    .menu:after, .menu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+
+    .menu, .menu ul {
+    	min-height: 0;
+    }
+
+    .menu ul {
+    	/* background-image: url(empty.gif); */
+    	padding: 8px 8px 8px 0;
+    	margin: -12px 0 0 0px;
+    }
+
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu, .menu ul li {
+    	color: #008000;
+    	background: none;
+    	padding: 1px 0 1px 0;
+     	word-wrap: break-word;
+        width: 145px;
+        padding-left: 9px;
+
+    }
+
+    .menu {
+    	width: 130px;
+    }
+
+    .menu ul {
+     	width: 145px;
+        background: #EBEBD6;
+        border: 1px;
+        border-style: solid;
+        border-color: #008000;
+    }
+
+    .menu a {
+    	text-decoration: none;
+    	color: #008000;
+    	padding: 1px;
+    	display: block;
+    }
+
+    .menu a:hover, .menu li:hover>a {
+    	text-decoration: none;
+    	color : #D00000;
+    	background : #none;
+    }
+
+    .menu li {
+    	border: 0;
+    }
+    .menu>li + li, .menu ul>li + li {
+    	border-top: 0;
+    }
+
+    .menu li:hover>ul {
+    	top: 5px;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: BASIC styles - - - */
+    .menu, .menu ul {
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .menu .adxmhoverUL {
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu ul a {
+    	zoom: 1;
+    }
+
+    .menu li {
+    	float: left;
+    	width: 110px !important;
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {
+    	color : #D00000;
+    	background : #none;
+    }
+
+    .menu .adxmhoverUL {
+    	top: 5px;
+    	left: 90%;
+    }
+
+    .menu li.nohighlight {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+      	width: 110px;
+    }
+
+    .menu li.nohighlight:hover {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight a {
+        cursor: default;
+    	text-decoration: none;
+    	background : none;
+        outline: none;
+    }
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: BASIC styles - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .menu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .menu, .menu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    	text-decoration: none;
+    	color : #D00000;
+    	background : #none;
+    	width: 110px;
+    }
+
+    .menu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {	/* submenu goes to the right */
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .menu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .menu li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .menu li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {		/* li:hover>a selector */
+    	color : #D00000;
+    	background : #none;
+    	width: 110px;
+    }
+
+    .menu .adxmhoverUL {	/* inset submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+
+
+    /********************************************/
+    /*      ADXMENU HORIZONTAL MENU STYLES      */
+    /********************************************/
+
+    /* - - - ADxMenu: BASIC styles [ MANDATORY ] - - - */
+
+    /* remove all list stylings */
+
+    .hmenu {
+    	margin: 0;
+    	padding: 0;
+    }
+
+    .hmenu, .hmenu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .hmenu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	display: block;
+    	float: left;	/* move all main list items into one row, by floating them */
+    	position: relative;	/* position each LI, thus creating potential IE.win overlap problem */
+    	z-index: 5;		/* thus we need to apply explicit z-index here... */
+    }
+
+    .hmenu li:hover {
+    	z-index: 10000;	/* ...and here. this makes sure active item is always above anything else in the menu */
+    	white-space: normal;/* required to resolve IE7 :hover bug (z-index above is ignored if this is not present)
+    							see http://www.tanfa.co.uk/css/articles/pure-css-popups-bug.asp for other stuff that work */
+    }
+
+    .hmenu li li {
+    	float: none;/* items of the nested menus are kept on separate lines */
+    }
+
+    .hmenu ul {
+    	visibility: hidden;	/* initially hide all submenus. */
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;	/* while hidden, always keep them at the top left corner, */
+    	top: 0;		/* 		to avoid scrollbars as much as possible */
+    }
+
+    .hmenu li:hover>ul {
+    	visibility: visible;	/* display submenu them on hover */
+    	top: 100%;	/* 1st level go below their parent item */
+    }
+
+    .hmenu li li:hover>ul {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* -- float.clear --
+    	force containment of floated LIs inside of UL */
+    .hmenu:after, .hmenu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+    .hmenu, .hmenu ul {	/* IE7 float clear: */
+    	min-height: 0;
+    }
+    /* -- float.clear.END --  */
+
+    /* -- sticky.submenu --
+    	it should not disappear when your mouse moves a bit outside the submenu
+    	YOU SHOULD NOT STYLE the background of the ".hmenu UL" or this feature may not work properly!
+    	if you do it, make sure you 110% know what you do */
+    .hmenu ul {
+    	background-image: url(empty.gif);	/* required for sticky to work in IE6 and IE7 - due to their (different) hover bugs */
+    	padding: 4px 4px 4px 4px;
+    	margin: 0px 0px 0px -4px;
+    	/*background: #f00;*/	/* uncomment this if you want to see the "safe" area.
+    								you can also use to adjust the safe area to your requirement */
+    }
+    .hmenu ul ul {
+    	padding: 8px 4px 8px 4px;
+    	margin: -10px 0px 0px 0px;
+    }
+
+    /* -- sticky.submenu.END -- */
+
+
+    /* - - - ADxMenu: DESIGN styles [ OPTIONAL, design your heart out :) ] - - - */
+
+    .hmenu, .hmenu ul li {
+        color: #008000;
+    	padding: 1px;
+    }
+
+    .hmenu ul {
+    	width: 145px;
+        background: #EBEBD6;
+        border: 1px;
+        padding: 8px 2px;
+        border-style: solid;
+        border-color: #008000;
+    }
+
+    .hmenu a {
+    	text-decoration: none;
+    	color: #008000;
+    	padding: 2px 8px;
+    	display: block;
+    	position: relative;
+        border: 0;
+        margin: 0;
+    }
+
+    .hmenu a:hover, .hmenu li:hover>a {
+    	text-decoration: none;
+    	color : #D00000;
+    	background : #none;
+    }
+
+    .hmenu li li {	/* create borders around each item */
+        border: none; /* 1px solid #008000; */
+    }
+    .hmenu ul>li + li {	/* and remove the top border on all but first item in the list */
+    	border-top: 0;
+    }
+
+    .hmenu li li:hover>ul {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /* special colouring for "Main menu:", and for "xx submenu" items in ADxMenu
+    	placed here to clarify the terminology I use when referencing submenus in posts */
+    .hmenu>li:first-child>a, .hmenu li + li + li li:first-child>a {
+        	/* color: #567 */
+    }
+
+    /* Fix for IE5/Mac \*//*/
+    .hmenu a {
+    	float: left;
+    }
+    /* End Fix */
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: IE6 BASIC styles [MANDATORY] - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .hmenu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .hmenu, .hmenu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .hmenu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .hmenu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .hmenu .adxmhoverUL {	/* 1st-level submenu go below their parent item */
+    	top: 100%;
+    	left: 0;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .hmenu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .hmenu li li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .hmenu li li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .hmenu a:hover, .hmenu .adxmhoverA {		/* li:hover>a selector */
+    	color : #D00000;
+    	background : #none;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+</style>
+
+<script type="text/javascript" src="http://www.teakwoodplantation.org/java/misc.1.js"></script>
+<script type="text/javascript" src="http://www.teakwoodplantation.org/java/ADxMenu.js"></script>
+<script type="text/javascript" src="http://www.teakwoodplantation.org/tiny_mce/tiny_mce.js"></script>
+<script type="text/javascript" src="http://www.teakwoodplantation.org/tiny_mce/tiny_mce_init.js"></script>
+<script type="text/javascript" src="http://www.teakwoodplantation.org/java/popups.js"></script>
+
+<script type="text/javascript">
+
+function ToggleMenuItem(item) {
+   obj = document.getElementById(item);
+   visible = (obj.style.display != "none")
+   key = document.getElementById("img_" + item);
+   if (visible) {
+     obj.style.display = "none";
+     key.innerHTML = "<img src='http://teakwood.hoaspace.com/images/plus.jpg' width=11 height=11 border=0>";
+   } else {
+     obj.style.display = "block";
+     key.innerHTML = "<img src='http://teakwood.hoaspace.com/images/minus.jpg' width=11 height=11 border=0>";
+   }
+}
+
+function closeOverlay() {
+   obj = document.getElementById('overlay_popup');
+   obj.style.display = "none";
+}
+
+</script>
+
+</head>
+
+<!-- ^CHATSCRIPT^ -->
+
+<body bgcolor="#FFFFFF"   topmargin="0" leftmargin="0" rightmargin="0" marginwidth="0" marginheight="0" text="#000000" alink="#008000" link="#008000" vlink="#008000" ^ONLOADEVENT^>
+
+
+
+
+
+
+
+<!-- Borderless table to place ad in rightmost cell -->
+<table width="684" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:684px">
+<tr>
+  <td valign=top>
+
+  <!-- Table to create border around page -->
+  <table width="673" bgcolor="#FFFFFF" border=0 cellspacing=1 cellpadding=0 style="table-layout:fixed; width:673">
+  <tr>
+    <td valign=top>
+
+    <!-- Title Image -->
+    <table width="100%" bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0>
+    <tr>
+       <td height=120 background="http://teakwood.hoaspace.com/images/title_lines.jpg" style="background-repeat:no-repeat; padding:0; margin:0;">
+       <div style="display:inline"></div><img src="http://teakwood.hoaspace.com/custom/teakwood_sign.gif" border=0 align="left">
+       </td>
+    </tr>
+    </table>
+
+    <!-- Main Page with Menu and Content -->
+    <table width="100%" height=500 bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:100%">
+    <tr>
+
+      <!-- Side Navigation Bar -->
+      <td width="130" style="width:130px; ; " height="100%" valign="top" background="http://teakwood.hoaspace.com/images/sidebar_lines.jpg">
+        <table height="100%" width="130" style="width:130px; " border=0 cellspacing=0 cellpadding=0>
+        <tr>
+        <td valign="top" width="130" style="width:130px; ">
+<ul class="adxm menu">
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/loginout.pl?action=login" ><b>Login</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Logout</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/index.pl" ><b>Home</b></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> PUBLIC AREA</span></li>
+                    <li ><span style="font-family: Arial; font-size: 8pt; color:black"><a href="#"><b>About Us&nbsp;&nbsp;<img src="http://teakwood.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=introduction.htm" ><b>Introduction</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=location.htm" ><b>Location</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=covenants.htm" ><b>Covenants</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=hoa.htm" ><b>Homeowners Association</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=arc.htm" ><b>Architectural Review Committee</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=history.htm" ><b>History</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=size.htm" ><b>Size</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=bbplat.jpg&showframe=0" ><b>Plat</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=demographics.htm" ><b>Demographics</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/amenities.pl" ><b>Amenities</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=dues.htm" ><b>Dues</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=schools.htm" ><b>Schools</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=taxes.htm" ><b>Taxes</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=publicservices.htm" ><b>Public Services</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/utilities.pl" ><b>Utilities</b></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/contacts.pl" ><b>Contacts</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/classifieds.pl" ><b>Classifieds</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/documents.pl" ><b>Documents</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=for-sale-hire.htm" ><b>For Sale/Hire</b></a></span></li>
+                    <li ><span style="font-family: Arial; font-size: 8pt; color:black"><a href="#"><b>Lake Info&nbsp;&nbsp;<img src="http://teakwood.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+                    <li ><span style="font-family: Arial; font-size: 8pt; color:black"><a href="#"><b>Corps of Engrs.&nbsp;&nbsp;<img src="http://teakwood.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.sas.usace.army.mil/lakes/hartwell/" ><b>Corps Website</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.sas.usace.army.mil/lakes/hartwell/shoreline.pdf" ><b>Shoreline Mgmt. Plan</b></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://water.sas.usace.army.mil/home/" ><b>Lake Levels</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.dnr.sc.gov/" ><b>Licenses/Regs.</b></a></span></li>
+                    <li ><span style="font-family: Arial; font-size: 8pt; color:black"><a href="#"><b>Near Teakwood&nbsp;&nbsp;<img src="http://teakwood.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.portmanmarina.com/" ><b>Nearest Marina & Lake Restaurants</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://maps.google.com/maps?f=d&source=s_d&saddr=Nautical+Way&daddr=Knox+Rd&hl=en&geocode=FexADwIdcEcQ-w%3BFaaODwId2SYQ-w&mra=me&mrcr=0&mrsp=0,1&sz=15&sll=34.555841,-82.816658&sspn=0.020075,0.027723&i" ><b>Nearest Corps Ramp</b></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/documents.pl?action=view&filename=doc1198434283oxqy2t1a.pdf&dir=documents&filetype=pdf" ><b>Restaurants</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://waterdata.usgs.gov/sc/nwis/uv?cb_00011=on&format=gif_default&period=7&site_no=02188100" ><b>Water Temp</b></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/map.pl" ><b>Map/Directions</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=mission_statement.pdf" ><b>Mission Stmt.</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/news.pl" ><b>News</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/photos.pl" ><b>Photos</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=lights.jpg&showframe=0" ><b>Streetlights</b></a></span></li>
+                    <li ><span style="font-family: Arial; font-size: 8pt; color:black"><a href="#"><b>Weather&nbsp;&nbsp;<img src="http://teakwood.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.wunderground.com/cgi-bin/findweather/getForecast?query=29625" ><b>Moon Phases</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://forecast.weather.gov/MapClick.php?lat=34.55531051630903&lon=-82.82193660736084&site=gsp&smap=1&unit=0&lg=en&FcstType=text" ><b>NOAA</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.wyff4.com/wxmap/11387428/detail.html" ><b>Radar-Local</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.wyff4.com/wxmap/14544283/detail.html" ><b>Radar-Local Loop</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.wyff4.com/wxmap/4540723/detail.html" ><b>Radar-Southeast</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.wyff4.com/wxmap/4472544/detail.html" ><b>Radar-SE Loop</b></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/weblinks.pl" ><b>Web Links</b></a></span></li>
+                    <li ><span style="font-family: Arial; font-size: 8pt; color:black"><a href="#"><b>Website&nbsp;&nbsp;<img src="http://teakwood.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=disclaimer.htm" ><b>Disclaimer</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="mailto:webmaster@teakwoodplantation.org" ><b>Email Site Admin</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/faq.pl" ><b>FAQs-Help</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=siteterms.htm" ><b>Terms-Conditions</b></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> PRIVATE AREA</span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Board Mbrs.</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Calendar</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Committees</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Discussions</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Documents</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Member List</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>My Profile</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>News</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Pet Registry</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Problems</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Surveys</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>What's New</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> Visitors: 4827</span></li>
+<li class="nohighlight"><br></li>
+</ul>
+        </td>
+        </tr>
+        </table>
+      </td>
+
+      <!-- Document Body -->
+      <td width="100%" style="width:100%;" bgcolor="#FFFFFF" valign="top">
+        <table width="100%" style="width:100%; padding:0px; margin:0px" bgcolor="#FFFFFF" align=left border=0 cellspacing=0 cellpadding=0>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:0px; margin:0px">
+          <span class="defaultfont">
+        <table width=100% style="border-bottom: 1px solid #008000; margin:0px; padding:0px; width:100%; background-color:#EBEBD6">
+          <tr>
+            <td>
+<ul class="adxm hmenu">
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> Quick Links</span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://water.sas.usace.army.mil/home/" ><b>Lake Level</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.wyff4.com/wxmap/971282/detail.html" ><b>Local Radar</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.wyff4.com/wxmap/4540723/detail.html" ><b>Regional Radar</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://waterdata.usgs.gov/sc/nwis/uv?cb_00011=on&format=gif_default&period=7&site_no=02188100" ><b>Water Temp</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://forecast.weather.gov/MapClick.php?lat=34.55531051630903&lon=-82.82193660736084&site=gsp&smap=1&unit=0&lg=en&FcstType=text" ><b>Weather</b></a></span></li>
+</ul>
+</td>
+</tr>
+</table>
+          
+          </span>
+          </td>
+        </tr>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:4px;">
+          <span class="defaultfont">
+          
+          
+          <!-- Dynamic Content -->        <span class="largefont" style="float:left; width:75%; margin:0; padding:0"><strong>Home</strong></span>
+        <span class="smallhintfont" style="float:right; margin:0; padding:0; position:relative; top:5;"></span><br>
+        <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px;">
+        <span class="defaultfont"><p><span style="font-family: arial,helvetica,sans-serif;" mce_style="font-family: arial,helvetica,sans-serif;">Welcome to the <strong>Teakwood Plantation Homeowners Association</strong>&nbsp;website. For assistance accessing this website, email </span><a href="mailto:help@TeakwoodPlantation.org" mce_href="mailto:help@TeakwoodPlantation.org"><span style="font-family: arial,helvetica,sans-serif;" mce_style="font-family: arial,helvetica,sans-serif;">help@TeakwoodPlantation.org</span></a><span style="font-family: arial,helvetica,sans-serif;" mce_style="font-family: arial,helvetica,sans-serif;">.&nbsp;</span></p>
+<table style="width: 100%;" border="1" cellspacing="1" cellpadding="1">
+<tbody>
+<tr>
+<td style="text-align:center; margin-left:auto; margin-right:auto; width: 33%;">
+<p mce_style="TEXT-ALIGN: center"><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: arial,helvetica,sans-serif;">Today is&nbsp;<span style="font-size: 10pt;" face="courier new" size="2"><b>Monday, </b></span><span style="font-size: 10pt;" face="courier new" size="2"><b>September 5, 2011.</b></span></span></p>
+<p mce_style="TEXT-ALIGN: center"><span style="font-family: arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: arial,helvetica,sans-serif;">You are currently not logged in.</span></p>
+<p mce_style="TEXT-ALIGN: center"><span style="font-family: arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: arial,helvetica,sans-serif;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: courier new; font-size: 10pt;" face="courier new" size="2"><span style="font-family: courier new; font-size: 10pt;" face="courier new" size="2"><span style="font-family: courier new; font-size: 10pt;" face="courier new" size="2"><strong></strong></span></span></span></span></span></p>
+</td>
+<td style="text-align:center; margin-left:auto; margin-right:auto; width: 33%;">
+<p mce_style="TEXT-ALIGN: center"><span style="font-family: arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: arial,helvetica,sans-serif;"><img src="http://www.hoaspace.com/cgi-bin/weather/hw3.cgi?config=png&forecast=hourly&alt=hwicc&pands=29625&country=us&validate=5375425131&hwvbg=EBEBD6&hwvtc=black&hwvdisplay=Anderson, SC" style="border:1px solid #008000"></span></p>
+<p mce_style="TEXT-ALIGN: center"><span style="font-family: Arial; font-size: 10pt;" mce_style="font-size: 10pt; font-family: Arial;"><a title="NOAA National Weather Service Forecast" href="http://forecast.weather.gov/MapClick.php?lat=34.55531051630903&amp;lon=-82.82193660736084&amp;site=gsp&amp;smap=1&amp;unit=0&amp;lg=en&amp;FcstType=text" mce_href="http://forecast.weather.gov/MapClick.php?lat=34.55531051630903&amp;lon=-82.82193660736084&amp;site=gsp&amp;smap=1&amp;unit=0&amp;lg=en&amp;FcstType=text">Local Weather</a></span></p>
+<p mce_style="TEXT-ALIGN: center"><span style="font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: Arial; font-size: 10pt;" mce_style="font-size: 10pt; font-family: Arial;"><a title="Anderson's IndependentMail.com" href="http://www.independentmail.com/">Local News</a></span></span></p>
+<p mce_style="TEXT-ALIGN: center"><span style="font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: Arial; font-size: 10pt;" mce_style="font-size: 10pt; font-family: Arial;"><a title="Links to Lake-related News" href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=lakenews.htm">Lake News</a></span></span></span></p>
+</td>
+<td style="width: 33%;">
+<p mce_style="TEXT-ALIGN: center"><span style="font-family: arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: arial,helvetica,sans-serif;">    <table width=200 class="tablehdrbgcolor roundtopcorners" border=0 cellpadding=1 cellspacing=0>
+    <tr class="tablehdrbgcolor">
+        <td class="tablehdrbgcolor">
+
+        <table width=100% cellpadding=2 cellspacing=0 class="tablebgcolor">
+        <tr class="tablehdrbgcolor tablehdrbgimage">
+            <td colspan=2><span class="tablehdrfont"><div class="centeralign"><b>What's New</b></div></span></td>
+        </tr>
+        <tr class="tablehdrbgcolor tablehdrbgimage" valign=top>
+            <td>
+            <span class="tablehdrfont smallfont">
+            <div class="centeralign">Item</div>
+            </span>
+            </td>
+            <td nowrap width=70>
+            <span class="tablehdrfont smallfont">
+            <div class="centeralign">Added</div>
+            </span>
+            </td>
+        </tr>
+                <tr valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.teakwoodplantation.org/cgi-bin/classifieds.pl?action=info&category=Lots/Land&id=1278434798" target="_blank">Flat, Interior Lot - # 86</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(21 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.teakwoodplantation.org/cgi-bin/classifieds.pl?action=info&category=Lots/Land&id=1313425075" target="_blank">Beautiful Interior Lake Lot!</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(21 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.teakwoodplantation.org/cgi-bin/classifieds.pl?action=info&category=Lots/Land&id=1313425590" target="_blank">Lot 89 - 410 Nautical Way</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(21 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.teakwoodplantation.org/cgi-bin/documents.pl?action=view&filename=doc1307230660k4uho0xs.pdf&dir=documents&filetype=pdf&showframe=" target="_blank">Surveillance Camera Policy</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(87 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.teakwoodplantation.org/cgi-bin/documents.pl?action=view&filename=doc1307231042xcxarukd.pdf&dir=documents&filetype=pdf&showframe=" target="_blank">Board Meeting Minutes, 3-28-2011</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(93 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.teakwoodplantation.org/cgi-bin/classifieds.pl?action=info&category=Lots/Land&id=1305054427" target="_blank">Waterfront Lot #68</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(117 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+        </table>
+        </td>
+    </tr>
+    </table>
+</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>&nbsp;<span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 12pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;">&nbsp;</span></span></span></span></span></span>&nbsp;</div>
+<div><span style="font-family: arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span mce_style="font-family: Tahoma;"><span mce_style="font-family: Tahoma;">Recent price reductions on the following: a home on Andrea Point, a home on Nautical Way, and a waterfront lot on Snug Harbor. <a title="Homes and Lots For Sale in Teakwood" href="http://www.teakwoodplantation.org/cgi-bin/filemanager.pl?filename=homesandlotsforsale.htm">Click here</a> for more info. </span></span></span></span></span></span></div>
+<div><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 12pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-size: 12pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span mce_style="font-family: Tahoma;"><span mce_style="font-family: Tahoma;"></span></span></span></span></span></span></span></span></span></span></span></span></div>
+<div><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 12pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 10pt;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 12pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;">&nbsp;</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<div>
+<div><span style="font-size: 8pt;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 8pt;"><span style="font-family: arial,helvetica,sans-serif;" mce_style="font-size: 8pt; font-family: arial,helvetica,sans-serif;"></span></span></span></span></span></span></span></span></span><span style="font-family: Arial;" face="Arial">Last&nbsp;update to this page was on&nbsp;August 13, 2011 (the counter was 4034).</span></span></div>
+</div>
+<div><hr size="1" /><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 8pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><em><span mce_style="font-size: 8pt;">&nbsp;&nbsp;</span></em></span></div>
+<div><span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 8pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><em><span mce_style="font-size: 8pt;">Disclaimer: </span><span mce_style="font-size: 8pt;"><span style="font-family: arial,helvetica,sans-serif;" mce_style="font-size: 8pt; font-family: arial,helvetica,sans-serif;">The webmaster (web site author/administrator) and the Teakwood Plantation Homeowners Associaton are not responsible for and may not be held liable for any errors&nbsp;on or omissions&nbsp;from this web site. All comments posted in the discussion forums are personal opinions provided by the original contributors and do not represent the opinions of the webmaster or&nbsp;operator&nbsp;of this site,&nbsp;Teakwood Plantation Homeowners Association, or its developers and&nbsp;homebuilders, unless&nbsp;otherwise stated by those parties.</span></span></em></span></div>
+<div>&nbsp;</div>
+<div><hr size="1" /></div>
+<div><span style="font-size: 8pt;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 8pt;"><span style="font-family: arial,helvetica,sans-serif;" mce_style="font-size: 8pt; font-family: arial,helvetica,sans-serif;"></span></span></span></span></span></span></span></span></span></span>&nbsp;</div>
+<span style="font-family: tahoma,arial,helvetica,sans-serif; font-size: 12pt;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-size: 8pt;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-size: 10pt; font-family: tahoma,arial,helvetica,sans-serif;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 10pt;"><span style="background-color: #ffffff;" mce_style="background-color: #ffffff;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: Tahoma;" mce_style="font-family: Tahoma;"><span style="font-family: tahoma,arial,helvetica,sans-serif;" mce_style="font-family: tahoma,arial,helvetica,sans-serif;"><span mce_style="font-size: 8pt;"><span style="font-family: arial,helvetica,sans-serif;" mce_style="font-size: 8pt; font-family: arial,helvetica,sans-serif;"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></span>
+        <br>
+          <!-- START OF FOOTER -->
+          </span>
+          </td>
+        </tr>
+        <tr>
+          <td colspan=2><div class="centeralign"></div></td>
+        </tr>
+        </table>
+      </td>
+
+    </tr>
+    </table>  <!-- end of main page menu and content -->
+
+    <!-- Page Footer Area -->
+    <table width="100%" bgcolor="#FFFFFF" border=0>
+    <tr>
+      <td colspan=3>
+      <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px; margin-top:4px;">
+      </td>
+    </tr>
+    <tr>
+      <td width=10% valign=top>
+      
+      </td>
+      <td width=75%>
+      <span class="smallhintfont">
+      <div class="centeralign smallhintfont">An <a href="http://www.hoaspace.com" target="_blank">HOASpace.com</a> Partner.<br>&copy; 2011 Software with Brains, LLC  All Rights Reserved.<br>You are currently not logged in.</div>
+      
+      </span>
+      </td>
+      <td width=15% valign=top>
+      <span class="smallhintfont">
+      <div class="rightalign">
+      &nbsp;<a href="javascript:myVoid()" onClick="ShowPopup('http://www.teakwoodplantation.org/cgi-bin/help.pl?context=index.pl&','Help',610,450);return false"><span><img src="http://teakwood.hoaspace.com/images/helpicon.png" align="absbottom" border=0>&nbsp;Help</span></a>&nbsp;&nbsp;<br>
+      &nbsp;&nbsp;
+      </div>
+      </span>
+      </td>
+    </tr>
+    </table>
+
+    </td>
+  </tr>
+  </table> <!-- end of border table -->
+
+  </td>
+  <td width="1" valign=top><br><br><br><br><br><br><br><br><br></td>
+</tr>
+</table> <!-- end of borderless table for ad placement -->
+
+
+
+<div id="shdwdiv" style="display:none; filter:alpha(opacity=75); -moz-opacity:0.75; -khtml-opacity:0.75; opacity:0.75;"></div>
+<div id="bgdiv" style="display:none;"></div>
+<img id="imagetag" style="display:none; border-style:none" src="http://teakwood.hoaspace.com/images/blank.gif">
+<a href="" onClick="javascript:ShowImage('', '', 0, 0); return false;"><img id="closeimg" style="display:none; border-style:none" src="http://teakwood.hoaspace.com/images/closebtn.png"></a>
+<div id="popuphint" style="display:none;"></div>
+
+</body>
+</html>
+

@@ -1,0 +1,916 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Strict//EN">
+<html>
+<head>
+<title>Sample Village</title>
+<meta name="description" content="The web site for Sample Village">
+<meta name="keywords" content="Sample Village,Wesley Chapel, FL">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="cache-control" content="no-cache">
+<meta name="robots" content="noarchive,nofollow">
+<meta name="googlebot" content="noarchive,nofollow">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+
+
+<style type="text/css" media="screen, tv, projection">
+<!--
+    /* HOASpace Styles */
+    body {
+        font-size: 10pt;
+        color: black;
+        font-family: Trebuchet MS;
+    }
+
+    td {
+        font-size: 10pt;
+        color: black;
+        font-family: Trebuchet MS;
+    }
+
+    .horizrule {
+        border-top: 1px solid #2F6C26;
+        height: 1px;
+        border: 0px;
+        margin: 2px auto 2px 0;
+        padding:0px;
+        background-color: #2F6C26;
+        clear: both;
+    }
+
+    .tablehdrfont {
+        font-size: 10pt;
+        color: #023605;
+        font-family: Georgia;
+    }
+
+    .smallhintfont {
+        font-size: 8pt;
+        color: #404040;
+        font-family: Trebuchet MS;
+    }
+
+    .tableborder {
+        background-color: #2F6C26;
+    }
+
+    .tablehdrbgcolor {
+        background-color: #2F6C26;
+    }
+
+    .tablehdrbgimage {
+        background-image: url(http://sample2.hoaspace.com/images/greentblhdrbg.png);
+    }
+
+    .tablebgcolor {
+        background-color: #E2F5DF;
+    }
+
+    .redmessage {
+        font-size: 10pt;
+        color: #800000;
+        font-family: Trebuchet MS;
+        font-weight: bold;
+    }
+
+    .fixedwidthfont {
+        font-family: Courier New, monospace;
+    }
+
+    .defaultfont {
+        font-size: 10pt;
+    }
+
+    .smallfont {
+        font-size: 8pt;
+    }
+
+    .largefont {
+        font-size: 12pt;
+    }
+
+    .centeralign {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .centeralign table
+    {
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .rightalign {
+        text-align: right;
+    }
+
+    .roundtopcorners {
+        -moz-border-radius-topleft: 5px;
+        -moz-border-radius-topright: 5px;
+	    -webkit-border-top-left-radius: 5px;
+	    -webkit-border-top-right-radius: 5px;
+	    border-radius: 5px;
+    }
+
+    .roundallcorners {
+        -moz-border-radius: 5px;
+	    -webkit-border-radius: 5px;
+	    border-radius: 5px;
+    }
+
+    div.popupoverlay {
+        position: absolute; left: 236px; top: 150px;
+        width: 300px;
+        height: 200px;
+        background: #E2F5DF;
+        z-index: 10001;
+    }
+
+    A { text-decoration: none }
+    A:hover {  color: #4EB540 }
+
+    .communityname, .communityname a, .communityname a:hover {
+    	text-decoration: none;
+    }
+
+    /* End of HOASpace Styles */
+
+    /* flyout menu styles */
+    .menu {
+    	width: 130px;
+    }
+
+    .menu, .menu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .menu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	word-wrap: break-word;
+    	width: 115px;
+    	display: block;
+    	position: relative;
+    	z-index: 5;
+    }
+
+    .menu li:hover {
+    	z-index: 10000;
+    	white-space: normal;
+    	color : #FFFFFF;
+    	/* background : #507D3D; */
+    }
+
+    .menu ul {
+    	visibility: hidden;
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;
+    	top: 0;
+    }
+
+    .menu li:hover>ul {
+    	visibility: visible;
+    	left: 130px;
+    }
+
+    .menu:after, .menu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+
+    .menu, .menu ul {
+    	min-height: 0;
+    }
+
+    .menu ul {
+    	/* background-image: url(empty.gif); */
+    	padding: 8px 8px 8px 8px;
+    	margin: -12px 0 0 0px;
+    }
+
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu, .menu ul li {
+    	color: #377D2D;
+    	background: none;
+    	padding: 2px;
+     	word-wrap: break-word;
+        width: 145px;
+    }
+
+    .menu {
+    	width: 130px;
+    }
+
+    .menu ul {
+     	width: 145px;
+        background: #E2F5DF;
+        border: 1px;
+        border-style: solid;
+        border-color: #2F6C26;
+    }
+
+    .menu a {
+    	text-decoration: none;
+    	color: #377D2D;
+    	padding: 1px;
+    	display: block;
+    }
+
+    .menu a:hover, .menu li:hover>a {
+    	text-decoration: none;
+    	color : #FFFFFF;
+    	background : #507D3D;
+    }
+
+    .menu li {
+    	border: 0;
+    }
+    .menu>li + li, .menu ul>li + li {
+    	border-top: 0;
+    }
+
+    .menu li:hover>ul {
+    	top: 5px;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: BASIC styles - - - */
+    .menu, .menu ul {
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .menu .adxmhoverUL {
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu ul a {
+    	zoom: 1;
+    }
+
+    .menu li {
+    	float: left;
+    	width: 115px;
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {
+    	color : #FFFFFF;
+    	background : #507D3D;
+    }
+
+    .menu .adxmhoverUL {
+    	top: 5px;
+    	left: 90%;
+    }
+
+    .menu li.nohighlight {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight:hover {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight a {
+        cursor: default;
+    	text-decoration: none;
+    	background : none;
+        outline: none;
+    }
+
+
+    /* - - - ADXMENU HORIZONTAL MENU STYLES - - - */
+
+    /* - - - ADxMenu: BASIC styles [ MANDATORY ] - - - */
+
+    /* remove all list stylings */
+    .hmenu, .hmenu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .hmenu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	display: block;
+    	float: left;	/* move all main list items into one row, by floating them */
+    	position: relative;	/* position each LI, thus creating potential IE.win overlap problem */
+    	z-index: 5;		/* thus we need to apply explicit z-index here... */
+    }
+
+    .hmenu li:hover {
+    	z-index: 10000;	/* ...and here. this makes sure active item is always above anything else in the menu */
+    	white-space: normal;/* required to resolve IE7 :hover bug (z-index above is ignored if this is not present)
+    							see http://www.tanfa.co.uk/css/articles/pure-css-popups-bug.asp for other stuff that work */
+    }
+
+    .hmenu li li {
+    	float: none;/* items of the nested menus are kept on separate lines */
+    }
+
+    .hmenu ul {
+    	visibility: hidden;	/* initially hide all submenus. */
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;	/* while hidden, always keep them at the top left corner, */
+    	top: 0;		/* 		to avoid scrollbars as much as possible */
+    }
+
+    .hmenu li:hover>ul {
+    	visibility: visible;	/* display submenu them on hover */
+    	top: 100%;	/* 1st level go below their parent item */
+    }
+
+    .hmenu li li:hover>ul {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* -- float.clear --
+    	force containment of floated LIs inside of UL */
+    .hmenu:after, .hmenu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+    .hmenu, .hmenu ul {	/* IE7 float clear: */
+    	min-height: 0;
+    }
+    /* -- float.clear.END --  */
+
+    /* -- sticky.submenu --
+    	it should not disappear when your mouse moves a bit outside the submenu
+    	YOU SHOULD NOT STYLE the background of the ".hmenu UL" or this feature may not work properly!
+    	if you do it, make sure you 110% know what you do */
+    .hmenu ul {
+    	background-image: url(empty.gif);	/* required for sticky to work in IE6 and IE7 - due to their (different) hover bugs */
+    	padding: 30px 30px 30px 30px;
+    	margin: 0px 0px 0px -4px;
+    	/*background: #f00;*/	/* uncomment this if you want to see the "safe" area.
+    								you can also use to adjust the safe area to your requirement */
+    }
+
+    .hmenu ul ul {
+    	padding: 4px 4px 4px 4px;
+    	margin: -5px 0px 0px 0px;
+    }
+
+    /* -- sticky.submenu.END -- */
+
+
+    /* - - - ADxMenu: DESIGN styles [ OPTIONAL, design your heart out :) ] - - - */
+
+    .hmenu, .hmenu ul li {
+    	color: #377D2D;
+    }
+
+    .hmenu ul {
+    	width: 145px;
+        background: #E2F5DF;
+        border: 1px;
+        padding: 4px 2px;
+        border-style: solid;
+        border-color: #2F6C26;
+    }
+
+    .hmenu a {
+    	text-decoration: none;
+    	color: #377D2D;
+    	padding: 2px 8px;
+    	display: block;
+    	position: relative;
+        border: 0;
+        margin: 0;
+    }
+
+    .hmenu a:hover, .hmenu li:hover>a {
+    	text-decoration: none;
+    	color : #FFFFFF;
+    	background : #507D3D;
+    }
+
+    .hmenu li li {	/* create borders around each item */
+    	border: none; /* 1px solid #2F6C26; */
+    }
+
+    .hmenu ul>li + li {	/* and remove the top border on all but first item in the list */
+    	border-top: 0;
+    }
+
+    .hmenu li li:hover>ul {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /* special colouring for "Main menu:", and for "xx submenu" items in ADxMenu
+    	placed here to clarify the terminology I use when referencing submenus in posts */
+    .hmenu>li:first-child>a, .hmenu li + li + li li:first-child>a {
+    	/* color: #567 */
+    }
+
+    /* Fix for IE5/Mac \*//*/
+    .hmenu a {
+    	float: left;
+    }
+    /* End Fix */
+
+    .hmenu li.nohighlight {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .hmenu li.nohighlight:hover {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .hmenu li.nohighlight a {
+        cursor: default;
+    	text-decoration: none;
+    	background : none;
+        outline: none;
+    }
+-->
+</style>
+
+</head>
+
+<script type="text/javascript" src="http://www.hoademo.net/java/misc.js"></script>
+<script type="text/javascript" src="http://www.hoademo.net/java/ADxMenu.js"></script>
+<script type="text/javascript" src="http://www.hoademo.net/tiny_mce/tiny_mce.js"></script>
+<script type="text/javascript" src="http://www.hoademo.net/tiny_mce/tiny_mce_init.js"></script>
+<script type="text/javascript" src="http://www.hoademo.net/java/popups.js"></script>
+
+<script type="text/javascript">
+<!--
+function ToggleMenuItem(item) {
+   obj = document.getElementById(item);
+   visible = (obj.style.display != "none")
+   key = document.getElementById("img_" + item);
+   if (visible) {
+     obj.style.display = "none";
+     key.innerHTML = "<img src='http://sample2.hoaspace.com/images/plus.jpg' width=11 height=11 border=0>";
+   } else {
+     obj.style.display = "block";
+     key.innerHTML = "<img src='http://sample2.hoaspace.com/images/minus.jpg' width=11 height=11 border=0>";
+   }
+}
+
+function closeOverlay() {
+   obj = document.getElementById('overlay_popup');
+   obj.style.display = "none";
+}
+-->
+</script>
+
+<!-- ^CHATSCRIPT^ -->
+
+<body bgcolor="F2FFF0" background="http://sample2.hoaspace.com/custom/green_bg.jpg" topmargin="0" leftmargin="0" rightmargin="0" marginwidth="0" marginheight="0" text="#000000" alink="#377D2D" link="#377D2D" vlink="#377D2D" >
+
+                <div class='popupoverlay' id='overlay_popup'>
+                <table width=300 height=200 class="tablehdrbgcolor" cellspacing=0 cellpadding=0 border=0 style="width:300 px; height:200 px; border:1px solid #2F6C26">
+                <tr class="tablehdrbgcolor tablehdrbgimage" style="height:20px;">
+                  <td>
+                  <a href="#" onClick="closeOverlay();"><img src="http://www.hoademo.net/images/closebtn.png" border=0 width=16 height=16 alt="Close" style="float:right"></a>
+                  <div class="centeralign" style="color:#023605"><span class="defaultfont"><b>Community Notice</b></span></div>
+                  </td>
+                </tr>
+                <tr style="background:#F6FFDE" valign=top>
+                  <td valign=top>
+                  <table border=0 cellpadding=1 width=100%>
+                    <tr><td valign=top><P style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="FONT-FAMILY: arial,helvetica,sans-serif; FONT-SIZE: 12pt" _mce_style="font-family: arial,helvetica,sans-serif; font-size: 12pt;"><STRONG><SPAN style="FONT-FAMILY: ; COLOR: #005101; TEXT-DECORATION: underline" _mce_style="color: #005101; text-decoration: underline;">Popup Notice Window</SPAN></STRONG></SPAN></P>
+<P style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva; COLOR: #3a342b; FONT-SIZE: 10pt" _mce_style="font-family: trebuchet ms,geneva; color: #3a342b; font-size: 10pt;">Use this popup window feature to display an important notice to residents when they visit your community web site!&nbsp; You can even set an expiration date after which the message will no longer appear.&nbsp; Click the "X" in the upper-right corner of the window to close it and continue viewing the rest of the site.</SPAN></P></td></tr>
+                  </table>
+                  </td>
+                </tr>
+                </table>
+                </div>
+
+                <script>
+                  CenterDiv('overlay_popup', 300, 200, '#F6FFDE')
+                </script>
+
+
+<div class="centeralign">
+
+
+
+<!-- Borderless table to place ad in rightmost cell -->
+<table width="863" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:863px">
+<tr>
+  <td valign=top>
+
+  <!-- Table to create border around page -->
+  <table width="773" bgcolor="#F1FAF0" border=0 cellspacing=1 cellpadding=0 style="table-layout:fixed; width:773">
+  <tr>
+    <td valign=top>
+
+    <!-- Title Image -->
+    <table width="100%" bgcolor="#F1FAF0" border=0 cellspacing=0 cellpadding=0>
+    <tr>
+       <td height=122 background="http://sample2.hoaspace.com/images/title_spring.jpg" style="background-repeat:no-repeat; padding:0; margin:0;">
+                   <div style="display:table;">
+            <table border=0 height=100% width=350 cellspacing=0 cellpadding=5 style="margin:0px; width:350px; height:100%">
+            <tr>
+              <td width=15 style="width:15px">&nbsp;</td>
+              <td height=100% style="height:100%;">
+              <div class="centeralign" style="position:relative; top:0px;; text-decoration: none; font-family:Impact; color:#0D4D02; font-size:30pt;">
+              <b> Sample Village </b>
+              </div>
+              </td>
+            </tr>
+          </table>
+          </div>
+
+       </td>
+    </tr>
+    </table>
+
+    <!-- Main Page with Menu and Content -->
+    <table width="100%" height=500 bgcolor="#F1FAF0" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:100%">
+    <tr>
+
+      <!-- Side Navigation Bar -->
+      <td width="130" style="width:130px; display:none" height="100%" valign="top" bgcolor="#F1FAF0" background="http://sample2.hoaspace.com/images/sidebar_spring.jpg">
+        <table height="100%" width="130" style="width:130px; display:none" border=0 cellspacing=0 cellpadding=6>
+        <tr>
+        <td valign="top" width="130" style="width:130px; display:none">
+        </td>
+        </tr>
+        </table>
+      </td>
+
+      <!-- Document Body -->
+      <td width="100%" style="width:100%;" bgcolor="#F1FAF0" valign="top">
+        <table width="100%" style="width:100%; padding:0px; margin:0px" bgcolor="#F1FAF0" align=left border=0 cellspacing=0 cellpadding=0>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:0px; margin:0px">
+          <span class="defaultfont">
+        <table width=100% class="tablebgcolor" style="border-bottom: 1px solid #2F6C26; margin:0px; padding:0px; width:100%">
+          <tr>
+            <td>
+<ul class="adxm hmenu">
+<li ><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="http://www.hoademo.net/cgi-bin/index.pl" ><b>Home</b></a></span></li>
+<li class="nohighlight"><span class=defaultfont>&nbsp;&nbsp;&nbsp;&nbsp;</span></li>
+<li ><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="http://www.hoademo.net/cgi-bin/loginout.pl?action=login" ><b>Login</b></a></span></li>
+<li class="nohighlight"><span class=defaultfont>&nbsp;&nbsp;&nbsp;&nbsp;</span></li>
+                    <li ><span style="font-family: Georgia; font-size: 9pt; color:black"><a href="#"><b>Members&nbsp;&nbsp;<img src="http://sample2.hoaspace.com/images/submenuarrowdn.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="http://www.hoademo.net/cgi-bin/register.pl" ><b>Register</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Profile</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Directory</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Messages</b></span></a></span></li>
+</ul></li>  <!-- end of submenu -->
+                    <li ><span style="font-family: Georgia; font-size: 9pt; color:black"><a href="#"><b>Information&nbsp;&nbsp;<img src="http://sample2.hoaspace.com/images/submenuarrowdn.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="http://www.hoademo.net/cgi-bin/aboutus.pl" ><b>About Us</b></a></span></li>
+<li ><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="http://www.hoademo.net/cgi-bin/amenities.pl" ><b>Amenities</b></a></span></li>
+<li ><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="http://www.hoademo.net/cgi-bin/map.pl" ><b>Location</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Weather</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Web Links</b></span></a></span></li>
+<li ><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="http://www.hoademo.net/cgi-bin/faq.pl" ><b>FAQ</b></a></span></li>
+</ul></li>  <!-- end of submenu -->
+                    <li ><span style="font-family: Georgia; font-size: 9pt; color:black"><a href="#"><b>Community&nbsp;&nbsp;<img src="http://sample2.hoaspace.com/images/submenuarrowdn.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Photos</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>News</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Calendar</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Documents</b></span></a></span></li>
+</ul></li>  <!-- end of submenu -->
+                    <li ><span style="font-family: Georgia; font-size: 9pt; color:black"><a href="#"><b>Interact&nbsp;&nbsp;<img src="http://sample2.hoaspace.com/images/submenuarrowdn.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Discussions</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Classifieds</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Surveys</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Reservations</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Clubs</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Recipes</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Pet Registry</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Online Forms</b></span></a></span></li>
+</ul></li>  <!-- end of submenu -->
+                    <li ><span style="font-family: Georgia; font-size: 9pt; color:black"><a href="#"><b>Contact&nbsp;&nbsp;<img src="http://sample2.hoaspace.com/images/submenuarrowdn.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>HOA</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Board</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Committees</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Utilities</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Georgia; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Violations</b></span></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li class="nohighlight"><span class=defaultfont>&nbsp;&nbsp;&nbsp;&nbsp;</span></li>
+</ul>
+</td>
+</tr>
+</table>
+          <div align="left"></div>
+          </span>
+          </td>
+        </tr>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:4px;">
+          <span class="defaultfont">
+          <!-- Dynamic Content -->
+        <span class="largefont" style="float:left; width:75%; margin:0; padding:0"><strong>Home</strong></span>
+        <span class="smallhintfont" style="float:right; margin:0; padding:0; position:relative; top:5;"></span><br>
+        <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px;">
+        <span class="defaultfont"><DIV style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;" mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="COLOR: rgb(70,72,6)" _mce_style="color: #464806;" mce_style="color: #464806;"><SPAN style="FONT-FAMILY: 'trebuchet ms', geneva; FONT-SIZE: 10pt" _mce_style="font-family: 'trebuchet ms', geneva; font-size: 10pt;">To view this demonstration site, please <A href="http://hoademo.net/cgi-bin/loginout.pl" _mce_href="http://hoademo.net/cgi-bin/loginout.pl" mce_href="http://hoademo.net/cgi-bin/loginout.pl">log in</A> with the User ID and Password of "<STRONG><SPAN style="FONT-FAMILY: 'courier new', courier" _mce_style="font-family: 'courier new', courier;"><SPAN mce_style="font-family: courier new,courier,monospace;">demo</SPAN></SPAN></STRONG>"<BR></SPAN><BR></SPAN><SPAN style="FONT-FAMILY: 'trebuchet ms', geneva; COLOR: rgb(105,104,110); FONT-SIZE: 8pt" _mce_style="font-size: 8pt; font-family: 'trebuchet ms', geneva; color: #69686e;">Please note that this demo site is an example of our Mega plan, and includes all of the features we offer.<BR>Included features vary per plan. &nbsp;See our <A href="http://www.hoaspace.com/featurechart.htm" target=_blank _mce_href="http://www.hoaspace.com/featurechart.htm">Plan Comparison</A> for more information.</SPAN></DIV>
+<HR style="BORDER-BOTTOM: #354e07 1px solid; BORDER-LEFT: medium none; BORDER-TOP: medium none; BORDER-RIGHT: medium none" _mce_style="border: 1px solid #354e07; color: #354e07" mce_style="color: #354e07;">
+
+<DIV style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;" mce_style="text-align:center; margin-left:auto; margin-right:auto;">
+<TABLE style="text-align:center; margin-left:auto; margin-right:auto; WIDTH: 100%" class=mceItemTable border=0 cellSpacing=1 cellPadding=1 _mce_style="text-align:center; margin-left:auto; margin-right:auto; width: 100%;">
+<TBODY style="TEXT-ALIGN: left" _mce_style="text-align: left;" mce_style="text-align: left;">
+<TR style="TEXT-ALIGN: left" _mce_style="text-align: left;" mce_style="text-align: left;">
+<TD style="TEXT-ALIGN: left" width=10 _mce_style="text-align: left;" mce_style="text-align: left;"><BR></TD>
+<TD style="TEXT-ALIGN: left" vAlign=top width=* _mce_style="text-align: left;" mce_style="text-align: left;"><SPAN style="FONT-FAMILY: Trebuchet MS,Georgia,Arial; FONT-SIZE: x-small" _mce_style="font-family: Trebuchet MS,Georgia,Arial; font-size: x-small;" mce_style="font-family: Trebuchet MS,Georgia,Arial; font-size: x-small;"><SPAN style="COLOR: rgb(52,104,43); FONT-SIZE: x-small" _mce_style="color: #34682b; font-size: x-small;" mce_style="color: #34682b; font-size: x-small;"><SPAN style="COLOR: rgb(0,0,0)" _mce_style="color: #000000;" mce_style="color: #000000;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><SPAN style="FONT-SIZE: x-small" _mce_style="font-size: x-small;" mce_style="font-size: x-small;"><SPAN style="COLOR: rgb(51,102,0)" _mce_style="color: #336600;" mce_style="color: #336600;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><SPAN style="FONT-SIZE: small" _mce_style="font-size: small;" mce_style="font-size: small;"><B>
+<HR style="BORDER-BOTTOM: #354e07 2px dotted; BORDER-LEFT: #354e07 2px dotted; COLOR: #354e07; BORDER-TOP: #354e07 2px dotted; BORDER-RIGHT: #354e07 2px dotted" _mce_style="border: 2px dotted #354e07; color: #354e07" mce_style="color: #354e07;">
+</B></SPAN></SPAN></SPAN></SPAN></SPAN></SPAN></SPAN></SPAN>
+<DIV style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;" mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="COLOR: #004705; FONT-SIZE: 14pt" _mce_style="color: #004705; font-size: 14pt;" mce_style="font-size: 12pt;"><SPAN style="FONT-FAMILY: Trebuchet MS,Georgia,Arial" _mce_style="font-family: Trebuchet MS,Georgia,Arial;" mce_style="font-family: Trebuchet MS,Georgia,Arial;"><SPAN mce_style="color: #34682b;"><SPAN mce_style="color: #000000;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><SPAN mce_style="color: #336600;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><B><SPAN mce_style="color: #202687;">Welcome to the website for</SPAN></B></SPAN></SPAN></SPAN></SPAN></SPAN></SPAN><BR><SPAN style="FONT-FAMILY: Trebuchet MS,Georgia,Arial" _mce_style="font-family: Trebuchet MS,Georgia,Arial;" mce_style="font-family: Trebuchet MS,Georgia,Arial;"><SPAN mce_style="color: #34682b;"><SPAN mce_style="color: #000000;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><SPAN mce_style="color: #336600;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><B><SPAN mce_style="color: #202687;">Sample Village!</SPAN></B></SPAN></SPAN></SPAN></SPAN></SPAN></SPAN></SPAN></DIV><SPAN _mce_style="font-family: Trebuchet MS,Georgia,Arial; font-size: x-small;" mce_style="font-family: Trebuchet MS,Georgia,Arial; font-size: x-small;"><SPAN _mce_style="color: #34682b; font-size: x-small;" mce_style="color: #34682b; font-size: x-small;"><SPAN style="FONT-FAMILY: 'Trebuchet MS', Georgia, Arial; COLOR: rgb(0,0,0); FONT-SIZE: x-small" _mce_style="color: #000000;" mce_style="color: #000000;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><SPAN style="FONT-SIZE: x-small" _mce_style="font-size: x-small;" mce_style="font-size: x-small;"><SPAN style="COLOR: rgb(51,102,0)" _mce_style="color: #336600;" mce_style="color: #336600;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><SPAN style="FONT-SIZE: small" _mce_style="font-size: small;" mce_style="font-size: small;"><B>
+<HR style="BORDER-BOTTOM: #354e07 2px dotted; BORDER-LEFT: #354e07 2px dotted; COLOR: #354e07; BORDER-TOP: #354e07 2px dotted; BORDER-RIGHT: #354e07 2px dotted" _mce_style="border: 2px dotted #354e07; color: #354e07" mce_style="color: #354e07;">
+</B></SPAN></SPAN></SPAN></SPAN></SPAN></SPAN>
+<P style="TEXT-ALIGN: left; FONT-FAMILY: 'Trebuchet MS', Georgia, Arial; COLOR: rgb(52,104,43); FONT-SIZE: x-small" _mce_style="text-align: left;" mce_style="TEXT-ALIGN: left"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><SPAN style="COLOR: rgb(0,0,0); FONT-SIZE: 10pt" _mce_style="color: #000000; font-size: 10pt;" mce_style="color: #000000; font-size: 10pt;">This site will provide a single place where Sample Village residents can find news and information or discuss issues about the community.</SPAN></SPAN></P>
+<P style="TEXT-ALIGN: left; FONT-FAMILY: 'Trebuchet MS', Georgia, Arial; COLOR: rgb(52,104,43); FONT-SIZE: x-small" _mce_style="text-align: left;" mce_style="TEXT-ALIGN: left"><SPAN style="COLOR: rgb(0,0,0)" _mce_style="color: #000000;" mce_style="color: #000000;"><SPAN style="FONT-FAMILY: trebuchet ms,geneva" _mce_style="font-family: trebuchet ms,geneva;" mce_style="font-family: trebuchet ms,geneva;"><SPAN style="FONT-SIZE: 10pt" _mce_style="font-size: 10pt;" mce_style="font-size: 10pt;">Please <A href="http://hoademo.net/cgi-bin/loginout.pl" _mce_href="http://hoademo.net/cgi-bin/loginout.pl" mce_href="http://hoademo.net/cgi-bin/loginout.pl">log in</A> so you can browse the entire site and check out all of the features, such as downloading community <A href="http://hoademo.net/cgi-bin/documents.pl" target=_self _mce_href="http://hoademo.net/cgi-bin/documents.pl" mce_href="http://hoademo.net/cgi-bin/documents.pl">documents</A>, viewing the <A href="http://hoademo.net/cgi-bin/photos.pl" target=_self _mce_href="http://hoademo.net/cgi-bin/photos.pl" mce_href="http://hoademo.net/cgi-bin/photos.pl">photos </A>in the photo gallery, or taking a <A href="http://hoademo.net/cgi-bin/survey.pl" target=_self _mce_href="http://hoademo.net/cgi-bin/survey.pl" mce_href="http://hoademo.net/cgi-bin/survey.pl">survey</A>. </SPAN></SPAN></SPAN></P>
+<P style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;" mce_style="TEXT-ALIGN: left"><SPAN style="FONT-FAMILY: 'trebuchet ms', geneva; FONT-SIZE: 8pt" class=Apple-style-span _mce_style="font-family: 'trebuchet ms', geneva; font-size: 8pt;">        <script>
+            var sb_Content = '<p><div style="width:100%;background-color:#E2F5DF">Several large alligators have been sighted by Sample Lake recently. Be sure to keep your children and small pets away from the shoreline!</div></p><hr class="horizrule" style="text-align:center; margin:5px auto 5px auto"><p><div style="width:100%;background-color:#E2F5DF">As of Oct. 1st the new front entrance gate code will be changed.&nbsp; Please check your next dues statement&nbsp;for the new code, and be sure to&nbsp;notify all drivers in your family to this change.</div></p><hr class="horizrule" style="text-align:center; margin:5px auto 5px auto"><p><div style="width:100%;background-color:#E2F5DF">Starting with your September dues, payments will now be sent to a new address. &nbsp;Please be sure to use the address printed on your new payment coupons which will are being mailed to all residents now.</div></p><hr class="horizrule" style="text-align:center; margin:5px auto 5px auto"><div class="centeralign">---</div>';
+            var sb_Height = 110;
+            var sb_Width = 350;
+            var sb_Speed = 1;
+            var sb_BorderColor = '#2F6C26';
+            var sb_BackColor = '#E2F5DF';
+        </script>
+        <script type="text/javascript" src="http://sample2.hoaspace.com/java/scrollbox.js"></script>
+
+        <table width=350 class="tablehdrbgcolor roundtopcorners" border=0 cellpadding=1 cellspacing=0>
+        <tr class="tablehdrbgcolor">
+            <td class="tablehdrbgcolor">
+
+            <table width=100% cellpadding=2 cellspacing=0 class="tablebgcolor" style="width:100%">
+            <tr class="tablehdrbgcolor tablehdrbgimage">
+                <td colspan=2><span class="tablehdrfont"><div class="centeralign"><b>Announcements</b><span style="float:right;"><a href="http://www.hoademo.net/cgi-bin/announce.pl?action=admin"><span class="smallfont"><img src="http://sample2.hoaspace.com/images/edit.gif" style="width:13px; height:13px; margin:0px; padding:0px; border-style:none;" title="Edit" alt="Edit"></span></a></span></div></span></td>
+            </tr>
+            <tr>
+                <td class="tablebgcolor">
+                <div id="sb_scrollbox"><div id="sb_scrolltext" style="text-align:left; font-size:10pt; font-family:Trebuchet MS"></div></div>
+                </td>
+            </tr>
+            </table>
+        </tr>
+        </table>
+
+        <script>
+        InitScrollBox();
+        DoScrollBox();
+        </script>
+</SPAN></P></SPAN></SPAN></TD>
+<TD style="TEXT-ALIGN: left" width=10 _mce_style="text-align: left;" mce_style="text-align: left;"><BR></TD>
+<TD style="WIDTH: 235px" lang="" vAlign=top scope="" _mce_style="width: 235px;">
+<CENTER><SPAN style="FONT-FAMILY: arial,helvetica,sans-serif; FONT-SIZE: x-small" _mce_style="font-family: arial,helvetica,sans-serif; font-size: x-small;" mce_style="font-family: arial,helvetica,sans-serif; font-size: x-small;">    <table class="tablehdrbgcolor roundtopcorners" border=0 cellpadding=1 cellspacing=0 style="width:230px">
+    <tr class="tablehdrbgcolor">
+        <td class="tablehdrbgcolor">
+
+        <table cellpadding=2 cellspacing=0 class="tablebgcolor" style="width:100%">
+        <tr class="tablehdrbgcolor tablehdrbgimage">
+            <td colspan=2><span class="tablehdrfont"><div class="centeralign"><b>Recent News</b><span style="float:right;"><a href="http://www.hoademo.net/cgi-bin/news.pl?action=admin"><span class="smallfont"><img src="http://sample2.hoaspace.com/images/edit.gif" style="width:13px; height:13px; margin:0px; padding:0px; border-style:none;" title="Edit" alt="Edit"></span></a></span></div></span></td>
+        </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    11/28/2010
+                    </div>
+                    </td>
+                    <td style="width:160px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.hoademo.net/cgi-bin/news.pl?action=displaystory&storyid=3&return=index.pl" alt="Supervision announced today that they will be offering their cable TV and internet services to Sample Community. This will include basic channels, premium channels, movies-on-demand, as well as high-speed internet access&hellip;" title="Supervision announced today that they will be offering their cable TV and internet services to Sample Community. This will include basic channels, premium channels, movies-on-demand, as well as high-speed internet access&hellip;">SuperVision Cable TV Arrives in Sample Community</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    10/22/2010
+                    </div>
+                    </td>
+                    <td style="width:160px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.hoademo.net/cgi-bin/news.pl?action=displaystory&storyid=2&return=index.pl" alt="The developer of Sample Community has broken ground on the next phase of Sample Community. The new phase will include amenities such as a clubhouse, swimming pool, and tennis courts. 450&hellip;" title="The developer of Sample Community has broken ground on the next phase of Sample Community. The new phase will include amenities such as a clubhouse, swimming pool, and tennis courts. 450&hellip;">New Phase Development Begins</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    9/5/2010
+                    </div>
+                    </td>
+                    <td style="width:160px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.hoademo.net/cgi-bin/news.pl?action=displaystory&storyid=1&return=index.pl" alt="Sample Village has chosen HOASpace.com as their homeowner's association web site provider. The web site will offer residents immediate access to important contact information and HOA documents, as well as online&hellip;" title="Sample Village has chosen HOASpace.com as their homeowner's association web site provider. The web site will offer residents immediate access to important contact information and HOA documents, as well as online&hellip;">Sample Village Chooses HOASpace.com</a>
+                    </div>
+                    </td>
+                </tr>
+        </table>
+        </td>
+    </tr>
+    </table>
+<BR></SPAN><SPAN _mce_style="font-family: arial,helvetica,sans-serif; font-size: x-small;" mce_style="font-family: arial,helvetica,sans-serif; font-size: x-small;"><SPAN style="FONT-FAMILY: arial, helvetica, sans-serif; FONT-SIZE: 8pt" _mce_style="font-family: arial, helvetica, sans-serif; font-size: 8pt;" size="1" face="arial, helvetica, sans-serif">    <table class="tablehdrbgcolor roundtopcorners" width=230 border=0 cellpadding=1 cellspacing=0 style="display:table">
+        <tr class="tablehdrbgcolor">
+            <td class="tablehdrbgcolor">
+
+            <table width=100% cellpadding=2 cellspacing=0 class="tablebgcolor">
+            <tr class="tablehdrbgcolor tablehdrbgimage">
+                <td><span class="tablehdrfont"><div class="centeralign"><b>Upcoming Events</b><span style="float:right;"><a href="http://www.hoademo.net/cgi-bin/calendar.pl?action=admin"><span class="smallfont"><img src="http://sample2.hoaspace.com/images/edit.gif" style="width:13px; height:13px; margin:0px; padding:0px; border-style:none;" title="Edit" alt="Edit"></span></a></span></div></span></td>
+            </tr>
+            <tr class="tablebgcolor">
+                <td class="tablebgcolor">
+                <span class="smallfont">
+                    <div style="line-height:1.2">
+                    Monday, January 17, 2011<br>
+                    &nbsp;
+                    <a href="http://www.hoademo.net/cgi-bin/calendar.pl?action=viewevent&eventid=3&category=&month=1&year=2011&day=17" title="8:00 pm - Come to the community center every other Monday to learn computer basics.  We'll cover features of the Windows operating system as well as popular applications like the Office suite.  ">
+                    <span style="color:#">
+                    
+                    Computers 101
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Saturday, January 22, 2011<br>
+                    &nbsp;
+                    <a href="http://www.hoademo.net/cgi-bin/calendar.pl?action=viewevent&eventid=1&category=&month=1&year=2011&day=22" title="8:00 AM - Swim school for kids 4 to 12. Meet at the community pool every Saturday morning. A certified lifeguard will instruct the classes.         ">
+                    <span style="color:#">
+                    
+                    Swim School
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Saturday, January 29, 2011<br>
+                    &nbsp;
+                    <a href="http://www.hoademo.net/cgi-bin/calendar.pl?action=viewevent&eventid=1&category=&month=1&year=2011&day=29" title="8:00 AM - Swim school for kids 4 to 12. Meet at the community pool every Saturday morning. A certified lifeguard will instruct the classes.         ">
+                    <span style="color:#">
+                    
+                    Swim School
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Monday, January 31, 2011<br>
+                    &nbsp;
+                    <a href="http://www.hoademo.net/cgi-bin/calendar.pl?action=viewevent&eventid=3&category=&month=1&year=2011&day=31" title="8:00 pm - Come to the community center every other Monday to learn computer basics.  We'll cover features of the Windows operating system as well as popular applications like the Office suite.  ">
+                    <span style="color:#">
+                    
+                    Computers 101
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Wednesday, February 2, 2011<br>
+                    &nbsp;
+                    <a href="http://www.hoademo.net/cgi-bin/calendar.pl?action=viewevent&eventid=2&category=&month=2&year=2011&day=2" title="7:30 PM - Let's meet the first Wednesday of every month for various arts and crafts. Bring your ideas and your tools for loads of fun.        ">
+                    <span style="color:#">
+                    
+                    Arts and Crafts
+                    
+                    </span>
+                    </a>
+                    </div>
+            </td>
+        </tr>
+        </table>
+        </td>
+    </tr>
+    </table>
+</SPAN></SPAN></CENTER></TD>
+<TD width=10 _mce_style="text-align: left;" mce_style="text-align: left;"><BR></TD></TR></TBODY></TABLE></DIV>
+<DIV style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;" mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="FONT-SIZE: 8pt" _mce_style="font-size: 8pt;" mce_style="font-family: arial,helvetica,sans-serif; font-size: x-small;"><SPAN style="FONT-FAMILY: 'trebuchet ms', geneva" _mce_style="font-family: 'trebuchet ms', geneva;">
+<TABLE style="HEIGHT: 30px" class=mceItemTable border=0 align=center _mce_style="height: 30px;">
+<TBODY>
+<TR>
+<TD lang="" vAlign=top scope=""><SPAN style="FONT-FAMILY: 'trebuchet ms', geneva; FONT-SIZE: 10pt" _mce_style="font-family: 'trebuchet ms', geneva; font-size: 10pt;">Search the Site</SPAN><BR _mce_bogus="1"></TD>
+<TD lang="" vAlign=top scope="">
+    <script language="javascript">
+    function DisableSearchButton612() {
+      document.smallsearchform612.btnsearch.value = "Wait...";
+      document.smallsearchform612.btnsearch.disabled = "true";
+    }
+    </script>
+
+    <table cellpadding=0 cellspacing=0>
+    <tr valign=top>
+        <td valign=top>
+        <div class="centeralign">
+        <form action="http://www.hoademo.net/cgi-bin/sitesearch.pl?action=dosearch" method="post" name=smallsearchform612 id=smallsearchform612 style="margin:0px;" onSubmit="javascript:DisableSearchButton612();">
+        <span class="defaultfont">
+        <input type=text name=keywords id=keywords size=15 maxlength=200 value="">&nbsp;<input type=submit name=btnsearch id=btnsearch value="Search" style="width:50px;height:20px;font-size:8pt">
+        </span>
+		</form>
+		</div>
+		</td>
+	</tr>
+	</table>
+</TD></TR></TBODY></TABLE></SPAN></SPAN></DIV>
+<HR style="BORDER-BOTTOM: #354e07 1px solid; BORDER-LEFT: medium none; BORDER-TOP: medium none; BORDER-RIGHT: medium none" _mce_style="border: 1px solid #354e07; color: #354e07" mce_style="color: #354e07;">
+
+<TABLE class=mceItemTable border=0>
+<TBODY style="TEXT-ALIGN: left" _mce_style="text-align: left;" mce_style="text-align: left;">
+<TR style="TEXT-ALIGN: left" _mce_style="text-align: left;" mce_style="text-align: left;">
+<TD style="TEXT-ALIGN: left" _mce_style="text-align: left;" mce_style="text-align: left;"><IMG src="http://hoademo.net/custom/palms_left.png" _mce_src="http://hoademo.net/custom/palms_left.png" mce_src="http://hoademo.net/custom/palms_left.png"><BR mce_bogus="1"></TD>
+<TD style="text-align:center; margin-left:auto; margin-right:auto; WIDTH: 400px" lang="" vAlign=top scope="" _mce_style="text-align:center; margin-left:auto; margin-right:auto; width: 400px;"><A title="View detailed weather forecast" href="http://hoademo.net/cgi-bin/weather.pl" _mce_href="http://hoademo.net/cgi-bin/weather.pl" mce_href="http://hoademo.net/cgi-bin/weather.pl"><SPAN style="FONT-FAMILY: courier new; FONT-SIZE: 8pt" _mce_style="font-family: courier new; font-size: 8pt;" mce_style="font-family: courier new; font-size: 8pt;"><B><img src="http://www.hoaspace.com/cgi-bin/weather/hw3.cgi?config=png&forecast=hourly&alt=hwicc&zipcode=33544&country=us&validate=3079625921&hwvbg=E2F5DF&hwvtc=black&hwvdisplay=Wesley Chapel, FL" style="border:1px solid #2F6C26"></B></SPAN></A><BR mce_bogus="1"></TD>
+<TD style="TEXT-ALIGN: left" _mce_style="text-align: left;" mce_style="text-align: left;"><IMG src="http://hoademo.net/custom/palms_right.png" _mce_src="http://hoademo.net/custom/palms_right.png" mce_src="http://hoademo.net/custom/palms_right.png"><BR mce_bogus="1"></TD></TR></TBODY></TABLE>&nbsp;</span>
+        <br>
+          <!-- START OF FOOTER -->
+
+          </span>
+          </td>
+        </tr>
+        <tr>
+          <td colspan=2><div class="centeralign"></div></td>
+        </tr>
+        </table>
+      </td>
+
+    </tr>
+    </table>  <!-- end of main page menu and content -->
+
+    <!-- Page Footer Area -->
+    <table width="100%" bgcolor="#F1FAF0" border=0>
+    <tr>
+      <td colspan=3>
+      <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px; margin-top:4px;">
+      </td>
+    </tr>
+    <tr>
+      <td width=10% valign=top>
+      
+      </td>
+      <td width=75%>
+      <span class="smallhintfont">
+      <div align="center">An <a href="http://www.hoaspace.com/" target="_blank">HOASpace.com</a> Partner.<br />© Copyright 2011 Software with Brains, LLC  All Rights Reserved.<br />You are currently not logged in.</div><br>
+      </span>
+      </td>
+      <td width=15% valign=top>
+      <span class="smallhintfont">
+      <div class="rightalign">
+      &nbsp;<a href="javascript:myVoid()" onClick="ShowPopup('http://www.hoademo.net/cgi-bin/help.pl?context=index.pl&action=main','Help',610,450);return false"><img src="http://sample2.hoaspace.com/images/helpicon.jpg" align="middle" border=0>&nbsp;Help</a>&nbsp;&nbsp;<br>
+      &nbsp;&nbsp;
+      </div>
+      </span>
+      </td>
+    </tr>
+    </table>
+
+    </td>
+  </tr>
+  </table> <!-- end of border table -->
+
+  </td>
+  <td width="80" valign=top><br><br><br><br><br><br><br><br><br><img src="http://hoademo.net/sponsors/images/1129148145.jpg" title="Lease this ad space to a web site sponsor!" border=0><br></td>
+</tr>
+</table> <!-- end of borderless table for ad placement -->
+
+</div>
+
+<div id="shdwdiv" style="display:none; filter:alpha(opacity=75); -moz-opacity:0.75; -khtml-opacity:0.75; opacity:0.75;"></div>
+<div id="bgdiv" style="display:none;"></div>
+<img id="imagetag" style="display:none; border-style:none" src="">
+<a href="" onClick="javascript:ShowImage('', '', 0, 0); return false;"><img id="closeimg" style="display:none; border-style:none" src="http://sample2.hoaspace.com/images/closebtn.png"></a>
+
+</body>
+</html>
+

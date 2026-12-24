@@ -1,0 +1,210 @@
+<html>
+    <head>
+        <TITLE>HVFC Huntingdon Valley Fire Company Run Statistics</TITLE>
+        <META NAME="Author" CONTENT="Alex Polyakov">
+        <META NAME="Keywords" CONTENT="Huntingdon Valley Fire, Lower Moreland, HVFC, Bryn Athyn, Philadelphia, Station 8, Montgomery County, Huntingdon Valley">
+        <META NAME="Description" CONTENT="Huntingdon Valley Fire Company Web Site">
+    </head>
+
+    <!-- link to stylesheet -->
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+    <script type="text/javascript" src="js/functions.js"></script>
+    <script type="text/javascript" src="js/xhr.js"></script>
+    <script type="text/javascript" src="js/ajaxRoutines.js"></script>
+    <script type="text/javascript" src="js/webtoolkit/webtoolkit.sha1.js"></script>
+    <script type="text/javascript" src="js/scriptaculous-js-1.8.0/lib/prototype.js"></script>
+    <script type="text/javascript" src="js/scriptaculous-js-1.8.0/src/scriptaculous.js?load=effects"></script>
+    <script type="text/javascript" src="js/login.js"></script>
+    <script type="text/javascript" src="js/style/style.js"></script>
+    <script type="text/javascript" src="js/menu/dropdownMenu.js"></script>
+    <script type="text/javascript" src="js/menu/memberMenu.js"></script>
+    <script type="text/javascript" src="js/cookies.js"></script>
+    <script type="text/javascript" src="js/statistics.js"></script>
+
+    <script type="text/javascript">
+        var chainedOnload = window.onload;
+        window.onload = function(){
+            // selects current month
+            var month = new Date().getMonth();
+            var year = new Date().getFullYear();            
+
+            if (chainedOnload!=null){ // if previous onload event was set, call it here.
+                chainedOnload();
+            }
+
+            loadStatistics(month, year);
+        }
+    </script>
+
+    <body>
+        <table class="pgtbl" cellpadding="0" cellspacing="0">
+            <tr>
+                <td align="center" valign="middle">
+                    <table class="layouttbl" cellspacing="0" cellpadding="0">
+                        <tr valign="top">
+                            <td colspan="2" class="sitebgcolor">
+                                <img src="images/hvfc5b.jpg" alt="Huntingdon Valley Fire Company"/>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="right" class="sitebgcolor">
+                                <div id="logindiv">&nbsp;</div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="leftpane">
+                                <table cellspacing="0" cellpadding="0" class="leftpanemenutbl">
+                                    <tr>
+                                        <td align="center">
+                                            <table border="0" cellspacing="2" cellpadding="0">
+                                                <tr><td align="center">&nbsp;</td></tr>
+                                                <tr><td align="center"><a href="index.html" class="menulink">Home</a></td></tr>
+                                                <tr><td align="center"><a href="statistics.html" class="menulink">Run Statistics</a></td></tr>
+                                                <tr><td align="center"><a href="history.html" class="menulink">History</a></td></tr>
+                                                <tr><td align="center"><a href="fireprevention.html" class="menulink">Fire Prevention & Safety</a></td></tr>
+                                                <tr><td align="center"><a href="personnel.html" class="menulink">Personnel</a></td></tr>
+                                                <tr><td align="center"><a href="apparatus.html" class="menulink">Apparatus</a></td></tr>
+                                                <tr><td align="center"><a href="gallery.html" class="menulink">Photo Gallery</a></td></tr>
+                                                <tr><td align="center"><a href="guestbook.html" class="menulink">Guestbook</a></td></tr>
+                                                <tr><td align="center"><a href="contact.html" class="menulink">Contact Us</a></td></tr>
+                                                <tr><td align="center"><a href="links.html" class="menulink">Links</a></td></tr>
+                                                <tr><td align="center">&nbsp;</td></tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">636 Red Lion Rd</td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">Huntingdon Valley</td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">PA 19006</td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">(215)947-2454</td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center" class="v10c">
+                                                        <a href="mailto:info@hvfire.org">info@hvfire.org</a>
+                                                    </td>
+                                                </tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                                <tr><td>&nbsp;</td></tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td class="contentpane" valign="top">
+                                 <table cellpadding="2" cellspacing="2" border="0" align="center" width="100%">
+                                    <tr>
+                                        <td class="headline"><B>&nbsp;HVFC Run Statistics</B></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <table cellpadding="2" cellspacing="1" style="border:1px solid gray" width="100%">
+                                                <tr>
+                                                    <td valign="top">
+                                                        <table cellpadding="0" cellspacing="0">
+                                                            <tr>
+                                                                <td class="v10b" colspan="3"
+                                                                    style="border:1px solid black;background-color:#FBD818">Select Month and Year:</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td style="padding-top:2px;">
+                                                                    <select id="monthselect" class="v10">
+                                                                        <option value="0">January</option>
+                                                                        <option value="1">February</option>
+                                                                        <option value="2">March</option>
+                                                                        <option value="3">April</option>
+                                                                        <option value="4">May</option>
+                                                                        <option value="5">June</option>
+                                                                        <option value="6">July</option>
+                                                                        <option value="7">August</option>
+                                                                        <option value="8">September</option>
+                                                                        <option value="9">October</option>
+                                                                        <option value="10">November</option>
+                                                                        <option value="11">December</option>
+                                                                    </select>
+                                                                </td>
+                                                                <td style="padding-top:2px;">
+                                                                    <select id="yearselect" class="v10"></select>
+                                                                </td>
+                                                                <td valign="top" style="padding-top:2px;">
+                                                                    <table cellpadding="1" cellspacing="0">
+                                                                        <tr>
+                                                                            <td width="50px" class="submitbtnnowidth" onclick="loadStatistics($('monthselect').value,$('yearselect').value)">View</td>
+                                                                        </tr>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td colspan="3">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td colspan="3">
+                                                                    <span id="createstatmsg"></span>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td colspan="3">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="v10b" colspan="3" style="border:1px solid black;background-color:#FBD818">Calls by Year:</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td colspan="3" style="padding-top:2px;"><span id="callsbyyear"></span></td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                    <td width="50px"></td>
+                                                    <td valign="top">
+                                                        <span id="monthlystatspan">&nbsp;</span>
+                                                    </td>
+                                                    <td valign="middle" align="center" width="300px">
+                                                        <table cellpadding="0" cellspacing="0" width="100%">
+                                                            <tr>
+                                                                <td><div style="height:185px;width:1px"></div></td>
+                                                                <td valign="top" align="center"><div id="chartdiv"></div></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td colspan="2" align="center">
+                                                                    <span id="detailchartlink"></span>                                                                    
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>                                               
+                                            </table>
+                                        </td>
+                                    </tr>
+                                     <tr><td>&nbsp;</td></tr>
+                                     <tr><td align="right" id="addbtntd">&nbsp;</td></tr>
+                                    <tr>
+                                        <td align="right">
+                                            <span id="rundetails">&nbsp;</span>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer" colspan="2">
+                                <table class="footertbl" cellspacing="0" cellpadding="2">
+                                    <tr>
+                                        <td align="left" class="v10c">&copy;www.hvfire.org 2007</td>
+                                        <td align="right" class="v10c">
+                                            designed and developed by <a href="http://www.edgeisle.com" style="color:#FBD818">Alex Polyakov</a>&nbsp;<a href="http://www.edgeisle.com" style="color:#FBD818">www.edgeisle.com</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Stock Pro University - IN DEVELOPMENT</title>
+<link rel="stylesheet" type="text/css" media="all" href="/styles/master.css" />
+<link rel="stylesheet" type="text/css" media="all" href="/styles/homepage.css" />
+<!--[if lt IE 7]>
+	<script type='text/javascript' src='/scripts/IE7/ie7-standard-p.js'></script>
+	<link href='/styles/ie6.css' rel='stylesheet' type='text/css' media='all' />
+<![endif]-->
+<!--[if IE]>
+	<link href='/styles/ie.css' rel='stylesheet' type='text/css' media='all' />
+<![endif]-->
+
+<script src="/scripts/prototype.js" type="text/javascript" > </script>
+<script src="/scripts/clocks.js" language="javascript" type="text/javascript"> </script>
+
+
+
+<style type="text/css">
+#footer {
+	float: left !important;
+}
+</style>
+</head>
+
+<body onload="clock()">
+	<center>
+		<div id="container">
+			<div id="topNav">
+			<a href="/LoginForm">Login</a>&nbsp; | &nbsp; 
+				<a href="/RegisterForm">Register</a> | &nbsp; 
+				<a href="/faq.html">FAQ</a>
+			</div>
+			
+			<form name="dateTime" id="dateTime">
+			  <input type="text" class="nonInput" name="jsdate" id="jsdate" size="35" value="" readonly="readonly" />
+			  <input type="text" class="nonInput" name="jstime" id="jstime" size="10"  value="" readonly="readonly" />
+			</form>
+	
+			<div id="nav">
+				<table width="100%" border="0" cellspacing="0" cellpadding="0">
+					<tr>
+						<td style = "padding-left:0px;">	
+							<a href="/">
+								<img src="/images/navHome.jpg" width="65" class="background" />
+								<img src="/images/navHoverHome.jpg" width="65" class="hoverBackground" />
+							</a>
+						</td>
+						<td>					
+							<a href="/MorningMeetings">
+								<img src="/images/navMeetings.jpg" width="155" class="background" />
+								<img src="/images/navHoverMeetings.jpg" width="155" class="hoverBackground" />
+							</a>
+						</td>
+						<td>
+							<a href="/TrainingRooms">
+								<img src="/images/navTraining.jpg" width="114" class="background" />
+								<img src="/images/navHoverTraining.jpg" width="114" class="hoverBackground" />
+							</a>
+						</td>
+						<td>
+							<a href="/Classes">
+								<img src="/images/navClasses.jpg" width="65" class="background" />
+								<img src="/images/navHoverClasses.jpg" width="65" class="hoverBackground" />
+							</a>						
+						</td>
+						<td>
+							<a href="/Enrollment">
+								<img src="/images/navEnrollment.jpg" width="105" class="background" />
+								<img src="/images/navHoverEnrollment.jpg" width="105" class="hoverBackground" />
+							</a>						
+						</td>
+						<td>
+							<a href="/Locations">
+								<img src="/images/navLocations.jpg" width="89" class="background" />
+								<img src="/images/navHoverLocations.jpg" width="89" class="hoverBackground" />
+							</a>						
+						</td>
+						<td>
+							<a href="/Professors">
+								<img src="/images/navProfessors.jpg" width="97" class="background" />
+								<img src="/images/navHoverProfessors.jpg" width="97" class="hoverBackground" />
+							</a>
+						</td>
+
+					</tr>				
+				</table>
+			</div>
+		
+			
+	<div id="homepageLeft">
+		<div id="mission">
+			<img src="images/missionHeader.png" width="490" height="25" alt="" />
+			<div>
+				Welcome to Stock Pro University! 
+				Our mission is to provide education to 
+				traders of all experience levels - 
+				from beginner to pro - on the tools and methodologies needed to trade in any market. 
+				Each day, we will provide fresh information, trends, and tips on how to conquer today's market.  
+				If you've ever wanted to try your hand at equity trading, we can show you how we do it - and how <strong><em>you can do it too</em></strong>.  
+			</div>
+		</div>
+		<h2>LIVE Training Room</h2>
+		<div id="traningRoom">
+		<!-- 
+			</div>
+			-->
+			<div class="image">
+				<img src="images/trainingRoom.jpg" width="189" height="152" alt="Live Training" />
+			</div>
+			<div id="trainingRight">
+				<p>
+					<span class="yellow">WATCH</span> and  <span class="yellow">LISTEN</span> as we
+					announce our moves and positions in  <span class="yellow">REAL-TIME</span>
+				</p>
+				<a href="TrainingRooms" class="bigButton">Choose Room</a>
+			</div>
+			<div class="clear"></div>
+		</div>
+		<!-- 
+		<h2>Marketing &amp; Research Data</h2>
+		<div id="marketingResearchData">
+		</div>
+		-->
+		<h2>Day Trading Classes</h2>
+		<div id="classesData">
+		
+			<div class="classesImage">
+				<img src="images/istock/classesSmall.jpg" alt="Classes"/>
+			</div>
+			<p><br />We provide top-notch training on how to use software screens
+			and stock charts to make informed decisions on market trends. Our traders learn basic fundamentals that help 
+			them use their tools to take their trading to the next level. <a id="forgotPassword" href="/Classes">Read More...</a></p>
+		</div>
+	</div>
+	<div id="homepageRight">
+
+		<div id="loginFormContainer">
+			<!--  TODO - This should test if the user is logged in and show something else if so -->
+				<div id="loginForm">
+				<img src="images/loginFormTop.jpg" width="230" height="32" alt="" />
+				<form method="post" action="Creation/LoginUser">
+					<div><label for="username">Username</label></div>
+					<input type="text" name="USUSERNAME" class="textField" />
+					<div><label for="password">Password</label></div>
+					<input type="password" name="USPASSWORD" class="textField" />
+					<input type="button" name="register" value="Register" class="submit" onclick="location.href='RegisterForm';"/>
+					<input type="submit" name="login" value="Login" class="submit" id="login" />
+				</form> 
+				<a id="forgotPassword" href="/ForgotPasswordForm">Forgot Password?</a>
+			</div>
+		</div>
+
+		
+		<h2>Morning Meetings</h2>
+		<div id="morningMeetings">
+			<img src="images/istock/morningmeetings.jpg" alt="Morning Meetings" />
+			<!--   width="231" height="215"  -->
+			<div>Watch our <span class="yellow">LIVE</span> morning meetings we use news and trends to predict the market moves for the day.</div>
+			<a href="MorningMeetings" class="bigButton">Watch</a>
+		</div>
+	</div>
+<div class="clear"></div>
+			<div id="footer">
+				<div id="disclaimer">
+				Disclaimer: Information presented on this site is a guide only. It may not necessarily be correct and is not intended to be taken as financial advice nor  has it been prepared with regard to the individual investment needs and objectives or  financial situation of any particular person. Stock quotes are believed to be accurate and correctly dated, but Stock Pro University does not warrant or guarantee their accuracy or date.</div>
+			</div>
+		</div>
+	</center>
+</body>
+</html>

@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <title>Cult News Network</title>
+  <link rel="Stylesheet" rev="Stylesheet" href="/lib/cultnews.css" type="text/css" />
+</head>
+<body>
+
+<!-- main table for alignment -->
+<table class="main-table">
+	<tr>
+		<!-- sidebar contains the sponsors, disclaimer, etc. -->
+		<td class="sidebar">
+				<table class="sponsors">
+			<tr><td class="sponsors-header"></td></tr>
+			<tr><td class="sponsors-cell"><img src="/images/members.gif" alt="Members Section" /></td></tr>
+			<tr><td class="sponsors-body">
+			<form method="post" action="/members" name="memberlogin">
+			<table>
+			<tr><td class="sidebar-text">Nickname:</td></tr>
+			<tr><td><input type="text" size="10" name="nickname"  class="sidebar-input"></td></tr>
+			<tr><td class="sidebar-text">Password:</td></tr>
+			<tr><td><input type="password" size="10" name="password"  class="sidebar-input"></td></tr>
+			</table>
+			<input type="submit" value="Login Now" class="sidebar-submit"/>
+			<br />
+			<a href="/register" class="sponsor-links">Register</a><br /><a href="/password" class="sponsor-links">Lost login info?</a></form>
+			</td></tr>
+		</table>
+		<br />
+		<table class="sponsors">
+			<tr><td class="sponsors-cell"><img src="/images/sponsors.gif" alt="Sponsors" /></td></tr>
+			<tr><td class="sponsors-body">
+			<a href="http://www.rickross.com/" class="img-link"><img src="/images/ri_logo.gif" class="img-link" alt="The Rick A. Ross Institute" /></a><br><a href="http://www.rickross.com/" class="sponsor-links">The Rick A. Ross Institute</a>
+			<br /><br /><a href="http://www.culteducation.com/" class="img-link"><img src="/images/culted_logo.gif" class="img-link" alt="CultEducation.com" /></a><br><a href="http://www.culteducation.com/" class="sponsor-links">CultEducation.com</a>
+			<br /><br /><a href="http://www.cultnews.com/" class="img-link"><img src="/images/cultnews_newlogo.gif" class="img-link" alt="CultNews.com" /></a><br><a href="http://www.cultnews.com/" class="sponsor-links">CultNews.com</a>
+
+			<br />
+			</td></tr>
+		</table>
+		<br />
+		<table class="sponsors">
+			<tr><td class="sponsors-cell"><img src="/images/help.gif" alt="Help" /></td></tr>
+			<tr><td class="disclaimer-body">
+			<ul class="sponsor-ul">
+			<li><a href="/top50" class="sponsor-links">Top 50 Links</a></li>
+			<li><a href="/cultnews.rss" class="sponsor-links">RSS Feed</a></li>
+			</ul>
+			<ul class="sponsor-ul">
+			<li><a href="javascript:lw('/help/index.html')" class="sponsor-links">Help Topics</a></li>
+			<li><a href="javascript:lw('/help/index.html#homepage')" class="sponsor-links">Home Page</a></li>
+			<li><a href="javascript:lw('/help/index.html#register')" class="sponsor-links">Register</a></li>
+			<li><a href="javascript:lw('/help/index.html#password')" class="sponsor-links">Retrieve Login Info</a></li>
+			<li><a href="javascript:lw('/help/index.html#members')" class="sponsor-links">Members' Section</a></li>
+			<li><a href="javascript:lw('/help/index.html#submit')" class="sponsor-links">Submit a Link</a></li>
+			<li><a href="javascript:lw('/help/index.html#comment')" class="sponsor-links">Comments</a></li>
+			<li><a href="javascript:lw('/help/index.html#guidelines')" class="sponsor-links">Link Guidelines</a></li>
+			<li><a href="javascript:lw('/help/index.html#commentguidelines')" class="sponsor-links">Comment Guidelines</a></li>
+			<li><a href="javascript:lw('/help/index.html#privacy')" class="sponsor-links">Privacy and Security</a></li>
+			<br />
+			</td></tr>
+		</table>
+		<br />
+		<table class="sponsors">
+			<tr><td class="sponsors-cell"><img src="/images/disclaimer.gif" alt="Disclaimer" /></td></tr>
+			<tr><td class="disclaimer-body">
+			Links appearing on this site are submitted by users. The Cult News Network does not necessarily endorse or recommend the linked articles.
+			<p>Not all groups called either "cults" or "cult- like" are harmful. A  link on this page does not necessarily imply that a group is a "cult" or is dangerous. ---</p>
+			</td></tr>
+		</table>
+		<script>
+			// Get the javascript cookie if it's set and pre-fill the user's nickname (for convenience)
+			var cookvals = document.cookie.split('=');
+			var nicknamage = '';
+			if (cookvals[1]) {
+
+				// Because of a concatenation problem, sometimes the cookies get stuck together
+				var nicks = cookvals[1].split(';');
+				if (nicks[0]) {
+
+					nicknamage = nicks[0];
+
+				}
+				else {
+
+					nicknamage = cookvals[1];
+
+				}
+
+				if (nicknamage != "guest") {
+
+					document.memberlogin.nickname.value = nicknamage;
+
+				}
+
+			}
+
+			function lw(file) {
+					infoWin = open(file, 'Popup', 'resizable=yes,toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,width=498,height=455')
+					infoWin.focus()
+			}
+
+		</script>
+
+		</td>
+
+		<!-- content contains the list of links -->
+		<td class="main-content">
+		<a href="/" class="img-link"><img src="/images/cunnet_header.gif" alt="The Cult News Network" class="img-link" /></a>
+		<a href="javascript:lw('/help/index.html#whatis')" class="img-link"><img src="/images/whatis.gif" alt="What is the Cult News Network?" class="img-link" /></a>
+		<br />
+		<br />
+
+		<!-- links is where the links and the other stuff goes -->
+
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Top 50 Links</td>
+				<td class="submit-cell">
+				<a href="/submit" class="submit-link">Submit a Link</a>
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="clicks-head" style="border-left: 1px #FFFFFF solid;">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->
+															<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=2079" class="main-link" target="_blank" onMouseOver="window.status='http://www.our-home.org/marissaribisi/' ; return true;" onMouseOut="window.status=''; return true;">Rocker Beck's wife Marissa Ribisi has website all about Scientology, which her husband seems to take seriously too.</a><br /><a href="/comment?linkID=2079" class="submitted-by">(6 comments)</a></td>
+						<td class="clicks-cell">2959</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/mm.gif" alt="Mormons" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=384" class="main-link" target="_blank" onMouseOver="window.status='http://www.spscriptorium.com/Season7/E712script.htm' ; return true;" onMouseOut="window.status=''; return true;">South Park tears apart the story of Joseph Smith and the origins of the Book of Mormon</a><br /><a href="/comment?linkID=384" class="submitted-by">(2 comments)</a></td>
+						<td class="clicks-cell">1994</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		(Naked cult)
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=327" class="main-link" target="_blank" onMouseOver="window.status='http://www.postcourier.com.pg/20031111/news01' ; return true;" onMouseOut="window.status=''; return true;">Naked cultists arrested while performing sexually explicit ritual</a><br /><a href="/comment?linkID=327" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">1836</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/amway.gif" alt="Amway" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=2474" class="main-link" target="_blank" onMouseOver="window.status='http://www.mlive.com/business/grpress/index.ssf?/base/business-1/108401147311400.xml' ; return true;" onMouseOut="window.status=''; return true;">Amway/Quixtar denies Dateline NBC report that it's a "scam"</a><br /><a href="/comment?linkID=2474" class="submitted-by">(1 comment)</a></td>
+						<td class="clicks-cell">1786</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/kab.gif" alt="Kabbalah Centre" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=1941" class="main-link" target="_blank" onMouseOver="window.status='http://www.rickross.com/reference/kabbalah/kabbalah57.html' ; return true;" onMouseOut="window.status=''; return true;">What Madonna, Roseanne, Demi Moore and Ashton Kutcher don't know or don't want to know about the "Kabbalah Center"</a><br /><a href="/comment?linkID=1941" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">1718</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/misc.gif" alt="Miscellaneous" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=5718" class="main-link" target="_blank" onMouseOver="window.status='http://www.legalaffairs.org/issues/January-February-2005/feature_labi_janfeb05.html' ; return true;" onMouseOut="window.status=''; return true;">Incest amongst the Amish?</a><br /><a href="/comment?linkID=5718" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">1333</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=1901" class="main-link" target="_blank" onMouseOver="window.status='http://www.canoe.ca/NewsStand/LondonFreePress/Today/2004/04/04/407757.html' ; return true;" onMouseOut="window.status=''; return true;">At 275 pounds Kirstie Alley promises fellow Scientologist John Travolta she will face weight problem. Isn't there an L. Ron Hubbard diet?</a><br /><a href="/comment?linkID=1901" class="submitted-by">(2 comments)</a></td>
+						<td class="clicks-cell">1324</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/kab.gif" alt="Kabbalah Centre" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=185" class="main-link" target="_blank" onMouseOver="window.status='http://www.jewsweek.com/bin/en.jsp?enPage=BlankPage&enDisplay=view&enDispWhat=object&enDispWho=Article%5El827&enVersion=0&' ; return true;" onMouseOut="window.status=''; return true;">"Kabbalah water" at $15 per bottle and a piece of red string for $36--are celebrities stupid?</a><br /><a href="/comment?linkID=185" class="submitted-by">(1 comment)</a></td>
+						<td class="clicks-cell">1148</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/brainwashing.gif" alt="Brainwashing" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=12082" class="main-link" target="_blank" onMouseOver="window.status='http://www.nzherald.co.nz/category/story.cfm?c_id=500838&ObjectID=10370468' ; return true;" onMouseOut="window.status=''; return true;">Libya rape victims 'brainwashed'</a><br /><a href="/comment?linkID=12082" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">1072</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		(Andrew Cohen)
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=5343" class="main-link" target="_blank" onMouseOver="window.status='http://whatafterhours.blogspot.com/' ; return true;" onMouseOut="window.status=''; return true;">Blog comments about gurus Andrew Cohen and Ken Wilbur</a><br /><a href="/comment?linkID=5343" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">976</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/ws.gif" alt="White Supremacists" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=218" class="main-link" target="_blank" onMouseOver="window.status='http://www.zwire.com/site/news.cfm?BRD=1281&dept_id=517514&newsid=10438707&PAG=461&rfi=9' ; return true;" onMouseOut="window.status=''; return true;">"White Wolves" recruiting in smalltown Connecticut</a><br /><a href="/comment?linkID=218" class="submitted-by">(3 comments)</a></td>
+						<td class="clicks-cell">948</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=5732" class="main-link" target="_blank" onMouseOver="window.status='http://defamer.com/' ; return true;" onMouseOut="window.status=''; return true;">Has Tom Cruise developed OCD over Scientology?</a><br /><a href="/comment?linkID=5732" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">931</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/satanism.gif" alt="Satanism" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=3565" class="main-link" target="_blank" onMouseOver="window.status='http://www.conspiracyplanet.com/channel.cfm?channelid=39&contentid=1396' ; return true;" onMouseOut="window.status=''; return true;">"George W. Bush: Brownsville Satanic Cult Member?"</a><br /><a href="/comment?linkID=3565" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">828</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/kab.gif" alt="Kabbalah Centre" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=1143" class="main-link" target="_blank" onMouseOver="window.status='http://www.jewishjournal.com/home/preview.php?id=11720' ; return true;" onMouseOut="window.status=''; return true;">Jewish scholar says Madonna's "Kaballah Centre" uses "model... adapted from Scientology"</a><br /><a href="/comment?linkID=1143" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">778</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=8744" class="main-link" target="_blank" onMouseOver="window.status='http://www.msnbc.msn.com/id/8133757/' ; return true;" onMouseOut="window.status=''; return true;">Scarlett Johansson flunked Tom Cruise's Scientology test</a><br /><a href="/comment?linkID=8744" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">765</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		(Gene Scott)
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=6703" class="main-link" target="_blank" onMouseOver="window.status='http://www.tuscaloosanews.com/apps/pbcs.dll/article?AID=/20050222/APN/502220547&cachetime=3&template=dateline' ; return true;" onMouseOut="window.status=''; return true;">Weird cigar smoking televangelist that lived lavishly dead at 75</a><br /><a href="/comment?linkID=6703" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">761</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/freemason.gif" alt="Freemasonry" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=194" class="main-link" target="_blank" onMouseOver="window.status='http://www.jamaica-gleaner.com/gleaner/20031104/lead/lead1.html' ; return true;" onMouseOut="window.status=''; return true;">Are Freemasons consorting with the devil?</a><br /><a href="/comment?linkID=194" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">758</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		(Anton Hein)
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=11077" class="main-link" target="_blank" onMouseOver="window.status='http://www.cultnews.com/archives/000829.html' ; return true;" onMouseOut="window.status=''; return true;">Fugitive sex offender runs counter-cult Web site</a><br /><a href="/comment?linkID=11077" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">713</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=6682" class="main-link" target="_blank" onMouseOver="window.status='http://www.azcentral.com/ent/pop/articles/0218loser.html' ; return true;" onMouseOut="window.status=''; return true;">Jenna Elfman makes "Losers of the Week" list</a><br /><a href="/comment?linkID=6682" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">663</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/hinn.gif" alt="Benny Hinn" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=7279" class="main-link" target="_blank" onMouseOver="window.status='http://www.zwire.com/site/news.cfm?newsid=14226292&BRD=1697&PAG=461&dept_id=44551&rfi=6' ; return true;" onMouseOut="window.status=''; return true;">Why doesn't  Benny Hinn heal Terri Schiavo?</a><br /><a href="/comment?linkID=7279" class="submitted-by">(2 comments)</a></td>
+						<td class="clicks-cell">654</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=9178" class="main-link" target="_blank" onMouseOver="window.status='http://www.mirror.co.uk/news/tm_objectid=15766200&method=full&siteid=94762&headline=weird-science--name_page.html' ; return true;" onMouseOut="window.status=''; return true;">Journalist Undercover inside the disturbing world of Tom Cruise's church</a><br /><a href="/comment?linkID=9178" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">651</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/mm.gif" alt="Mormons" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=23936" class="main-link" target="_blank" onMouseOver="window.status='http://www.calculatedchaos.ca/?p=160' ; return true;" onMouseOut="window.status=''; return true;">Door to door Atheists are bothering the Mormons </a><br /><a href="/comment?linkID=23936" class="submitted-by">(6 comments)</a></td>
+						<td class="clicks-cell">645</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/satanism.gif" alt="Satanism" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=2761" class="main-link" target="_blank" onMouseOver="window.status='http://www.thespoof.com/news/spoof.cfm?headline=s2i3828' ; return true;" onMouseOut="window.status=''; return true;">"Satan University"</a><br /><a href="/comment?linkID=2761" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">627</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		(Landmark Education)
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=532" class="main-link" target="_blank" onMouseOver="window.status='http://news.independent.co.uk/uk/this_britain/story.jsp?story=470181' ; return true;" onMouseOut="window.status=''; return true;">Landmark Education's mass marathon training busted in Britain</a><br /><a href="/comment?linkID=532" class="submitted-by">(3 comments)</a></td>
+						<td class="clicks-cell">626</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=5731" class="main-link" target="_blank" onMouseOver="window.status='http://www.msnbc.msn.com/id/6708243/' ; return true;" onMouseOut="window.status=''; return true;">More about Tom Cruise plugging Scientology at Nobel Peace Prize event</a><br /><a href="/comment?linkID=5731" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">615</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/fund.gif" alt="Fundamentalists" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=8143" class="main-link" target="_blank" onMouseOver="window.status='http://news.bbc.co.uk/1/hi/england/4555933.stm' ; return true;" onMouseOut="window.status=''; return true;">The "Supersize Me" documentary guy to tackle tough subjects like Christian fundamentalism</a><br /><a href="/comment?linkID=8143" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">606</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=10043" class="main-link" target="_blank" onMouseOver="window.status='http://www.azcentral.com/ent/celeb/articles/1007tomkatbaby.html' ; return true;" onMouseOut="window.status=''; return true;">More about how children are treated in Scientology and Tony Danza slams Tom Cruise</a><br /><a href="/comment?linkID=10043" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">595</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/kab.gif" alt="Kabbalah Centre" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=405" class="main-link" target="_blank" onMouseOver="window.status='http://www.jewsweek.com/bin/en.jsp?enPage=BlankPage&enDisplay=view&enDispWhat=object&enDispWho=Article%5El899&enVersion=0&' ; return true;" onMouseOut="window.status=''; return true;">Paris Hilton joins Kabbalah: "The Kabbalah Centre has finally jumped the shark"</a><br /><a href="/comment?linkID=405" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">588</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/mm.gif" alt="Mormons" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=2157" class="main-link" target="_blank" onMouseOver="window.status='http://www.storyhunters.com/godandcon/archives/000410.html' ; return true;" onMouseOut="window.status=''; return true;">"Mormons are gonna getcha"</a><br /><a href="/comment?linkID=2157" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">587</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=9842" class="main-link" target="_blank" onMouseOver="window.status='http://www.nypost.com/gossip/pagesix.htm' ; return true;" onMouseOut="window.status=''; return true;">SPIELBERG IN CRUISE MELTDOWN</a><br /><a href="/comment?linkID=9842" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">580</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/kab.gif" alt="Kabbalah Centre" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=1871" class="main-link" target="_blank" onMouseOver="window.status='http://extratv.warnerbros.com/dailynews/extra/0304/03_24b.html' ; return true;" onMouseOut="window.status=''; return true;">Demi Moore and Ashton Kucher promote book by "cult" leader</a><br /><a href="/comment?linkID=1871" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">579</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/mm.gif" alt="Mormons" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=3692" class="main-link" target="_blank" onMouseOver="window.status='http://www.oaklandtribune.com/Stories/0,1413,82~1726~2292331,00.html' ; return true;" onMouseOut="window.status=''; return true;">Science challenges Mormon beliefs</a><br /><a href="/comment?linkID=3692" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">560</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=27968" class="main-link" target="_blank" onMouseOver="window.status='http://glosslip.com/2008/03/31/think-scientologys-weird-read-this/' ; return true;" onMouseOut="window.status=''; return true;">Think Scientology’s Weird? Read This!</a><br /><a href="/comment?linkID=27968" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">560</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/tbn.gif" alt="Trinity Broadcasting Network" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=4359" class="main-link" target="_blank" onMouseOver="window.status='http://story.news.yahoo.com/news?tmpl=story&cid=514&e=20&u=/ap/20040912/ap_on_re_us/televangelist_allegations' ; return true;" onMouseOut="window.status=''; return true;">Paul Crouch's homosexual affair.</a><br /><a href="/comment?linkID=4359" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">525</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=10102" class="main-link" target="_blank" onMouseOver="window.status='http://www.theopenpress.com/index.php?a=press&id=4762' ; return true;" onMouseOut="window.status=''; return true;">Church of Scientology Doesn't See Humor in Tom Cruise Website</a><br /><a href="/comment?linkID=10102" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">507</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/kab.gif" alt="Kabbalah Centre" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=5730" class="main-link" target="_blank" onMouseOver="window.status='http://www.npr.org/templates/story/story.php?storyId=4225236' ; return true;" onMouseOut="window.status=''; return true;">Recognized historian and theologian examines Kabbalah</a><br /><a href="/comment?linkID=5730" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">488</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=23952" class="main-link" target="_blank" onMouseOver="window.status='http://www.calendarlive.com/printedition/calendar/cl-et-doublesuicide3aug03,0,2877076.story' ; return true;" onMouseOut="window.status=''; return true;">More about artists that committed suicide--lived in "cocoon of paranoia" about Scientology</a><br /><a href="/comment?linkID=23952" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">479</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/wb.gif" alt="Westboro Baptist Church" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=5998" class="main-link" target="_blank" onMouseOver="window.status='http://rawstory.rawprint.com/1204/westboro_tsunami_statement_1230.php' ; return true;" onMouseOut="window.status=''; return true;">"Thank God for Tsunami & 2,000 dead Swedes!!!"</a><br /><a href="/comment?linkID=5998" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">478</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/jw.gif" alt="Jehovah's Witnesses" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=15249" class="main-link" target="_blank" onMouseOver="window.status='http://wcbstv.com/topstories/local_story_177180721.html' ; return true;" onMouseOut="window.status=''; return true;">Jesus Cano, a Jehovah's Witness, of trying to lure young boys for sex with nude pictures of himself, which he'd printed with his phone number.</a><br /><a href="/comment?linkID=15249" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">478</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/wb.gif" alt="Westboro Baptist Church" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=5714" class="main-link" target="_blank" onMouseOver="window.status='http://kinkedpress.com/serendipity/index.php?/archives/22-Giuliani-Adulterous-Whoremongering-Pervert!.html' ; return true;" onMouseOut="window.status=''; return true;">Giuliani – Adulterous Whoremongering Pervert!</a><br /><a href="/comment?linkID=5714" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">477</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=22630" class="main-link" target="_blank" onMouseOver="window.status='http://www.nyinquirer.com/nyinquirer/2007/02/no_money_no_xen.html' ; return true;" onMouseOut="window.status=''; return true;">"No money no Xenu" -- NYC reporters go undercover in Scientology</a><br /><a href="/comment?linkID=22630" class="submitted-by">(2 comments)</a></td>
+						<td class="clicks-cell">476</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=9446" class="main-link" target="_blank" onMouseOver="window.status='http://www.starmagazine.com/news/61742' ; return true;" onMouseOut="window.status=''; return true;">Will Katie Holmes ditch Tom Cruise? Evidence is mounting that she may abandon the diehard Scientologist.</a><br /><a href="/comment?linkID=9446" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">474</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/kab.gif" alt="Kabbalah Centre" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=8467" class="main-link" target="_blank" onMouseOver="window.status='http://www.jossip.com/gossip/britney-spears/jiblets-britneys-chaotic-cant-muster-crazy-ratings-20050602.php' ; return true;" onMouseOut="window.status=''; return true;">ABC 20/20 to expose "'greedy' Kabbalah leaders...cashing in on Madonna-led craze."</a><br /><a href="/comment?linkID=8467" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">467</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=8816" class="main-link" target="_blank" onMouseOver="window.status='http://www.newindpress.com/NewsItems.asp?ID=IE420050624053348&Page=4&Title=Features+-+People+%26+Lifestyle&Topic=0' ; return true;" onMouseOut="window.status=''; return true;">Tabloid reports trouble within Holmes family regarding "jerk" Tom Cruise</a><br /><a href="/comment?linkID=8816" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">464</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=28279" class="main-link" target="_blank" onMouseOver="window.status='http://www.villagevoice.com/news/0815,celebrity%20denoun,411801,2.html/full' ; return true;" onMouseOut="window.status=''; return true;">Scientology's First Celebrity Defector Reveals Church Secrets</a><br /><a href="/comment?linkID=28279" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">464</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=8711" class="main-link" target="_blank" onMouseOver="window.status='http://www.radarmagazine.com/fresh-intelligence/' ; return true;" onMouseOut="window.status=''; return true;">Tom Cruise reportedly put the screws to Scarlett Johansson to join Scientology</a><br /><a href="/comment?linkID=8711" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">462</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=41498" class="main-link" target="_blank" onMouseOver="window.status='http://news.google.com/news/search?pz=1&cf=all&ned=us&hl=en&q=scientology&cf=all&start=70' ; return true;" onMouseOut="window.status=''; return true;">Wikileaks includes secret documents about Scientology and the Mormon Church.</a><br /><a href="/comment?linkID=41498" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">450</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/mm.gif" alt="Mormons" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=23957" class="main-link" target="_blank" onMouseOver="window.status='http://www.dailymotion.com/video/x1l4h4_the-final-exammormons-are-the-answe' ; return true;" onMouseOut="window.status=''; return true;">South Park "Mormons: The Correct Answer" (video)</a><br /><a href="/comment?linkID=23957" class="submitted-by">(1 comment)</a></td>
+						<td class="clicks-cell">444</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=10674" class="main-link" target="_blank" onMouseOver="window.status='http://featuresblogs.chicagotribune.com/entertainment_tv/2005/11/tom_cruise_meet.html' ; return true;" onMouseOut="window.status=''; return true;">"'Tom Cruise meets Cartman"--Chicago Tribune review of "South Park" show about Scientology</a><br /><a href="/comment?linkID=10674" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">424</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=28727" class="main-link" target="_blank" onMouseOver="window.status='http://www.nowmagazine.co.uk/celebrity-news/256037/why-victoria-beckham-and-katie-holmes-friendship-is-over/1/' ; return true;" onMouseOut="window.status=''; return true;">Why Victoria Beckham and Katie Holmes' friendship is over</a><br /><a href="/comment?linkID=28727" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">421</td>
+					</tr>
+										<tr>
+						<td class="tag-cell">
+																		<img src="/tags/scien.gif" alt="Scientology" />
+												</td>
+						<td class="headline-cell"><a href="/command/click?id=8848" class="main-link" target="_blank" onMouseOver="window.status='http://releases.usnewswire.com/GetRelease.asp?id=49450' ; return true;" onMouseOut="window.status=''; return true;">American Psychiatric Association Responds to Tom Cruise's Today Show Interview</a><br /><a href="/comment?linkID=8848" class="submitted-by">(0 comments)</a></td>
+						<td class="clicks-cell">377</td>
+					</tr>
+														</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+
+
+
+		</td>
+	</tr>
+</table>
+<!-- end main table -->
+
+
+
+</body>
+
+</html>

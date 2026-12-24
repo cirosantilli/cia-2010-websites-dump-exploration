@@ -1,0 +1,46 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<title>fitandfabuloustraining.com</title>
+	<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+	<meta name="description" content="Come impostare un immagine di sfondo al 100% con i css" />
+	<meta name="keywords" content="sfondo css, css 100%, css background 100%, css sfondo 100%, css immagine 100%, css immagine sfondo, web designer" />
+	<meta name="author" content="onsitus.it by Gaelle Guelton" />
+<style type="text/css">
+		html, body{
+		width: 100%;
+		height: 100%;
+		margin: 0;
+		padding: 0;
+		overflow: hidden;
+		}
+		#sfondo-css{
+		position:absolute;
+		height:100%;
+		width: 100%;
+		margin: 0;
+		padding: 0;
+		z-index: 1;
+		}
+		#css{
+	position: absolute;
+	z-index: 2;
+	top:16px;
+	left: 18px;
+	color: white;
+	overflow: auto;
+	height: 100%;
+	width: 50%;
+		}
+		#css a{
+		color: white;
+		}
+</style>
+</head>
+<body>
+<div>
+	<a href="home.php"><img id="sfondo-css" src="sfondo.jpg" alt="css sfondo" /></a></div>
+<div id="css"></div>
+</body>
+</html>

@@ -1,0 +1,1416 @@
+/* 
+
+ESTILO GENERAL DE TODA LA PÁGINA WEB
+Esta hoja de estios debe estar vinculada desde todos los documentos xhtml
+
+*/
+
+/*reseteador de estilos por defecto*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre, abbr, acronym, address, big, cite, code,
+del, dfn, em, font, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+ caption, tbody, tfoot, thead,  th, {
+margin: 0;
+padding: 0;
+border: 0;
+outline: 0;
+font-weight: inherit;
+font-style: inherit;
+font-size: 100%;
+font-family: inherit;
+vertical-align: baseline;
+}
+/* remember to define focus styles! */
+:focus {
+outline: 0;
+}
+body {
+line-height: normal;
+color: black;
+background: white;
+}
+ol, ul {
+list-style: none;
+}
+/* tables still need ‘cellspacing=”0?‘ in the markup */
+table {
+border-collapse: separate;
+border-spacing: 0;
+}
+caption, th, td {
+text-align: left;
+font-weight: normal;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+content: “”;
+}
+blockquote, q {
+quotes: “” “”;
+}
+img{
+border:0px;}
+/*-----------------------------------------------*/
+/*-----------------------------------------------*/
+
+body{
+background-image:url(../img/bodyhostel_02.jpg);
+min-height:1000px;
+background-position:top;
+background-repeat:repeat-x;
+background-color:#001f5c;
+margin:0px;
+padding:0px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+/* 
+line-height:normal;
+padding:0px;
+margin:0px;
+font-family:-------------;
+background-color:------------;
+color:-------------;
+font-size:----------;
+*/
+}
+
+a{
+}
+
+a:hover{
+}
+h1{
+color:#003399;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:15px;
+font-weight:bold;
+margin:0px;
+}
+
+h1 a{color:#003399;}
+h2{font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#003399;
+font-weight:bold;
+font-size:13px;
+}
+h3{font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#003399;
+font-weight:bold;
+font-size:13px;
+}
+ul{
+}
+li{
+
+}
+p{
+}
+
+#float{
+float:left;}
+
+.sepform1{
+float:left;
+margin-top:10px;}
+
+#container{
+width:753px;
+margin:0px auto 0px auto; /*contiene toda la pagina, todo esta dentro de este div*/
+}
+
+#intro{
+float:left;
+
+ /*fondo de la cabecera de la pagina */
+}
+
+#intro #header{ /*cabecera de la pagina*/
+}
+
+#menu{
+float:left;
+padding-left:0px;
+width:470px; /*menu principal de la pagina.*/
+}
+
+#breadcrums{ /*menu de migas de pan de la pagina*/
+}
+
+#supportingText{
+float:left;
+background-color:#FFFFFF;
+width:751px;
+padding-left:1px;
+
+ /*contiene el contenido de la pagina*/
+}
+
+#footer{
+float: right;
+display:none;
+margin-top:30px; /*contiene el pie de la pagina*/
+}
+
+.abajo{
+clear:both;
+font-size:0px;}
+.abajo h3{
+font-size:10px;
+margin:30px;
+text-align:center;
+}
+.logo{
+background-image: url(../img/ca.jpg);
+width:752px;
+float:left;
+height:91px;
+background-repeat:no-repeat;}
+
+.logo2{
+background-image: url(../img/ca2.jpg);
+width:752px;
+float:left;
+height:91px;
+background-repeat:no-repeat;}
+
+.cajon1 .size160{
+width:150px;}
+.logo h2{padding: 0px;
+margin:0px;
+float:left;
+position:absolute;
+z-index:0;}
+
+.logo h2 a{padding:0px;
+margin:0px;
+height:80px;
+
+width:430px;
+display:block;
+
+
+float:left;
+
+
+
+text-decoration:none;
+}
+
+.logo h2 a span{visibility:hidden;}
+
+.logo2 h2 a span{visibility:hidden;}
+.idiomas{
+float:right;
+width:283px;
+padding-left:10px;
+
+
+
+
+/*margin-left:532px!important;
+*margin-left:532px!important;
+*margin-left:266px;*/
+margin-top:30px;
+}
+.idiomas img{
+float:right;
+padding-right:13px;
+}
+
+.idiomas a{
+text-decoration:none;}
+
+.log{
+float:right;
+text-align:right;
+margin-left:548px;
+padding-right:0px;
+width:200px;
+position:absolute;
+z-index:1;
+margin-top:0px;}
+
+.log a{
+color:#003399;}
+
+.cerrar{ 
+font-size:9px;
+color:#003399;
+padding:1px 2px 1px 2px;
+text-decoration:none;
+float:right;
+border:#000099 1px solid;}
+
+
+#logdesplegado{
+background-color:#FFFFFF;
+padding:3px 12px 15px 15px;
+border:#003399 1px solid;
+margin-right:0px;
+margin-top:20px;
+float:left;
+margin-left:506px;
+
+width:317px;
+height:auto;
+position:absolute;
+z-index:2;
+}
+
+.logdeshid{
+display:none;}
+
+#logdesplegado td{
+color:#003399;
+}
+#logdesplegado a{
+font-size:9px;
+color:#003399;}
+
+#idiomaleft{
+margin-left:14px;}
+.fondomenu{
+background-image:url(../img/fondomenu_06.jpg);
+width:702px;
+height:38px;
+background-repeat:no-repeat;
+float:left;
+padding-left:50px;
+padding-top:5px;}
+
+
+.cajon{
+float:left;
+
+}
+.cajonsup{
+float:left;
+background-image:url(../img/cajonsup_08.jpg);
+width:750px;
+height:7px;
+background-repeat:no-repeat;
+font-size:0px;}
+
+.cajonfondo{
+float:left;
+background-image:url(../img/cajonfondo_11.jpg);
+width:750px;
+background-repeat:repeat-y;
+}
+.cajonabajo{
+background-image: url(../img/cajonabajo_13.jpg);
+width:750px;
+height:8px;
+background-repeat:no-repeat;
+float:left;font-size:0px;}
+
+.formbuscar{
+float:left;
+margin-left:5px;}
+
+table{
+float:left;}
+.botonbuscar{
+float:left;
+margin-top:40px;}
+
+.tags{
+float:left;
+
+width:340px;
+height:99px;
+
+background-repeat:no-repeat;
+margin-top:3px;
+padding-left:9px;padding-top:8px;}
+
+.tags a{
+color:#FFFFFF;
+text-decoration:none;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:12px;padding-right:5px;
+float:left;
+height:25px!important;
+*height: auto!important;
+*height: auto;
+text-decoration:none;
+}
+
+.grande a{
+font-size:17px;
+font-weight:bold;
+float:left;
+margin-top:-5px;
+padding-right:5px;}
+
+.grande a:hover{
+text-decoration:underline;}
+
+.mediano a{font-size:15px;padding-right:5px;
+font-weight:bold;float:left;margin-top:-3px;}
+
+
+.mediano a:hover{text-decoration:underline;
+}
+
+.bold a{font-weight:bold;float:left;padding-right:5px;}
+
+.bold a:hover{text-decoration:underline;}
+
+.tags a:hover{text-decoration:underline;}
+.izq{
+float:left;
+clear:both;
+}
+
+
+.ingreso{
+float:left;
+
+width:342px;
+height:107px;
+
+background-repeat:no-repeat;
+padding-top:125px;
+padding-left:7px;
+margin-top:0px!important;
+*margin-top:0px!important;
+*margin-top:-4px;}
+.ingreso a{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:10px;
+color:#003399;}
+
+
+.ingreso td{
+color:#003399;}
+
+.forming{
+float:left;margin-top:0px!important;
+*margin-top:10px!important;
+*margin-top:10px;}
+
+
+/*.fondonoti{
+float:left;
+background-image:url(../img/fondonoti_10.jpg);
+width:349px;
+height:189px;
+background-repeat:no-repeat;
+}^*/
+
+
+.nosup{
+background-image: url(../img/nosup_11.jpg);
+width:341px;
+font-size:0px;
+
+height:5px;
+background-repeat:no-repeat;
+float:left;}
+
+
+.noinf{
+background-image: url(../img/noinf_19.jpg);
+width:341px;
+font-size:0px;
+
+height:6px;
+background-repeat:no-repeat;
+float:left;}
+
+
+.metodos{color:#003399;
+float:left;
+width:320px;
+
+margin-top:5px;
+padding-bottom:10px;
+
+padding-left:10px;}
+.metodos p{
+margin:0;
+padding:0;}
+.metodos img{
+
+padding-top:4px;}
+.fondono{
+background-image:url(../img/nofondo_17.jpg);
+width:326px;
+background-repeat:repeat-y;
+float:left;
+padding-top:0px;
+padding-left:15px;}
+
+.textonoticia{
+float:left;
+width:150px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:10px;
+color: #333333;
+margin-top:10px;
+height:28px;
+padding-right:3px;
+
+}
+
+.textonoticiab{
+float:left;
+width:150px;
+height:auto;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+color: #333333;
+margin-top:5px;
+margin-bottom:5px;
+padding-right:3px;
+
+}
+
+.textonoticiab a{
+font-weight:bold;color: #333333;
+text-decoration:none;}
+
+.textonoticiab a:hover{
+text-decoration:underline;}
+
+
+.textonoticia a{
+font-weight:bold;color: #333333;
+text-decoration:none;}
+
+.textonoticia a:hover{
+text-decoration:underline;}
+
+.fondono a{
+margin-right:0px;}
+
+.der{
+float:left;
+width:390px;
+text-align:inherit;
+}
+.img_not {
+float:left;
+}
+
+.foto{
+float:left;
+}
+
+.imgfondo{
+background-image: url(../img/imgfondo2_05.jpg);
+width:751px;
+background-repeat:no-repeat;
+margin-top:3px;
+padding-bottom:220px;
+}
+
+.guias{
+float:left;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#003399;
+font-size:12px;
+margin-top:329px;
+}
+
+.guias a{
+font-weight:bold;color:#003399;}
+
+.enlaces{float:left;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#003399;
+text-align:left;
+font-size:11px;margin-top:0px;
+margin-right:5px;}
+
+.enlaces a{
+color:#003399;}
+
+.vermas{
+float:left;
+background-image:url(../img/vermas_09.jpg);
+width:56px;
+margin-top:20px;height:21px;
+background-repeat:no-repeat;
+padding-top:2px;
+padding-left:15px;
+}
+.vermas a{font-family:Verdana, Arial, Helvetica, sans-serif;
+color: #FFFFFF;
+font-size:13px;
+text-decoration:none;
+font-weight:bold;}
+
+.vermasover{
+float:left;
+background-image:url(../img/vermas_09over.jpg);
+width:56px;
+margin-top:20px;height:21px;
+background-repeat:no-repeat;
+padding-top:2px;
+padding-left:15px;
+}
+
+.vermasover a{font-family:Verdana, Arial, Helvetica, sans-serif;
+color: #FFFFFF;
+font-size:13px;
+text-decoration:none;
+font-weight:bold;}
+
+/*.vermasover a:hover{
+text-decoration:underline;}
+
+.vermas a:hover{
+text-decoration:underline;}*/
+
+
+#micuenta{
+float:left;
+margin-left:5px;
+margin-top:15px;
+}
+#micuenta a{
+}
+.desco{
+float:left;
+color:#FF0000;
+font-weight:bold;
+font-size:9px;
+margin-top:23px;
+margin-left:5px;}
+
+#micuenta a{color:#003399;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:15px;
+font-weight:bold;
+margin:0px;
+text-decoration:none;
+}
+.enviarover{
+background-image:url(../img/entrarover_15.jpg);
+float:left;
+width:71px;
+height:23px;
+margin-left:75px;
+margin-top:6px;
+background-repeat:no-repeat;}
+.vermas_2{
+float:left;
+background-image: url(../img/b_ver_mas_2.jpg);
+width:55px;
+margin-top:10px;
+height:19px;
+background-repeat:no-repeat;
+padding-top:4px;
+padding-left:16px;
+margin-left:219px!important;
+*margin-left:222px!important;
+*margin-left:111px;
+}
+
+.vermas_2over{
+float:left;
+background-image:url(../img/vermas_09.gif);
+width:55px;
+margin-top:10px;
+height:19px;
+background-repeat:no-repeat;
+padding-top:4px;
+padding-left:16px;
+margin-left:219px!important;
+*margin-left:222px!important;
+*margin-left:111px;
+}
+.vermas_2 a{font-family:Verdana, Arial, Helvetica, sans-serif;
+color: #FFFFFF;
+font-size:13px;
+text-decoration:none;
+font-weight:bold;}
+
+.vermas_2over a{font-family:Verdana, Arial, Helvetica, sans-serif;
+color: #FFFFFF;
+font-size:13px;
+text-decoration:none;
+font-weight:bold;}
+
+/*.vermas_2 a:hover{
+text-decoration:underline;}*/
+
+
+
+
+
+.aceptamos{float:left;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#003399;
+font-size:12px;
+margin-top:60px;
+padding-left:56px;}
+
+
+.pie{
+background-image:url(../img/pie_23.gif);
+width:752px;
+height:50px;
+background-repeat:no-repeat;
+float:left;
+}
+.copy{
+margin:0px auto;
+text-align:center;
+width:300px;
+font-size:11px;
+margin-top:4px;}
+
+.menuabajo{
+margin-top:10px;
+float:left;
+width:544px;
+border:1px solid red;
+overflow:hidden;
+}
+
+.menuabajo a{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#333333;
+font-size:11px;
+margin-right:10px;
+margin-left:6px;
+}
+
+.menu_abajo{
+	width:694px;
+	margin:0 auto;
+}
+
+.menu_abajo a{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#333;
+text-align:center;
+font-size:11px;
+margin-right:10px;
+margin-left:6px;
+}
+
+.menuabajo_{
+float:left;
+margin-top:10px;
+margin-left:200px!important;
+*margin-left:200px!important;
+*margin-left:100px;}
+
+.menuabajo_ a{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#333333;
+font-size:11px;
+margin-right:10px;
+margin-left:6px;
+float:left;}
+
+.unicef{
+float:left;
+margin-top:3px;}
+
+.indexon{
+background-image: url(../img/btononbis_05.jpg);
+width:103px;
+height:37px;
+float:left;
+background-repeat:no-repeat;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+}
+
+.indexof{
+background-image: url(../img/indexof_05.jpg);
+width:103px;
+height:37px;
+font-size:14px;
+float:left;
+background-repeat:no-repeat;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+}
+
+.indexover{
+background-image: url(../img/indexof_05copy.jpg);
+width:103px;
+height:37px;
+float:left;font-size:14px;
+background-repeat:no-repeat;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+}
+
+.indexover a{
+
+width:53px;
+height:27px;text-decoration:none;
+float:left;font-size:14px;
+
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+padding-top:10px;
+padding-left:50px;}
+
+.indexon a{
+
+width:53px;
+height:27px;
+float:left;
+
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+text-decoration:none;font-size:14px;
+padding-top:10px;
+padding-left:50px;}
+
+.indexof a{
+
+width:53px;
+height:27px;text-decoration:none;
+float:left;
+
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+padding-top:10px;font-size:14px;
+padding-left:50px;}
+
+.alberof{
+background-image: url(../img/alberof_06.jpg);
+width:117px;
+height:37px;
+float:left;
+background-repeat:no-repeat;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+}
+
+
+.alberover{
+background-image: url(../img/alberof_06over.jpg);
+width:117px;
+height:37px;
+float:left;
+background-repeat:no-repeat;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+}
+
+
+.alberof a{
+float:left;font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+text-decoration: none;
+display:block;font-size:14px;
+width:60px;
+padding-left:53px;
+height:27px;
+padding-top:10px;
+}
+
+
+.alberover a{
+float:left;font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+text-decoration: none;
+display:block;font-size:14px;
+width:60px;
+padding-left:53px;
+height:27px;
+padding-top:10px;
+}
+
+.alberon a{
+float:left;font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+text-decoration: none;
+display:block;font-size:14px;
+width:60px;
+padding-left:53px;
+height:27px;
+padding-top:10px;
+}
+
+.alberon{
+background-image: url(../img/btnonhos_06.jpg) ;
+width:117px;
+height:37px;
+float:left;
+background-repeat:no-repeat;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+}
+.guiasof{
+background-image: url(../img/guiasof_07.jpg);
+width:144px;
+height:37px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+float:left;
+background-repeat:no-repeat;
+}
+
+.guiasover{
+background-image: url(../img/guiasover_07.jpg);
+width:144px;
+height:37px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+float:left;
+background-repeat:no-repeat;
+}
+
+.guiasof a{
+
+width:79px;
+height:27px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;font-size:14px;
+float:left;
+text-decoration:none;
+
+padding-top:10px;
+padding-left:65px;}
+
+.guiasover a{
+
+width:79px;font-size:14px;
+height:27px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+float:left;
+text-decoration:none;
+
+padding-top:10px;
+padding-left:65px;}
+
+.guiason a{
+
+width:79px;
+text-decoration:none;
+height:27px;font-size:14px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+float:left;
+
+padding-top:10px;
+padding-left:65px;}
+.guiason{
+background-image: url(../img/guiason_07.jpg);
+width:144px;
+height:37px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#FFFFFF;
+float:left;
+background-repeat:no-repeat;
+}
+.mu{
+
+padding-top:3px;}
+.supcheck{
+float:left;
+background-image:url(../img/supcheck_15.jpg);
+width:153px;
+height:11px;
+background-repeat:no-repeat;
+font-size:0px;
+
+padding-left:17px;
+margin-top:6px;
+}
+
+#ser{
+background-image:url(../img/supcheck_15ser.jpg);}
+
+#aba{
+background-image:url(../img/supcheck_15abajo.jpg);}
+.titcheck{
+float:left;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-weight:bold;
+color:#FFFFFF;
+font-size:10px;
+margin-top:-2px;}
+.fondocheck{
+float:left;
+background-image:url(../img/fondocheck_18.jpg);
+width:168px;
+padding-left:2px;
+font-size:10px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-weight:normal;
+color:#FFFFFF;
+background-repeat:repeat-y;}
+.fondocheck2{
+float:left;
+background-image:url(../img/fondocheck_18bb.jpg);
+width:168px;
+padding-left:2px;
+font-size:10px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-weight:normal;
+color:#FFFFFF;
+background-repeat:repeat-y;}
+
+.abajocheck{
+float:left;
+background-image:url(../img/abajocheck_20.jpg);
+width:170px;
+height:6px;
+background-repeat:no-repeat;
+font-size:0px;
+}
+
+.abajocheck2{
+float:left;
+background-image:url(../img/abajocheck_202.jpg);
+width:170px;
+height:6px;
+background-repeat:no-repeat;
+font-size:0px;
+}
+
+
+.bdy {
+outline-color:invert;
+outline-style:none;
+outline-width:medium;
+padding:0pt 0px;
+position:relative;
+}
+	
+	
+.tit{
+font-size:15px;
+font-family:Verdana, Arial, Helvetica, sans-serif;}
+
+.size{
+width:150px;}
+
+
+.cajon1{
+float:left;
+background-image:url(../img/cajon1_05b.jpg);
+width:191px;
+height:365px;
+background-repeat:no-repeat;
+padding-top:5px;
+padding-left:16px;}
+
+.cajondes{
+float:left;
+background-image:url(../img/fondobusavanz_12.jpg);
+background-repeat:repeat-y;
+width:181px;
+padding-left:16px;
+padding-top:8px;
+padding-right:10px;
+}
+
+.cajoninf{
+float:left;
+background-image:url(../img/abajobusavanz_14.jpg);
+width:207px;
+height:7px;
+background-repeat:no-repeat;}
+
+.btnizq{
+float:left;
+
+
+}
+.btnder{
+float:left;}
+
+ .btncen{
+float:left;
+background-image:url(../img/fondo_03.jpg);
+height:26px;
+background-repeat:repeat-x;}
+.btnizq2{
+float:right;
+
+
+}
+.btnder2{
+float:left;}
+
+
+
+.btnc input{
+background-image:url(../img/propuesta-V2_logo_unicef_06.jpg);
+background-position:right;
+background-repeat:no-repeat;
+height:31px;
+border:0px;
+padding:0;
+color:#FFFFFF;
+font-weight:bold;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+padding-right:3px;
+cursor:pointer;
+float:left;}
+.btnc2 input{
+background-image:url(../img/propuesta-V2_logo_unicef_06inc.jpg);
+background-position:right;
+background-repeat:no-repeat;
+height:31px;
+border:0px;
+padding:0;
+color:#FFFFFF;
+font-weight:bold;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+padding-right:3px;
+cursor:pointer;
+float:left;}
+.btnc3 input{
+background-image:url(../img/propuesta-V2_logo_unicef_06inc.jpg);
+background-position:right;
+background-repeat:no-repeat;
+height:31px;
+border:0px;
+padding:0;
+color:#FFFFFF;
+font-weight:bold;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+padding-right:3px;
+cursor:pointer;
+float:right;}
+
+.btnc33 input{
+background-image:url(../img/propuesta-V2_logo_unicef_06incazul.jpg);
+background-position:right;
+background-repeat:no-repeat;
+height:31px;
+border:0px;
+padding:0;
+color:#FFFFFF;
+font-weight:bold;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+padding-right:3px;
+cursor:pointer;
+float:right;}
+
+.btnc3 input{
+background-image:url(../img/propuesta-V2_logo_unicef_06inc.jpg);
+background-position:right;
+background-repeat:no-repeat;
+height:31px;
+border:0px;
+padding:0;
+color:#FFFFFF;
+font-weight:bold;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+padding-right:3px;
+cursor:pointer;
+float:right;}
+
+.cajonbuscar{
+float:left;
+
+margin-top:55px;
+width:105px;
+margin-left:10px;
+
+padding-left:0px;
+}
+.cajonbuscar2{
+float:right;
+width:110px;
+margin-top:3px;
+
+
+}
+.right{
+float:right;}
+
+.bc{
+float:left;}
+
+.bc input{
+background-image:url(../img/fondo_03.jpg);
+height:26px;
+background-repeat:repeat-x;
+color:#FFFFFF;
+font-weight:bold;
+cursor:pointer;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+border:0px;}
+.btnstandar{
+float: right;
+padding-right:10px;}
+.bd{
+float:left;}
+.bz{
+float:left;}
+
+.latiz{
+float:left;}
+
+.btcentral{
+color:#FFFFFF;
+background-image:url(../img/btnfondo_16.jpg);
+background-repeat:repeat-x;
+float:left;
+font-weight:bold;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+height:20px;
+padding-top:3px;}
+
+.btnstandar a{
+color:#FFFFFF;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+text-decoration:none;
+padding-left:3px;
+font-size:13px;}
+.btcentral a{
+color:#FFFFFF;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+text-decoration:none;
+padding-left:3px;
+font-size:13px;}
+
+.btcentral a:hover{
+text-decoration:underline;}
+.btnstandar a:hover{
+text-decoration: underline;}
+.btcentral input{
+border:0px;
+border:none;
+  }
+
+.latder{
+float:left;}
+
+
+.btnenlaces{
+float:right;
+margin-top:6px;
+margin-right:15px;}
+
+
+
+.veren {
+background-image:url(../img/btnfondo_16.jpg);
+height:23px;
+background-repeat:repeat-x;
+float:left;
+padding-left:4px;
+padding-right:4px;
+color:#FFFFFF;
+font-weight:bold;
+text-decoration:none;
+display:block;}
+
+.veren a{color:#FFFFFF;
+font-weight:bold;
+display:block;
+text-decoration:none;}
+.btnenlaces .veren a{color:#FFFFFF;
+font-weight:bold;
+display:block;
+text-decoration:none;}
+.sup{
+background-image:url(../img/10sup_05.jpg);
+width:207px;
+height:9px;
+font-size:0px;
+margin-top:10px;
+background-repeat:no-repeat;
+clear:both;}
+
+.fondo{
+background-image:url(../img/fondo_07.jpg);
+width:177px;
+background-position:bottom;
+background-color:#dadfea;
+padding-left:15px;
+padding-right:15px;
+background-repeat:no-repeat;
+float:left;}
+
+.inf{
+background-image:url(../img/inf.jpg);
+float:left;
+font-size:0px;
+background-repeat:no-repeat;
+width:207px;
+height:8px;}
+
+
+.diez{
+padding-left:15px;}
+.diez li{
+list-style-image:url(../img/fle_09.gif);
+margin-bottom:6px;}
+
+.diez li a{
+color:#666666;}
+
+.diez li a:hover{
+color: #000000;}
+
+
+.enlacessup{
+float:left;
+background-image:url(../img/enlacesarriba_09.jpg);
+width:208px;
+height:8px;
+background-repeat:no-repeat;
+font-size:0px;
+margin-top:5px;}
+
+.enlacesfondo{
+background-image:url(../img/fondoenlaces_12.jpg);
+float:left;
+width:193px;
+background-repeat:repeat-y;
+padding-left:15px;
+}
+
+.enlacesfondo a{
+color:#000000;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:12px;
+margin-top:5px;
+display:block;}
+
+
+.enlacesabajo{
+float:left;
+background-image: url(../img/enlacesabajo_09.jpg);
+width:208px;
+height:8px;
+background-repeat:no-repeat;
+font-size:0px;}
+
+.verisign{
+margin-left:50px;
+float:left;}
+
+.pago{
+color:#a42c50;
+font-weight:bold;
+font-size:15px;}
+.enlacesgoogle{
+float:left;
+margin-top:15px;
+padding:0px 0px;
+text-align:center;}
+
+.enlacesgoogle a{
+color: #999999;
+font-size:10px;
+margin-right:10px;}
+
+.login{
+width:204px;
+height:125px;
+padding-left:3px;
+background-repeat:no-repeat;
+margin:10px 0px;
+margin-bottom:5px;
+float: left;
+background-image: url(../img/cambios_listado_03.jpg);}
+.login h2{
+color:#FFFFFF;
+padding:0;
+margin:0;
+padding-left:7px;
+padding-top:5px;}
+
+.f14{
+font-size:14px;}
+
+.f15{
+font-size:12px;}
+
+.login table{
+border-collapse:collapse;
+border-spacing:0;}
+.inlog{
+width:129px;}
+
+.btnenviar{
+border:0;
+background:none;
+height:22px;
+cursor:pointer;
+background-image: url(../img/img_centro_enviar_05.jpg);
+overflow:visible;
+font-weight:bold;
+color:#0000CC;
+padding:0px 4px;
+background-repeat:repeat-x;
+float:right;}
+/*--------------------------------------------------------------------------
+LOGO DE COMUNICA-WEB
+--------------------------------------------------------------------------*/
+#cw{
+	text-align:justify;
+	width:188px;
+}
+#cw #cw_logo{
+float:left;
+background-image: url(../img/logocw_18.gif);
+width:34px;
+height:28px;
+margin-top:6px;
+overflow:hidden;
+padding:0px;
+marging:0px;
+}
+#cw #cw_logo h2{
+padding:0px;
+marging:0px;
+}
+
+.oferta_especial{
+	width:502px; 
+}
+
+#cw #cw_logo h2 a{
+width:40px;
+height:60px;
+display: block;
+padding: 0px;
+margin: 0px;
+text-decoration: none;
+}
+#cw #cw_logo h2 a span{
+visibility:hidden;
+}
+#cw #cw_texto{
+float:right;
+}
+#cw #cw_texto h3{
+color: #FFFFFF;
+font-family:Trebuchet MS, Verdana, Arial;
+font-size:9px;
+padding:0px 0px 0px 3px;
+margin:0px;
+}
+
+#cw #cw_texto h3 a{
+color: #FFFFFF;
+text-decoration:none;
+}
+#cw #cw_texto #cw_marca a {
+display:block;
+padding-top:3px;
+color: #FFFFFF;
+}
+
+.ofertitas {
+	overflow:auto;
+	height:350px;
+	padding:15px;
+	background-color:#fff;
+	border:6px outset #ccc;
+}

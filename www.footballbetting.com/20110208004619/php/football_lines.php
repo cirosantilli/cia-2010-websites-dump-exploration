@@ -1,0 +1,14 @@
+document.writeln('<table width="375" align="center" border="1" cellspacing="0" cellpadding="0">');
+document.writeln('<TR class="title">');
+document.writeln('<TD class="title" width="100%" height="20">');
+document.writeln('<P style="MARGIN: 2px 3px">The Latest NFL Lines</P>');
+document.writeln('</TD>');
+document.writeln('</TR>');
+document.writeln('<TR>');
+document.writeln('<TD>');
+document.writeln('<table width="375" align="center" border="0" cellspacing="2" cellpadding="0">');document.writeln('<tr>');
+document.writeln('<td width="100%" valign="top" align="left" class="data">No matchup data currently available <br>');
+document.writeln('</td></tr> ');document.writeln('</table> ');
+document.writeln('</td> ');
+document.writeln('</tr> ');
+document.writeln('</table> ');

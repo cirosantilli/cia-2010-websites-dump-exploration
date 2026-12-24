@@ -1,0 +1,290 @@
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="game logic strategy play games" />
+<META NAME="DESCRIPTION" CONTENT="Casual non-violent games that train logic reasoning, enhance vocabulary, test short-term memory, practice finance skills, or just have fun.">
+<link rel="shortcut icon" type="image/x-icon" href="img/breakhour.ico">
+
+<title>Break Hours - Logic and Strategy Games</title>
+<link rel="stylesheet" type="text/css" href="css/basic0000.css" />
+<link rel="stylesheet" type="text/css" href="http://yui.yahooapis.com/2.8.1/build/fonts/fonts-min.css" />
+<link rel="stylesheet" type="text/css" href="http://yui.yahooapis.com/2.8.1/build/calendar/assets/skins/sam/calendar.css" />
+
+<link rel="stylesheet" type="text/css" href="http://yui.yahooapis.com/2.8.1/build/tabview/assets/skins/sam/tabview.css" />
+<link rel="stylesheet" type="text/css" href="http://yui.yahooapis.com/2.8.1/build/container/assets/skins/sam/container.css" />
+<link type="text/css" rel="stylesheet" href="http://yui.yahooapis.com/2.8.1/build/logger/assets/skins/sam/logger.css">
+<link rel="stylesheet" type="text/css" href="http://yui.yahooapis.com/2.8.1/build/carousel/assets/skins/sam/carousel.css" />
+
+<link rel="stylesheet" type="text/css" href="http://yui.yahooapis.com/2.8.1/build/menu/assets/skins/sam/menu.css" />
+
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/yahoo-dom-event/yahoo-dom-event.js"></script>
+
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/calendar/calendar-min.js"></script>
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/dragdrop/dragdrop-min.js"></script>
+
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/container/container-min.js"></script>
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/element/element-min.js"></script>
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/tabview/tabview-min.js"></script>
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/logger/logger-min.js"></script>
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/yuiloader/yuiloader.js"></script>
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/animation/animation-min.js"></script>
+
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/menu/menu-min.js"></script>
+<script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/carousel/carousel-min.js"></script>
+
+
+<script type="text/javascript" src="js/classyJSON.js"></script>
+<script type="text/javascript" src="js/basic0000.js"></script>
+<script type="text/javascript" src="js/mg0000.js"></script>
+<script type="text/javascript" src="js/contact.js"></script>
+
+<script type='text/javascript' src='/dwr/interface/UserAPI.js'></script>
+  <script type='text/javascript' src='/dwr/engine.js'></script>
+<script src="http://connect.facebook.net/en_US/all.js#xfbml=1"></script>
+
+
+
+<style>
+    
+    .numGame{
+        width:30px;
+        text-align:center;
+    }
+
+
+.listOff{
+    background: #FFCC60;
+    border:1px solid #7EA6B2;
+    text-align:right;
+}
+
+.listOn{
+    background:#F09412;
+    border:1px solid #7EA6B2;
+     text-align:right;
+}
+</style>
+
+
+</head>
+
+<body class="yui-skin-sam" style="width:830px;margin-left:40px;background:#f9fafa;" onload="callUserData();"  >
+<noscript>
+All our games are designed with Javascript. Turn it on to take full advantage of this site, then refresh the page.
+</noscript>
+<script type="text/javascript">
+
+  //   var logger = new YAHOO.widget.LogReader();
+
+
+gui.listOff="listOff";
+gui.listOn="listOn";
+gui.inputOff="#aaaaaa";
+gui.inputOn="#ff0000";
+gui.btOff="listOff";
+gui.btOn="listOn";
+
+
+var cnt=[["numGame","weightGame","bingGame","pairGame"]
+        ,["bridgeGame","collectGame","sodokuGame","antGame"],
+         ["puzzleGame","travelGame","foodGame","wordGame"],
+         ];
+</script>
+    
+    <div style="position:absolute;top:20px;left:540px;">
+       <fb:like href="www.breakhours.com" font="tahoma"></fb:like> 
+       </div>
+    
+    <div>
+        <span id="logo" >Break Hours&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+        <span id="subtitle">Logic and Strategy Games</span>&nbsp;&nbsp;&nbsp;<br/><br/>
+        <span id="everywhere">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; play everywhere - desktop &middot; laptop &middot; smartphone &middot; tablet</span>
+        <br/><br/>
+    </div>
+    
+<div id="menu" class="yui-navset" >
+   <ul class="yui-nav" id="menuTab">
+        <li class="selected"><a href="#tab0" onClick="pageMg.selectTab(0);"><em>10 Minutes Games</em></a></li>
+        <li ><a href="#tab1" onClick="pageMg.selectTab(1);"><em>One Hour Games</em></a></li>
+        <li><a href="#tab2" onClick="pageMg.selectTab(2);"><em>Strategy Games</em></a></li>
+        <li><a href="#tab3" onClick="pageMg.selectTab(3);"><em>Contact Us</em></a></li>
+   </ul>
+  
+   <div class="yui-content">
+       <div id="tab0" >
+          
+       <table><tr><td>
+         <div id="app0_0" class="game" ><script>dw(pageMg.icon0("numGame"));</script><span class='title' >Give me an A</span><br/>Use logic to discover which 4 out of 10 digits (0-9) are hidden in the boxes. Submit 4 digits every round.  An A will be given if a digit submitted has the same position as the digit hidden.  An B will be given if a digit submitted is a hidden digit at a different position. For example,
+               <script id="numGameExample" >
+                   var numGameIntro={
+                       table:function(a){
+                          var s="<table border='0' cellpadding='0' cellspacing='0'  ><tr>";
+                          for(var i=0;i<a.length;i++){
+                               s+="<td style='border:solid 1px #000000;width:25px;height:12px;text-align:center;background:#eeeeee;' >"+a[i]+"</td>";
+                          }
+                          s+="</tr></table>";
+                          return s;
+                       },
+                       render:function(){
+                            return "<table><tr><td>if the hidden digits are </td><td>"+this.table([1,2,3,4])+"</td><td> and </td><td>"+this.table([1,5,2,3])+"</td><td> are submitted. Then, 1A2B will be given:</td></tr></table>";
+                       }
+                     };
+                     dw(numGameIntro.render());
+               </script>
+               1A for 1 located at the same position; 2B for 2 and 3 at different positions. When all digits align, 4A will be given and you've succeed!.
+               <script>dw(pageMg.link("Give me an A","parent.appMg.load(this,'numGame','0000',10,4);"));</script>
+               </div>
+         <div id="app0_1" class="game" > <script>dw(pageMg.icon0("weightGame"));</script><span class='title' >Weight! Weight! Balance it</span><br/>
+                Multiple gold bricks are placed on both sides of a balance. Find a combination of the bricks such that both sides of the balance has equal weights. The weight of each gold brick is illustrated on the brick. Click on the brick and select the drop-down menu to move the gold brick from one side of the balance to the other side. The total weights on both sides and the weight difference between two sides are automatically calculated. Try to minimize the number of moves to get higher score.
+              <script>dw(pageMg.link("Weight! Weight! Balance it","parent.appMg.load(this,'weightGame','0000',200,7,6);"));</script>
+         </div>
+         <div id="app0_2" class="game" >
+              <script>dw(pageMg.icon0("bingGame"))</script><span class='title' >Elements</span><br/>
+               Place given elements into cells of a 7x7 grid. If identical elements are lined up in a row, a column, or a diagonal, these cells will be emptied and score will be gained. Each element consists of a color and a symbol. Identical elements in a row/column/diagonal can be either identical in symbols or identical in colors. For every new element given, it can be placed at any empty cell or swap with a cell that already has an element. However, swapping the element can only be done once per new element. If all cells are filled up and no more identical elements can be found in all row/column/diagonal, game is over.
+               <script>dw(pageMg.link("Elements","parent.appMg.load(this,'bingGame','0000');"));</script>
+         </div>
+         <div id="app0_3" class="game" >
+              <script>dw(pageMg.icon0("pairGame"));</script><span class='title' >Pair Up</span><br/>
+               A deck of 52 poker cards are shuffled and placed in rows and columns. Click two cards at a time to unveil the numbers. If two cards have the number, a pair is made and points will be gained.  Otherwise, these two cards will be folded back in a few seconds. Memorize the number and locations of the cards before they are folded back can help you pair up later. Finish the game when all cards are paired up and unveiled. This game provides a good training for short-term memory and enhance your attention span.
+               <script>dw(pageMg.link("Pair Up","parent.appMg.load(this,'pairGame','0000');"));</script>
+         </div>
+         </td><td><div style="width:160px;height:600px;border:none;">
+<script type="text/javascript"><!--
+google_ad_client = "ca-pub-7479326074907706";
+/* skyscraper */
+google_ad_slot = "3209514734";
+google_ad_width = 160;
+google_ad_height = 600;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+             </div></td></tr></table>
+         <div class="hidden" id="factory0" ></div>
+       </div>
+
+      <div id="tab1">
+    <table><tr><td>
+         <div id="app1_0" class="game" >
+              <script>dw(pageMg.icon0("bridgeGame"));</script><span class='title' >Fantastic Bridge Builder</span><br/>
+              Build a bridge across the river with construction sets. Construction set will appear on the top-left of the blue print one at a time. Click on the left or right of the construction set to shift the horizontal location. Use rotate option on the drop-down menu to rotate the construction set. After you are satisfied with the positions, click the drop option in the drop-down menu to place the piece.  If the placement violate the law of gravity, the piece will fall to the ground and disappear. Score will be gained when the bridge reaches both sides of the river.
+              <script>dw(pageMg.link("Fantastic Bridge Builder","appMg.load(this,'bridgeGame','0000',40,20,24);"));</script>
+         </div>
+         <div id="app1_1" class="game" >
+               <script>dw(pageMg.icon0("collectGame"));</script><span class='title' >Beans</span><br/>
+              Collect identical beans to earn bonus points!! Three types of beans show up for sale every round. Click the beans you want to purchase and the beans will drop into the slots. The price on top of the bean will be deduced from your score. Click on <button class='listOn' >spin</button> button to move one to the next round with  points deducted from round to round. After 7 identical beans are collected, the total points for purchase will be redeemed plus bonus points. If the bean comes with <span style='color:#ff0000;font-weight:800;' >x2</span> sign, then the total redemption point will be doubled. If the points are exhausted before redemption can be made, game is over.
+              <script>dw(pageMg.link("Beans","appMg.load(this,'collectGame','0000');"));</script>
+         </div>
+         <div id="app1_2" class="game"  >
+              <script>dw(pageMg.icon0("sodokuGame"));</script><span class='title' >Punch and Crunch</span><br/>
+              A 9x9 grid is filled with 9 possible mathematical operations:x0, +128, + 64, + 32, -100, -50, x2, x4, x(-8). Each row, column, and each 3x3 colored grids contains all the possible operation exactly once. Starting with score=0, click or punch each grid to unveil an operation applying to the current score. For example, if your current score is 100 and the operation unveiled after clicking is x2, you current score will become x200.  After all 81 grids are punched and unveiled, the final score is your score of the game. Plan the best sequence of grids punching and number crunching to maximize your final score.
+              <script>dw(pageMg.link("Punch and Crunch","appMg.load(this,'sodokuGame','0000');"));</script>
+         </div>
+         <div id="app1_3" class="game" >
+              <script>dw(pageMg.icon0("antGame"));</script><span class='title' >Troop of Ants</span><br/>
+              Organize  a troop of 10 ants to carry sugar on the ground back to the underground chambers. Click on  the ant to instruct a task with drop down menu. An ant can only be assigned to another task after the previous task is over.  From time to time, <span style='color:#ff0000;font-weight:800;' >x2</span> sign appears and the sugars inside the chamber will double. Organize your troop efficiently because sugar in the chambers will be consumed as time goes by. However, walking with carried sugar consumes the strength of an ant. Giving your troop some rest after carrying sugar. Otherwise, the ant will be weakening with faded color and drop the sugar before the destination is reached.
+              <script>dw(pageMg.link("Troop of Ants","appMg.load(this,'antGame','0000');"));</script>
+         </div>
+         </td><td><div style="width:160px;height:600px;border:none;">
+<script type="text/javascript"><!--
+google_ad_client = "ca-pub-7479326074907706";
+/* skyscraper */
+google_ad_slot = "3209514734";
+google_ad_width = 160;
+google_ad_height = 600;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+             </div></td></tr></table>
+         <div class="hidden" id="factory1" ></div>
+
+    
+      </div>
+         <div id="tab2">
+    <table><tr><td>
+         <div id="app2_0" class="game" >
+              <script>dw(pageMg.icon0("puzzleGame"));</script><span class='title' >Magic Puzzle</span><br/>
+       A small 7x10 puzzle can be difficult and magic!! Select a picture from the galley on top for puzzle game. The original picture is displayed on the left while 70 puzzle pieces are scrambled on the right. The goal is to restore all puzzle pieces to their correct positions. Use only the buttons at four edges of the scrambled puzzle to cyclically shift the puzzle pieces: the top and bottom buttons with &uArr; and &dArr; shift the puzzle pieces by columns; the left and right buttons with &lArr; and &rArr;  shift by the rows. Gain the points when the puzzle is completed.
+       <script>dw(pageMg.link("Magic Puzzle","appMg.load(this,'puzzleGame','0000');"));</script>
+         </div>
+        <div id="app2_1" class="game" >
+         <script>dw(pageMg.icon0("travelGame"));</script><span class='title' >Deals of the World</span><br/>
+                 Plan the itinerary of a jewelry broker traveling around the world and making deals. Search deals by Cities or by Market. Buy from dealers by cheaper prices and sell them to customers at higher prices. Make appointments with dealers/customers and select the flights between cities. Make sure to arrive at the city in time with sufficient quantity of jewelry for customers. After the appointments and flight itinerary is set, click on
+                 <button class='listOn' style="width:150px;text-align:center;" >Advance to Next Day</button>
+                 to simulate day-by-day activities on calendar. If your score turns negative with too many bad deals, the game is over.
+                 <script>dw(pageMg.link("Deals of the World","appMg.load(this,'travelGame','0000');"));</script>
+
+        </div>
+         <div id="app2_2" class="game" >
+     <script>dw(pageMg.icon0("foodGame"));</script><span class='title' >Food Nation</span><br/>
+                 Make hamburger most popular food in the nation.  Every month,compete with 3 other foods to bid for 8 possible new locations in American cities. The potential monthly earnings for all locations are shown. In addition, locations in the nearby cities can gain popularity boost: the earnings of these stores will have increased earnings. Click on the link to see the locations and neighbored cities on the map.  After entering your bidding prices for all new locations per month, click on <button class='listOn' style="text-align:center;width:100px;" >Submit Bids</button> to see the winning bids and advance to next month. If your score become negative, the game is over.
+                 <script>dw(pageMg.link("Food Nation","appMg.load(this,'foodGame','0000');"));</script>
+         </div>
+         <div id="app2_3" class="game" >
+             <script>dw(pageMg.icon0("wordGame"));</script><span class='title' >Crosswords Crypted</span><br/>
+                 Eight English words are selected from a category such as animal, name of cities, etc. Use the selection on the top to select your preferred category.  Every English alphabet as well as the white space in these words is encrypted into one Egyptian hieroglyphs. Complete the puzzle by decrypting the hieroglyphs into the original words.  Replace the encrypted letters by click an English alphabet on the right and Egyptian hieroglyphs on the left. If an English alphabet is used multiple times, all locations will be replaced with the same letter.  The action can be reversed by swapping them back. Gain points when all words are decrypted correctly.
+                 <script>dw(pageMg.link("Crosswords Crypted","appMg.load(this,'wordGame','0000');"));</script>
+         </div>
+         </td><td><div style="width:160px;height:600px;border:none;">
+<script type="text/javascript"><!--
+google_ad_client = "ca-pub-7479326074907706";
+/* skyscraper */
+google_ad_slot = "3209514734";
+google_ad_width = 160;
+google_ad_height = 600;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+             </div></td></tr></table>
+         <div class="hidden" id="factory2" ></div>
+             
+            <script>
+     //     dw(pageMg.renderTab(2));
+      </script>
+      </div>
+       <div id="tab3">
+           <span class="title" >Report a bug or typo:</span>
+       <select id="bug" >
+           <option>Give me an A</option>
+            <option>Weight! Weight! Balance it</option>
+            <option>Elements</option>
+            <option>Pair Up</option>
+            <option>Fantastic Bridge Builder</option>
+            <option>Beans</option>
+            <option>Punch and Crunch</option>
+            <option>Troop of Ants</option>
+            <option>Magic Puzzle</option>
+            <option>Deals of the World</option>
+            <option>Food Nation</option>
+            <option>Crosswords Crypted</option>
+       </select><br/>
+       <div style="width:820px;height:174px;"  >
+           <textarea style="overflow:auto;width:800px;height:168px;" id="bugText" ></textarea>
+       </div>
+       <br/>
+       <button class="listOn" onClick="bug();"  style="text-align:center" >Submit</button><br/><br/>
+       <span class="title">Include our games in your website:</span><br/>
+       <a href="include.html" >Click here</a> to include our game in your website. <br/><br/>
+       <span class="title" >Partner and Investor Relationship:</span><br/>
+       Your E-mail:<input type="text" size="80" id="relationEmails" value="" /><br/>
+       <div style="width:820px;height:174px;" >
+           <textarea style="overflow:auto;width:800px;height:168px;" id="relationText" ></textarea><br/>
+       </div>
+       
+       <button class="listOn" onClick="relation();" style="text-align:center" >Submit</button><br/>
+
+         <!--  <iframe src="contact.html" width="800" height="550" style="overflow:hidden;border:0px;" id="contact" ></iframe> -->
+       </div>
+</div></div><div> Copyright of Omni Frontier LLC 2010 </div>
+
+<script type="text/javascript">
+      var tabView = new YAHOO.widget.TabView('menu');
+      pageMg.selectTab(0);
+ </script>
+
+</body>
+</html>

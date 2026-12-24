@@ -1,0 +1,170 @@
+String.prototype.trim = function() { return this.replace(/^\s+|\s+$/g, ''); };
+
+function findPos(obj) {
+	var curleft = curtop = 0;
+	if (obj.offsetParent) {
+		curleft = obj.offsetLeft
+		curtop = obj.offsetTop
+		while (obj = obj.offsetParent) {
+			curleft += obj.offsetLeft;
+			curtop += obj.offsetTop;
+		}
+	}
+	return [curleft,curtop];
+}
+
+function addLoadEvent(func) {
+  var oldonload = window.onload;
+  if (typeof window.onload != 'function') {
+    window.onload = func;
+  } else {
+    window.onload = function() {
+      if (oldonload) {
+        oldonload();
+      }
+      func();
+    }
+  }
+}
+
+function addOnFocus(e,func) {
+  var oldonfocus = e.onfocus;
+  if (typeof e.onfocus != 'function') {
+    e.onfocus = func;
+  } else {
+    e.onfocus = function(e) {
+      func(e);
+      if (oldonfocus) {
+        oldonfocus(e);
+      }
+    }
+  }
+}
+
+function addOnBlur(e,func) {
+  var oldonblur = e.onblur;
+  if (typeof e.onblur != 'function') {
+    e.onblur = func;
+  } else {
+    e.onblur = function(e) {
+      func(e);
+      if (oldonblur) {
+        oldonblur(e);
+      }
+    }
+  }
+}
+
+
+function addOnSubmit(f,func){
+	var oldonsubmit = f.onsubmit;
+	if (typeof f.onsubmit != 'function'){
+		f.onsubmit = func;
+	} else {
+		f.onsubmit = function(evt){
+			var result = oldonsubmit(evt);
+			return result?func(evt):false;
+		};
+	}
+}
+
+
+function getWidgetIndex(input) {
+  for(var i=0;i<input.form.length;i++)
+    if (input.form[i] == input) return i;
+  return -1;
+}
+
+function toggleShow(divid,hidid,cid,openstring,closestring) {
+
+	var tDiv = document.getElementById(divid);
+	var tHid = document.getElementById(hidid);
+	var archObj = document.getElementById(cid);
+	if (tDiv.style.display == 'none') {
+		tDiv.style.display = 'block';
+		tHid.value = 'true';
+		archObj.innerHTML=closestring;
+	}
+	else 
+	{
+  		tDiv.style.display = 'none';
+  		tHid.value = 'false';
+  		archObj.innerHTML=openstring;
+	}
+}
+
+Array.prototype.contains=function(v){
+	for(i=0;i<this.length;i++)
+		if(this[i]==v) return true;
+	return false;
+};
+
+function getAttributeValue(node, attrName){
+	for(var i=0; i<node.attributes.length;i++)
+		if(node.attributes[i].nodeName.toLowerCase()==attrName)
+			return node.attributes[i].nodeValue;
+	return "";
+}
+
+function getAttributeQueryString(node){
+    var queryComponents = new Array();
+	for(var i=0; i<node.attributes.length;i++){
+	    var queryComponent = encodeURIComponent(node.attributes[i].nodeName)+"="+encodeURIComponent(node.attributes[i].nodeValue);
+		queryComponents.push(queryComponent);	    	
+	}
+    return queryComponents.join('&');
+}
+
+function tryFocus(element,invisibleElements){
+	if(element.style!=null && element.style.display=='none'){ 
+		invisibleElements.push(element);
+		return;
+	}
+	if(element.parentNode && invisibleElements.contains(element.parentNode)){
+		invisibleElements.push(element);
+		return;
+	}
+	if((element.type=='submit' || element.type=='reset' || element.type=='text' || element.type=='checkbox' || element.type=='password' || element.type=='radio' || element.type=='select-one' || element.type=='select-multiple' || element.type=='textarea') && !element.disabled){
+		try{
+			element.focus();
+	      	return 'found';
+	    }
+	    catch(e){
+	    	// avoid IE's 'Can't move the focus ot the control because it is invisible, not enabled, or of a type that does not accept the focus'
+	    }
+	 }
+	// else try the children
+	var j=0;
+	var currentElementChild=element.childNodes[j];
+	while (currentElementChild)
+	{
+	    if(tryFocus(currentElementChild,invisibleElements)=='found') return 'found';
+	      	currentElementChild=element.childNodes[++j];
+	}
+}
+
+// move cursor to first visible/enabled text or button widget
+// we can use addLoadEvent(focusFirstElement(f))....
+function focusFirstElement(theForm){
+	var invisibleElements = new Array();
+	var elements = theForm.getElementsByTagName('*');
+	for (var i = 0; i < elements.length; i++) {
+	  	var element = elements[i];
+	    if(tryFocus(element,invisibleElements)== 'found') return;
+	}
+}
+
+
+function fireSubmit(f)
+{
+	if (typeof f.onsubmit == 'function'){
+		if(!f.onsubmit()) return;
+	}
+	f.submit();
+}
+
+function openPopupWindow(url) { 
+	window.open(url,"_blank",
+ 		"width=575,height=400,screenX=100,screenY=65,left=100,top=65," +
+        "status=yes,toolbar=no,menubar=no,resizable=no,scrollbars=yes");
+}

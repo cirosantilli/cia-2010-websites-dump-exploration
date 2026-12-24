@@ -1,0 +1,334 @@
+<html>
+<head>
+<title>eWorld Mall - Your Virtual Shopping Experience</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<META name="Author" content="Virtual 3D Inc.">
+<meta name="Keywords" content="eWorld, eWorld Mall, eworldmall.net, eworld, eworldmall, eworld mall, EWorld Mall Eworld MallBooks, Online Shopping, Book Store, Magazine, Subscription, Music, CDs, DVDs, Videos, Electronics, Video Games, Computers, Cell Phones, Toys, Games, Apparel, Accessories, Shoes, Jewelry, Watches, Office Products, Sports &amp; Outdoors, Sporting Goods, Baby Products, Health, Personal Care, Beauty, Home, Garden, Bed &amp; Bath, Furniture, Tools, Hardware, Vacuums, Outdoor Living, Automotive Parts, Pet Supplies, diabetic bag, medicine bag, insulated cooler, lunch bag, tote, alloy shark max, rc, rc helicopter, toys, toy, black hawk, ah-64, apachi, three channel, stroller, shrinky dinks, shrinky dink, inflatable, castel, bouncer, jumper, inflatable slide, inflatable bouncer, t shirts, tshirt, tshirts, guitar, tools, aprons, apron, humorous quote, knifes, candles, candle, clock, pitcher, seat, sunglasses, picnic table, bracelet, necklace, purse, bag, sue south painting, acrylic, passion red rose, sue south, big horn sheep ">
+<meta name="verify-v1" content="kMs22hYR/4gELlCZnJmEPYM4jMMZ4/LBLo5xOYWR7mY=" />
+<link rel="stylesheet" href="modal/modalbox.css" type="text/css" media="screen" />
+<script type="text/javascript" src="modal/lib/prototype.js"></script>
+<script type="text/javascript" src="modal/lib/scriptaculous.js?load=effects"></script>
+<script type="text/javascript" src="modal/modalbox.js"></script>
+
+<script src="scripta/lib/prototype.js" type="text/javascript"></script>
+<script src="scripta/src/scriptaculous.js" type="text/javascript"></script>
+<script type="text/javascript">
+	
+	function save_attrib()
+	{
+		var attribval = document.getElementById('attribute').value;
+		var productid = document.getElementById('pid').value;
+		//alert(attribval);
+	
+		var pars   = 'productid=' + productid + '&attribute=' + attribval + '&saveattrib=1';
+		var url    = 'actions/inventory.php';
+		var rand   = Math.random(9999);
+		//var myAjax = new Ajax.Request( url, {method: 'get', parameters: pars, onComplete: save_tracking_response} );
+		var myAjax = new Ajax.Request( url, {method: 'get', parameters: pars, onComplete: list_attrib} );
+		
+		//alert(attribval);
+}
+
+
+
+
+function save_attrib_properties(attribid)
+	{
+		var pre_price = "price"+attribid;
+		var price = document.getElementById('pre_price').value;
+		
+		var pre_property = "property"+attribid;
+		var property = document.getElementById('pre_property').value;
+		
+		alert(price);
+	
+		var pars   = 'property=' + property + '&price=' + price + '&saveattrib=1';
+		var url    = 'actions/inventory.php';
+		var rand   = Math.random(9999);
+		//var myAjax = new Ajax.Request( url, {method: 'get', parameters: pars, onComplete: save_tracking_response} );
+		var myAjax = new Ajax.Request( url, {method: 'get', parameters: pars, onComplete: list_attrib} );
+		
+		//alert(propval);
+	}
+
+
+
+function list_attrib (originalRequest) {
+
+	$('attrib_list').innerHTML = "<span class = \"back12\" style = \"height:20px; margin-bottom:4px; margin-right:20px;\">" + originalRequest.responseText + "</span>";
+	
+			
+}
+</script>
+<script type="text/javascript">
+
+function save_tracking() {
+			
+	var tracknumber = document.getElementById('trackingnum').value;
+	var cartitemid = document.getElementById('cartitemid').value;
+	
+	if (tracknumber == "") { alert('Tracking Number Required'); var fail = 1; }
+	if (cartitemid == "") { alert('General Error. Please Try Again'); var fail = 1; }
+	
+	var pars   = 'tracknumber=' + tracknumber + '&cartitemid=' + cartitemid + '&savetrack=1';
+	
+	var url    = 'actions/tracking.php';
+	var rand   = Math.random(9999);
+	var myAjax = new Ajax.Request( url, {method: 'get', parameters: pars, onComplete: save_tracking_response} );
+	
+	
+	
+}
+
+function save_tracking_response (originalRequest) {
+
+	$('trackdiv').innerHTML = "<span class = \"back12\" style = \"height:20px; margin-bottom:4px; margin-right:20px;\">" + originalRequest.responseText + "</span>";
+	Modalbox.hide();
+	window.location.reload();
+			
+}
+
+function tracking(cartitemid, storeid, orderid) {
+var title = 'Tracking Details';
+Modalbox.show('views/tracking.php?cartitemid='+cartitemid+'&store='+storeid+'&orderid='+orderid, {title: title, width: 610, height: 530}); return false;
+
+}
+
+function clear_search() 
+{
+document.search.term.value = "";
+
+}
+</script>
+<script type="text/javascript" language="javascript" src="js/tinymce/jscripts/tiny_mce/tiny_mce.js"></script>
+
+<link href="css/style.css" rel="stylesheet" type="text/css">
+</head>
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<!-- Save for Web Slices (eworld9_sliced_empty.psd) -->
+
+<table width="1000" height="521" border="0" align="center" cellpadding="0" cellspacing="0" id="Table_01">
+	<tr>
+		<td height="166" align="left" valign="top" style="background-image:url(images/index_01.png); background-repeat:no-repeat;"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+		      <td height="65" colspan="3" align="left" valign="top"><table width="1000" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="539" height="54" align="left" valign="bottom"><table width="551" height="33" border="0" cellpadding="0" cellspacing="0">
+                    <tr><form name="search" action="main.php?reqpage=browse" method="post">                        <td width="13" height="33">&nbsp;</td>
+                      <td width="236" valign="top"><label>
+                          <input name="term" type="text" class="searchboxes" value="Product Search..." onFocus="clear_search();" size="32">
+                          <input name="searching" type="hidden" id="searching">
+                        </label></td>
+                      <td width="225" valign="top"><select name="p_category" id="p_category"><option value="">Select Category...</option><option value="1">Antiques</option><option value="2">Art</option><option value="3">Baby</option><option value="4">Books</option><option value="5">Business &amp; Industrial</option><option value="6">Cameras &amp; Photo</option><option value="7">Cell Phones &amp; PDAs</option><option value="8">Clothing, Shoes &amp; Accessories</option><option value="9">Coins &amp; Paper Money</option><option value="10">Collectibles</option><option value="11">Computers &amp; Networking</option><option value="12">Crafts</option><option value="13">Dolls &amp; Bears</option><option value="14">DVDs &amp; Movies</option><option value="15">Electronics</option><option value="16">Entertainment Memorabilia</option><option value="30">Everything Else</option><option value="31">Exercise and Fitness</option><option value="17">Health &amp; Beauty</option><option value="18">Home &amp; Garden</option><option value="19">Jewelry &amp; Watches</option><option value="20">Music</option><option value="21">Musical Instruments</option><option value="32">Pet Supplies</option><option value="22">Pottery &amp; Glass</option><option value="23">Sporting Goods</option><option value="24">Sports Mem, Cards &amp; Fan Shop</option><option value="25">Stamps</option><option value="26">Tickets</option><option value="27">Toys &amp; Hobbies</option><option value="28">Travel</option><option value="29">Video Games</option></select></td>
+                      <td width="77" valign="top"><input type="image" src="images/button_search.jpg" name="image" width="60" height="28" /></td>
+                    </tr>
+                    </form>                  </table></td>
+                  <td width="461" align="right" valign="top"><div class="menu_head_home"> <a href="index.php">Home</a><a href="shop.php?reqpage=browse">Browse</a><a href="main.php?reqpage=how">Build Your Store</a><a href="main.php?reqpage=my">My Account</a><a href="main.php?reqpage=advertise">Advertise</a><a href="main.php?reqpage=help">Help</a> </div>				 </td>
+                </tr>
+          </table></td>
+          </tr>
+		    <tr>
+		      <td colspan="3" align="right"><a href="main.php?reqpage=my"><img src="images/home_banner.jpg" width="500" height="63" border="0"></a></td>
+	        </tr>
+		    <tr>
+              <td width="24%" height="33" align="left" valign="bottom">&nbsp;&nbsp;
+                  </td>
+		      <td width="55%" height="33" align="right" valign="bottom"><div id="cart" class="white12">
+		        <span>0 items in cart. <a href = "shop.php?reqpage=cart">View Cart</a></span>	          </div></td>
+		      <td width="21%" align="right" valign="bottom"><div class="white12" style="margin-right:20px;">
+		        <a href="main.php?reqpage=login">Login</a>	          </div></td>
+	      </tr>
+        </table></td>
+	</tr>
+	<tr>
+		<td align="left" valign="top" bgcolor="#FFFFFF"><style type="text/css">
+<!--
+.style5 {color:#CC0000}
+-->
+</style>
+<table width="844" border="0" cellpadding="0" cellspacing="0" align="center">
+  <tr>
+    <td width="844"></td>
+  </tr>
+  <tr>
+    <td><table width="844" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td height="233" align="left" valign="top"><table width="745" border="0" align="center" cellpadding="0" cellspacing="0">
+          <tr>
+            <td width="1%" height="36" align="left" valign="top" class="pagetitles">&nbsp;</td>
+            <td colspan="3" align="left" valign="top" class="pagetitles">&nbsp;</td>
+          </tr>
+          <tr>
+            <!--			our promise / how much we charge / how you get paid
+          
+            <td height="38" align="left" valign="top" class="pagetitles">&nbsp;</td>
+            <td width="32%" align="left" valign="top" class="pagetitles"><div align="left">Our Promise:</div></td>
+            <td width="35%" align="left" valign="top" class="pagetitles" style="padding-left:7px"><div align="left">How Much We Charge:</div></td>
+            <td width="32%"align="left" valign="top" class="pagetitles"><div align="left">When You Get Paid:</div></td>
+          </tr>
+          <tr>
+            <td height="72" align="left" valign="top" class="pagetitles">&nbsp;</td>
+            <td align="left" valign="top" class="grey12b"><div align="left">-We will give you an e-commerce storefront.<br />
+              -We will promote and market your products.<br />
+              -We will host and maintain your storefront.</div></td>
+            <td align="left" valign="top" class="grey12b" style="padding-left:7px"><p>On all products sold through eWorld Mall:</p>
+              <p align="left">1.&nbsp; 7% commission plus $39.95/monthly fee<br />
+                <br />
+                2.&nbsp;  12% commission and no monthly fee.<br/>YOU DO NOT PAY ANYTHING UNLESS&nbsp; YOU SELL SOMETHING.</p>
+              <p align="left">-Plus a $.49 fee on all transactions</p>
+              <p align="left">That includes all merchant account and transaction fees, which could be as high as 3.5% from American Express.</p></td>
+            <td align="left" valign="top" class="grey12b">You get paid on the 1st and 15th of every month.</td>
+          </tr>
+          <tr>
+            <td height="55" align="left" valign="top" class="pagetitles">&nbsp;</td>
+            <td colspan="3" align="left" valign="top" class="faqheaders"><div align="center"><br />
+                <span class="style2"><span class="spacedblockgrey12"> For a limited time only, sign up and get  your storefront for 7% commission and no monthly fee.</span></span></div></td>-->
+          </tr>
+          <tr>
+            <td height="26" align="left" valign="top" class="pagetitles">&nbsp;</td>
+            <td colspan="3" align="left" valign="top" class="pagetitles">&nbsp;</td>
+          </tr>
+          <tr>
+            <td height="26" align="left" valign="top" class="pagetitles">&nbsp;</td>
+            <td colspan="3" align="left" valign="top" class="pagetitles">Storefront Setup Overview<br />
+                    <br/>
+            </td>
+          </tr>
+          <tr>
+            <td height="70" align="left" valign="top" class="pagetitles">&nbsp;</td>
+            <td colspan="3" align="left" valign="top" class="spacedblockgrey12">Welcome to e-World Mall, the most innovative virtual shopping venue on the internet. Our easy to follow store-front set up is simple to follow and quick to master. Follow the step-by-step instructions and have fun highlighting your own products for sale within the e-World Mall.</td>
+          </tr>
+          <tr>
+            <td height="34" align="left" valign="top" class="pagetitles">&nbsp;</td>
+            <td colspan="3" align="left" valign="top" class="spacedblockgrey12">&nbsp;</td>
+          </tr>
+          <tr>
+            <td height="314" colspan="4" align="left" valign="top" class="pagetitles"><table id="Table_" width="795" height="312" border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td width="755" height="243" align="left" valign="top" background="images/bg_stepbox.jpg" class="spacedblockgrey12"><table width="100%" border="0" cellspacing="0" cellpadding="6">
+                  <tr>
+                    <td align="left">&nbsp;</td>
+                    <td height="42" align="left" valign="bottom" class="boxtitles"><strong><span class="style5">STEP 1:</span> &nbsp;&nbsp; REGISTER</strong></td>
+                    <td>&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="2%" align="left">&nbsp;</td>
+                    <td width="47%" height="275" align="left" valign="middle"><p align="justify" class="searchboxes">Click &quot;Login&quot; on the home page and follow the online instructions.&nbsp;&nbsp; <br />
+                                    <br />
+                      You will be asked to enter:<br />
+                      Your Username<br />
+                      First and Last Name<br />
+                      Phone Number<br />
+                      Email and Password</p>
+                                <p align="justify" class="spacedblockgrey12">Once you are done with the registration process, you will receive an email to confirm your registration.&nbsp; The link in the email will take you to our login page.&nbsp;  Just enter your username and password.&nbsp;</p></td>
+                    <td width="51%"><img src="images/storefronts/register_page1.jpg" width="379" height="213" /></td>
+                  </tr>
+                </table>
+                          <table width="100%" border="0" cellspacing="0" cellpadding="6">
+                            <tr> </tr>
+                        </table></td>
+              </tr>
+            </table></td>
+          </tr>
+          <tr>
+            <td height="26" colspan="4" align="left" valign="top" class="pagetitles">&nbsp;</td>
+          </tr>
+          <tr>
+            <td height="235" colspan="4" align="left" valign="top" class="pagetitles"><table id="Table_" width="795" height="312" border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td width="755" height="243" align="left" valign="top" background="images/bg_stepbox.jpg" class="spacedblockgrey12"><table width="100%" border="0" cellspacing="0" cellpadding="6">
+                  <tr>
+                    <td align="left">&nbsp;</td>
+                    <td height="42" align="left" valign="bottom" class="boxtitles"><strong><span class="style5">STEP 2:</span>&nbsp;&nbsp;&nbsp; PACKAGES</strong></td>
+                    <td>&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="2%" align="left">&nbsp;</td>
+                    <td width="96%" height="275" align="left" valign="middle"><p align="justify" class="spacedblockgrey12">&nbsp;</p>
+                                <p align="justify" class="spacedblockgrey12">You will be taken to your &quot;My Account&quot; Page.&nbsp; Click the &quot;New Storefront&quot; button on the left hand side to start your own storefront.  After you agree to the terms of use, you will then be prompted to select which sales option you prefer.&nbsp; Next, choose which storefront template best fits your products.&nbsp; Now you can add your store information. &nbsp;This is where you  can enter your existing url if you would like to have your domain point directly to your storefront.&nbsp; You also choose the default category your products will be searched  throughout the eWorld Mall site.&nbsp; If one or more of your products do not fall under this category, you will have the ability to  overwrite the category when uploading or editing your individual products.&nbsp; When finished, click &quot;Complete Storefront Setup&quot; and you will be ready to upload products.</p>
+                                <p align="justify" class="spacedblockgrey12">You will now see your store name in the &quot;My Account&quot; Page.&nbsp; You can now add products, edit your store information, upload your logo, see your inventory and preview your store.&nbsp;</p>
+                      <p align="justify" class="spacedblockgrey12">&nbsp;</p></td>
+                    <td width="2%">&nbsp;</td>
+                  </tr>
+                </table></td>
+              </tr>
+            </table></td>
+          </tr>
+          <tr>
+            <td height="26" colspan="4" align="left" valign="top" class="pagetitles"></td>
+          </tr>
+          <tr>
+            <td height="348" colspan="4" align="left" valign="top" class="pagetitles"><table id="Table_" width="795" height="312" border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td width="755" height="243" align="left" valign="top" background="images/bg_stepbox.jpg" class="spacedblockgrey12"><table width="100%" border="0" cellspacing="0" cellpadding="6">
+                  <tr>
+                    <td align="left">&nbsp;</td>
+                    <td height="42" align="left" valign="bottom" class="boxtitles"><strong><span class="style5">STEP 3:</span>&nbsp;&nbsp;&nbsp; MY ACCOUNT</strong></td>
+                    <td>&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="2%" align="left">&nbsp;</td>
+                    <td width="47%" height="275" align="left" valign="middle"><p align="justify" class="spacedblockgrey12"><br />
+                      To add products, click on &quot;My Storefronts&quot; and then   the &quot;Add Product&quot; button.&nbsp;Enter the following:<br />
+                      -Product Name<br />
+                      -Short   Description<br />
+                      -Product Category<br />
+                      -Description<br />
+                      -Product and Shipping   Price<br />
+                      -Search Engine Keywords<br />
+                    </p>
+                                <div class="spacedblockgrey12"> Click "Continue to Images & Attributes"; and upload your product image. </div>
+                      <p align="justify" class="spacedblockgrey12">&nbsp;</p></td>
+                    <td width="51%"><img src="images/storefronts/my_account.jpg" width="379" height="213" /></td>
+                  </tr>
+                </table>
+                          <table width="100%" border="0" cellspacing="0" cellpadding="6">
+                            <tr>
+                              <td align="left">&nbsp;</td>
+                              <td height="36" align="left" valign="bottom" class="boxtitles"><strong><span class="style5">STEP 4:</span>&nbsp;&nbsp;&nbsp; STOREFRONT</strong></td>
+                              <td>&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="2%" align="left">&nbsp;</td>
+                              <td width="47%" height="275" align="left" valign="middle"><p align="justify" class="spacedblockgrey12"> Once you upload your products, you can click  &quot;Preview&quot; to view your new storefront.&nbsp; </p>
+                                  <p align="justify" class="spacedblockgrey12">Congratulations on building your own e-commerce storefront.&nbsp; </p>
+                                <p align="justify" class="spacedblockgrey12">If you have any questions or we can help you in any way, please email us at <a href="mailto:info@eworldmall.net">info@eworldmall.net</a> or call us at 877-88 (EWORLD) 3-9675.</p></td>
+                              <td width="51%"><img src="images/storefronts/store2sample.jpg" width="379" height="213" /></td>
+                            </tr>
+                        </table></td>
+              </tr>
+            </table></td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td height="25" align="left" valign="top">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="2"></td>
+  </tr>
+</table>
+</td>
+	</tr>
+	<tr>
+		<td height="48" bgcolor="#FFFFFF" style="background-image:url(images/index_07.png); background-repeat:no-repeat;"><table width="99%" border="0" cellspacing="1" cellpadding="0">
+          <tr>
+            <td width="43%" height="20" valign="bottom" class="white12">&nbsp;&copy; 2009 eWorld Mall Inc. | <a href="main.php?reqpage=terms">Terms of Use</a> | <a href="main.php?reqpage=privacy">Privacy Policy</a> </td>
+            <td width="57%" align="right" valign="bottom" class="black12"><a href="main.php?reqpage=about">About Us</a> | <a href="main.php?reqpage=how">Build Your Store</a> | <a href="main.php?reqpage=advertise">Advertise</a> | <a href="main.php?reqpage=faq">FAQ</a> | <a href="main.php?reqpage=help">Help</a> | <a href="main.php?reqpage=contact">Contact Us</a> </td>
+          </tr>
+      </table>			</td>
+	</tr>
+</table>
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-9406721-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+</body>
+</html>

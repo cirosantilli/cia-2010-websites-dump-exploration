@@ -1,0 +1,303 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<script type="text/javascript" src="/mobile_resources/script/iphone.js"></script>
+	<script type="text/javascript" src="/mobile_resources/script/new_hp.js"></script>
+  <script type="text/javascript" src="/mobile_resources/script/mootools-1.2.1-core-nc.js"></script>
+  <script type="text/javascript" src="/mobile_resources/script/mootools-1.2-more.js"></script> 
+  <script type="text/javascript" src="/mobile_resources/script/new_hp.js"></script>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="it">
+<head>
+	<title>Media World mobile</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta http-equiv="Cache-Control" content="no-cache" />
+	<meta http-equiv="Content-Language" content="it-IT" />
+	<meta content="text/html; charset=UTF-8" http-equiv="Content-Type" />
+	<meta name="viewport" content="width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;" />
+	<meta name="format-detection" content="telephone=no" />
+
+	<link type="image/x-icon" rel="shortcut icon" href="/html/mobile/favicon.ico" />
+	<link rel="apple-touch-icon" href="/html/mobile/ico/mediaworld.png"/>
+	<link type="text/css" rel="stylesheet" href="/html/mobile/css/style.css" />
+	<script type="text/javascript">/* <![CDATA[ */
+	var fileref=document.createElement("link");
+	fileref.setAttribute("rel", "stylesheet");
+	fileref.setAttribute("type", "text/css");
+	if( screen.availWidth >= 250 && document.URL.indexOf("&smallcss") < 0){
+		fileref.setAttribute("href", "/html/mobile/css/big.css");
+	}
+	else {
+		fileref.setAttribute("href", "/html/mobile/css/small.css");
+	}
+	document.getElementsByTagName("head")[0].appendChild(fileref);
+
+	if( location.href.indexOf( 'collaudo' ) < 0 )
+	{
+	  var _gaq = _gaq || [];
+	  _gaq.push(['_setAccount', 'UA-3261468-4']);
+	  _gaq.push(['_gat._anonymizeIp']);
+	  _gaq.push(['_trackPageview']);
+
+	  (function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	  })();
+	}
+
+	function resizeSearch()
+	{
+	  if ( document.getElementById('searchString')) {
+		if (document.getElementById('newsearch')) {var d= document.getElementById('searchForm'); 
+			if ( d.hasChildNodes() )
+			{
+				while ( d.childNodes.length >= 1 )
+				{
+					d.removeChild( d.firstChild );       
+				} 
+			}
+			d.style.height = "48px";
+		
+		}
+	    document.getElementById('searchString').style.width = (document.body.clientWidth-80) + "px";
+	  }
+	  
+	  
+
+	}
+	/* //]]> */
+	</script>
+</head>
+
+<body onload="setTimeout('if( location.href.indexOf( \'#\' ) < 0 ){window.scrollTo(0, 0)}',50);" onresize="resizeSearch();">
+<!--div id="doc"-->
+<div id="hd">
+	<div class="logo" align="center">
+		<table class="tablogo"><tr class="tablogo_rw" height="40">
+			<td align="right" width="70"><a href="javascript:history.back();"><img style="padding-top:8px" src="/html/mobile/img/layout/back.png" /></a></td>
+			<td class="tablogo_sx" align="center"><a href="/webapp/wcs/stores/servlet/StoreCatalogDisplay?storeId=20000&amp;catalogId=20000&amp;langId=-1&amp;siteId=mobile"><span id="logomwcol"  alt="" ></span></a></td>
+			<td align="left"  width="62"><a href="/webapp/wcs/stores/servlet/StoreCatalogDisplay?storeId=20000&amp;catalogId=20000&amp;langId=-1&amp;siteId=mobile"><img  style="padding-top:8px" src="/html/mobile/img/layout/home.png" /></a></td>
+		</tr></table>
+	</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<script type="text/javascript" src="/mobile_resources/script/iphone.js"></script>
+	<script type="text/javascript" src="/mobile_resources/script/new_hp.js"></script>
+
+
+
+<script type="text/javascript">
+
+function returnUserAgent(){
+	
+	var userAgent = navigator.userAgent;
+	var goldenNavigation =false;
+	if(userAgent==null) userAgent='';
+	//if(((userAgent.indexOf('iPad') > -1 || userAgent.indexOf('iPhone') > -1 || userAgent.indexOf('Berry') > -1 || userAgent.indexOf('Palm') > -1))|| (userAgent != null && (userAgent.indexOf('Bada') > -1 || userAgent.indexOf('Android') > -1)|| (userAgent != null && (userAgent.indexOf('Symbian') > -1 || userAgent.indexOf('iPod') > -1 ) || userAgent.indexOf('Windows CE') > -1  || userAgent.indexOf('Lumia') > -1)|| (userAgent.indexOf('Mozilla/5.0 (QtEmbedded; U; Linux;it-IT) AppleWebKit/527 + (KHTML, like Gecko, Safari/419.3)' ) > -1 )) || 'Y'=='null');
+	if(userAgent.indexOf('iPad') > -1  || userAgent.indexOf('iPhone') > -1 || userAgent.indexOf('Berry') > -1  || userAgent.indexOf('Palm') > -1 || userAgent.indexOf('Bada') > -1 || userAgent.indexOf('Android') > -1 || userAgent.indexOf('Symbian') > -1 || userAgent.indexOf('iPod') > -1 || userAgent.indexOf('Windows CE') > -1  || userAgent.indexOf('Lumia') > -1 || userAgent.indexOf('Mozilla/5.0 (QtEmbedded; U; Linux;it-IT) AppleWebKit/527 + (KHTML, like Gecko, Safari/419.3)' ) > -1 || 'Y'=='null')
+	{
+	goldenNavigation = true;
+ 	}
+	return goldenNavigation;
+	}
+
+
+</script>
+
+
+<div class="numtel" id="goldenNavigationDIV">
+	
+		
+</div>
+<script type="text/javascript">
+AJAXCall("UserStatus?storeId=20000","","modifyValues", "", "");
+function modifyValues(objString){
+var object;
+var elementi;
+var datiBenvenutoR = '<a href="javascript:logoff(\'mediaworld.mobi\');" accesskey="1" >	<span id="login_state_out">Logout</span>	</a>';
+var datiBenvenutoG = '<a href="/webapp/wcs/stores/servlet/LogonForm?siteId=mobile&storeId=20000&langId=-1&catalogId=20000&strCar=undefined&fromTop=1" accesskey="1" ><span id="login_state_in">Login</span></a>';
+var datiBenvenutoGLF ='<span id="login_state_in";>(Login)</span>';
+var goldenNavigationOK = '<table class="tabtel"><tr class="tabtel_rw"><td class="tabtel_sx">&nbsp;</td><td class="tabtel_c1"><a href="/webapp/wcs/stores/mobile/page.jsp?page=mobiletest/servizio/help.html&amp;title=Compra+all\'+800-882288" accesskey="1" ><span id="n_verde_txt">N. verde</span><span id="n_verde">800-882288</span></a></td><td class="tabtel_dx">&nbsp;</td><td class="tabtel_sx">&nbsp;</td><td class="tabtel_c1"><a href="javascript:httpsBasket(false,true);" accesskey="1" ><span id="basket_count">Carrello <span id="q">(0)</span> </span></a></td><td class="tabtel_dx">&nbsp;</td><td class="tabtel_sx">&nbsp;</td><td class="tabtel_c1" id="datiBenvenuto">	</td><td class="tabtel_dx">&nbsp;</td></tr></table>';
+var goldenNavigationKO = '<a accesskey="1" href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/servizio/help.html&amp;title=Compra+all\'+800-882288"></a><table class="tabtel"><tbody><tr class="tabtel_rw"><td class="tabtel_sx">&nbsp;</td><td class="tabtel_c1"><a accesskey="1" href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/servizio/help.html&amp;title=Compra+all\'+800-882288"><span id="n_verde_txt">Compra&nbsp;</span><span id="n_verde">all\'800-882288</span></a></td><td class="tabtel_c2"><img border="0" src="/html/mobile/pages/COL_ICONS.gif"></td><td class="tabtel_dx">&nbsp;</td></tr></tbody></table><a accesskey="1" href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/servizio/help.html&amp;title=Compra+all\'+800-882288"></a>';
+var goldNAV = returnUserAgent();
+
+if(navigator.appName=='Microsoft Internet Explorer'){ object = JSON.decode(objString);
+}else{ object = JSON.parse(objString); }
+
+if(goldNAV){
+// GESTIONE LOGIN/LOGOUT
+if(object.type=='G'){
+	document.getElementById('goldenNavigationDIV').innerHTML= goldenNavigationOK;
+	if(true) {
+		document.getElementById('datiBenvenuto').innerHTML=datiBenvenutoG;
+	}else document.getElementById('datiBenvenuto').innerHTML=datiBenvenutoGLF;
+}else if(object.type=='R'){
+document.getElementById('goldenNavigationDIV').innerHTML= goldenNavigationOK;
+document.getElementById('datiBenvenuto').innerHTML=datiBenvenutoR;
+}
+}else document.getElementById('goldenNavigationDIV').innerHTML= goldenNavigationKO;
+
+// GESTIONE CARRELLO
+document.getElementById('q').innerHTML = '('+object.items+')';
+}
+</script>
+
+
+
+
+<div class='search'>
+<form id="searchForm" action="/webapp/wcs/stores/servlet/ProductSearch" method="post">
+<div class="searchString">
+	<input type="text" name="searchString" class="searchString" id="searchString" value="Ricerca" accesskey="2" value="" onClick="if( this.value=='Ricerca' ) this.value='';" onFocus="this.onClick" onBlur="if( this.value=='' ) this.value='Ricerca';"/>
+	<input type="submit" id="submit" value="Vai" class='bottone3' accesskey="3" />
+	<input type="hidden" name="catalogId" value="20000" />
+	<input type="hidden" name="storeId" value="20000" />
+	<input type="hidden" name="languageId" value="-1" />
+	<input type="hidden" name="siteId" value="mobile" />
+	<input type="hidden" name="categoryId" value="" />
+</div>
+</form>
+</div>
+<!--script type="text/javascript">resizeSearch();</script-->
+
+
+
+
+		
+
+
+
+
+
+<script type="text/javascript" src="/mobile_resources/script/iphone.js"></script>
+
+<div class="sepa" >&nbsp;</div>
+<a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/volantino/sottocosto031013/index.html"><img src="/html/mobile/volantino/sottocosto031013/images/top.jpg" width="100%" /></a>
+<div class="content">
+<!--div><a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/promozioni.html&amp;title=Promozioni" >Altre promozioni</a></div-->
+<div><a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/gigasconti.html&amp;title=Giga+Sconti" >Giga Sconti</a></div>
+<div><a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/catalogo.html&amp;title=Catalogo" >Catalogo</a></div>
+<div><a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/Ecobonus/index.html" >E' tempo di Ecobonus</a></div>
+<div><a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/novita.html&amp;title=Novit%26agrave%3b" >Novit&agrave;</a></div>
+<div><a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/evideo.html&amp;title=E-videoshopping+TV" >E-videoshopping TV</a></div>
+<div><a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/libri_ebook.html&amp;title=Libri+e+Net-eBook">Libri e Net-eBook</a></div>
+<div><a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/nets.html&amp;title=Servizi%20digitali" >Net-Print, Net-Music, Net-Movie</a></div>
+</div>
+	
+
+
+
+<!-- ini Bottom -->
+<script type="text/javascript" src="/mobile_resources/script/changeSite.js" ></script>
+<script type="text/javascript">/* <![CDATA[ */
+setTimeout('resizeSearch()',500);
+/* //]]> */
+var serverT = 'compraonline.mediaworld.it';
+</script>
+<div style="border-top:1px solid #CCCCCC;height:10px;margin-top:10px;">&nbsp;</div>
+<div class="numtel">
+	<div style="width:48%;float:left;">
+	<table class="tabtel"><tr class="tabtel_rw">
+		<td class="tabtel_sx">&nbsp;</td>
+		<td class="tabtel_c1">
+			<a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/supporto/home_supporto.html&amp;title=Supporto+clienti"><font color="white">Supporto clienti</font></a>
+		</td>
+		<td class="tabtel_dx">&nbsp;</td>
+	</tr></table>
+	</div>
+	<div style="width:48%;float:left;margin-left:4%;">
+		<table class="tabtel"><tr class="tabtel_rw">
+			<td class="tabtel_sx">&nbsp;</td>
+			<td class="tabtel_c1">
+			
+				<a href="/webapp/wcs/stores/servlet/MobileOrderStatusView?storeId=20000&amp;siteId=mobile&amp;catalogId=20000&amp;langId=-1"><font color="white">Stato dell'ordine</font></a>
+				
+			</td>
+			<td class="tabtel_dx">&nbsp;</td>
+		</tr></table>
+	</div>
+	<div style="clear:both;height:5px;"></div>
+	<div style="width:48%;float:left;">
+		<table class="tabtel"><tr class="tabtel_rw">
+		<td class="tabtel_sx">&nbsp;</td>
+		<td class="tabtel_c1">
+			<a href="/webapp/wcs/stores/servlet/NewsletterView?siteId=mobile&amp;storeId=20000&amp;catalogId=20000&amp;langId=-1&amp;siteId=mobile"><font color="white">Newsletter</font></a>
+		</td>
+		<td class="tabtel_dx">&nbsp;</td>
+		</tr></table>
+	</div>
+	<div style="width:48%;float:left;margin-left:4%;">
+		<table class="tabtel"><tr class="tabtel_rw">
+		<td class="tabtel_sx">&nbsp;</td>
+		<td class="tabtel_c1">
+			<a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/trovaptven.html&amp;title=Punti+vendita"><font color="white">Punti Vendita</font></a>
+		</td>
+		<td class="tabtel_dx">&nbsp;</td>
+		</tr></table>
+	</div>
+	<div style="clear:both;"></div>
+</div>
+<div id="ft">
+<div class="visualizzazioneclassica"><a href="javascript:goToSitoPrincipale();">Visualizzazione classica</a></div>
+&copy; 2007-2010 <a href="/webapp/wcs/stores/mobile/page.jsp?page=mobile/pages/azienda.html&amp;title=Azienda">MEDIAMARKET S.p.A. con Socio Unico</a>
+</div>
+</body>
+</html>

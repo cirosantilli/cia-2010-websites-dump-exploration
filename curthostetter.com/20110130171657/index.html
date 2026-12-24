@@ -1,0 +1,490 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+    <head>
+
+		<title>Curt Hostetter - software engineer in Albany, NY</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<meta http-equiv="Content-Style-Type" content="text/css" />
+
+		<meta name="author" content="Curt Hostetter" />
+		<meta name="keywords" content="Curt Hostetter" />
+		<meta name="description" content="Curt Hostetter - software engineer in Albany, NY" />
+        
+
+        <link rel="icon" type="image/png" href="" />
+		<!--<link type="text/css" href="http://jqueryui.com/latest/themes/base/ui.all.css" rel="stylesheet" />-->
+        
+		<style type="text/css">
+			body{
+				position: relative;
+				margin: 0;
+				padding: 0;
+				background-image: url('images/bg_background.jpg');
+				background-repeat: no-repeat;
+				background-color: #323232;
+				text-align: center;
+				z-index: 1;
+			}
+			#container{
+				position: relative;
+				margin-left: auto;
+				margin-right: auto;
+				width: 538px;
+				height: 100%;
+			}
+			#top_header{
+				text-align: left;
+				position: relative;
+				margin-top: 100px;
+				width: 538px;
+				height: 127px;
+				background-image: url('images/bg_top.png');
+				z-index: 5;
+				margin-bottom: 0px;
+				padding-bottom: 0px;
+
+			}
+
+			.font{
+				font-family: Georgia, Times, Times New Roman, serif;
+				color: #fff;
+			}
+			#content{
+				position: relative;
+				width: 538px;
+				height: 287px;
+				background-image: url('images/bg_body.png');
+				z-index: 3;
+				padding: 0;
+				margin:0;
+				border: 0px solid black;
+			}
+			#top_shadow{
+				position: absolute;
+				width: 538px;
+				height: 27px;
+				top: 0;
+				left: 0;
+				background-image: url('images/bg_top_shadow.png');
+				z-index: 5;
+				margin-top: 0px;
+				padding-top: 0px;
+				
+			}
+			#bottom_shadow{
+				position: absolute;
+				width: 538px;
+				height: 19px;
+				bottom: 0;
+				left: 0;
+				background-image: url('images/bg_bottom_shadow.png');
+				z-index: 5;
+			}
+			#content_body{
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 538px;
+				height: 285px;
+				z-index: 4;
+				text-align: left;
+				/*margin-top: -56px;*/
+			}
+			#bottom_footer{
+				text-align: right;
+				width: 538px;
+				height: 39px;
+				z-index: 10;
+				background-image: url('images/bg_bottom.png');
+			}
+			#copyright{
+				font-weight: normal;
+				font-size: 7pt;
+				text-align: right;
+				margin-right: 45px;
+				padding-top: 4px;
+			}
+			#header_left{
+				position: relative;
+				float:left;
+				height: 79px;
+				width: 261px;
+				margin-top: 30px;
+				margin-left: 40px;
+				/*background-image: url('images/top_logo.png');*/
+			}
+
+			#header_right{
+				position: relative;
+				float:left;
+				margin-top: 30px;
+				height: 79px;
+				width: 215px;
+				
+			}
+
+			#nav{
+				margin-left: 35px;
+				margin-top: 2px;
+				height: 54px;
+			}
+			#nav img{
+				margin-right: 13px;
+				
+			}
+			#position{
+				font-weight: normal;
+				font-size: 7pt;
+				margin-top: 5px;
+				margin-left: 30px;
+			}
+			.image_link{
+				border: 0px solid black;
+			}
+
+			a{
+			  outline: none;
+			}
+			/*:-moz-any-link:focus {
+			  outline: none;
+			}*/
+
+
+			#content_contact{
+				margin-top: 20px;
+				/*padding-top: 20px;*/
+				margin-left: 28px;
+				position: absolute;
+				top: 0;
+				width: 481px;
+				height: 267px;
+				background-image: url('images/bg_contact.png');
+				background-repeat: no-repeat;
+				z-index: 4;
+			}
+			#content_about{
+				margin-top: 20px;
+				/*padding-top: 20px;*/
+				margin-left: 28px;
+				margin-right: 28px;
+				position: absolute;
+				top: 0;
+				width: 481px;
+				height: 267px;
+				background-image: url('images/bg_about.png');
+				background-repeat: no-repeat;
+				display: none;
+				z-index: 4;
+			}
+
+			#contact_title{
+				text-align: center;
+				font-weight: bold;
+				font-size: 12pt;
+				/*padding-top: 20px;*/
+			}
+			.contact_link{
+				height: 32px;
+				width: 145px;
+				border: 0px solid black;
+				margin-bottom: 20px;
+				/*cursor: hand;*/
+				cursor: pointer;
+				padding-left:10px;
+				padding-top: 5px;
+				position:relative;
+				border: 0px solid black;
+
+			}
+
+			.network_title{
+				font-weight: bold;
+				font-size: 8pt;
+				padding-left: 5px;
+				margin-bottom: 2px;
+				margin-top: 1px;
+				border: 0px solid black;
+			}
+			.network_username{
+				font-weight: normal;
+				font-size: 7pt;
+				padding-left: 5px;
+				border: 0px solid black;
+				
+			}
+			.network_icon{
+				width: 32px;
+				height: 32px;
+				float: left;
+				margin-right: 5px;
+				border: 0px solid black;
+			}
+			.network_icon img{
+				border: 0px solid black;
+			}
+			#contact_links_container{
+				margin-top: 20px;
+				margin-left: 10px;
+			}
+			#contact_links_left{
+				float: left;
+				border: 0px solid white;
+				margin-left: 10px;
+				width: 150px;
+			}
+			#contact_links_center{
+				float: left;
+
+				border: 0px solid blue;
+				width: 150px;
+			}
+			#contact_links_right{
+				float: left;
+				border: 0px solid red;
+				width: 150px;
+			}
+			#content_about_container{
+				font-weight: normal;
+				font-size: 14pt;
+				width: 420px;
+				margin-left: 30px;
+				padding-top: 10px;
+				/*margin-top: 35px;*/
+
+			}
+			#content_about_container p{
+				padding-top: 0px;
+			}
+			#content_contact_container{
+				padding-top: 20px;
+			}
+			
+			.focused{
+				border: 1px solid black;
+			}
+
+			#tooltip{ 
+				background-color: black;
+				color: white;
+				position: absolute; 
+				top: -300px; 
+				left: -300px; 
+				z-index: 8; 
+				display: none; 
+			}
+			#button_about{
+				/*cursor: hand;*/
+				cursor: pointer;
+			}
+
+			#button_contact{
+				/*cursor: hand;*/
+				cursor: pointer;
+			}
+
+
+		</style>
+
+        
+    </head>
+	<body>
+		<div id="tooltip"></div>
+		<div id="container">
+			<div id="top_header">
+				<div id="header_left">
+					<a href="Curt_Hostetter.vcf"><img style="border:0px solid black" id="main_logo" src="images/top_logo.png" alt="Click here to download my vCard!" /></a>
+				</div>
+				<div id="header_right">
+					<div id="nav">
+						<img id="button_about" src="images/button_about.png" alt="about page" class="image_link ro" />
+						<img id="button_contact" src="images/button_contact.png" alt="contact page" class="image_link ro" />
+					</div>
+
+					<div id="position" class="font">
+						software developer @ AWS Truepower
+					</div>
+				</div>
+			</div>
+			<div id="content">
+				<div id="top_shadow"></div>
+				<div id="content_body">
+					<div id="content_contact">
+						<div id="content_contact_container">
+							<div id="contact_title" class="font">find me, add me, follow me</div>
+							<div id="contact_links_container">
+								
+								<div id="contact_links_left">
+									<!--<a href="mailto:hostetcl@gmail.com">-->
+										<div id="email_link" class="contact_link" title="mailto:hostetcl@gmail.com">
+											<div class="network_icon"><img src="images/icons/email_32.png" alt="Email me" /></div>
+											<div class="network_title font">E-mail</div>
+											<div class="network_username font">hostetcl@gmail.com</div>
+										</div>
+									<!--</a>-->
+									<div id="aim_link" class="contact_link" title="aim:goim?screenname=curtlh">
+										<div class="network_icon"><img src="images/icons/aim_32.png" alt="Find me on Aol. Instant Messenger" /></div>
+										<div class="network_title font">Aol. IM</div>
+										<div class="network_username font">curt l h</div>
+									</div>
+									<div id="skype_link" class="contact_link" title="skype:hostetcl?add&amp;displayname=Curt+Hostetter">
+										<div class="network_icon"><img src="images/icons/skype_32.png" alt="Skype me" /></div>
+										<div class="network_title font">Skype</div>
+										<div class="network_username font">hostetcl</div>
+									</div>
+								</div>
+
+								<div id="contact_links_center">
+									<div id="linkedin_link" class="contact_link" title="http://www.linkedin.com/in/chostetter">
+										<div class="network_icon"><img src="images/icons/linkedin_32.png" alt="Find me on linkedin" /></div>
+										<div class="network_title font">LinkedIn</div>
+										<div class="network_username font">chostetter</div>
+									</div>
+									<div id="google_link" class="contact_link" title="http://www.google.com/profiles/hostetcl">
+										<div class="network_icon"><img src="images/icons/google_32.png" alt="Find me on Google" /></div>
+										<div class="network_title font">Google</div>
+										<div class="network_username font">hostetcl</div>
+									</div>
+									<div id="pandora_link" class="contact_link" title="http://www.pandora.com/people/hostetcl">
+										<div class="network_icon"> <img src="images/icons/pandora_32.png" alt="Find me on Pandora" /></div>
+										<div class="network_title font">Pandora</div>
+										<div class="network_username font">hostetcl</div>
+									</div>
+								</div>
+
+								<div id="contact_links_right">
+									<div id="facebook_link" class="contact_link" title="http://www.facebook.com/curt.hostetter">
+										<div class="network_icon"><img src="images/icons/facebook_32.png" alt="Find me on Facebook" /></div>
+										<div class="network_title font">Facebook</div>
+										<div class="network_username font">curt.hostetter</div>
+									</div>
+									<div id="twitter_link" class="contact_link" title="http://twitter.com/hostetcl">
+										<div class="network_icon"><img src="images/icons/twitter_32.png" alt="Find me on Twitter" /></div>
+										<div class="network_title font">Twitter</div>
+										<div class="network_username font">hostetcl</div>
+									</div>
+									<div id="lastfm_link" class="contact_link" title="http://www.last.fm/user/CrossfireCurt">
+										<div class="network_icon"><img src="images/icons/lastfm_32.png" alt="Find me on Last.fm" /></div>
+										<div class="network_title font">Last.fm</div>
+										<div class="network_username font">crossfirecurt</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div id="content_about">
+						<div id="content_about_container" class="font">
+							<a href="http://www.facebook.com/curt.hostetter"><img src="images/badge.png" alt="Curt Hostetter on Facebook" style="padding-top: 15px; border: 0px solid black; float:left; margin-right: 15px;" /></a>
+							<div style="padding-top:20px;">My name is Curt Hostetter, I'm a software engineer living in the Albany area.</div>
+							<p>I mostly work with Java, C++, and large-scale databases. However, I can also be found playing with jQuery, PHP, MySQL and other web related technologies.</p>
+						</div>
+					</div>
+					
+				</div>
+				<div id="bottom_shadow"></div>
+			</div>
+			<div id="bottom_footer">
+				<div id="copyright" class="font">copyright &copy; 1986-2010 me</div>
+			</div>
+		</div>
+		<script type="text/javascript" src="js/jquery-1.4.min.js"></script>
+		<script type="text/javascript" src="js/effects.core.js"></script>
+		<script type="text/javascript" src="js/effects.shake.js"></script>
+		<script type="text/javascript" src="js/effects.slide.js"></script>
+		<script type="text/javascript" src="js/img_rollover.js"></script>
+		
+		
+
+		<script type="text/javascript">
+
+			function goContact() {
+				document.title = "Curt Hostetter - Contact me, find me, add me, follow me - software engineer in Albany, NY";
+				if (!$("#content").hasClass("contact")){ 
+					$('#content_about').stop(true,true);
+					$('#content_contact').stop(true,true);
+					$("#content").removeClass("about");
+					$("#content").addClass("contact");
+					$('#content_about').hide("slide", { direction: "down" }, 500);
+					$('#content_contact').show("slide", { direction: "up" }, 500);
+				}else{
+					if (!$("#content").hasClass("shake")){ 
+						$("#content").addClass("shake");
+						$("#content_contact").effect("shake", { times:3, distance: 2, direction: "down" }, 40);
+						setTimeout('$("#content").removeClass("shake");', 1000);
+					}
+					
+				}
+			}
+
+			function goAbout() {
+				document.title = "Curt Hostetter - About me - software engineer in Albany, NY";
+				if (!$("#content").hasClass("about")){ 
+
+					$('#content_about').stop(true,true);
+					$('#content_contact').stop(true,true);
+					$("#content").removeClass("contact");
+					$("#content").addClass("about");
+					$('#content_contact').hide("slide", { direction: "up" }, 500);
+					$('#content_about').show("slide", { direction: "down" }, 500);
+				
+				}else{
+
+					if (!$("#content").hasClass("shake")){ 
+
+						$("#content").addClass("shake");
+						$("#content_about").effect("shake", { times:3, distance: 2, direction: "up" }, 40);
+						setTimeout('$("#content").removeClass("shake");', 1000);
+					
+					}
+
+				}
+			}
+
+
+			$(document).ready( function(){
+				$("#content").addClass("contact");
+				$("#button_contact").click(goContact);
+				$("#button_about").click(goAbout);
+
+
+				$(".contact_link").click(
+					function(){
+						var linktitle = $(this).attr("title");
+						if(linktitle.substring(0,4) == "http")
+							window.open(linktitle);
+						else
+							window.location = linktitle;
+					}
+				);
+
+				$(".contact_link").hover(
+					function () {
+						$(this).stop();
+						$(this).animate({"paddingLeft": "5px"}, 150);
+						$("#tooltip").text($(this).attr("title"));
+						$("#tooltip").css({"display" : "inline"});
+					},
+					function () {
+						$(this).stop();
+						$(this).animate({"paddingLeft": "10px"}, 200);
+						$("#tooltip").css({"display" : "none"});
+					}
+				);
+
+
+				PEPS.rollover.init();
+				
+			});
+
+		</script>
+		<script type="text/javascript">
+			var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+			document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+		</script>
+		<script type="text/javascript">
+			try {
+				var pageTracker = _gat._getTracker("UA-9479179-2");
+				pageTracker._trackPageview();
+			} catch(err) {}
+		</script>
+	</body>
+</html>

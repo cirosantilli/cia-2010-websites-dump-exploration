@@ -1,0 +1,162 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head profile="http://gmpg.org/xfn/11">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<title>Flexible Code » About</title>
+
+<meta name="generator" content="WordPress 2.6.2" />
+<meta name="theme"     content="Mandigo 1.38" />
+
+<link rel="stylesheet" href="http://www.flexible-code.com/wp-content/themes/mandigo/style.css.php" type="text/css" media="screen" />
+<link rel="stylesheet" href="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/scheme.css" type="text/css" media="screen" />
+<link rel="alternate" type="application/rss+xml" title="Flexible Code RSS Feed" href="http://www.flexible-code.com/feed/" />
+<link rel="pingback" href="http://www.flexible-code.com/xmlrpc.php" />
+
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://www.flexible-code.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://www.flexible-code.com/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 2.6.2" />
+
+
+<script type="text/javascript" src="http://www.flexible-code.com/wp-content/themes/mandigo/js/jquery.js"></script>
+<script type="text/javascript" src="http://www.flexible-code.com/wp-content/themes/mandigo/js/jquery.ifixpng.js"></script>
+<script type="text/javascript">jQuery.noConflict();</script>
+
+<style type="text/css">
+  a { font-weight: bold; }
+  .entry img, .entry embed, .entry object { max-width: 656px; width: expression(this.clientWidth > 656 ? 656 : true); }
+  .entry img { height: auto; }</style>
+
+</head>
+
+<body>
+
+<div id="page">
+
+<div id="header" class="png">
+	<div id="headerimg">
+		<h1 class="blogname" id="blogname"><a href="http://www.flexible-code.com/">Flexible Code</a></h1>
+		<h6 class="blogdesc" id="blogdesc">Small strokes making a big difference</h6>
+
+		<ul class="pages png head_overlay">
+			<li class="page_item"><a href="http://www.flexible-code.com/">Home</a></li>
+<li class="page_item page-item-2 current_page_item"><a href="http://www.flexible-code.com/about/" title="About">About</a></li>
+<li class="page_item page-item-3"><a href="http://www.flexible-code.com/gametrack/" title="GameTrack">GameTrack</a></li>
+		</ul>
+	
+	</div>
+	
+</div>
+
+<div id="main" class="png">
+<table>
+<tr>
+	<td id="content" class="widecolumn">
+
+
+		<div class="post" id="post-2">
+				<span class="switch-post">
+					<a href="javascript:toggleSidebars();" class="switch-sidebars"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_sidebars_hide.png" alt="" class="png" /></a><a href="javascript:togglePost(2);" id="switch-post-2"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_toggle_minus.png" alt="" class="png" /></a>
+				</span>
+
+		<h2 class="posttitle">About</h2>
+			<div class="entry">
+<p>This is an example of a WordPress page, you could edit this to put information about yourself or your site so readers know where you are coming from. You can create as many pages like this one or sub-pages as you like and manage all of your content inside of WordPress.</p>
+				<div class="clear"></div>
+			</div>
+		</div>
+		<p class="nocomments">Comments are closed.</p>
+
+
+	</td>
+
+</tr>
+</table>
+</div>
+
+<div id="footer" class="png">
+	<p>
+		Powered by <a href="http://wordpress.org/">WordPress</a>, <a href="http://www.onehertz.com/portfolio/wordpress/" target="_blank" title="WordPress themes">Mandigo theme</a> by tom.
+
+		<br /><a href="http://www.flexible-code.com/feed/"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/rss_s.gif" alt="" /> Entries (RSS)</a>
+		and <a href="http://www.flexible-code.com/comments/feed/"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/rss_s.gif" alt="" /> Comments (RSS)</a>.
+	</p>
+</div>
+</div>
+
+
+<script type="text/javascript">
+<!-- // <![CDATA[
+
+	jQuery(document).ready(function() {
+		jQuery('#rssicon, #searchsubmit').hover(
+			function() { this.src = this.src.replace('.gif','_hover.gif'); },
+			function() { this.src = this.src.replace('_hover.gif','.gif'); }
+		);
+
+		jQuery('.entry img[align=left]' ).addClass('alignleft' );
+		jQuery('.entry img[align=right]').addClass('alignright');
+		
+		if (jQuery.browser.msie) {
+			if (/^[56]/.test(jQuery.browser.version)) {
+				jQuery.ifixpng('http://www.flexible-code.com/wp-content/themes/mandigo/images/1x1.gif');
+				jQuery('body, .png').ifixpng();
+				jQuery('.commentlist .avatar').height(36);
+			}
+
+		}
+		
+		jQuery('p:has(.dropcap)').append('<br class="clear"/>');
+
+		togglePost = function(id) {
+			if (!id) return;
+			icon = jQuery('#switch-post-'+ id +' img');
+			icon.attr('src', /minus/.test(icon.attr('src')) ? icon.attr('src').replace('minus', 'plus') : icon.attr('src').replace('plus', 'minus'));
+			jQuery('#post-'+ id +' .entry').animate({ height: 'toggle', opacity: 'toggle' }, 1000);
+		}
+
+		toggleComment = function(id) {
+			if (!id) return;
+			icon = jQuery('#switch-comment-'+ id +' img');
+			icon.attr('src', /minus/.test(icon.attr('src')) ? icon.attr('src').replace('minus', 'plus') : icon.attr('src').replace('plus', 'minus'));
+			jQuery('#comment-'+ id +' div.comment').animate({ height: 'toggle', opacity: 'toggle' }, 1000);
+		}
+
+		toggleSidebars = function() {
+			icon = jQuery('.switch-sidebars img');
+			icon.attr('src', /hide/.test(icon.attr('src')) ? icon.attr('src').replace('hide', 'show') : icon.attr('src').replace('show', 'hide'));
+			jQuery('.sidebars').animate({ width: 'toggle', height: 'toggle', padding: 'toggle', border: 'toggle' }, 1000);
+		}
+
+		jQuery('.widgettitle, .linkcat *:first, .wpg2blockwidget h3').click(function() {
+			jQuery(this).siblings().animate({ height: 'toggle', opacity: 'toggle' }, 1000);
+		}).css({cursor: 'n-resize'});
+
+		jQuery('#header .page_item').hover(
+			function() {
+				ul = jQuery(this).find('ul');
+				if (ul.hasClass('sliding')) return;
+				a  = jQuery(this).find('a' );
+				y = a.position().top + a.height();
+				x = a.position().left + a.width() - ul.width();
+				jQuery(this)
+					.find('ul')
+					.css({left:x, top:y})
+					.addClass('sliding')
+					.slideDown(300, function() { jQuery(this).removeClass('sliding'); });
+			},
+			function() {
+				jQuery(this)
+					.find('ul')
+					.addClass('sliding')
+					.slideUp(500, function() { jQuery(this).removeClass('sliding'); });
+			}
+		);
+
+		jQuery('.commentlist li:even').addClass('alt');
+});
+// ]]> -->
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<html>
+   <head>
+      <title>Retrieve Password</title>
+      <link href="merchant.css" rel="stylesheet" type="text/css">
+   </head>
+
+<script language="javascript">
+
+function search() {
+    document.getElementById('data').style.display='none';
+    document.getElementById('search').style.display='block';
+}
+
+</script>
+
+   <body>
+      
+
+<div id="data">
+         <h1  > <img src="images/retrieve_ico.gif" width="25" height="25" alt=""/> Please Enter Your Details</h1>      
+              
+          
+<p style="width:400px; font-size:11px; margin:6px 0 6px 0; padding-left:10px;">Note: Please provide at least 2 fields so we can
+look up your account.</p>
+         <form method="post" style="margin:0;padding:0 ">
+         <input type="hidden" name="action" value="forgot">
+
+         <table style="font-size:12px; font-weight:normal;padding-left:10px; ">
+           <tr>
+             <td align="right"><strong>Subscription ID:</strong></td>
+             <td><input class="value::subscriptionID" name="subscription" type="text" value=""></td>
+           </tr>           
+           <tr>
+             <td align="right"><strong>E-Mail Address:</strong></td>
+             <td><input class="value::email" name="email" type="text" maxlength="50" value=""></td>
+           </tr>           
+           <tr>
+             <td align="right"><strong>Last 4 Digits of Credit Card:</strong></td>
+             <td><input class="value::card_number" name="card" type="text" maxlength="4" value=""></td>
+           </tr>           
+           <tr>
+             <td></td>
+             <td><input type="submit" value="search" onClick="search();"></td>
+           </tr>
+		 
+         </table>
+		
+<p style="width:280px; font-size:11px; margin:0; padding-left:10px;"><a href="images/sub_image.jpg" target="_blank">How do i find my Subscription ID?</a></p>
+         </form>
+</div>
+
+<div id="search" style="display:none">
+         <h1><img src="images/retrieve_ico.gif" width="25" height="25" alt=""/> Subscription Search</h1> 
+ 
+         <center>Please be patient while we search for your subscription...<br><img src="images/loading.gif"></center>
+</div>
+
+   </body>
+</html>

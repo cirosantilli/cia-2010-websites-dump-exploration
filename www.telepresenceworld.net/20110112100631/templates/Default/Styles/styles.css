@@ -1,0 +1,734 @@
+body { margin: 0; padding: 0; height: 100%; text-align: center; min-width: 700px; font-family:Verdana, Arial, Helvetica, sans-serif; font-size: 12px; } 
+
+html {margin: 0; padding: 0; height: 100%; text-align: center; min-width: 700px; } 
+
+
+
+h1, h2, h3 { font-family: Arial, Helvetica, sans-serif;}
+
+h4 { font-family: 'Verdana'}
+
+
+
+#bgcontain { width: 880px; margin: 0 auto; text-align: left; } 
+
+/* IE min height hack */ * html #container { height: 250px;} 
+
+#container { padding: 0; float: left; width: 100%; clear: both; min-height: 250px; background: url('ALBackup/DefaultTemplate/Images/bkg_container.png') repeat-y right top; margin: 15px 0px } 
+
+
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.header { width: 880px; position: relative; height: 108px; margin-top: 32px;}
+
+.header h1 { font-size: 38px; letter-spacing: -2px; font-weight: normal; padding: 15px 0px; margin: 0px; font-family:  Helvetica, Arial, sans-serif; }
+
+.header h1 a { color:#fff;}
+
+.header h1 a:visited { color:#fff;}
+
+.header h1 a:hover { color:#fff; text-decoration: none;}
+
+
+
+.header .search { position: absolute; top: 0px; right: 0px; width: 205px; padding: 0px 15px 5px 15px}
+
+.header .search h2 { font-size: 14px; color:#fff; margin: 0px; padding: 0px 0px 5px 0px; font-weight: bold; letter-spacing: -1px;}
+
+
+
+.header .search form { padding: 0px; margin: 0px;}
+
+.header .search .input { background:#fff; font-size: 11px; padding: 3px 3px 4px 3px; margin: 0px;}
+
+.header .search .arrow { width: 69px; height: 22px; background: url('ALBackup/DefaultTemplate/Images/SearchArrow.png') no-repeat;}
+
+/*\ IE/Win min height hack */ * html .searcharrow { margin: -23px 0px 0px 135px; } /* */ 
+
+.searcharrow {  margin: -22px 0px 0px 135px; }
+
+.searcharrow { padding: 0px; *margin: -23px 0px 0px 135px; top: 0px; background: none;}
+
+.header .search p { padding: 3px 0px; margin: 0px; font-size: 10px;}
+
+.header .search p a {}
+
+
+
+
+
+/* Top Menu (Site Menu - SiteMenuPanel.html) 
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.TopMenu { position: absolute; top: -23px; left: 0px; }
+
+.TopMenu ul { padding: 0px; margin: 0px;}
+
+.TopMenu li { padding: 0px 5px; margin: 0px; list-style-type: none; display: inline; font-size: 10px;}
+
+.TopMenu li a { text-decoration: underline;}
+
+.TopMenu li a:visited { text-decoration: underline;}
+
+.TopMenu li a:hover { text-decoration: none; text-decoration: underline;}
+
+
+
+/* DropDown Menu ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+#menu { position: absolute; top: 80px; left: 0px;}
+
+#menu ul { padding: 0px; margin: 0px; }
+
+#menu li { float: left; display: block; list-style: none; font-size: 10px; font-weight: bold; }
+
+#menu li a { display: block; text-decoration: none; padding: 8px; }
+
+#menu li a:visited {}
+
+#menu li a:hover {}
+
+
+
+DIV#menu ul li a { z-index: 100 }
+
+DIV#menu ul li a:hover { z-index: 100 }
+
+DIV#menu ul li:hover { z-index: 100 }
+
+DIV#menu ul li.over { z-index: 100 }
+
+DIV#menu ul li li { clear: left; padding: 0px; display: inline; margin: 0px; border: none;}
+
+DIV#menu ul li { position: relative}
+
+DIV#menu ul li ul {	margin: 0px; display: none; z-index: 150; left: 0px; padding: 0px; width: 150px; position: absolute; top: 100%; border-left: none; }
+
+DIV#menu ul li:hover ul { display: block}
+
+DIV#menu ul li.over ul { display: block}
+
+
+
+#menu li li a { font-size: 10px; font-weight: normal; letter-spacing: normal; width: 130px; padding: 3px 10px; color:#fff; border-right: none;}
+
+#menu li li a:visited { width: 130px; padding: 3px 10px; color:#fff; border-right: none;}
+
+#menu li li a:hover  { width: 130px; padding: 3px 10px; color:#fff; border-right: none;}
+
+
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.content { float: left; width: 500px; padding: 0px;} 
+
+
+
+/* BreadCrumb */
+
+
+
+.content .BreadCrumb { font-size: 11px; margin: 0px 0px 15px 0px; padding:7px; color:#666;  }
+
+.content .BreadCrumb ul { list-style-type: none; margin: 0px; background: url('ALBackup/DefaultTemplate/Images/BreadCrumbIcoUl.png') no-repeat left center;; padding-left:20px; padding-right:0px; padding-top:0px; padding-bottom:0px}
+
+.content .BreadCrumb li { background: url('ALBackup/DefaultTemplate/Images/trail_arrow.gif') no-repeat left center; text-decoration: none; display: inline; margin-left:0px; margin-right:4px; margin-top:0px; margin-bottom:0px; padding-left:10px; padding-right:0px; padding-top:0px; padding-bottom:0px}
+
+.content .BreadCrumb li a { margin: 0px; padding: 0px; text-decoration: underline;}
+
+
+
+.content h1 { font-size: 18px; letter-spacing: -1px; font-weight: normal; padding: 5px 0px; margin: 0px 0px 5px 0px;}
+
+.content h2 { font-size: 14px; letter-spacing: -1px; padding: 5px 0px; margin: 0px 0px 5px 0px; }
+
+.content h3 { font-size: 14px; letter-spacing: -1px; padding: 5px 0px; margin: 0px 0px 5px 0px; }
+
+
+
+/* article */
+
+.content .PostItem {display: block; clear: both;}
+
+
+
+.Intro { margin-bottom: 5px;}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.Articles { margin: 0px;}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.Featured { margin: 0px 0px; clear: left;}
+
+.Featured h1 { padding-left: 0px; background: url('ALBackup/DefaultTemplate/Images/FeaturedIcoHeading.png') no-repeat left center; margin-bottom: 10px }
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.RecentArticles { margin: 0px 0px;}
+
+.RecentArticles h1 { padding-left: 0px;  background: url('ALBackup/DefaultTemplate/Images/SummaryIcoHeading.png') no-repeat left center; margin-bottom: 10px }
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.Categories {}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.Blogs {}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+/* IE min height hack */ * html .Authors { height: 150px;} 
+
+.Authors {min-height: 150px;}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.Pages {}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.News {}
+
+.News h1 { padding-left: 0px; background: url('ALBackup/DefaultTemplate/Images/NewsIcoHeading.png') no-repeat left center; margin-bottom: 10px}
+
+.News h2 { font-size: 11px; letter-spacing: -1px; padding: 0px; margin: 0px; font-family: Verdana, Arial, Helvetica, sans-serif; }
+
+.News .Post { padding: 3px 0px; border-bottom: solid 1px #e0e0e0;}
+
+.News .Post .PostInfo { padding: 0px; margin: 0px; font-size: 9px; color:#ad9f98;  }
+
+.News .Post .PostContent { font-size: 11px; color:#333; line-height: 15px; }
+
+.News .Post .PostContent p { padding: 4px 0px; margin: 4px 0px; font-size: 11px;}
+
+.News .Post .readmore   { background: url('ALBackup/DefaultTemplate/Images/icon_FullStory.png') no-repeat left center; padding-left: 17px}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.SearchResults {}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+/* Recent Blogs */
+
+.RecentBlogs { background: #fff; font-size: 11px; padding: 0px 0px 0px 20px; }
+
+.RecentBlogs h1 { padding-left: 0px; background: url('ALBackup/DefaultTemplate/Images/RecentBlogIcoHeading.png') no-repeat left center; margin-bottom: 10px }
+
+.RecentBlogs ul { padding: 0px; margin: 10px 0px; }
+
+.RecentBlogs li { padding: 5px 0px; margin: 0px; list-style-type: none; font-size: 9px; border-bottom: solid 1px #e0e0e0;}
+
+.RecentBlogs big { font-size: 11px; display: block; font-weight: bold; letter-spacing: -1px; }
+
+
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+/* Post */
+
+.Post { padding: 0px; margin: 0px;}
+
+
+
+/* Post Author left side from the article */
+
+.Post .PostAuthorDetails { float: right; padding: 10px; margin: 0px 0px 10px 20px; width: 200px; font-size: 11px; border-bottom: #fff 10px solid; border-left: #fff 10px solid;}
+
+.Post .PostAuthorDetails h2 { text-transform: uppercase; font-size: 14px; font-weight: bold; letter-spacing: normal; padding: 0px 0px 5px 0px; margin: 0px;}
+
+.Post .PostAuthorDetails p { font-size: 10px; padding: 3px 0px; margin: 0px; color:#333;}
+
+.Post .PostAuthorDetails img { margin: 0px 10px 0px 0px; padding: 1px; border: solid 1px #ccc; float: left;}
+
+
+
+/* Post Head */
+
+.Post .PostHead {}
+
+.Post .PostHead h1 { padding: 2px 0px; margin: 2px 0px;}
+
+.Post .PostHead h2 { padding: 2px 0px; margin: 0px; }
+
+
+
+/* Post Info/Details */
+
+.Post .PostInfo { padding: 5px; margin: 0px 0px 10px 0px; font-size: 10px; background: #f6f6f6; color:#7e8996; }
+
+.Post .PostInfo li { padding: 0px; margin: 0px; display: inline; list-style-type: none;}
+
+.Post .PostInfo a { color: #7e8996; text-decoration: underline; font-weight: bold;}
+
+.Post .PostInfo .Author { border-right: solid 1px #7e8996; padding: 0px 5px 0px 0px;}
+
+.Post .PostInfo .Time { border-right: solid 1px #7e8996; padding: 0px 5px 0px 5px;}
+
+.Post .PostInfo .Categ { border-right: solid 1px #7e8996; padding: 0px 5px 0px 5px;}
+
+.Post .PostInfo .Rating {padding: 0px 0px 0px 5px;}
+
+
+
+/* Post Content */
+
+.Post .PostContent { margin: 0px; padding: 10px 0px; font-size: 11px; line-height: 15px;}
+
+.Post .PostContent img { margin: 0px 10px 10px 0px; padding: 1px; border: solid 1px #ccc;}
+
+.Post .PostContent p { font-size: 11px; line-height: 15px;}
+
+
+
+/* Post Content -Single Page */
+
+.Post .PostContentSingle { margin: 0px; padding: 10px 0px; font-size: 11px; line-height: 15px;}
+
+.Post .PostContentSingle img {}
+
+.Post .PostContentSingle h1 { padding: 10px 0px; margin: 0px 0px 5px 0px;}
+
+.Post .PostContentSingle p { font-size: 11px; line-height: 15px; padding: 6px 0px; margin: 6px 0px;}
+
+
+
+/* Post Bottom - Printer Version +  Full story + Visit Site */
+
+.Post .PostBottom { padding: 5px 0px 15px 0px; margin: 0px;}
+
+.Post .PostBottom li { padding: 2px 0px; margin: 0px 5px 0px 0px; list-style-type: none; display: inline; font-size: 10px; }
+
+.Post .PostBottom li a { text-decoration: underline; }
+
+.Post .PostBottom li a:visited { text-decoration: underline; }
+
+.Post .PostBottom li a:hover { text-decoration: underline;}
+
+.Post .PostBottom .FullStory { background: url('ALBackup/DefaultTemplate/Images/icon_FullStory.png') no-repeat left center; padding-left: 17px}
+
+.Post .PostBottom .VisitSite { background: url('ALBackup/DefaultTemplate/Images/icon_VisitSite.png') no-repeat left center; padding-left: 17px}
+
+.Post .PostBottom .PrinterVersion { background: url('ALBackup/DefaultTemplate/Images/icon_PrinterVersion.png') no-repeat left center; padding-left: 17px}
+
+.Post .PostBottom .EditArticle { background: url('ALBackup/DefaultTemplate/Images/icon_EditArticle.png') no-repeat left center; padding-left: 17px}
+
+
+
+/* Article More Related Info */
+
+.Post .PostMore { padding: 0px; margin: 5px 0px 5px 0px;}
+
+.Post .PostMore h1 { font-size: 23px; padding: 5px 0px; margin: 0px; }
+
+
+
+/* Article Comments */
+
+.Post .PostMore .Comment { padding: 7px 0px;}
+
+.Post .PostMore .Comment .Details { font-size: 10px; padding: 4px 3px; margin: 0px;}
+
+.Post .PostMore .Comment .Content { font-size: 11px; padding: 5px 0px; margin: 0px;}
+
+
+
+/* Article Submit Comments*/
+
+.PostSubmitComments { font-size: 10px;}
+
+
+
+/* Article Navigation */
+
+/* IE min height hack */ * html .ArtNav { height: 15px;} 
+
+.ArtNav {font-size: 11px; line-height: 13px; background: #f5f5f5; padding: 6px; min-height: 15px;}
+
+.ArtNav strong { letter-spacing: -1px;}
+
+.ArtNavLeft { float: left }
+
+.ArtNavRight { float: right }
+
+
+
+/* Paging */
+
+.Paging { text-align: right; padding: 6px; margin: 5px 0px; font-size: 10px; line-height: 15px;}
+
+.Paging strong { letter-spacing: -1px;}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+/* Category Top ( Only on the Category page)  */
+
+.Category { padding: 0px; margin: 10px 0px 10px 0px; position: relative;}
+
+.Category h1 { font-size: 25px; }
+
+.Category .Desc { font-size: 10px; line-height: 14px; }
+
+.Category .rss { position: absolute; right: 0px; top: 15px;}
+
+.Category .SubCategory ul { padding: 15px 0px 5px 0px; margin: 0px;}
+
+.Category .SubCategory li { background: url('ALBackup/DefaultTemplate/Images/SubCategoryIcon.png') no-repeat left center; margin: 0px; font-size: 18px; list-style-type: none; padding-left:0px; padding-right:0px; padding-top:2px; padding-bottom:2px}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+/* Authors A-Z - ( Only on the Author page) */
+
+.AZ { padding: 0px; margin: 15px 0px; position: relative; font-size: 10px; font-weight: bold;}
+
+.AZ ul { padding: 5px 0px; margin: 0px;}
+
+.AZ li { padding: 0px 1px; margin: 0px; list-style-type: none; display: inline;}
+
+.AZ a { padding: 0px 3px; margin-right: 1px;}
+
+.AZ a:visited { padding: 1px 3px;}
+
+.AZ a:hover { padding: 1px 3px; }
+
+
+
+.ListAuthors {}
+
+.ListAuthors ul { margin: 0px; padding: 0px 0px 0px 20px; }
+
+.ListAuthors li { line-height: 16px;}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+/* PageForms */
+
+.PageForms {font-size: 10px;}
+
+.PageForms form {}
+
+.PageForms td { padding: 10px; }
+
+.PageForms th { padding: 10px 2px 10px 10px; text-align: left; font-size: 13px; font-family: "Trebuchet MS"; font-weight: normal;}
+
+
+
+.PageForms td table td { padding: 3px; font-size: 11px; }
+
+.PageForms td table td input { padding: 3px; }
+
+.PageForms td table td input.keyfield { border: inset 1px #ccc; padding: 3px; }
+
+.PageForms td table td textarea { border: inset 1px #ccc; padding: 5px; }
+
+.PageForms td table td select { border: inset 1px #ccc; padding: 2px; }
+
+
+
+.PageForms .Button { font-size: 10px; padding: 2px 5px; border: outset 2px #e0e0e0; font-weight: bold;}
+
+
+
+.PageForms .Required { color:#FF0000;}
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+/* Message */
+
+.Message { color: #ff4e00; background: url('ALBackup/DefaultTemplate/Images/warning.gif') no-repeat left center; font-size: 11px; padding-left: 20px; line-height: 16px}
+
+.ErrorMessage { color: #ff0000; background: url('ALBackup/DefaultTemplate/Images/exclamation.png') no-repeat left center; font-size: 11px;padding-left: 20px; line-height: 16px}
+
+.SuccessMessage { color: #66ad00; background: url('ALBackup/DefaultTemplate/Images/success.png') no-repeat left center; font-size: 11px;padding-left: 20px; line-height: 16px}
+
+
+
+
+
+/* tabs styles */
+
+#tabnav { height: 26px; padding-left: 6px; background: url('ALBackup/DefaultTemplate/Images/tab_bottom.gif') repeat-x bottom;; margin-left:0px; margin-right:0px; margin-top:0px; margin-bottom:10px}
+
+#tabnav li { margin: 0; padding: 0;	display: inline; list-style-type: none;}
+
+#tabnav li a {}
+
+#tabnav li a:visited {}
+
+#tabnav li a:hover {}
+
+
+
+#tabnav .navlinks {margin: 0; padding: 0; display: inline; list-style-type: none; float: right;}
+
+.tablink { float: left; }
+
+#tabnav .tablink a:link, #tabnav .tablink a:visited 
+
+{float: left; font-size: 10px; line-height: 14px; font-weight: bold; padding: 5px 10px 5px 10px; margin: 0px 4px 0px 0px ; text-decoration: none;}
+
+#tabnav .tablink a:link.active, #tabnav .tablink a:visited.active {}
+
+#tabnav a:hover {}
+
+
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.ViewAll { background: url('ALBackup/DefaultTemplate/Images/ico_view_all.png') no-repeat left center; padding-left: 13px; font-size: 10px; font-weight: bold; color:#33b0ee}
+
+.ViewAll a { color:#33b0ee;}
+
+.ViewAll a:visited { color:#33b0ee;}
+
+
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+.right { float: right; width: 360px; padding-top: 0px; } 
+
+.right ul { padding: 10px 0px; margin: 0px; } 
+
+.right li { padding: 0px; margin: 0px; list-style-type: none;} 
+
+.right h2 { padding: 0px 0px 10px 0px; font-size: 14px; line-height: 18px; margin: 0px; letter-spacing: -1px; border-bottom: solid 2px #ccc;}
+
+.right .R1  { float: left; width: 160px; padding: 0px 0px 0px 0px;} 
+.right .R2  { float: right; width: 180px; padding-top: 0px;}
+
+.right .R1 li a { font-size: 11px; padding: 3px 0px 3px 20px;}
+
+.right .R1 li a:visited {}
+
+
+
+.right .R1 .Categories { margin-bottom: 10px;}
+
+.right .R1 .Categories h2 { background: url(../Images/IcoCategories.png) no-repeat left top; padding-left: 20px; margin-bottom: 0px;}
+
+.right .R1 .Categories ul { padding-top: 0px; border-top: solid 1px #dfe6ec; padding-bottom: 0px;}
+
+.right .R1 .Categories li a { font-size: 12px; display: block; border-bottom: solid 1px #dfe6ec; background: url(../Images/ArrowLeft.png) no-repeat left top; }
+
+.right .R1 .Categories li a:hover {}
+
+
+
+.right .R1 .ArticleOptions {margin-bottom: 10px;}
+
+.right .R1 .ArticleOptions h2 { background: url(../Images/IcoArticleOptions.png) no-repeat left top; padding-left: 20px;}
+
+
+
+.right .R1 .ArticleOptions li a {}
+
+.right .R1 .ArticleOptions .EmailToFried { background: url(../Images/ArticleOptionsEmail.png) no-repeat left;}
+
+.right .R1 .ArticleOptions .PrintArticle { background: url(../Images/ArticleOptionsPrint.png) no-repeat left;}
+
+.right .R1 .ArticleOptions .RemoveFavorites { background: url(../Images/ArticleOptionsFavorites.png) no-repeat left;}
+
+.right .R1 .ArticleOptions .AddToFavorites { background: url(../Images/ArticleOptionsFavorites.png) no-repeat left;}
+
+.right .R1 .ArticleOptions .ArticlesToRead { background: url(../Images/ArticleOptionsRead.png) no-repeat left;}
+
+.right .R1 .ArticleOptions .RemoveRead { background: url(../Images/ArticleOptionsRead.png) no-repeat left;}
+
+
+
+.right .R1 .PopularArticles {margin-bottom: 0px;}
+
+.right .R1 .PopularArticles h2 { background: url(../Images/IcoPopularArticles.png) no-repeat left top; padding-left: 20px;}
+
+.right .R1 .PopularArticles li a { background: url(../Images/ArrowLeft.png) no-repeat left top; display: block; }
+
+
+
+.right .R1 .FavoriteArticles {margin-bottom: 0px;}
+
+.right .R1 .FavoriteArticles h2 { background: url(../Images/IcoFavoriteArticles.png) no-repeat left top; padding-left: 20px;}
+
+.right .R1 .FavoriteArticles li a { background: url(../Images/ArrowLeft.png) no-repeat left top; display: block; }
+
+
+
+.right .R1 .ArticlesToRead { margin-bottom: 5px;}
+
+.right .R1 .ArticlesToRead h2 { background: url(../Images/IcoArticlesToRead.png) no-repeat left top; padding-left: 20px;}
+
+.right .R1 .ArticlesToRead li a { background: url(../Images/ArrowLeft.png) no-repeat left top; display: block; }
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.EmailToFriend { background: #fff; margin: 30px;} 
+
+
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+
+
+.footer { padding: 10px; width: 880px; margin: 0 auto; background: #f8f8f8; clear: both; color:#61614e;}
+
+.footer p { padding: 0px; margin: 0px;  font-size: 10px;}
+
+
+
+
+
+/* Spread the Word */
+
+.SpreadTheWord {}
+
+.SpreadTheWord ul { padding: 0px; margin: 0px; }
+
+.SpreadTheWord li { padding: 0px 2px; margin: 0px; list-style-type: none; display: inline; font-size: 11px; line-height: 16px;}
+
+
+
+/* Paging */
+
+.Paging { text-align: right; padding: 6px; margin: 5px 0px; font-size: 10px; line-height: 15px;}
+
+.Paging strong { letter-spacing: -1px;}
+
+.Paging a { display: inline; padding: 2px 5px;}
+
+.Paging a:visited {}
+
+.Paging a:hover { text-decoration: none;}
+
+.PagingDisabled { display: inline; padding: 2px 5px; }
+
+.PagingCurrentPageNumber { display: inline; font-weight: bold; padding: 2px 5px;}
+
+
+
+
+
+.msgWarning
+
+{
+
+	background-image: url('ALBackup/DefaultTemplate/Images/warning.gif');
+
+	background-repeat: no-repeat;
+
+	background-position: 6px 7px;
+
+	margin-bottom: 15px;
+
+	padding-left: 25px;
+
+	border: 1px dotted #C0C0C0;
+
+	background-color: lightyellow;
+
+	color: #333333;
+
+	text-decoration: none;
+
+	display: '';
+
+	z-index:1000;
+
+	width: 220px; font-style:normal; font-variant:normal; font-weight:normal; line-height:18px; font-size:11px; font-family:Tahoma; padding-right:5px; padding-top:5px; padding-bottom:5px
+
+}
+
+
+
+
+
+.ArticleExtraContent { font-size: 11px;}
+
+.ArticleExtra ol, .ArticleExtra ol li { font-size: 11px;}
+
+.ArticleExtra ul, .ArticleExtra ul li { font-size: 11px;}
+
+
+
+
+
+.ArticleExtra ul { padding-top: 0px; padding-bottom: 0px; margin:0px; list-style-type: none;  padding-left: 20px;}
+
+.ArticleExtra ul li a {  font-size: 11px; display: block; padding-left: 20px; background: url('ALBackup/DefaultTemplate/Images/ArrowLeft.png') no-repeat left top; }
+

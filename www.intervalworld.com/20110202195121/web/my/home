@@ -1,0 +1,669 @@
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+	<head>
+		<title>Interval International | Resort, Timeshare, Exchange, Getaways, Vacation</title>
+		<script language="JavaScript" src="/scripts/iw.js"></script>
+		
+		<meta name="decorator" content="main">
+		<meta name="style" content="page_login">
+				
+		
+		<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+		<link rel="stylesheet" href="/css/iw/web.css">
+        <link rel="stylesheet" href="/css/my/my_iw_global.css" />
+        
+    	<script type="text/javascript" src="/scripts/my/jquery.js"></script>
+		<script src="/scripts/my/home/index.js" ></script>
+
+        
+	
+	</head>
+	<body id="">				
+					
+<!-- 			<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+
+
+
+
+
+
+
+
+
+ 
+<html>
+<head>
+		
+		<meta name="decorator" content="main">
+		<meta name="style" content="page_content">
+		
+		
+		<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+		<link rel="stylesheet" href='/css/iw/web.css'>
+		<link rel="stylesheet" href="/css/my/my_iw_global.css" type="text/css">
+		<link rel="Stylesheet" href="/css/my/jquery-ui.css" />	
+		
+		<script type="text/javascript" src="/scripts/my/jquery.js"></script>
+		<script type="text/javascript" src="/scripts/my/jquery.tools.min.js"></script>
+		<script type="text/javascript" src="/scripts/my/jquery.form.js"></script>
+		<script type="text/javascript" src="/scripts/my/jquery-ui.js"></script>
+	</head>
+<body>
+<div id="header"> 
+	<div class="header_logo">
+		<a href="/web/my/home" target="_top">
+			<img src="/images/iw-logo-original.gif" border="0" />
+		</a> 
+	</div> 
+	<div id="messages"></div> 
+    
+    <div id="loginbg"> 
+	 	<div id="loginform">
+	 		<form id="loginForm" action="https://www.intervalworld.com/web/my/home/login" method="POST">
+				<div class="login_cols">
+	            	<label>Login ID</label><br/>
+	            	
+						
+	            		
+			                <input id="loginID" name="j_username" type="text" value="" size="16" maxlength="33" tabindex="1" onChange="this.value = $.trim( this.value )">	
+	            		
+	            	
+				</div>
+				 <div class="login_cols">	
+					<label>Password</label><br/>
+				 	<input id="loginPassword" name="j_password" type="password" size="16" tabindex="2" onchange="this.value = $.trim( this.value )">
+	           	 </div>
+			     <div class="login_cols" style="padding-top:8px;">
+					<input id="buttonlogin" class="button" type="submit" value="Log In" tabindex="4" style="float:none;">
+				 </div>
+				 
+				 <div class="clear_both"></div>
+				 <ul>
+				 	<li style="margin-right:40px;">
+						<input name="_spring_security_remember_me" type="checkbox" tabindex="3" checked="checked"/>
+					    Remember Me
+					</li>
+					<li>
+						<a href="/web/my/account/forgotSignInInfo">Log In Help</a>
+					</li>
+					<li>
+						<a href="/web/my/account/createProfileOrJoin">Sign Up</a>
+					</li>
+				 </ul>
+				 <div class="clear_both"></div> 
+			</form>
+		</div>
+    </div>
+    
+    
+
+	<script type="text/javascript">
+		function repositionLogin() {
+			if($(window).width() < $('body').width()) {
+				$('#loginbg').css({
+					position:	'absolute',
+					right:		3
+				});
+			} else {
+				$('#loginbg').css({
+					position:	'relative',
+					right:		0
+				});
+			}
+		}
+		
+		$.event.add(window, "load", repositionLogin);
+		$.event.add(window, "resize", repositionLogin);
+	</script>
+	
+</div> 
+
+</body>
+</html>
+  -->
+			<!-- iw-header.dwt -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript" src="http://www.intervalworld.com/scripts/nav.js"></script> 
+
+
+
+ <!-- if not signed-in, show header with login form  -->
+<script src="/scripts/AC_RunActiveContent.js" type="text/javascript">
+</script>
+
+
+
+
+<div>
+
+
+<script language="JavaScript">
+	
+	registerOnLoadEvent(iwLoginContent_onLoadEvent);
+	function iwLoginContent_onLoadEvent() 
+	{
+		if (document.LoginForm.loginID.value.length > 0 && document.LoginForm.loginID.value == '') {
+			document.LoginForm.loginPassword.focus();
+		} else {
+			document.LoginForm.loginID.focus();
+		}
+	}
+	// -->
+
+    
+</script> 
+</div>
+
+
+
+<!-- New PRE login header-->
+
+
+
+<div id="header">
+    <div class="header_logo" style="background-image:url(http://www.intervalworld.com/images/iw-logo-original.gif); background-repeat: no-repeat;">
+        <a href="http://www.intervalworld.com/web/cs?a=5" target="_top"><img src="/images/spacer.gif" height="48" width="182" border="0" /></a>
+    </div>
+    <div id="messages"></div>
+    <div style="width: 173px; height: 80px; float: left; margin-left: 127px;">
+        <a href="http://www.intervalworld.com/web/cs?a=60&p=iw_improvement"><img src="/images/iw/login_help_banner.jpg" height="80" width="173" border="0" /></a>
+    </div>
+   
+    <div id="loginbg">
+        <div id="loginform">
+            <form id="loginForm" name="loginForm" action="https://www.intervalworld.com/web/my/home/login" method="post">
+                <div class="login_cols">
+                    <span style="margin-bottom: 2px;">
+                    <label>
+                        Login Id
+                    </label>
+                    </span>
+                    <span class="dynatip"></span>
+						<span class="dyna"><img src="/images/help.png" width="16" height="16" title='As of November 20, 2010, all members are required to create a new web profile which includes a new Login ID and new Password. If you have not already created your new Login ID and Password, enter your old Login ID or Membership number and Password, then click Sign In. You will be prompted to create your new web profile with a new Login ID and Password. Please click on the Trouble Logging In link for more information.'/></span>
+                    
+                    <br/>
+                    <input id="loginID" name="j_username" type="text" value="" size="16" maxlength="33" tabindex="1" onChange="this.value = $.trim( this.value )">
+                </div>
+                <div class="login_cols" style="margin-top: 5px;">
+                    <label>
+                        Password
+                    </label>
+                    <br/>
+                    <input id="loginPassword" name="j_password" type="password" size="16" tabindex="2" onchange="this.value = $.trim( this.value )">
+                </div>
+                <div class="login_cols" style="padding-top:15px;">
+                    <input id="buttonlogin" class="button" type="submit" value="Sign In" tabindex="4">
+                </div>
+                <div class="clear_both"></div>
+                <ul id="bottomlinks">
+                    <li style="margin-right: 40px; ^margin-top: -5px;">
+                        <input name="_spring_security_remember_me" type="checkbox" tabindex="3" checked="checked"/>Remember Me
+                    </li>
+                    <li style="margin-right: 24px; ^margin-top: -5px;">
+						<a href="/web/my/account/forgotSignInInfo">Trouble Logging In?</a>
+					</li>
+					<li style="width: 125px; ^margin-top: -5px;">
+						<a href="/web/my/account/createProfileOrJoin">Create Profile/Join Today</a>
+					</li>
+                </ul>
+                <div class="clear_both"></div>
+            </form>
+        </div>
+    </div>
+	
+	<script type="text/javascript">
+		function repositionLogin() {
+			if($(window).width() < $('body').width()) {
+				$('#loginbg').css({
+					position:	'absolute',
+					right:		3
+				});
+			} else {
+				$('#loginbg').css({
+					position:	'relative',
+					right:		0
+				});
+			}
+		}
+		
+		$.event.add(window, "load", repositionLogin);
+		$.event.add(window, "resize", repositionLogin);
+	</script>
+	
+</div>
+
+
+
+<!-- END: New PRE login header -->
+
+
+
+
+
+			
+		
+		
+						
+		<div id="page_login">
+<div id="body">	
+		
+		
+<!-- /* SiteCatalyst code version: H.17.
+Copyright 1997-2008 Omniture, Inc. More info available at http://www.omniture.com */ -->
+
+<!-- ***** Omniture Header Begin ***** -->
+
+<script language="javascript" type="text/javascript">
+
+var s_account="intintervalworld"
+
+</script>
+<script language="javascript" type="text/javascript"  src="/scripts/s_code.js"></script>
+
+<script language="javascript" type="text/javascript">
+
+ s.trackingServer="metrics.intervalworld.com"
+
+ s.trackingServerSecure="smetrics.intervalworld.com"
+
+</script>
+
+<script language="javascript" type="text/javascript">
+
+s.pageName="Resort, Timeshare, Exchange, Getaways, Vacation"
+
+</script>
+
+<!-- ***** Omniture Header End ***** -->
+
+		<div id="bodygroup">	
+			<div id="bodygroupline"></div>	
+			<div id="bodymessage"></div>
+			<div id="column1">
+				<div id="column1content">
+					<!-- content for Column 1 (menu/ads) -->
+					<!-- InstanceBeginEditable name="column1content" -->
+				
+					
+
+					
+
+
+					<!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="content1" --><!-- InstanceEndEditable -->
+					<!-- this would be an include menu -->
+				</div>
+			</div>
+			<div id="column2">
+				<div id="column2content">
+					<!-- content for Column 2 (content) -->
+					<!-- InstanceBeginEditable name="column2content" -->
+					
+					
+					
+		
+						<em>
+							<span id="errorMessage">
+								
+							</span>
+						</em>
+                        
+                        
+						<div id="hp_slider">
+                            <!-- slider -->
+				 <div id="slideshow">
+                <img src="/images/iw/hp_slider_img_01.jpg" border="0"  class="active"/>
+                <img src="/images/iw/hp_slider_img_02.jpg" border="0"/>
+                <img src="/images/iw/hp_slider_img_03.jpg" border="0"/>
+				</div><!-- End: slider -->
+                            
+						</div>
+						<div id="login_content">
+				            <div id="left_main">
+								<h1 class="strong">
+									The Quality Vacation Exchange Network<sup><small>&reg;</small></sup>
+								</h1>
+								<p>Interval International operates membership programs for vacation owners and provides value-added services to its developer clients worldwide. Based in Miami, Florida, the company has been a pioneer and innovator in serving the vacation ownership market for more than 30 years... 
+									<a href="http://www.intervalworld.com/web/cs?a=60&p=about">more</a> 
+								</p>
+							</div>
+	                    	<div id="login_exchange">
+								<h2 class="strong">
+									<img src="/images/iw/arrow_heading.gif"/> Vacation Exchange
+								</h2> 	
+								<ul>
+									<li>Exchange your week</li>
+									<li>Deposit your week</li>
+									<li>Place an exchange request</li>
+									<li>Review the status of your requests</li>
+								</ul>
+						  	</div>
+	                        
+	                        <span class="divider"></span>
+                        
+							<div id="login_getaway">
+								<h2 class="strong">
+									<img src="/images/iw/arrow_heading.gif"/> Getaway Vacations
+								</h2> 
+								<ul>
+									<li>Great values without exchanging</li>
+									<li>Worldwide destinations </li>
+									<li>Units often include full kitchens</li>
+									<li>Available up to one year in advance</li>
+								</ul>
+							</div>
+                        
+                        	<span class="divider"></span>
+                        
+                        	<div id="login_benefits">
+								<h2 class="strong">
+									<img src="/images/iw/arrow_heading.gif"/> Member Benefits
+								</h2> 
+								<ul>
+									<li>Interval Gold<sup>®</sup></li>
+									<li>Guest Certificates</li>
+									<li>Travel Discounts</li>
+									<li>And More...</li>
+								</ul>
+							</div>
+							
+							<div class="clear_both"></div>						
+						</div>
+					</div>
+					<div id="column2contentbottom">
+						<div id="login_rd_area">
+                        
+                        <h3 id="rd_h3"><a href="http://www.intervalworld.com/web/cs?a=1500" id="rd_label"><img src="/images/iw/rd_h3.gif" border="0" alt="Interval Resort Directory" title="Interval Resort Directory"></a></h3>
+                        
+                        <span id="mobile_app_link_hp"><img src="/images/icon_mobile_app.gif" border="0"/><a href="http://www.intervalworld.com/web/cs?a=60&p=mobile-app">Interval's Mobile App</a></span>
+                        
+			  
+							<div id="rd_links">
+                        		<ul>
+	                            	<li><a href="/web/cs?a=1502&areaCode=980&areaName=Aruba">Aruba</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=330&areaName=Florida, Orlando">Orlando, Florida</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=610&areaName=Nevada, Las Vegas">Las Vegas, Nevada</a></li>
+	                                <li><a href="/web/cs?a=1501&regionCode=13&regionName=usa&regionAreaName=Hawaiian Islands">Hawaiian Islands</a></li>
+	                                <li><a href="/web/cs?a=1501&regionCode=26&regionName=Australia, New Zealand">Australia</a></li>
+                               
+	                                <li><a href="/web/cs?a=1502&areaCode=1&areaName=Mexico, Cancun">Cancun, Mexico</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=232&areaName=Virginia, Williamsburg">Williamsburg, Virginia</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=634&areaName=California, Palm Springs & Palm Desert">Palm Springs, California</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=30&areaName=Spain, Costa del Sol">Costa del Sol, Spain</a></li>
+	                                <li><a href="/web/cs?a=1501&regionCode=24&regionName=Asia">Asia</a></li>
+                               
+	                                <li><a href="/web/cs?a=1502&areaCode=960&areaName=St. Maarten & St. Martin">St. Maarten</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=180&areaName=Pennsylvania, Poconos">Poconos, Pennsylvania</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=550&areaName=Utah, Park City and Snowbird">Park City, Utah</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=23&areaName=France, Paris">Paris, France</a></li>
+	                                <li><a href="/web/cs?a=1501&regionCode=1&regionName=Eastern">Eastern Canada</a></li>
+                                
+	                                <li><a href="/web/cs?a=1502&areaCode=5&areaName=Mexico, Puerto Vallarta">Puerto Vallarta, Mexico</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=463&areaName=Missouri, Branson">Branson, Missouri</a></li>
+	                                <li><a href="/web/cs?a=1502&areaCode=450&areaName=Arizona, Phoenix Area">Phoenix, Arizona</a></li>
+	                                <li><a href="/web/cs?a=1501&regionCode=28&regionName=europe&regionAreaName=Canary Islands">Canary Islands, Spain</a></li>
+	                                <li><a href="/web/cs?a=1500">View All</a></li>
+                           	 	</ul>
+                           	</div>
+                            
+                            
+                            <div id="cover_thumb">
+								<a href="http://www.intervalworld.com/web/cs?a=1500">
+									<img src="/images/resortdirectory.jpg" border="0" />
+								</a>
+						  </div>
+                            
+						
+		<!-- overlayed element --> 
+		<div class="overlay overlay_sz_1" id="overlay_loginChooseAccount"> 
+ 		    <!-- the external content is loaded inside this tag --> 
+    		<div class="contentWrap" id="content_loginChooseAccount">
+    		</div> 
+ 		</div>
+ 		</div>
+ 	
+					
+					
+                    <!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="pagetitle" --><!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="content2" --><!-- InstanceEndEditable -->				</div>
+				<div id="column2contentbottom">
+					<!-- InstanceBeginEditable name="column2contentbottom" --><!-- InstanceEndEditable -->
+				</div>
+			</div>
+			<div id="column3">
+				<div id="column3content">
+					<!-- content for Column 3 (side content) -->
+					<!-- InstanceBeginEditable name="column3content" --><!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="extra" --><!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="content3" --><!-- InstanceEndEditable -->
+				</div>
+				<div id="column3contentbottom">
+					<!-- InstanceBeginEditable name="column3contentbottom" --><!-- InstanceEndEditable -->
+				</div>
+			</div>
+		</div>
+</div>
+		
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+
+
+
+
+
+
+
+
+
+<div id="footer">
+    
+	
+    		
+	
+	     
+	
+	
+	
+
+		<div id="sponsored_ads_right">
+			<script type="text/javascript">
+				
+				var ord1 = window.ord || Math.floor(Math.random() * 1E16);
+				document.write('<script type="text/javascript" src="http://ad.doubleclick.net/adj/iw.home.out/;tile=1;sz=120x240;ord=' + ord1 + '?"><\/script>');
+			</script>
+			<noscript>
+				<a href="http://ad.doubleclick.net/jump/iw.home.out/;tile=1;sz=120x240;ord=123456789?" target="_blank" ><img src=http://http://ad.doubleclick.net/ad/iw.home.out/;tile=1;sz=120x240;ord=123456789?" border="0" alt="" /></a>
+			</noscript>
+		</div>
+		
+		<!--[if IE 6]>
+			<script type="text/javascript">
+				document.getElementById('sponsored_ads_right').id = 'sponsored_ads_right_ie6';
+			</script>
+		<![endif]-->
+        
+		
+	
+				
+	
+	
+		<div id="sponsored_ads_footer">
+        
+
+        	<div id="banner_mobile_app_footer">
+                         <a href="http://www.intervalworld.com/web/cs?a=60&p=mobile-app"><img src="/images/banner_mobile_app_small.jpg" border="0" /></a>
+                         
+             </div>
+
+
+			<script type="text/javascript">
+				var ord1 = window.ord || Math.floor(Math.random() * 1E16);
+				document.write('<script type="text/javascript" src="http://ad.doubleclick.net/adj/iw.home.out/;tile=2;sz=728x90;ord=' + ord1 + '?"><\/script>');
+			</script>
+			<noscript>
+				<a href="http://ad.doubleclick.net/jump/iw.home.out/;tile=2;sz=728x90;ord=123456789?" target="_blank" ><img src=http://http://ad.doubleclick.net/ad/iw.home.out/;tile=2;sz=728x90;ord=123456789?" border="0" alt="" /></a>
+			</noscript>
+           
+                   
+                   
+          <div class="clear_both"></div>              			
+            
+		</div>
+	
+	
+	
+	
+	<div id="footercontent"> 
+		 
+		 <div id="footermenu"><small><a href="http://www.intervalworld.com/web/cs?a=60&p=about">About Interval</a> | <a href="http://www.intervalworld.com/web/cs?a=60&p=privacy-policy">Privacy Policy</a> | <a href="http://www.intervalworld.com/web/cs?a=60&p=legal">Legal Information</a> | <a href="http://www.intervalworld.com/web/cs?a=60&p=customer-service">Customer Support</a> | <a href="/web/my/account/forgotSignInInfo">Trouble Logging In?</a></small></div>
+		 
+		  
+		 
+		 </td> 
+		 <div> 
+			<div id="footerlinks">
+				<table width="760" border="0" cellspacing="3" cellpadding="0" style="margin-left:10px">
+	
+	<tr>
+		<td>
+		<small>Copyright© 2011 Interval International. All rights reserved.</small>
+		</td>
+	</tr>
+</table>
+</div> 
+		</div> 
+		</div> 
+</div>
+
+
+		
+<!-- ***** Omniture Footer Begin ***** -->
+
+<script language="javascript" type="text/javascript">
+
+s.prop46=s.eVar46=s.getTimeParting('h','-5','2011');
+
+var s_code=s.t();
+if(s_code)document.write(s_code);
+
+</script>
+
+<!-- ***** Omniture Footer End ***** -->
+
+	</body>
+</html>

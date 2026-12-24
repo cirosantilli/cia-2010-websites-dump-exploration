@@ -1,0 +1,133 @@
+<html><!-- #BeginTemplate "/Templates/login.dwt" -->
+<head>
+<!-- #BeginEditable "doctitle" -->
+<title>Global Connection Admin Login</title>
+<!-- #EndEditable -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<script>
+function _onload_all()
+{
+  _onload();
+  window.focus();
+}
+</script>
+
+<!-- #BeginEditable "onload" -->
+<script>
+function _onload()
+{
+}
+</script>
+<!-- #EndEditable -->
+<!-- #BeginEditable "header_stuff" -->
+<!-- look up two levels for the styles since this template can get included from two down -->
+<link rel="stylesheet" href="../../styles.css" type="text/css">
+<!-- #EndEditable -->
+
+<link rel="stylesheet" href="styles.css" type="text/css">
+</head>
+<body onLoad="_onload_all()">
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <!--DWLayoutTable-->
+  <tr>
+      <td width="100%" height="19" valign="top" bgcolor="#000000" align=right style="padding-top: 4px;" >
+	    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+            <td width="200"><span style='color: white; font-size: 8px;'>&nbsp;</span></td>
+            <td align="center"><span style='color: white; font-size: 12px; font-weight: bold;'>Global Connection Admin Login</span></td>
+            <td align="right" width="200"><span style='color: white; font-size: 8px;'>49&nbsp;</span></td>
+  </tr>
+</table>
+
+	  </td>
+  </tr>
+ 
+  <tr>
+      <td height="19" valign="top" bgcolor="#C0C0FF" style='padding-top: 4px; color: white; text-align: center; font-weight: bold; font-size: 12px;'>
+	  	    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+            <td width="200">&nbsp;</td>
+            <td align="center"><span style='color: white; font-size: 12px;'>&nbsp;</span></td>
+            <td align="right" width="200"><span style='color: black; font-size: 8px;'>globalcomm_01&nbsp;</span></td>
+  </tr>
+</table>
+	  </td>
+  </tr>
+ 
+</table>
+  <!-- class='navigate_titlebar_table -->
+<table class='navigate_outer_table'><tr><!-- start outer table -->
+      <td class='navigate_content_td'>
+        <!-- start content area -->
+		<div class='pageheader_div'>
+        <!-- #BeginEditable "pageheader" -->Please login<!-- #EndEditable -->
+		</div>
+
+
+
+
+<div class="validation_message_div">Please provide your user name and password.</div>
+
+
+
+
+
+		
+		<!-- #BeginEditable "content" -->		
+		<form name='login_form' method='post'>
+
+<p>
+    <table width="900" border="0" cellspacing="4" cellpadding="4">
+  
+      <tr>
+        <td width="76">username:</td>
+        <td width="712">
+          <input type="text" name="username" value="">
+        </td>
+      </tr>
+      <tr>
+        <td width="76">password:</td>
+        <td width="712">
+          <input type="password" name="password" onKeypress="_keypress()">
+        </td>
+      </tr>
+      <tr>
+        <td width="76">&nbsp;</td>
+        <td width="712">
+          <a name=login href='javascript:_login()'>Login</a>
+        </td>
+      </tr>
+    </table>
+</form>         
+
+<script>
+// ---------------------------------------------------------------------------------------
+function _login()
+{
+  document.login_form.submit();	
+  return false;
+}
+
+// ---------------------------------------------------------------------------------------
+function _keypress(c) 
+{
+  e = window.event;
+						/* user has hit enter key? */
+  if (e && e.keyCode == 13)
+    _login();
+}
+
+</script>
+
+<!-- #EndEditable -->
+  
+</td>
+      <!-- end content area -->
+</tr></table><!-- end outer table -->
+
+<!-- end stylebase div -->
+
+
+
+</body>
+<!-- #EndTemplate --></html>

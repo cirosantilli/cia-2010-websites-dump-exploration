@@ -1,0 +1,396 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+    "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta content="My Agent Desk provides marketing, management and social networking tools for Real Estate Professionals." name="description"></meta>
+<meta content="real estate, homes for sale, real estate listings, real estate agent, home feedback survey, social networking, real estate broker, marketing, management tools" name="keywords"></meta>
+
+<title>My Agent Desk</title>
+
+<link rel="stylesheet" href="style/dhtmlwindow.css" TYPE="text/css" MEDIA="screen">
+<link rel="stylesheet" href="style/default.css" TYPE="text/css" MEDIA="screen">
+
+<script language="JavaScript" type="text/javascript">
+var context = "";
+</script>
+<script type="text/javascript" src="scripts/dhtmlwindow.js"></script>
+<script type="text/javascript" src="scripts/AjaxRequest.js"></script>
+<script type="text/javascript" src="scripts/pwd_strength.js"></script>
+<script type="text/javascript" src="scripts/default.js"></script>
+<script type="text/javascript" src="scripts/validate.js"></script>
+<script type="text/javascript" src="scripts/help.js"></script>
+<script type="text/javascript" src="scripts/news.js"></script>
+<script type="text/javascript" src="scripts/auth.js"></script>
+
+<script type="text/javascript" src="http://partner.googleadservices.com/gampad/google_service.js">
+</script>
+<script type="text/javascript">
+  GS_googleAddAdSenseService("ca-pub-5818218035454399");
+  GS_googleEnableAllServices();
+</script>
+<script type="text/javascript">
+  GA_googleAddSlot("ca-pub-5818218035454399", "Landing_LF_1");
+  GA_googleAddSlot("ca-pub-5818218035454399", "Landing_rt_1");
+  GA_googleAddSlot("ca-pub-5818218035454399", "Landing_rt_2");
+  GA_googleAddSlot("ca-pub-5818218035454399", "Landing_rt_3");
+</script>
+<script type="text/javascript">
+  GA_googleFetchAds();
+</script>
+
+<script language="JavaScript" type="text/javascript">
+
+
+var	homeViews = 7;
+var	homeView = 1;
+var	interval = null;
+var	timeout = null;
+
+function init() {
+	var login = getCookie("login");
+	if (login)
+	{
+		document.getElementById("lemail").value=login;
+		document.getElementById("remember").checked=true;
+	}
+	getSitePromo();
+	menuClick('home');
+	interval = setInterval("rotate()",15000);
+}
+
+function rotate() {
+	document.getElementById('home' + homeView).style.display = "none";
+	document.getElementById('title' + homeView).style.fontWeight = "normal";
+	if (++homeView > homeViews)
+	{
+		homeView = 1;
+	}
+	document.getElementById('home' + homeView).style.display = "block";
+	document.getElementById('title' + homeView).style.fontWeight = "bold";
+}
+
+function selectView(view) {
+	if (interval)
+	{
+		clearInterval(interval);
+		interval = null;
+	}
+	if (timeout)
+	{
+		clearTimeout(timeout);
+		timeout = null;
+	}
+	document.getElementById('home' + homeView).style.display = "none";
+	document.getElementById('title' + homeView).style.fontWeight = "normal";
+	homeView = view;
+	document.getElementById('home' + homeView).style.display = "block";
+	document.getElementById('title' + homeView).style.fontWeight = "bold";
+	timeout = setTimeout("reset()",60000);
+	return false;
+}
+
+function reset() {
+	interval = setInterval("rotate()",10000);
+	timeout = null;
+}
+
+function menuClick(arg) {
+	var	sel = arg;
+	if (sel && sel.length > 0)
+	{
+		document.cookie = "content=" + sel;
+	}
+	else
+	{
+		sel = getCookie("content");
+	}
+
+	var dvalue = 1;
+	if (sel == null || sel.length == 0)
+	{
+		dvalue = 0;
+	}
+
+        var menu = document.getElementById("menuitems");
+        var content = document.getElementsByName("content");
+	if (content.length == 0)
+	{
+		/* IE bug getElementsByName() doesn't work */
+        	content = document.getElementById("content");
+	}
+	var j = 0;
+        for (var i=0; i < menu.childNodes.length; i++)
+        {
+                if (menu.childNodes[i].id == null)
+			continue;
+
+                if (dvalue == 0 || menu.childNodes[i].id == sel)
+                {
+			dvalue = 1;
+                        menu.childNodes[i].className="selnavitem";
+                        menu.childNodes[i].setAttribute("class","selnavitem");
+                        content[j++].style.display = "block";
+		}
+		else if (menu.childNodes[i].className != "filleritem" &&
+		         menu.childNodes[i].className != "bigfilleritem")
+		{
+			menu.childNodes[i].className="navitem";
+			menu.childNodes[i].setAttribute("class","navitem");
+                        content[j++].style.display = "none";
+                }
+        }
+        return false;
+}
+
+function getSitePromo() {
+	
+	var req = new AjaxRequest();
+	req.onError = errorHandler;
+	req.url = "servlet/lookup?action=sitePromo";
+	req.onSuccess=function() 
+	{
+		if (req.responseXML)
+		{
+			var xml = req.responseXML.getElementsByTagName('text');
+			if (xml && xml.length > 0)
+			{
+				var tmp = xml.item(0).firstChild.nodeValue;
+				while (tmp.indexOf("\n") >= 0)
+				{
+					tmp = tmp.replace("\n","<br>");
+				}
+				document.getElementById('sitePromo').innerHTML = tmp + "<br>";
+				document.getElementById('sitePromo').style.display = "block";
+			}
+		}
+		else
+		{
+			alert(req.responseText);
+		}
+	}
+	req.process();
+}
+
+function getIndustryNews() {
+	return getNews(document.getElementById("industryNews"),"industry");
+};
+
+</script>
+</head>
+
+<body onLoad='init()'>
+
+<table width="100%" border=0 align=center cellpadding=0 cellspacing=0>
+<tr> <td colspan="3" valign="top" class=header> 
+<table width="100%" cellpadding=0 cellspacing=0 border=0 style='margin:0;'>
+<tr><td colspan=7> 
+<form id="signinForm" name="siginForm" method="POST" action="servlet/login">
+<div class='loginBox'> <table border=0>
+<tr><td align=right class=label>Email:</td><td><input type=text id="lemail" name="lemail" autocomplete="off" value="" size=30></td></tr>
+<tr><td align=right class=label>Password:</td><td><input type=password id="lpassword" name="lpassword" autocomplete="off" value="" size=30></td></tr>
+<tr valign=middle><td colspan=2 align=center class=label style="font-size:0.8em"><table cellpadding=0 cellspacing=0 border=0 style='margin:0px'><tr><td><input type=checkbox id="remember" name="remember"></td><td>Remember me on this computer</td></tr></table></td></tr>
+<tr><td colspan=2 class=input align=right><input onClick="login();" type=button value="Login"> <span style='font-size:10px'><a onClick="forgotPassword();return false;" href=forgot>forgot password?</a></span></td></tr>
+<tr><td align=center class=label colspan=2><a href='register.jsp'>New user registration</a></td></tr>
+</table> </div>
+</form>
+<div class='logo'> <img src='images/logo.gif' alt='logo' align='left'> </div>
+</td></tr>
+<tr id=menuitems class=menuitems>
+<td class="filleritem"></td>
+<td id="home" class=selnavitem align=center onClick="menuClick('home')" onMouseOver="menuMouseOver(this)" onMouseOut="menuMouseOut(this)">Home</td>
+<td class="filleritem"></td>
+<td id="news" class=selnavitem align=center onClick="getIndustryNews();menuClick('news')" onMouseOver="menuMouseOver(this)" onMouseOut="menuMouseOut(this)">News</td>
+<td class="filleritem"></td>
+<td id="about" class=selnavitem align=center onClick="menuClick('about')" onMouseOver="menuMouseOver(this)" onMouseOut="menuMouseOut(this)">About Us</td>
+<td class="bigfilleritem">&nbsp;</td>
+</tr>
+</table></td></tr>
+<tr>
+<td height=20 colspan="3" align="right" class="tagline"> Empowering The Real Estate Professional &nbsp; </td>
+</tr>
+<tr><td height=5 colspan="3" align="right"> &nbsp; </td></tr>
+
+<tr valign="top">
+<td class="leftMargin" align='center'>
+<div class='adspot'>
+<script type="text/javascript">
+  GA_googleFillSlot("Landing_LF_1");
+</script>
+</div>
+</td>
+<!-- Start Content -->
+
+<td class="content">
+
+<span id='sitePromo' class='sitePromo' style='display:none;'></span>
+
+<div id="content" name="content" class="home" style='display:none'>
+
+<table width=100% border=0>
+<tr valign='middle'><td align=center>
+
+<div class='madActions'>
+[<a id='title1' onClick='return selectView(1)' href=# style='font-weight:bold;'>MAD Agent</a>] 
+[<a id='title2' onClick='return selectView(2)' href=#>Professional Network</a>] 
+[<a id='title3' onClick='return selectView(3)' href=#>Manage Your Clients</a>] 
+[<a id='title4' onClick='return selectView(4)' href=#>Get Rid of the Clutter</a>] <br>
+[<a id='title5' onClick='return selectView(5)' href=#>Marketplace</a>] 
+[<a id='title6' onClick='return selectView(6)' href=#>Broker Tools</a>] 
+[<a id='title7' onClick='return selectView(7)' href=#>How Do We Do Free</a>] 
+[<a href='register.jsp'>New user registration</a>]
+</div>
+
+<br clear=all>
+
+<div id='home1' class='homePromo' style='display:block;'>
+<table><tr valign=middle><td>
+<img src="images/today-I-will-(web).jpg" align=left>
+</td><td>
+<p>Are you a <b>MAD</b> Agent? A real estate professional who is <b>M</b>aking <b>A</b> <b>D</b>ifference.</p>
+<p>In this challenging economic time, we as real estate professionals need to Do More for Less!  <b>M</b>y<b>A</b>gent<b>D</b>esk.com is for YOU.</p>
+<p><a href='register.jsp'>Join for FREE</a> and see all the valuable tools and resources that will Empower You to become a better agent.</p>
+</td></tr>
+</table>
+</div>
+<div id='home2' class='homePromo' style='display:none;'>
+<table><tr valign=middle><td>
+<img src="images/professional-network.jpg" align=right>
+</td><td>
+<p>Build your local network of real estate professionals...successful agents are networking agents!  Keep your personal networks on Facebook, MySpace and those other sites.  This is <b>THE</b> place to build and interact with a network of YOUR professional colleagues.</p>
+</td></tr>
+</table>
+</div>
+<div id='home3' class='homePromo' style='display:none;'>
+<table><tr valign=middle><td>
+<img src="images/world-in-hand.jpg" align=right>
+</td><td>
+<p>Manage your listing business with <b>FREE</b> easy to use tools such as:</p>
+<ul>
+<li>Feedback system
+<li>Electronic flyers!
+<li>Syndicated listings to 3rd party websites!
+<li>Open House and Caravan Promotions
+<li>Closing & Event Calendars
+</ul>
+<p>Manage your buyers!</p>
+<ul>
+<li> Keep track of buyers in your sales pipeline.
+</ul>
+</td></tr>
+</table>
+</div>
+<div id='home4' class='homePromo' style='display:none;'>
+<table><tr valign=middle><td>
+<img src="images/sandwhich-board-ad.jpg" align=left>
+</td><td>
+<h1 align=center>Get Rid of the Clutter!</h1>
+<p><b>Listing Agents:</b> Promote your special agent or buyer incentives through our EXCLUSIVE TARGETED Promotional system.  Stop blasting agents with emails...target your promotions to the agents who have a buyer or an interest in a listing like yours!</p>
+<p><b>Buyer Agents:</b> Tired of getting spammed with listing promotions that aren't relevant to you or your buyer?  In one click you can find the relevant targeted deals for you and your client.</p>
+</td></tr>
+</table>
+</div>
+<div id='home5' class='homePromo' style='display:none;'>
+<table><tr valign=middle><td>
+<img src="images/shopping.jpg" align=right>
+</td><td>
+<h1 align=center>Marketplace</h1>
+<p>Save Time and Money in your Marketplace.<p>
+<p>Check out the special merchandise <b>DEALS</b> in our Marketplace.  Find office supplies, closing gifts, real estate books and so much more!</p>
+</td></tr>
+</table>
+</div>
+<div id='home6' class='homePromo' style='display:none;'>
+<table><tr valign=middle><td>
+<img src="images/broker-tools.jpg" align=right>
+</td><td>
+<h1 align=center>Broker Tools!</h1>
+<p>Brokers!  Network with your agents.  We provide a <b>FREE</b> set of tools that allow you to publish your office news & calendar events directly to your agent's desktop!  <a href='register.jsp'>Register now</a> and find additional tools!</p>
+</td></tr>
+</table>
+</div>
+<div id='home7' class='homePromo' style='display:none;'>
+<table><tr valign=middle><td>
+<img src="images/how-free.jpg" align=right>
+</td><td>
+<h1 align=center>How Do We Do FREE!</h1>
+<p>We believe in providing a superior service and experience that shouldn't cost you an arm and a leg</p>
+<p>Other businesses want to <b>EARN</b> your business.  We provide a way for them to get introduced to you through unobtrusive and value added advertising systems</p>
+<p><a href='register.jsp'>Sign up now</a>, its <b>FREE</b>!</p>
+</td></tr>
+</table>
+</div>
+
+</td></tr>
+</table>
+
+</div>
+
+<div id="content" name="content" class="news" style='display:none'>
+
+<div id=industryNews style='border:1px solid #0568A7; margin:2px; padding: 5px;'></div>
+
+</div>
+
+<div id="content" name="content" class="about" style="display:none">
+<p>MyAgentDesk was created by two real estate professionals like yourself who got fed up with the high costs, inefficient and ineffective management and marketing tools that are out there today.  Our goal is one. To provide you, the real estate professional the tools to help you succeed in your business by helping you become more efficient and effective for your clients.</p>
+
+<p>Please feel free to use MyAgentDesk.  We are continually working on new improvements and new tools to help you. Got an idea, let us know! Chances are your good idea will be a good idea for everyone in our real estate professional community.</p>
+
+Thank You for choosing MyAgentDesk!
+<p>
+For more information, contact below:</p>
+
+<a href='mailto:requests@myagentdesk.com'>Product Requests - request@myagentdesk.com</a><br>
+<a href='mailto:billing@myagentdesk.com'>Billing Inquiries - billing@myagentdesk.com</a><br>
+<a href='mailto:support@myagentdesk.com'>Technical Support - support@myagentdesk.com</a><br>
+<a href='mailto:sales@myagentdesk.com'>Sales & Advertising opprotunities - sales@myagentdesk.com</a><br>
+
+</div>
+
+</td>
+
+<td class="rightMargin" align='center' valign="top">
+<div class='adspot'>
+<script type="text/javascript">
+  GA_googleFillSlot("Landing_rt_1");
+</script>
+</div>
+<div class='adspot'>
+<script type="text/javascript">
+  GA_googleFillSlot("Landing_rt_2");
+</script>
+</div>
+<div class='adspot'>
+<script type="text/javascript">
+  GA_googleFillSlot("Landing_rt_3");
+</script>
+</div>
+</td>
+
+</tr>
+</table>
+<br clear=all>
+<hr noshade size=1 style='margin-bottom:0px;color:#85bad9;'>
+<div class='footer' style='float:right;margin-top:2px;margin-right:10px;'>&copy; Copyright 2008-2009 One Juncture Inc, all rights reserved.</div>
+<div class='footer' style='margin-left:10px; margin-top:2px;'>
+<a href="http://www.myagentdesk.com/datafeed/">Data Feeds</a> - 
+<a href="http://www.myagentdesk.com/tos.html">Terms of Service</a> - 
+<a href="http://www.myagentdesk.com/privacy.html">Privacy Policy</a> - 
+<a href="http://www.myagentdesk.com/contacts.html">Contact Us</a> 
+</div>
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-5566122-1");
+pageTracker._trackPageview();
+</script>
+
+</body>
+</html>

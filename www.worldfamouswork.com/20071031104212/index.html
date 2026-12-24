@@ -1,0 +1,1131 @@
+
+<script for=window event=onload language="JavaScript">
+initAd();//载入页面后，调用函数initAd()
+</script>
+<script language="JavaScript">
+<!--
+function initAd() {
+document.all.AdLayer.style.posTop = -200;
+//设置onLoad事件激发以后，广告层相对于固定后的y方向位置
+document.all.AdLayer.style.visibility = 'visible'//设置层为可见
+MoveLayer('AdLayer');//调用函数MoveLayer()
+}
+function MoveLayer(layerName) {
+var x = 873;//浮动广告层固定于浏览器的x方向位置
+var y = 3;//浮动广告层固定于浏览器的y方向位置
+var diff = (document.body.scrollTop + y - document.all.AdLayer.style.posTop)*.40;
+var y = document.body.scrollTop + y - diff;
+eval("document.all." + layerName + ".style.posTop = y");
+eval("document.all." + layerName + ".style.posLeft = x");//移动广告层
+setTimeout("MoveLayer('AdLayer');", 20);//设置20毫秒后再调用函数MoveLayer()
+}
+//-->
+</script>
+
+<style type="text/css">
+<!--
+.STYLE1 {color: #666666}
+.STYLE2 {font-weight: bold}
+.STYLE3 {color: #666666; font-weight: bold; }
+.STYLE8 {color: #666666; font-size: 10px; }
+.STYLE9 {font-size: 10px}
+hg {
+	line-height: 22px;
+}
+.hg {
+	line-height: 22px;
+}
+.zc {
+	font-size: 12px;
+	line-height: 20px;
+}
+-->
+</style>
+
+<div id=AdLayer style='position:absolute; width:140px; height:100px; z-index:20; visibility:hidden;; left: 600px; top: 300px'>
+<a href="product.asp" target="_blank"><img src="images/ad.gif" border="0" alt="" /></a>
+</div>
+<!--广告浮动结束-->
+
+<style type="text/css">
+td
+{
+	font-size:12px;
+}
+</style>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+<title>世界名品</title>
+<style type="text/css">
+<!--
+.STYLE1 {
+	color: #FFFFFF;
+	font-size: 12px;
+}
+td {
+	font-size: 12px;
+	font-style: normal;
+	line-height: 20px;
+}
+.STYLE2 {
+	font-size: 14px;
+	font-weight: bold;
+	color: #6b5942;
+}
+.STYLE3 {
+	color: #310000;
+	font-weight: bold;
+	font-size: 14px;
+}
+.STYLE4 {color: #c58a10}
+.STYLE5 {
+	color: #92725F;
+	font-weight: bold;
+}
+.STYLE6 {color: #FFFFFF; font-weight: bold; font-size: 16px; }
+body {
+	margin-top: 0px;
+	margin-left: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	background-image: url(images/bg_right1.jpg);
+}
+.STYLE7 {
+	font-size: 14px;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+.STYLE8 {color: #CCCCCC}
+-->
+</style>
+<link href="css.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+<!--
+.STYLE10 {color: #DD6F00}
+.STYLE11 {
+	color: #9a9c9a;
+	font-size: 14px;
+	font-weight: bold;
+}
+.STYLE12 {
+	font-size: 14px;
+	font-weight: bold;
+	color: #4A0021;
+}
+.STYLE13 {color: #CECFCE}
+.STYLE14 {color: #65322e}
+-->
+</style>
+<script type="text/JavaScript">
+<!--
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+//-->
+</script>
+<script>
+function Search(id)
+ { window.open("Search.asp?id="+id,"","height=200,width=500,left=200,top=200,resizable=yes,scrollbars=yes,status=no,toolbar=no,menubar=no,location=no");}
+</script>
+</head>
+
+<body>
+<table width="1003" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="184" valign="top" background="images/bg_left.jpg"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td height="110" bgcolor="#393839"><div align="center"><img src="images/logo0.gif" width="148" height="37" /></div></td>
+      </tr>
+    </table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="1" bgcolor="#000000">
+        <tr>
+          <td height="60" bgcolor="#685a42">
+		  
+			<table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td height="6"></td>
+              </tr>
+            </table>
+			<form name="form1" id="form1" method="post" action="check.asp" onSubmit="return submitcheck()">
+			<table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="55"><div align="right" class="STYLE1">用户名：</div></td>
+                  <td width="65"><label>
+					<input name="username"  type="text" class="unnamed1"  id="username" style="width:75px;border-style:solid;border-width:1;padding-left:4;padding-right:4;padding-top:1;padding-bottom:1"  />   
+                  </label></td>
+                  <td rowspan="2"><div align="center"><input name="Submit" type="image" id="Submit" src="images/iron1.jpg" width="43" height="47" border="0"></div></td>
+                </tr>
+                <tr>
+                  <td><div align="right" class="STYLE1">密　码：</div></td>
+                  <td> <input name="pw1"  type="password" class="unnamed1"  id="pw1" style="width:75px;border-style:solid;border-width:1;padding-left:4;padding-right:4;padding-top:1;padding-bottom:1"  />  
+				  </td>
+                </tr>
+                <tr>
+                  <td height="30" colspan="3" valign="bottom"><div align="center" class="STYLE1"><a href="registermember.asp">免费注册</a>　<a href="javascript:Search(1)">忘记密码</a></div></td>
+                </tr>
+            </table>
+			</form>
+			
+</td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="225" background="images/bg_left5.jpg"><table width="100" border="0" align="center" cellpadding="0" cellspacing="0">
+            <tr>
+              <td height="33">
+				<p align="center" style="margin-top: 4px; margin-bottom: -4px"><a target="_self" href="ppgs.asp"><span class="STYLE2">品牌故事</span></a></td>
+            </tr>
+            <tr>
+              <td height="33">
+				<p align="center" style="margin-top: 4px; margin-bottom: -4px"><a target="_self" href="ppsy.asp"><span class="STYLE2">品牌索引</span></a></td>
+            </tr>
+            <tr>
+              <td height="33">
+				<p align="center" style="margin-top: 4px; margin-bottom: -4px"><a target="_self" href="mpsy.asp"><span class="STYLE2">名品盛宴</span></a></td>
+            </tr>
+            <tr>
+              <td height="33">
+				<p align="center" style="margin-top: 4px; margin-bottom: -4px"><a target="_self" href="xfdh.asp"><span class="STYLE2">消费导航</span></a></td>
+            </tr>
+          </table>
+</td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="2" bgcolor="#370000"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+	       
+        <tr>
+          <td align="left"><img src="images/img_1.jpg" width="84" height="101" align="left" /><a href="list.asp?id=34" target="_blank" class="a2">GUCCI 是超越文化、超越民族、无与伦比的。无论是鞋、包还是服装，都以“身份与财富之象  征”的品牌成为富有的上流社会的消费宠儿……  
+</a></td>
+        </tr>
+		
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="2" bgcolor="#370000"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+	      
+        <tr>
+          <td align="left"><img src="images/img_2.jpg" width="81" height="96" align="left" /><a href="list.asp?id=33" target="_blank" class="a2"> H.Stern 珠宝享誉全球。紧扣时 尚脉搏的完美设 计，以希腊智慧 和力量化身的雅 典娜女神为灵感  ，H.Stern命名的雅典娜项链，亮 相奥斯卡盛会，惊艳全场。  
+</a></td>
+        </tr>
+		
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+	  
+        <tr>
+          <td height="2" bgcolor="#370000"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td align="left"><img src="images/img_3.jpg" width="81" height="96" align="left" /><a href="list.asp?id=32" target="_blank" class="a2"> Cartier珍贵魔 幻的魅幻时钟象 征着时间流逝的 美学极致。杰出 的珠宝设计搭配 登峰造极的钟表  工艺，魅幻时钟始终是卡地亚钟表精品的不朽传奇。  
+</a></td>
+        </tr>
+      </table>
+	  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="2" bgcolor="#370000"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="40" bgcolor="#CCCCCC"><div align="center" class="STYLE3">品牌介绍</div></td>
+        </tr>
+        <tr>
+          <td height="20" bgcolor="#CCCCCC"><div align="center"><img src="images/bg_left2.jpg" width="161" height="8" /></div></td>
+        </tr>
+        <tr>
+          <td height="300" valign="top" bgcolor="#CCCCCC"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+		  
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=33" class="a2" target="_blank">欧米茄OMEGA（钟表）</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=32" class="a2" target="_blank">劳力士Rolex(钟表)</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=31" class="a2" target="_blank">百达翡丽Patek Ph</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=30" class="a2" target="_blank">法拉利(汽车)</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=29" class="a2" target="_blank">吉利Gillette(剃</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=28" class="a2" target="_blank">杰魄ZIPPO(打火机)</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=27" class="a2" target="_blank">库阿巴Cuaba</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=26" class="a2" target="_blank">卡地亚Cartier(珠</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=25" class="a2" target="_blank">宝格丽Bvlgari(珠</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=24" class="a2" target="_blank">百乐Baccarat(珠</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=23" class="a2" target="_blank">费雷Gianfranco</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=22" class="a2" target="_blank">爱马仕Hermes(皮具</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=21" class="a2" target="_blank">蝴蝶夫人香水Mitsou</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=20" class="a2" target="_blank">夏奈尔5号香水</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=19" class="a2" target="_blank">狄康堡白葡萄酒的介绍</a></td>
+            </tr>
+            
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="in_list.asp?id=18" class="a2" target="_blank">PARKER派克丰采系列</a></td>
+            </tr>
+            
+          </table></td>
+        </tr>
+        <tr>
+          <td height="12" bgcolor="#CCCCCC"></td>
+    </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="4" bgcolor="#370000"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="5">
+        <tr>
+          <td bgcolor="#8f8f8f"><img src="images/img_14.jpg" width="174" height="222" /></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="5">
+        <tr>
+          <td bgcolor="#8f8f8f"><img src="images/img_15.jpg" width="174" height="234" /></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellpadding="0" cellspacing="4" bgcolor="#000000">
+        <tr>
+          <td height="35" bgcolor="#4A0021"><div align="center" class="STYLE11"><a href="product2.asp?c=11" >游 艇</a></div></td>
+          <td bgcolor="#4A0021"><div align="center" class="STYLE11"><a href="product2.asp?c=12" >视 听</a></div></td>
+        </tr>
+        <tr>
+          <td height="35" bgcolor="#4A0021"><div align="center" class="STYLE11"><a href="product2.asp?c=13" >集 邮</a></div></td>
+          <td bgcolor="#4A0021"><div align="center" class="STYLE11"><a href="product2.asp?c=14" >军 械</a></div></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="30" valign="bottom"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td>　<span class="STYLE12">友情链接</span></td>
+              <td width="60">&gt;&gt; <a href="yqlj.asp" class="a2">更多</a> </td>
+            </tr>
+          </table></td>
+        </tr>
+        <tr>
+          <td height="3" bgcolor="#000000"></td>
+        </tr>
+        <tr>
+          <td height="10"></td>
+        </tr>
+        <tr>
+          <td valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+		  
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://www.tyloo.com" class="a2" target="_blank">天禄网—引领中国高品质生</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://www.cn-wine.cn/" class="a2" target="_blank">红酒之家</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://www.zastone.com" class="a2" target="_blank">即时通科技</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://www.somecigar.com/" class="a2" target="_blank">雪茄在线</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://luxury.wswire.com/" class="a2" target="_blank">华尔街奢侈品频道</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://www.pvchome.com/" class="a2" target="_blank">爱表网</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://gb.cri.cn/ent/fashion.htm" class="a2" target="_blank">国际时尚在线</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://she.zjol.com.cn/" class="a2" target="_blank">伊人在线</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://www.neeu.com/" class="a2" target="_blank">奢侈品</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://www.redwoman.com.cn/" class="a2" target="_blank">红女人</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://www.uomo.cn/" class="a2" target="_blank">男仕</a></td>
+            </tr>
+           
+            <tr>
+              <td width="15"><div align="center"><img src="images/dot1.gif" width="3" height="5" /></div></td>
+              <td><a href="http://luxury.icxo.com/" class="a2" target="_blank">世界奢侈报道</a></td>
+            </tr>
+           
+          </table>          </td>
+        </tr>
+        <tr>
+          <td height="30"><a href="yqlj.asp" class="a2">
+			<p align="center"><b><font color="#4A0021">申请友情链接请点</font></b></a></td>
+     </tr>
+      </table>
+    </td>
+    <td width="8" bgcolor="#000000">　</td>
+    <td width="680" valign="top" bgcolor="#4A0021"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td bgcolor="#370000" width="40%">　</td>
+        <td width="60%" valign="bottom" bgcolor="#370000"><div align="center" class="STYLE4">　</div>
+</td>
+      </tr>
+    </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td width="40" height="8" bgcolor="#370000"></td>
+          <td width="212" height="8" bgcolor="#000000"></td>
+          <td width="25" bgcolor="#000000"></td>
+          <td height="8" bgcolor="#000000"></td>
+        </tr>
+        <tr>
+          <td bgcolor="#370000">　</td>
+          <td bgcolor="#000000"><div align="center"><img src="images/logo.gif" width="162" height="61" /></div></td>
+          <td bgcolor="#310000">　</td>
+          <td bgcolor="#310000"><div align="left"><span class="STYLE5">奢侈是一种时间的艺术，是一种与众不同的艺术美学，<br />
+            它拥有着色彩浓烈的个性标签、<br />
+          以昂贵和精致为标记、它被赋予更多的文化、哲学与社会涵义。</span></div></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td width="115" bgcolor="#000000">　</td>
+          <td bgcolor="#000000">　</td>
+          <td width="130" bgcolor="#000000">　</td>
+        </tr>
+        <tr>
+          <td height="30" bgcolor="#000000">　</td>
+          <td bgcolor="#310000"><div align="center" class="STYLE6">享 受 奢 华　　　享 受 人 生</div></td>
+          <td bgcolor="#000000">　</td>
+        </tr>
+      </table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="25" background="images/bg1.jpg"><div align="center" class="STYLE7">
+			<span style="letter-spacing: 1px"><span class="STYLE7"><a href="index.asp" class="STYLE7">网站首页</a></span> | <a target="_self" href="product.asp" class="STYLE7">名品商城</a> | <a href="news.asp" class="STYLE7">名品资讯</a> | <a href="soucang.asp" class="STYLE7">名品收藏</a> | 
+			<font color="#D5D5D5"><span style="font-size: 9pt">典当商城</span></font> | <a href="yihuo.asp" class="STYLE7">易货空间</a> | <a href="zxzx.asp" class="STYLE7">在线咨询</a> | <a href="contact.asp" class="STYLE7">联系我们</a></span> </div></td>
+        </tr>
+      </table>
+            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="679" height="206">
+            <param name="movie" value="images/11.swf" />
+            <param name="quality" value="high" />
+            <embed src="images/11.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="679" height="206"></embed>
+          </object></td>
+        </tr>
+      </table>
+      
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="15" bgcolor="#000000"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#4d0026">
+        <tr>
+          <td width="175" valign="top"><table width="94%" border="0" align="center" cellpadding="0" cellspacing="0">
+		   
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=116" target="_blank">梵克雅宝精品系列仙境之梦</a></span></td>
+              </tr>
+           
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=115" target="_blank">名媛挚爱 钻石邂逅顶级名</a></span></td>
+              </tr>
+           
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=114" target="_blank">稀有蓝钻石在上海展出</a></span></td>
+              </tr>
+           
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=113" target="_blank">山茶花腕表 Chanel</a></span></td>
+              </tr>
+           
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=112" target="_blank">电子奢侈品 非一般的奢华</a></span></td>
+              </tr>
+           
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=107" target="_blank">Lacroix07秋冬 </a></span></td>
+              </tr>
+           
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=106" target="_blank">滨崎步遭遇Bvlgari</a></span></td>
+              </tr>
+           
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=105" target="_blank">周迅邂逅Chanel珠宝</a></span></td>
+              </tr>
+           
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=104" target="_blank">“晚装” 套饰让华美升级</a></span></td>
+              </tr>
+           
+            <tr>
+              <td><span class="STYLE8">·<a href="list.asp?id=102" target="_blank">蔡依林 水晶钻石枪</a></span></td>
+              </tr>
+           
+          </table></td>
+          <td width="333" height="225"><img src="images/ad2.jpg" width="333" height="217" /></td>
+          <td><div align="right"><img src="images/ad3.jpg" width="166" height="215" /></div></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="12" bgcolor="#000000"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td width="100" height="25" bgcolor="#000000">　</td>
+          <td background="images/bg1.jpg"><div align="center" class="STYLE7"><a href="zhubao.asp?c=1">珠　宝</a>　｜　<a href="Watches.asp">名　表</a>　｜　<a href="zhubao.asp?c=3">名　车</a>　｜　<a href="zhubao.asp?c=5">香　水</a>　｜　<a href="zhubao.asp?c=6">化妆品</a>　｜　<a href="zhubao.asp?c=9">咖　啡</a></div></td>
+        </tr>
+        <tr>
+          <td height="25" bgcolor="#000000">　</td>
+          <td background="images/bg1.jpg"><div align="center" class="STYLE7"><a href="Fashion.asp">时　装</a>　｜　<a href="zhubao.asp?c=4">墨水笔</a>　｜　<a href="golf.asp">高尔夫</a>　｜　<a href="zhubao.asp?c=7">雪　茄</a>　｜　<a href="zhubao.asp?c=8">名　酒</a>　｜　<a href="zhubao.asp?c=10">打火机</a></div></td>
+        </tr>
+      </table></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="5">
+        <tr>
+          <td width="50%" bgcolor="#4A0021"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="137"><img src="images/img_4.jpg" width="134" height="95" border="1" /></td>
+              <td valign="top"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+			   
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=117" target="_blank">Frank Gehry 无与伦比的品质</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=110" target="_blank">首饰中的珍品</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=108" target="_blank">秦海璐戴百万首饰亮相南京</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=96" target="_blank">Husband & Wife 一生的承诺</a></td>
+                </tr>
+				
+              </table></td>
+            </tr>
+          </table></td>
+          <td bgcolor="#4A0021"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="137"><img src="images/img_5.jpg" width="134" height="91" border="1" /></td>
+              <td valign="top"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+			   
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=111" target="_blank">水晶世家LALIQUE：从珠宝起家</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=101" target="_blank">欧米茄阿波罗15号限量腕表</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=99" target="_blank">伯爵Miss Protocole XL系列珐琅彩绘高级珠宝表</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=87" target="_blank">Dior传奇风格 完美佩饰</a></td>
+                </tr>
+				
+              </table></td>
+            </tr>
+          </table></td>
+        </tr>
+        <tr>
+          <td bgcolor="#4A0021"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="137"><img src="images/img_6.jpg" width="136" height="91" border="1" /></td>
+              <td valign="top"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+			   
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=109" target="_blank">香港：时间精灵绝世珠宝腕表</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=100" target="_blank">满天星钻石腕表 为新郎添贵气</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=97" target="_blank">百年灵军用级超强潜水腕表</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=90" target="_blank">D&G 07秋冬时装大片：迷离的性感</a></td>
+                </tr>
+				
+              </table></td>
+            </tr>
+          </table></td>
+          <td bgcolor="#4A0021"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="137"><img src="images/img_7.jpg" width="134" height="88" border="1" /></td>
+              <td valign="top"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+			   
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=103" target="_blank">J.LO詹妮弗.洛佩兹 超炫美钻腕表</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=91" target="_blank">Chanel  07秋冬系列配饰</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=89" target="_blank">凯拉&#8226;奈特利与CHANEL</a></td>
+                </tr>
+				
+                <tr>
+                  <td height="25"><span class="STYLE13">·</span><a href="list.asp?id=84" target="_blank">Chanel香奈儿2007酷品大盘点</a></td>
+                </tr>
+				
+              </table></td>
+            </tr>
+          </table></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="10" bgcolor="#000000"></td>
+        </tr>
+      </table>
+      <iframe src="ad/index.html" width="679" height="170" frameborder="0" scrolling="No"></iframe>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="10" bgcolor="#000000"></td>
+        </tr>
+        <tr>
+          <td height="4" bgcolor="#4A0021"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#4A0021">
+        <tr>
+          <td width="95">　</td>
+          <td valign="top"><table width="100%" border="0" cellpadding="4" cellspacing="0" bgcolor="#000000">
+		  
+            <tr>
+			
+              <td><div align="center"><a href="http://www.bulgari.com/" target="_blank"><img src="upload/200610201412925605.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.patek.com/" target="_blank"><img src="upload/20069161633027169.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.rolex.com/" target="_blank"><img src="upload/200691616152348384.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.burberry.com" target="_blank"><img src="upload/200691614403683263.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.gucci.com/" target="_blank"><img src="upload/200610179511565893.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              </tr>
+			  
+              <td><div align="center"><a href="http://www.bally.com/" target="_blank"><img src="upload/200691614394137214.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.zegna.com/" target="_blank"><img src="upload/200691614392290184.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.hermes.com/" target="_blank"><img src="upload/20069161439892343.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.timberland.com/" target="_blank"><img src="upload/200691614385161432.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.brioni.it/" target="_blank"><img src="upload/200691614383398368.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              </tr>
+			  
+              <td><div align="center"><a href="http://www.louisvuitton.com/" target="_blank"><img src="upload/200610201445828333.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.zenith-watches.com/" target="_blank"><img src="upload/200610179482424930.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.vacheron-constantin.com/" target="_blank"><img src="upload/20069161437186189.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.omega.ch/" target="_blank"><img src="upload/200691614362042272.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.jaeger-lecoultre.com/" target="_blank"><img src="upload/20069161436071753.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              </tr>
+			  
+              <td><div align="center"><a href="http://www.chopard.com/" target="_blank"><img src="upload/200691614354040250.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.breguet.com/" target="_blank"><img src="upload/200691614352394803.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.blancpain.ch/" target="_blank"><img src="upload/200691614345150561.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.tiffany.com/" target="_blank"><img src="upload/200610179501429600.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.louisvuitton.com/" target="_blank"><img src="upload/200691614144923906.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              </tr>
+			  
+              <td><div align="center"><a href="http://www.tods.com/" target="_blank"><img src="upload/200691614111493872.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.ports1961.com/" target="_blank"><img src="upload/200691614102182792.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.st-dupont.com/" target="_blank"><img src="upload/20069161495073388.gif" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="STDUPONT" target="_blank"><img src="upload/20069161485137950.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              <td><div align="center"><a href="http://www.paulpicot.ch/" target="_blank"><img src="upload/20069161481617795.jpg" width="100" height="80" border="0" /></a></div></td>
+			  
+              </tr>
+			  
+          </table></td>
+          <td width="8">　</td>
+        </tr>
+        <tr>
+          <td>　</td>
+          <td><div align="center"> 　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　<a href="ppsy.asp">&gt;&gt; 更多</a></div></td>
+          <td>　</td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="10" bgcolor="#000000"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellpadding="0" cellspacing="0" background="images/bg2.jpg">
+        <tr>
+          <td width="224"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="28" height="180" align="center" valign="middle" bgcolor="#aa4624" class="STYLE7">感<br />
+                  受<br />
+                  奢<br />
+                  华
+                </td>
+              <td height="160" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                  <td><img src="images/img_8.jpg" width="123" height="60" border="1" /></td>
+                </tr>
+                <tr>
+                  <td height="4"></td>
+                </tr>
+                <tr>
+                  <td height="25" valign="top"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+				   
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14">
+					  <a href="list3.asp?id=121&c=1" class="a1" target="_blank">品味高贵：音符中的奢华享</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14">
+					  <a href="list3.asp?id=106&c=1" class="a1" target="_blank">舒淇戴名贵玫瑰花宝石表</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14">
+					  <a href="list3.asp?id=103&c=1" class="a1" target="_blank">64届威尼斯电影节珠宝首</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14">
+					  <a href="list3.asp?id=94&c=1" class="a1" target="_blank">名媛挚爱 钻石邂逅顶级名</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                  </table></td>
+                </tr>
+                <tr>
+                  <td height="6"></td>
+                </tr>
+                
+              </table></td>
+            </tr>
+          </table></td>
+          <td width="224"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="28" height="180" align="center" valign="middle" bgcolor="#314d3e" class="STYLE7">资<br />
+                讯<br />
+                报<br />
+                道</td>
+              <td valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                  <td><img src="images/img_9.jpg" width="123" height="60" border="1" /></td>
+                </tr>
+                <tr>
+                  <td height="4"></td>
+                </tr>
+                <tr>
+                  <td height="25"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+				   
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=107&c=2" class="a1" target="_blank">混血名模香月明美代言珠宝</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=105&c=2" class="a1" target="_blank">茄红素 嫩肤抗老化先锋</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=104&c=2" class="a1" target="_blank">夏末初秋完美搭配</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=99&c=2" class="a1" target="_blank">秋冬项链招摇有致</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                  </table></td>
+                </tr>
+                <tr>
+                  <td height="6"></td>
+                </tr>
+              </table></td>
+            </tr>
+          </table></td>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="28" height="180" align="center" valign="middle" bgcolor="#4a325a" class="STYLE7">经<br />
+                典<br />
+                居<br />
+                屋</td>
+              <td valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                  <td><img src="images/img_11.jpg" width="123" height="60" border="1" /></td>
+                </tr>
+                <tr>
+                  <td height="4"></td>
+                </tr>
+                <tr>
+                  <td height="25"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+				   
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=117&c=3" class="a1" target="_blank">精致大气的生活 5万装修</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=116&c=3" class="a1" target="_blank">卫浴间马赛克的选购大有讲</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=115&c=3" class="a1" target="_blank">马赛克—时尚装修新宠儿</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=114&c=3" class="a1" target="_blank">国际组织世界家具联合会在</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                  </table></td>
+                </tr>
+                <tr>
+                  <td height="6"></td>
+                </tr>
+              </table></td>
+            </tr>
+          </table></td>
+          <td width="8" bgcolor="#4A0021">　</td>
+        </tr>
+        <tr>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="28" height="180" align="center" valign="middle" bgcolor="#333a64" class="STYLE7">数<br />
+                码<br />
+                科<br />
+                技</td>
+              <td height="160" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                  <td><img src="images/img_10.jpg" width="123" height="60" border="1" /></td>
+                </tr>
+                <tr>
+                  <td height="4"></td>
+                </tr>
+                <tr>
+                  <td height="25"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+				   
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=120&c=4" class="a1" target="_blank">PRADA LG KE8</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=119&c=4" class="a1" target="_blank">五光十色 时尚白领MM最</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=118&c=4" class="a1" target="_blank">手机经典搭配推荐  </a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=100&c=4" class="a1" target="_blank">430颗钻石 最昂贵的i</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                  </table></td>
+                </tr>
+                <tr>
+                  <td height="6"></td>
+                </tr>
+              </table></td>
+            </tr>
+          </table></td>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="28" height="180" align="center" valign="middle" bgcolor="#582128" class="STYLE7">名<br />
+                贵<br />
+                宠<br />
+                物</td>
+              <td valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                  <td><img src="images/img_12.jpg" width="123" height="60" border="1" /></td>
+                </tr>
+                <tr>
+                  <td height="4"></td>
+                </tr>
+                <tr>
+                  <td height="25"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+				   
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=113&c=5" class="a1" target="_blank">松狮犬 AKC 标准 （</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=112&c=5" class="a1" target="_blank">世界上个儿头最大的狗</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=111&c=5" class="a1" target="_blank">调皮小主人与爱犬</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=110&c=5" class="a1" target="_blank">松狮犬 AKC 标准 （</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                  </table></td>
+                </tr>
+                <tr>
+                  <td height="6"></td>
+                </tr>
+              </table></td>
+            </tr>
+          </table></td>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="28" height="180" align="center" valign="middle" bgcolor="#5f3910"><p class="STYLE7">知<br />
+                识<br />
+                宝<br />
+                库</p>
+                </td>
+              <td valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                  <td><img src="images/img_13.jpg" width="123" height="60" border="1" /></td>
+                </tr>
+                <tr>
+                  <td height="4"></td>
+                </tr>
+                <tr>
+                  <td height="25"><table width="96%" border="0" align="center" cellpadding="0" cellspacing="0">
+				   
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=102&c=6" class="a1" target="_blank">蓝宝石知识介绍</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=101&c=6" class="a1" target="_blank">有关黄金的小知识</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=98&c=6" class="a1" target="_blank">珠宝首饰要讲究佩戴美学</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                    <tr>
+                      <td width="15" background="images/xuxian.gif"><div align="center"><img src="images/dot2.gif" width="10" height="15" /></div></td>
+                      <td height="25" background="images/xuxian.gif"><span class="STYLE14"><a href="list3.asp?id=97&c=6" class="a1" target="_blank">何时选用钻石饰品是最佳时</a></span><a href="#"><span class="STYLE14"></span></a></td>
+                    </tr>
+					
+                  </table></td>
+                </tr>
+                <tr>
+                  <td height="6"></td>
+                </tr>
+              </table></td>
+            </tr>
+          </table></td>
+          <td bgcolor="#4A0021">　</td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="10" bgcolor="#4A0021"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="120" valign="top" bgcolor="#4A0021"><div align="center">
+            <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,29,0" width="662" height="140">
+              <param name="movie" value="images/ad7.swf" />
+              <param name="quality" value="high" />
+              <embed src="images/ad7.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="662" height="140"></embed>
+            </object>
+          </div></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="10" bgcolor="#4A0021"></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="120" valign="top" bgcolor="#4A0021"><div align="center">
+		  <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="662" height="140">
+              <param name="movie" value="images/ad8.swf" />
+              <param name="quality" value="high" />
+              <embed src="images/ad8.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="662" height="140"></embed>
+            </object>
+		  </div></td>
+        </tr>
+      </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td height="10" bgcolor="#4A0021"></td>
+        </tr>
+      </table>
+    </td>
+    <td width="131">　</td>
+  </tr>
+</table>
+<table width="1003" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="872" bgcolor="#4A0021">　</td>
+    <td width="131">　</td>
+  </tr>
+</table>
+<table width="1003" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="872" height="25" bgcolor="#4A0021"><div align="center"><a href="aboutus.asp">关于我们</a>　　 
+		　　 <a href="suit.asp">广告服务</a>　 　　　　<a href="lawyer.asp">免责声明</a>　　　　　<a href="job.asp">人才招聘</a> </div></td>
+    <td width="131">　</td>
+  </tr>
+</table>
+<table width="1003" height="8" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="872" height="5" bgcolor="#000000"></td>
+    <td width="131">　</td>
+  </tr>
+</table>
+<table width="1003" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="200" height="110" bgcolor="#4A0021"><div align="center">
+      <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="146" height="73">
+        <param name="movie" value="images/1.swf" />
+        <param name="quality" value="high" />
+        <param name="wmode" value="transparent" />
+        <embed src="images/1.swf" width="146" height="73" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" wmode="transparent"></embed>
+      </object>
+    </div></td>
+    <td bgcolor="#4A0021"><p class="STYLE10" onfocus="MM_preloadImages('images/bg_right1.jpg')">版权所有：世界名品网　Copyright 1996-2006 SJJP Corporation, All Rights Reserved
+        <br />
+        可用域名：<a href="http://www.sjmpl.com">www.sjmpl.com</a>　　<a href="http://www.sjmpjyw.com"><span class="a4">www.sjmpjyw.com</span></a>　　<a href="http://www.worldfamouswork.com"><span class="a4">www.worldfamouswork.com</span></a><br />
+         　　　　　<a href="http://www.sjmpl.com"><span class="a4">www.世界精品廊.com</span></a> 　<a href="http://www.sjmpl.com"><span class="a4">www.世界名品.com</span></a><br />
+      TEL:010-87623440 / 010-87620431 热线：13051273720 E-mail：<a href="mailto:sjmpl@163.com">sjmpl@163.com</a><br />
+    地址：北京市朝阳区紫芳路9号广顺园公寓3号楼301室&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+	<font color="#FFFFFF"><a target="_blank" href="http://www.miibeian.gov.cn">
+	京ICP备07019943号</a></font></p>
+    </td>
+    <td width="131">　</td>
+  </tr>
+</table>
+</body>
+</html>
+<script language="javascript" src="http://count39.51yes.com/click.aspx?id=398160160&logo=8"></script>

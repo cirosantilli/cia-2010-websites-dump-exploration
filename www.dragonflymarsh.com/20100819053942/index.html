@@ -1,0 +1,109 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+	<head>
+		<meta name="google-site-verification" content="Gg4GbYRLhJN9RyyVpGuw9bMSAPrz6VynNE0IF_Jl-sI" />
+ 		<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+  		<link rel="stylesheet" type="text/css" href="reset.css"/>
+  		<link rel="stylesheet" type="text/css" href="homestyle.css"/>
+  		<link rel="shortcut icon" href="/images/favicon.ico"/>
+  		<link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+		<script src="/static/js/prototype.js" type="text/javascript"></script>
+		<script src="/static/js/scriptaculous.js" type="text/javascript"></script>
+		<script type="text/javascript">
+			function toggleExposure(val) {
+				var current = $(val+'link').className;
+				if (current == 'linkexposed') {
+					unexpose(val);
+				} else {
+					expose(val);
+				}
+			}
+			function closeAll() {
+				$('about').hide(); $('aboutlink').className = 'linkunexposed';
+				$('contact').hide(); $('contactlink').className = 'linkunexposed';
+			}
+			function expose(val) {
+				closeAll();
+				$(val+'link').className = 'linkexposed';
+				Effect.SlideDown(val);
+			}
+			function unexpose(val) {
+				$(val+'link').className = 'linkunexposed';
+				Effect.SlideUp(val);
+			}
+		</script>
+  		<title>Mike Desjardins | Freelance Software Developer/Consultant in Portland, Maine</title>
+ 	</head>
+ 	<body>
+		<div class="main">
+     		<div class="coffee-stain">
+       			<img src="images/coffee-with-stain-400x400.png" 
+            		 alt=""
+            		 title=""/>
+     		</div>
+     		<div class="name">
+       			<img src="images/hello-new-600x180.jpg" 
+            	     alt="hello, i'm mike desjardins, i'm a software developer."
+            		 title="hello, i'm mike desjardins, i'm a software developer."/>
+     		</div>
+     		<div class="links">
+				<img class="napkin" src="images/napkin-4-600x600.gif" alt="" title=""/>
+				<a href="http://mikedesjardins.us/wordpress" class="linkunexposed">blog</a><br/>
+				<a href="http://cereslogic.com" class="linkunexposed">my company, ceres logic</a><br/>
+				<a id="aboutlink" onmouseover="this.style.cursor='pointer';" class="linkunexposed" onclick="toggleExposure('about');">about</a><br/>
+				<div id="about" class="popbox" style="display:none;">
+					<p class="popinfo">
+						<img src="/images/me-brown-shirt-photo-angle-172x171.png" alt="Self Photo" style="float:left;"/>
+						I'm a thirty-something father of two awesome kids who lives and works in the
+						coolest small city in the world: <a href="http://www.portlandmaine.com">
+						Portland, Maine, U.S.A.</a>  It would be the perfect city if the weather was 
+						better.  I hate winter. 
+						<br/><br/>
+						I still don't know what I want to be when I grow up. 
+						<br/><br/>
+						I love tinkering with software.  
+						<br/><br/>
+						I like traveling, but I don't get to do it as often as I'd like to.
+						<br/><br/>
+						I'm a fan of electronic music (particularly IDM), Boards of Canada
+						is one of my favorite artists.
+						<br/><br/>
+						When I'm not sitting at a computer, I like to play with my kids, garden, play some guitar
+						and bass, and do random home improvement projects.  I also am a fan of the 
+						<a href="http://www.redsox.com">Boston Red Sox</a> and 
+						<a href="www.patriots.com">New England Patriots</a>.
+						<br/><br/>
+						<a onmouseover="this.style.cursor='pointer';" onclick="unexpose('about');">(close)</a>
+					</p>
+				</div>
+				<a id="contactlink" onmouseover="this.style.cursor='pointer';" class="linkunexposed" onclick="toggleExposure('contact');">contact</a><br/>
+				<div id="contact" class="popbox" style="display:none;">
+					<p class="popinfo">
+						<img src="images/fotolia-russian-phone-blue-134x100.jpg" alt="Old Russian Phone Image" style="float:right;"/>
+						<b>e-mail:</b><br/> 
+						desjardinsmike [at] gmail [dot] com<br/><br/>
+						<b>AIM:</b><br/>
+						desjardinsmiked<br/><br/>
+						<b>Twitter:</b><br/>
+						<a href="http://twitter.com/mdesjardins">mdesjardins</a><br/><br/>
+						<b>Mobile:</b><br/>
+						+1 207.318.6661<br/><br/>
+						<b>LinkedIn:</b><br/>
+						<a href="http://www.linkedin.com/in/michaeldesjardins">http://www.linkedin.com/in/michaeldesjardins</a><br/><br/>
+						<a onmouseover="this.style.cursor='pointer';" onclick="unexpose('contact');">(close)</a>
+					</p>
+				</div>
+				<a href="http://mikedesjardins.us/projects.html" class="linkunexposed">projects</a><br/>
+				<a href="http://mikedesjardins.us/Mike-Desjardins-Resume-Feb-2010.pdf" class="linkunexposed">r&egrave;sum&egrave;</a><br/>
+				<!-- <span class="tiny">(Note: I'm not actively seeking employment right now)</span><br/>  -->
+				<br />
+				<span class="footer">
+					Copyright &copy; 2010 Mike Desjardins.  All Rights Reserved.<br/>
+					<a href="http://validator.w3.org/check?uri=referer">Valid XHTML 1.0 Strict</a>
+				</span>
+     		</div>
+   		</div>
+	</body>
+</html>

@@ -1,0 +1,1144 @@
+<link rel="stylesheet" type="text/css" href="css/Eastside.css" />
+<meta name="keywords" content="Acapella,Ascension,Authority,Baptism,Bible,Bible Class,Bible Reading,Bible Study,sermon, downloadable sermons, sermons available, Christian Belief, Wesley, Calvinism,Chrisitan,Christ,Christ the King,Christian Education,Christian Formation,Christian Religion,CD,Christianity,Church History,Church Music,Church of Christ,Church Tour,Christ's Church, Commandments,Community Service,Congregation,Cure,Deacons,Devotional,Devotions,Doctrine,Eastside, Maryville Eastside, Maryville Tennessee, Education,Elders,Evangelism,Evidences,Faith,Family,First Century,Free Sermons, Free, Forgiveness,Future,God,God's Word,Gospel,Grace,Heaven,History of Jesus Christ, Life of Christ, Holy Cross,Holy Spirit,Hope ,Hymns,Jesus,Jesus Christ,King James,Lectionary,Lectionary Preaching,Library,Lord,Lord's Day,Lord's Supper,Love,Luther,Maryville Church of Christ,Maryville COC,Maryville, Maryville TN,Maryville Evangelism,Ministers,Ministries,Missions,New King James,New Testament,Non-Denominational,Old Testament,Outreach,Pentacost ,Plan of Salvation,Pray,Prayer,Preaching,Prophecy,Reformed,Reign of Christ,Religion,Restoration,Restoration movement,Restoring the church ,Retreats,Salvation,Savior,Scripture,Sermons,Service,Sin,Sinful,Son of Man,Speak where the Bible speaks and be silent where the Bible is silent,Spiritual Direction,Spiritual Directors,Spirituality,Sunday,Teen Worship,Teens,Theology,Transfiguration,Trinity,Wednesday,Worship,Worship Schedules,Youth,Youth Bible Classes,Youth Ministry,Youth Worship,Message Board,Elders,Deacons,Church Family,Streaming Audio, streaming sermons">
+
+    <meta name="description" content="Welcome to the Eastside Church of Christ in Maryville, Tennessee! We hope you find our site informative and decide to visit us. Would you like a free CD of any available sermon? Go to the Sermons page.">
+
+    <title>Maryville Eastside Church of Christ</title>
+
+
+
+    <script language="JavaScript" src="js/menu.js"></script>
+
+    <script language="JavaScript" src="js/menu_items.js"></script>
+
+    <script language="JavaScript" src="js/menu_tpl.js"></script>
+
+    <script language="JavaScript" src="js/ajax.js"></script>
+
+   <script language="javascript">
+
+      function init() {
+      }      
+
+      function showLogin() {
+
+        document.getElementById('loginDiv').style.display = "block";
+
+        document.theForm.userid.focus();
+
+      }
+      function goToWebMail() {
+           window.open("http://eastsidecoc.net/webmail");
+      }
+	  function showBulletin() {
+		window.open("bulletin.pdf");
+	  }
+
+      function makeRequest(url) {
+
+
+
+        var http_request = false;
+
+
+
+        if (window.XMLHttpRequest) { // Mozilla, Safari,...
+
+            http_request = new XMLHttpRequest();
+
+            if (http_request.overrideMimeType) {
+
+                http_request.overrideMimeType('text/xml');
+
+                // See note below about this line
+
+            }
+
+        } else if (window.ActiveXObject) { // IE
+
+            try {
+
+                http_request = new ActiveXObject("Msxml2.XMLHTTP");
+
+            } catch (e) {
+
+                try {
+
+                    http_request = new ActiveXObject("Microsoft.XMLHTTP");
+
+                } catch (e) {}
+
+            }
+
+        }
+
+
+
+        if (!http_request) {
+
+            alert('Giving up :( Cannot create an XMLHTTP instance');
+
+            return false;
+
+        }
+
+        http_request.onreadystatechange = function() { alertContents(http_request); };
+
+        http_request.open('GET', url, true);
+
+        http_request.send(null);
+
+
+
+    }
+
+
+
+    function alertContents(http_request) {
+
+
+
+        if (http_request.readyState == 4) {
+
+            if (http_request.status == 200) {                
+
+                if (http_request.responseText == "1") {
+
+                    document.theForm.action = "MembersArea?userName=" + document.theForm.userid.value;
+
+                    document.theForm.submit();
+
+                }else {
+
+                    alert("Username and/or Password invalid. Please try again.");
+
+                    document.theForm.pwd.focus();                    
+
+                }
+
+            } else {
+
+                alert('There was a problem with the request.');
+
+            }
+
+        }
+
+
+
+    }
+
+      function validateLogin() {
+
+          var url = "LoginAuthentication?username=" + document.theForm.userid.value + "&password=" + document.theForm.pwd.value;                            
+
+          makeRequest(url);
+
+      }
+
+   </script>
+<html>
+<table>
+<tr>
+<td>
+<img src="/images/ChurchBuilding.jpg" width="290" height="120"/>
+</td>
+<td align="left">
+<img src="/images/Eastside_title.gif" width="620" height="60"/>
+<img src="/images/Eastside_titlepics.jpg" width="620" height="60"/>
+</td>
+</tr>
+<tr colspan="2">
+<td  colspan="2" align="center" width="100%" class="Heading1">
+<b>2543 Sevierville Road &nbsp;&nbsp; Maryville, TN &nbsp; 37804</b>
+</td>
+</tr>
+</table>
+
+<table >
+<tr>
+<td valign="top">
+<table align="left" valign="top" background="/images/Eastside_sidemenu.gif" height="535" width="120">
+<tr>
+<td valign="top" >
+<a href="Welcome"><img border="0" src="/images/Eastside_Home_button.jpg"></a><br><br>
+<a href="Elders"><img border="0" src="/images/Eastside_Elders_button.jpg"></a><br><br>
+<a href="Deacons"><img border="0" src="/images/Eastside_Deacons_button.jpg"></a><br><br>
+<a href="Preacher"><img border="0" src="/images/Eastside_Minister_button.jpg"></a><br><br>
+<a href="Links"><img border="0" src="/images/Eastside_Links_button.jpg"></a><br><br>
+<a href="SermonList"><img border="0" src="/images/Eastside_Sermons_button.jpg"></a><br><br>
+<a href="WhatWeBelieve"><img border="0" src="/images/Eastside_AboutUs_button.jpg"></a><br><br>
+</td>
+</tr>
+<tr>
+<td>
+<b>Events Calendar</b><br>
+<a href="http://www.eastsidecoc.net/calendar/index.php"><img border="0" src="/images/clock_alarm.jpg"></a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="top">
+<table>
+<tr>
+<td width="600" align="center">
+<img src="/images/Eastside_horizontal_bar.jpg" width="745" height="12"/>
+</td>
+</tr>
+</td>
+<td width="800">
+<span></span>
+<script language="javascript"> 
+function startSermon(filename, sermon) {        document.theForm.sermonName.value = sermon;        document.theForm.fileName.value = filename;        document.theForm.action="Sermons";        document.theForm.submit();    }	
+function loadSelection(ele) {	    
+hideMe("2006");		
+hideMe("2007"); 
+hideMe("2008"); 
+hideMe("2009");	
+hideMe("2010");	
+var srcElement = document.getElementById(ele);				
+srcElement.style.display = 'block';			
+}		
+
+function hideMe(ele) {		var srcElement = document.getElementById(ele);		srcElement.style.display = 'none';	}
+	function init() {document.theForm.archives.selectedIndex = 0;	}</script>
+<form name="theForm">
+<div align="left"><input name="fileName" value="" type="hidden" /><input name="sermonName" value="" type="hidden" /></div>
+<table>
+<tbody>
+<tr>
+<td>
+<div align="left"></div>
+<table>	
+<tbody>
+<tr>		
+<th class="NormalText" align="center">
+<div align="left">Click the title to listen to a sermon or 'Right Click' the 'download' link to download the file</div>
+<div id="2006" style="display: none">
+<table class="NormalText" width="100%" align="center" height="300">
+<tbody>
+<tr>
+<td><a href="javascript:startSermon('20060507AM.m3u', 'Music In The Church (4/30/2006)')" title="Click to listen">4/30/2006 Music In The Church</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Music_In_The_Church_4-30-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060430AM.m3u', 'Commitment To Christ (5/7/2006)')" title="Click to listen">5/07/2006 Commitment To Christ</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Commitment_To_Christ_5-7-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060507PM.m3u', 'Vengeance Of God (5/7/2006)')" title="Click to listen">5/07/2006 Vengeance Of God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Vengence_Of_God_5-7-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060514AM.m3u', 'Mothers (5/14/2006)')" title="Click to listen">5/14/2006 Mothers</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Mothers_5-14-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060514PM.m3u', 'Vengeance Of God II(5/14/2006)')" title="Click to listen">5/14/2006 Vengeance Of God II</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Vengeance_Of_God_II_5-14-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060521AM.m3u', 'Engaged In Battle (5/21/2006)')" title="Click to listen">5/21/2006 Engaged In Battle</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Engaged_In_Battle_5-21-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060521PM.m3u', 'Fear In Parenting (5/21/2006)')" title="Click to listen">5/21/2006 Fear In Parenting</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Fear_In_Parenting_5-21-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060528AM.m3u', 'God Is Calling - Darryl Tripp (5/28/2006)')" title="Click to listen">5/28/2006 God Is Calling - Darryl Tripp</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/God_Is_Calling_5-28-06_AM_Darryl_Tripp.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060528PM.m3u', 'Ordinary vs Extraordinary (5/28/2006)')" title="Click to listen">5/28/2006 Ordinary vs Extraordinary</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Ordinary_vs_Extraordinary_5-28-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060604AM.m3u', 'Falling From Grace (6/04/2006)')" title="Click to listen">6/04/2006 Falling From Grace</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Falling_From_Grace_6-04-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060604PM.m3u', 'The DaVinci Code (6/04/2006)')" title="Click to listen">6/04/2006 The DaVinci Code</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Davinci_Code_1_6-04-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060611AM.m3u', 'Lessons Learned From Elijah (6/11/2006)')" title="Click to listen">6/11/2006 Lessons Learned From Elijah</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Lessons_Learned_From_Elijah_6-11-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060611PM.m3u', 'Supreme Beatitudes (6/11/2006)')" title="Click to listen">6/11/2006 Supreme Beatitudes</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Supreme_Beattitudes_6-11-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060618AM.m3u', '6/18/2006 Be Strong and Courageous')" title="Click to listen">6/18/2006 Be Strong and Courageous</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Be_Strong_and_Courageous_6-18-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060618PM.m3u', 'VBS - Solomon The Wisest King - Steve Riley (6/18/2006)')" title="Click to listen">6/18/2006 VBS - Solomon The Wisest King - Steve Riley</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/VBS_Solomon_The_Wisest_King_6-18-06_Steve_Riley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060619PM.m3u', 'VBS - Hezekiah The Loyal King - Tim Forlines (6/19/2006)')" title="Click to listen">6/19/2006 VBS - Hezekiah The Loyal King - Tim Forlines</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/VBS_Hezekia_The_Loyal_King_6-19-06_Tim_Forlines.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060620PM.m3u', 'VBS - Nebuchadnezzar The Mightiest King - Jeoff Mabe (6/20/2006)')" title="Click to listen">6/20/2006 VBS - Nebuchadnezzar The Mightiest KingJeoff Mabe</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/VBS_Nebuchadnezzar_The_Mightiest_King_6-20-06_Jeoff_Mabe.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060621PM.m3u', 'VBS - King of Kings - Charles Brown (6/21/2006)')" title="Click to listen">6/21/2006 VBS - King of Kings - Charles Brown</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/VBS_King_of_Kings_6-21-06_Charles_Brown.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060625AM.m3u', 'Faith To Conquer (6/25/2006)')" title="Click to listen">6/25/2006 Faith To Conquer</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Faith_To_Conquer_6-25-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060625PM.m3u', 'The DaVinci Code 2 (6/25/2006)')" title="Click to listen">6/25/2006 The DaVinci Code 2</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Davinci_Code2_6-25-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060702AM.m3u', 'Christ In You; Hope Of Glory - Matt Amos (7/02/2006)')" title="Click to listen">7/02/2006 Christ In You; Hope Of Glory - Matt Amos</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Christ_In_You_The_Hope_Of_Glory_7-02-06_AM_Matt_Amos.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060702PM.m3u', 'What Was Brought To The Samaritans - Friday Okure (7/16/2006)')" title="Click to listen">7/02/2006 What Was Brought To The Samaritans - Friday Okure</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/What_Was_Brought_To_The_Samaritans_Friday_Okure_07-02-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060709AM.m3u', 'Doubting Thomas (7/09/2006)')" title="Click to listen">7/09/2006 Doubting Thomas</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Doubting_Thomas_7-09-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060709PM.m3u', 'The Power Of The Apostles (7/09/2006)')" title="Click to listen">7/09/2006 The Power Of The Apostles</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Power_Of_The_Apostles_7-09-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060716AM.m3u', 'The Right Spirit (7/16/2006)')" title="Click to listen">7/16/2006 The Right Spirit</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/A_Right_Spirit_7-16-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060716PM.m3u', 'The Apostle Peter (7/16/2006)')" title="Click to listen">7/16/2006 The Apostle Peter</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Apostle_Peter_07-16-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20060723AM.m3u', 'The Power of Prayer (7/23/2006)')" title="Click to listen">7/23/2006 The Power of Prayer</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Power_Of_Prayer_07-23-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20060723PM.m3u', 'The Apostle John (7/23/2006)')" title="Click to listen">7/23/2006 The Apostle John</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Apostle_John_07-23-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20060730AM.m3u', 'Write It On Your Heart (7/30/2006)')" title="Click to listen">7/30/2006 Write It On Your Heart</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Write_It_On_Your_Heart_07-30-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060806AM.m3u', 'Who Is Jesus? (08/06/2006)')" title="Click to listen">8/06/2006 Who Is Jesus?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Who_Is_Jesus_08-06-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20060806PM.m3u', 'Conflict In The Middle East (1 of 4) (08/06/2006)')" title="Click to listen">8/06/2006 Conflict In the Middle East (1 of 4)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Conflict_In_The_Middle_East_1_08-06-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20060813AM.m3u', 'Faith In God (08/13/2006)')" title="Click to listen">8/13/2006 Faith In God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Faith_In_God_08-13-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20060813PM.m3u', 'Conflict In The Middle East (2 of 4) (08/13/2006)')" title="Click to listen">8/13/2006 Conflict In the Middle East (2 of 4)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Conflict_In_The_Middle_East_2_08-13-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20060820AM.m3u', 'Jesus Is the Water of Life (08/20/2006)')" title="Click to listen">8/20/2006 Jesus Is the Water of Life</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Jesus_Is_The_Water_Of_Life_08-20-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060820PM.m3u', 'Conflict In The Middle East (3 of 4) (08/20/2006)')" title="Click to listen">8/20/2006 Conflict In The Middle East (3 of 4)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Conflict_In_The_Middle_East_3_08-20-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060827AM.m3u', 'Do You Worship In Vain? (08/27/2006)')" title="Click to listen">8/27/2006 Do You Worship In Vain?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Do_You_Worship_In_Vain_08-27-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060903AM.m3u', 'Sin (09/03/2006)')" title="Click to listen">9/03/2006 Sin</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Sin_09-03-2006_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060903PM.m3u', 'Conflict In The Middle East (4 of 4) (09/03/2006)')" title="Click to listen">9/03/2006 Conflict In The Middle East (4 of 4)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Conflict_In_The_Middle_East_4_09-03-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060910AM.m3u', 'A Gift From God (09/10/2006)')" title="Click to listen">9/10/2006 A Gift From God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/A_Gift_From_God_09-10-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060910PM.m3u', 'The Thousand Year Reign (1 of 4) (09/10/2006)')" title="Click to listen">9/10/2006 The Thousand Year Reign (1 of 4)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Thousand_Year_Reign_1_09-10-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060917AM.m3u', 'Living Separate From The World (09/17/2006)')" title="Click to listen">9/17/2006 Living Separate From The World</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Living_Separate_From_The_World_09-17-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060917PM.m3u', 'The Thousand Year Reign (2 of 4) (09/17/2006)')" title="Click to listen">9/17/2006 The Thousand Year Reign (2 of 4)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Thousand_Year_Reign_2_09-17-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060924AM.m3u', 'Dare To Be A Daniel - Jeff Arnett (09/24/2006)')" title="Click to listen">9/24/2006 Dare To Be A Daniel - Jeff Arnett</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Dare_To_Be_A_Daniel_Jeff_Arnett_09-24-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20060924PM.m3u', 'Who Believes In Hell Anymore? - Daniel Hayes (09/24/2006)')" title="Click to listen">9/24/2006 Who Believes In Hell Anymore? - Daniel Hayes</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Who_Believes_In_Hell_Anymore_Daniel_Hayes_09-24-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20061001AM.m3u', 'Who Is God? (1 of 3) (10-01-2006)')" title="Click to listen">10/01/2006 Who Is God? (1 of 3)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Who_Is_God_1_10-01-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20061001PM.m3u', 'The Thousand Year Reign (3 of 4) (10/01/2006)')" title="Click to listen">10/01/2006 The Thousand Year Reign (3 of 4)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Thousand_Year_Reign_3_10-01-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20061008AM.m3u', 'Who Is God? (2 of 3) (10-08-2006)')" title="Click to listen">10/08/2006 Who Is God? (2 of 3)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Who_Is_God_2_10-08-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061015AM.m3u', 'Who Is God? (3 of 4) (10-15-2006)')" title="Click to listen">10/15/2006 Who Is God? (3 of 4)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Who_Is_God_3_10-15-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061015PM.m3u', 'The Angel Of The Lord (10-15-2006)')" title="Click to listen">10/15/2006 The Angel Of The Lord</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Angel_Of_The_Lord_10-15-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061022AM.m3u', 'Who Is God? (4 of 4) (10-22-2006)')" title="Click to listen">10/22/2006 Who is God? (4 of 4)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Who_Is_God_4_10-22-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061022PM.m3u', 'Successful In Christ (10-22-2006)')" title="Click to listen">10/22/2006 Successful In Christ</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Successful_In_Christ_10-22-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061029AM.m3u', 'God Will Restore Your Soul (10-29-2006)')" title="Click to listen">10/29/2006 God Will Restore Your Soul</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/God_Will_Restore_Your_Soul_10-29-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061105AM.m3u', 'Fear God (11-05-2006)')" title="Click to listen">11/05/2006 Fear God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Fear_God_11-05-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061105PM.m3u', 'Do You Love The World? (11-05-2006)')" title="Click to listen">11/05/2006 Do You Love The World?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Do_You_Love_The_World_11-05-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061112AM.m3u', 'Trust And Obey (11-12-2006)')" title="Click to listen">11/12/2006 Trust And Obey</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Trust_And_Obey_11-12-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061112PM.m3u', 'Stumbling Block Or Stepping Stone (11-12-2006)')" title="Click to listen">11/12/2006 Stumbling Block Or Stepping Stone</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Stumbling_Block_Or_Stepping_Stone_11-12-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061119AM.m3u', 'Choose To Be Adopted (11-19-2006)')" title="Click to listen">11/19/2006 Choose To Be Adopted</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Choose_To_Be_Adopted_11-19-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061119PM.m3u', 'The Mount Of Transfiguration (11-19-2006)')" title="Click to listen">11/19/2006 The Mount Of Transfiguration</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Mount_Of_Transfiguration_11-19-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061126AM.m3u', 'The Strength Of Character (11-26-2006)')" title="Click to listen">11/26/2006 The Strength Of Character</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Strength_Of_Character_11-26-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061126PM.m3u', 'She Did What She Could (11-26-2006)')" title="Click to listen">11/26/2006 She Did What She Could</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/She_Did_What_She_Could_11-26-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061203AM.m3u', 'Let Your light Shine (12-03-2006)')" title="Click to listen">12/03/2006 Let Your Light Shine</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Let_Your_Light_Shine_12-03-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061203PM.m3u', 'Trusting In Shadows (12-03-2006)')" title="Click to listen">12/03/2006 Trusting In Shadows</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Trusting_In_Shadows_12-03-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061210AM.m3u', 'Is God To Blame? (12-10-2006)')" title="Click to listen">12/10/2006 Is God To Blame?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Is_God_To_Blame_12-10-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061210PM.m3u', 'The Flesh Is Weak (12-10-2006)')" title="Click to listen">12/10/2006 The Flesh Is Weak</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Flesh_Is_Weak_12-10-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20061217AM.m3u', 'Binding Holidays (12-17-2006)')" title="Click to listen">12/17/2006 Binding Holidays</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Binding_Holidays_12-17-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20061224AM.m3u', 'Walk Worthy Of The Calling (12-24-2006)')" title="Click to listen">12/24/2006 Walk Worthy Of The Calling</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Walk_Worthy_Of_The_Calling_12-24-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20061231AM.m3u', 'Time And Eternity (12-31-2006)')" title="Click to listen">12/31/2006 Time And Eternity</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Time_And_Eternity_12-31-06_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20061231PM.m3u', 'Romans (Part 1) What Does God Want From Me (12-31-2006)')" title="Click to listen">12/31/2006 Romans (Part 1) What Does God Want From Me</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Romans_1_What_Does_God_Want_From_Me_12-31-06_PM.mp3" title="Right Click to save file">download</a></td>    </tr></tbody></table></div>
+<div id="2007" style="display: none">
+<table class="NormalText" width="100%" align="center" height="300">		
+<tbody>
+<tr>
+<td><a href="javascript:startSermon('20070107AM.m3u', 'Do What You Can (01-07-2007)')" title="Click to listen">01/07/2007 Do What You Can</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Do_What_You_Can_01-07-07_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070107PM.m3u', 'Romans (Part 2) Fear God (01-07-2007)')" title="Click to listen">01/07/2007 Romans (Part 2) Fear God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Romans_2_Fear_God_01-07-07_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070114AM.m3u', 'Maintaining A Faithful Ministry (01-14-2007)')" title="Click to listen">01/14/2007 Maintaining A Faithful Ministry</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Maintaining_A_Faithful_Ministry_01-14-07_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070114PM.m3u', 'Romans (Part 3) Christ Or The Law (01-14-2007)')" title="Click to listen">01/14/2007 Romans (Part 3) Christ Or The Law</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Romans_3_Christ_Or_The_Law_01-14-07_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070121AM.m3u', 'The Grace Of God (01-21-2007)')" title="Click to listen">01/21/2007 The Grace Of God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/The_Grace_Of_God_01-22-07_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070121PM.m3u', 'Romans (Part 4) Faith Or Works (01-21-2007)')" title="Click to listen">01/21/2007 Romans (Part 4) Faith Or Works</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Romans_4_Faith_Or_Works_01-22-07_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070128AM.m3u', 'Put Your Focus On God (01-28-2007)')" title="Click to listen">01/28/2007 Put Your Focus On God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Put_Your_Focus_On_God_1-28-07_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070128PM.m3u', 'Romans (Part 5) Death In Adam, Life In Christ (01-28-2007)')" title="Click to listen">01/28/2007 Romans (Part 5) Death In Adam, Life In Christ</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Romans_5_Death_In_Adam,_Life_In_Christ_1-28-07_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070204AM.m3u', 'God Determines Law (02-04-2007)')" title="Click to listen">02/04/2007 God Determines Law</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/God_Determines_Law_2-04-07_AM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070204PM.m3u', 'Romans (Part 6) Dead To Sin (02-04-2007)')" title="Click to listen">02/04/2007 Romans (Part 6) Dead To Sin</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Romans_6_Dead_To_Sin_2-04-07_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070211AM.m3u', 'The Love Of God (02-11-2007)')" title="Click to listen">02/11/2007 The Love Of God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Love_Of_God_02-11-2007_AM.mp3" title="Right Click to save file">download</a></td>    </tr>		
+<tr>
+<td><a href="javascript:startSermon('20070211PM.m3u', 'Romans (Part 7) Free From The Law (02-11-2007)')" title="Click to listen">02/11/2007 Romans (Part 7) Free From The Law</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Romans_7_Free_From_The_Law_02-11-2007_PM.mp3" title="Right Click to save file">download</a></td>    </tr>		
+<tr>
+<td><a href="javascript:startSermon('20070218AM.m3u', 'Holy Spirit (Part 1) (02-18-2007)')" title="Click to listen">02/18/2007 Holy Spirit (Part 1) </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-18-2007_AM_Holy_Spirit_1.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070218PM.m3u', 'Romans (Part 8) (02-18-2007)')" title="Click to listen">02/18/2007 Romans (Part 8) </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Romans_8_02-18-2007_PM.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070225AM.m3u', 'Holy Spirit (Part 2) (02-25-2007)')" title="Click to listen">02/25/2007 Holy Spirit (Part 2) </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-25-2007_AM_Holy_Spirit_2.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070225PM.m3u', 'Romans 8 (Part 2) (02-25-2007)')" title="Click to listen">02/25/2007 Romans 8 (Part 2) </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-25-2007_PM_Romans_8_2.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070304AM.m3u', 'The Greatest Book (03-04-2007)')" title="Click to listen">03/04/2007 The Greatest Book </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-04-2007_AM_The_Greatest_Book.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070304PM.m3u', 'Holy Spirit (Part 3) (03-04-2007)')" title="Click to listen">03/04/2007 Holy Spirit (Part 3) </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-04-2007_PM_Holy_Spirit_3.mp3" title="Right Click to save file">download</a></td>    </tr>		
+<tr>
+<td><a href="javascript:startSermon('20070311AM.m3u', 'In The Beginning God... (03-11-2007)')" title="Click to listen">03/11/2007 In The Beginning God... </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-11-2007_AM_In_The_Beginning_God.mp3" title="Right Click to save file">download</a></td>    </tr>		
+<tr>
+<td><a href="javascript:startSermon('20070311PM.m3u', 'Romans 9 (03-11-2007)')" title="Click to listen">03/11/2007 Romans 9 </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-11-2007_PM_Romans_9.mp3" title="Right Click to save file">download</a></td>    </tr>			
+<tr>
+<td><a href="javascript:startSermon('20070318AM.m3u', 'Holy Spirit (Part 4) (03-18-2007)')" title="Click to listen">03/18/2007 Holy Spirit (Part 4) </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-18-2007_AM_Holy_Spirit_4.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070318PM.m3u', 'Romans 10 (03-18-2007)')" title="Click to listen">03/18/2007 Romans 10 </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-18-2007_PM_Romans_10.mp3" title="Right Click to save file">download</a></td>    </tr>		
+<tr>
+<td><a href="javascript:startSermon('20070325AM.m3u', 'Walking In The Light (03-25-2007)')" title="Click to listen">03/25/2007 Walking In the Light </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-25-2007_AM_Walking_in_the_Light.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070325PM.m3u', 'Romans 11 (03-25-2007)')" title="Click to listen">03/25/2007 Romans 11 </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-25-2007_PM_Romans_11.mp3" title="Right Click to save file">download</a></td>    </tr>	
+<tr>
+<td><a href="javascript:startSermon('20070401AM.m3u', 'God Gives Warning (04-01-2007)')" title="Click to listen">04/01/2007 God Gives Warning </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-01-2007_AM_God_Gives_Warning.mp3" title="Right Click to save file">download</a></td>    </tr> 	
+<tr>
+<td><a href="javascript:startSermon('20070401PM.m3u', 'Romans 12 (04-01-2007)')" title="Click to listen">04/01/2007 Romans 12 </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-01-2007_PM_Romans_12.mp3" title="Right Click to save file">download</a></td>	</tr>
+<tr>	</tr>
+<tr>
+<td><a href="javascript:startSermon('20070408AM.m3u', 'Raising Lazarus (04-08-2007)')" title="Click to listen">04/08/2007 Raising Lazarus </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-08-2007_AM_Raising_Lazarus.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070408PM.m3u', 'Romans 13 - Government (04-08-2007)')" title="Click to listen">04/08/2007 Romans 13 - Government </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-08-2007_PM_Romans_13-Government.mp3" title="Right Click to save file">download</a></td>    </tr>		
+<tr>
+<td><a href="javascript:startSermon('20070415AM.m3u', 'Prayer (04-15-2007)')" title="Click to listen">04/15/2007 Prayer </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-15-2007_AM_Prayer.mp3" title="Right Click to save file">download</a></td>    </tr>		
+<tr>
+<td><a href="javascript:startSermon('20070415PM.m3u', 'Romans 14 (04-15-2007)')" title="Click to listen">04/15/2007 Romans 14 </a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-15-2007_PM_Romans_14.mp3" title="Right Click to save file">download</a></td>    </tr>		
+<tr>
+<td><a href="javascript:startSermon('20070422AM.m3u', 'The Providence of God (04-22-2007)')" title="Click to listen">04/22/2007 The Providence of God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-22-2007_AM_The_Providence_of_God.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070422PM.m3u', 'Romans 15 (04-22-2007)')" title="Click to listen">04/22/2007 Romans 15</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-22-2007_PM_Romans_15.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070429AM.m3u', 'Our Human condition (04-29-2007)')" title="Click to listen">04/29/2007 Our Human Condition</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-29-2007_AM_Our_Human_Condition.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070429PM.m3u', 'Romans 16 - False Doctrines (04-29-2007)')" title="Click to listen">04/29/2007 Romans 16 - False Doctrines</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-29-2007_PM_Romans_16-False_Doctrines.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070506AM.m3u', 'The Providence of God in Joseph - Gary Hampton (05-06-2007)')" title="Click to listen">05/06/2007 The Providence of God in Joseph - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-06-2007_AM_The_Providence_of_God_in_Joseph_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070506PM.m3u', 'How God Answeres Prayers - Gary Hampton (05-06-2007)')" title="Click to listen">05/06/2007 How God Answers Prayers - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-06-2007_PM_How_God_Answers_Prayer_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070507PM.m3u', 'God Rules in the Kingdom of Men - Gary Hampton (05-07-2007)')" title="Click to listen">05/07/2007 God Rules in the Kingdom of Men - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-07-2007_PM_God_Rules_in_the_Kingdom_of_Men_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070508PM.m3u', 'Why God Answered Elijahs Prayer - Gary Hampton (05-08-2007)')" title="Click to listen">05/08/2007 Why God Answered Elijah's Prayer - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-08-2007_PM_Why_God_Answered_Elijahs_Prayer_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070509PM.m3u', 'Killing Giants - Gary Hampton (05-09-2007)')" title="Click to listen">05/09/2007 Killing Giants - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-09-2007_PM_Killing_Giants_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070513AM.m3u', 'The Influence of a Godly Mother (05-13-2007)')" title="Click to listen">05/13/2007 The Influence of a Godly Mother</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-13-2007_AM_Influence_of_a_Godly_Mother.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070513PM.m3u', 'Womens Roles (05-13-2007)')" title="Click to listen">05/13/2007 Women's Roles</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-13-2007_PM_Womens_Roles.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070520AM.m3u', 'Walking Away From God (05-20-2007)')" title="Click to listen">05/20/2007 Walking Away From God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-20-2007_AM_Walking_Away_From_God.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070520PM.m3u', 'Youth (05-20-2007)')" title="Click to listen">05/20/2007 Youth</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-20-2007_PM_Youth.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070527AM.m3u', 'Following Jesus in Submission - Ken Hicks (05-27-2007)')" title="Click to listen">05/27/2007 Following Jesus in Submission - Ken Hicks</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-27-2007_AM_Following_Jesus_in_Submission_-_Ken_Hicks.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070527PM.m3u', 'Prayer, a Matter of First Priority - Ken Hicks (05-27-2007)')" title="Click to listen">05/27/2007 Prayer, a Matter of Frist Priority - Ken Hicks</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-27-2007_PM_Prayer_-_A_Matter_of_1st_Priority_-_Ken_Hicks.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070603AM.m3u', 'First, Love God (06-03-2007)')" title="Click to listen">06/03/2007 First, Love God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-03-2007_AM_First,_Love_God.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070603PM.m3u', 'The Word and The Light (06-03-2007)')" title="Click to listen">06/03/2007 The Word and The Light</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-03-2007_PM_The_Word_and_The_Light.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070610AM.m3u', 'First, Love God (06-10-2007)')" title="Click to listen">06/10/2007 Slave to Sin</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-10-2007_AM_Slave_to_Sin.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070610PM.m3u', 'Born of a Virgin (06-10-2007)')" title="Click to listen">06/10/2007 Born of a Virgin</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-10-2007_PM_Born_of_a_Virgin.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070617AM.m3u', 'A Fathers Love (06-17-2007)')" title="Click to listen">06/17/2007 A Fathers Love</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-17-2007_AM_A_Fathers_Love.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070617PM.m3u', 'Luke 2:52 (06-17-2007)')" title="Click to listen">06/17/2007 Luke 2:52</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-17-2007_PM_Luke_2_52.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070624AM.m3u', 'Listen to Jesus (06-24-2007)')" title="Click to listen">06/24/2007 Listen to Jesus</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-24-2007_AM_Listen_to_Jesus.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070624PM.m3u', 'The Mount of Transfiguration (06-24-2007)')" title="Click to listen">06/24/2007 The Mount of Transfiguration</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-24-2007_PM_The_Mount_of_Transfiguration.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070701AM.m3u', 'Whatever Became of Sin - Royal Fontenette (07-01-2007)')" title="Click to listen">07/01/2007 Whatever Became of Sin - Royal Fontenette</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-01-2007_AM_Whatever_Became_of_Sin_-_Royal_Fontenette.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070701PM.m3u', 'The Advantages of Being Faithful - Royal Fontenette (07-01-2007)')" title="Click to listen">07/01/2007 The Advantages of Being Faithful - Royal Fontenette</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-01-2007_PM_The_Advantages_of_Being_Faithful_-_Royal_Fontenette.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070708AM.m3u', 'The Benefits of Sacrifice (07-08-2007 AM)')" title="Click to listen">07/08/2007 The Benefits of Sacrifice</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-08-2007_AM_The_Benefits_of_Sacrafice.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070708PM.m3u', 'The Truth About Freedom (07-08-2007 PM)')" title="Click to listen">07/08/2007 The Truth About Freedom</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-08-2007_PM_The_Truth_About_Freedom.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070715AM.m3u', 'The Widows Mites (07-15-2007 AM)')" title="Click to listen">07/15/2007 The Widow's Mites</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-15-2007_AM_The_Widows_Mites.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070716PM.m3u', 'VBS - Luke 7:36 - Tom Miller (07-16-2007 PM)')" title="Click to listen">07/16/2007 VBS - Luke 7:36 - Tom Miller</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-16-2007_VBS_-_Luke_7-36_-_Tom_Miller.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070717PM.m3u', 'VBS - The Greatness Of A Humble Heart - Dan Chambers (07-17-2007 PM)')" title="Click to listen">07/17/2007 VBS - The Greatness Of A Humble Heart - Dan Chambers</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-17-2007_VBS_-_The_Greatness_of_a_Humble_Heart_-_Dan_Chambers.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070718PM.m3u', 'VBS - Humility - James Meadows (07-18-2007 PM)')" title="Click to listen">07/18/2007 VBS - Humility - James Meadows</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-18-2007_VBS_-_Humility_-_James_Meadows.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070729AM.m3u', 'Pour Out Your Cup - David Powell (07-29-2007 AM)')" title="Click to listen">07/29/2007 Pour Out Your Cup - David Powell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-29-2007_AM_Pour_Out_Your_Cup_-_David_Powell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070729PM.m3u', 'Becoming All Things To All Men - Gary Hampton (07-29-2007 PM)')" title="Click to listen">07/29/2007 Becoming All Things To All Men - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-29-2007_PM_Becoming_All_Things_to_All_Men_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070805AM.m3u', 'Gods Glorious Spokesmen - Gary Hampton (08-05-2007 AM)')" title="Click to listen">08/05/2007 God's Glorious Spokesmen - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-05-2007_AM_Gods_Glorious_Spokesmen_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070805PM.m3u', 'Motivations To Faithfulness - Gary Hampton (08-05-2007 PM)')" title="Click to listen">08/05/2007 Motivations To Faithfulness - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-05-2007_PM_Motivations_to_Faithfulness_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070812AM.m3u', 'Beloved Brethren - Dean Buchanan (08-12-2007 AM)')" title="Click to listen">08/12/2007 Beloved Brethren - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-12-2007_AM_Beloved_Brethren_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070812PM.m3u', 'God Has Revealed Himself - Dean Buchanan (08-12-2007 PM)')" title="Click to listen">08/12/2007 God Has Revealed Himself - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-12-2007_PM_God_Has_Revealed_Himself_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070819AM.m3u', 'Made A Little Lower Than The Angels - Gary Hampton (08-19-2007 AM)')" title="Click to listen">08/19/2007 Made A Little Lower Than The Angels - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-19-2007_AM_Made_a_Little_Lower_Than_The_Angels_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070819PM.m3u', 'They Sought A Homeland - Gary Hampton (08-19-2007 PM)')" title="Click to listen">08/19/2007 They Sought A Homeland - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-19-2007_PM_They_Sought_a_Homeland_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070826AM.m3u', 'Mary Annoints Jesus (08-26-2007 AM)')" title="Click to listen">08/26/2007 Mary Annoints Jesus</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-26-2007_AM_Mary_Annoints_Jesus.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070826PM.m3u', 'Do Not Lose Heart (08-26-2007 PM)')" title="Click to listen">08/26/2007 Do Not Lose Heart</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-26-2007_PM_Do_Not_Lose_Heart.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070902AM.m3u', 'Blood In Forgiveness (09-02-2007 AM)')" title="Click to listen">09/02/2007 Blood In Forgiveness</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-02-2007_AM_Blood_in_Forgiveness.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070902PM.m3u', 'Sincere Faith (09-02-2007 PM)')" title="Click to listen">09/02/2007 Sincere Faith</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-02-2007_PM_Sincere_Faith.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070909AM.m3u', 'The Devil - Part 1 (09-09-2007 AM)')" title="Click to listen">09/09/2007 The Devil - Part 1</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-09-2007_AM_The_Devil_pt1.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070909PM.m3u', 'The Devil - Part 2 (09-09-2007 PM)')" title="Click to listen">09/09/2007 The Devil - Part 2</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-09-2007_PM_The_Devil_pt2.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070916AM.m3u', 'The Devil - Part 3 (09-16-2007 AM)')" title="Click to listen">09/16/2007 The Devil - Part 3</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-16-2007_AM_The_Devil_pt3.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070916PM.m3u', 'The Devil - Part 4 (09-16-2007 PM)')" title="Click to listen">09/16/2007 The Devil - Part 4</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-16-2007_PM_The_Devil_pt4.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070923AM.m3u', 'The Sin Of Cain (09-23-2007 AM)')" title="Click to listen">09/23/2007 The Sin Of Cain</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-23-2007_AM_Sin_of_Cain.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070923PM.m3u', 'Demons (09-23-2007 PM)')" title="Click to listen">09/23/2007 Demons</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-23-2007_PM_Demons.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070930AM.m3u', 'Teaching Our Children (09-30-2007 AM)')" title="Click to listen">09/30/2007 Teaching Our Children</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-30-2007_AM_Teaching_Our_Children.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20070930PM.m3u', 'The Lords Business - Part 1 (09-30-2007 PM)')" title="Click to listen">09/30/2007 The Lord's Business - Part 1</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-30-2007_PM_The_Lords_Business_1.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071007AM.m3u', 'The Allure Of Sin (10-07-2007 AM)')" title="Click to listen">10/07/2007 The Allure Of Sin</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-07-2007_AM_Allure_of_Sin.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071007PM.m3u', 'The Whole Armor Of God (10-07-2007 PM)')" title="Click to listen">10/07/2007 The Whole Armor Of God</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-07-2007_PM_The_Whole_Armor_of_God.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071014AM.m3u', 'Trujillo, Honduras Christian School - Thad Bartlett (10-14-2007 AM)')" title="Click to listen">10/14/2007 Trujillo, Honduras Christian School - Thad Bartlett</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-14-2007_AM_Trujillo_Christian_School_-_Thad.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071014PM.m3u', 'A Weary Christian (10-14-2007 PM)')" title="Click to listen">10/14/2007 A Weary Christian</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-14-2007_PM_A_Weary_Christian_-_Matt_Amos.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071021AM.m3u', 'Sacrifice, Service, and Salvation (10-21-2007 AM)')" title="Click to listen">10/21/2007 Sacrifice, Service, and Salvation</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-21-2007_AM_Sacrafice_Service_and_Salvation.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071021PM.m3u', 'The Lords Business - Part 2 (10-21-2007 PM)')" title="Click to listen">10/21/2007 The Lord's Business - Part 2</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-21-2007_PM_The_Lords_Business_2.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071104AM.m3u', 'The Lords Supper (11-04-2007 AM)')" title="Click to listen">11/04/2007 The Lord's Supper</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-04-2007_AM_The_Lords_Supper.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071104PM.m3u', 'The Lords Business - Part 3 (11-04-2007 PM)')" title="Click to listen">11/04/2007 The Lord's Business - Part 3</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-04-2007_PM_The_Lords_Business_3.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071111AM.m3u', 'Plan, Pray, and Practice (11-11-2007 AM)')" title="Click to listen">11/11/2007 Plan, Pray, and Practice</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-11-2007_AM_Plan_Pray_and_Practice.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071111PM.m3u', 'The Lords Business - Part 4 (11-11-2007 PM)')" title="Click to listen">11/11/2007 The Lord's Business - Part 4</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-11-2007_PM_The_Lords_Business_4.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071118AM.m3u', 'Count Your Blessings (11-18-2007 AM)')" title="Click to listen">11/18/2007 Count Your Blessings</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-18-2007_AM_Count_Your_Blessings.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071118PM.m3u', 'The Restoration Plea - Part 1 (11-18-2007 PM)')" title="Click to listen">11/18/2007 The Restoration Plea - Part 1</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-18-2007_PM_The_Restoration_Plea_1.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071125AM.m3u', 'The Restoration Plea - Part 2 (11-25-2007 AM)')" title="Click to listen">11/25/2007 The Restoration Plea - Part 2</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-25-2007_AM_The_Restoration_Plea_2.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071125PM.m3u', 'The Restoration Plea - Part 3 (11-25-2007 PM)')" title="Click to listen">11/25/2007 The Restoration Plea - Part 3</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-25-2007_PM_The_Restoration_Plea_3.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071202AM.m3u', 'The Restoration Plea - Part 4 (12-02-2007 AM)')" title="Click to listen">12/02/2007 The Restoration Plea - Part 4</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-02-2007_AM_The_Restoration_Plea_4.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071202PM.m3u', 'The Restoration Plea - Part 5 (12-02-2007 PM)')" title="Click to listen">12/02/2007 The Restoration Plea - Part 5</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-02-2007_PM_The_Restoration_Plea_5.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071209AM.m3u', 'The Right Choice (12-09-2007 AM)')" title="Click to listen">12/09/2007 The Right Choice</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-09-2007_AM_The_Right_Choice_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071209PM.m3u', 'His Triumphant Entry Into Jerusalem (12-09-2007 PM)')" title="Click to listen">12/09/2007 His Triumphant Into Jerusalem</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-09-2007_PM_His_Triumphant_Entry_Into_Jerusalem_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071216AM.m3u', 'Gethsemane - Dean Buchanan (12-16-2007 AM)')" title="Click to listen">12/16/2007 Gethsemane - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-16-2007_AM_Gethsemane_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071216PM.m3u', 'Judas, The Traitor - Dean Buchanan (12-16-2007 PM)')" title="Click to listen">12/16/2007 Judas, The Traitor - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-16-2007_PM_Judas_the_Traitor_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071223AM.m3u', 'If I Be Lifted Up - Dean Buchanan (12-23-2007 AM)')" title="Click to listen">12/23/2007 If I Be Lifted Up - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-23-2007_AM_If_I_Be_Lifted_Up_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071223PM.m3u', 'Buy The Truth - Dean Buchanan (12-23-2007 PM)')" title="Click to listen">12/23/2007 Buy The Truth - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-23-2007_PM_Buy_The_Truth_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071230AM.m3u', 'The Real Lords Prayer - Dean Buchanan (12-30-2007 AM)')" title="Click to listen">12/30/2007 The <em>Real</em> Lord's Prayer - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-30-2007_AM_The_Real_Lord's_Prayer_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20071230PM.m3u', 'I Want To Go To Heaven - Dean Buchanan (12-30-2007 PM)')" title="Click to listen">12/30/2007 I Want To Go To Heaven - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-30-2007_PM_I_Want_To_Go_To_Heaven_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr></tbody></table></div>
+<div id="2008" style="display: none">
+<table class="NormalText" width="100%" align="center" height="300">
+<tbody>
+<tr>
+<td><a href="javascript:startSermon('20080106AM.m3u', 'I Come Forth As Gold - Dean Buchanan (01-06-2008 AM)')" title="Click to listen">01/06/2008 I Come Forth As Gold - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-06-2008_AM_I_Come_Forth_As_Gold_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080106PM.m3u', 'The Victors Crown - Dean Buchanan (01-06-2008 PM)')" title="Click to listen">01/06/2008 The Victor's Crown - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-06-2008_PM_The_Victor's_Crown_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080113AM.m3u', 'The Blessings Of Being A Christian - Dean Buchanan (01-13-2008 AM)')" title="Click to listen">01/13/2008 The Blessings Of Being A Christian - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-13-2008_AM_The_Blessings_Of_Being_A_Christian_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080113PM.m3u', 'When Courage Fails - Dean Buchanan (01-13-2008 PM)')" title="Click to listen">01/13/2008 When Courage Fails - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-13-2008_PM_When_Courage_Fails_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080120AM.m3u', 'Using Our Spiritual Gifts - Dean Buchanan (01-20-2008 AM)')" title="Click to listen">01/20/2008 Using Our Spritual Gifts - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-20-2008_AM_Using_Our_Spiritual_Gifts_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080120PM.m3u', 'Dedicating Solomons Temple - Dean Buchanan (01-20-2008 PM)')" title="Click to listen">01/20/2008 Dedicating Solomon's Temple - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-20-2008_PM_Dedicating_Solomon's_Temple_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080127AM.m3u', 'The Depth Of Gods Love - Dean Buchanan (01-27-2008 AM)')" title="Click to listen">01/27/2008 The Depth Of God's Love - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-27-2008_AM_The_Depth_Of_Gods_Love_-_Dean_Buchanon.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080127PM.m3u', 'Christian Teachers - Dean Buchanan (01-27-2008 PM)')" title="Click to listen">01/27/2008 Christian Teachers - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-27-2008_PM_Christian_Teachers_-_Dean_Buchanon.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080203AM.m3u', 'The Presence of Christ - Dean Buchanan (02-03-2008 AM)')" title="Click to listen">02/03/2008 The Presence Of Christ - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-03-2008_AM_The_Presence_of_Christ_-_Dean_Buchanon.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080203PM.m3u', 'Tragedy In Jacobs Family - Dean Buchanan (02-03-2008 PM)')" title="Click to listen">02/03/2008 Tragedy In Jacob's Family - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-03-2008_PM_Tragedy_in_Jacob's_Family_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080210AM.m3u', 'How Big Is Your god - Daryl Tripp (02-10-2008 AM)')" title="Click to listen">02/10/2008 How Big Is Your God - Daryl Tripp</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-10-2008_AM_How_Big_is_Your_God_-_Daryl_Tripp.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080210PM.m3u', 'The Power Of The Mind - Dean Buchanan (02-10-2008 PM)')" title="Click to listen">02/10/2008 The Power Of The Mind - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-10-2008_PM_The_Power_of_the_Mind_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080217AM.m3u', 'Pauls Prayer For The Colossians - Dean Buchanan (02-17-2008 AM)')" title="Click to listen">02/17/2008 Paul's Prayer For The Colossians - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-17-2008_AM_Paul's_Prayer_for_the_Colossians_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080217PM.m3u', 'Can Not Run From God - Dean Buchanan (02-17-2008 PM)')" title="Click to listen">02/17/2008 Can't Run From God - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-17-2008_PM_Can't_Run_From_God_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080224AM.m3u', 'Christianity Is Not A Spectator Sport - Tim Mitchell (02-24-2008 AM)')" title="Click to listen">02/24/2008 Christianity Is Not A Spectator Sport - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-24-2008_AM_Christianity_is_Not_a_Spectator_Sport_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080224PM.m3u', 'Christian Accountability - Tim Mitchell (02-24-2008 PM)')" title="Click to listen">02/24/2008 Christian Accountability - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-24-2008_PM_Christian_Accountability_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080302AM.m3u', 'The Master Soul Winner - Clarence Deloach (03-02-2008 AM)')" title="Click to listen">03/02/2008 The Master Soul Winner - Clarence Deloach</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-02-2008_AM_The_Master_Soul_Winner_-_Clarence_Deloach.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080302PM.m3u', 'Five Things God Does Not Know - Clarence Deloach (03-02-2008 PM)')" title="Click to listen">03/02/2008 Five Things God Does Not Know - Clarence Deloach</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-02-2008_PM_Five_Things_God_Does_Not_Know_-_Clarence_Deloach.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080309AM.m3u', 'What Must I Do - Dean Buchanan (03-09-2008 AM)')" title="Click to listen">03/09/2008 What Must I Do? - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-09-2008_AM_What_Must_I_Do_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080309PM.m3u', 'The Call Of God - Dean Buchanan (03-09-2008 PM)')" title="Click to listen">03/09/2008 The Call Of God - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-09-2008_PM_The_Call_of_God_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080316AM.m3u', 'Why Did He Die - Dean Buchanan (03-16-2008 AM)')" title="Click to listen">03/16/2008 Why Did He Die? - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-16-2008_AM_Why_Did_He_Die_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080316PM.m3u', 'You Can Not Keep A Good Man Down - Dean Buchanan (03-16-2008 PM)')" title="Click to listen">03/16/2008 You Can't Keep A Good Man Down - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-16-2008_PM_You_Can't_Keep_A_Good_Man_Down_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080323AM.m3u', 'Because He Lives - Dean Buchanan (03-23-2008 AM)')" title="Click to listen">03/23/2008 Because He Lives - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-23-2008_AM_Because_He_Lives_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080323PM.m3u', 'Bearing One Anothers Burdens - Dean Buchanan (03-23-2008 PM)')" title="Click to listen">03/23/2008 Bearing One Another's Burdens - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-23-2008_PM_Bearing_One_Another's_Burdens_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080330AM.m3u', 'Where Can I Find God - Dean Buchanan (03-30-2008 AM)')" title="Click to listen">03/30/2008 Where Can I Find God - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-30-2008_AM_Where_Can_I_Find_God_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080330PM.m3u', 'A Few Keys To Happiness For Christians - Dean Buchanan (03-30-2008 PM)')" title="Click to listen">03/30/2008 A Few Keys To Happiness For Christians - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-30-2008_PM_A_Few_Keys_to_Happiness_for_Christians_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080406AM.m3u', 'We Have A Creator - Bruce Gleim (04-06-2008 AM)')" title="Click to listen">04/06/2008 We Have A Creator - Bruce Gleim</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-06-2008_AM_We_Have_A_Creator_-_Bruce_Gleim.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080406PM.m3u', 'How One Life Was Changed - Bruce Gleim (04-06-2008 PM)')" title="Click to listen">04/06/2008 How One Life Was Changed - Bruce Gleim</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-06-2008_PM_How_One_Life_Was_Changed_-_Bruce_Gleim.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080413AM.m3u', 'What Will I Do With Jesus - Tim Mitchell (04-13-2008 AM)')" title="Click to listen">04/13/2008 What Will I Do With Jesus - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-13-2008_AM_What_Will_I_Do_With_Jesus_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080413PM.m3u', 'Handling The Gospel That Saves - Tim Mitchell (04-13-2008 PM)')" title="Click to listen">04/13/2008 Handling The Gospel That Saves - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-13-2008_PM_Handling_the_Gospel_That_Saves_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080420AM.m3u', 'Keeping The Saved, Saved - Robin Wadley (04-20-2008 AM)')" title="Click to listen">04/20/2008 Keeping The Saved, Saved - Robin Wadley</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-20-2008_AM_Keeping_The_Saved_Saved_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080420PM.m3u', 'The Blessings Of God - Robin Wadley (04-20-2008 PM)')" title="Click to listen">04/20/2008 The Blessings Of God - Robin Wadley</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-20-2008_PM_The_Blessings_Of_God_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080427AM.m3u', 'Jesus Saw A Man - Dean Buchanan (04-27-2008 AM)')" title="Click to listen">04/27/2008 Jesus Saw A Man - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-27-2008_AM_Jesus_Saw_A_Man_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080427PM.m3u', 'The Thief On The Cross - Dean Buchanan (04-27-2008 PM)')" title="Click to listen">04/27/2008 The Thief On The Cross - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-27-2008_PM_The_Thief_On_The_Cross_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080504AM.m3u', 'The Love Of God - Dean Buchanan (05-04-2008 AM)')" title="Click to listen">05/04/2008 The Love Of God - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-04-2008_AM_The_Love_Of_God_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080504PM.m3u', 'The Right To Be Wrong In Religion - Dean Buchanan (05-04-2008 PM)')" title="Click to listen">05/04/2008 The Right To Be Wrong In Religion - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-04-2008_PM_The_Right_To_Be_Wrong_In_Religion_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080511AM.m3u', 'The Day The Sun Was Darkened - Dean Buchanan (05-11-2008 AM)')" title="Click to listen">05/11/2008 The Day The Sun Was Darkened - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-11-2008_AM_The_Day_The_Sun_Was_Darkened_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080511PM.m3u', 'Words From The Cross - Dean Buchanan (05-11-2008 PM)')" title="Click to listen">05/11/2008 Words From The Cross - DeanBuchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-11-2008_PM_Words_From_The_Cross_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080518AM.m3u', 'Children Of The King - Tim Mitchell (05-18-2008 AM)')" title="Click to listen">05/18/2008 Children Of The King - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-18-2008_AM_Children_Of_The_King_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080518PM.m3u', 'Would You Care For A Tomato - Tim Mitchell (05-18-2008 PM)')" title="Click to listen">05/18/2008 Would You Care For A Tomato - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-18-2008_PM_Would_You_Care_For_A_Tomato_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080525AM.m3u', 'Remembering Christ - Dean Buchanan (05-25-2008 AM)')" title="Click to listen">05/25/2008 Remembering Christ - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-25-2008_AM_Remembering_Christ_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080525PM.m3u', 'Imperatives Of The Gospel - Dean Buchanan (05-25-2008 PM)')" title="Click to listen">05/25/2008 Imperatives Of The Gospel - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-25-2008_PM_Imperatives_Of_The_Gospel_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080601AM.m3u', 'Ready To Give An Answer - Dean Buchanan (06-01-2008 AM)')" title="Click to listen">06/01/2008 Ready To Give An Answer - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-01-2008_AM_Ready_To_Give_An_Answer_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080601PM.m3u', 'Lord, What Would You Have Me Do? - Dean Buchanan (06-01-2008 PM)')" title="Click to listen">06/01/2008 Lord, What Would You Have Me Do? - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-01-2008_PM_Lord_What_Would_You_Have_Me_Do_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><br />
+<font size="5">Unless otherwise noted, <strong>Robin Wadley</strong> is the author of any subsequent lessons.</font><br />
+<br /></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20080608AM.m3u', 'The Most Disappointing Day In The Life Of Christ - Robin Wadley (06-08-2008 AM)')" title="Click to listen">06/08/2008 The Most Disappointing Day In The Life Of Christ - Robin Wadley</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-08-2008_AM_The_Most_Disappointing_Day_In_The_Life_Of_Christ_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080608PM.m3u', 'If I Could Spend One Day With Jesus - Robin Wadley (06-08-2008 PM)')" title="Click to listen">06/08/2008 If I Could Spend One Day With Jesus - Robin Wadley</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-08-2008_PM_If_I_Could_Spend_One_Day_With_Jesus_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080615AM.m3u', 'The Power That Changed The World (06-15-2008 AM)')" title="Click to listen">06/15/2008 The Power That Changed The World</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-15-2008_AM_The_Power_That_Changed_The_World_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080615PM.m3u', 'The New Commandment (06-15-2008 PM)')" title="Click to listen">06/15/2008 The New Commandment</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-15-2008_PM_The_New_Commandment_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080622AM.m3u', 'Gods Amazing Grace - Part 1 (06-22-2008 AM)')" title="Click to listen">06/22/2008 God's Amazing Grace - Part 1</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-22-2008_AM_God's_Amazing_Grace_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080622PM.m3u', 'True Happiness (06-22-2008 PM)')" title="Click to listen">06/22/2008 True Happiness</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-22-2008_PM_Happiness_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080629AM.m3u', 'Gods Amazing Grace - Part 2 (06-29-2008 AM)')" title="Click to listen">06/29/2008 God's Amazing Grace - Part 2</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-29-2008_AM_God's_Amazing_Grace_-_Part_2_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080629PM.m3u', 'Reconciling Gods Judgement And Mercy - Jacob Evans (06-29-2008 PM)')" title="Click to listen">06/29/2008 Reconciling God's Judgement And Mercy - Jacob Evans</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-29-2008_PM_Reconciling_God's_Judgement_And_Mercy_-_Jacob_Evans.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080706AM.m3u', 'In The Wilderness Of Temptation (07-06-2008 AM)')" title="Click to listen">07/06/2008 In The Wilderness Of Temptation</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-06-2008_AM_In_The_Wilderness_Of_Temptation_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080706PM.m3u', 'Giving God What He Wants (07-06-2008 PM)')" title="Click to listen">07/06/2008 Giving God What He Wants</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-06-2008_PM_Giving_God_What_He_Wants_-_Robin_Wadley.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080713AM.m3u', 'A Child-Like Spirit (07-13-2008 AM)')" title="Click to listen">07/13/2008 A Child-Like Spirit</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-13-2008_AM_A_Child-Like_Spirit.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080720AM.m3u', 'What Has Happened To Our Culture? (07-20-2008 AM)')" title="Click to listen">07/20/2008 What Has Happened To Our Culture?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-20-2008_AM_What_Has_Happened_To_Our_Culture.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080720PM.m3u', 'Forgiveness Is A Command (07-20-2008 PM)')" title="Click to listen">07/20/2008 Forgiveness Is A Command</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-20-2008_PM_Forgiveness_Is_A_Command.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080727AM.m3u', 'Alive In Christ (07-27-2008 AM)')" title="Click to listen">07/27/2008 Alive In Christ</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-27-2008_AM_Alive_In_Christ.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080727PM.m3u', 'A Servants Heart (07-27-2008 PM)')" title="Click to listen">07/27/2008 A Servant's Heart</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-27-2008_PM_A_Servant's_Heart.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080803AM.m3u', 'Just As I Am (08-03-2008 AM)')" title="Click to listen">08/03/2008 Just As I Am</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-03-2008_AM_Just_As_I_Am.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080803PM.m3u', 'Satans Deadliest Weapon (08-03-2008 PM)')" title="Click to listen">08/03/2008 Satan's Deadliest Weapon</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-03-2008_PM_Satan's_Deadliest_Weapon.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080810AM.m3u', 'Whom Shall I Send? (08-10-2008 AM)')" title="Click to listen">08/10/2008 Whom Shall I Send</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-10-2008_AM_Whom_Shall_I_Send.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080810PM.m3u', 'Why Grow Spiritually? (08-10-2008 PM)')" title="Click to listen">08/10/2008 Why Grow Spiritually?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-10-2008_AM_Whom_Shall_I_Send.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080817AM.m3u', 'Gods Message On Purity (08-17-2008 AM)')" title="Click to listen">08/17/2008 God's Message On Purity</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-17-2008_AM_God's_Message_On_Purity.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080817PM.m3u', 'A Quest For Purity In An Imperfect Church (08-17-2008 PM)')" title="Click to listen">08/17/2008 A Quest For Purity In An Imperfect Church</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-17-2008_PM_A_Quest_For_Purity_In_An_Imperfect_Church.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080824AM.m3u', 'It Is Nothing To You - Tim Mitchell (08-24-2008 AM)')" title="Click to listen">08/24/2008 It Is Nothing To You - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-24-2008_AM_Is_It_Nothing_To_You_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080824PM.m3u', 'Go For The Gold - Tim Mitchell (08-24-2008 PM)')" title="Click to listen">08/24/2008 Go For The Gold - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-24-2008_PM_Go_For_The_Gold_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080831AM.m3u', 'Human Suffering And The Friendship Of Jesus - Dean Buchanan (08-31-2008 AM)')" title="Click to listen">08/31/2008 Human Suffering And The Friendship Of Jesus - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-31-2008_AM_Human_Suffering_And_The_Friendship_Of_Jesus_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080831PM.m3u', 'Two Ears And One Mouth - Tim Mitchell (08-31-2008 PM)')" title="Click to listen">08/31/2008 Two Ears And One Mouth - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-31-2008_PM_Two_Ears_And_One_Mouth_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080907AM.m3u', 'What is a Christian? part 1 - Dean Buchanan (09-07-2008 AM)')" title="Click to listen">09/07/2008 What is a Christian? part 1 - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-07-2007_AM_What_Is_A_Christian_Pt_1_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080907PM.m3u', 'What is a Christian? part 2 - Dean Buchanan (09-07-2008 PM)')" title="Click to listen">09/07/2008 What is a Christian? part 2 - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-07-2007_PM_What_Is_A_Christian_Pt_2_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080914AM.m3u', 'Amnon Had A Friend (09-14-2008 AM)')" title="Click to listen">09/14/2008 Amnon Had A Friend</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-14-2008_AM_Amnon_Had_A_Friend.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080914PM.m3u', 'The Passion, Purpose And Prizes Of Paul - Tim Mitchell (09-14-2008 PM)')" title="Click to listen">09/14/2008 The Passion, Purpose And Prizes Of Paul - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-14-2008_PM_The_Passion,_Purpose_And_Prizes_Of_Paul_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080921AM.m3u', 'Turning, Serving And Waiting - Tim Mitchell (09-21-2008 AM)')" title="Click to listen">09/21/2008 Turning, Serving And Waiting - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-21-2008_AM_Turning,_Serving_And_Waiting_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080921PM.m3u', 'To Which Party Do You Belong? - Tim Mitchell (09-21-2008 PM)')" title="Click to listen">09/21/2008 To Which Party Do You Belong? - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-21-2008_PM_To_Which_Party_Do_You_Belong_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080928AM.m3u', 'Am I My Brothers Keeper? - Dean Buchanan (09-28-2008 AM)')" title="Click to listen">09/28/2008 Am I My Brother's Keeper? - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-28-2008_AM_Am_I_My_Brother's_Keeper_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20080928PM.m3u', 'The Purpose And Time Of Miracles - Dean Buchanan (09-28-2008 PM)')" title="Click to listen">09/28/2008 The Purpose And Time Of Miracles - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-28-2008_PM_The_Purpose_And_Time_Of_Miracles_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081005AM.m3u', 'Developing A Genuine, More Spiritual Mind (10-05-2008 AM)')" title="Click to listen">10/05/2008 Developing A Genuine, More Spiritual Mind</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-05-2008_AM_Developing_A_Genuine,_More_Spiritual_Mind.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081005PM.m3u', 'How Do We View People? (10-05-2008 PM)')" title="Click to listen">10/05/2008 How Do We View People</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-05-2008_PM_How_Do_We_View_People.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081012AM.m3u', 'How Long Will You Hesitate? (10-12-2008 AM)')" title="Click to listen">10/12/2008 How Long Will You Hesitate?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-12-2008_AM_How_Long_Will_You_Hesitate.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081012PM.m3u', 'Marks Of The New TestamentChurch (10-12-2008 PM)')" title="Click to listen">10/12/2008 Marks Of The New Testament Church</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-12-2008_PM_Marks_Of_The_New_Testament_Church.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081019AM.m3u', 'Lord, Give Me A Mountain - Dean Buchanan(10-19-2008 AM)')" title="Click to listen">10/19/2008 Lord, Give Me A Mountain - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-19-2008_AM_Lord_Give_Me_A_Mountain_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081026AM.m3u', 'We Are Free In Christ (Part 1) (10-26-2008 AM)')" title="Click to listen">10/26/2008 We Are Free In Christ (Part 1)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-26-2008_AM_We_Are_Free_In_Christ.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081026PM.m3u', 'Avoiding The Way Of Cain - Tim Mitchell(10-26-2008 PM)')" title="Click to listen">10/26/2008 Avoiding The Way Of Cain - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-26-2008_PM_Avoiding_The_Way_Of_Cain_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081102AM.m3u', 'We Are Free In Christ (Part 2) (11-02-2008 AM)')" title="Click to listen">11/02/2008 We Are Free In Christ (Part 2)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-02-2008_AM_We_Are_Free_In_Christ_Part2.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081102PM.m3u', 'Words Of Hope (11-02-2008 PM)')" title="Click to listen">11/02/2008 Words Of Hope</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-02-2008_PM_Words_Of_Hope.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081109AM.m3u', 'What Is In Your Hand? (11-09-2008 AM)')" title="Click to listen">11/09/2008 What Is In Your Hand?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-09-2008_AM_What_Is_In_Your_Hand.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081109PM.m3u', 'Study To Show Thyself Approved (11-09-2008 PM)')" title="Click to listen">11/09/2008 Study To Show Thyself Approved</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-09-2008_PM_Study_To_Show_Thyself_Approved.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081116AM.m3u', 'Christs Most Challenging Command? (11-16-2008 AM)')" title="Click to listen">11/16/2008 Christ's Most Challenging Command</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-16-2008_AM_Christ's_Most_Challenging_Command.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081116PM.m3u', 'Honor, Courage, and Commitment - Tim Mitchell(11-16-2008 PM)')" title="Click to listen">11/16/2008 Honor, Courage, And Commitment - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-16-2008_PM_Honor_Courage_And_Commitment_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081123AM.m3u', 'God Speaks On Gratitude (11-23-2008 AM)')" title="Click to listen">11/23/2008 God Speaks On Gratitude?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-23-2008_AM_God_Speaks_On_Gratitude.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081123PM.m3u', 'Teach Us To Pray (11-23-2008 PM)')" title="Click to listen">11/23/2008 Teach Us To Pray</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-23-2008_PM_Teach_Us_To_Pray.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081130AM.m3u', 'Happiness. Is it Possible? (11-30-2008 AM)')" title="Click to listen">11/30/2008 Happiness. Is It Possible?</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-30-2008_AM_Happiness,_Is_It_Possible.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081130PM.m3u', 'Gods Most Unlikely Hero (11-30-2008 PM)')" title="Click to listen">11/30/2008 God's Most Unlikely Hero</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-30-2008_PM_God's_Most_Unlikely_Hero.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081207AM.m3u', 'God Help Us Remember (12-07-2008 AM)')" title="Click to listen">12/07/2008 God Help Us Remember</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-07-2008_AM_God_Help_Us_Remember.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081207PM.m3u', 'Am I My Brothers Keeper? (Part 2) (12-07-2008 PM)')" title="Click to listen">12/07/2008 Am I My Brother's Keeper? (Part 2)</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-07-2008_PM_Am_I_My_Brothers_Keeper_Pt_2.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081214AM.m3u', 'Please Come Before Winter (12-14-2008 AM)')" title="Click to listen">12/14/2008 Please Come Before Winter</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-14-2008_AM_Please_Come_Before_Winter.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081214PM.m3u', 'Children of Light - Tim Mitchell (12-14-2008 PM)')" title="Click to listen">12/14/2008 Children Of Light - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-14-2008_PM_Children_Of_Light_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081221AM.m3u', 'Why Did Christ Come? (12-21-2008 AM)')" title="Click to listen">12/21/2008 Why Did Christ Come</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-21-2008_AM_Why_Did_Christ_Come.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081221PM.m3u', 'The Men Who Played Second Fiddle (12-21-2008 PM)')" title="Click to listen">12/21/2008 The Men Who Played Second Fiddle</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-21-2008_PM_The_Men_Who_Played_Second_Fiddle.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081228AM.m3u', 'Wisdom - Dean Buchanan (12-28-2008 AM)')" title="Click to listen">12/28/2008 Wisdom - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-28-2008_AM_Wisdom_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20081228PM.m3u', 'How Strong Is Our Faith - Dean Buchanan (12-28-2008 PM)')" title="Click to listen">12/28/2008 How Strong Is Our Faith - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-28-2008_PM_How_Strong_Is_Our_Faith_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr></tbody></table></div>
+<div id="2009" style="display: none">
+<table class="NormalText" width="100%" align="center" height="300">
+<tbody>
+<tr>
+<td><a href="javascript:startSermon('20090104AM.m3u', 'All Things Are Become New - Dean Buchanan (01-04-2009 AM)')" title="Click to listen">01/04/2009 All Things Become New - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-04-2009_AM_All_Things_Are_Become_New_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090104PM.m3u', 'All In A Days Work - Tim Mitchell (01-04-2009 PM)')" title="Click to listen">01/04/2009 All In A Day's Work - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-04-2009_PM_All_In_A_Days_Work_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090111AM.m3u', 'The Importance Of The Word Of God - Dean Buchanan (01-11-2009 AM)')" title="Click to listen">01/11/2009 The Importance Of The Word Of God - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-11-2009_AM_The_Importance_Of_The_Word_Of_God_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090111PM.m3u', 'Becoming The Righteous Remnant - Tim Mitchell (01-11-2009 PM)')" title="Click to listen">01/11/2009 Becoming The Righteous Remnant - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-11-2009_PM_Becoming_The_Righteous_Remnant_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090118AM.m3u', 'A New Commandment From Christ - Dean Buchanan (01-18-2009 AM)')" title="Click to listen">01/18/2009 A New Commandment From Christ - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-18-2009_AM_A_New_Commandment_From_Christ_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090118PM.m3u', 'Wait Till The Darkness Is Over - Tim Mitchell (01-18-2009 PM)')" title="Click to listen">01/18/2009 Wait Till The Darkness Is Over - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-18-2009_PM_Wait_Til_The_Darkness_Is_Over_-_Tim_Mithchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090125AM.m3u', 'Children Of Our Heavenly Father - Dean Buchanan (01-25-2009 AM)')" title="Click to listen">01/25/2009 Children Of Our Heavenly Father - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-25-2009_AM_Children_of_Our_Heavenly_Father-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090125PM.m3u', 'Gods Treatment For Depression - Tim Mitchell (01-25-2009 PM)')" title="Click to listen">01/25/2009 God's Treatment For Depression - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-25-2009_PM_Gods_Treatment_for_Depression-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090201AM.m3u', 'Christs Letter To The Church At Ephasus - Dean Buchanan (02-01-2009 AM)')" title="Click to listen">02/01/2009 Christ's Letter To The Church At Ephasus - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-01-2009_AM_Christ's_Letter_To_The_Church_At_Ephesus_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090201PM.m3u', 'Mountains And Mustard Seeds - Tim Mitchell (02-01-2009 PM)')" title="Click to listen">02/01/2009 Mountains And Mustard Seeds - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-01-2009_PM_The_Foundations_Of_Faith_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090208AM.m3u', 'You Are The Light Of The World - Dean Buchanan (02-08-2009 AM)')" title="Click to listen">02/08/2009 You Are The Light Of The World - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-08-2009_AM_You_Are_the_Light_of_the_World_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090208PM.m3u', 'Finding Unity In The Body - Tim Mitchell (02-08-2009 PM)')" title="Click to listen">02/08/2009 Finding Unity In The Body - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-08-2009_PM_Finding_Unity_in_the_Body_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090215AM.m3u', 'Christs Letter To The Church At Smyrna - Dean Buchanan (02-15-2009 AM)')" title="Click to listen">02/15/2009 Christ's Letter To The Church At Smyrna - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-15-2009_AM_Christ's_Letter_To_The_Church_At_Smyrna_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090215PM.m3u', 'Following Jesus More Closely - Tim Mitchell (02-15-2009 PM)')" title="Click to listen">02/15/2009 Following Jesus More Closely - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-15-2009_PM_Following_Jesus_More_Closely_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090222AM.m3u', 'A Better Church Begins With Me (part 1) - Dean Buchanan (02-22-2009 AM)')" title="Click to listen">02/22/2009 A Better Church Begins With Me (part 1) - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-22-2009_AM_A_Better_Church_Begins_With_Me_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090222PM.m3u', 'A Man Had Two Sons - Tim Mitchell (02-22-2009 PM)')" title="Click to listen">02/22/2009 A Man Had Two Sons - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-22-2009_PM_A_Man_Had_Two_Sons_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090301AM.m3u', 'Down But Not Out - Darryl Tripp (03-01-2009 AM)')" title="Click to listen">03/01/2009 Down But Not Out - Darryl Tripp</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-01-2009_AM_Down_But_Not_Out_-_Darryl_Tripp.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090301PM.m3u', 'Keys To Joy - Darryl Tripp (03-01-2009 PM)')" title="Click to listen">03/01/2009 Keys To Joy - Darryl Tripp</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-01-2009_PM_Keys_To_Joy_-_Darryl_Tripp.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090308AM.m3u', 'Christs Letter To The Church In Pergamum - Dean Buchanan (03-08-2009 AM)')" title="Click to listen">03/08/2009 Christ's Letter To The Church In Pergamum - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-08-2009_AM_Christ's_Letter_To_The_Church_In_Pergamum_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090308PM.m3u', 'Watching Our Weight - Tim Mitchell (03-08-2009 PM)')" title="Click to listen">03/08/2009 Watching Our Weight - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-08-2009_PM_Watching_Our_Weight_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090315AM.m3u', 'A Better Church Begins With Me (part 2) - Dean Buchanan (03-15-2009 AM)')" title="Click to listen">03/15/2009 A Better Church Begins With Me (part 2) - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-15-2009_AM_A_Better_Church_Begins_With_Me_2_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090315PM.m3u', 'The Greatest Command - Tim Mitchell (03-15-2009 PM)')" title="Click to listen">03/15/2009 The Greatest Command - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-15-2009_PM_The_Greatest_Command_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090322AM.m3u', 'Christs Letter To The Church At Thyatira - Dean Buchanan (03-22-2009 AM)')" title="Click to listen">03/22/2009 Christ's Letter To The Church At Thyatira - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-22-2009_AM_Christ's_Letter_to_the_Church_at_Thyatira_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090322PM.m3u', 'Jesus, The Lamb And The Lion - Tim Mitchell (03-22-2009 PM)')" title="Click to listen">03/22/2009 Jesus, The Lamb And The Lion - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-22-2009_PM_Jesus,_the_Lamb_and_the_Lion_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090329AM.m3u', 'Christs Letter To The Church At Thyatira II - Dean Buchanan (03-29-2009 AM)')" title="Click to listen">03/29/2009 Christ's Letter To The Church At Thyatira II - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-29-2009_AM_Christ's_Letter_To_The_Church_At_Thyatira_II_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090329PM.m3u', 'What Does Our Religion Cost Us - Dean Buchanan (03-29-2009 PM)')" title="Click to listen">03/29/2009 What Does Our Religion Cost Us - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-29-2009_PM_What_Does_Our_Religion_Cost_Us_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090405AM.m3u', 'Christs Letter To The Church At Sardis - Dean Buchanan (04-05-2009 AM)')" title="Click to listen">04/05/2009 Christ's Letter To The Church At Sardis - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-05-2009_AM_Christs_Letter_To_The_Church_At_Sardis_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090405PM.m3u', 'Breaking Bread In The First Century Church - Tim Mitchell (04-05-2009 PM)')" title="Click to listen">04/05/2009 Breaking Bread In The First Century Church - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-05-2009_PM_The_Five_Acts_Of_Worship_-_Communion_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090412AM.m3u', 'Does God Care How We Worship? - Dean Buchanan (04-12-2009 AM)')" title="Click to listen">04/12/2009 Does God Care How We Worship? - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-12-2009_AM_Does_God_Care_How_We_Worship_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090412PM.m3u', 'Setting Aside As We Have Prospered - Tim Mitchell (04-12-2009 PM)')" title="Click to listen">04/12/2009 Setting Aside As We Have Prospered - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-12-2009_PM_Setting_Aside_As_We_Have_Prospered_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090419AM.m3u', 'Christs Letter To The Church At Philadelphia - Dean Buchanan (04-19-2009 AM)')" title="Click to listen">04/19/2009 Christ's Letter To The Church At Philadelphia - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-19-2009_AM_Christ's_Letter_To_The_Church_At_Philadelphia_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090419PM.m3u', 'Who Wants To Hear That? - Tim Mitchell (04-19-2009 PM)')" title="Click to listen">04/19/2009 Who Wants To Hear That? - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-19-2009_PM_Who_Wants_to_Hear_That_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090426AM.m3u', 'Christs Letter To The Church At Laodicea - Dean Buchanan (04-26-2009 AM)')" title="Click to listen">04/26/2009 Christ's Letter To The Church At Laodicea - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-26-2009_AM_Christ's_Letter_To_The_Church_At_Laodicea_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090426PM.m3u', 'Keep Your Heart - Dean Buchanan (04-26-2009 PM)')" title="Click to listen">04/26/2009 Keep Your Heart - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-26-2009_PM_Keep_Your_Heart_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090503AM.m3u', 'Common Myths About Christianity - Dean Buchanan (05-03-2009 AM)')" title="Click to listen">05/03/2009 Common Myths About Christianity - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-03-2009_AM_Common_Myths_About_Christianity_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090503PM.m3u', 'The Amazing Paradox - Tim Mitchell (05-03-2009 PM)')" title="Click to listen">05/03/2009 The Amazing Paradox - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-03-2009_PM_The_Amazing_Paradox_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090510AM.m3u', 'The Four Types Of Christians - Tim Mitchell (05-10-2009 AM)')" title="Click to listen">05/10/2009 The Four Types Of Christians - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-10-2009_AM_The_Four_Types_of_Christians_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090510PM.m3u', 'Oh The Places We Will Go The More We Know - Tim Mitchell (05-10-2009 PM)')" title="Click to listen">05/10/2009 Oh The Places We'll Go The More We Know - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-10-2009_PM_Oh_The_Places_We'll_Go_the_More_We_Know_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090517AM.m3u', 'The Church That Did Not Need God - Dean Buchanan (05-17-2009 AM)')" title="Click to listen">05/17/2009 The Church That Did Not Need God - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-17-2009_AM_The_Church_That_Did_Not_Need_God_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090517PM.m3u', 'What Is It Worth To You? - Tim Mitchell (05-17-2009 PM)')" title="Click to listen">05/17/2009 What Is It Worth To You? - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-17-2009_PM_What_Is_It_Worth_To_You_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090524AM.m3u', 'The Invisible Killer - Dean Buchanan (05-24-2009 AM)')" title="Click to listen">05/24/2009 The Invisible Killer - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-24-2009_AM_The_Invisible_Killer_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090524PM.m3u', 'Making Melody In Our Hearts - Tim Mitchell (05-24-2009 PM)')" title="Click to listen">05/24/2009 Making Melody In Our Hearts - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-24-2009_PM_Making_Melody_in_Our_Hearts_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090531AM.m3u', 'Let Us Alone - Dean Buchanan (05-31-2009 AM)')" title="Click to listen">05/31/2009 Let Us Alone - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-31-2009_AM_Let_Us_Alone_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090531PM.m3u', 'Do You Want To Be Well? - Dean Buchanan (05-31-2009 PM)')" title="Click to listen">05/31/2009 Do You Want To Be Well? - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-31-2009_PM_Do_You_Want_To_Be_Well_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090607AM.m3u', 'All That You Have - Tim Mitchell (06-07-2009 AM)')" title="Click to listen">06/07/2009 All That You Have - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-07-2009_AM_All_That_You_Have_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090607PM.m3u', 'Dealing With Discouragement I - Dean Buchanan (06-07-2009 PM)')" title="Click to listen">06/07/2009 Dealing With Discouragement I - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-07-2009_PM_Dealing_With_Discouragement-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090614AM.m3u', 'Dealing With Discouragement II - Dean Buchanan (06-14-2009 AM)')" title="Click to listen">06/14/2009 Dealing With Discouragement II - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-14-2009_AM_Dealing_With_Discouragement_II_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090614PM.m3u', 'Watching Our Words - Tim Mitchell (06-14-2009 PM)')" title="Click to listen">06/14/2009 Watching Our Words - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-14-2009_PM_Watching_Our_Words_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090621AM.m3u', 'VBS - Challenges Facing The Home - Matt Amos (06-21-2009 AM)')" title="Click to listen">06/21/2009 VBS - Challenges Facing The Home - Matt Amos</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-21-2009_AM_VBS_Challenges_Facing_The_Home_-_Matt_Amos.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090621PM.m3u', 'VBS - The Home, The Foundation Of Society - Tim Mitchell (06-21-2009 PM)')" title="Click to listen">06/21/2009 VBS - The Home, The Foundation Of Society - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-21-2009_PM_VBS_The_Home,_The_Foundation_of_Society_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090622PM.m3u', 'VBS - Mans Responsibility As A Husband And Father - John Daniels (06-22-2009 )')" title="Click to listen">06/22/2009 VBS - Man's Responsibility As A Husband And Father - John Daniels</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-22-2009_VBS_Man's_Responsibility_As_A_Husband_and_Father_-_John_Daniels.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090623PM.m3u', 'VBS - Womans Responsibility As A Wife And Mother - Rod Rutherford (06-23-2009 )')" title="Click to listen">06/23/2009 VBS - Woman's Responsibility As A Wife And Mother - Rod Rutherford</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-23-2009_VBS_Woman's_Responsibility_As_A_Wife_and_Mother_-_Rod_Rutherford.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090624PM.m3u', 'VBS - Childrens Responsibility As A Family - Jody Apple (06-24-2009 )')" title="Click to listen">06/24/2009 VBS - Children's Responsibility As A Family - Jody Apple</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-24-2009_VBS_Children's_Responsibilty_As_A_Family_-_Jody_Apple.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090625PM.m3u', 'VBS - The Homes Place In The Church - James Meadows (06-25-2009 )')" title="Click to listen">06/25/2009 VBS - The Home's Place In The Church - James Meadows</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-25-2009_VBS_The_Home's_Place_In_The_Church_-_James_Meadows.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090628AM.m3u', 'Current Challenges Facing The Home - Dean Buchanan (06-28-2009 AM)')" title="Click to listen">06/28/2009 Current Challenges Facing The Home - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-28-2009_AM_Current_Challenges_Facing_The_Home_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090628PM.m3u', 'Watching Our Words - Tim Mitchell (06-28-2009 PM)')" title="Click to listen">06/28/2009 Watching Our Words - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-28-2009_PM_Power_In_The_Blood_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090705AM.m3u', 'Dealing With Discouragement III - Dean Buchanan (07-05-2009 AM)')" title="Click to listen">07/05/2009 Dealing With Discouragement II - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-05-2009_AM_Dealing_With_Discouragement_III_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090705PM.m3u', 'Celebrating Our Freedom - Tim Mitchell (07-05-2009 PM)')" title="Click to listen">07/05/2009 Celebrating Our Freedom - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-05-2009_PM_Celebrating_Our_Freedom_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090712AM.m3u', 'The Christ Centered Life - Tim Mitchell (07-12-2009 AM)')" title="Click to listen">07/12/2009 The Christ Centered Life - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-12-2009_AM_The_Christ_Centered_Life_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090712PM.m3u', 'The Other Prodigal - Dean Buchanan (07-12-2009 PM)')" title="Click to listen">07/12/2009 The Other Prodigal - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-12-2009_PM_The_Other_Prodigal_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090719AM.m3u', 'Walking In Newness Of Life - Dean Buchanan (07-19-2009 AM)')" title="Click to listen">07/19/2009 Walking In Newness Of Life - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-19-2009_AM_Walking_In_Newness_Of_Life_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090719PM.m3u', 'Matters of Opinion - Tim Mitchell (07-19-2009 PM)')" title="Click to listen">07/19/2009 Matters of Opinion - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-19-2009_PM_Matters_Of_Opinion_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090726AM.m3u', 'Power In The Blood - Tim Mitchell (07-26-2009 AM)')" title="Click to listen">07/26/2009 Power In The Blood - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-26-2009_AM_Power_In_The_Blood_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090726PM.m3u', 'No Limit Can Be Placed On God - Dean Buchanan (07-26-2009 PM)')" title="Click to listen">07/26/2009 No Limit Can Be Placed On God - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-26-2009_PM_No_Limit_Can_Be_Placed_On_God_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090809AM.m3u', 'Christian Warfare - Dean Buchanan (08-09-2009 AM)')" title="Click to listen">08/09/2009 Christan Warfare - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-09-2009_AM_Christian_Warfare_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090809PM.m3u', 'They Will Know That I Am The Lord - Tim Mitchell (08-09-2009 PM)')" title="Click to listen">08/09/2009 They Will Know That I Am The Lord - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-09-2009_PM_They_Will_Know_That_I_Am_The_Lord_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090816AM.m3u', 'Is The Young Man Safe? - Dean Buchanan (08-16-2009 AM)')" title="Click to listen">08/16/2009 Is The Young Man Safe? - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-16-2009_AM_Is_The_Young_Man_Safe_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090816PM.m3u', 'Its Not About Me - Dhanpersaud Ramkelawan (08-16-2009 PM)')" title="Click to listen">08/16/2009 It's Not About Me - Dhanpersaud Ramkelawan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-16-2009_PM_Its_Not_About_Me_-_Dhanpersaud_Ramkelawan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090823AM.m3u', 'We Dont Want To Hear It - Dean Buchanan (08-23-2009 AM)')" title="Click to listen">08/23/2009 We Don't Want To Hear It - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-23-2009_AM_We_Don't_Want_To_Hear_It_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090823PM.m3u', 'If Your Brother Sins Against You - Tim Mitchell (08-23-2009 PM)')" title="Click to listen">08/23/2009 If Your Brother Sins Against You - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-23-2009_PM_If_Your_Brother_Sins_Against_You_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090830-1.m3u', 'Liberal Giving Part 1: Reasons And Rewards For Giving - Gary Hampton (08-30-2009)')" title="Click to listen">08-30-2009 Liberal Giving Part 1: Reasons And Rewards For Giving - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-30-2009_-_Liberal_Giving_Part_1_-_Reasons_And_Rewards_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090830-2.m3u', 'Liberal Giving Part 2: Testing God Through Giving - Gary Hampton (08-30-2009)')" title="Click to listen">08-30-2009 Liberal Giving Part 2: Testing God Through Giving - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-30-2009_-_Liberal_Giving_Part_2_-_Testing_God_Through_Giving_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090830-3.m3u', 'Liberal Giving Part 3: God's Attitude Towards Giving - Gary Hampton (08-30-2009)')" title="Click to listen">08-30-2009 Liberal Giving Part 3: God's Attitude Towards Giving - Gary Hampton</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/8-30-2009_-_Liberal_Giving_Part_3_-_God's_Attitude_Toward_Giving_-_Gary_Hampton.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090906AM.m3u', 'The Gourd Of Chapter Four - Tim Mitchell (09-06-2009 AM)')" title="Click to listen">09/06/2009 The Gourd Of Chapter Four - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-06-2009_AM_The_Gourd_Of_Chapter_Four_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090913AM.m3u', 'Of Whom Does The Prophet Speak - Tim Mitchell (09-13-2009 PM)')" title="Click to listen">09/13/2009 Of Whom Does The Prophet Speak - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-13-2009_AM_Of_Whom_Does_The_Prophet_Speak_-_Tim_Mitchell.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090913PM.m3u', 'Three Traits Of Paul - Tim Mitchell (09-13-2009 PM)')" title="Click to listen">09/13/2009 Three Traits Of Paul - Tim Mitchell</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-13-2009_PM_Three_Traits_Of_Paul_-_TM.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090920AM.m3u', 'Church Attendance - Dean Buchanan (09-20-2009 PM)')" title="Click to listen">09/20/2009 Church Attendance - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-20-2009_AM_Benefits_Of_Church_Attendance_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090920PM.m3u', 'Gods Unspeakable Gift (09-20-2009 PM)')" title="Click to listen">09/20/2009 God's Unspeakable Gift</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-20-2009_PM_God's_Unspeakable_Gift_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090927AM.m3u', 'Things Crucial To Christianity - Dean Buchanan (09-27-2009 PM)')" title="Click to listen">09/27/2009 Things Crucial To Christianity - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-27-2009_AM_Things_Crucial_To_Christianity_-_Part_1_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20090927PM.m3u', 'If There Is No God - Dean Buchanan (09-27-2009 PM)')" title="Click to listen">09/27/2009 If There Is No God - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/9-27-2009_PM_If_There_Is_No_God_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091004AM.m3u', 'God Fulfills Our Needs - Dean Buchanan (10-04-2009 PM)')" title="Click to listen">10/04/2009 God Fulfills Our Needs - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-04-2009_AM_God_Fulfills_Our_Needs_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091011AM.m3u', 'Faith Is A Must - Dean Buchanan (10-11-2009 PM)')" title="Click to listen">10/11/2009 Faith Is A Must - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-11-2009_AM_Faith_Is_A_Must_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091011PM.m3u', 'The Assurance Of Faith - Dean Buchanan (10-11-2009 PM)')" title="Click to listen">10/11/2009 The Assurance Of Faith - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-11-2009%20PM%20The%20Assurance%20Of%20Faith%20-%20DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091018AM.m3u', 'Pauls Portrait Of The Church - Dean Buchanan (10-18-2009 PM)')" title="Click to listen">10/18/2009 Paul's Portrait Of The Church - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-18-2009_AM_Paul's_Portrait_Of_The_Church_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091018PM.m3u', 'What Is Heaven Like - Dean Buchanan (10-18-2009 PM)')" title="Click to listen">10/18/2009 What Is Heaven Like - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-18-2009_PM_What's_Heaven_Like_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091025AM.m3u', 'The Rich Man And Lazarus - Stephen Hodgins (10-25-2009 PM)')" title="Click to listen">10/25/2009 The Rich Man And Lazarus - Stephen Hodgins</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/10-25-2009_AM_The_Rich_Man_&amp;_Lazarus_-_Stephen_Hodgins.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091101AM.m3u', 'When Jesus Wept - Dean Buchanan (11-01-2009 AM)')" title="Click to listen">11/01/2009 When Jesus Wept - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-01-2009_AM_When_Jesus_Wept_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091101PM.m3u', 'A Merry Heart Is Like A Medicine - Dean Buchanan (11-01-2009 PM)')" title="Click to listen">11/01/2009 A Merry Heart Is Like A Medicine - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-01-2009_PM_A_Merry_Heart_Is_Like_A_Medicine_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091108AM.m3u', 'Gods Family, The Church - Dean Buchanan (11-08-2009 AM)')" title="Click to listen">11/08/2009 God's Family, The Church - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-08-2009_AM_God's_Family,_The_Church_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091108PM.m3u', 'The Church, Gods Family - Dean Buchanan (11-08-2009 PM)')" title="Click to listen">11/08/2009 The Church, God's Family - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-08-2009_PM_The_Church,_God's_Family_-_DB.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091115AM.m3u', 'Worship, A Time Of Renewal - Dean Buchanan (11-15-2009 AM)')" title="Click to listen">11/15/2009 Worship, A Time Of Renewal - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-15-2009_AM_Worship,_A_Time_Of_Renewal_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('2009GospelMeeting_1.m3u', 'Will God Run? - Keith Parker (2009 Gospel Meeting #1)')" title="Click to listen">2009 Gospel Meeting #1 Will God Run? - Keith Parker</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Gospel_Meeting_2009_1_Will_God_Run_-_Keith_Parker.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('2009GospelMeeting_2.m3u', 'What Must I Do To Be Saved? - Keith Parker (2009 Gospel Meeting #2)')" title="Click to listen">2009 Gospel Meeting #2 What Must I Do To Be Saved? - Keith Parker</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Gospel_Meeting_2009_2_What_Must_I_Do_To_Be_Saved_-_Keith_Parker.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('2009GospelMeeting_3.m3u', 'Do You Believe? - Keith Parker (2009 Gospel Meeting #3)')" title="Click to listen">2009 Gospel Meeting #2 Do You Believe? - Keith Parker</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/Gospel_Meeting_2009_3_Do_You_Believe_-_Keith_Parker.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091129AM.m3u', 'Christ In Us, The Hope Of Glory - Dean Buchanan (11-29-2009 AM)')" title="Click to listen">11/29/2009 Christ In Us, The Hope Of Glory - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-29-2009_AM_Christ_In_Us,_The_Hope_Of_Glory_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091129PM.m3u', 'God Is Our Rock - Dean Buchanan (11-29-2009 PM)')" title="Click to listen">11/29/2009 God Is Our Rock - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/11-29-2009_PM_God_Is_Our_Rock_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091206AM.m3u', 'Our Influence As Christians - Dean Buchanan (12-06-2009 AM)')" title="Click to listen">12/06/2009 Our Influence As Christians</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-06-2009_AM_Our_Influence_As_Christians_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091206PM.m3u', 'The Three Crosses - Dean Buchanan (12-06-2009 PM)')" title="Click to listen">12/06/2009 The Three Crosses - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-06-2009_PM_The_Three_Crosses_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091213AM.m3u', 'How God Has Blessed Eastside - Dean Buchanan (12-13-2009 AM)')" title="Click to listen">12/13/2009 How God Has Blessed Eastside</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-13-2009_AM_How_God_Has_Blessed_Eastside_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091213PM.m3u', 'It Is Time - Dean Buchanan (12-13-2009 PM)')" title="Click to listen">12/13/2009 It Is Time - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-13-2009_PM_It_Is_Time_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091220AM.m3u', 'A People For Gods Posession - Dean Buchanan (12-20-2009 AM)')" title="Click to listen">12/20/2009 A People For God's Posession</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-20-2009_AM_A_People_For_God's_Possession_-_Dean_Bucanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091220PM.m3u', 'The Threefold Nature Of The Gospel - Dean Buchanan (12-20-2009 PM)')" title="Click to listen">12/20/2009 The Threefold Nature Of The Gospel - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-20-2009_PM_The_Threefold_Nature_Of_The_Gospel_-_Dean_Bucanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20091227PM.m3u', 'Does Jesus Care? - Dean Buchanan (12-27-2009 PM)')" title="Click to listen">12/27/2009 Does Jesus Care? - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/12-27-2009_PM_Does_Jesus_Care_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr></tbody></table></div>
+<div id="2010">
+<table class="NormalText" width="100%" align="center" height="300">
+<tbody>
+<tr>
+<td><a href="javascript:startSermon('20100103AM.m3u', 'As Jesus Passed By - Dean Buchanan (01-03-2010 AM)')" title="Click to listen">01/03/2010 As Jesus Passed By - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-03-2010_AM_As_Jesus_Passed_By_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a>
+<table class="NormalText" align="right">
+<tbody>
+<tr valign="middle" height="180"></tr></tbody></table></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100103PM.m3u', 'The Terrible Price Of Pride - Dean Buchanan (01-03-2010 PM)')" title="Click to listen">01/03/2010 The Terrible Price Of Pride - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-03-2010_PM_The_Terrible_Price_Of_Pride_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100110AM.m3u', 'Getting Used To The Dark - Dean Buchanan (01-10-2010 AM)')" title="Click to listen">01/10/2010 Getting Used To The Dark - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-10-2010_AM_Getting_Used_To_The_Dark_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100110PM.m3u', 'Not Far From The Kingdom - Dean Buchanan (01-10-2010 PM)')" title="Click to listen">01/10/2010 Not Far From The Kingdom - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-10-2010_PM_Not_Far_From_The_Kingdom_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100117AM.m3u', 'The Power Of An Example - Dean Buchanan (01-17-2010 AM)')" title="Click to listen">01/17/2010 The Power Of An Example - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-17-2010_AM_The_Power_Of_An_Example_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a>
+<table class="NormalText" align="right">
+<tbody>
+<tr valign="middle" height="180"></tr></tbody></table></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100117PM.m3u', 'Three Kinds Of Worship - Dean Buchanan (01-17-2010 PM)')" title="Click to listen">01/17/2010 Three Kinds Of Worship - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-17-2010_PM_Three_Kinds_Of_Worship_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100124AM.m3u', 'Where Do I Stand With God? - Paul Nygard (01-24-2010 AM)')" title="Click to listen">01/24/2010 Where Do I Stand With God? - Paul Nygard</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-24-2010_AM_Where_Do_I_Stand_With_God_-_Paul_Nygard.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100124PM.m3u', 'Christian Zeal - Paul Nygard (01-24-2010 PM)')" title="Click to listen">01/24/2010 Christian Zeal - Paul Nygard</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-24-2010_PM_Christian_Zeal_-_Pual_Nygard.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100131PM.m3u', 'Gods Law And Mans Needs - Dean Buchanan (01-31-2010 PM)')" title="Click to listen">01/31/2010 God's Law And Man's Needs - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/1-31-2010_PM_God's_Law_And_Man's_Needs_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100207AM.m3u', 'The Appointment Of Shepherds In The Lords Church - Dean Buchanan (02-07-2010 AM)')" title="Click to listen">02/07/2010 The Appointment Of Shepherds In The Lord's Church - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-7-10_AM_The_Appointment_Of_Shepherds_In_The_Lord's_Church_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100207PM.m3u', 'The Organization Of The New Testament Church - Dean Buchanan (02-07-2010 PM)')" title="Click to listen">02/07/2010 The Organization Of The New Testament Church - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-7-10_PM_The_Organization_Of_The_New_Testament_Church_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100214AM.m3u', 'Satans Greatest Weapon - Dean Buchanan (02-14-2010 AM)')" title="Click to listen">02/14/2010 Satan's Greatest Weapon - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-14-2010_AM_Satan's_Greatest_Weapon_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100221AM.m3u', 'Who Is Without Sin? - Dean Buchanan (02-21-2010 AM)')" title="Click to listen">02/21/2010 Who Is Without Sin? - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-21-2010_AM_Who_Is_Without_Sin_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100228AM.m3u', 'The Forerunner of Destruction - Dean Buchanan (02-28-2010 AM)')" title="Click to listen">02/28/2010 The Forerunner of Destruction - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-28-10_AM_The_Forerunner_of_Destruction_-_Dean_Buchanon.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100228PM.m3u', 'One Deadly Disease - Dean Buchanan (02-28-2010 PM)')" title="Click to listen">02/28/2010 One Deadly Disease - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/2-28-10_PM_One_Deadly_Disease_-_Dean_Buchanon.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100307AM.m3u', 'Reconciled to God - Houston Bynum (03-07-2010 AM)')" title="Click to listen">03/07/2010 Reconciled to God - Houston Bynum</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-7-10_AM_Reconciled_To_God-Houston_Bynum.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100307PM.m3u', 'Soldiers of Christ - Houston Bynum (03-07-2010 PM)')" title="Click to listen">03/07/2010 Soldiers of Christ - Houston Bynum</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-7-10_PM_Soldiers_Of_Christ-Houston_Bynum.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100314AM.m3u', 'Little Foxes That Spoil The Vines - Dean Buchanan (03-14-2010 AM)')" title="Click to listen">03/14/2010 Little Foxes That Spoil The Vines - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-14-0_am_Little_Foxes_That_Spoil_The_Vines-Dean_Buchanan.mp3" title="Right Click to save file">download</a>
+<table class="NormalText" align="right">
+<tbody>
+<tr valign="middle" height="180"></tr></tbody></table></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100321AM.m3u', 'The Measure of a Strong Church - Hillary Broome (03-21-2010 AM)')" title="Click to listen">03/21/2010 The Measure of a Strong Church - Hillary Bloome</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-21-10_AM_The_Measure_of_A_Strong_Church-Hillary_Broome.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100321PM.m3u', 'Dem Dry Bones - Hillary Broome (03-21-2010 PM)')" title="Click to listen">03/21/2010 Dem Dry Bones - Hillary Bloome</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-21-10_PM_Dem_Dry_Bones-Hillary_Broome.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100328AM.m3u', 'A Faith For the Fire - Michael Justice (03-28-2010 AM)')" title="Click to listen">03/28/2010 A Faith for the Fire - Michael Justice</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/3-28-10_AM_A_Faith_For_The_Fire-Michael_Justice.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100404AM.m3u', 'The Way of Forgiveness - Dean Buchanan (04-04-2010 AM)')" title="Click to listen">04/04/2010 The Way of Forgiveness - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-4-10_AM_The_Way_Of_Forgiveness-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100404PM.m3u', 'The Cure for Insomnia - Dean Buchanan (04-04-2010 PM)')" title="Click to listen">04/04/2010 The Cure for Insomnia - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-4-10_PM_The_Cure_For_Insomnia-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100411AM.m3u', 'A Vice of the Virtuous - Dean Buchanan (04-11-2010 AM)')" title="Click to listen">04/11/2010 A Vice of the Virtuous - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-11-10_AM_A_Vice_Of_The_Virtuous_-_Dean_Buchanan.mp3" title="Right Click to save file">download</a>
+<table class="NormalText" align="right">
+<tbody>
+<tr valign="middle" height="180"></tr>
+<tr valign="middle" height="180"></tr></tbody></table></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100411PM.m3u', 'A Rottenness to the Bones - Dean Buchanan (04-11-2010 PM)')" title="Click to listen">04/11/2010 A Rottenness to the Bones - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-11-10_PM_A_Rottenness_To_The_Bones-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100418AM.m3u', 'Will
+We Know Each Other in Heaven - Dean Buchanan (04-18-2010 AM)')" title="Click to listen">04/18/2010
+ Will We Know Each Other in Heaven - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-18-10%20
+AM_Will_We_Know_Each_Other_In_Heaven-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100425AM.m3u', 'What About Tomorrow - Dean Buchanan (04-25-2010 AM)')" title="Click to listen">04/25/2010 What About Tomorrow - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-25-10_AM_What_About_Tomorrow-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100425PM.m3u', 'How Should We View Christ - Dean Buchanan (04-25-2010 PM)')" title="Click to listen">04/25/2010 How Should We View Christ - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/4-25-10_PM_How_Should_We_View_Christ.mp3" title="Right Click to save file">download</a>
+<table class="NormalText" align="right">
+<tbody>
+<tr valign="middle" height="180"></tr>
+<tr valign="middle" height="180"></tr></tbody></table></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100502AM.m3u',
+'Overcoming Attacks to Our Faith - Kevin Ruiz(05-02-2010 AM)')" title="Click to listen">05/02/2010
+ Overcoming Attacks to Our Faith - Kevin Ruiz</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-2-10_AM_Overcoming_Attacks_To_Our_Faith-Kevin_Ruiz.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100502PM.m3u', 'The Platform for Unity - Kevin Ruiz (05-02-2010 PM)')" title="Click to listen">05/02/2010 The Platform for Unity - Kevin Ruiz</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-2-10_PM_The_Platform_For_Unity-Kevin_Ruiz.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100509AM.m3u',
+'Almost - Mark Simons(05-09-2010 AM)')" title="Click to listen">05/09/2010 Almost - Mark Simons</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-9-10%20AM_Almost-Mark_Simons.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100509PM.m3u',
+'Six Ways to Win Over Worry - Mark Simons(05-09-2010 PM)')" title="Click to listen">05/09/2010 Six Ways to Win Over Worry - Mark Simons</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-9-10_PM_Six_Ways_To_Win_Over_Worry-Mark_Simons.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100516AM.m3u',
+'Repentence - Paul Nygard(05-16-2010 AM)')" title="Click to listen">05/16/2010 Repentence - Paul Nygard</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-16-2010_AM_Repentance-Paul_Nygard.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100523AM.m3u',
+'What is Your Isaac
+ - Dean Buchanan(05-23-2010 AM)')" title="Click to listen">05/23/2010 What is Your Issac - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-23-10_AM_What_Is_Your_Isaac-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>    </tr>
+<tr>
+<td><a href="javascript:startSermon('20100523PM.m3u',
+'Risen with Christ
+ - Dean Buchanan(05-23-2010 PM)')" title="Click to listen">05/23/2010 Risen with Christ - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-23-10_PM_Risen_With_Christ-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td>
+<tr>    
+<td><a href="javascript:startSermon('20100530AM.m3u',
+'The Simplicity In Christ - Dean Buchanan (05-30-2010 AM)')" title="Click to listen">05/30/2010 The Simplicity In Christ - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-30-10_AM_The_Simplicity_In_Christ-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100530PM.m3u',
+'Breaking the Alabaster Flask - Dean Buchanan (05-30-2010 PM)')" title="Click to listen">05/30/2010 Breaking the Alabaster Flask - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/5-30-10_PM_Breaking_the_Alabaster_Flask-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100606AM.m3u',
+'Marks of A Christian (Part 1) - Dean Buchanan (06-06-2010 AM)')" title="Click to listen">06/06/2010 Marks of A Christian (Part 1) - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-6-10_AM_Marks_Of_A_Christian_Part_1-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100606PM.m3u',
+'Marks of A Christian (Part 2) - Dean Buchanan (06-06-2010 PM)')" title="Click to listen">06/06/2010 Marks of A Christian (Part 2) - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-6-10_PM_Marks_Of_A_Christian_Part_2-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100613AM.m3u',
+'You Are Needed - Dean Buchanan (06-13-2010 AM)')" title="Click to listen">06/13/2010 You Are Needed - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-13-10_AM_You_Are_Needed-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100613PM.m3u',
+'If I Had But One Sermon To Hear - Dean Buchanan (06-13-2010 PM)')" title="Click to listen">06/13/2010 If I Had But One Sermon To Hear - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-13-10_PM_If_I_Had_But_One_Sermon_To_Hear-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100620AM.m3u',
+'The Road to Jerusalem - Dean Buchanan (06-20-2010 AM)')" title="Click to listen">06/20/2010 The Road to Jerusalem - Dean Buchanan</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-20-2010_AM_The_Road_To_Jerusalem-Dean_Buchanan.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100627AM.m3u',
+'The Eternal Abode of the Righteous - Kevin Ruiz (06-27-2010 AM)')" title="Click to listen">06/27/2010 The Eternal Abode of the Righteous - Kevin Ruiz</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-27-10_AM_The_Eternal_Abode_Of_The_Righteous-Kevin_Ruiz.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100627PM.m3u',
+'The Fruit of the Spirit...Love - Kevin Ruiz (06-27-2010 PM)')" title="Click to listen">06/27/2010 The Fruit of the Spirit...Love - Kevin Ruiz</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/6-27-10_PM_The_Fruit_Of_The_Spirit_Love-Kevin_Ruiz.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100704AM.m3u',
+'Liberty in Christ - Kevin Ruiz (07-04-2010 AM)')" title="Click to listen">07/04/2010 Liberty in Christ - Kevin Ruiz</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-04-10_AM_Liberty_In_Christ-Kevin_Ruiz.mp3" title="Right Click to save file">download</a></td></tr>
+<tr>
+<td><a href="javascript:startSermon('20100704PM.m3u',
+'The Fruit of the Spirit...Joy - Kevin Ruiz (07-04-2010 PM)')" title="Click to listen">07/04/2010 The Fruit of the Spirit...Joy - Kevin Ruiz</a>&nbsp;&nbsp;<a class="TinyText" href="../../mp3/7-04-10_PM_The_Fruit_Of_The_Spirit_-_Joy-Kevin_Ruiz.mp3" title="Right Click to save file">download</a></td></tr>
+
+</tr></tbody></table></div>
+<table class="NormalText" align="right">        		
+<tbody>
+<tr valign="middle" height="180">			
+<td class="NormalText"><br />
+</td></tr></tbody></table></th>
+<td valign="top">
+<table class="NormalText" align="right">
+<tbody>
+<tr valign="middle" height="180"><a href="RequestSermonCD"><img alt="" src="../../images/SermonsOnCD2.jpg" border="1" /></a></tr></tbody></table><br />
+<font size="+2">Archives</font><select name="archives" class="NormalText" size="1" onchange="loadSelection(this.value)">
+<option value="2010">Current</option>
+<option value="2009">2009</option>
+<option value="2008">2008</option>
+<option value="2007">2007</option>
+<option value="2006">2006</option></select></td></tr></tbody></table></td></tr></tbody></table></form></td>
+</tr>
+</table>
+</html>

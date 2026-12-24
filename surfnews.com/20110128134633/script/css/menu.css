@@ -1,0 +1,25 @@
+/*dichiarazioni chiave per i sottomenu e l'effetto a comparsa
+NB: classe open è necessaria per JQuery*/
+
+ul.lavaLampWithImage #menuShop
+{
+    position: absolute;
+    top: -9999px;
+    left: -1px;
+    width: 869px;
+    padding: 13px;
+    margin-left: 23px;
+    margin-top: -2px;
+    /*border: 1px solid #5898F2;
+    overflow:hidden;*/
+    background: #000;
+    -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+    filter: alpha(opacity=80);
+    opacity: .8;
+    }
+ul.lavaLampWithImage li:hover #menuShop, ul.lavaLampWithImage li #menuShop.open
+{
+    top: 40px;
+    overflow:hidden;
+    z-index: 1000
+    }

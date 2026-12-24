@@ -1,0 +1,3629 @@
+/* CSS Document */
+/*
+-----------------------------------------------------
+FileName:	
+Version:	dev110204a
+Media:		Screen
+-----------------------------------------------------
+*/
+ 
+ 
+/* GLOBAL TAGS */
+/* ----------------------------------------------------- */
+
+body, th, td, textarea {	
+	font-family: Arial, Helvetica, sans-serif, bold;
+	/*font-size:.80em;*/	
+	font-size: small;	
+	padding-bottom:8px;
+}
+/*
+tr > th, tr > td {  Mozila Fix 
+	font-size: smaller;
+}*/
+a:hover {	
+	text-decoration:none;
+}
+
+p {
+    margin-top: .5em;
+	line-height: 1.5em;	
+}
+hr { 
+	height:0px;
+	border-top:1px solid; 
+	border-bottom-width:0px;
+	border-right:0px none;
+	border-left:0px none;
+	clear:both;
+}
+span hr {	
+	border-top:1px dashed; 	
+}
+form {
+	margin:0px;
+	padding:0px;
+        
+}
+/* New Member Enrollement*/
+.me_form_wrap label strong {
+	margin-top:10px;
+	display:block;
+}
+#payment_information #country select {
+	font-size: 9px;
+    width:222px;
+}
+#exchange_form_input select,
+#exchange_form select,
+#exchange_form_after_unit #exchange_form_input select {
+	font-size: 9px;
+    width:215px;
+}
+#exchange_form .col_1-2 select,
+#exchange_form .col_1-4 select {
+	font-size: 11px;
+    width:40px;
+}
+.side_menu_box input {
+        font-size:12px;
+
+}
+
+#exchange_form_numof #exchange_form_numof_adults select,
+#exchange_form_numof #exchange_form_numof_children select {
+	font-size: px;
+        width:40px;
+}
+small {
+	line-height:1.25em;
+}
+
+sup {font-size:.8em; text-transform:uppercase; margin-left:3px;}
+
+small sup {font-size:.5em; text-transform:uppercase; margin-left:3px;}
+
+.disclaimer {
+	font-size:small;	
+	line-height:.5em;
+}
+ul li {
+	margin-bottom:.4em;
+}
+pre {
+        font-size:12px;
+        font-family: Arial, Helvetica, sans-serif;
+}
+#magazine {
+	margin:-1.25em 0 0 456px;
+}
+
+/* layout positioning + formating */
+/* ----------------------------------------------------- */
+.float_left {
+	float:left;
+	margin:1em 1em 1em 0em;
+}
+.float_right {
+	float:right;
+	margin:1em 0em 1em 1em;
+}
+/* HEADERS */
+/* ----------------------------------------------------- */
+h1 {		
+	font-family: Arial, Verdana, Helvetica, sans-serif; 
+	font-size:1.975em;
+	margin-bottom:.4em;
+	letter-spacing:-.050em;
+}
+h2 {	
+	letter-spacing:-1px;
+	font-family: Arial, Verdana, Helvetica, sans-serif; 
+	font-size: 1.34em;
+	margin-bottom: 3px;
+	padding-bottom: 0px;
+}
+h3 {	
+	font-weight: bold;
+	font-family: Verdana, Arial, Helvetica, sans-serif; 
+	font-size: 0.975em;
+	margin-bottom: 3px;
+	padding-bottom: 0px;
+}
+h4 {
+	font-family: Verdana, Arial, Helvetica, sans-serif; 
+	font-size: 12px;
+	margin-bottom: 3px;
+	padding-bottom: 0px;
+}
+h5, h6 {	
+	font-family: Verdana, Arial, Helvetica, sans-serif; 
+    font-size: 0.85em;
+    margin-bottom: 5px;
+	padding-bottom: 0px;
+}
+#page_content p {
+	margin-top: 0px;
+	margin-bottom: 1em;
+}
+H1 span {
+	display:none;
+}
+H2 span {
+	display:none;
+}
+/* PRINT FORMATING */
+@media print {
+	body {		
+		margin:0px;
+	}		
+	#headercolumn1 { 
+		display:none;			
+	} 
+	#headercolumn2 {
+		display:none;		
+	}	
+	#bodygroup {
+		padding:0px;
+		margin:0px;		
+	}
+	#column1 { 
+		width:1.3in!important;		
+	}
+	#sidemenu {
+		display:none;
+	}
+	#column2 { 
+		width:5.2in!important;		
+	}
+	#column3 { 
+		width:1.5in!important;				
+	}
+	#column3 img {
+		display:none;
+	}
+	#footermenu {
+		display:none;
+	}
+	#footerlinks {
+		display:none;
+	}
+	#resort_directory_search {
+		display:none;
+	}		
+	.tdi_chart span { 
+		display:inline!important;
+	}
+	#fast_facts {
+		display:block!important;
+		position:static!important;
+		background-color:transparent!important;
+	}
+	
+	a.pop_up span, a.pop_up_rewards
+	{
+		position:fixed!important;
+		visibility:visible!important;
+	}
+	
+	#me_cart_ack_terms_and_conditions
+	{
+		display:block!important;
+		page-break-before:always;
+	}
+}
+
+/* CSS FORMATING FIX */
+/* ----------------------------------------------------- */
+.clear_both {
+	clear:both;
+	font: 1px/1px monospace;
+	display: block;
+}
+/* FOR EXPANDING SECTIONS */
+/* ----------------------------------------------------- */
+.display_none {
+	display:none;
+}
+.display_block {
+	display:block;
+}
+.display_inline {
+	display:inline;
+}
+/* LOGIN FORM */
+/* ----------------------------------------------------- */
+
+
+#loginform form {
+	margin:0px;
+	padding:0px;
+}
+
+#loginform2 {
+	float:right;
+	width:500px;
+}
+
+
+#loginform2 form {
+	margin:0px;
+	padding:0px 0px 10px;
+}
+
+.login_cols {float:left;}
+
+#loginform input[type="text"],
+#loginform input[type="password"] {
+	border:1px solid #7f9db9;
+	margin-right:20px;
+}
+
+#loginform label {
+		font-family:Arial, Helvetica, sans-serif;
+		font-weight:normal;
+		font-size:11px;
+		text-transform:capitalize;
+}
+
+#loginform ul {
+	list-style:none;
+	margin:0px;
+	padding-left:0px;
+	margin-top:5px;
+}
+#loginform li {
+	margin:0px;
+	padding-left:0px;
+	float:left;
+	width:100px;
+	font-size:11px;
+}
+
+#loginform li a {margin-top:4px; display:block;}
+
+
+
+#loginform #remebermelabel {	
+	font-weight: normal;
+}
+/* Login Content */
+/* ----------------------------------------------------- */
+#login_content ul {
+	margin:10px 0px 10px 8px;
+	padding:0px;
+	}
+
+#login_content ul li {
+	margin-left:16px;
+}
+
+#login_content ul,
+#login_manage_my_account ul {
+        font-size: 12px;
+	line-height:1.4em;
+}
+#login_exchange p {
+       font-size: 12px;
+}
+#login_manage_my_account { 
+	margin-top:20px;			
+}
+#login_content h2,
+#login_manage_my_account h2{
+	font-size: small;
+	letter-spacing:1px;
+}
+
+#login_content h2 {color:#007dc3; font-weight:bolder; font-family:Arial, Helvetica, sans-serif; font-size:1.40em; letter-spacing:-1px;}
+
+
+#login_exchange ul li {
+	
+	
+}
+#login_exchange,
+#login_getaway,
+#login_benefits {
+	width: 240px;
+	float:left;
+	position:relative;
+	margin-right:10px;
+}
+#login_exchange img,
+#login_getaway img,
+#login_benefits img{
+	float:left;
+	margin-right: 5px;	
+}
+
+#login_content {
+	border-top:1px solid #ccbb7b;
+	background: transparent url(/images/iw/bg_login_content.gif) repeat-x;
+	background-color:#fffedc;
+	background-position:bottom;
+	margin-bottom:10px;
+	padding: 0px 24px 10px 24px;
+}
+
+.divider {width:1px; background-color:#e3dab4; height:115px; float:left; margin:10px 35px 0px 35px;}
+
+#loginbg {
+	background: transparent url(/images/login-bg.gif) repeat-x 0 -4px;
+	width:403px; /*423px actual*/
+	height:70px; /*90px actual*/
+	float:right;
+	padding: 10px;
+}
+
+
+/* Members Corner */
+/* ----------------------------------------------------- */
+#member_corner {
+	border:1px solid #CCC; 
+	width:107px; 
+	height:118px;
+	float:right;
+	display:block;
+}
+#member_corner h5 {
+	font-size: 11px;
+	margin-top: 0px;
+	padding-left:3px;
+    padding-bottom:3px;
+	margin-bottom:3px;
+	background-color: #EEEED9;
+}
+#member_corner a:hover {
+        color:#DF5B03;
+
+}
+#member_corner ul {
+	margin-left:5px;
+	padding-left:0px;
+	margin-top:0px;	
+	margin-bottom:0px;
+}
+#member_corner li {
+        font-size:11px;
+	margin-bottom:0px;
+        margin-top:2px;
+	margin-left:0px;
+        padding-top:0px;
+        padding-bottom:2px;
+	padding-left:0px;
+	list-style:none;
+}
+#member_corner a {
+	text-decoration: none;	
+}
+/* Members Offer */
+/* ----------------------------------------------------- */
+#member_offer {
+	float:left;	
+	color:red;	
+	height:120px; 
+	width:100px;	
+}
+/* Message Body Areas */
+/* ----------------------------------------------------- */
+#bodymessage, #headermessage {
+	background-color: #66CC00;
+	padding: 0px 10px 10px 10px;
+	color: #FFFFFF;
+	border: thin dashed;
+	display:none;
+}
+#bodymessage, #headermessage h2 {
+	text-transform: capitalize;
+	color: #FFFFFF;
+}
+/* ALERTS MESSAGES */
+/* ----------------------------------------------------- */
+.alert_message, .alert_message_action {
+	margin: 10px 0px 20px 0px;
+	white-space:normal;
+}
+.alert_message a, .alert_message_action a {
+	color:#CC0000;
+	text-decoration:none;	
+}
+.alert_message a:hover, .alert_message_action a:hover {
+	text-decoration: underline;
+	color:#CC0000;
+	cursor:pointer;
+}
+.alert_message h5, .alert_message_action h5 {
+	color:#CC0000;	
+	margin:0px;
+	padding:0px;
+}
+.alert_message_action h5 { 
+	margin-bottom:.5em;
+}
+.alert_message_action form {
+	margin-bottom:1em;	
+	height:1em;
+}
+.alert_message p, .alert_message_action p {
+	margin:0px 0px 0em 0px;
+	padding:0px;
+	line-height: normal;
+}
+.alert_message_action p {
+	margin-bottom:1em;
+}
+.alert_message a:link p, .alert_message_action a:link p {
+	color:#000;
+	text-decoration:none;
+	font-weight:normal;
+}
+.alert_message a:hover p, .alert_message a:visited p, 
+.alert_message_action a:hover p, .alert_message_action a:visited p {	
+	text-decoration:none;
+}
+.alert_message_action {
+	border-bottom:1px solid #CCC;
+}
+strong span {
+	color:#CC0000; 
+}
+/* ! alert/message box */
+em span p { 	 	
+	border:3px solid;	
+	padding:3px .5em 10px 35px;	
+	background-image: url(/images/alert_bg.gif);
+	background-repeat:repeat-y;
+	background-position:left top;
+	font-style: normal;
+	position:inherit;
+	min-height:30px;
+	margin: 10px;
+}
+
+div > em span p {
+	height:auto;
+	min-height:35px;
+}
+em span h3 {
+	border:1px solid;
+	text-align: center;
+	padding:.4em 0em .6em 0em;
+	font-style:normal;
+	margin-top:10px;
+	text-transform: capitalize;
+}	
+em span span p  {
+	border:3px solid;	
+	padding:3px .5em 10px 35px;	
+	background-image: url(/images/message_bg.gif);
+	background-repeat:repeat-y;
+	background-position:left top;
+	font-style: normal;	 
+	position:relative;
+}
+/* RESORT DIRECTORY SEARCH */
+/* ----------------------------------------------------- */
+#resort_directory_search { 
+	display:block;
+	width:195px;
+	height:20px; 
+	float:right; 
+	padding-left:30px;
+	background-image:url(/images/icon_magnetify.gif);
+	background-position:left;
+	background-repeat:no-repeat;
+	clear:none;
+	background-color:white;
+}
+/* ADS */
+/* ----------------------------------------------------- */
+#ad_med_banner {
+	background-color: #FF9900;
+
+	margin-bottom: 1em ;
+	border-bottom:1px solid #FF9900;
+}
+#ad_med_banner h5 {
+	margin-top: 3px;
+	margin-bottom: 6px;
+
+	color: #FFFFFF;
+	text-align:center;
+	padding-bottom:3px;	
+}
+#ad_med_banner a {
+	color:#FFFFFF;
+}
+#ad_med_banner a:hover {
+	text-decoration:none;
+}
+/* Ad small w/ icon and text */
+/* ----------------------------------------------------- */
+.ad_sm_icon_text {
+	position:relative;
+	width: 219px;
+	margin: 10px 0px 10px 0px;
+	height:75px;
+	border-bottom:1px dotted #CCC;
+	overflow-y:hidden;
+}
+.ad_sm_icon_text div {
+	 padding-bottom:8px;	
+	/*min-height:65px;*/
+	/*margin-left:95px;*/
+}
+.ad_sm_icon_text a {
+	text-decoration: none;
+}
+
+.ad_sm_icon_text img {
+	padding-right:5px;
+	border:none;
+	float:left; 
+	                         
+}
+.ad_sm_icon_text h5 {
+	padding:0px;
+	margin:0px;
+	font-size:11px; 	
+}
+
+.ad_sm_icon_text a:hover h5  {
+        color:#DF5B03;
+		text-decoration:underline;
+}
+
+.ad_sm_icon_text p {
+	margin:0px;
+	padding:0px;
+	line-height: normal;
+	font-size:11px !important;
+}
+.ad_sm_icon_text a:link p small {
+	color:#000;
+}
+.ad_sm_icon_text a:link p {
+	color:#000;
+}
+.ad_sm_icon_text a:hover p small, .ad_sm_icon_text a:visited p small {	
+	text-decoration:none;
+}
+.ad_sm_icon_text a:hover p, .ad_sm_icon_text a:visited p {	
+	text-decoration:none;
+	color:#666666;	
+}
+/* Special Offers */
+/* ----------------------------------------------------- */
+#page_offers #column2 {
+	padding-bottom:150px;/*Makes page longer if not enough content to push it down*/
+}
+
+.offers_icon_text
+{
+	width: 475px;
+	margin: 20px 0px 10px 10px;
+	position:relative;
+	min-height:80px;
+	border-bottom:2px dotted #8C7100;
+}
+.offers_icon_text a
+{
+	text-decoration: none;
+} 
+.offers_icon_text img 
+{
+	float:left;	
+	border:none;                     
+}
+.offers_icon_text h5
+{
+	padding:0px;
+	margin:0px;
+	margin-bottom: 5px;
+	font-size:small; 	
+}
+.offers_icon_text p
+{
+	margin:0px;	
+	padding:0px;
+	line-height: normal;
+	color:#6A6969;
+}
+.offers_icon_text div
+{
+	float:right;
+	width:330px;
+	min-height:80px;	   
+}
+/* .offers_icon_text_links */
+.offers_icon_text_links
+{	
+	position:relative;
+}
+.offers_icon_text_links h3
+{
+	margin:0px;
+}
+.offers_icon_text_links img
+{
+	float:left;
+	border:0px;
+}
+.offers_icon_text_links div
+{
+	float:left;
+	margin-left:10px;
+	width:450px;
+	padding:0px;
+		
+}
+.offers_icon_text_links p
+{
+	margin:0px;
+}
+.offers_icon_text_links span
+{
+	float:right;
+
+}
+/* end: .offers_icon_text_links */
+
+
+.offers_icon_text a p {
+	font-weight: normal;
+}
+#offers_bullet {
+}
+#offers_bullet ul { 
+	margin: 18px;
+	margin-left:0px;
+	padding-left:0px;
+}
+#offers_bullet li {
+	list-style-type:square;
+	margin-left:25px; 	
+}
+#offers_bullet h5 {
+	padding:0px;
+	margin:0px;
+	margin-bottom: 5px;
+	font-size:small; 
+}
+#offers_bullet p {
+	margin:0px;
+	padding:0px;
+	line-height: normal;
+	color:#6A6969;
+	margin-bottom: 2em;
+}
+#offers_bullet a:link p {
+	text-decoration:none;
+	font-weight:normal;
+	}
+#offers_bullet a:hover p, #offers_bullet a:visited p {
+	color: #CCC;
+	text-decoration:none;
+	}
+/* PROMOTIONS */
+/* ----------------------------------------------------- */
+.promotion {
+	border: 1px solid;
+	padding:10px; 
+	display:block;
+	height:70px;	
+}
+.promotion_me {
+	border: 1px solid;
+	padding:10px; 
+	display:block;
+	background-color:#FFFFFF;	
+}
+
+.promotion_me h5 {
+	margin-top:0px;
+	}
+
+.highlight_me {
+	border: 1px solid #FFCC66;
+	padding:5px 10px 10px 10px; 
+	display:block;
+	background-color:#fff6cf;	
+	margin-bottom:10px;
+	
+}
+.promotion h5 {
+	margin:0px 0px 5px 0px;
+}
+.promotion a h5  {
+        text-decoration:none;
+}
+.promotion a:hover h5 {
+        text-decoration:underline;
+}
+.promotion a:visited h5 {
+        text-decoration:none;
+}
+.promotion p { 
+	line-height: normal;
+	margin-top: 0px;
+}
+.promotion a:link p {
+	color:#000;
+	text-decoration:none;	
+}
+.promotion a:hover p, .promotion a:visited p {	
+	text-decoration:none;
+}
+#promotion_col_a, #promotion_col_b {
+	display:block;
+	float:left;	
+	width:247px;
+}
+#promotion_col_a { 
+	margin-right:10px;
+}
+
+/* BUTTON */
+/* ----------------------------------------------------- */
+.button,
+.button_cancel,
+.button_col1 {
+	float:right;
+}
+
+.button_wide {
+	padding-left: 5px;
+	padding-right: 5px;
+	float:right;
+}
+
+.button_inline {
+	padding-left: 5px;
+	padding-right: 5px;
+}
+.shop_offer_callout_button .button {
+	font-size:small;
+} 
+.button_col1 {
+	border-bottom: 2px solid #E2BE68;
+	border-right: 2px solid #E2BE68;
+}
+#booking_tool_button_kerning {
+        margin-top:40px;
+}
+.pl_button {
+	font-size: 15px;	
+	color: #FFFFFF;
+    font-family: arial;
+	font-weight: bolder;
+	font-variant: small-caps;
+	border: none;
+	border-bottom: 2px solid #D8E1EB;
+	border-right: 2px solid #D8E1EB;
+	font-stretch:semi-expanded;
+	margin-left: 5px;
+	cursor: hand;	
+}
+/* Membership Benefits Landing page Centered Button */
+.button_wide_membership_benefits {
+	padding-left: 5px;
+	padding-right: 5px;
+	
+}
+/* TRANSACTION */
+/* ----------------------------------------------------- */
+#ad_confirmation {
+	border: 0px solid;
+	float:left;	
+}
+#ad_confirmation img {
+	border:0px solid;
+}
+	
+#ad_confirmation ul {
+	list-style-type: none;
+	padding:0px;
+	margin: 0px;
+}
+#ad_confirmation li {	
+	list-style-type: none;
+	padding:0px;
+	margin: 10px;
+}
+#ad_confirmation div {
+	border: 1px solid #CCC;
+	padding: 5px;
+	text-align:center;
+}
+#ad_confirmation h5 {
+	margin: 0px;
+	padding: 0px;
+}
+#ad_confirmation a:link p {
+	margin: 0px;
+	padding: 0px;
+	text-decoration:none;
+	font-weight: normal;
+	color:#000;
+}
+/* PAYMENT */
+/* ----------------------------------------------------- */
+#your_order {
+ 	width: 520px;
+	height: 100%;
+}
+#your_order table {
+	padding:10px;
+	margin:0px;
+	border: 0px;
+	background-color: #ECF1F8;
+}
+#your_order td,
+#your_order th {
+	border: 0px;
+}
+.your_order_price_highlight {
+	background-color: #D8E1EB;
+}
+.your_order_nobg {
+	background-color:#FFF;
+}
+
+#payment_information {
+	height:100%;
+	top: 0px;
+	right:0px;
+	background-color:#FFEAA8;
+	padding: 10px;
+}
+#billing_info {
+		min-height:375px; /*Fix for payment information page on Mozilla 2.0.0.16*/
+}
+#payment_information p {
+	margin:.5em 0px .5em 0px;
+}
+#payment_information td
+{
+	border:none;
+}
+/*transaction complete*/
+/*------------------------------------------------------ */
+.your_order_bg {
+	background-color: #ECF1F8;
+	position:relative;
+	padding: 10px;
+}
+#your_order_exchange_info {
+	width: 60%;
+	float:left;
+	position: relative;
+}
+#your_order_member_info {
+	float:left;
+	position:relative;
+}
+#your_order_exchange_info h4,
+#your_order_member_info h4 {
+	color:#8C7100;
+}
+/* TABLE */
+/* ----------------------------------------------------- */
+
+#points_matrix .resort_header_row  {
+        border-bottom:1px solid #CCC;
+}
+#points_matrix .table_frame td,
+#points_matrix .table_frame th {
+        font-size: 11px!important;
+        font-weight:lighter;
+}
+#points_matrix .table_frame th {
+        background-color:#f3f3f3;
+        padding:5px;
+        border-right:1px solid #CCC;
+}
+.table_frame,
+.table_frame_transaction_completed {
+	width: 99.5%; /* CSS border fix*/
+	border:1px solid #CCC;
+	margin-top: 10px;	
+	padding-bottom: 0px;
+	position:relative;
+	z-index:1;
+		-moz-border-radius: 5px 5px 0 0;
+	-webkit-border-radius: 5px 5px 0 0;
+}
+.table_frame_transaction_completed {
+	width: 81%;
+	float: left;
+}
+.table_frame_transaction_completed h3 {
+	font-size: small;
+	margin: 0px;
+}
+.table_frame_body,
+.table_frame_transaction_completed_body {
+	padding: 10px 10px 0 10px;
+	margin: 0px;		
+}
+.table_frame_body {
+	padding:none;
+	margin: 0px;
+	background-color:white;		
+}
+
+
+.table_frame_transaction_completed_body {
+	position: relative;
+	float:left;
+}
+.table_frame_transaction_completed_body ul {
+	margin:0px;
+	margin-top: 1em;
+	margin-bottom: 1em;
+	padding:0px;
+}
+.table_frame_transaction_completed_body li {
+	list-style-type:none;
+	margin:0px;
+	padding:0px;
+	margin-bottom: .25em;
+}
+.table_frame table {
+	width: 100%;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	padding-top: 0px; 
+	vertical-align:top; 	
+}
+.table_frame td {
+	/*border-bottom:1px solid #CCC;*/ 
+	padding-top:4px;
+	padding-bottom:3px;
+}
+
+.table_frame td.one {
+	border:none; 
+	width:100px;
+	padding:10px 10px 10px 20px;
+	
+}
+
+.table_frame td.two {
+	border:none; 
+	width:200px;
+	padding:10px 10px 10px 50px;
+}
+
+.table_frame td.three {
+	border:none; 
+	padding:10px 10px 10px 100px;
+}
+
+
+.unit_footer {
+	border:none; 
+	padding:10px 10px 0px 10px;
+}
+
+.unitContainer {
+	background-image:url(/images/iw/footer_bg.gif);
+	background-position:bottom;
+	background-repeat:repeat-x;
+	border:none; 
+	height:100px;
+	
+}
+.submitButton {
+	padding-top:5px;
+}
+#placeRequest,
+#depExtend {
+	padding-top:5px;
+	padding-left:15px;
+	padding-right:0px;
+	background-position:left bottom;
+	background-repeat:no-repeat;
+	float:none;
+	line-height:18px;
+	position:relative;
+}
+#depExtend {
+	background-image:url(/images/iw/dep_extend_arrow_box.gif);
+}
+#placeRequest {
+	background-image:url(/images/iw/orange_check.gif);
+}
+#depExtend span,
+#placeRequest span {
+ 
+	font-family:Verdana,Arial,Helvetica;
+	font-size:10px;
+	font-weight: bold;
+	padding-left:4px;
+	
+}
+
+/*ss buttons*/
+
+#submitButton:hover input {
+  margin-top:-23px;    /* Negative height of half the sprite, to push the image up */
+}
+
+
+#submitButton {
+	cursor:pointer;       /* Give it the hand cursor, like a link */
+	height:23px;          /* Image has a height of 80px, only show the first half */
+	overflow:hidden;      /* Hide the overflow */
+	width:145px;          /* Width of the image */
+	margin-bottom:4px;    /* Separate buttons from the next */
+}
+
+.table_frame th {
+	border-bottom: 1px solid #CCC; 	
+}
+tr.bottom_border td {
+	border-bottom: 1px solid #ddd; 	
+}
+.table_frame_body form table {
+	margin-bottom: 2em;
+}
+.table_frame table p {
+	line-height: normal;
+	margin: 0px;
+	padding: 0px;	
+}
+.table_frame p {
+	line-height: normal;
+	margin-top:0px;
+	padding: 0px;		 	
+}
+.table_frame h3 {
+	padding: 10px;
+	margin-top:0px;
+}
+.table_frame .resort_title,
+.table_frame .resort_icons  {
+	padding: 0px;
+}
+.table_frame small, 
+.menu_page_result small {
+	margin-bottom: 5px; 
+	font-weight:bold;
+}
+.table_frame .padding {
+	padding-left:10px;
+	padding-right:10px;
+}
+.table_frame .resort_header_row, 
+.table_frame .exchange_header_row,
+.table_frame_transaction_completed .transaction_header_row {
+	background-color:#ECF1F8;
+	display:block;
+	padding:5px 5px 5px 10px;
+	margin:0px;
+}
+.table_frame .my_resort_header_row,
+.table_frame .my_unit_header_row {
+	background-color:#fdf1ce;
+	display:block;
+	padding:5px;
+	margin:0px;
+}
+.table_frame_body h3 {
+	margin-left:-10px;
+}
+.table_frame_body ul,
+.table_frame_body li {
+	margin-top:0px;
+	margin-bottom: 0px;
+	padding:0px;
+}
+.table_frame_body li {
+	margin-left: 0px; 
+	padding-left:0px; 	
+	vertical-align:super;
+}
+.table_frame_body img {
+	margin-left: .1em;
+}
+.exchange_header_row h3,
+.my_unit_header_row h3,
+.transaction_header_row p {
+	margin:0px;
+	padding:0px;
+	font-size:small;
+	color:#000000;
+}
+.table_frame .color_bg { 
+	background-color:#F6F8FB;
+}
+.table_message {
+	margin:0px;
+	padding: 0px 10px 5px 20px;
+	font-size:.86em;		
+	line-height:11px;				
+}
+
+.promo_gw_availabilities, .promo_ex_availabilities {
+            float:left;
+            max-width:140px;
+}
+
+.table_frame_message_tr .promo_ex_availabilities,
+.table_frame_message_tr .promo_gw_availabilities
+{
+	border-bottom:1px solid #CCC;
+	padding:10px;
+	margin-bottom:4px;
+	font-size:0.86em;
+}
+
+.table_frame_message_tr .promo_ex_units
+{
+	padding:10px;
+	margin-bottom:4px;
+	font-size:0.86em;
+}
+
+/* table tools */
+.table_tools_top, .table_tools_bot {
+	position:relative;
+	width:360px;
+	padding:10px 0px 0px 0px;	
+	height:25px;
+	vertical-align: middle;
+	margin:0px;
+}
+.table_tools_top {
+	bottom:-10px;		
+}
+.table_tools_bot {
+	top:-10px;	
+}
+.table_tools_top span, .table_tools_bot span {
+	background-color:#F6F8FB;
+	border:1px solid #CCC;
+	margin-right:5px;
+	padding-top:5px;
+	padding-bottom:5px;	
+	position:relative;
+}
+/* Table Chart */
+/* ----------------------------------------------------- */
+.table_chart {
+	border:1px solid #CCC;
+}
+.table_chart th, .table_chart td {
+	padding:10px 10px 7px 10px;	
+}
+.table_chart th {
+	background-color:#ECF1F8;
+	text-align:left;
+        font-size:11px;
+}
+/* Table Chart Medium */
+/* ----------------------------------------------------- */
+.table_chart_medium {
+	border:1px solid #CCC;
+}
+.table_chart_medium th, .table_chart_medium td {
+	padding:5px 5px 4px 5px;	
+}
+.table_chart_medium th {
+	background-color:#ECF1F8;
+	text-align:left;
+        font-size:11px;
+}
+/* Table Chart small */
+/* ----------------------------------------------------- */
+.table_chart_small {
+	border:1px solid #CCC;
+}
+.table_chart_small th, .table_chart_small td {
+	padding:2px 2px 1px 2px;	
+}
+.table_chart_small th {
+	background-color:#ECF1F8;
+	text-align:center;
+    font-size:10px;
+}
+.member_info {
+	padding: 0px;
+	margin: 0px;
+    position:relative;
+	}
+.member_info address {
+	font-style: normal;	
+	font-size: smaller;
+	font-weight: bold; 
+	width: 300px;
+	/* border: 1px solid #00CC00; */
+}
+.member_info h5 {
+	margin:0px;	
+	font-size:12px;
+}
+
+
+/* RESORT TITLE INFO */
+/* ----------------------------------------------------- */
+
+.resort_title
+{
+	padding: 0px;
+	margin: 0px;
+    position:relative;
+
+   /* border: 1px solid #000000; */
+}
+
+.resort_title_sec_a
+{
+
+} 
+
+.resort_title_sec_b
+{
+	padding: 0px;
+	margin: 0px;
+    position:relative;
+	float: left;
+	
+}
+.resort_title_sec_b a:link h5
+{text-decoration:none !important;
+color:#023776;
+}
+
+
+.resort_title .resort_title_sec_b h5 {
+	margin:0px;	
+	font-size:12px;
+}
+
+.resort_title .resort_title_sec_b h5 strong {
+	color:#FF9900 !important;
+    line-height:30px;
+	height:30px;
+	margin:0px;
+	padding-top:3px;
+}
+.resort_title .resort_title_sec_b strong {
+	color:#FF9900 !important;
+
+	padding-top:3px;
+	padding-bottom:3px;
+   /* border: 1px solid #0000ff; */
+}
+.resort_title .resort_title_sec_b a:link, 
+.resort_title .resort_title_sec_b a:visited {
+	text-decoration:none;	
+}
+.resort_title .resort_title_sec_b a:link address {
+	color:#000;
+	text-decoration:none;	
+}
+
+a:hover .resort_title_photos,
+.resort_title .resort_title_sec_b a:visited address {	
+	text-decoration:none;
+	color:#666666;
+}
+
+
+
+
+
+
+.resort_title .resort_title_sec_b address {
+	font-style: normal;	
+	font-size: smaller;
+	font-weight: bold; 
+	width: 300px;
+}
+.resort_title .resort_title_sec_a img { /* resort image */
+/* border: 1px solid #00CC00; */
+/* vertical-align: middle; */
+}
+.resort_title .resort_title_sec_b span img { /* our icon */
+padding-top:3px;
+padding-bottom:3px;
+/* border: 1px solid #ff0000; */
+vertical-align: middle;
+width: 26px;
+position: relative;
+left: -2px;
+}
+.resort_title_photos { /* Link only */
+	text-decoration:underline;
+	margin:0px;	
+}
+.resort_title_mapit { /* Link only */
+	text-decoration:underline;
+	margin:0px;	
+}
+a:link .resort_title_mapit { /* Link only */
+	margin:0px;	
+}
+
+a:hover .resort_title_mapit { /* Link only */
+	margin:0px;	
+	text-decoration:none;
+    color:#666666;	
+}
+
+
+
+/* Controls the "Resort Directory" pages spearetly due to different formating */
+.resort_title2 {
+	padding: 0px;
+	margin: 0px;
+    position:relative;
+	}
+.resort_title2 h5 {
+	margin:0px;	
+	font-size:12px;
+}
+.resort_title2 h5 strong {
+	color:#FF9900 !important; 
+}
+.resort_title2 a:link, 
+.resort_title2 a:visited {
+	text-decoration:none;	
+}
+.resort_title2 a:link address {
+	color:#000;
+}
+.resort_title2 a:hover address,
+ .resort_title2 a:visited address {	
+	text-decoration:none;
+}
+.resort_title2 address {
+	font-style: normal;	
+	font-size: smaller;
+	font-weight: bold; 
+}
+.resort_title2 h5 span img {
+padding-top:3px; 
+height:27px;
+/* border: 1px solid #00CC00; */
+vertical-align: middle;
+}
+
+
+.resort_icons {
+	float:right;
+	position:relative;
+	padding: 10px 6px 0 20px;
+	z-index:1000; /*added zindex so it works on FF*/
+	clear:both;
+	text-align:right;
+} 
+		
+.icon_golf .pop_up_div_callout_leader {
+	left:375px; /*for the tooltip arrow to render to the right*/
+}
+
+.pop_up_div_callout h5 {
+	padding-top:0px;
+	margin-top:0px;
+}
+
+.resort_title img { 	
+	float:left;  
+	position: relative;
+	margin-right: 15px;
+}
+
+.resort_title span img {/*for the rating icons to work on the results page*/
+	float:none;
+	vertical-align:top;
+}
+
+.resort_sm_tdi_red {
+	background-color:#FF0000;
+}
+.resort_sm_tdi_yellow {
+	background-color:#FFFF00;
+	color: #006699 !important;
+}
+.resort_sm_tdi_green { 
+	background-color:#006633;
+}
+.resort_sm_tdi_red, 
+.resort_sm_tdi_yellow,
+.resort_sm_tdi_green {
+	width:50px;
+	color:#FFFFFF;
+	float:right;
+	position:relative;
+	text-align:center;
+	padding:0px;
+	list-style:none;
+	margin: 0px;
+	font-weight: bold;
+	font-size: smaller;
+}
+.resort_url {
+	margin:0px;
+	margin-top: .5em;
+	list-style:none;
+	padding: 0px;
+
+}
+.resort_url a:link {
+	text-decoration:underline;
+}
+.resort_tools {		
+	margin:0px;	
+	float:right;	
+}
+.resort_title_tdi {
+	width:100%;	
+}
+
+/* ----------------------------------------------------- */
+.resort_content  {
+	margin-top:10px;		
+}
+/* Resort Details */
+/* ----------------------------------------------------- */
+#resort_viewer {
+	width:510px;
+	padding-bottom:20px;
+	background-image:url(/images/resort_viewer_drop_shadow.jpg);
+	background-position:bottom;
+	background-repeat:repeat-x;
+}
+/* SIDE MENU */
+/* ----------------------------------------------------- */
+.side_menu_box {
+	width: 150px;
+	border: 1px solid #FFF;
+	background-color: #FFEAA8;
+	padding: 3px 3px 10px 3px;
+	margin-left:auto;
+	margin-right:auto;		
+}
+.box_content{
+	
+}
+.side_menu_box img {
+        margin-bottom:-3px;
+        margin-left:-3px
+}
+.side_menu_box h3 {
+	font-size:small;
+	margin: 1px;
+	margin-top:5px;
+}
+.side_menu_box p {
+	margin: 1px 1px 1px 5px;
+}
+.side_menu_box small {
+	font-weight:bold;
+}
+.side_menu_content {
+	padding: 5px;
+
+
+}
+	
+.side_menu_box .frame .frame_1 {
+	right:-2px;
+	top:-2px;
+}
+.side_menu_box .frame .frame_2 {
+	right:-2px;
+	bottom:-9px;
+
+}
+.side_menu_box .frame .frame_3 {
+	left:-1px;
+	bottom:-9px;
+}	
+.side_menu_box .frame .frame_4 {
+	left:-1px;	
+	top:-2px;		
+}
+/* Fix for side menu frame class for fire fox */
+.side_menu_box .frame > .frame_1 {
+	 right:-1px;
+}
+.side_menu_box .frame > .frame_2 {
+	 bottom:-2px;
+	 right:-1px;
+}
+.side_menu_box .frame > .frame_3 { 
+	bottom:-2px;
+
+}
+.menu_inline {	
+	text-align: left;
+	margin-bottom: 5px;
+	margin-top: 0px;	
+}
+.menu_inline ul {
+	margin:0px;
+	padding:0px;
+}
+.menu_inline li {
+	margin:0px;
+	padding:0px;
+	list-style-type: none;
+	display:inline;
+	margin:0px 5px 0px 5px;
+	font-weight:bold;	
+}
+.menu_page_result {
+	text-align:right;
+	margin-bottom: 5px;
+	margin-top: 0px;	
+}
+.menu_page_result ul {
+	margin:0px;
+	padding:0px;
+}
+.menu_page_result li {
+	margin:0px;
+	padding:0px;
+	list-style-type: none;
+	display:inline;
+	margin:0px;
+}
+/* Member Benefits */
+/* ----------------------------------------------------- */
+.member_benefits_membership_box, .member_benefits_gold_box {
+	padding:10px;
+	margin-bottom:10px;
+	width:245px;
+	margin-left:auto;
+	margin-right:auto;
+	float:left;
+}
+.member_benefits_membership_box h3, .member_benefits_gold_box h3 {
+	margin:0px;
+	background-color:#D8E1EB;
+	padding:6px 0px 6px 8px !important;
+	text-align: left;
+	margin-top:-5px;
+	margin-left:-5px;
+	margin-right:-5px;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:small;			
+	letter-spacing:2px;
+}
+.member_benefits_membership_box h4, .member_benefits_gold_box h4 {
+	margin:0px;
+}
+.member_benefits_membership_box p, .member_benefits_gold_box p {
+	margin:3px 0px 3px 0px;
+}
+.member_benefits_gold_box {
+	border-color: #D28E00;
+	margin-left:10px;
+
+}
+.member_benefits_gold_box h3 {
+	color: #D28E00 !important;
+	background-color:#F6E8CC;
+}
+/* Member Benefits side featured */
+/* ----------------------------------------------------- */
+.benefits_side_featured p a:link, .benefits_side_featured p a:visited  {
+	text-decoration: none;
+	line-height: normal;
+}
+/* Unit icon */
+.icon_unit {
+	position:relative;
+	display:block;
+	color:#B84C94;
+	height: 26px;
+	width: 26px;
+	float:left;	
+	font-size: 0px;	
+	line-height: normal;
+	margin-right:5px;
+}
+.icon_unit #bedrooms {	
+	font-size: xx-small;
+	position:absolute;
+	color:white;
+	font-weight:bold;
+	left:12px;
+	top:12px;	
+	
+} 
+.icon_unit #private { 		 
+	font-size: xx-small;
+	position:absolute;
+	left:4px;
+	top:1px; 	
+	letter-spacing:-1px;		
+} 
+.icon_unit #total { 		
+	font-size: xx-small;
+	position:absolute;
+	left:18px;
+	top:1px;		
+	letter-spacing:-1px;	
+}
+/* use this to wrap all you icons. For icon tooltip. */
+.icon_wrap 
+{
+	position:relative; 	  
+}
+td.one .icon_wrap
+{
+	margin-top:10px;
+}
+
+/* big unit icon */
+.icon_unit_big {
+	width:280px;
+	height:200px;
+	position:relative;	
+	color:#B84C94;	
+	line-height: normal;
+	background-image:url(/images/diagram_unit_icon.gif);
+	background-position:center;
+	background-repeat:no-repeat;
+}
+.icon_unit_big .icon_unit_big_bedrooms {	
+	font-size:xx-large;
+	position:absolute;
+	
+	color:white;
+	text-align:center;
+	font-weight:bold;
+	left:50px;
+	top:105px;	
+	
+}
+.icon_unit_big .icon_unit_big_private { 		 
+	font-size:xx-large;
+	position:absolute;
+	left:20px;
+	top:60px; 	
+	letter-spacing:-1px;		
+} 
+.icon_unit_big .icon_unit_big_total { 		
+	font-size:xx-large;
+	position:absolute;
+	left:80px;
+	top:60px;		
+	letter-spacing:-1px;	
+}
+/* */
+.icon_kitchen_big, .icon_kitchen_lim_big {
+	width:140px;
+	height:30px;
+	position:relative;	
+	color:#B84C94;	
+	line-height: normal;
+	background-image:url(/images/diagram_kitchen_icon.gif);
+	background-position:center;
+	background-repeat:no-repeat;
+}
+.icon_kitchen_lim_big
+{
+	width:190px;
+	background-image:url(/images/diagram_kitchen_lim_icon.gif);
+}
+
+
+/* icon_tradeout_capacity */
+.icon_tradeout_capacity_big {float:none!important;}
+
+.icon_tradeout_capacity, .icon_tradeout_capacity_big {
+	position:relative;
+	display:block;
+	color:#DF5B03;
+	height: 26px;
+	width: 26px;
+	float:left;	
+	font-size: 0px;	
+	line-height: normal;
+}
+.icon_tradeout_capacity, .icon_tradeout_capacity_big td.one {
+   padding-right:2px;
+}
+
+
+.icon_tradeout_capacity #bedrooms, .icon_tradeout_capacity_big .icon_unit_tradeout_capacity_bedrooms  {	
+	font-size: x-small;
+	position:absolute;
+	color:white;
+	font-weight:bold;
+	left:7px;
+	top:12px;	
+	
+} 
+.icon_tradeout_capacity #private, .icon_tradeout_capacity_big .icon_unit_tradeout_capacity_private { 		 
+	font-size: x-small;
+	position:absolute;
+	left:3px;
+	top:1px; 	
+	letter-spacing:-1px;		
+} 
+.icon_tradeout_capacity #total, .icon_tradeout_capacity_big .icon_unit_tradeout_capacity_total { 		
+	font-size: x-small;
+	position:absolute;
+	left:16px;
+	top:1px;		
+	letter-spacing:-1px;	
+}
+
+.icon_tradeout_capacity_big
+{
+	width:280px;
+	height:200px;
+	background-image:url(/images/diagram_home_unit_icon.gif); 
+}
+.icon_tradeout_capacity_big .icon_unit_tradeout_capacity_bedrooms 
+{
+	font-size:xx-large;
+
+	left:30px;
+	top:105px;
+}
+.icon_tradeout_capacity_big .icon_unit_tradeout_capacity_private
+{
+}
+.icon_tradeout_capacity_big .icon_unit_tradeout_capacity_total
+{
+	font-size:xx-large;
+
+	left:70px;
+	top:60px;
+}
+
+.offers_inline {
+	padding-left: 10px;
+}
+
+
+/* pop-ups */
+/* ----------------------------------------------------- */
+a.pop_up {	
+	text-decoration:none!important;
+	border-bottom:1px dashed!important;	
+	position:relative;	
+}
+a.pop_up span { 
+	visibility:hidden;
+	position:absolute;	
+	top:-3em; 
+	left:0px; 	
+	text-align:left;
+	width:200px;	
+	z-index:5000!important;	
+	border: 1px solid #999999;
+	padding: 4px;
+		
+}
+a.pop_up:hover span { 
+	visibility: visible;		
+}
+a.pop_up:hover span#bottom {
+	top:2em;	
+}
+a.pop_up:hover span#security_code {
+	left:65px;
+	top:-35px;
+	width:294px!important;
+}
+
+a.pop_up_rewards {	
+	text-decoration:none!important;
+	position:relative;	
+}
+a.pop_up_rewards span { 
+	visibility:hidden;
+	position:absolute;	
+	top:-7em; 
+	left:0px; 	
+	border-top:1px solid gray;
+	border-right:2px solid gray;
+	border-bottom:2px solid gray;
+	border-left:1px solid gray; 
+	padding:.5em;
+	text-align:left;
+	width:260px;	
+	z-index:8000!important;	
+	background-color:#fff;	
+}
+a.pop_up_rewards:hover span { 
+	visibility: visible;	
+	color:#333;	
+}
+
+
+/* Anchor icons */
+/* ----------------------------------------------------- */
+a.icon_pdf, a.icon_popup { 		
+	background-repeat:no-repeat;
+	background-position:right;	
+}
+a.icon_pdf {
+	padding-right:20px;
+	background-image:url(/images/iw/ii/pdf.gif);
+}
+a.icon_popup {
+	padding-right:13px;
+	background-image:url(/images/iw/ii/popup.gif);
+}
+a.icon_expand, a.icon_expanded {
+	padding-top:1px;
+	padding-bottom:1px;
+	padding-left:20px;	
+	background-image:url(/images/icon_expand.gif);
+	background-repeat:no-repeat;
+	background-position:left;
+}
+a.icon_expanded {
+	background-image:url(/images/icon_expanded.gif);
+}
+/* pop-ups */
+/* ----------------------------------------------------- */
+.email_form_bg {
+	padding:1em;
+	margin:1em;	
+}
+/* shoping cart */
+/* ----------------------------------------------------- */
+.cart_items {
+	background-color:#ECF1F8;
+	padding:1em;
+	position:relative;
+}
+
+/* list wrap */
+/* ----------------------------------------------------- */
+.list_wrap { 	
+	margin:0px; 
+	padding-bottom:0px;
+}
+.list_wrap p {
+	margin:0px;
+	padding:0px;	
+}
+.list_wrap h4 {
+	clear:both;
+}
+.list_wrap h5 {
+ 	clear:both;	
+	margin:0px;		
+}
+.list_wrap h6 {		
+ 	clear:both;
+	margin-top:.5em;	
+}
+.list_wrap ul {
+	padding-top:0px;
+	margin-top:0px;
+	margin-left:0px;
+	margin-bottom:10px;
+	padding-left:0px;
+	padding-bottom:0px;
+}
+.list_wrap li {	
+	position:relative;
+	list-style-type:none;
+	margin-top:0px;
+	margin-bottom:0px;
+	margin-left:0px;
+	padding-top:0px;
+	padding-right:10px; 
+	padding-bottom:10px;	
+	padding-left:0px;	
+	float:left;
+	width:250px;		
+}
+.list_wrap div {	
+	background-color: #FFF5CE; 
+	padding:10px;
+	border:0px solid;
+}
+.list_wrap_amenities h5
+{
+	clear:both;
+	color:#000000; /*Overwrite for 4 col amenities*/
+}
+.list_wrap_amenities #amenities_2 h5
+{
+	padding-top:20px;
+}
+.list_wrap_amenities ul { 
+	margin-left:0px;
+	margin-bottom:0px;
+	padding-left:0px;			
+}
+.list_wrap_amenities li {	
+	font-size:smaller;
+	margin-left:0px;
+	padding-left:0px;	
+	float:left;
+	width:155px;
+	list-style-type:none;		
+}
+
+.list_wrap_amenities_small .list_wrap_amenities li {
+	width:175px; /*4 col amenities*/
+}
+
+/*-----------Getaway Ad------------*/
+#getaway_side_ads #getaway_deals,
+#getaway_side_ads .list_wrap li h4 {
+        font-size:10px;
+}
+#getaway_side_ads .list_wrap h4 {
+        font-weight:bold;
+}
+#getaway_side_ads .list_wrap li {	
+		width:160px;		
+}
+#getaway_side_ads .list_wrap div {	
+		background-color: transparent; 
+    	margin:0px;
+}
+#getaway_side_ads .list_wrap {
+	background-color: #ECF1F8; 
+}
+#getaway_side_ads {
+        padding:10px;
+		background-color: #ECF1F8; 
+}
+/* ----------------------------------------------------- */
+
+/*-----------Getaway context Booking Tool------------*/
+#context_gw_bookingtool{
+        background-color: #FFEAA8; 
+        border:2px solid #FFEAA8;	
+}
+#context_gw_bookingtool #title {
+        color: #8C7100;
+        font-size: 12px;	
+ 		height:20px;
+}
+#context_gw_bookingtool #context_gw_bt_inside {
+        padding: 0px 20px 10px 15px;
+        background-color: #FFF5CE; 
+		border:1px solid #FFF;	
+}
+#context_gw_bookingtool img,
+#context_gw_bookingtool h1 {
+		position: relative;
+		display:none;
+}
+#context_gw_bookingtool #context_gw_bt_inside p img {
+		position: relative;
+		margin: 0px 1px 1px 1px;
+		display:inline;
+}
+#context_gw_bookingtool #context_gw_bt_inside p {
+	margin: 5px 1px 1px 1px;
+}
+#context_gw_bookingtool #context_gw_bt_inside p,
+#context_gw_bookingtool label,
+#context_gw_bookingtool {
+        font-size:11px;
+}
+/* ----------------------------------------------------- */
+
+/** mZing **/
+div.os-widgetcontainer div.os-sidebar div.os-component div.os-panel div.os-head,
+div.os-widgetcontainer div.os-sidebar div.os-component div.os-panel,
+div.os-widgetcontainer div.os-sidebar div.os-component {
+	background-image:url(/images/dot.gif);
+}
+
+div.os-widgetcontainer div.os-sidebar div.os-component {
+	width:95%;
+}
+
+
+div.os-panel div.os-head h2 {
+    border-bottom:#CCC 1px solid;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:13px;
+	font-weight:bold;
+	color:#DF5B03;
+	padding-bottom:0px;
+	margin-bottom:0px;
+	width:202px;
+}
+
+/*div.os-sidebar div.os-component div.os-panel div.os-head h2 {
+    border-bottom:#CCC 1px solid;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:13px;
+	font-weight:bold;
+	color:#DF5B03;
+	padding-bottom:0px;
+	margin-bottom:0px;
+}*/
+
+div.os-sidebar div.os-component div.os-panel div.os-body div.os-folders {
+	margin-top:-5px;
+}
+
+.os-date {
+	margin-bottom: 0.8em;
+	color:#666;
+	font-weight: normal;
+}
+
+
+/* ask_jeeves_area */
+/* ----------------------------------------------------- */
+
+#ask_jeeves_area {
+	background-image:url(/images/askjeeveslogo.gif);
+	background-position:left;
+	background-repeat:no-repeat;
+	padding-left: 45px;
+}
+#ask_jeeves_area #search_button { 
+	background-image: url(/images/askjeeves_button.jpg); 
+	background-color:#00CCFF;
+	border:0px solid;
+	color:white;
+    width:25px
+}
+#ask_jeeves_area #ask_jeeves_input {
+        width:130px;
+        font-size:11px;    
+} 
+/* tdi_chart */
+/* ----------------------------------------------------- */ 
+.tdi_chart span { 
+	display:none;
+}  
+
+
+/* style for calendar */
+/* ----------------------------------------------------- */ 
+.cpYearNavigation,.cpMonthNavigation { background-color:#ECE9D8; text-align:center; vertical-align:center; text-decoration:none; color:#000000; font-weight:bold; }
+.cpDayColumnHeader, .cpYearNavigation,.cpMonthNavigation,.cpCurrentMonthDate,.cpCurrentMonthDateDisabled,.cpOtherMonthDate,.cpOtherMonthDateDisabled,.cpCurrentDate,.cpCurrentDateDisabled,.cpTodayText,.cpTodayTextDisabled,.cpText {
+	font-family:arial;
+	font-size:8pt;
+	color: #023776;
+	
+}
+TD.cpDayColumnHeader {
+	text-align:right;
+	border:solid thin #C0C0C0;
+	border-width:0px 0px 1px 0px;
+	font-weight: bolder;
+}
+.cpCurrentMonthDate, .cpOtherMonthDate, .cpCurrentDate  { text-align:right; text-decoration:none!important; }
+.cpCurrentMonthDateDisabled, .cpOtherMonthDateDisabled, .cpCurrentDateDisabled { color:#D0D0D0!important; text-align:right; text-decoration:line-through; }
+.cpCurrentMonthDate, .cpCurrentDate { color:#000000; }
+.cpOtherMonthDate { color:#808080; }
+TD.cpCurrentDate { color:white; background-color: #C0C0C0; border-width:1px; border:solid thin #800000; }
+TD.cpCurrentDateDisabled { border-width:1px; border:solid thin #FFAAAA; }
+TD.cpTodayText, TD.cpTodayTextDisabled { border:solid thin #C0C0C0; border-width:1px 0px 0px 0px;}
+A.cpTodayText, SPAN.cpTodayTextDisabled { height:20px; }
+A.cpTodayText { color:black; }
+.cpTodayTextDisabled { color:#D0D0D0; }
+.cpBorder { 
+	border-style:solid;
+	border-color:#C1C1C1;
+	border-top-width:1px;
+	border-right-width:3px;
+	border-bottom-width:3px;
+	border-left-width:1px;
+}
+/* style for calendar popup window frame */
+/* ----------------------------------------------------- */ 
+#popupcal_div {
+	position: absolute;
+	visibility: hidden;
+	z-index:1000; 
+	background-color:white;	
+}
+.popupcal_anchor { 
+	position:absolute;
+}
+/* Call out box */
+/* ----------------------------------------------------- */ 
+.callout_box {
+	float:right; 
+	border-width:1px;
+	border-style:solid;
+	padding:10px;
+	margin-left:10px;
+}
+
+/* Destination Articals */
+/* ----------------------------------------------------- */ 
+#fast_facts {
+	display:none;
+	position:absolute;
+	top:40px;
+	right:0px;
+	border-top:1px solid gray;
+	border-right:2px solid gray;
+	border-bottom:2px solid gray;
+	border-left:1px solid gray;
+	background-color:white;
+	padding:.5em;	
+}
+#fast_facts_icon {
+	position:absolute;
+	top:0px;
+	right:10px;
+}
+/* Scam Alert */
+/* ----------------------------------------------------- */ 
+#scam_alert {
+	border:1px solid;
+	text-align:center;
+	width:120px;
+	margin-left:auto;
+	margin-right:auto;
+	margin-top:20px;	
+}
+#scam_alert h5 {
+	margin:0px;
+	
+}
+#scam_alert p a {
+	font-size:smaller;
+	text-decoration:none;
+	line-height: normal;
+	margin:0px;
+}
+
+/* pop_up_div */
+.pop_up_div, .pop_up_div_callout {
+	visibility:hidden;	 
+	padding:6px 10px 10px;
+	position:absolute;
+	left:40px;
+	top:180px;	 	
+	border-top:1px solid gray;
+	border-right:2px solid gray;
+	border-bottom:2px solid gray;
+	border-left:1px solid gray; 
+	width:320px;
+	background-color:white;
+		
+	z-index:5000;
+}
+.pop_up_div .pop_up_div_close {
+    margin-right:40px;
+	background-image:url(/images/close-02.gif);
+	background-repeat:no-repeat;
+	width:14px;
+	height:14px;
+	cursor:pointer;
+	float:right;
+
+}
+
+.pop_up_div_callout 
+{
+	margin-bottom:30px;
+}
+.pop_up_div_callout_leader
+{	
+	background-image:url(/images/pop_up_div_callout_leader.gif);
+	background-position:bottom;
+	background-repeat:no-repeat;
+	width:20px;	
+	height:15px;
+	position:relative;
+	bottom:-25px;		
+}
+.pop_up_div_callout_leader_rewards
+{	
+	background-image:url(/images/pop_up_div_callout_leader.gif);
+	background-position:bottom;
+	background-repeat:no-repeat;
+	width:20px;	
+	height:15px;
+	position:relative;
+	bottom:-19px;		
+}
+/*new homepage tooltip*/
+#pre_login_nav .pop_up_div_callout {
+	left:-120px!important;
+}
+
+#pre_login_nav .pop_up_div_callout_leader {
+	left:200px;	
+} 
+
+#pre_login_nav li
+{
+	list-style:none;
+	background-image:url(/images/iw/ii/popup.gif);
+	background-repeat:no-repeat;
+	background-position:left center;
+	padding-left:18px;
+	margin-left:-18px;
+	
+	position:relative; /* for ie6 */
+}
+/*END: new homepage tooltip*/
+
+/* form message styles. Need for formmsgs.js - */
+.formMsgshightLight {
+	border:2px solid red;
+	padding-top:2px;
+	padding-bottom:2px;
+	background-color:#FFFF80;
+	position:relative;		
+}
+
+.formMsgshightLightText {
+	border:2px solid red;
+	background-color:#FFFF80;		
+	padding:0px 1px 0px 2px;
+}
+
+
+.formMsgshightLight .formMsgshightLightText {
+	position:absolute;
+	left:-20px;
+	top:0px;
+}
+/* featured_ads - usaly in 3rd column */
+.featured_ads { 
+	border: 1px solid;
+	padding-top: 5px;
+	padding-left: 3px;
+	padding-right: 3px;
+	padding-bottom: 7px;
+}
+.featured_ads h3 {
+	margin: 0px;
+}
+/* frame - global wraper for search boxs */
+.frame {
+	background-image: url(/images/frame_bg_10_1_tan.gif);
+	background-position:top;
+	background-repeat:repeat-x;
+	border: 1px solid #eea453;
+	width: 99%;
+	background-color: #ffefb4;
+	position:relative;
+	margin-top:8px;
+	
+}
+.frame .frame_content {
+	margin-top:5px;
+	margin-right:5px;
+	margin-left:5px;
+	margin-bottom:15px;			
+}
+.frame .frame_1 {
+	background-image: url(/images/frame_rt_10_1_tan.gif);		
+	background-repeat: no-repeat;
+	width:10px;
+	height:10px;
+	position:absolute;
+	right:-1px;
+	top:-2px;
+}
+.frame .frame_2 {
+	background-image: url(/images/frame_rb_10_1_tan.gif);
+	background-repeat: no-repeat;
+	width:10px;
+	height:10px;
+	position:absolute;
+	right:-1px;
+	bottom:-2px;	
+}
+.frame .frame_3 {
+	background-image: url(/images/frame_lb_10_1_tan.gif);
+	background-repeat: no-repeat;
+	width:10px;
+	height:10px;
+	position:absolute;
+	left:-1px;
+	bottom:-2px;	
+}	
+.frame .frame_4 {
+	background-image: url(/images/frame_lt_10_1_tan.gif);
+	background-repeat: no-repeat;
+	width:10px;
+	height:10px;
+	position:absolute;
+	left:-1px;	
+	top:-2px;		
+	
+}
+/* Fix for frame class for IE 6 */
+#getaway_form .frame .frame_1, #email_form .frame .frame_1, #getaway_cert_form .frame .frame_1
+{
+	right:-2px;	
+}
+#getaway_form .frame .frame_2, #email_form .frame .frame_2, #getaway_cert_form .frame .frame_2
+{
+	right:-2px;
+	bottom:-9px;	
+}
+#getaway_form .frame .frame_3, #email_form .frame .frame_3, #getaway_cert_form .frame .frame_3
+{
+	bottom:-9px;
+	
+}
+
+#exchange_form .frame .frame_2 
+{
+	right:-1px;
+	bottom:-9px;	
+}
+#exchange_form .frame .frame_3
+{
+	bottom:-9px;	
+}
+
+#email_form > .frame
+{
+	margin-left:0px !important; 
+
+}	
+#email_form .frame
+{
+	margin-left:12px;
+
+
+}
+
+/* Fix for frame class for IE 7 and Fire fox */
+#getaway_form .frame > .frame_1, #email_form .frame > .frame_1, #getaway_cert_form .frame > .frame_1
+{
+	right:-1px;	
+}
+#getaway_form .frame > .frame_2, #email_form .frame > .frame_2, #getaway_cert_form .frame > .frame_2
+{
+	right:-1px;	
+	bottom:-2px;
+}
+#getaway_form .frame > .frame_3, #email_form .frame > .frame_3, #getaway_cert_form .frame > .frame_3
+{
+	bottom:-2px;
+}
+#exchange_form .frame > .frame_2 
+{
+	right:-1px;
+	bottom:-2px;
+}
+#exchange_form .frame > .frame_3
+{
+	bottom:-2px;
+}
+/* store */
+/* hide menu items in category spots area */
+.shop_category_wrap
+{	
+	height:350px;	
+	background-image:url(/images/star_bg.gif);
+	background-position:right bottom;
+	background-repeat:no-repeat;	
+}
+.shop_category_wrap .shop_menu_item
+{
+	display:none;
+}
+/* hide category spots in menu */
+.shop_category_menu_wrap .ad_med_banner
+{
+	display:none;
+}
+.shop_category_wrap .ad_med_banner
+{
+	float:left;
+	width:130px;	
+	margin:0 2px 0px 2px;
+	padding:0px;	
+}
+.shop_category_wrap .ad_med_banner h5
+{
+	font-size:10px;
+}
+.shop_big_ad
+{
+	margin-bottom:15px;
+}
+.shop_big_ad #ad_confirmation
+{
+	float:none;
+}
+
+.shop_offers_wrap
+{
+	
+}
+
+.shop_offer
+{
+	padding:10px 10px 10px 10px;
+	border:1px solid;	
+	margin-bottom:10px;
+	min-height:80px;
+	
+	width:518px;	
+
+}
+.shop_offer_image
+{
+	float:left;	
+	width:25%;
+}
+.shop_offer_image img
+{		
+	border:none;
+}
+.shop_offer_text
+{	
+	float:left;	
+	margin:0 0 0 10px;	
+	width:55%;	
+}
+.shop_offer_text p a
+{
+	font-weight:bold;
+}
+
+.shop_offer_callout_button 
+{					
+	float:left;	
+	text-align:center;	
+	width:18%;
+}
+/* 315808 */
+.shop_side_ads #ad_confirmation
+{
+	float:none;
+	margin-bottom:10px;
+}
+/* resort details */
+.resort_details_title 
+{
+	margin-top:8px;
+	margin-bottom:8px;
+	font-weight:bold;
+}
+
+.resort_layout_table 
+{
+	width:100%;
+	border:1px solid;
+}
+.resort_layout_table .resort_layout_table_col1,
+.resort_layout_table .resort_layout_table_col2
+{
+	padding:5px;
+	margin:0px;
+	vertical-align:top;
+
+}
+.resort_layout_table .resort_layout_table_col1
+{
+	width:510px;
+}
+#resort_ratings_content
+{
+	border:1px solid;
+	padding:5px;
+}
+.resort_details_photos {
+	text-decoration:underline;
+	margin:0px;	
+}
+
+/* ------------ Online Membership Activation ------------------- */
+#mem_activation {
+	background-image:url(/images/membership_activation_bg.jpg);
+	background-repeat:no-repeat;
+	width:748px;
+	position:relative;
+	margin-left:-10px;
+	margin-right:-10px;
+	margin-top:-10px;
+}
+
+#mem_activation #loginform {
+	background-color:transparent;
+	border:none;
+	height:auto;
+	width:auto;
+	padding:0px;
+}
+
+#mem_activation #buttonlogin {
+	position:absolute;
+	top:58px;
+	left:140px;
+}
+
+#mem_activation #create_password {
+	float:none;
+	width:auto;
+	margin-left:0px;
+}
+
+#mem_activation h2 {
+	padding:0px;
+	margin:0px 0px 2px 0px;
+}  
+
+
+.table_tdi_format td{
+	border-bottom:1px #d9d9da solid;
+}
+
+.table_tdi_format {
+	border-spacing: 0px;
+	border-right: 1px #d9d9da solid;
+	border-collapse: collapse;
+}
+.table_tdi_format th {
+	border-width: 1px 1px 1px 1px;
+	padding: 10px 10px 10px 10px;
+	border-style: inset inset inset inset;
+	border-color: #d9d9da #d9d9da #d9d9da #d9d9da;
+	-moz-border-radius: 0px 0px 0px 0px;
+	background-color:#fff5ce;
+	width:125px;
+}
+.table_tdi_format td {
+	border-width: 1px 1px 1px 1px;
+	padding: 5px 5px 5px 5px;
+	border-style: inset inset inset inset;
+	border-color: #d9d9da #d9d9da #d9d9da #d9d9da;
+	-moz-border-radius: 0px 0px 0px 0px;
+	text-align:center;
+}
+.table_tdi_format td.row_white   {
+	background-color:#ffffff;
+}
+.table_tdi_format td.row_gray   {
+	background-color:#f1f1f1;
+}
+#tdi_points .TabbedPanelsContent {
+	padding: 0px;
+}
+
+/* resort details */
+.resort_layout_table 
+{
+	width:100%;
+	margin-top:8px;
+	border:1px solid;
+	position:relative; /* ie fix */
+}
+
+
+
+
+
+
+
+
+.resort_details_title /* Marks Edit */
+{
+	display:inline;
+	margin-bottom:0px;
+	color:#DF5B03;
+}
+
+h2 .resort_details_title_code /* Marks Edit */
+ {
+	display:inline;
+	color:#F93;
+}
+
+.resort_details_title_code span /* Marks Edit */
+ {
+	display:inline;
+	height: 27px;
+	position:absolute;
+	top: 7px;
+	left: -4px;
+}
+
+
+
+
+
+
+
+
+
+.resort_details_title_code .pop_up_div_callout, /*overwrite for the rating icons tool tip*/
+.resort_title .pop_up_div_callout {
+	font-size:small;
+	color:#000000;
+	font-weight:normal;
+	font-family:Arial, Helvetica, sans-serif;
+}
+
+.resort_details_additional_info
+{
+	margin-top:2px;
+}
+.resort_layout_table_title,
+.resort_layout_table_col1,
+.resort_layout_table_col2
+{
+	padding:5px;
+	margin:0px;
+	vertical-align:top;
+
+}
+.resort_layout_table_col1
+{
+	width:510px;
+}
+.resort_layout_table_title td
+{
+	padding-right:10px;
+}
+.resort_layout_information
+{
+	padding-bottom:18px;
+	border-bottom:1px solid;
+}
+#resort_ratings_content
+{
+	border:1px solid;
+	padding:5px;
+}
+
+/* promo style 23 */
+.style23
+{
+	background-image:url(/images/bkg_reward_text.gif);
+	border: 1px solid #bebebe;
+	background-repeat:repeat-x;
+	margin:0px 0 0 14px;
+}
+.style23_p1 {
+	padding:2px 5px 4px 2px;
+	color: #333;
+	font-size: 1em;
+	margin:-18px 0 -1px 12px;
+	max-height:56px;
+	line-height:1.2em;
+}
+.style23_p1:hover {
+	color:#DF5B03;
+}
+.style23 img {
+	margin:-2px 0 0 -15px;
+}
+.style23 p
+{
+	margin-top:0px;
+	margin-bottom:0px;
+	line-height:1.2!important;
+}
+.style23_p2 {
+	padding:2px 5px 4px 2px;
+	color: #333;
+	font-size: 1em;
+	margin:-18px 0 -1px 12px;
+	max-height:21px;
+	line-height:1.1em;
+}
+.style23_p2
+{
+	display:none;
+}
+.style23_callout_leader
+{	
+	background-image:url(/images/pop_up_div_callout_leader.gif);
+	background-position:bottom;
+	background-repeat:no-repeat;
+	width:20px;	
+	height:15px;
+	position:relative;
+	bottom:-19px;		
+}
+
+a.style23_pop_up {	
+	text-decoration:none!important;
+	position:relative;	
+}
+a.style23_pop_up span { 
+	visibility:hidden;
+	position:absolute;	
+	top:-7em; 
+	left:0px; 	
+	border-top:1px solid gray;
+	border-right:2px solid gray;
+	border-bottom:2px solid gray;
+	border-left:1px solid gray; 
+	padding:.5em;
+	text-align:left;
+	width:260px;	
+	z-index:8000!important;	
+	background-color:#fff;	
+}
+a.style23_pop_up:hover span { 
+	visibility: visible;	
+	color:#333;	
+}
+
+
+
+/* promo_inline */
+.promo_inline .style23
+{
+		
+}
+.promo_inline .style23_img1
+{
+	left:0px;
+	top:-3px;	
+}
+.promo_inline .style23_p2
+{
+	margin-left:20px;
+	background-color:transparent;
+	color:black;
+}
+.promo_enter_promo_code
+{
+	padding-left:25px!important;
+}
+.promo_radio_label p
+{
+	display:inline;
+}
+#promo_ads_ex_side_menu .promotion,
+#promo_gw_side_form .promotion
+{
+	margin-bottom:10px;
+	height:auto!important;
+}
+#promo_ads_ex_side_menu .promotion p,
+#promo_gw_side_form .promotion p
+{
+	margin-bottom:0px;
+}
+/* display p 3 only on check out */
+.promo_inline_ack .style23_p2
+{
+	display:block;
+}
+.promo_inline_ack .style23_p1
+{
+	display:none;
+}
+.promo_select_an_offer td strong,
+.promo_select_an_offer_options td
+{	
+	padding:3px;
+}
+.promo_select_an_offer td
+{
+	border-top:1px solid #CCCCCC;	
+}
+/* yui tooltip */
+.yui-overlay,
+.yui-panel-container {
+    visibility:hidden;
+    position:absolute;
+    z-index: 10000;
+}
+.yui-tt {
+    visibility:hidden;
+    position:absolute;    
+    background-color:white;
+    padding:8px;
+    border-top:1px solid #999999;
+	border-right:2px solid #999999;
+	border-bottom:2px solid #999999;
+	border-left:1px solid #999999;
+    width:auto;
+}
+.yui-tt-shadow {
+    display: none;
+}
+.yui-tt h5
+{
+	margin-top:0px;
+}
+#locationDropDown {
+            font-size:10px;
+            margin-top:8px;
+            margin-bottom:8px;
+}
+#cal2Container .selectable 
+{
+		color:#023776;
+		font-weight:bold;
+}
+#cal2Container .calcelhover
+{
+	background-color:#FFEAA9;
+}
+	
+#cal2Container .calnavright,
+#cal2Container .calnavleft
+{
+		display:none;
+}
+.groupcal
+{
+	height:200px;
+	width:168px;
+}
+
+/* Best price Guarantee*/
+
+#best_price li
+{
+	line-height:1.5em;
+}
+
+.best_price_horizontal_home a:hover,
+.best_price_horizontal a:hover,
+.best_price_vertical a:hover
+{
+	text-decoration:none;
+	color:#545962!important;
+}
+.best_price_horizontal_home a,
+.best_price_horizontal a,
+.best_price_vertical a
+{
+	text-decoration:none;
+	color:#545962!important;
+}
+
+
+.best_price_horizontal_home {
+	margin-top:15px;
+	font-size:14px;
+	font-weight:bold;
+	height:75px;
+}
+.best_price_horizontal_home .best_price_img {
+	float:left;
+	padding-right:10px;
+}
+
+.best_price_horizontal_home h1 {
+
+	font-size:15px;
+}
+.best_price_horizontal {
+	margin-top:15px;
+	font-size:11px;
+	font-weight:bold;
+}
+.best_price_horizontal .best_price_img {
+	float:left;
+	padding-right:10px;
+}
+.best_price_horizontal .best_price_title #title {
+	width:175px;
+	float:left;
+	line-height:12px;
+	display:block;
+	text-decoration:none;
+	color:#000000;
+	padding-top:5px;
+	
+}
+.best_price_vertical {
+	margin-top:15px;
+	text-align:center;
+	font-weight:bold;
+	font-size:11px;
+}
+.best_price_vertical .best_price_img {
+	width:76px;
+			
+}
+.best_price_vertical .best_price_title #title  {
+	width:120px;
+	padding-left:10px;
+	line-height:12px;
+	text-decoration:none;
+	color:#545962;
+	margin-top:10px;
+}
+.best_price_vertical .best_price_title p {
+	display:none;
+	margin:0px;
+	padding:0px;
+}
+.best_price_right {
+	margin-top:15px;
+	line-height:18px;
+	float:right;
+	display:block;
+	height: 46px;
+	padding-right:10px;
+}
+
+/*CAN-SPAN*/
+fieldset {
+	border:1px solid #666;
+	margin:20px 0px 20px 0px;
+	padding:10px;
+}
+
+legend {
+	font-family:Verdana,Arial,Helvetica,sans-serif;
+	font-size:14px;
+	font-weight:lighter;
+	margin-bottom:3px;
+	padding-bottom:0px;
+	color:#DF5B03;
+}
+legend span {
+	font-size:12px;
+}
+.email_settings ul li {
+	list-style:none;
+	font-size:11px;
+}
+
+.email_settings li span {
+	margin-right:50px;
+}
+
+.italy_tollfree_bg{
+	background: url(/images/iw/ii/italy-toll-free_symbol.gif);
+	line-height: 32px;
+	width: 75px;
+	padding: 10px 5px 5px 10px;
+}
+
+.table_chart_fees td {
+	border-top: 1px dotted #0099FF;
+	border-left: 1px dotted #0099FF;
+}
+.table_chart_fees {
+	border-bottom: 1px dotted #0099FF;
+	border-right: 1px dotted #0099FF;
+}
+
+.my_history h3 {
+margin: 0px; 
+padding: 0px;
+}
+.my_history_tab_section .TabbedPanelsTab {
+width: 130px;
+}
+.my_history_tab_section .TabbedPanelsContentGroup {
+	background: #ffffff;
+	padding-top: 0px;
+	margin-top: 0px;
+}
+.my_history_tab_section .TabbedPanelsContent {
+    margin: 0px; 
+    padding: 0px;
+}
+.my_history_tab_section .CollapsiblePanelTab {
+	margin: 10px 0px 25px 10px;
+	padding: 0px;
+}
+.my_history_tab_section .CollapsiblePanelContent {
+background: #ffffff url(x);
+}
+.my_history_tab_section hr {
+	width: 706px;
+	height: 1px;
+	margin: 10px auto; 
+}
+.my_history_tab_section .TabbedPanelsContent .CollapsiblePanelContent .rewards_hr {
+	width: 706px;
+	height: 1px;
+	margin-left: 6px;
+}
+.my_history_rewards{
+background-color:#fffbe8; 
+border: 1px dotted #666666; 
+width: 706px; 
+margin-left: 9px; 
+margin-right: 9px; 
+margin-top: 10px;
+}
+.my_history_rewards_align {
+position: relative; left: -3px;
+}
+.my_history_td_space{
+padding-right: 5px;
+}
+.my_history_headers {
+margin-top: -1px;
+background-color:#e3eaf4;
+}
+.my_history_rewards_header {
+margin-left: 6px;
+}
+.my_history_rewards_navBar {
+background-color: #e3eaf4; height: 15px; margin-top: -1px;
+}
+.my_history_rewards_border {
+border: 1px solid #cccccc; padding: 0px; margin: 2px;
+}
+
+/*Disaster*/
+#disaster {
+	background-image:url(/images/disaster_bg.gif); 
+	background-repeat: no-repeat;
+	height: 97px;
+	width: 500px;
+}
+#disaster p {
+	color: #ffffff;
+	padding: 0px 10px 10px 130px;
+	font-size: 13px; 
+}
+
+.gold_member_benefits_img {
+	float:left;
+	margin:1em 1em 5em 0em;
+}
+
+.googleConverstion iframe {
+	width:100px;
+}
+
+/** FAQs  **/
+#faq_header {
+	height: 220px;
+	background-image:url(/images/faq_landing_header.jpg); 
+	background-repeat: no-repeat;
+}
+#faq_header p{
+	float:left;
+	margin-left:35px;
+	margin-top:170px;
+	font-weight:bold;
+	color:#333333;
+}
+#faq_header form{
+	float:left;
+	margin-left:15px;
+	margin-top:170px;
+	color:#333333;
+}
+#faq_header form select{
+	width:270px;
+}
+#help_faq {
+	width:600px;
+}
+
+/* -- Formating for iicontent in Travel pages -- */
+#iicontent {
+	padding-right:8px;
+}
+
+#iicontent .img_left {
+	margin:0px 8px 8px 0px;
+}
+
+#iicontent .img_right {
+	margin:0px 0px 8px 8px;
+}
+
+#iicontent table tr th {
+	background-color:#ECF1F8;
+	font-size:11px;
+	text-align:left;
+}
+
+#iicontent table tr th,
+#iicontent table td {
+	padding:10px 10px 7px;
+}
+
+#iicontent p table {clear:both;}
+
+#iicontent table {
+	border:1px solid #CCCCCC;
+
+}
+#iicontent_side p {
+	font-size:10px;
+}
+
+#veri_sign img {
+	background-color:white;
+	border:1px solid #cccccc;
+	margin-bottom:5px;
+}
+
+.viator_container {
+	float: left;
+	padding-left: 55px;
+	position: relative;
+}
+.viator_container .viator_list{
+	border: 1px dotted #000;
+	padding-left:15px; 
+	margin-bottom:10px;
+	position: relative;
+	float: left;
+}
+
+.viator_container .viator_list_column{
+float:left; width:120px; padding:0px; margin:10px; text-align:left;
+}
+.viator_header{
+text-align:center; margin-bottom:10px; width: 400px;
+}
+.viator_container .viator_list .viator_colored_link {
+	color:#f56205;
+}
+.viator_search {
+width:400px;
+margin-left:55px; 
+}
+.viator_search .viator_search_body form input {
+float: left;	
+}
+
+.member-edit-buttons {
+height:26px; 
+line-height:26px; 
+width:165px; 
+float:right;	
+}
+
+/* -- Begin: Formating for Google Sponsored Ads -- */
+#sponsored_ads_right_post {
+	left:782px;
+	position:relative!important;
+	top:110px;
+}
+#footer #sponsored_ads_right_rd {
+	left:782px;
+	padding:5px;
+	position:absolute;
+	top:82px;
+}
+#sponsored_ads_right {
+	left:782px;
+	padding:5px;
+	position:absolute;
+	top:82px;
+}
+#sponsored_ads_right_ie6,
+#footer #sponsored_ads_right_rd_ie6,
+#sponsored_ads_right_post_ie6 {
+	left:782px;
+	padding:5px;
+	position:absolute;
+	top:125px;
+}
+#footer #sponsored_ads_right_rd_ie6
+	{
+	left:782px;
+	padding:5px;
+	position:absolute;
+	top:80px;
+}
+#sponsored_ads_footer {
+	background-color:#042A55;
+	margin-bottom:5px;
+	padding:10px 11px;
+	width:938px;
+}
+
+#banner_mobile_app_footer {width:200px; float:right;}
+
+#phone_numbers a.icon_expand, 
+#phone_numbers a.icon_expanded {
+	background-image:url(/images/icon_expand.gif);
+	background-position:1px 5px;
+	background-repeat:no-repeat;
+	display:block;
+	padding-bottom:1px;
+	padding-left:20px;
+	padding-top:1px;
+}
+#phone_numbers a.icon_expanded {
+	background-image:url(/images/icon_expanded.gif);
+}
+/*password updated page*/
+
+.pw_column2content #column2content {
+	background-color:#ffffff!important;
+	border:none !important;
+	left:0px!important;
+	margin:0;
+	padding:0px!important;
+	top:0px!important;
+	width: 727px;
+}
+
+#pw_left_container{
+	width:727px; 
+	height:390px; 
+	border:#F00 solid  0px; 
+	background-color:#e4e9ef;
+	}
+#pw_left_content{
+	width:468px;
+	height:374px; 
+	border:#e4e9ef solid  0px; 
+	background-color:#f4f8f9; 
+	float:left; margin:10px; 
+	padding-left:10px;
+	}
+.hr_style{
+	color:#fc7202;
+	border-top:dotted 1px; 
+	width:430px;
+	}
+#pw_right_offers{
+	width:227px; 
+	height:370px; 
+	float:right; 
+	border:#F00 solid 0px;
+}
+#pw_menu_container{
+	width:727px; 
+	height:178px; 
+	border:#e4e9ef solid  1px; 
+	background-image: url(/images/pw_menu_bkg.jpg); 
+	}
+.pw_menu_heading{
+	font-size:18px; color:#017cc2; 
+    margin-top:10px; 
+    font-family:Arial, Helvetica, sans-serif;
+}	
+
+#pw_search_bar{
+	width:727px; 
+	height:82px; 
+	border:#e4e9ef solid  0px; 
+	background-image: url(/images/pw_search_bkg.jpg);}
+	
+	
+/*--------- Member Benefits & Platinum ---------*/
+.mem_benefits_wrap {width:930px;}
+
+#column2content .mem_benefits_wrap {margin-left:-5px;}
+
+#featured h4 {font-family:Arial, Helvetica, sans-serif; font-size:16px; margin:8px 0px; padding:0px; color:#f26322; font-weight:bold; letter-spacing:0px; float:left; width:228px;}
+
+#featured img.card {float:left; margin-top:5px; }
+
+#featured p {margin-top:5px;}
+
+#featured small {font-size:11px;}
+
+#featured ul { 
+	list-style: none;
+	padding :0;
+	margin: 0;
+	float: left;
+}
+#featured ul li { 
+	color: #666;
+	float: left;
+	width: 273px; /*original 305*/
+	height: 245px;
+	margin-right: 7px;
+	padding: 16px;
+	cursor: pointer;
+	background-color:red;
+}
+
+#featured ul li ul {margin:-8px 0px 10px 0px; padding:0px;}
+
+#featured ul li ul li {
+		float:none;
+		height:16px;
+		margin:10px 0px;
+		padding:0px;
+		padding-left:20px;
+		color:#023776;
+		font-weight:bold;
+		font-size:11px;
+		background: transparent url(/images/iw/accept.png) no-repeat scroll 0 0;
+}
+
+#featured input.button {
+	cursor: pointer;
+}
+.clearfix:after, .cf:after, .clear:after {
+	clear: both;
+	content: ".";
+	display: block;
+	height: 0;
+	visibility: hidden;
+}
+.clearfix, .cf, .clear {
+	display: block;
+}
+* html .clearfix, * html .cf, * html .clear {
+	height: 1px;
+}
+#featured #fragments {
+	width: 930px;	
+	height: 196px;
+}
+#featured #fragments .fragment {
+	display: none;
+}
+#featured #fragments .active {
+	display: block;
+}
+#featured .tab {
+	background: transparent url('/images/iw/bg-center-off.gif') no-repeat scroll 0 0;
+}
+#featured .tab-active {
+	background: transparent url('/images/iw/bg-center-on.gif') no-repeat scroll 0 0;
+}
+#featured #nav-fragment-3 {
+	margin-right: 0;
+}
+
+/*benefit landing page*/
+a {outline: none;}
+
+div.btn_secondary {float:right; margin-top:10px;}
+
+.benefits_side_featured div.btn_secondary {float:none; margin-top:30px;}
+
+.btn_secondary a {font-weight:bold; font-family:Verdana, Geneva, sans-serif; background: transparent url('/images/iw/btn_bg_seconday.png') no-repeat scroll 0 0; width:177px; height:23px;  text-decoration:none; text-align:center; display:inline-block; padding-top:4px; margin-right:10px;}
+
+.btn_secondary a:hover {color:#f26322;}
+
+.mem_benefits_wrap h1 {float:left; width:525px; margin-bottom:15px; margin-top:15px;}
+
+.mem_benefits_wrap h1 img {float:left; margin-right:8px;}
+
+.bar {border-bottom:7px solid #f26322;}
+
+ul.benefit_lineup {margin:0px; padding:0px;}
+
+ul.benefit_lineup li {float:left; width:444px; list-style:none; margin-right:10px; margin-left:10px; margin-bottom:16px;}
+
+a.benefit_btn {
+	background: transparent url('/images/iw/bg_benefits_btn.png') no-repeat scroll 0 0;
+	display:block;
+	height:59px; /*75px*/
+	width:428px; /*444px*/
+	padding:8px;
+	text-decoration:none;
+}
+a.benefit_btn h6 {margin:0px; padding:0px; color:#f26322!important; cursor:pointer;}
+
+a.benefit_btn img {border:0px; cursor:pointer;}
+
+a.benefit_btn:hover {background-position:0px -75px;}
+
+div.benefit_icon {float:left; width:50px; height:50px; }
+
+div.benefit_text {float:left; width:350px; margin-left:10px; height:55px; overflow:hidden; cursor:pointer;}
+
+div.benefit_text small {color:#666; font-size:11px;}
+
+/* END benefit landing page*/
+
+/* benefit subpage page*/
+.wide #column1 {width:242px;}
+.wide #column2 {width:475px; padding-right:10px;}
+.wide #column3 {width:175px!important;}
+
+#page_content_3col.community.wide #column2content {width:560px!important;}
+
+.mem_benefits_subpage_wrap {margin-bottom:80px;}
+
+.mem_benefits_subpage_wrap h1 {padding:0px; margin:6px 0px; }
+
+.mem_benefits_subpage_img {width:455px;}
+
+/* END benefit subpage page*/
+
+
+/* REQUIRED BUTTON STYLES: */		
+button { 
+	position: relative;
+	border: 0; 
+	padding: 0;
+	cursor: pointer;
+	overflow: visible; /* removes extra side padding in IE */
+}
+
+button::-moz-focus-inner {
+	border: none;  /* overrides extra padding in Firefox */
+}
+
+button span { 
+	position: relative;
+	display: block; 
+	white-space: nowrap;	
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+	/* Safari and Google Chrome only - fix margins */
+	button span {
+		margin-top: -1px;
+	}
+}
+
+#rd_print_main{
+	background-color:#FFF;
+	width:760px; 
+	height:900px; 
+	padding-left:5px;
+	}
+#rd_print_head{
+	width:740px; 
+	height:50px;
+	border:#CCC solid 0px;
+	}
+#rd_print_col_1{ 
+	width:550px; 
+	height:800px; 
+	border:#CCC solid 0px;
+	float:left; 
+	padding-left:5px;	}
+#rd_print_description {
+	width:550px; 
+	}
+#rd_print_amenites {
+	width:550px; 
+	height:300px; 
+	}
+#rd_print_weather{
+	width:550px; 
+	height:100px; 
+	}
+#rd_print_col_2{
+	margin-top:10px;
+	width:190px; 
+	height:400px; 
+	float:right;
+	}
+.rd_col2_images{
+	border:#CCC solid 0px;
+	max-width:190px;
+	}	
+.rd_resort_layout
+{
+	border-bottom:0px solid!important;
+}
+
+
+/* REQUIRED BUTTON STYLES: */       
+
+button { 
+
+      position: relative;
+      border: 0; 
+      padding: 0;
+      cursor: pointer;
+      overflow: visible; /* removes extra side padding in IE */
+}
+ 
+button::-moz-focus-inner {
+      border: none;  /* overrides extra padding in Firefox */
+}
+ 
+button span { 
+      position: relative;
+      display: block; 
+      white-space: nowrap;    
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+      /* Safari and Google Chrome only - fix margins */
+      button span {
+            margin-top: -1px;
+      }
+}
+
+/* OPTIONAL BUTTON STYLES for applying custom look and feel: */         
+
+button.btn_bg_new { 
+      padding: 0 15px 0 0;
+      margin-right:5px; 
+      font-size:14px; font-weight:bold;
+      text-align: center; 
+      background: transparent url(/images/iw/btn_bg_new.gif) no-repeat right -90px; 
+}      
+
+button.btn_bg_new span {
+      padding: 3px 0 0 15px;
+      height:26px;
+      background: transparent url(/images/iw/btn_bg_new.gif) no-repeat left top; 
+      color:#fff; 
+}
+    
+button.btn_bg_new:hover, button.submitBtnHover { /* the redundant class is used to apply the hover state with a script */
+      background-position: right -135px; 
+}
+
+button.btn_bg_new:hover span, button.submitBtnHover span {
+      background-position: 0 -45px; /*plus 20px spacing*/
+}
+/*--------- END: Member Benefits & Platinum ---------*/
+
+/*------- Platinum Getaways Results -------*/
+.getaways_table td { height:56px; padding:0px;}
+.table_frame_message_tr td { padding:0px; border:none; height:auto;}
+
+.getaways_table th {padding-bottom:3px;}
+
+.col_highlight {
+	font-size: .8em, bold;
+	background-color:#F4F3F3;
+}
+.avail_dates {
+	font-weight: bold;
+	margin: 8px 0 8px 0;
+}
+
+tr.getaways_table_footer  td {height:50px;}
+
+.resort_sec_c {width:100px; float:right; margin-right:4px;}
+
+.avg_price {text-align:right; margin-bottom:10px;}
+
+.avg_price span { font-size:1.6em; color:#DF5B03; font-weight:bold; letter-spacing:-1px;}
+
+.bg_priority_view {
+	background: transparent url(/images/iw/bg_priority_view.gif) no-repeat top center;
+	background-color: #d8e7f7;
+}
+
+.bg_escapes {
+	background: transparent url(/images/iw/bg_escapes.gif) no-repeat top center;
+	background-color: #def3c2;
+}
+
+.bg_escapes span {margin-top:6px; margin-bottom:3px; display:block;}
+
+.bg_escapes small {text-decoration:line-through;}
+
+/*------- END: Platinum Getaways Results -------*/
+
+ /*mobile app ads and pages */
+ 
+.mobile_ad1{
+	 width:100px;
+	 height:15px; 
+	 background-color:#ebf1f6;
+	 -moz-border-radius: 5px;
+	 border-radius: 15px; 
+	 padding:5px;  
+	 border:solid 1px #b3c9dd;
+	
+	}
+.mobile_ad1 a { 
+	color:#044184;
+	text-decoration:underline;
+}
+.mobile_ad1 a:hover { 
+	text-decoration:none;
+}
+.top_bkg{
+	background-color:#E3EAF4;
+ 	height:10px;
+ 	width: 713px; 
+ 	margin-bottom:20px;
+}
+.app_left_img{
+	Height: 464px;
+ 	width: 230px;
+  	float: left;
+}
+ 
+.app_txt_container{
+	width: 460px;
+ 	float: right;
+ }
+

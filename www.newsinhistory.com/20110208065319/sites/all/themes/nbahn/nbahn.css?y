@@ -1,0 +1,443 @@
+/* $Id: nbahn.css,v 1.1 2009/07/14 13:33:54 nschmidt Exp $ */
+
+	body {
+		background-color: #fff;
+	}
+
+/* Global change to link color nhs */
+
+	a {
+		color: #346cb5;
+		text-decoration:none;
+	}
+	
+/* Global change to logo and header padding nhs */
+	#header {
+		padding:0;
+	}
+
+/* Header styling for welcome, username, account info links nhs */
+
+	#header-bar {
+		border-left:0 none;
+	}
+
+	#header-right-blocks {
+		float: right;
+	}
+
+/* Top banner override to remove the image behind breadcrumb nhs */
+
+	#topbanner {
+		background:none;
+		border-bottom:none;
+		height:25px;
+		border-top:none;
+	}
+  
+	.front #topbanner {
+		background:none;
+		height:5px;
+	}
+
+	.section-admin #topbanner {
+		background:none;
+	}
+
+/* Breadcrumb styling override nhs */
+
+	.breadcrumb {
+		background-color: transparent;
+		background-image: none;
+		background-repeat: repeat;
+		background-attachment: scroll;
+		background-position: 0% 0%;
+		color: #000;
+		font-size: 0.9em;
+		font-weight: bold;
+		letter-spacing: 0.1em;
+		margin-top: 5px;
+		margin-right: 0pt;
+		margin-bottom: 0pt;
+		margin-left: 0pt;
+		text-transform: capitalize;
+		padding-left: 0.2em;
+	}
+
+/* Home page page title display override nhs */
+
+	.front h1.title {
+		display: none;
+	}
+
+/* Clearing float to allow content in both bottom left/right and content bottom template blocks nhs */
+
+	#content-bottom {
+		clear:both;
+		overflow:hidden;
+	}
+
+/* Styling primary links bar nhs */
+
+	#navbar {
+		border-bottom: 0;
+		margin-bottom: 5px;
+	}
+
+	#primary {
+		font-size:0.9em;
+		background-color: #83b483;
+		background-image: url("/sites/default/files/images/nbahnpnavbar.gif");
+		background-repeat: repeat-x;
+		border-top: 2px solid #4d944d;
+	}
+
+	#primary li {
+		height: 22px;
+	}
+
+	#primary li.first {
+		margin-left: 2px;
+	}
+	
+	#primary a {
+		text-transform: capitalize;
+		border-right: 1px solid #c1dac1;
+	}
+
+	#primary a:hover, #primary a:focus {
+		background-color: #83b483;
+		text-decoration: none;
+	}
+
+	#primary li.active a, #primary li.active a:hover {
+		background-color: #a8cba8;
+		background-image: url("/sites/default/files/images/nbahnpnavbaractive.gif");
+		background-repeat: repeat-x;
+		color: #fff;
+	}
+
+/* Overriding a non-exist image placed on menu li nhs */
+
+	ul.menu li ul, li.expanded ul, li.collapsed ul, li.leaf ul, .block .item-list ul li ul { 
+		list-style-image: none;
+	}
+	
+	ul.menu li a.active, li.expanded a.active, li.collapsed a.active, li.leaf a.active, .block .item-list ul li a.active {
+		background: none;
+	}
+
+/* Block and list overrides, borrowed wholesale from Trev's modifications */
+
+	.block {
+		margin-bottom: 0.7em;
+	}
+
+	.block h2.title {
+		color: inherit;
+		margin: 0 0 0.25em;
+		padding: 0;
+		line-height: 1.25;
+		font-size: 1.1em;
+		letter-spacing: 0;
+		text-transform: none;
+	}
+
+	html>body .block h2.title {
+		color: #333;
+	}
+
+	.item-list ul {
+		margin: 0;
+		padding: 0;
+	}
+
+	ul.menu li,
+	li.expanded,
+	li.collapsed,
+	li.leaf,
+	.block .item-list ul li {
+		margin: 0 0 0.25em 1em;
+		padding: 0;
+		list-style-type: disc;
+		line-height: 1.2;
+	}
+
+	html>body ul.menu li,
+	html>body li.expanded,
+	html>body li.collapsed,
+	html>body li.leaf,
+	html>body .block .item-list ul li {
+		margin: 0 0 0.25em 1.25em;
+	}
+
+	ul.menu li a,
+	li.expanded a,
+	li.collapsed a,
+	li.leaf a,
+	.block .item-list ul li a {
+		display: inline;
+		margin: 0;
+		padding: 0;
+		background: transparent;
+		border-bottom: none;
+		border-left: none;
+		color: #124980;
+		color: #346CB5;
+		font-size: 0.9em;
+		font-weight: bold;
+		height: auto;
+		text-transform: none;
+	}
+
+	ul.menu li a:hover,
+	li.expanded a:hover,
+	li.collapsed a:hover,
+	li.leaf a:hover,
+	.block .item-list ul li a:hover {
+		background: transparent;
+		color: #00D;
+		border-bottom: 1px solid #AAF;
+	}
+
+/* Styling footer navigation bar, reflecting changes in page.tpl.php nhs */
+
+	div#footerbar {
+		clear: both;
+	}
+
+	#footerbar {
+		background:transparent url(images/dot.png) repeat-x scroll left top;
+		overflow: hidden; /* May need to be removed if using a dynamic drop-down menu */
+		float: left;    /* Dumb IE guillotine bug */
+		width: 960px;
+		padding-bottom: 20px;
+	}
+
+	#footerbar ul { /* Primary and secondary links */
+		margin: 0;
+		padding: 0;
+		text-align: left;
+	}
+
+	#footerbar li { /* A simple method to get navbar links to appear in one line. */
+		float: left;
+		padding: 0;
+	}
+	
+	#footer {
+		background: none;
+		clear:both;
+	}
+  
+/* Removing Prosepoint icon */
+
+	.pp_icon {
+		display: none;
+	}
+
+/* Home Page simple search form styling for single line */
+
+	.front #hpsf-overflow {
+		overflow: hidden;
+		position: relative; /*IE 7 Bug fix*/
+	}
+
+	.front #hpsf-wrapper {
+		text-align:center;
+		margin: 0;
+		font-size: 25px;
+	}
+
+	.front #newsbank-retrieval-search-form label {
+		display:inline;
+		color: #fff;
+	}
+
+	.front #newsbank-retrieval-search-form #edit-sf-text-wrapper {
+		display:inline;
+		margin-top: 0;
+		margin-bottom: 0;
+	}
+
+
+	.front #newsbank-retrieval-search-form #edit-sf-text {
+		width: 270px;
+		height: 35px;
+		border: 2px solid #000;
+		font-size: 28px;
+		line-height: 35px;
+	}
+
+	.front #newsbank-retrieval-search-form #edit-submit {
+		vertical-align: bottom;
+		padding-bottom: 2px;
+	}
+	
+	.front #newsbank-retrieval-search-form .error {
+		text-align:left;
+		margin: 5px 20%;
+	}
+	
+	a.hp-advanced-search {
+		color: #fff;
+		text-decoration: underline;
+	}
+
+/* Home Page Content Left and Right block styling */
+
+	.front .region-content_bottom_left div.block,
+	.front .region-content_bottom_right div.block {
+		padding: 5px;
+	}
+
+	.front .region-content_bottom_left div.region-odd,
+	.front .region-content_bottom_right div.region-even {
+		background-image: url("/sites/default/files/images/hp_block_bkgrd.png");
+		background-position: top left;
+		background-repeat: no-repeat;
+		padding: 5px;
+	}
+
+/* Home page only, style content-top into a single block nhs */
+
+	.front #content-top {
+		background-image: url("/sites/default/files/images/hp_content_bkgrd.jpg");
+		background-position: bottom;
+		background-repeat: no-repeat;
+	}
+  
+	.front #content-top .block {
+		margin: 0;
+	}
+  
+/* Home page only, reducing the top margin nhs */
+
+	#content-inner {
+		margin-top:0;
+	}
+
+/* Image rotator styling for the home page nhs */
+
+	.rotor {
+		padding: 0 0 10px 0;
+	}
+
+	.rotor-items {
+		margin-left: 259px;
+	}
+
+
+/* Styling for timeline on homepage nhs */
+
+	ul.tlxtimeline {
+		float: left;
+		background-color: #5f9f5f;
+		color: #fff;
+		margin: 0;
+		padding: 0;
+		border-right: 2px solid #4d944d;
+		}
+
+	.tlxera {
+		float: left;
+		display: block;
+		text-align: center;
+		width: 189px;
+		padding: 2px 0;
+		font-size: 0.9em;
+		}
+
+	.tlxera span {
+		display: block;
+		font-weight: bold;
+		}
+	
+	.tlxeraeach {
+		background-image: url("/sites/default/files/images/hp_timelinebuttonbkgrd.png");
+		background-repeat: no-repeat;
+		border-left: 2px solid #4d944d;
+		border-top: 2px solid #4d944d;
+		border-bottom: 2px solid #4d944d;
+		cursor: pointer;
+		}
+
+	.tlxhighlight {
+		background-color: #82b382; /*#fffccc;*/
+		border-left: 2px solid #4d944d;
+		border-top: 2px solid #4d944d;
+		border-bottom: 2px solid #4d944d; /*#fffccc;*/
+		color: #fff;
+		text-decoration: underline;
+		cursor: pointer;
+		}
+		
+	.tlxselected {
+		background-color: #fffccc;
+		border-left: 2px solid #4d944d;
+		border-top: 2px solid #4d944d;
+		border-bottom: 2px solid #fffccc;
+		color: #000;
+		}
+
+	.tlxcontent {
+		position: absolute;
+		background-color: #fffccc;
+		color: #000;
+		margin: 0;
+		padding: 0 10px 10px;
+		text-align: left;
+		border-left: 2px solid #4d944d;
+		border-right: 2px solid #4d944d;
+		border-bottom: 2px solid #4d944d;
+		-moz-border-radius-bottomleft: 8px;
+		-moz-border-radius-bottomright: 8px;
+		font-size: 1.0em;
+		display: none;
+		z-index: 50;
+		}
+	
+	.tlxcontent ul {
+		list-style-type: disc;
+		}
+	
+	.tlxclose {
+		float: right;
+		cursor: pointer;
+	}
+
+/* Styling for feature article on homepage nhs */
+
+	.front .view-home-featured-article h2.title {
+		padding-top: 5px;
+		font-size: 1.6em;
+	}
+
+	.front .view-home-featured-article .title a {
+		color: #333333;
+	}
+	
+	.front .view-home-featured-article .title a:hover, .front .view-home-featured-article .title a:focus {
+		text-decoration: none;
+	}
+
+/* Doc retrieval rules, Ben */
+
+	body.newsbank_retreival_embedded {
+	  	
+	}
+	body.newsbank_retreival_embedded p{
+	  	margin:0
+	}
+	
+/*** Because IE 6 refuses to go away, Trev's hack margin left 195px ***/
+
+	.front #content-bottom-right,
+	.section-obituarycenter #content-bottom-right {
+		_margin: 0 0 0 240px;
+	}
+
+	.block h2.title {
+		_color: #333;
+	}
+

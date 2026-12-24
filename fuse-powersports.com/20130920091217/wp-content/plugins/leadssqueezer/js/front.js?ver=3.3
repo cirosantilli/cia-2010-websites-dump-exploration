@@ -1,0 +1,203 @@
+// -- CUSTOM FUNCTIONS FRONT  --
+
+// -- NO CONFLICT MODE --
+
+//var pn = jQuery.noConflict();
+(function(pn){
+	if(typeof popupninja == 'undefined'){
+		popupninja = '';
+		return false;
+	}
+	jQuery(document).ready(function(){
+		pn(document).find('body').prepend(popupninja.render);
+		checkCookie();
+	});
+	function checkCookie(){
+		var popup=getCookie("popupninja_"+popupninja.popup_id);
+		if (popup!=null && popup!=""){
+		  	//do nothing 
+		}
+		else{
+			if(popupninja.display.cookie=='yes'){
+			setCookie("popupninja_"+popupninja.popup_id,popupninja.popup_id,popupninja.display.days,popupninja.cookie_path);
+			}
+			if(popupninja.display.delay && popupninja.display.delay>0)
+				setTimeout(show_popup,popupninja.display.delay*1000);	
+			else
+				show_popup();
+	    }
+	}
+	
+	
+	
+	
+	
+	
+	
+	function show_popup(){
+		
+		var maxz = 0;
+		pn('body *').each(function(){
+			var cur = parseInt(pn(this).css('z-index'));
+			maxz = cur > maxz ? cur : maxz;
+		});
+		
+		pn('#popup_wrapper').css('z-index',maxz+10);
+		
+		pn("#popup_wrapper").fadeIn();
+		
+		
+		//center it
+		/*		
+		pn("#popup_wrapper")
+			.css('width', 900)
+			.css('left', Math.round((pn(document.body).outerWidth()-pn("#popup_wrapper").outerWidth())/2));
+		*/
+		pn("#popup_wrapper")
+			.css('width', '100%')
+			//.css('top', 'auto')
+			.css('left', 'auto');
+		
+		var styles = {
+			position:'absolute',
+			left: (pn(window).width() - pn('.pninja-content-wrapper').outerWidth())/2,
+			top: (pn(window).height() - pn('.pninja-content-wrapper').outerHeight())/2
+		};
+		styles.left = styles.left < 0 ? 0 : styles.left;
+		styles.top = styles.top < 0 ? 0 : styles.top;
+		pn('.pninja-content-wrapper').css(styles);
+		
+		
+		var id = popupninja.popup_id
+		add_statics(id,'views');
+		
+		
+		pn('#popup_wrapper input[type="submit"]').click(function(){
+			
+			
+			var email = pn("#popup_form #email").val();
+			
+			if(!validateEmail(email)){
+				pn("#popup_form #email").focus();
+				alert("Please enter valid email address");
+				return false;
+				
+			}
+			var name = pn("#popup_form #name").val();
+			var api = pn("#popup_form #api").val();
+			//verify email 
+			pn("#popup_form").fadeOut();
+			pn(".mailing-ajax-loading").show();
+			//var apikey = pn("#popup_form #apikey").val();
+			//var apimeta = pn("#popup_form #apimeta").val();
+			
+			pn('#popup_wrapper input[type="submit"]').attr('disabled', 'disabled');
+			var listid = pn("#popup_form #listid").val();
+			var id = popupninja.popup_id
+			
+			var data = {
+				action: 'popupninja_subscribe',
+				id: id,
+				email:email,
+				name:name,
+				api:api,
+				//apikey:apikey,
+				//apimeta:apimeta,
+				listid:listid
+				};
+			jQuery.post(ajaxurl, data, function(response) {
+				if(response=='success'){
+					// add statics 
+					
+					var data = {
+						action: 'popupninja_statics',
+						id: id,
+						key:'subscription'
+					};
+					jQuery.post(ajaxurl, data, function(response) {
+						if(api=='aw'){
+							pn('#popup_wrapper form').submit();
+						}else{
+							if(popupninja.redirect!=''){
+								window.location.href = decodeURIComponent(popupninja.redirect);
+							}
+						
+						}	
+					});
+				}	
+				popup_close();	
+				
+			});
+			
+			
+			
+			return false;
+		});
+	}
+	
+	
+	function add_statics(id,key){
+		// add statics 
+		var data = {
+				action: 'popupninja_statics',
+				id: id,
+				key:key
+		};
+		jQuery.post(ajaxurl, data, function(response) {
+			
+		});
+	}
+	
+	
+	/*
+	 * called when the popup is close 
+	*/
+	
+	function popup_close(){
+		pn('#popup_wrapper').hide();
+		pn(document.body).css('overflow', 'visible');
+		pn('#popup-close').fadeOut();
+	}
+	
+	function setCookie(c_name,value,exdays,path)
+	{
+		var exdate=new Date();
+		exdate.setDate(exdate.getDate() + exdays);
+		var c_value=escape(value) + ((exdays==null) ? "" : "; expires="+exdate.toUTCString());
+		document.cookie=c_name + "=" + c_value +';path='+path+'; ';
+	}
+	
+	function getCookie(c_name)
+	{
+		var i,x,y,ARRcookies=document.cookie.split(";");
+		for (i=0;i<ARRcookies.length;i++)
+		{
+		  x=ARRcookies[i].substr(0,ARRcookies[i].indexOf("="));
+		  y=ARRcookies[i].substr(ARRcookies[i].indexOf("=")+1);
+		  x=x.replace(/^\s+|\s+$/g,"");
+		  if (x==c_name)
+	    {
+		    return unescape(y);
+	    }
+	  }
+	}
+	
+	
+	
+	
+	pn('#popup-close').live('click', function() { 
+		 popup_close();
+	});
+	
+	pn('.cross').live('click', function() { 
+		 popup_close();
+	});
+	
+	function validateEmail(email) { 
+  		var re =/^(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+   	 return re.test(email);
+	}
+
+
+	
+})(jQuery);

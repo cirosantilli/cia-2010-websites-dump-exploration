@@ -1,0 +1,755 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+	<meta http-equiv="title" content="뉴스핌" />
+	<meta http-equiv="author" content="뉴스핌" />
+	<meta http-equiv="keywords" content="뉴스핌, 온라인종합경제지" />
+	<meta http-equiv="description" content="뉴스핌, 온라인종합경제지" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<title>글로벌 경제를 여는 최고의 리얼타임 뉴스</title>
+	<link rel="stylesheet" type="text/css" href="../common/css/common.css" media="all" />
+	<link rel="stylesheet" type="text/css" href="../common/css/news.css" media="all" />
+	<script type="text/javascript" src="../common/js/jquery-1.4.2.min.js"></script>
+	<script type="text/javascript" src="../common/js/jquery.jcarousel.min.js"></script>
+	<script type="text/javascript" src="../common/js/jcarousellite_1.0.1.js"></script>
+	<script type="text/javascript" src="../common/js/jquery.easing.1.3.js"></script>
+	<script type="text/javascript" src="../common/js/jquery.timers.js"></script>
+	<script type="text/javascript" src="../common/js/common.js"></script>
+	<script type="text/javascript" src="../common/js/submain_news.js"></script>
+</head>
+<body>
+	<div id="wrap">
+		
+
+ 
+	<div id="header_wrap">
+		<div id="logo_area">
+			<h1><a href="/"><img src="/images/common/logo.jpg" width="224" height="91" alt="뉴스핌" /></a></h1>
+			<ul>
+				<li><a href="#" class="favorite nl" onclick="this.style.behavior='url(#default#homepage)';this.setHomePage('http://www.newspim.com'); return false;"><span>뉴스핌을 시작페이지로</span></a></li>
+			</ul>
+		</div>
+		<hr />
+		<div id="topnavi_area">
+			<iframe id="loginFrame" name="loginFrame" src="/jsps/top_minor.jsp" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0" frameborder="0" scrolling="no" height="82"></iframe>
+		</div>
+		
+		<hr />
+		<div id="search_area">
+			<h3 class="hidden">통합검색</h3>
+			<form id="search" name="search" action="http://search.newspim.com/">
+				<fieldset>
+					<legend class="hidden">통합검색 </legend>
+					<input value="2012 대안을 찾아서" id="q" name="q" type="text" tabindex="1" title="검색어 입력" />
+					<button id="search_submit" type="submit" title="검색">
+						<span>검색</span>
+					</button>
+				</fieldset>
+			</form>
+		</div>
+		<hr />
+		
+		<div id="mainnavi_area">
+			<h3 class="hidden">메인메뉴</h3>
+			<ul>
+				<li class="firstMenuList first on"><a href="/news/" class="news_on nl"><span>NEWS</span></a>
+					<ul class="secondMenuList newsMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010100000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010200000000">증시</a></li>
+						<li><a href="/list.jsp?categoryId=010102000000">경제</a></li>
+						<li><a href="/list.jsp?categoryId=010300000000">기업</a></li>
+						<li><a href="/list.jsp?categoryId=010500000000">금융</a></li>
+						<li><a href="/list.jsp?categoryId=010400000000">국제</a></li>
+						<li><a href="/list.jsp?categoryId=010600000000">부동산</a></li>
+						<li><a href="/list.jsp?categoryId=010107000000">CEO</a></li>
+						<li><a href="/list.jsp?categoryId=010108000000">광장</a></li>
+					</ul>
+				</li>
+				<li class="firstMenuList "><a href="/market/" class="market nl"><span>MARKET</span></a>
+					<ul class="secondMenuList marketMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010200000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010201000000">투자전략</a></li>
+						<li><a href="/list.jsp?categoryId=010202000000">시황&amp;일반</a></li>
+						<li><a href="/list.jsp?categoryId=010203000000">시장전망</a></li>
+						<li><a href="/list.jsp?categoryId=010204000000">이슈&amp;테마</a></li>
+						<li><a href="/list.jsp?categoryId=010205000000">종목뉴스</a></li>
+						<li><a href="/list.jsp?categoryId=010206000000">채권</a></li>
+						<li><a href="/list.jsp?categoryId=010207000000">외환</a></li>
+						<li><a href="/list.jsp?categoryId=010208000000">펀드</a></li>
+						<li><a href="/list.jsp?categoryId=010209000000">리포트</a></li>
+					</ul>
+				</li>
+				<li class="firstMenuList "><a href="/biz/" class="biz nl"><span>BIZ</span></a>
+					<ul class="secondMenuList bizMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010300000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010301000000">재계/기업</a></li>
+						<li><a href="/list.jsp?categoryId=010302000000">자동차</a></li>
+						<li><a href="/list.jsp?categoryId=010303000000">모바일</a></li>
+						<li><a href="/list.jsp?categoryId=010304000000">IT/BT</a></li>
+						<li><a href="/list.jsp?categoryId=010305000000">생활경제</a></li>
+						<li><a href="/list.jsp?categoryId=010306000000">CEO</a></li>
+						<li><a href="/list.jsp?categoryId=010307000000">이슈분석</a></li>
+						<li><a href="/list.jsp?categoryId=010308000000">포토뉴스</a></li>
+					</ul>
+				</li>
+				<li class="firstMenuList "><a href="/global/" class="global nl"><span>GLOBAL</span></a>
+					<ul class="secondMenuList globalMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010400000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010401000000">글로벌이슈</a></li>
+						<li><a href="/list.jsp?categoryId=010402000000">국제경제</a></li>
+						<li><a href="/list.jsp?categoryId=010403000000">주식/기업</a></li>
+						<li><a href="/list.jsp?categoryId=010404000000">채권/외환</a></li>
+						<li><a href="/list.jsp?categoryId=010405000000">지구촌소식</a></li>
+						<li><a href="/list.jsp?categoryId=010406000000">일정/데이터</a></li>
+						<li><a href="/list.jsp?categoryId=010407000000">전문가리포트</a></li>
+					</ul>
+				</li>
+				<li class="firstMenuList "><a href="/finance/" class="finance nl"><span>금융</span></a>
+					<ul class="secondMenuList financeMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010500000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010501000000">은행</a></li>
+						<li><a href="/list.jsp?categoryId=010502000000">증권</a></li>
+						<li><a href="/list.jsp?categoryId=010503000000">보험</a></li>
+						<li><a href="/list.jsp?categoryId=010504000000">정책</a></li>
+						<li><a href="/list.jsp?categoryId=010505000000">2금융</a></li>
+						<li><a href="/list.jsp?categoryId=010506000000">금융상품</a></li>
+						<li><a href="/list.jsp?categoryId=010507000000">웰스매니지먼트</a></li>
+						<li><a href="/list.jsp?categoryId=010508000000">이슈분석</a></li>
+						<li><a href="/list.jsp?categoryId=010509000000">포토뉴스</a></li>
+						<li><a href="http://finance.newspim.com/" target="_blank">재테크몰</a></li>
+					</ul>
+				</li>
+				<li class="firstMenuList "><a href="/realty/" class="realty nl"><span>부동산</span></a>
+					<ul class="secondMenuList realtyMenuList">
+						<li class="first"><a href="/list.jsp?categoryId=010600000000">전체</a></li>
+						<li><a href="/list.jsp?categoryId=010601000000">부동산재테크</a></li>
+						<li><a href="/list.jsp?categoryId=010602000000">분양</a></li>
+						<li><a href="/list.jsp?categoryId=010603000000">매물/시세</a></li>
+						<li><a href="/list.jsp?categoryId=010604000000">부동산가이드</a></li>
+						<li><a href="/list.jsp?categoryId=010605000000">정책</a></li>
+					</ul>
+				</li>
+			</ul>
+		</div>
+		<hr />
+		
+<div id="top_ads_area">
+ <div id="top_ads" style="margin-top:18px;">
+ 
+<iframe src="http://www.newspim.com/jsps/banner/main_top.jsp"  scrolling="no" border="0" frameborder="0" allowtransparency="no" width="240" height="65"></iframe>
+
+ </div>
+</div>
+
+
+
+
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-26245622-1']);
+  _gaq.push(['_setDomainName', 'newspim.com']);
+  _gaq.push(['_trackPageview']);
+  (function() {
+	var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+	ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+	var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+	</div>
+	<hr />
+		<div id="container_wrap">
+			<div id="newsmain_wrap" class="">
+				<div id="newstop_wrap">
+					<div id="topleft_area">
+						<tornado:component componentId=0_2010090216284262>
+						
+
+
+
+
+
+
+
+
+<h3 class="news_tit"><a href="/view.jsp?newsId=20120124000145" title="IMF, 세계 경제 성장률 '하향'">IMF, 세계 경제 성장률 '하향'</a></h3>
+<p class="news_contents"><a href="/view.jsp?newsId=20120124000145" title="IMF, 세계 경제 성장률 '하향'">[뉴스핌=유주영 기자]IMF가 올해 선진국 1.2%, 신흥국 5.4% 성장할 것이라고 발표했다. IMF가 24일(현지시간) 세계경제전망을 수정발표했다.이번 IMF 수정전망에는 한국 관련 전망은 발표되지 않았다.IMF..</a></p>
+<hr />
+<ul class="related_story">
+<li><a href="/view.jsp?newsId=20120124000146" title="&#34;韓 잠재성장률, 금융위기 이후 3%대&#34; - 현대硏">&#34;韓 잠재성장률, 금융위기 이후 3%대&#34; - 현대硏</a></li>
+<li><a href="/view.jsp?newsId=20120125000068" title="CEO 경제 전망 암울...15%만 올해 세계 경제 개선 예상-PwC 서베이">CEO 경제 전망 암울...15%만 올해 세계 경제 개...</a></li>
+</ul>
+
+
+						</tornado:component>
+						<hr />
+						<tornado:component componentId=7_2010090215171066>
+						
+
+
+
+
+
+
+
+
+
+<div id="quicknews_area">
+	<h3>속 보</h3>
+	<div id="quicknews"><ul class="jcarousel-skin-quicknews">
+<li><a href="/view.jsp?newsId=20120126000013" title="美 12월 잠정주택 판매 3.5%↓...예상외 '부진'">美 12월 잠정주택 판매 3.5%↓...예상외 '부진'</a></li>
+<li><a href="/view.jsp?newsId=20120125000468" title="美 모기지신청 감소 &#34;모기지금리 상승&#34;  - MBA">美 모기지신청 감소 &#34;모기지금리 상승&#34;  - MBA</a></li>
+<li><a href="/view.jsp?newsId=20120125000472" title="코닝, 4분기 주당순익 0.31$로 &#34;기대이하&#34;">코닝, 4분기 주당순익 0.31$로 &#34;기대이하&#34;</a></li>
+<li><a href="/view.jsp?newsId=20120125000477" title="美제록스 4Q주당순익 0.33$로 &#34;예상부합&#34;">美제록스 4Q주당순익 0.33$로 &#34;예상부합&#34;</a></li>
+<li><a href="/view.jsp?newsId=20120125000480" title="美모토로라솔루션스 4Q 주당순익 87센트로 개선 &#34;기대이상&#34;">美모토로라솔루션스 4Q 주당순익 87센트로 개선 &#34;기대이상&#34;</a></li>
+<li><a href="/view.jsp?newsId=20120125000481" title="보잉 4Q 주당순익 1.84$로 &#34;기대이상&#34;">보잉 4Q 주당순익 1.84$로 &#34;기대이상&#34;</a></li>
+<li><a href="/view.jsp?newsId=20120125000463" title="정부, 근로시간 적용 예외 특례업종 축소 검토">정부, 근로시간 적용 예외 특례업종 축소 검토</a></li>
+<li><a href="/view.jsp?newsId=20120125000461" title="동양증권, 신한금융지주 108만주 처분결정">동양증권, 신한금융지주 108만주 처분결정</a></li>
+<li><a href="/view.jsp?newsId=20120125000459" title="정개특위, `모바일 투표' 도입 합의">정개특위, `모바일 투표' 도입 합의</a></li>
+<li><a href="/view.jsp?newsId=20120125000453" title="우리銀, 인터넷뱅킹·ATM 등 전산장애 발생">우리銀, 인터넷뱅킹·ATM 등 전산장애 발생</a></li>
+<li><a href="/view.jsp?newsId=20120125000446" title="서울시 대중교통 요금 150원 인상">서울시 대중교통 요금 150원 인상</a></li>
+<li><a href="/view.jsp?newsId=20120125000439" title="산은지주, 대우증권 주식 장내매수..지분율 40.7%로">산은지주, 대우증권 주식 장내매수..지분율 40.7%로</a></li>
+<li><a href="/view.jsp?newsId=20120125000438" title="가족관계증명서 발급 한때 중단">가족관계증명서 발급 한때 중단</a></li>
+<li><a href="/view.jsp?newsId=20120125000437" title="LG유플러스, 전산장애 복구 완료">LG유플러스, 전산장애 복구 완료</a></li>
+<li><a href="/view.jsp?newsId=20120125000433" title="英 4Q GDP 전기 대비 감소 &#34;1년만 첫 위축세&#34; - 잠정치">英 4Q GDP 전기 대비 감소 &#34;1년만 첫 위축세&#34; - 잠정치</a></li>
+</ul></div>
+<p><a href="javascript:viewQuickNews()" class="all_view nl"><span>전체보기</span></a></p>
+
+</div>
+	
+						</tornado:component>
+					</div>
+					<hr />
+					<div id="topright_area">
+						<tornado:component componentId=2_2010090216284262>
+						
+
+
+
+
+
+
+
+
+<h3 class="ceo">CEO</h3>
+<dl>
+<dt class="tit"><a href="../view.jsp?newsId=20120125000246" title="최태원, 다보스포럼 참석차 스위스행">최태원, 다보스포럼 참석차 스위스행</a></dt>
+<dd class="img"><a href="../view.jsp?newsId=20120125000246"><img src="http://www.newspim.com/content/image/2012/01/25/20120125000034_p.jpg" width="95" height="110" alt=""></a></dd>
+<dd class="cont"><a href="../view.jsp?newsId=20120125000246">[뉴스핌=양창균 기자] 최태원 SK그룹 회장이 다보스포럼에 참석하기 위해 출국했다.사진=최태원 SK그룹 회장25일 SK와 재계에 따르면 최 회..</a></dd>
+</dl>
+
+
+						</tornado:component>
+					</div>
+				</div>
+				<hr />
+				<div id="newscontent_wrap">
+					<div id="contentleft_area">
+						<tornado:component componentId=0_2010090420211925>
+						
+
+
+
+
+
+
+
+
+<ul class="newslist">
+<li>
+<h4><a href="../view.jsp?newsId=20120125000250" title="LG도 감탄한 삼성 '에볼루션 키트' 뭘까">LG도 감탄한 삼성 '에볼루션 키트' 뭘까</a></h4>
+<ul class="related_news">
+<li><a href="../view.jsp?newsId=20120119000296" title="권희원 LG 사장 &#34;삼성 윤부근 사장 굿 아이디어&#34;">권희원 LG 사장 &#34;삼성 윤부근 사장 굿 아이디어&#34;</a></li>
+<li><a href="../view.jsp?newsId=20120117000131" title="[우리는 맞수]  삼성 윤부근 vs LG 권희원 사장,  'OLED TV' 승부">[우리는 맞수]  삼성 윤부근 vs LG 권희원 사장,...</a></li>
+</ul>
+</li>
+<li>
+<h4><a href="../view.jsp?newsId=20120125000262" title="현대·기아차, 글로벌 '상복' 도약대로 삼는다">현대·기아차, 글로벌 '상복' 도약대로 삼는다</a></h4>
+<ul class="related_news">
+<li><a href="../view.jsp?newsId=20111222000181" title="정몽구 회장, 車산업 파워맨 ‘2위’">정몽구 회장, 車산업 파워맨 ‘2위’</a></li>
+<li><a href="../view.jsp?newsId=20120110000325" title="정몽구 회장, “올해 700만대 판매 노력할 것”">정몽구 회장, “올해 700만대 판매 노력할 것”</a></li>
+</ul>
+</li>
+<li>
+<h4><a href="../view.jsp?newsId=20120125000277" title="삼성, &#34;담합은 해사행위&#34;..레드카드 발동한다">삼성, &#34;담합은 해사행위&#34;..레드카드 발동한다</a></h4>
+<ul class="related_news">
+<li><a href="../view.jsp?newsId=20120112000267" title="삼성전자·LG전자 가격담합…과징금 446억 '철퇴'">삼성전자·LG전자 가격담합…과징금 446억 '철퇴'</a></li>
+<li><a href="../view.jsp?newsId=20120125000178" title="이건희 회장, '설날 경영구상' …화두는?">이건희 회장, '설날 경영구상' …화두는?</a></li>
+</ul>
+</li>
+<li>
+<h4><a href="../view.jsp?newsId=20120125000231" title="IBK투자증권 조강래號 '내우외환' 겹쳐">IBK투자증권 조강래號 '내우외환' 겹쳐</a></h4>
+<ul class="related_news">
+<li><a href="../view.jsp?newsId=20120118000497" title="IBK투자證 임직원 불법으로 자기 계좌 매매에 일임매매까지">IBK투자證 임직원 불법으로 자기 계좌 매매에 일임매매...</a></li>
+<li><a href="../view.jsp?newsId=20111223000401" title="금호산업 자산 인수 우선협 IBK證 “직접투자 규모 미정”">금호산업 자산 인수 우선협 IBK證 “직접투자 규모 미...</a></li>
+</ul>
+</li>
+<li>
+<h4><a href="../view.jsp?newsId=20120125000210" title="금투협 노조, &#34;후추위 결정...'관의 힘' 작용 우려&#34;">금투협 노조, &#34;후추위 결정...'관의 힘' 작용 우려&#34;</a></h4>
+<ul class="related_news">
+<li><a href="../view.jsp?newsId=20120120000391" title="[이슈] 금투협회장 선거, 투표권 제한 논란">[이슈] 금투협회장 선거, 투표권 제한 논란</a></li>
+<li><a href="../view.jsp?newsId=20120120000384" title="[이슈] 금투협회장, 3개 명문고 진짜 맞붙었다">[이슈] 금투협회장, 3개 명문고 진짜 맞붙었다</a></li>
+</ul>
+</li>
+</ul>
+
+						</tornado:component>
+						<hr />
+						<tornado:component componentId=0_2010090216295772><!--
+						<div id="middle_banner_area">
+							<script>flashWrite('/images/banner/101202_hana_43075.swf','430','75','','','');</script>
+						</div>
+
+--></tornado:component>
+						<hr />
+						<tornado:component componentId=0_2010090614344345>
+						
+
+
+
+
+
+
+
+
+
+
+<div id="newspim">
+	<div class="title newspim">
+		<h3 class="nl"><span>뉴스 핌 전체기사</span></h3>
+		<p><a href="/list.jsp?categoryId=010100000000" title="더보기" class="more nl"><span>더보기</span></a></p>
+	</div>
+	<hr />
+	<ul class="newspimlist">
+<li><a href="/view.jsp?newsId=20120125000332" title="협동조합 설립 쉬워진다...협동조합법 연말시행">협동조합 설립 쉬워진다...협동조합법 연말시행 </a></li>
+<li><a href="/view.jsp?newsId=20120125000326" title="재정부, 장기전략국장은 누구?">재정부, 장기전략국장은 누구? </a></li>
+<li><a href="/view.jsp?newsId=20120125000186" title="재정부,&#34;비만稅 도입 시기 상조&#34;">재정부,&#34;비만稅 도입 시기 상조&#34; </a></li>
+<li><a href="/view.jsp?newsId=20120125000304" title="재래시장 구원투수 '온누리상품권' 3년만에 20배↑">재래시장 구원투수 '온누리상품권' 3년만에 20배↑ </a></li>
+<li><a href="/view.jsp?newsId=20120125000299" title="카드대출 40조 임박…연체율 금융위기 수준">카드대출 40조 임박…연체율 금융위기 수준 </a></li>
+</ul>
+<ul class="newspimlist">
+<li><a href="/view.jsp?newsId=20120125000295" title="李대통령 &#34;대기업 근로시간 단축 본격 추진하라&#34;">李대통령 &#34;대기업 근로시간 단축 본격 추진하라&#34; </a></li>
+<li><a href="/view.jsp?newsId=20120125000290" title="정부, 이러닝사업에 대기업 참여 제한">정부, 이러닝사업에 대기업 참여 제한 </a></li>
+<li><a href="/view.jsp?newsId=20120125000271" title="지경부 산하 공공기관 핵심보직 역량평가 실시">지경부 산하 공공기관 핵심보직 역량평가 실시 </a></li>
+<li><a href="/view.jsp?newsId=20120125000242" title="우체국, 올해 설에 소포 1171만개 배달">우체국, 올해 설에 소포 1171만개 배달 </a></li>
+<li><a href="/view.jsp?newsId=20120125000228" title="뿌리산업 성장률 둔화, '아 옛날이여'">뿌리산업 성장률 둔화, '아 옛날이여' </a></li>
+</ul>
+<ul class="newspimlist">
+<li><a href="/view.jsp?newsId=20120125000207" title="주조·열처리, 3D업종에서 뿌리산업으로 날까">주조·열처리, 3D업종에서 뿌리산업으로 날까 </a></li>
+<li><a href="/view.jsp?newsId=20120125000267" title="미즈노, 연철단조 아이언 JPX 800 AD 출시">미즈노, 연철단조 아이언 JPX 800 AD 출시 </a></li>
+<li><a href="/view.jsp?newsId=20120125000241" title="금감원, 정치테마주 35종목 집중 조사">금감원, 정치테마주 35종목 집중 조사 </a></li>
+<li><a href="/view.jsp?newsId=20120125000236" title="재정부 조직개편..장기전략국 신설">재정부 조직개편..장기전략국 신설 </a></li>
+<li><a href="/view.jsp?newsId=20120125000218" title="민주 &#34;론스타 의혹해소 없이 지분매각 안돼&#34;">민주 &#34;론스타 의혹해소 없이 지분매각 안돼&#34; </a></li>
+</ul>
+<ul class="newspimlist">
+<li><a href="/view.jsp?newsId=20120125000214" title="하나SK카드, '생활비 최대 10% 할인 카드' 출시">하나SK카드, '생활비 최대 10% 할인 카드' 출시 </a></li>
+<li><a href="/view.jsp?newsId=20120125000185" title="[부고] 정동윤(코스콤 이트레이드증권 신시스템구축TF팀 부서장)씨 부친상">[부고] 정동윤(코스콤 이트레이드증권 신시스템구축TF팀... </a></li>
+<li><a href="/view.jsp?newsId=20120125000152" title="[그늘집 閑談] ‘여자’는 장타를 원한다">[그늘집 閑談] ‘여자’는 장타를 원한다 </a></li>
+<li><a href="/view.jsp?newsId=20120125000143" title="[EZ골프] 백스윙 시 왼팔 뻗기">[EZ골프] 백스윙 시 왼팔 뻗기 </a></li>
+<li><a href="/view.jsp?newsId=20120124000145" title="IMF &#34;올해 선진국 1.2%, 신흥국 5.4% 성장&#34;">IMF &#34;올해 선진국 1.2%, 신흥국 5.4% 성장&#34; </a></li>
+</ul>
+<ul class="newspimlist">
+<li><a href="/view.jsp?newsId=20120124000146" title="&#34;韓 잠재성장률, 금융위기 이후 3%대&#34; - 현대硏">&#34;韓 잠재성장률, 금융위기 이후 3%대&#34; - 현대硏 </a></li>
+<li><a href="/view.jsp?newsId=20120124000136" title="S&P, 소시에테제네랄 등 佛은행 두 곳 등급 강등">S&P, 소시에테제네랄 등 佛은행 두 곳 등급 강등 </a></li>
+<li><a href="/view.jsp?newsId=20120124000086" title="한은, 정기 승진 예정자 발표">한은, 정기 승진 예정자 발표 </a></li>
+<li><a href="/view.jsp?newsId=20120122000026" title="[금융CEO에게 듣는다] 민병덕 행장 &#34;심사역에 우수인력, 승진우대&#34;">[금융CEO에게 듣는다] 민병덕 행장 &#34;심사역에 우수인... </a></li>
+<li><a href="/view.jsp?newsId=20120120000285" title="은행권, 작년 '새희망홀씨' 1조3655억 지원">은행권, 작년 '새희망홀씨' 1조3655억 지원 </a></li>
+</ul>
+<ul class="newspimlist end">
+<li><a href="/view.jsp?newsId=20120120000293" title="수협, 새희망홀씨 목표액 '나홀로' 미달">수협, 새희망홀씨 목표액 '나홀로' 미달 </a></li>
+<li><a href="/view.jsp?newsId=20120120000380" title="[인터뷰] '3000억 달러' 굴리는 추흥식 외자운용원장">[인터뷰] '3000억 달러' 굴리는 추흥식 외자운용원... </a></li>
+<li><a href="/view.jsp?newsId=20120120000342" title="이번주 국내 주요 금융 스케줄 (1.23~1.27)">이번주 국내 주요 금융 스케줄 (1.23~1.27) </a></li>
+<li><a href="/view.jsp?newsId=20120122000024" title="12월 전력판매량 396.7억kWh, 전년비 1.0% 증가">12월 전력판매량 396.7억kWh, 전년비 1.0%... </a></li>
+<li><a href="/view.jsp?newsId=20120122000025" title="지방투자촉진 보조금, '고용창출' 규모 고려해 지원">지방투자촉진 보조금, '고용창출' 규모 고려해 지원 </a></li>
+</ul>
+
+</div>
+						</tornado:component>
+					</div>
+					<hr />
+					<div id="contentright_area">
+						<div class="graynews_area">
+							<tornado:component componentId=3_2010090216284262>
+							
+
+
+
+
+
+
+
+
+
+<div class="title stockmarket">
+	<h3 class="nl"><span>증시</span></h3>
+	<p><a href="../list.jsp?categoryId=010101000000" title="더보기" class="more nl"><span>더보기</span></a></p>
+</div>
+<ul class="bulletlist darkgray">
+<li><a href="../view.jsp?newsId=20120125000355" title="[선택! 금투협회장 D-1] 각 후보의 강점과 약점은">[선택! 금투협회장 D-1] 각 후보...</a></li>
+<li><a href="../view.jsp?newsId=20120125000354" title="코스피 0.12% 상승한 1952.23으로 마감">코스피 0.12% 상승한 1952.2...</a></li>
+<li><a href="../view.jsp?newsId=20120125000352" title="[증권街 회사채 개편-下] 크레딧 애널 없어 '발동동'">[증권街 회사채 개편-下] 크레딧 애...</a></li>
+<li><a href="../view.jsp?newsId=20120125000350" title="[증권街 회사채 개편-上] 뿌리깊은 관행 개선될까">[증권街 회사채 개편-上] 뿌리깊은...</a></li>
+<li><a href="../view.jsp?newsId=20120125000349" title="환율, 8.40원 하락한 1125.90원 마감 (1보)">환율, 8.40원 하락한 1125.9...</a></li>
+</ul>
+
+
+							</tornado:component>
+							<hr />
+							<tornado:component componentId=4_2010090216284262>
+							
+
+
+
+
+
+
+
+
+
+<div class="title economy">
+	<h3 class="nl"><span>경제</span></h3>
+	<p><a href="../list.jsp?categoryId=010102000000" title="더보기" class="more nl"><span>더보기</span></a></p>
+</div>
+<ul class="bulletlist darkgray">
+<li><a href="../view.jsp?newsId=20120125000332" title="협동조합 설립 쉬워진다...협동조합법 연말시행">협동조합 설립 쉬워진다...협동조합법...</a></li>
+<li><a href="../view.jsp?newsId=20120125000326" title="재정부, 장기전략국장은 누구?">재정부, 장기전략국장은 누구?</a></li>
+<li><a href="../view.jsp?newsId=20120125000304" title="재래시장 구원투수 '온누리상품권' 3년만에 20배↑">재래시장 구원투수 '온누리상품권' 3...</a></li>
+<li><a href="../view.jsp?newsId=20120125000295" title="李대통령 &#34;대기업 근로시간 단축 본격 추진하라&#34;">李대통령 &#34;대기업 근로시간 단축 본격...</a></li>
+<li><a href="../view.jsp?newsId=20120125000290" title="정부, 이러닝사업에 대기업 참여 제한">정부, 이러닝사업에 대기업 참여 제한</a></li>
+</ul>
+
+
+							</tornado:component>
+						</div>
+						<hr />
+						<tornado:component componentId=5_2010090216284262><div id="contentright_banner">
+<iframe width="260" height="260" src="http://ad.ad4989.co.kr/cgi-bin/PelicanC.dll?impr?pageid=006i&out=iframe" marginwidth="0" marginheight="0" hspace="0" vspace="0" frameborder="0" scrolling="no" ></iframe>
+						</div></tornado:component>
+						<hr />
+						<div class="graynews_area">
+							<tornado:component componentId=6_2010090216284262>
+							
+
+
+
+
+
+
+
+
+
+<div class="title company">
+	<h3 class="nl"><span>기업</span></h3>
+	<p><a href="../list.jsp?categoryId=010103000000" title="더보기" class="more nl"><span>더보기</span></a></p>
+</div>
+<ul class="bulletlist darkgray">
+<li><a href="../view.jsp?newsId=20120125000361" title="삼성전자, 노트북 체험 카페 확대 운영">삼성전자, 노트북 체험 카페 확대 운...</a></li>
+<li><a href="../view.jsp?newsId=20120125000358" title="BBQ뉴카페, 이틀에 걸쳐 창업설명회 개최">BBQ뉴카페, 이틀에 걸쳐 창업설명회...</a></li>
+<li><a href="../view.jsp?newsId=20120125000356" title="샘표, 우리 발효문화 세계에 알린다">샘표, 우리 발효문화 세계에 알린다</a></li>
+<li><a href="../view.jsp?newsId=20120125000319" title="안랩, 미국 은행에 인터넷뱅킹 보안 솔루션 첫 공급">안랩, 미국 은행에 인터넷뱅킹 보안...</a></li>
+<li><a href="../view.jsp?newsId=20120125000344" title="홈플러스, 2년 연속 어린이 문화예술교육 실시">홈플러스, 2년 연속 어린이 문화예술...</a></li>
+</ul>
+
+
+							</tornado:component>
+							<hr />
+							<tornado:component componentId=7_2010090216284262>
+							
+
+
+
+
+
+
+
+
+
+<div class="title financial">
+	<h3 class="nl"><span>금융</span></h3>
+	<p><a href="../list.jsp?categoryId=010104000000" title="더보기" class="more nl"><span>더보기</span></a></p>
+</div>
+<ul class="bulletlist darkgray">
+<li><a href="../view.jsp?newsId=20120125000337" title="카드사, &#34;상담원 연결 없이 카드 해지는 지나쳐&#34;">카드사, &#34;상담원 연결 없이 카드 해...</a></li>
+<li><a href="../view.jsp?newsId=20120125000320" title="이엠넷, &#34;일본 지사 규모 2배로 확대&#34;">이엠넷, &#34;일본 지사 규모 2배로 확...</a></li>
+<li><a href="../view.jsp?newsId=20120125000286" title="신한은행, 2011년 퇴직연금부문 은행권 1위 달성">신한은행, 2011년 퇴직연금부문 은...</a></li>
+<li><a href="../view.jsp?newsId=20120125000282" title="우리은행, 은행사박물관 어린이 체험교실 개최">우리은행, 은행사박물관 어린이 체험교...</a></li>
+<li><a href="../view.jsp?newsId=20120125000278" title="(인사) 우리은행">(인사) 우리은행</a></li>
+</ul>
+
+
+							</tornado:component>
+							<hr />
+							<tornado:component componentId=8_2010090216284262>
+							
+
+
+
+
+
+
+
+
+
+<div class="title international">
+	<h3 class="nl"><span>국제</span></h3>
+	<p><a href="../list.jsp?categoryId=010105000000" title="더보기" class="more nl"><span>더보기</span></a></p>
+</div>
+<ul class="bulletlist darkgray">
+<li><a href="../view.jsp?newsId=20120125000351" title="닛케이지수,  1.12% 상승한 8883.69엔으로 마감 (1보)">닛케이지수,  1.12% 상승한 88...</a></li>
+<li><a href="../view.jsp?newsId=20120125000311" title="美 오바마, &#34;버핏세 30% 주장, 경제 공평성&#34; 강조 (상보)">美 오바마, &#34;버핏세 30% 주장,...</a></li>
+<li><a href="../view.jsp?newsId=20120125000309" title="월가, 이베이 강한 턴어라운드..목표주가 ‘UP'">월가, 이베이 강한 턴어라운드..목표...</a></li>
+<li><a href="../view.jsp?newsId=20120125000308" title="가스값 전망 ‘흐림’ 체사피크 ‘보유’ 하향">가스값 전망 ‘흐림’ 체사피크 ‘보유...</a></li>
+<li><a href="../view.jsp?newsId=20120125000307" title="자동차 베팅? GM-포드 잊고 마그나 사라">자동차 베팅? GM-포드 잊고 마그나...</a></li>
+</ul>
+
+
+							</tornado:component>
+							<hr />
+							<tornado:component componentId=9_2010090216284262>
+							
+
+
+
+
+
+
+
+
+
+<div class="title realty">
+	<h3 class="nl"><span>부동산</span></h3>
+	<p><a href="../list.jsp?categoryId=010106000000" title="더보기" class="more nl"><span>더보기</span></a></p>
+</div>
+<ul class="bulletlist darkgray">
+<li><a href="../view.jsp?newsId=20120125000343" title="건설업계, ‘서비스 차별화’로 고객잡는다">건설업계, ‘서비스 차별화’로 고객잡...</a></li>
+<li><a href="../view.jsp?newsId=20120125000339" title="SH공사, 대학생 임대주택 '희망하우징' 268실 공급">SH공사, 대학생 임대주택 '희망하우...</a></li>
+<li><a href="../view.jsp?newsId=20120125000327" title="혁신도시 개발 본격화, 지방시장 '들썩'">혁신도시 개발 본격화, 지방시장 '들...</a></li>
+<li><a href="../view.jsp?newsId=20120125000321" title="[포토] 박원순 시장, 휴가 중 제설상황 점검">[포토] 박원순 시장, 휴가 중 제설...</a></li>
+<li><a href="../view.jsp?newsId=20120125000239" title="한국도로공사 올해 3.2조 투자, 상반기 60% 집행">한국도로공사 올해 3.2조 투자, 상...</a></li>
+</ul>
+
+
+							</tornado:component>
+						</div>
+					</div>
+				</div>
+			</div>
+			<hr/>
+
+<div id="newsright_wrap" class="">
+<tornado:component componentId=0_2011010310322659><iframe width="260" height="205" src="http://ad.ad4989.co.kr/cgi-bin/PelicanC.dll?impr?pageid=006g&out=iframe" marginwidth="0" marginheight="0" hspace="0" vspace="0" frameborder="0" scrolling="no" ></iframe></tornado:component>
+
+<tornado:component componentId=0_2011041110200556><!--
+<p><iframe src="http://www.newspim.com/jsps/banner/financemall.jsp"  scrolling="no" border="0" frameborder="0" allowtransparency="no" width="260" height="70"></iframe></p>
+--></tornado:component>
+</div>
+ <hr />
+
+<div id="newsright_wrap" class="">
+		 <tornado:component componentId=0_2010111614334727>
+				  <p></p><p><a href="/service/" title="뉴스핌 골드클럽"><img src="../images/banner/ban_goldclub.gif" width="250" height="70" alt="뉴스핌 골드클럽" /></a></p>
+				  <!--  <p><a href="/service/globalmarketbrief.jsp" title="글로벌 마켓 브리프"><img src="../images/banner/ban_globalbrief.gif" width="250" height="70" alt="글로벌 마켓 브리프" /></a></p> -->
+		</tornado:component>
+			 <hr />
+
+				<div id="newsright_area" class="orangenews_area">
+				 <tornado:component componentId=11_2010090216284262>
+					
+
+
+
+
+
+
+
+
+<div class="title hotnews">
+	<h3 class="nl"><span>HOT&nbsp;뉴스</span></h3>
+</div>
+<ul class="bulletlist orange">
+<li><a href="/view.jsp?newsId=20120125000350" title="증권街 회사채 개편, 제대로?">증권街 회사채 개편, 제대로?</a></li>
+<li><a href="/view.jsp?newsId=20120125000277" title="삼성, '담합' 레드카드 발동한다">삼성, '담합' 레드카드 발동한다</a></li>
+<li><a href="/view.jsp?newsId=20120125000231" title="IBK투자證 조강래號 '내우외환'">IBK투자證 조강래號 '내우외환'</a></li>
+<li><a href="/view.jsp?newsId=20120125000210" title="금투협 노조 &#34;관의 힘 작용 우려&#34;">금투협 노조 &#34;관의 힘 작용 우려&#34;</a></li>
+<li><a href="/view.jsp?newsId=20120125000178" title="이건희 '설날 경영구상' 화두는?">이건희 '설날 경영구상' 화두는?</a></li>
+</ul>
+
+
+					</tornado:component>
+			  
+ </div>
+
+				<div id="newsright_area" class="orangenews_area">
+					<tornado:component componentId=15_2010090216284262>
+					
+
+
+
+
+
+
+
+
+
+<div class="title square">
+	<h3 class="nl"><span>광장</span></h3>
+	<p><a href="../list.jsp?categoryId=010108000000" title="더보기" class="more nl"><span>더보기</span></a></p>
+</div>
+<ul class="bulletlist orange">
+<li><a href="../view.jsp?newsId=20120125000185" title="[부고] 정동윤(코스콤 이트레이드증권 신시스템구축TF팀 부서장)씨 부친상">[부고] 정동윤(코스콤 이트레이드증권...</a></li>
+<li><a href="../view.jsp?newsId=20120122000011" title="[인사] 지식경제부">[인사] 지식경제부</a></li>
+<li><a href="../view.jsp?newsId=20120120000356" title="[인사]공정거래위원회">[인사]공정거래위원회</a></li>
+<li><a href="../view.jsp?newsId=20120120000197" title="[인사] 우리자산운용">[인사] 우리자산운용</a></li>
+<li><a href="../view.jsp?newsId=20120119000410" title="[인사] 지식경제부">[인사] 지식경제부</a></li>
+</ul>
+
+
+					</tornado:component>
+				</div>
+
+
+	<tornado:component componentId=13_2010090216284262>
+				  
+
+
+
+
+
+
+
+
+<div id="photonews_area">
+	<div class="title">
+		<h3 class="nl"><span>포토뉴스</span></h3>
+		<!--
+		<p><a href="#" title="더보기" class="more nl"><span>더보기</span></a></p>
+		-->
+	</div>
+	<p id="photonews">
+<span class="bg_title">뚜레쥬르, '로보카 폴리 케이크' 5종 선보여</span>
+<a href="/view.jsp?newsId=20120125000280"><img src="http://www.newspim.com/content/image/2012/01/25/20120125000049_p.jpg" width="230" height="145" alt="뚜레쥬르, '로보카 폴리 케이크' 5종 선보여" /></a>
+</p>
+<ul id="photo_thumbs">
+<li name="thumb01" class="on"><a href="/view.jsp?newsId=20120125000280"><img src="http://www.newspim.com/content/image/2012/01/25/20120125000049_t.jpg" width="72" height="47" alt="뚜레쥬르, '로보카 폴리 케이크' 5종 선보여" /></a></li>
+<li name="thumb02" class=""><a href="/view.jsp?newsId=20120125000321"><img src="http://www.newspim.com/content/image/2012/01/25/20120125000063_t.jpg" width="72" height="47" alt="박원순 시장, 휴가 중 제설상황 점검" /></a></li>
+<li name="thumb03" class="end"><a href="/view.jsp?newsId=20120125000335"><img src="http://www.newspim.com/content/image/2012/01/25/20120125000068_t.jpg" width="72" height="47" alt="삼성전자, 장중 사상 최고가 경신" /></a></li>
+</ul>
+
+</div>
+ 
+	 </tornado:component>
+
+   <hr />
+
+
+<tornado:component componentId=0_2010121410530865>
+
+<div id="contentright_banner">
+<script language='javascript' src="http://vip.feeldmc.com/event.ems/site=newspim&pid=news"></script>
+</div>
+<!--									 
+									 <div id="newsright_lower_banner">
+										<script>flashWrite('/images/banner/MetLife_260_58_101213.swf','260','58','','','');</script>
+									</div>
+-->
+</tornado:component>
+
+   <hr />
+
+
+
+			</div>
+		</div>
+   </div>
+		<hr />
+		
+
+		<div id="notice_wrap">
+			<div id="notice_area">
+				<h3><a href="#" class="nl"><span>�???��?</span></a></h3>
+				
+				<ul id="notice">
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=62" title="[社告] 뉴스핌 제9기 수습기자 최종합격자">[社告] 뉴스핌 제9기 수습기자 최종합격자</a></li>
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=61" title="[인사] 뉴스핌">[인사] 뉴스핌</a></li>
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=60" title="[社告]뉴스핌 조직개편 및 인사">[社告]뉴스핌 조직개편 및 인사</a></li>
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=59" title="[社告] 뉴스핌 9기 수습기자 모집">[社告] 뉴스핌 9기 수습기자 모집</a></li>
+					
+					<li><a href="http://www.newspim.com/board/view.do?boardId=Notice&articleId=58" title="서버점검 및 업그레이드 작업 공지(10월 15일)">서버점검 및 업그레이드 작업 공지(10월 15일)</a></li>
+					
+				</ul>
+			</div>
+		</div>
+		<hr />
+
+		
+
+		<div id="footer_wrap">
+			<div id="copyright_area">
+				<div id="logo_foot">
+					<p><a href="/"><img src="/images/common/logo.gif" width="87" height="25" alt="로고" /></a></p>
+				</div>
+
+				<div id="policy">
+					<ul>
+						<li class="first"><a href="/company/" class="intro nl"><span>회사소개</span></a></li>
+						<li><a href="/company/partner.jsp" class="partner nl"><span>사업제휴</span></a></li>
+						<li><a href="/customer/privacy.jsp" class="private nl"><span>개인정보취급방침</span></a></li>
+						<li><a href="/customer/spam.jsp" class="email nl"><span>이메일주소수집거부</span></a></li>
+						<li><a href="/customer/stipulation.jsp" class="guide nl"><span>이용안내</span></a></li>
+						<li><a href="/company/requestAds.jsp" class="ads nl"><span>광고문의</span></a></li>
+						<li><a href="/sitemap.jsp" class="sitemap nl"><span>사이트맵</span></a></li>
+						<li><a href="/rss/" class="rss nl"><span>RSS구독</span></a></li>
+						<!--
+						<li class="family">
+							<a class="family_close nl"><span>FAMILY SITE</span></a>
+							<div id="familysite" class="familysiteWrap close">
+							<span class="rndBlock topBlock"></span>
+							<ul>
+							</ul>
+							<span class="rndBlock botBlock"></span>
+							</div>
+						</li>
+						-->
+					</ul>
+				</div>
+
+				<div id="addr">
+					<p>상호: (주)뉴스핌 | 사업자등록: 104-81-81003 | 발행인: 민병복   편집인: 이 훈</p>
+					<p>주소: 서울 영등포구 여의도동 43 미원빌딩 9층 뉴스핌 | Fax: 02-319-4406</p>
+					<p>인터넷 신문 등록번호: 서울 아 00194 | 등록일자: 2006.04.26</p>
+				</div>
+
+				<div id="copyright">
+					<p>Copyright &copy; <strong>NEWSPIM Co., LTD.</strong> All rights reserved.</p>
+					<p>Mail to newspim@newspim.com</p>
+				</div>
+			</div>
+		</div>
+
+<!--
+		
+		<iframe id="loggerFrame" name="loggerFrame" src="about:blank" topmargin="0" leftmargin="0" marginwidth="0" marginheight="0" frameborder="0" scrolling="no" width="0" height="0" style="display:none;"></iframe>
+		<script language="javascript">
+//		var referer = '';
+//		if(typeof(document.referer) != 'undefined')
+//			referer = document.referer;
+		var referer = 'http://www.newspim.com/news/';
+
+		document.getElementById('loggerFrame').src = '/common/application/logger.jsp?referUrl='+escape(referer);
+		</script>
+-->
+		WAS02   
+         
+	</div>
+</body>
+</html>

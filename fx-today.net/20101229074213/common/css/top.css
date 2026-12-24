@@ -1,0 +1,613 @@
+@charset "Shift_JIS";
+
+
+/*　flash
+---------------------------------------------------------- */
+#flash_area {
+	background:url(../../images/flashbg01.png);
+	width:565px;
+	height:135px;
+	padding:10px;
+	position:relative;
+	margin:5px 0;
+}
+#flash_area #top_flash {
+	position:absolute;
+	top:11px;
+	left:11px;
+}
+#flash_area #point01,
+#flash_area #point02,
+#flash_area #point03 {
+	height:45px;
+	width:125px;
+	position:absolute;
+}
+#flash_area #point01{ 
+	top:10px;
+	left:450px;
+	background:url(../../images/point01.gif);
+}
+#flash_area #point02{
+	top:55px;
+	left:450px;
+	background:url(../../images/point02.gif);
+}
+#flash_area #point03{
+	top:100px;
+	left:450px;
+	background:url(../../images/point03.gif);
+}
+
+#flash_area #point01 a,
+#flash_area #point02 a,
+#flash_area #point03 a {
+	text-decoration:none;     /* FireFoxなどで線が表示されないようにする　*/
+	display:block;
+	height:45px;
+	width:125px;
+}
+#flash_area #point01 a:hover{ background:url(../../images/point01_on.gif); }
+#flash_area #point02 a:hover{ background:url(../../images/point02_on.gif); }
+#flash_area #point03 a:hover{ background:url(../../images/point03_on.gif); }
+
+#flash_area #flashover_top {
+	width:435px;
+	height:4px;
+	position:absolute;
+	top:10px;
+	left:10px;
+}
+#flash_area #flashover_left {
+	width:3px;
+	height:127px;
+	position:absolute;
+	top:14px;
+	left:10px;
+}
+#flash_area #flashover_right {
+	width:3px;
+	height:127px;
+	position:absolute;
+	top:14px;
+	left:442px;
+}
+#flash_area #flashover_bottom {
+	width:435px;
+	height:4px;
+	position:absolute;
+	top:141px;
+	left:10px;
+}
+
+#headerflash {
+	height: 70px; 
+	width:780px;
+	margin: 0 auto;
+	padding: 0;
+	clear:both;
+}
+
+/*　メリット
+---------------------------------------------------------- */
+#merit {
+    margin-top:10px;
+}
+#merit_01,#merit_02,#merit_03{
+	float: left;
+}
+#merit_01{
+	overflow: hidden;
+	background: url(../../images/merit_01.jpg);
+	width: 185px;
+	height: 42px;
+	text-indent: -9999px;
+}
+#merit_01 a {
+	text-decoration: none;     /* FireFoxなどで線が表示されないようにする　*/
+	display: block;
+	width: 185px;
+	height: 42px;
+}
+#merit_01 a:hover {
+	background: url(../../images/merit_01_hover.jpg);
+}
+#merit_02 {
+	overflow: hidden;
+	background: url(../../images/merit_02.jpg);
+	width: 183px;
+	height: 42px;
+	text-indent: -9999px;
+}
+#merit_02 a {
+	text-decoration: none;     /* FireFoxなどで線が表示されないようにする　*/
+	display: block;
+	width:183px;
+	height:42px;
+}
+#merit_02 a:hover {
+	background: url(../../images/merit_02_hover.jpg);
+}
+#merit_03 {
+	overflow: hidden;
+	background: url(../../images/merit_03.jpg);
+	width: 212px;
+	height: 42px;
+	text-indent: -9999px;
+}
+#merit_03 a {
+	text-decoration: none;     /* FireFoxなどで線が表示されないようにする　*/
+	display: block;
+	width: 212px;
+	height: 42px;
+}
+#merit_03 a:hover {
+	background: url(../../images/merit_03_hover.jpg);
+}
+
+
+/*　バナー
+---------------------------------------------------------- */
+#banner img{
+	margin-top: 5px;
+}
+/*　ローテーションバナー　*/
+div#TopBnrContent {
+	margin: 10px 0 0;
+	width: 585px;
+	height: 198px;
+}
+ul#BnrNavi {
+	margin: 0;
+	padding: 0;
+	width: 585px;
+	height: 32px;
+	border-top: solid 1px ##bdbdbd;
+	background: url(../../images/topbnr_bg.png) left top no-repeat;
+}
+ul#BnrNavi li {
+	display: block;
+	float: left;
+	height: 32px;
+}
+
+* html ul#BnrNavi li {
+	display: inline;
+  	zoom: 1;
+}
+
+*+html ul#BnrNavi li {
+	display: inline;
+  	zoom: 1;
+}
+
+ul#BnrNavi li a {
+	display: block;
+	overflow: hidden;
+	height: 0;
+	width: 94px;
+}
+
+ul#BnrNavi li.bnr_1st a {
+	padding-top: 25px;
+	margin: 0 1px 0 5px;
+	background: url(../../images/btn_11.png) left top no-repeat;
+	}
+ul#BnrNavi li.bnr_2nd a {
+	padding-top: 25px;
+	margin: 0 1px 0;
+	background: url(../../images/btn_14.png) left top no-repeat;
+	}
+ul#BnrNavi li.bnr_3rd a {
+	padding-top: 25px;
+	margin: 0 1px 0;
+	background: url(../../images/btn_13.png) left top no-repeat;
+	}
+ul#BnrNavi li.bnr_4th a {
+	padding-top: 25px;
+	margin: 0 1px 0;
+	background: url(../../images/btn_03.png) left top no-repeat;
+	}
+ul#BnrNavi li.bnr_5th a {
+	padding-top: 25px;
+	margin: 0 1px 0;
+		background: url(../../images/btn_10.png) left top no-repeat;
+	}
+ul#BnrNavi li.bnr_6th a {
+	padding-top: 25px;
+	margin: 0 1px 0;
+	background: url(../../images/btn_05.png) left top no-repeat;
+	}
+ul#BnrNavi li.bnr_6th img {
+	margin: 0 5px 0 1px;
+}
+	
+ul#BnrNavi li.bnr_1st a:hover,ul#BnrNavi li.bnr_1st a.current { width: 94px; background-position: 0 -25px }
+ul#BnrNavi li.bnr_2nd a:hover,ul#BnrNavi li.bnr_2nd a.current { width: 94px; background-position: 0 -25px }
+ul#BnrNavi li.bnr_3rd a:hover,ul#BnrNavi li.bnr_3rd a.current { width: 94px; background-position: 0 -25px }
+ul#BnrNavi li.bnr_4th a:hover,ul#BnrNavi li.bnr_4th a.current { width: 94px; background-position: 0 -25px }
+ul#BnrNavi li.bnr_5th a:hover,ul#BnrNavi li.bnr_5th a.current { width: 94px; background-position: 0 -25px }
+ul#BnrNavi li.bnr_6th a:hover,ul#BnrNavi li.bnr_5th a.current { width: 94px; background-position: 0 -25px }
+
+ul#BnrImage {
+	margin: 0;
+	padding: 0;
+	position:relative;
+	width: 583px;
+	height: 165px;
+	border-left: solid 1px #bdbdbd;
+	border-right: solid 1px #bdbdbd;
+	border-top: solid 1px #bdbdbd;
+}
+ul#BnrImage li {
+	overflow: hidden;
+	position: absolute;
+	left: 0; top: 0;
+}
+
+ul#BnrImage li a img {
+	border: none;
+}
+
+
+/*　レート
+---------------------------------------------------------- */
+#rate{
+	margin:10px 0;
+	clear:both;
+	border:1px dotted #ccc;
+}
+
+/*　ニュースリリース
+---------------------------------------------------------- */
+#news{
+	margin-top: 8px;
+	width: 585px;
+}
+#news_box{
+	border:1px solid #EB700A; 
+	border-top:none; 
+	width: 583px;
+}
+#news_lead{
+	float: left;
+	margin: 5px 0 3px 5px;
+}
+#news_list{
+	float: right;
+	margin: 5px 5px 3px 0;
+}
+table#news_contents{
+	clear: both;
+	margin: 3px 0 5px 8px;
+	width: 567px;
+	border-collapse: collapse;
+}
+table#news_contents th{
+	border-top: 1px dotted #ccc;
+	padding: 5px;
+	width: 80px;
+	vertical-align: top;
+	text-align:left;
+	font-weight: normal;
+	line-height: 1.3;
+}
+table#news_contents td{
+	border-top: 1px dotted #ccc;
+	padding: 5px 0;
+	vertical-align: top;
+	text-align:left;
+	line-height: 1.3;
+}
+
+/*　経済指標　マーケット情報　（タブ切替）
+---------------------------------------------------------- */
+#content{
+	margin-bottom: 10px;
+	color: #fff;
+	text-decoration: none;
+}
+.tab{
+	float: left;
+	height: 26px;
+	width: 102px;
+	margin: 8px 2px 0 0;
+	text-align: center;
+	background: #0963C8 url(../../images/bluetab.jpg);
+	color: #fff;
+}
+.tab a{
+	color: #fff;
+	text-decoration:none;
+}
+.tabtxt{
+	margin: 0;
+	color: #fff;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 9px 0 0 0;
+}
+.tabtxt a{
+	color: #fff;
+	text-decoration:none;
+	height: 26px;
+	width: 102px;
+	display: block;
+}
+.tabtxt a:hover{
+	color: #0000ff;
+}
+.boxholder{
+	clear: both;
+	padding: 3px 1px 1px 1px;
+	background: #0963C8;
+	color: #666;
+}
+.box{
+	background: #fff;
+	padding: 0;
+}
+
+.tab_title{
+	font-weight: bold;
+	font-size: 14px;
+	border-left: 5px solid #0384F7;
+	padding-left: 6px;
+	margin: 7px 0 0 10px;
+}
+#tab_list{
+	text-align: right;
+	margin-right: 10px;
+}
+
+/*　マーケット情報　（Chart）
+---------------------------------------------------------- */
+#rate #chartTable {
+	line-height:14px;
+}
+#rate #chartTable th  { color: #fff;
+	height:16px;
+	font-size: 12px;
+	background: #bdd7ff;
+	text-align: center;
+	padding: 2px 1px;
+	width: 100px;
+	border-top: 1px solid #fff;
+	border-bottom: 1px solid #7799dd;
+	border-right: 1px solid #ddd;
+	border-left: 1px solid #ddd;
+	white-space: nowrap;}
+
+#rate #chartTable td  { color: #333;
+	height:18px;
+	font-size: 12px;
+	text-align: center;
+	padding: 2px 1px;
+	border-right: 1px solid #ddd;
+	border-bottom: 1px dotted #ddd;
+	white-space: nowrap;}
+
+#rate #chartTable th.fi { width:120px;border-left: 1px solid #ddd;}
+#rate #chartTable .even { background-color: #fff; }
+#rate #chartTable .odd { background-color: #e5efff; }
+#rate #chartTable .ratetext {color: #333; }
+#rate #chartTable .rateup {color: #f00; }
+#rate #chartTable .ratedown {color: #00f; }
+#rate #chartTable th.ttl {background:url(../imgs/chart_bg.gif);border-top: 1px solid #ddd ; border-left:0px; }
+#rate #chartTable .cl{border:none;background:#fff;}
+#rate #chartTable .date{font-size:10px;margin:0;padding:0;}
+#rate #chartTable .attention{width:585px;text-align:right;font-size:10px;color:#f00;margin:0;padding:0;}
+
+
+/*　為替情報配信サービス 
+---------------------------------------------------- */
+div.TopMarketNews {
+	margin: 10px 0;
+}
+div.TopMarketNews h3 {
+	margin: 0; padding: 0;
+}
+div.TopMarketNews div.TopMarketNewsWrapp {
+	border: solid 1px #EB700A;
+	border-top: none;
+	padding-top: 3px;
+}
+div.TopMarketNews p.Lead {
+	float: left;
+	width: 400px;
+	margin: 0 5px;
+	padding: 5px 0;
+	font-weight: bold;
+}
+div.TopMarketNews p.Link {
+	margin: 0 5px;
+	padding: 5px 0;
+	text-align: right;
+}
+div.TopMarketNews dl {
+	margin: 5px 5px 10px;
+}
+div.TopMarketNews dl dt {
+	float: left;
+	padding-top: 0.5em;
+	padding-left: 1.5em;
+	background: url(../imgs/icon_entries.png) no-repeat left ;
+}
+div.TopMarketNews dl dd {
+	margin-bottom: 0.5em;
+	padding-left: 8em;
+	padding-top: 0.5em;
+	border-top: 1px dotted #ccc;
+}
+
+
+
+
+
+/* レート部分
+---------------------------------------------------- */
+
+	
+div#toprate_wrap {
+	width: 585px;
+	padding: 10px 0 0 0;
+}
+
+div#toprate_wrap div#rate_bg {
+	width: 583px;
+	padding: 0 0 4px 0;
+/*	border-collapse: collapse;*/
+	border: solid 1px #eb700a;
+	background: #FFF
+	background-position: top;
+}
+
+
+
+div#toprate_wrap div#rate_bg div.data {
+	width: 569px;
+	margin: 0 auto;
+	padding: 7px 0 6px;
+	text-align: right;
+/*	vertical-align: middle;*/
+	color: #191919;
+	background: url("/images/ttl_toprate.png") no-repeat scroll 0 0;
+}
+
+
+/* Style ============ */
+div.RateBox {
+	display: inline;
+	float: left;
+	width: 185px;
+	height: 78px;
+	margin: 0 5px 5px 0;
+	background: url("/images/toprate_bg.png") bottom no-repeat;
+}
+div.End {
+	margin: 0;
+}
+/* タイトル */
+div.RateBox p.TitleBar a:link { 
+	color: #FFF;
+	text-decoration: underline;
+ }
+div.RateBox p.TitleBar a:visited,
+div.RateBox p.TitleBar a:hover,
+div.RateBox p.TitleBar a:active { color: #FFF; }
+	
+div.RateBox p.TitleBar {
+	width: 175px;
+	height: 16px;
+	line-height: 1;
+	margin: 0;
+	padding: 4px 0 0 6px;
+	font-size: 12px;
+	font-weight: bold;
+	color: #fff;
+}
+
+div.RateBox p.TitleBar img{
+	margin-right:5px;
+}
+
+/* BID ASK SPREAD */
+div.RateBox  div.RateWrapp {
+	position: relative;
+	width: 183px;
+	height: 40px;
+	padding: 18px 0px 0;
+	line-height: 1;
+	font-family: Helvetica, Arial, sans-serif;
+	font-weight: bold;
+	margin: auto;
+}
+div.RateBox  div.RateWrapp div.Bid {
+	position: absolute;
+	top:21px;
+	left: 0;
+	width: 67px;
+	height: 24px;
+	text-align: center;
+}
+div.RateBox  div.RateWrapp div.Ask {
+	position: absolute;
+	top:21px;
+	right: 0;
+	width: 66px;
+	text-align: center;
+}
+div.RateBox  div.RateWrapp div.Spread {
+	position: absolute;
+	top:19px;
+	left: 57px;
+	color: #fff;
+	width: 70px;
+	height: 22px;
+	font-size: 19px;
+	text-align: center;
+/*	border: solid 1px red;*/
+}
+div.RateBox  div.RateWrapp .Left {	
+	position: relative;
+	top: -7px;
+	font-size: 12px;
+}
+div.RateBox  div.RateWrapp .Big {
+	font-size: 20px;
+}
+div.RateBox  div.RateWrapp .Right {
+	font-size: 12px;
+}
+div.RateBox  div.RateWrapp div.Low {
+	position: absolute;
+	top: 45px;
+	left: 45px;
+	text-align: right;
+	width: 35px;
+	padding: 0;
+	color: red;
+	font-size: 12px;
+/*	border: solid 1px #f00;*/
+}
+
+div.RateBox  div.RateWrapp div.High {
+	position: absolute;
+	top: 45px;
+	right: 10px;
+	float: left;
+	text-align: right;
+	width: 35px;
+	padding: 0;
+	color: green;
+	font-size: 12px;
+/*	border: solid 1px #f00;*/
+}
+
+.red {
+	color: #c80000;
+}
+.blue {
+	color: #03c;
+}
+.black{
+	color: #fff;
+}
+
+
+/* 全体枠、タイトル */
+div#RateBlock {
+	overflow: hidden;
+	width: 565px;
+	margin: 0 auto ;
+}
+p.RateTitle {
+	margin-bottom: 4px;
+}
+
+
+div#toprate_wrap p.rate_list {
+	text-align: right;
+	margin: 3px 0 0 0;
+}
+

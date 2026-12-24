@@ -1,0 +1,115 @@
+function getIntlElement(id) {
+	return (document.getElementById ? document.getElementById(id) : (document.all ? document.all[id] : (document.layers ? document.layers[id] : null)));
+}
+
+function getIntlCookie(c) {
+	if (document.cookie.length > 0) {
+		var s = document.cookie.indexOf(c + "=");
+
+		if (s > -1) {
+			s = s + c.length + 1;
+
+			var e = document.cookie.indexOf(";", s);
+
+			return unescape(document.cookie.substring(s, (e != -1 ? e : document.cookie.length)));
+		}
+	}
+
+	return null;
+}
+
+var sIntlCookie = getIntlCookie("intl_s");
+var pIntlCookie = getIntlCookie("intl_p");
+var fxRate;
+var lcp;
+var intlCountry;
+var intlCurrency;
+var intlExchangeRates = new Array(["USD", 19216868, 1.0000000000], ["CAD", 19216833, 1.0359000000], ["EUR", 19216840, 0.7581260000], ["GBP", 19216841, 0.6543960000], ["AUD", 19216831, 1.0459200000], ["HKD", 19216842, 8.2276200000], ["SGD", 19216863, 1.3515400000], ["PHP", 19216858, 46.5934000000], ["THB", 19216864, 32.8087000000], ["PLN", 19216859, 3.0134100000], ["DKK", 19216838, 5.7311600000], ["LTL", 19216850, 2.6543800000], ["SEK", 19216862, 6.8173600000], ["CZK", 19216837, 18.6786000000], ["HUF", 19216843, 209.3060000000], ["LVL", 19216851, 0.5425160000]);
+var intlLCP = new Array(["CA", 1.1000000000, 507], ["HK", 1.1500000000, 509], ["AU", 1.2000000000, 510], ["SG", 1.2000000000, 510], ["CZ", 1.2500000000, 4786], ["DE", 1.2500000000, 4786], ["DK", 1.2500000000, 4786], ["EE", 1.2500000000, 4786], ["ES", 1.2500000000, 4786], ["FI", 1.2500000000, 4786], ["FR", 1.2500000000, 4786], ["SK", 1.2500000000, 4786], ["GR", 1.2500000000, 4786], ["HU", 1.2500000000, 4786], ["IE", 1.2500000000, 4786], ["IT", 1.2500000000, 4786], ["LT", 1.2500000000, 4786], ["LU", 1.2500000000, 4786], ["LV", 1.2500000000, 4786], ["MC", 1.2500000000, 4786], ["MT", 1.2500000000, 4786], ["NL", 1.2500000000, 4786], ["PL", 1.2500000000, 4786], ["PT", 1.2500000000, 4786], ["RO", 1.2500000000, 4786], ["SE", 1.2500000000, 4786], ["SI", 1.2500000000, 4786], ["CY", 1.2500000000, 4786], ["BG", 1.2500000000, 4786], ["BE", 1.2500000000, 4786], ["AT", 1.2500000000, 4786], ["GB", 1.2500000000, 4786]);
+
+function getIntlValue(n, c) {
+	n += "=";
+
+	var iN = c.indexOf(n);
+
+	if (iN > -1) {
+		var iV = c.indexOf(";", iN);
+
+		if (iV == -1)
+			iV = c.length;
+
+		return c.substring(iN + n.length, iV);
+	}
+
+	return null;
+}
+
+if ((sIntlCookie && sIntlCookie.length > 0) || (pIntlCookie && pIntlCookie.length > 0)) {
+	var intlCookie = (sIntlCookie && sIntlCookie.length > 0 ? sIntlCookie : pIntlCookie);
+
+	intlCountry = getIntlValue("country", intlCookie);
+	intlCurrency = getIntlValue("currency", intlCookie);
+	fxRate = getIntlValue("exchangeRate", intlCookie);
+	lcp = getIntlValue("lcp", intlCookie);
+}
+
+if (intlCountry && intlCurrency && !fxRate) {
+	var pCookieValue;
+
+	for (var i = 0; i < intlExchangeRates.length; i++)
+		if (intlExchangeRates[i][0] == intlCurrency) {
+			pCookieValue = ";quoteId=" + intlExchangeRates[i][1] + ";exchangeRate=" + intlExchangeRates[i][2];
+			fxRate = intlExchangeRates[i][2];
+
+			for (var j = 0; j < intlLCP.length; j++)
+				if (intlLCP[j][0] == intlCountry) {
+					pCookieValue += ";lcp=" + intlLCP[j][1] + ";lcpRuleId=" + intlLCP[j][2];
+					lcp = intlLCP[j][1];
+					break;
+				}
+
+			break;
+		}
+
+	if (pCookieValue)
+		document.cookie = "intl_s=" + escape("country=" + intlCountry + ";currency=" + intlCurrency + pCookieValue) + "; path=/";
+}
+
+if (fxRate && intlCurrency)
+	document.write("<style type=\"text/css\">.hide4Intl {display: none;}</style>");
+
+function getIntlPrice(p) {
+	if (fxRate && intlCurrency) {
+		var nP = "";
+
+		for (var i = 0; i < p.length; i++)
+			if (p.charAt(i) == '.' || isNaN(p.charAt(i)) == false)
+				nP += p.charAt(i);
+
+		if (nP != "" && isNaN(nP) == false)
+			return intlCurrency + "&nbsp;" + ((new Number(nP) * new Number(fxRate)) * (lcp ? new Number(lcp) : 1)).toFixed(2);
+
+		return null;
+	} else
+		return p;
+}
+
+function displayIntlPricing() {
+	if (fxRate && intlCurrency) {
+		var pI = 0;
+		var pE;
+
+		while ((pE = getIntlElement("price" + pI))) {
+			var p = pE.innerHTML;
+			var r = p.indexOf(" - ");
+			var p1 = getIntlPrice((r == -1 ? p : p.substring(0, r)));
+			var p2 = (r == -1 ? null : getIntlPrice(p.substring(r + 3, p.length)));
+
+			if (p1 != null)
+				pE.innerHTML = p1 + (p2 ? " - " + p2 : "");
+
+			pI++;
+		}
+	}
+}
+

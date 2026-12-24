@@ -1,0 +1,1268 @@
+body
+{
+    margin: auto;
+    padding: 0px;
+    background-image: url(../images/TravelImages/main-bg.jpg);
+    background-repeat: repeat-x;
+    background-color: ActiveBorder;
+}
+
+#main
+{
+    width: 1024px;
+    height: auto;
+    margin: auto;
+}
+.logo
+{
+    background-image: url(../images/TravelImages/logo_03.jpg);
+    background-repeat: no-repeat;
+    height: 61px;
+    width: 100%;
+    margin-left: 2px;
+}
+.Nav-Heding
+{
+    background-image: url(../images/TravelImages/travel-tool_img_03.jpg);
+    width: 198px;
+    height: 41px;
+    background-repeat: no-repeat;
+    display: block;
+}
+.Nav-Heding_link
+{
+    font-family: Tahoma;
+    color: #414446;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    padding-left: 10px;
+}
+.Nav-Heding_link:hover
+{
+    font-family: Tahoma;
+    color: #216982;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    padding-left: 10px;
+    
+}
+.Dyder
+{
+    background-image: url(../images/TravelImages/dyder_img.jpg);
+    width: 190px;
+    height: 10px;
+    background-repeat: no-repeat;
+    clear: left;
+    text-align: center;
+}
+.myAccordion
+{
+    float: left;
+    width: 546px;
+    height: auto;
+}
+.myAccordion .yui-cms-accordion .yui-cms-item
+{
+    border: 1px solid #cccccc;
+    width: 546px;
+}
+.myAccordion .yui-cms-accordion .yui-cms-item h3
+{
+    margin: 0px;
+}
+.myAccordion .yui-cms-accordion .yui-cms-item .accordionToggleItem
+{
+    background-image: url(../images/TravelImages/Nav-Heading_03.jpg);
+    height: 42px;
+    background-repeat: no-repeat;
+    text-decoration: none;
+    padding-left: 20px;
+    display: block;
+    color: #FFFFFf;
+    font-family: Verdana;
+    font-size: 14px;
+    line-height: 42px;
+}
+.myAccordion .yui-cms-accordion .yui-cms-item.selected .accordionToggleItem
+{
+    background-image: url(../images/TravelImages/Nav-Heading_03.jpg);
+    height: 42px;
+    background-repeat: no-repeat;
+    color: #FFFFFf;
+    font-family: Verdana;
+    font-size: 14px;
+    display: block;
+}
+.myAccordion .yui-cms-accordion .yui-cms-item .bd
+{
+    height: 0px;
+    overflow: hidden;
+    background-color: #fff;
+}
+.myAccordion .yui-cms-accordion .yui-cms-item .bd .fixed
+{
+    overflow: hidden;
+    padding: 0px;
+    height: auto;
+}
+
+.more-link
+{
+    color: #fff;
+    font-family: Verdana;
+    font-size: 11px;
+    text-decoration: none;
+    font-weight: 600px;
+    text-align: right;
+}
+
+.bullets
+{
+    background-image: url(../images/TravelImages/bullets.jpg);
+    width: 10px;
+    height: 10px;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+	background-color:#FFFFFF;
+}
+
+.link-heading
+{
+    color: #585854;
+    font-family: Verdana;
+    font-size: 12px;
+    font-weight: normal;
+    padding-left: 4px;
+	background-color:#FFFFFF;
+	text-decoration:none;
+}
+
+.link-heading:hover
+{
+    color: #585854;
+    font-family: Verdana;
+    font-size: 12px;
+    font-weight: bold;
+    padding-left: 4px;
+	background-color:#FFFFFF;
+	text-decoration:none;
+}
+
+.video
+{
+    background-color: #d1d0cd;
+    margin-left: 2px;
+    border-left: 1px #a49f99 solid;
+    border-right: 1px #a49f99 solid;
+    border-bottom: 1px #a49f99 solid;
+    border-top: 1px #a49f99 solid;
+    height: 178px;
+    width: 63px;
+    text-align: center;
+}
+
+.utiliti
+{
+    background-color: #d1d0cd;
+    border-left: 1px #a49f99 solid;
+    width: 420px;
+    border-right: 1px #a49f99 solid;
+    border-top: 1px #a49f99 solid;
+    border-bottom: 1px #a49f99 solid;
+    clear:left;
+}
+
+.latest-newsH
+{
+    color: #34444d;
+    font-family: verdana;
+    font-size: 14px;
+}
+.news-latter
+{
+    background-image: url(../images/TravelImages/news-latter_12.jpg);
+    background-repeat: no-repeat;
+    width: 198;
+    height: 42px;
+    display: block;
+}
+.rdo
+{
+    font-family: Verdana;
+    font-size: 12px;
+    color: #414446;
+    font-weight: 600px;
+}
+.frm
+{
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+/* ######### Shared basic style for mega drop down menu DIV ######### */
+
+.mega{
+width:300px; /*default width of mega menu*/
+padding:10px;
+position:absolute;
+visibility:hidden;
+border:2px solid black;
+border-top-width:1px;
+background:white;
+-webkit-box-shadow: 5px 5px 5px #c8c8c8; /*css 3 shadows*/
+-moz-box-shadow: 5px 5px 5px #c8c8c8;
+box-shadow: 5px 5px 5px #c8c8c8;
+}
+
+.mega .column{ /*each link column within a mega menu*/
+float:left;
+width:49%;
+}
+
+.mega a{
+text-decoration:none;
+}
+
+.mega a[rel]:after{ /*add "down.png" to anchor links, or those with a rel attribute */
+content:" " url(down.png);
+}
+
+.mega .column ul{
+margin:0;
+margin-left:5px;
+padding:0;
+list-style:none;
+}
+
+.mega .column ul li{
+margin-bottom:3px;
+}
+
+.mega .ulmenu{ /*style any UL within mega menu with class="ulmenu"*/
+margin:0;
+padding:0;
+border:1px solid gray;
+border-bottom-width:0;
+list-style:none;
+}
+
+.mega .ulmenu a{
+display:block;
+border-bottom:1px solid gray;
+padding:5px;
+}
+
+.mega .ulmenu a:hover{
+background:lightyellow;
+}
+
+/* ######### Style for Solid Block Mega Menu ######### */
+
+.solidblocktheme{ /*additional mega drop down menu style for this theme*/
+float:left;
+width:620px;
+
+border:1px solid #666666;
+padding:0; /*remove default padding inside mega menu*/
+}
+
+.solidblocktheme p, .solidblocktheme .column{
+padding:5px; /*add padding inside p and .column elements within mega menu*/
+width:auto;
+}
+
+.solidblockmenu{
+margin: 0;
+padding: 0;
+float: left;
+font: bold 13px Arial;
+width: 741px;
+overflow: hidden;
+border: 0px solid #625e00;
+border-width: 0px 0;
+background-image:url(../images/TravelImages/menu-bg.gif);
+background-repeat:no-repeat;
+height:47px;
+
+}
+
+.solidblockmenu li{
+display: inline;
+}
+
+.solidblockmenu li a{
+float: left;
+color: white;
+padding: 13px 30px;
+text-decoration: none;
+border-right: 0px solid white;
+}
+
+.solidblockmenu li a:visited{
+color: white;
+}
+
+.solidblockmenu li a:hover, .solidblockmenu li a.selected{ /*Selected Tab style*/
+color: white;
+background: transparent url(blockactive.gif) center center repeat-x;
+}
+
+.carosel
+{
+width:805px;
+height:154px;
+background-color:#FFFFFF;
+
+
+}
+
+.Writer {
+    background-color: #FFFFFF;
+    font-family: tahoma;
+    font-size: 12px;
+    font-weight: normal;
+    height: 150px;
+    line-height: 19px;
+    text-align: justify;
+    width: 198px;
+    padding-left: 6px;
+    padding-right: 5px;
+    vertical-align: top;
+    padding-top: 6px;
+}
+.Emailtxt
+{
+    font-family:Verdana;
+    font-size:12px;
+    color:#373636;
+    text-decoration:none;
+    }
+
+
+/*marquee logo*/
+.logo_bg
+{
+background-image:url(../images/TravelImages/logo_bg.jpg);
+background-repeat:no-repeat;
+width:1024px;
+height:211px;
+}
+/*marquee logo*/
+
+code{
+padding:0.5em;
+border-top:1px solid #666666;
+border-right:1px solid #999999;
+border-bottom:1px solid #999999;
+border-left:1px solid #666666;
+margin:0.5em 0 0.5em 0;
+display:block;
+}
+h1{
+margin:1em 0 0.5em 0;
+display:block;
+font-weight:normal;
+}
+
+#content{
+margin:0px;
+width:546px;
+background-color:#FFFFFF;
+}
+
+/* Styles for Example #1 */
+#example1{
+margin:0;
+padding:0;
+width:200px;
+list-style-type:none;
+line-height:120%;
+}
+#example1 .closed{
+background-image:url(../images/TravelImages/ha-header-last.jpg);
+}
+#example1 .closed,#example1 .opened{
+padding-right:10px;
+background-position:98% 50%;
+background-repeat:no-repeat;
+}
+#example1 .header{
+background-color:#7B7B7B;
+}
+#example1 .opened{
+background-image:url(../images/TravelImages/ha-header-last.jpg);
+}
+#example1 a{
+display:block;
+font-weight:bold;
+text-decoration:none;
+}
+#example1 a.hover{
+border-top:1px solid #5F5F5F;
+border-bottom:1px solid #7B7B7B;
+background-color:#7B7B7B;
+color:#FFFFFF;
+}
+#example1 ul{
+overflow: hidden;
+margin:0;
+padding:0;
+}
+#example1 li{
+margin:0;
+padding:0;
+list-style-type:none;
+background-color:#848484;
+color:#FFFFFF;
+}
+#example1 li a{
+padding:2px 10px 2px 4px;
+border-top:1px solid #9A9A9A;
+border-left:1px solid #9A9A9A;
+border-right:1px solid #696969;
+border-bottom:1px solid #757575;
+background-color:#848484;
+color:#FFFFFF;
+}
+#example1 li.active a,#example1 li li.active a{
+border-top:1px solid #5F5F5F;
+border-bottom:1px solid #7B7B7B;
+border-left:1px solid #757575;
+border-right:1px solid #9A9A9A;
+background-color:#404040;
+color:#FFFFFF;
+}
+#example1 li.active li a,#example1 li li a{
+padding:2px 4px 2px 8px;
+border-top:1px solid #696969;
+border-left:1px solid #696969;
+border-right:1px solid #8A8A8A;
+border-bottom:1px solid #7B7B7B;
+background-color:#757575;
+color:#FFFFFF;
+}
+
+/* Styles for Example #2 */
+#example2{
+margin:0;
+padding:0;
+width:300px;
+list-style-type:none;
+background-color:#FFFFFF;
+color:#FFFFFF;
+line-height:120%;
+height:309px;
+}
+#example2 a{
+display:block;
+font-weight:normal;
+text-decoration:none;
+}
+#example2 ul{
+overflow: hidden;
+margin:0;
+padding:0;
+}
+#example2 li{
+margin:0;
+padding:0;
+list-style-type:none;
+}
+#example2 li a{
+width:285px;
+padding:5px 0 0 15px;
+display:block;
+color:#FFFFFF;
+background-image:url(../images/TravelImages/Nav-Heading_03.jpg);
+background-repeat:no-repeat;
+width:546px;
+height:41px;
+}
+#example2 li a.closed{
+color:#FFFFFF; !important;
+background-image:url(../images/TravelImages/Nav-Heading_03.jpg) !important;
+}
+#example2 li.firstitem a.closed{
+color:#FFFFFF; !important;
+background-image:url(../images/TravelImages/Nav-Heading_03.jpg) !important;
+}
+#example2 li.lastitem a.closed{
+color:#FFFFFF; !important;
+background-image:url(../images/TravelImages/Nav-Heading_03.jpg) !important;
+}
+#example2 li li{
+
+padding:0 15px 0 15px;
+height:175px;
+}
+#example2 li a.opened{
+background-image:url(../images/TravelImages/Nav-Heading_03.jpg);
+background-repeat:no-repeat;
+width:546px;
+color:#FFFFFF;
+}
+#example2 li.firstitem a.opened{
+background-image:url(../images/TravelImages/Nav-Heading_03.jpg);
+background-repeat:no-repeat;
+width:546px;
+color:#FFFFFF;
+}
+#example2 li.lastitem li{
+margin-bottom:-4px;
+}
+.Ntext
+{
+font-size:11px;
+font-family:Verdana;
+color:#333333;
+text-align:justify;
+padding-left:5px;
+padding-right:5px;
+font-weight:600px;
+}
+
+.Ntext2
+{
+font-size:11px;
+font-family:Verdana;
+color:#333333;
+text-align:justify;
+padding-left:5px;
+font-weight:600px;
+}
+
+.Acord_H
+{
+font-size:15px;
+font-family:Verdana;
+color:#FFFFFF;
+line-height:35px;
+font-weight:bold;
+}
+
+.MENU-h
+{
+color:#FFFFFF;
+font-family:Verdana;
+font-size:12px;
+font-weight:bold;
+
+}
+
+.menu{height:39px; width:auto; float:right}
+.menu ul{margin:0px; padding:0px; list-style:none}
+.menu ul li{height:28px; width:39px;  line-height:20px; text-align:center; margin-left:2px; float:left}
+.menu ul li:hover{color:#FFFFFF}
+.menu ul li a{color:ButtonText; text-decoration:none; font-weight:normal; font-size:12px; font-family:Verdana;}
+.menu ul li a:hover{color:#19607d; text-decoration:nune;}
+
+
+.menu_b{height:auto; width:200px}
+.menu_b ul{margin:0px; padding:0px; list-style:none}
+.menu_b ul li{height:39px; width:193px;  line-height:39px; text-align:left; margin-bottom:0px; padding-left:0px;}
+.menu_b ul li:hover{color:#FFFFFF}
+.menu_b ul li a{color:#FFFFFF; text-decoration:none; font-weight:bold; font-size:12px; font-family:Verdana;outline: none;}
+.menu_b ul li a:hover{color:GrayTExt; text-decoration:none; outline: none;}
+
+.bottom-banner
+{
+background-color:#2e2e2e;
+height:80px;
+
+}
+.bottom-img
+{
+width:1000px;
+background-repeat:no-repeat;
+height:80px;
+margin:auto;
+}
+
+.Acord_H_img{
+width:285px;
+padding:5px 0 0 15px;
+display:block;
+color:#FFFFFF;
+background-image:url(../images/TravelImages/Nav-Heading_03.jpg);
+background-repeat:no-repeat;
+width:546px;
+height:41px;
+	
+	text-decoration:none;
+	font-family:Verdana;
+	font-size:14px;
+	font-weight:bold;
+	line-height:20px;
+}
+
+.Move
+{
+	width:40px;
+	height:40px;
+	position:absolute;
+	background-color:Red;
+}
+
+
+
+
+ul.menu {list-style:none; margin:0; padding:0;margin:0px; font:11px Verdana,Arial; background-image:url(../images/TravelImages/menu-bg.gif); width:820px;height:47px;}
+ul.menu * {margin:0; padding:0}
+ul.menu a {display:block; text-decoration:none}
+ul.menu li {position:relative; float:left; margin-right:1px}
+ul.menu ul {position:absolute; top:26px; left:0; display:none; ;}
+ul.menu ul li {position:relative; border:5px solid #aaa; border-top:none; width:188px; margin:0;border-width: medium 2px 2px;}
+ul.menu ul li a {display:block; padding:0px 0px 0px;text-align:left; color:#454646; outline:medium none; padding-left:2px;}
+ul.menu ul li a:hover {opacity:0.605468;}
+ul.menu ul ul {left:148px; top:-1px}
+ul.menu .menulink {
+    background: url("images/header.gif") repeat scroll 0 0 transparent;
+    border: 0 solid #AAAAAA;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 26px;
+    padding: 9px 12px 7px;
+    width: auto;
+    outline:medium none;
+}
+
+ul.menu .topline {border-top:1px solid #aaa}
+
+
+
+
+/************************************************************inner-page************************/
+
+.left-pannel
+{
+background-image:url(../images/TravelImages/utilites_03.jpg);
+background-repeat:no-repeat;
+height:423px;
+width:256px;
+}
+
+.left-pannel-2
+{
+background-image:url(../images/TravelImages/travel-img_03.jpg);
+background-repeat:no-repeat;
+height:210px;
+width:256px;
+}
+
+.center-page
+{
+width:760px;
+height:100px;
+background-color:#FFFFFF;
+}
+.page-heading
+{
+background-image:url(../images/TravelImages/heading-bar.jpg);
+background-repeat:no-repeat;
+width:756px;
+height:56px;
+}
+.page-heading2
+{
+background-image:url(../images/TravelImages/heading-bar2.jpg);
+background-repeat:no-repeat;
+width:1013px;
+height:56px;
+}
+.arro
+{
+background-image:url(../images/TravelImages/arrro_03.jpg);
+background-repeat:no-repeat;
+width:22px;
+height:15px;
+display:block;
+}
+.sideimg
+{
+background-image:url(../images/TravelImages/arrow_state_grey_right.png);
+background-repeat:no-repeat;
+width:22px;
+height:15px;
+display:block;
+background-position:0 4px;
+
+}
+.heading-txt
+{
+font-family:Verdana;
+font-size:12px;
+font-weight:bold;
+font-weight:600px;
+color:#4c6276;
+}
+.heading-txt3
+{
+background-image:url(../images/TravelImages/heading-bg.jpg);
+display:block;
+background-repeat:no-repeat;
+height:31px;
+width:719px;
+font-family:Verdana;
+font-size:12px;
+font-weight:bold;
+font-weight:600px;
+color:#4c6276;
+line-height:31px;
+}
+#leftPart{
+	width:197px; float:left;outline: none;
+	}
+#leftPart img.logo{
+	margin:0 0 32px 0; padding:0; font-size:0; display:block; border:none;outline: none;
+	}
+#leftPart p.latestWork{
+	background:url(../images/TravelImages/latest_work.gif) no-repeat 0 0; padding:30px 0 36px 11px; font-size:20px; line-height:24px;
+	width:159px; color:#FFFFFF; background-color:inherit; margin:0 0 11px 0;outline: none;
+	}
+#leftPart p.latestWork a{
+	background:url(../images/TravelImages/free_download.gif) no-repeat 0 0; width:125px; height:22px; font-size:0;
+	display:block; margin:2px 0 0 0; line-height:0;outline: none;
+	}
+#leftPart p.latestWork a:hover{
+	background:url(../images/TravelImages/free_download_h.gif) no-repeat 0 0;outline: none;
+	}
+#leftPart h2.more{
+	background:url(../images/TravelImages/left_h2_bg.gif) no-repeat 0 0; width:126px; height:25px; padding:0 0 0 27px;
+	font-size:11px; font-weight:bold; line-height:27px; color:#B9B9B9; background-color:inherit;outline: none;
+	}
+#leftPart ul.moreLink{
+	width:220px; color:#A7D5E4; 
+	padding:0px 10px 0px; margin:0 0 13px 0;outline: none;
+	}
+#leftPart ul.moreLink li{
+	padding:0 0 0 13px; line-height:0; display:block;outline: none;
+	}
+#leftPart ul.moreLink li.nobor{
+	background-image:none;outline: none;
+	
+	}
+#leftPart ul.moreLink li a{
+	 padding:4px 0 50px 30px; color:#646768; background-image:url(../images/TravelImages/arro-bullets_14.jpg);
+	 background-repeat:no-repeat;
+	 width:20px;
+	 height:30px;
+	text-decoration:none;
+	font-size:12px;
+	line-height:26px;
+	font-family:Verdana;
+	Outline: none;
+	}
+#leftPart ul.moreLink li a:hover{
+	 
+	 padding: 4px 0 50px 30px; color:#19607d;background-image:url(../images/TravelImages/hover-img.jpg);
+	 background-repeat:no-repeat;
+	 width:20px;
+	 height:30px;
+	 text-decoration:none;
+	font-size:12px;
+	line-height:26px;
+	font-family:Verdana;
+	outline: none;
+	}
+	#leftPart p.job{
+	background:url(../images/TravelImages/job.gif) no-repeat 0 0; height:37px; width:88px; padding:102px 0 0 66px; margin:0 0 13px 0;outline: none;
+	}
+#leftPart p.job a{
+	background:url(../images/TravelImages/job_arrow.gif) no-repeat 0 3px; padding:0 0 0 14px; font-size:12px; color:#FFFFFF;
+	background-color:inherit; text-decoration:none;outline: none;
+	}
+#leftPart p.job a:hover{
+	color:#FF0000; background-color:inherit;outline: none;
+	}
+#leftPart a.online{
+	background:url(../images/TravelImages/online.gif) no-repeat 0 0; width:153px; height:69px; display:block; text-indent:-2000px;outline: none;
+	}
+#leftPart a.online:hover{
+	background:url(../images/TravelImages/online_h.gif) no-repeat 0 0;outline: none;
+	}
+	
+	
+/************************************************************leftPartdown by rahul************************/	
+	#leftPartdown{
+	width:197px; float:left;
+	}
+#leftPartdown img.logo{
+	margin:0 0 32px 0; padding:0; font-size:0; display:block; border:none;
+	}
+#leftPartdown p.latestWork{
+	background:url(../images/TravelImages/latest_work.gif) no-repeat 0 0; padding:30px 0 36px 11px; font-size:20px; line-height:24px;
+	width:159px; color:#FFFFFF; background-color:inherit; margin:0 0 11px 0;
+	}
+#leftPartdown p.latestWork a{
+	background:url(../images/TravelImages/free_download.gif) no-repeat 0 0; width:125px; height:22px; font-size:0;
+	display:block; margin:2px 0 0 0; line-height:0;
+	}
+#leftPartdown p.latestWork a:hover{
+	background:url(../images/TravelImages/free_download_h.gif) no-repeat 0 0;
+	}
+#leftPartdown h2.more{
+	background:url(../images/TravelImages/left_h2_bg.gif) no-repeat 0 0; width:126px; height:25px; padding:0 0 0 27px;
+	font-size:11px; font-weight:bold; line-height:27px; color:#B9B9B9; background-color:inherit;
+	}
+#leftPartdown ul.moreLink{
+	width:220px; color:#A7D5E4; 
+	padding:0px 10px 0px; margin:0 0 13px 0;
+	}
+#leftPartdown ul.moreLink li{
+	padding:0 0 0 13px; line-height:0; display:block;
+	}
+#leftPartdown ul.moreLink li.nobor{
+	background-image:none;
+	
+	}
+#leftPartdown ul.moreLink li a{
+	 padding:4px 0 50px 30px; color:#646768; background-image:url(../images/TravelImages/arro-bullets_14.jpg);
+	 background-repeat:no-repeat;
+	 width:20px;
+	 height:30px;
+	text-decoration:none;
+	font-size:12px;
+	line-height:26px;
+	font-family:Verdana;
+	outline: none;
+	}
+#leftPartdown ul.moreLink li a:hover{
+	 
+	 padding: 4px 0 50px 30px; color:#19607d;;background-image:url(../images/TravelImages/hover-img.jpg);
+	 background-repeat:no-repeat;
+	 width:20px;
+	 height:30px;
+	 text-decoration:none;
+	font-size:12px;
+	line-height:26px;
+	font-family:Verdana;
+	outline: none;
+	}
+	#leftPart p.job{
+	background:url(../images/TravelImages/job.gif) no-repeat 0 0; height:37px; width:88px; padding:102px 0 0 66px; margin:0 0 13px 0;
+	}
+#leftPartdown p.job a{
+	background:url(../images/TravelImages/job_arrow.gif) no-repeat 0 3px; padding:0 0 0 14px; font-size:12px; color:#FFFFFF;
+	background-color:inherit; text-decoration:none;
+	}
+#leftPartdown p.job a:hover{
+	color:#FF0000; background-color:inherit;
+	}
+#leftPartdown a.online{
+	background:url(../images/TravelImages/online.gif) no-repeat 0 0; width:153px; height:69px; display:block; text-indent:-2000px;
+	}
+#leftPartdown a.online:hover{
+	background:url(../images/TravelImages/online_h.gif) no-repeat 0 0;
+	}
+	
+	.mainHeading
+	{
+		font-family:Verdana;
+		font-size:14px;
+		color:#3c4345;
+		font-weight:bold;
+		text-decoration:none;
+		padding-left:10px;
+	}
+	
+	.TabHeading
+	{
+		font-family:Verdana;
+		font-size:12px;
+		color:#3c4345;
+		font-weight:bold;
+		text-decoration:none;
+		padding-left:10px;
+	}
+	
+	.textfield
+	{
+		font-family:Verdana;
+		font-size:12px;
+		color:Black;
+		font-weight:bold;
+		text-decoration:none;
+		padding-left:10px;
+	}
+	
+.heading-txt2
+{
+font-family:Verdana;
+font-size:12px;
+
+color:#525455;
+}	
+
+.lbl_heading
+{
+font-family:Verdana;
+font-size:11px;
+font-weight:bold;
+color:#525455;
+}		
+	/*------------------------------------------------Button-Style--------------------*/
+.buttonNew {
+		padding: 3px 10px;
+		display: inline;
+		background: #777 url(button.png) repeat-x bottom;
+		border: none;
+		color: #fff;
+		cursor: pointer;
+		font-weight: bold;
+		border-radius: 5px;
+		-moz-border-radius: 5px;
+		-webkit-border-radius: 5px;
+		text-shadow: 1px 1px #666;
+		text-decoration: none;
+		outline: none;
+		}
+	.buttonNew:hover {
+		background-position: 0 center;
+		outline: none;
+		}
+	.buttonNew:active {
+		background-position: 0 top;
+		position: relative;
+		top: 1px;
+		padding: 6px 10px 4px;
+		outline: none;
+		}
+	.buttonNew.red { background-color: #e50000; }
+	.buttonNew.purple { background-color: #9400bf;}
+	.buttonNew.green { background-color: #58aa00;}
+	.buttonNew.orange { background-color: #ff9c00; }
+	.buttonNew.blue { background-color: #2c6da0;}
+	.buttonNew.black { background-color: #333;}
+	.buttonNew.white { background-color: #fff; color: #000; text-shadow: 1px 1px #fff; }
+	.buttonNew.small { font-size: 75%; padding: 3px 7px; }
+	.buttonNew.small:active { padding: 4px 7px 2px; background-position: 0 top; }
+	.buttonNew.large { font-size: 125%; padding: 7px 12px; }
+	.buttonNew.large:active { padding: 8px 12px 6px; background-position: 0 top; }
+/*------------------------------------------------Button-Style--------------------*/
+
+
+.action
+{
+	 color:#4c6276; text-decoration:none; font-weight:bold; font-size:12px; font-family:Verdana;
+}
+.action a
+{
+	 color:#4c6276; text-decoration:none; font-weight:bold; font-size:12px; font-family:Verdana;
+}
+.action a:hover
+{
+	 color:#4c6276; text-decoration:underline; font-weight:bold; font-size:12px; font-family:Verdana;
+}
+
+.utiliti_align
+{
+	padding-left:42px;
+}
+
+
+.table-style {
+    color: #525455;
+    font-family: Verdana;
+    font-size: 12px;
+    line-height: 20px;
+    text-align:justify;
+}
+
+.table-style2 {
+    color: #525455;
+    font-family: Verdana;
+    font-size: 12px;
+    line-height: 20px;
+    text-align:justify;
+    padding-left:10px;
+}
+
+.sub-txt {
+    color: #525455;
+    font-family: Verdana;
+    font-size: 12px;
+    line-height: 20px;
+    text-align:justify;
+    padding-left:15px;
+    padding-right:15px;
+}
+
+.logo-bgimage
+{
+background:url(../images/TravelImages/cologo_bg.jpg);
+background-repeat:no-repeat;
+width:200px;
+height:188px;
+font-family:Verdana;
+font-size:12px;
+text-align:center; 
+}
+.relogo-bgimage
+{
+background:url(../images/TravelImages/Policywordings.jpg);
+background-repeat:no-repeat;
+width:217px;
+height:240px;
+font-family:Verdana;
+font-size:12px;
+text-align:center; 
+}
+
+.logo_title
+{
+font-family:Verdana;
+font-size:12px;
+text-align:center;
+color:#646768;
+
+}
+.Blogo_title {
+    color: white;
+    font-family: Verdana;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 16px;
+    text-align: center;
+}
+.Blogo_title22 {
+    color: white;
+    font-family: Verdana;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 16px;
+    text-align: left;
+    padding-left:5px
+}
+.form_downlode
+{
+    color:White;
+    font-family:Verdana;
+    font-size:12px;
+    text-align:right;
+    text-decoration:blink;
+}
+
+.form_downlode2
+{
+    color:White;
+    font-family:Verdana;
+    font-size:10px;
+    text-align:right;
+    line-height:14px;
+    text-decoration:blink;
+}
+.outer-box
+{
+    background-color:#eaeaea;
+    width:600px;
+    border-bottom:1px #a5a8b8 solid;
+    border-top:1px #a5a8b8 solid;
+    border-left:1px #a5a8b8 solid;
+    border-right:1px #a5a8b8 solid;
+}
+.LOGINouter-box
+{
+    background-color:#eaeaea;
+    width:430px;
+    border-bottom:1px #a5a8b8 solid;
+    border-top:1px #a5a8b8 solid;
+    border-left:1px #a5a8b8 solid;
+    border-right:1px #a5a8b8 solid;
+}
+
+.LOGINouter-box3
+{
+    background-color:#eaeaea;
+    width:510px;
+    border-bottom:1px #a5a8b8 solid;
+    border-top:1px #a5a8b8 solid;
+    border-left:1px #a5a8b8 solid;
+    border-right:1px #a5a8b8 solid;
+}
+  
+ .LOGINouter-box2
+{
+    background-color:#eaeaea;
+    width:496px;
+    border-bottom:1px #a5a8b8 solid;
+    border-top:1px #a5a8b8 solid;
+    border-left:1px #a5a8b8 solid;
+    border-right:1px #a5a8b8 solid;
+} 
+ 
+
+.filed-set {
+    background-color: #EAEAEA;
+    border-color: #A5A8B8;
+    border-style: solid;
+    border-width: 1px;
+    color: #4c6276;
+    margin-bottom: 20px;
+    margin-left: 60px;
+    margin-top: 20px;
+    padding-left: 6px;
+    width: 554px;
+    font-family:Verdana;
+    font-size:12px;
+}
+
+.filed-set2 {
+    background-color: #EAEAEA;
+    border-color: #A5A8B8;
+    border-style: solid;
+    border-width: 1px;
+    color: #4c6276;
+    margin-bottom: 20px;
+    margin-left: 60px;
+    margin-top: 20px;
+    padding-left: 6px;
+    width: 380px;
+    font-family:Verdana;
+    font-size:12px;
+
+}
+
+.filed-set3 {
+    background-color: #EAEAEA;
+    border-color: #A5A8B8;
+    border-style: solid;
+    border-width: 1px;
+    color: #4c6276;
+    margin-bottom: 20px;
+    margin-left: 60px;
+    margin-top: 20px;
+    padding-left: 6px;
+    width: 824px;
+    font-family:Verdana;
+    font-size:12px;
+}
+
+
+.filed-set4 {
+    background-color: #EAEAEA;
+    border-color: #A5A8B8;
+    border-style: solid;
+    border-width: 1px;
+    color: #4c6276;
+    margin-bottom: 20px;
+    margin-left: 60px;
+    margin-top: 20px;
+    padding-left: 6px;
+    width: 296px;
+    font-family:Verdana;
+    font-size:12px;
+
+}
+
+.filed-set5 {
+    background-color: #EAEAEA;
+    border-color: #A5A8B8;
+    border-style: solid;
+    border-width: 1px;
+    color: #4c6276;
+    margin-bottom: 20px;
+    margin-left: 60px;
+    margin-top: 20px;
+    padding-left: 6px;
+    width: 300px;
+    font-family:Verdana;
+    font-size:12px;
+
+}
+
+.currency{
+    -moz-border-radius-topleft: 20px;
+    -webkit-border-top-left-radius: 20px;
+    border: 0px solid;
+    background-color:#e2e2e0;
+    width:400px;
+    height:300px;
+}
+.txt-bg
+{
+    background-color:#2c6da0;
+    width:120px;
+    height:26px;
+    font-family:Verdana;
+    font-size:12px;
+    color:#fff;
+    font-weight:bold;
+}
+.amt-disply
+{
+    height:100px;
+    text-align:center;
+    color:#cda400;
+    line-height:20px;
+}
+
+.txt-bg2
+{
+    background-color:#2c6da0;
+    width:130px;
+    height:26px;
+    font-family:Verdana;
+    font-size:12px;
+    color:#fff;
+    font-weight:bold;
+}
+  
+ .temp
+ {
+     height:10px;
+     display:none;
+ 
+ }
+ .healthtools-bg
+ {
+     background:url(../images/TravelImages/health-tools.jpg);
+     background-repeat:no-repeat;
+     width:238px;
+     height:234px;
+     display:block;
+     
+ }       
+ .mlink{color:#0090ff; font-family:Verdana;font-size:12px; text-decoration:none;}
+ .mlink:hover{color:#ff8c33; font-family:Verdana;font-size:12px; text-decoration:none;}   
+
+
+ 
+ .trtools
+{
+    background-image: url(../images/TravelImages/travelimg.jpg);
+    width: 202px;
+    height: 187px;
+    background-repeat: no-repeat;
+    display: block;
+}
+ .news
+{
+    background-image: url(../images/TravelImages/news&events.jpg);
+    width: 203px;
+    height: auto;
+    background-repeat: no-repeat;
+    display: block;
+}
+
+ .newlater
+{
+    background-image: url(../images/TravelImages/newslater.jpg);
+    width: 202px;
+    height: 130px;
+    background-repeat: no-repeat;
+    display: block;
+}
+ .Nbulate
+{
+    background-image: url(../images/TravelImages/bulate.jpg);
+    width: 6px;
+    height: 7px;
+    background-repeat: no-repeat;
+    display: block;
+    
+} 
+ 
+ 

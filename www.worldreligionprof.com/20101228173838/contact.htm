@@ -1,0 +1,272 @@
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=windows-1252">
+<META HTTP-EQUIV="Content-Language" CONTENT="en-us">
+<TITLE>WorldReligionProf.com Contact Form</TITLE>
+
+</HEAD>
+<BODY>
+<p align="left"><font color="#000080" face="Arial" size="5">WorldReligionProf.com</font><font size="4" color="#000080" face="Arial"><br>
+<b><i>
+Contact Form</i></b></font></p>
+<HR>
+<!--webbot BOT="GeneratedScript" PREVIEW=" " startspan --><script Language="JavaScript" Type="text/javascript"><!--
+function FrontPage_Form1_Validator(theForm)
+{
+
+  if (theForm.Contact_FullName.value == "")
+  {
+    alert("Please enter a value for the \"Name\" field.");
+    theForm.Contact_FullName.focus();
+    return (false);
+  }
+
+  if (theForm.Contact_FullName.value.length < 1)
+  {
+    alert("Please enter at least 1 characters in the \"Name\" field.");
+    theForm.Contact_FullName.focus();
+    return (false);
+  }
+
+  if (theForm.Contact_Email.value == "")
+  {
+    alert("Please enter a value for the \"Email\" field.");
+    theForm.Contact_Email.focus();
+    return (false);
+  }
+
+  if (theForm.Contact_Email.value.length < 1)
+  {
+    alert("Please enter at least 1 characters in the \"Email\" field.");
+    theForm.Contact_Email.focus();
+    return (false);
+  }
+
+  var checkOK = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzƒŠŒŽšœžŸÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ0123456789-@.-_";
+  var checkStr = theForm.Contact_Email.value;
+  var allValid = true;
+  var validGroups = true;
+  for (i = 0;  i < checkStr.length;  i++)
+  {
+    ch = checkStr.charAt(i);
+    for (j = 0;  j < checkOK.length;  j++)
+      if (ch == checkOK.charAt(j))
+        break;
+    if (j == checkOK.length)
+    {
+      allValid = false;
+      break;
+    }
+  }
+  if (!allValid)
+  {
+    alert("Please enter only letter, digit and \"@.-_\" characters in the \"Email\" field.");
+    theForm.Contact_Email.focus();
+    return (false);
+  }
+
+  if (theForm.HumanVerify.value == "")
+  {
+    alert("Please enter a value for the \"Verify you're a person\" field.");
+    theForm.HumanVerify.focus();
+    return (false);
+  }
+
+  if (theForm.HumanVerify.value.length < 1)
+  {
+    alert("Please enter at least 1 characters in the \"Verify you're a person\" field.");
+    theForm.HumanVerify.focus();
+    return (false);
+  }
+
+  if (theForm.HumanVerify.value.length > 10)
+  {
+    alert("Please enter at most 10 characters in the \"Verify you're a person\" field.");
+    theForm.HumanVerify.focus();
+    return (false);
+  }
+
+  var chkVal = theForm.HumanVerify.value;
+  var prsVal = chkVal;
+  if (chkVal != "" && !(prsVal == "shark"))
+  {
+    alert("Please enter a value equal to \"shark\" in the \"Verify you're a person\" field.");
+    theForm.HumanVerify.focus();
+    return (false);
+  }
+  return (true);
+}
+//--></script><!--webbot BOT="GeneratedScript" endspan --><FORM METHOD="POST" action="_vti_bin/shtml.dll/contact.htm" 
+name="FrontPage_Form1" onsubmit="return FrontPage_Form1_Validator(this)" language="JavaScript" webbot-action="--WEBBOT-SELF--">
+<!--webbot bot="SaveResults" s-email-format="TEXT/PRE" 
+b-email-label-fields="TRUE" b-email-subject-from-field="TRUE" 
+s-email-subject="WorldReligionProf.com Contact form" s-builtin-fields 
+S-Email-Address="wrprof@aol.com" startspan --><input TYPE="hidden" NAME="VTI-GROUP" VALUE="0"><!--webbot bot="SaveResults" i-checksum="43374" endspan --><P>
+<font color="#000080" face="Arial">
+<b><i>
+Please provide the following contact information:</i></b></font></P>
+<BLOCKQUOTE>
+<TABLE>
+<TR>
+<TD ALIGN="right">
+<EM><font color="#000080" face="Arial">Name</font></EM></TD>
+<TD>
+<font color="#000080" face="Arial">
+<!--webbot bot="Validation" s-display-name="Name" b-value-required="TRUE" 
+i-minimum-length="1" --><INPUT NAME="Contact_FullName" SIZE=35>
+</font>
+</TD>
+</TR>
+<TR>
+<TD ALIGN="right">
+<EM><font color="#000080" face="Arial">Title</font></EM></TD>
+<TD>
+<font color="#000080" face="Arial">
+<INPUT TYPE=TEXT NAME="Contact_Title" SIZE=35>
+</font>
+</TD>
+</TR>
+<TR>
+<TD ALIGN="right">
+<EM><font color="#000080" face="Arial">Organization</font></EM></TD>
+<TD>
+<font color="#000080" face="Arial">
+<INPUT TYPE=TEXT NAME="Contact_Organization" SIZE=35>
+</font>
+</TD>
+</TR>
+<TR>
+<TD ALIGN="right">
+<EM><font color="#000080" face="Arial">Work Phone</font></EM></TD>
+<TD>
+<font color="#000080" face="Arial">
+<INPUT TYPE=TEXT NAME="Contact_WorkPhone" SIZE=25 MAXLENGTH=25>
+</font>
+</TD>
+</TR>
+<TR>
+<TD ALIGN="right">
+<EM><font color="#000080" face="Arial">Home Phone</font></EM></TD>
+<TD>
+<font color="#000080" face="Arial">
+<INPUT TYPE=TEXT NAME="Contact_HomePhone" SIZE=25 MAXLENGTH=25>
+</font>
+</TD>
+</TR>
+<TR>
+<TD ALIGN="right">
+<EM><font color="#000080" face="Arial">FAX</font></EM></TD>
+<TD>
+<font color="#000080" face="Arial">
+<INPUT TYPE=TEXT NAME="Contact_FAX" SIZE=25 MAXLENGTH=25>
+</font>
+</TD>
+</TR>
+<TR>
+<TD ALIGN="right">
+<EM><font color="#000080" face="Arial">E-mail</font></EM></TD>
+<TD>
+<font color="#000080" face="Arial">
+<!--webbot bot="Validation" s-display-name="Email" s-data-type="String" 
+b-allow-letters="TRUE" b-allow-digits="TRUE" s-allow-other-chars="@.-_" 
+b-value-required="TRUE" i-minimum-length="1" --><INPUT NAME="Contact_Email" 
+SIZE=25>
+</font>
+</TD>
+</TR>
+<TR>
+<TD ALIGN="right">
+<EM><font color="#000080" face="Arial">URL</font></EM></TD>
+<TD>
+<font color="#000080" face="Arial">
+<INPUT TYPE=TEXT NAME="Contact_URL" SIZE=25 MAXLENGTH=25>
+</font>
+</TD>
+</TR>
+</TABLE>
+&nbsp;
+<p><font color="#000080" face="Arial" size="3"><i><b>Place a check in the box &amp;
+fill in the form box(s) desired.</b></i></font></p>
+</BLOCKQUOTE>
+<p><font color="#000080" face="Arial"><input type="checkbox" 
+name="Interested_In_Having_Dr_Wallen_Speak_At_Organization" value="Yes">&nbsp;&nbsp;
+I am interested in having Dr. Wallen speak to my organization on 
+<input type="text" name="Talk_Topic" size="20"></font></p>
+<p><font color="#000080" face="Arial">
+<input type="checkbox" name="Interested_In_Religion_CDs" value="Yes">&nbsp;&nbsp;
+I am interested in religion CDs on <input type="text" name="CD_Topic" size="20"></font></p>
+<p><font color="#000080" face="Arial"><input type="checkbox" 
+name="Interested_In_Books_By_Dr_Wallen" value="Yes">&nbsp;&nbsp;
+I
+am interested in books written by Dr. Wallen <input type="text" 
+name="Book_Subjects" size="20"></font></p>
+<p><font color="#000080" face="Arial">
+<input type="checkbox" name="Interested_In_Travel_Photos" value="Yes">&nbsp;&nbsp; I am interested in travel photos
+<input type="text" name="Photo_Types" size="20"></font></p>
+<p><font color="#000080" face="Arial"><input type="checkbox" 
+name="Interested_In_Tour_With_Dr_Wallen" value="Yes">&nbsp;&nbsp;
+I am interested in taking a tour with Dr.
+Wallen to <input type="text" name="Tour_Destination" size="20">
+&nbsp;</font></p>
+<p><font color="#000080" face="Arial">
+<input type="checkbox" name="Interested_In_More_Info_On_A_Specific_Religion" 
+value="Yes">&nbsp;&nbsp; I am interested in more information
+on a specific religion <input type="text" name="Religion" size="20"></font></p>
+<p><font color="#000080" face="Arial">
+<input type="checkbox" name="Other_Info" value="Yes"></font><font face="Arial" color="#000080">&nbsp;&nbsp;
+Other information: <input type="text" name="Other_Info_Details" size="20"></font></p>
+<p>&nbsp;</p>
+<p align="left"><font color="#000080" face="Arial">Comments:<br>
+<textarea rows="8" name="Comments" cols="48"></textarea><br>
+</font></p>
+
+<p align="left"><font face="Arial" color="#000080"><b>Verify you are a person:</b><br>
+Which one of these is a fish?</font></p>
+<ul>
+	<li>
+
+<p align="left"><font face="Arial" color="#000080">aibo</font></p>
+	</li>
+	<li>
+
+<p align="left"><font face="Arial" color="#000080">elephant</font></p>
+	</li>
+	<li>
+
+<p align="left"><font face="Arial" color="#000080">whale</font></p>
+	</li>
+	<li>
+
+<p align="left"><font face="Arial" color="#000080">shark</font></p>
+	</li>
+	<li>
+
+<p align="left"><font face="Arial" color="#000080">dolphin</font></p>
+	</li>
+	<li>
+
+<p align="left"><font face="Arial" color="#000080">jelly fish</font></p>
+	</li>
+</ul>
+
+<p align="left"><font face="Arial" color="#000080">Type your answer here:
+<!--webbot bot="Validation" s-display-name="Verify you're a person" 
+b-value-required="TRUE" i-minimum-length="1" i-maximum-length="10" 
+s-validation-constraint="Equal to" s-validation-value="shark" --><input 
+type="text" name="HumanVerify" size="20" value="Your answer?" maxlength="10"></font></p>
+<p><font color="#000080" face="Arial">
+<INPUT TYPE=SUBMIT VALUE="Submit Form">
+<INPUT TYPE=RESET VALUE="Reset Form">
+</font></p>
+</FORM>
+<HR>
+<H5><font color="#000080" face="Arial">
+Author information goes here.<br>Copyright © 2002 WorldReligionProf.com. All rights reserved. <BR>
+Revised: 
+<!--WEBBOT bot=TimeStamp
+    S-Type="EDITED"
+    S-Format="%B %d, %Y" startspan
+-->June 02, 2009<!--webbot bot="TimeStamp" i-checksum="14056" endspan --></font></H5>
+
+</BODY>
+</HTML>

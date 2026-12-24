@@ -1,0 +1,2 @@
+
+function loadWeather(){$("weatherspan").innerHTML='<a href="http://www.findlocalweather.com/forecast/pa/huntingdon+valley.html" '+'target="_blank"><img src="http://www.findlocalweather.net/forecast.php?forecast=zandh&pands=huntingdon+valley+pa&config=png&alt=hwivzone&hwvbg=AD2C0C&hwvtc=FBD818" '+'border="0" alt="Click for the latest Huntingdon Valley weather forecast." width="125px">'+'</a>';}

@@ -1,0 +1,6315 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+	<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml">
+<head>
+
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+		<title>World Garage</title>
+		<link rel="shortcut icon" href='http://www.world-garage.com/favicon.ico' />
+		<link rel="image_src" href='http://www.world-garage.com/public/style_images/battlegear/meta_image.png' />
+		<script type='text/javascript'>
+			jsDebug = 0; /* Must come before JS includes */
+			USE_RTE = 0;
+			DISABLE_AJAX = parseInt(0); /* Disables ajax requests where text is sent to the DB; helpful for charset issues */
+			inACP   = false;
+		</script>
+		
+		
+
+	
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: ipb_help*/
+/************************************************************************/
+/* IP.Board 3 CSS - By Rikki Tissier - (c)2008 Invision Power Services 	*/
+/************************************************************************/
+/* ipb_help.css													*/
+/************************************************************************/
+/*
+	[ color ]
+	[ font ]
+	[ borders ]
+	[ padding ]
+	[ margin ]
+	[ sizing ]
+	[ other ]
+*/
+
+/************************************************************************/
+/*  HELP & PORTAL STYLES */
+	
+#help_topics {
+	border: 1px solid ##525252;
+}
+
+#help_topics li {
+	background-image: url(http://www.world-garage.com/public/style_images/battlegear/help.png);
+	background-repeat: no-repeat;
+	background-position: 9px 12px;
+	padding: 10px 32px;
+	margin-bottom: 2px;
+}
+
+	#help_topics li h3 {
+		padding: 2px 0 0 0;
+	}
+
+.help_doc {
+	padding: 10px;
+	border: 1px solid ##525252;
+}
+	#help_topics .help_doc ul,
+	#help_topics .help_doc ol {
+		padding: 8px 0;
+	}
+
+	#help_topics .help_doc li {
+		background: none;
+		padding: 2px;
+	}
+	</style>
+	
+
+	<style type="text/css" >
+		/* Inline CSS */
+		
+/* CSS: links*/
+/**
+ * IP.Links v3.2.0 by the IPS Community Developers
+ * Styling
+ *
+ * ID: $Id: comments.php 3 2009-12-17 01:00:27Z brandond $
+ * Last Updated: $Date: 2009-12-16 20:00:27 -0500 (Wed, 16 Dec 2009) $
+ *
+ * @author			$Author: brandond $
+ * @link				http://community.invisionpower.com/
+ * @version			$Revision: 3 $
+ */
+
+.linkdata {
+	border-bottom: 1px solid #d5dde5;
+	padding: 8px;
+	margin: 5px 10px 10px 6px;
+}
+
+.linkdata a {
+	text-decoration: none;
+}
+
+.linkdata img {
+	float: left;
+	padding-right: 8px;
+}
+
+.linkdata .desc {
+	margin-top: 4px;
+}
+
+.link_image {
+	background-color: #000000;
+	border-top: solid 1px #d5dde5;
+	border-bottom: solid 1px #d5dde5;
+	margin-top: 5px;
+	padding: 8px;
+	overflow: auto;
+}
+
+.link_image img {
+	float: right;
+}
+
+.link_details_wrap {
+	margin-top: 5px;
+	padding: 8px;
+}
+
+.link_details {
+	width: 100%;
+	font-size: 0.85em;
+}
+
+.link_details_row {
+	float: left;
+}
+
+.link_details .linkrow1,
+.link_details .linkrow2 {
+	padding: 8px;
+}
+
+.link_details .linkrow1 {
+	width: 20%;
+	font-weight: bold;
+	background-color: #000000;
+	text-align: right;
+	border-top: solid 1px #ffffff;
+}
+
+.link_details .linkrow2 {
+	width: 80%;
+	background-color: #000000;
+	border-top: solid 1px #ffffff;
+}
+
+.link_details .noborder {
+	border: 0px;
+}
+
+.link_details .linkrow1 .comment_options a {
+	font-size: 1.1em;
+}
+
+/* Reputation for 3.2 */
+#theComments .rep_bar {
+	margin-left: 5px;
+}
+
+.deleteReasonWrap {
+	background-color: #d5dde5;
+	padding: 3px 8px 5px 8px;
+}
+
+.deleteReasonWrap textarea {
+	width: 100%;
+	height: 50px;
+}
+
+.linkThumb {
+	border-style: solid;
+	border-width: 1px;
+}
+
+.row1 .linkThumb {
+	border-color: #F1F2F2;
+}
+
+.row2 .linkThumb {
+	border-color: #D5D6D6;
+}
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: ipb_editor*/
+/***************************************************************/
+/* IP.Board 3 Editor CSS                                       */
+/* ___________________________________________________________ */
+/* By Rikki Tissier                                            */
+/* (c)2008 Invision Power Services                             */
+/***************************************************************/
+/* ipb_editor.css - Styles for the editor (colors in main css) */
+/***************************************************************/
+
+#ipboard_body .input_rte {
+	width: 100%;
+	height: 250px;
+}
+
+	#ipboard_body .ips_editor.lite_edition .input_rte {
+		height: 60px;
+	}
+	
+	#ipboard_body .ips_editor .input_rte.unloaded_editor {
+		font-family: arial, verdana, tahoma, sans-serif;
+		font-style: italic;
+		font-size: 11px;
+		color: #b4b4b4;
+		padding: 5px 0px;
+		text-indent: 5px;
+	}
+	
+#ipboard_body .ips_editor {
+	/*background-color: #d5dde5;*/
+	border: 2px solid #525252;
+	margin: 8px;
+	/*padding: 6px;*/
+	position: relative;
+	line-height: 100% !important;
+}
+
+	#ipboard_body .ips_editor.with_sidebar .controls,
+	#ipboard_body .ips_editor.with_sidebar .editor{
+		margin-right: 200px;
+	}
+	
+	#ipboard_body .ips_editor .controls {
+		position: relative;
+	}
+	
+	/* Sidebar go bye-bye-bye (like Keith) */
+	#ipboard_body .ips_editor.with_sidebar .sidebar {
+		position: absolute;
+		top: 0px;
+		right: 1px;
+		width: 195px;
+		bottom: 1px;
+		margin: 0;
+		border-width: 1px;
+		border-style: solid;
+		border-color: #525252 #050505 #050505 #525252;
+	}
+		
+		#ipboard_body .ips_editor.with_sidebar .sidebar h4 {
+			background-color: #000;
+			height: 25px;
+			color: #fff;
+			font-size: 10px;
+			font-weight: bold;
+		}
+		
+			#ipboard_body .ips_editor.with_sidebar .sidebar h4 span {
+				padding: 6px 0 0 6px;
+				display: block;
+			}
+			
+			#ipboard_body .ips_editor.with_sidebar .sidebar h4 img {
+				float: right;
+				margin: 6px 6px 0 0;
+				cursor: pointer;
+			}
+		
+		#ipboard_body .ips_editor.with_sidebar .sidebar .emoticon_holder {
+			width: 100%;
+			overflow: auto;
+			position: absolute;
+			bottom: 25px;
+			top: 25px;
+		}
+		
+		#ipboard_body .ips_editor.with_sidebar .sidebar .emoticon_holder  td {
+			padding: 5px 0;
+		}
+		
+		#ipboard_body .show_all_emoticons {
+			bottom: 0px;
+			position: absolute;
+			width: 100%;
+			text-align: center;
+			background: #000;
+			height: 25px;
+		}
+		
+			#ipboard_body .ips_editor.with_sidebar .sidebar .emoticon_holder.no_bar {
+				bottom: 0px;
+			}
+
+	#ipboard_body .ips_editor .toolbar {
+		height: 30px;
+		background: #000;
+		border-width: 1px;
+		border-style: solid;
+		border-color: #525252 #050505 #050505 #525252;
+	}
+		
+		#ipboard_body .ips_editor .toolbar li {
+			float: left;
+			padding: 3px;
+		}
+		
+			#ipboard_body .ips_editor .toolbar li.sep {
+				padding-right: 4px;
+				border-right: 1px solid #525252;
+				margin-right: 4px;
+			}
+			
+			#ipboard_body .ips_editor .toolbar li.left {
+				float: left;
+			}
+			
+			#ipboard_body .ips_editor .toolbar li.right {
+				float: right;
+			}
+		
+		#ipboard_body .ips_editor .toolbar li span {
+			display: block;
+			padding: 3px;
+		}
+		
+	#ipboard_body .ips_editor ul.ipbmenu_content,
+	#ipboard_body .ips_editor ul.ipbmenu_content li {
+		display: block;
+		float: none;
+		background-color: #1e1e1e;
+	}
+		
+#ipboard_body .ips_editor .toolbar li .rte_control.rte_menu {
+	font-size: 11px;
+	height: 14px;
+	border: 1px solid #525252;
+	margin-top: 1px;
+	padding: 4px 15px 2px 7px;
+	background-color: #b72222;
+	background-image: url(http://www.world-garage.com/public/style_images/battlegear/rte_icons/rte_arrow.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+}
+
+#ipboard_body .rte_title {
+	background-color: #000;
+	padding: 4px;
+	margin: -4px -4px 5px -4px;
+	color: #fff;
+	font-size: 10px;
+	font-weight: bold;
+}
+
+#ipboard_body .rte_fontsize {
+	min-width: 50px;
+}
+
+#ipboard_body .rte_font {
+	min-width: 85px;
+}
+
+#ipboard_body .rte_special {
+	min-width: 90px;
+}
+
+#ipboard_body .ipb_palette {
+	padding: 4px;
+	background-color: #000;
+	border-width: 1px 2px 2px 1px;
+	border-style: solid;
+	border-color: #525252;
+	font-size: 11px;
+
+}
+
+	#ipboard_body .ipb_palette label {
+		display: block;
+		font-weight: bold;
+		clear: both;
+		width: auto !important;
+		float: none !important;
+		text-align: left !important;
+	}
+	
+	#ipboard_body .ipb_palette input {
+		clear: both;
+		width: 96%;
+		margin-bottom: 5px;
+		font-size: 11px;
+		margin-right: 6px;
+	}
+	
+	#ipboard_body .ipb_palette input[type="submit"], 
+	#ipboard_body .input_submit.emoticons {
+		background-color: #000;
+		border: 1px solid #525252;
+		margin: 5px auto 5px auto;
+		text-align: center;
+		padding: 2px;
+		color: #fff;
+		font-size: 11px;
+		display: block;
+		width: auto !important;
+	}
+	
+	#ipboard_body .ipb_palette.extended {
+		min-width: 250px;
+		max-width: 320px;
+	}
+	
+	#ipboard_body .ipb_palette pre {
+		padding: 5px 7px 10px 7px;
+	}
+
+#ipboard_body ul.fontsizes li {
+	padding: 0.3em 0px !important;
+}
+
+#ipboard_body .ipb_palette table.rte_colors {
+	border-collapse: separate;
+	background-color: #b72222;
+	border-spacing: 1px;
+}
+
+#ipboard_body table.rte_colors td {
+	padding: 6px;
+	border: 1px solid #777;
+	margin: 1px;
+	font-size: 1px;
+	cursor: pointer;
+	height: 18px;
+}
+
+#ipboard_body .rte_control {
+	cursor: pointer;
+	border: 1px solid #525252;
+}		
+
+#ipboard_body .rte_hover {
+	background-color: #373737;
+}
+
+#ipboard_body .rte_selected {
+	background-color: #000;
+	border: 1px solid #525252;
+}
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: ipb_common*/
+/************************************************************************/
+/* IP.Board 3 CSS - By Rikki Tissier - (c)2008 Invision Power Services 	*/
+/************************************************************************/
+/* ipb_common.css														*/
+/************************************************************************/
+
+	
+/************************************************************************/
+/* LIGHTBOX STYLES */
+
+#lightbox{	position: absolute;	left: 0; width: 100%; z-index: 16000 !important; text-align: center; line-height: 0;}
+#lightbox img{ width: auto; height: auto;}
+#lightbox a img{ border: none; }
+#outerImageContainer{ position: relative; background-color: #fff; width: 250px; height: 250px; margin: 0 auto; }
+#imageContainer{ padding: 10px; }
+#loading{ position: absolute; top: 40%; left: 0%; height: 25%; width: 100%; text-align: center; line-height: 0; }
+#hoverNav{ position: absolute; top: 0; left: 0; height: 100%; width: 100%; z-index: 10; }
+#imageContainer>#hoverNav{ left: 0;}
+#hoverNav a{ outline: none;}
+#prevLink, #nextLink{ width: 49%; height: 100%; background-image: url(http://www.world-garage.com/public/style_images/battlegear/spacer.gif); /* Trick IE into showing hover */ display: block; }
+#prevLink { left: 0; float: left;}
+#nextLink { right: 0; float: right;}
+#prevLink:hover, #prevLink:visited:hover { background: url(http://www.world-garage.com/public/style_images/battlegear/lightbox/prevlabel.gif) left 15% no-repeat; }
+#nextLink:hover, #nextLink:visited:hover { background: url(http://www.world-garage.com/public/style_images/battlegear/lightbox/nextlabel.gif) right 15% no-repeat; }
+#imageDataContainer{ font: 10px Verdana, Helvetica, sans-serif; background-color: #fff; margin: 0 auto; line-height: 1.4em; overflow: auto; width: 100%	; }
+#imageData{	padding:0 10px; color: #666; }
+#imageData #imageDetails{ width: 70%; float: left; text-align: left; }	
+#imageData #caption{ font-weight: bold;	}
+#imageData #numberDisplay{ display: block; clear: left; padding-bottom: 1.0em;	}			
+#imageData #bottomNavClose{ width: 66px; float: right;  padding-bottom: 0.7em; outline: none;}
+#overlay{ position: fixed; top: 0; left: 0; z-index: 15000 !important; width: 100%; height: 500px; background-color: #000; }
+
+/************************************************************************/
+/*  BBCODE STYLES */
+/* 	NOTE: These selectors style bbcodes throughout IPB. It is recommended that you DO NOT change these 
+	styles if you are creating a skin since it may interfere with user expectation
+	of what certain BBCodes look like (quote boxes are an exception to this). */
+
+strong.bbc				{	font-weight: bold !important; }
+em.bbc 					{	font-style: italic !important; }
+span.bbc_underline 		{ 	text-decoration: underline !important; }
+acronym.bbc 			{ 	border-bottom: 1px dotted #000; }
+span.bbc_center, div.bbc_center	{	text-align: center; display: block; }
+span.bbc_left, div.bbc_left		{	text-align: left; display: block; }
+span.bbc_right , div.bbc_right	{	text-align: right; display: block; }
+div.bbc_indent 			{	margin-left: 50px; }
+del.bbc 				{	text-decoration: line-through !important; }
+ul.bbc 					{	list-style: disc outside; margin-left: 30px; }
+	ul.bbc ul.bbc 			{	list-style-type: circle; }
+		ul.bbc ul.bbc ul.bbc 	{	list-style-type: square; }
+ul.bbcol.decimal 				{ margin-left: 30px; list-style-type: decimal; }
+	ul.bbcol.lower-alpha		{ margin-left: 30px; list-style-type: lower-alpha; }
+	ul.bbcol.upper-alpha		{ margin-left: 30px; list-style-type: upper-alpha; }
+	ul.bbcol.lower-roman		{ margin-left: 30px; list-style-type: lower-roman; }
+	ul.bbcol.upper-roman		{ margin-left: 30px; list-style-type: upper-roman; }
+hr.bbc 					{ 	display: block; border-top: 2px solid #777; }
+div.bbc_spoiler 		{	 }
+div.bbc_spoiler span	{ 	font-weight: bold; }
+div.bbc_spoiler_wrapper	{ 	border: 1px inset #777; padding: 4px; }
+div.bbc_spoiler_content	{ 	 }
+input.bbc_spoiler_show	{ 	width: 45px; font-size: .7em; margin: 0px; padding: 0px; }
+pre.prettyprint 		{ padding: 5px; background: #f8f8f8; border: 1px solid #c9c9c9; overflow: auto; margin-left: 10px; font-size: 11px; line-height: 140%; }
+.bbc_member, .bbc_url	{	color: inherit; }
+
+/* Quote boxes */
+p.citation {
+	background: #525252 url(http://www.world-garage.com/public/style_images/battlegear/citation_bg.png) no-repeat right;
+	color: #fff;
+	font-size: 0.9em;
+	font-weight: bold;
+	border-width: 1px 1px 0 3px;
+	border-style: solid;
+	border-color: #373737;
+	padding: 5px 8px;
+}
+
+	div.blockquote {
+		background: #323232;
+		font-size: 0.9em;
+		border-width: 1px 1px 1px 3px;
+		border-style: solid;
+		border-color: #373737;
+		margin: 0px;
+		margin-top: 0px;
+	}
+
+		div.blockquote p.citation {
+			background-color: #323232;
+			color: #000;
+			border-color: #373737;
+		}
+		
+		div.blockquote div.blockquote {
+			background: #323232;
+			font-size: 1em;
+			border-color: #373737;
+			margin: -0px 15px 0px 15px;
+		}
+
+			div.blockquote div.blockquote p.citation {
+				background-color: #323232;
+				color: #000;
+				border-color: #373737;
+			}
+
+			div.blockquote div.blockquote div.blockquote {
+				background: #323232;
+				border-color: #373737;
+			}
+			
+			div.blockquote p.citation {
+				margin: 6px 15px 0 15px;
+				font-size: 1em;
+			}
+
+div.quote {
+	padding: 12px;
+} 
+
+div.quote p.blockquote {
+	margin-left: -12px;
+}
+
+cite {
+	display: block;
+	font-weight: bold;
+}
+
+	blockquote cite {
+		font-size: 1em;
+	}
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: ipb_styles*/
+/************************************************************************/
+/* IP.Board 3 CSS - By Rikki Tissier - (c)2008 Invision Power Services 	*/
+/************************************************************************/
+/* ipb_styles.css														*/
+/************************************************************************/
+/*
+	[ color ]
+	[ font ]
+	[ borders ]
+	[ padding ]
+	[ margin ]
+	[ sizing ]
+	[ other ]
+*/
+
+/************************************************************************/
+/* RESET (Thanks to YUI) */
+
+body,div,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,pre,form,fieldset,input,textarea,p,blockquote,th,td { margin:0; padding:0; } 
+table {	border-collapse:collapse; border-spacing:0; }
+fieldset,img { border:0; }
+address,caption,cite,code,dfn,th,var { font-style:normal; font-weight:normal; }
+ol,ul { list-style:none; }
+caption,th { text-align:left; }
+h1,h2,h3,h4,h5,h6 { font-size:100%;	font-weight:normal; }
+q:before,q:after { content:''; }
+abbr,acronym { border:0; }
+hr { display: none; }
+address{ display: inline; }
+
+/************************************************************************/
+/* Transverse Styles Custom CSS */
+
+.body2 {
+	background-image: url(http://www.world-garage.com/public/style_images/battlegear/style/main_logo.png); background-repeat: no-repeat; background-position: top left;
+	padding: 21px 40px 0px 40px;
+}
+
+.main {
+	background-color: #080808;
+	padding: 1px;
+	text-align: left;
+}
+
+.content {
+	background-color: #131313;
+	border: 6px solid #1E1E1E;
+}
+
+#navstrip {
+        border-width:1px;
+        font-size:12px;
+        font-weight:bold;
+        margin:0 0 5px;
+        padding:8px;
+}
+
+.navstrip {
+	float: left;
+	padding: 30px 10px 0px 0px;
+	font-weight: bold;
+}
+.navstrip a:link, .nav a:visited {
+	color: #FFFFFF;
+	text-decoration: none;
+}
+.navstrip a:hover, .nav a:active {
+	color: #FFFFFF;
+	text-decoration: underline;
+}
+
+.nav {
+	float: right;
+	padding: 30px 10px 0px 0px;
+	font-weight: bold;
+}
+.nav a:link, .nav a:visited {
+	color: #FFFFFF;
+	text-decoration: none;
+}
+.nav a:hover, .nav a:active {
+	color: #FFFFFF;
+	text-decoration: underline;
+}
+
+a.logo {
+	display: block;
+	width: 280px;
+	height: 52px;
+	position: relative;
+	top: 18px;
+	left: -29px;
+	text-decoration: none;
+	background-image: url(http://www.world-garage.com/public/style_images/battlegear/style/logo.gif); background-repeat: no-repeat; background-position: top left;
+}
+
+.memberbar {
+	background: #080808 url(http://www.world-garage.com/public/style_images/battlegear/style/nav_bg.gif) repeat-x top left;
+	text-align: right;
+	font-size: 7pt;
+	height: 24px;
+	padding-top: 11px;
+}
+
+.member span { padding-top: 2px; }
+
+.console {
+	float: left;
+}
+
+.console a, .console span {
+	float: left;
+	display: block;
+	color: #D3D3D3;
+	background-image: url(http://www.world-garage.com/public/style_images/battlegear/style/nav_sep.gif); background-repeat:  no-repeat; background-position: top left;
+	padding: 6px 8px 6px 10px;
+}
+.console a:link, .console a:visited {
+	color: #D3D3D3;
+	text-decoration: none;
+}
+.console a:hover, .console a:active {
+	color: #D3D3D3;
+	text-decoration: underline;
+}
+
+.console span { background-image: none; }
+
+.banner {
+	text-align: center;
+	background: #080808 url(http://www.world-garage.com/public/style_images/battlegear/style/banner_bot_bg.gif) repeat-x bottom left;
+	padding: 2px;
+}
+.sidebar {
+	background-color: #000000;
+	width: 148px;
+	padding-right: 1px;
+	color: #DDDDDD;
+}
+.sidebar_content {
+	padding: 13px;
+}
+.sidebar_cat {
+	background: #244590 url(http://www.world-garage.com/public/style_images/battlegear/style/sidebar_cat_bg.gif) no-repeat top left;
+	padding: 7px 7px 7px 37px;
+	color: #DDDDDD;
+	font-size: 8pt;
+	font-weight: bold;
+	margin-top: 1px;
+}
+.sidebar_menu {
+	color: #BABABA;
+	background: #101010 url(http://www.world-garage.com/public/style_images/battlegear/style/sidebar_menu_bg.gif) no-repeat top left;
+	padding: 6px 5px 5px 23px;
+	font-size: 7pt;
+	margin-top: 2px;
+}
+.sidebar_menu a:link, .sidebar_menu a:visited {
+
+	color: #D3D3D3;
+	text-decoration: none;
+}
+.sidebar_menu a:hover, .sidebar_menu a:active {
+
+	color: #D3D3D3;
+	text-decoration: underline;
+}
+.forumlinks {
+	background: #191919 url(http://www.world-garage.com/public/style_images/battlegear/style/forumlinks_bg.gif) repeat-x top left;
+	padding: 12px 6px 12px 6px;
+	color: #A0A0A0;
+}
+
+ul.forumlinks {
+	text-align: left;
+	display: block;
+	color: #A0A0A0;
+	text-decoration: none;
+	font-size: 9pt;
+	font-weight: bold;
+	margin-bottom: 3px;
+}
+
+.forumlinks a:link, .forumlinks a:visited {
+	color: #A0A0A0;
+	text-decoration: none;
+}
+
+.forumlinks a:hover, .forumlinks a:active {
+	color: #A0A0A0;
+	text-decoration: underline;
+}
+
+#main-table {
+	border-right: 1px solid #525252;
+}
+
+.maintitle_cat {
+	padding: 0px;
+}
+
+.maintitle_left {
+	background: url(http://www.world-garage.com/public/style_images/battlegear/style/maintitle_left.gif) no-repeat top left;
+	height: 24px;
+	font-weight: bold;
+	padding: 8px 10px 0px 27px;
+}
+
+fieldset {
+border: 0px solid #525252;
+}
+
+/************************************************************************/
+/* ELEMENT STYLES */
+
+body { 
+	background: #323232 url(http://www.world-garage.com/public/style_images/battlegear/style/background.png) repeat;
+	color: #C7C7C7;
+	font-family: Verdana, Tahoma, Arial, "Trebuchet MS", Sans-Serif, Georgia, Courier, "Times New Roman", Serif;
+	font-size: 12px;
+	margin: 0px;
+}
+
+div#body2 {
+	background: transparent url(http://www.world-garage.com/public/style_images/battlegear/style/main_logo.png) no-repeat top left;
+}
+
+#ipbwrapper{ 
+	padding: 20px 0px;
+	margin: 0px auto;
+	text-align: left; 
+	width: 95%;
+}
+
+h3, h4, h5, h6, strong { font-weight: bold; }
+em { font-style: italic; }
+img, .input_check, .input_radio { vertical-align: middle; }
+legend { display: none; }
+table { width: 100%; }
+td { padding: 3px; }
+
+h2 {
+	font-size: 1.6em;
+	font-weight: normal;
+	margin: 0 0 8px 0;
+	clear: both;
+}
+
+body h3 {
+	font-weight: bold;
+	font-size: 11pt;
+	padding: 5px 8px 3px 8px;
+	color: #fff;
+}
+
+	h3 img {
+		margin-top: -2px;
+	}
+	
+	h3 a {
+		text-decoration: none;
+	}
+	
+a {
+	color: #fff;
+}
+
+	a:hover {
+		color: #244590;
+		text-decoration: underline;
+	}
+
+#copyright { float: right; }
+	#copyright a { text-decoration: none; }
+	#copyright a:hover { text-decoration: underline; }
+	
+/************************************************************************/
+/* COLORS */
+
+.row1, .row1 td, .post_block.row1 {
+	background: #242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_sub.gif) repeat-x bottom left;
+	border: 1px solid #050505;
+}
+
+	.row1 .altrow, .row1.altrow,
+	.personal_info, .general_box {
+		background: #242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_sub.gif) repeat-x bottom left;
+	        border: 1px solid #050505;
+	}
+
+        .row1 .altrow {
+                border-left: 1px solid #050505;
+}
+	
+.row2, .row2 td, .post_block.row2,
+.message {
+	background: #242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_sub.gif) repeat-x bottom left;
+	border: 1px solid #050505;
+}
+
+	.row2 .altrow, .row2.altrow,
+/*	ul.post_controls,*/
+	ul.topic_moderation {
+		background: #242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_sub.gif) repeat-x bottom left;
+	        border: 1px solid #050505;
+	}
+	
+.moderated, body .moderated td,
+.moderated td.altrow, .post_block.moderated,
+body td.moderated, body td.moderated {
+	background-color: #f2e4e7; /* Light red */
+}
+
+	.moderated, .moderated a {
+		color: #6f3642;
+	}
+
+body .maintitle {
+        background: #000 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_maintitle.gif) repeat-x scroll left top;
+        border-color:#000 #000 #244590;
+        border-style:solid;
+        border-width:0 0 3px;
+        color:#FFF;
+}
+
+	body .maintitle a {
+		color: #fff;
+	}
+	
+ul.post_controls,
+div.post_controls {
+	background: #242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_row2.gif) repeat-x bottom left !important;
+}
+
+/* Bar */
+.bar {
+	background:#242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_sub.gif) repeat-x scroll left bottom;
+        border:0 solid #3F3F3F;
+        color:#FFFFFF;
+}
+	
+	.altbar {
+		background: #b6c7db;
+		color: #1d3652;
+	}
+
+/* Table column headers */
+.header {
+	background:#242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_sub.gif) repeat-x scroll left bottom;
+        border:0 solid #3F3F3F;
+        color:#FFFFFF;
+}
+
+	body .ipb_table .header a,
+	body .topic_options a {
+		color: #fff;
+	}
+
+/* General block */
+.general_box {
+        background: #242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_row2.gif) repeat-x bottom left !important;
+        border-color:#050505;
+        border-style:solid;
+        border-width: 1px;
+        color:#FFFFFF;
+	padding: 10px;
+}
+
+	.general_box h3 {
+               background: #000 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_maintitle.gif) repeat-x scroll left top;
+               border-bottom: 3px solid #B91E1E;
+               color:#FFF;
+	}
+
+/* Post background */
+.post_block {
+	background: #242424;
+        border-left: 1px solid #525252;
+        border-right: 1px solid #525252;
+	border-bottom: 6px solid #244590;
+}
+
+.post_block h3 {
+	background: #242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_row2.gif) repeat-x bottom left !important;
+        border-bottom: 1px solid #525252;
+        border-left: 1px solid #050505;
+}
+
+/* Post screen background */
+div.post_form fieldset {
+	background-color: #fff;
+}
+
+/* Dates */
+.date, .poll_question .votes {
+	color: #a9a9a9;
+	font-size: 0.8em;
+}
+
+/* "No Messages" message */
+.no_messages {
+	background-color: #000;
+	color: #fff;
+	padding: 25px 30px;
+}
+
+/* Tab bars */
+.tab_bar {
+	background-color: #242424;
+	color: #fff;
+}
+
+	.tab_bar li.active {
+		background-color: #244590;
+	}
+	
+	.tab_bar.no_title.mini {
+		border-bottom: 8px solid #244590;
+	}
+	
+/* Filter & moderation bars */
+.filter_bar {
+	background-color: #244590;
+	color: #fff;
+}
+	
+	.filter_bar a, .filter_bar label {
+		color: #fff;
+	}
+	
+.moderation_bar {
+	background: #000;
+}
+
+/* Comments */
+.comment_wrap .comment.by_author,
+.comment_wrap .comment.by_author.row1 {
+	background: #242424;
+	border-top: 1px solid #525252;
+	border-bottom: 1px solid #525252;
+}
+
+.comment_wrap .comment.row1 {
+	border-top: 1px solid #525252;
+	border-bottom: 1px solid #525252;
+}
+
+.comment_wrap .comment.draft {
+	border-top: 1px solid #525252;
+	border-bottom: 1px solid #525252;
+	background: #000;
+}
+
+/* Topic prefix */
+.topic_prefix {
+	background-color: #000;
+	color: #fff;
+}
+
+/* Toggle for the sidebar */
+.sidebar_toggle {
+	background-color: #244590;
+}
+
+/* Menu popups */
+.ipbmenu_content, .ipb_autocomplete {
+	background-color: #000;
+	border: 1px solid #525252;
+}
+
+	.ipbmenu_content li, .ipb_autocomplete li {
+		border-bottom: 1px solid #525252;
+	}
+	
+		.ipb_autocomplete li.active {
+			background: #000;
+		}
+		
+/* Forms */
+.input_submit {
+	background-color: #373737;
+	color: #fff;
+	border-color: #525252 #000 #000 #525252;
+}
+
+	.input_submit:hover {
+		background: #2c2c2c;
+	}
+	
+	.input_submit.alt {
+		background-color: #244590;
+		border-color: #525252 #000 #000 #525252;
+		color: #fff;
+	}
+	
+		.input_submit.alt:hover {
+			background: #1b3673;
+			color: #fff;
+		}
+
+	.input_submit.delete {
+		background-color: #ad2930;
+		border-color: #C8A5A4 #962D29 #962D29 #C8A5A4;
+		color: #fff;
+	}
+	
+		.input_submit.delete:hover {
+			background: #bf3631;
+			color: #fff;
+		}
+	
+body#ipboard_body fieldset.submit,
+body#ipboard_body p.submit {
+	background-color: #000;
+}
+
+/************************************************************************/
+/* HEADER */
+
+h1, #content_jump {
+	text-indent: -9999px;
+	height: 0px;
+	width: 0px;
+}
+
+#header {
+	position: relative;
+}
+
+#branding {
+	display: block;
+	width: 280px;
+	height: 52px;
+	position: relative;
+	top: 18px;
+	left: -29px;
+	text-decoration: none;
+	background-image: url(http://www.world-garage.com/public/style_images/battlegear/style/logo.gif); background-repeat: no-repeat; background-position: top left;
+}
+
+#admin_bar {
+	background: transparent;
+	color: #d2d2d2;
+	font-size: 0.8em;
+	padding: 7px;
+	height: 14px;
+}
+
+	#admin_bar li {
+		color: #767676;
+		padding: 0 3px 0 5px;
+	}
+	
+		#admin_bar li.active, #admin_bar li.active a {
+			color: #e74242;
+		}
+	
+/* Navigation */
+#primary_nav {
+	background: #192b40 url(http://www.world-garage.com/public/style_images/battlegear/primarynav_bg.png) no-repeat;
+	font-size: 0.95em;
+	border-bottom: 5px solid #528f6c;
+	padding-left: 10px;
+	height: 31px;	
+}
+
+	#primary_nav ul li, #primary_nav ul li a {
+		color: #9bb2c8;
+		text-decoration: none;
+	}
+	
+	#primary_nav ul li {
+		font-size: 0.95em;
+		padding: 8px 8px;
+		margin-left: 6px;
+	}
+	
+		#primary_nav ul li.active {
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/tab_left.png) no-repeat top left;
+			font-size: 1.05em;
+			font-weight: bold;
+			padding: 0;			
+			margin: -4px 0px auto 5px;
+			position: relative;		
+		}
+		
+		#primary_nav ul li.active a {
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/tab_right.png) no-repeat top right;
+			padding: 10px 15px 10px 10px;
+			margin-left: 6px;
+			display: block;			
+		}
+		
+	#primary_nav ul li a {
+		color: #9bb2c8;
+		text-decoration: none;
+	}
+		
+#user_navigation {
+	background: #242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_row2.gif) repeat-x bottom left;
+	font-size: 0.9em;
+	border-width: 1px;
+	border-style: solid;
+	border-color: #050505;
+	border-radius: 6px;
+	-moz-border-radius: 0 0 6px 6px;
+	-webkit-border-bottom-left-radius: 6px;
+	-webkit-border-bottom-right-radius: 6px;
+	position: absolute;
+	width: 334px;
+	top: 10px;
+	right: 45px;
+	float: right;
+	z-index: 9999;
+}
+
+	#user_navigation .photo {
+		border: 1px solid #525252;
+		margin: 6px 10px 6px 6px;
+		float: left;
+	}
+	
+	#user_info {
+		margin-left: 60px;
+		margin-right: 15px;
+	}
+	
+	/* Sign in services icons (Facebook, twitter, etc) */
+	.services img { margin-top: -2px }
+	
+	#user_navigation p {
+		color: #fff;
+		margin-top: 6px;
+		white-space: nowrap;
+	}
+	
+		#user_navigation p a {
+			color: #fff;
+		}
+		
+	#user_navigation #new_msg_count {
+		background-color: #244590;
+		font-weight: bold;
+		font-size: 0.9em;
+		padding: 3px 7px;
+		top: 0px;
+		left: 45px;
+		position: absolute;
+	}
+		
+		#user_navigation ul {
+			font-size: 0.88em;
+			margin-top: 4px;
+		}
+			#user_navigation ul a {
+				color: #fff;
+			}
+			
+			#user_navigation ul#user_other {	
+				margin-left: 5px;
+				top: 35px;
+				position: absolute;
+			}
+			
+			#user_navigation ul#user_other li {
+				float: left;
+				padding: 0 0 0 8px;
+			}
+	
+	#user_navigation ul#user_link_menucontent {
+		background: #000;
+		border: 1px solid #525252;
+		margin-top: 0px;
+		width: 170px;		
+		float: right;
+		z-index: 10000;
+	}
+
+		#user_navigation ul#user_link_menucontent li {
+			padding: 1px;
+			float: none;
+		}
+
+		#user_navigation ul#user_link_menucontent a {
+			color: #fff;
+			text-decoration: none;
+			padding: 5px 5px 5px 15px;
+			display: block;
+		}
+
+			#user_navigation ul#user_link_menucontent a:hover {
+				background: #373737;
+			}
+			
+	#user_navigation #user_link {
+		background: #101010 url(http://www.world-garage.com/public/style_images/battlegear/style/sidebar_menu_bg.gif) repeat-x;
+		color: #bababa;
+		padding: 3px 20px 3px 10px;
+		margin: 6px 0 0px 8px;
+		min-width: 150px;
+		-moz-outline: 0px;
+		position: relative;
+		display: block;
+		overflow: hidden;
+	}
+
+		#user_navigation #user_link img {
+			right: 5px;
+			top: 8px;
+			position: absolute;
+		}
+	
+	#user_navigation.logged_in {
+		height: 65px;
+	}
+	
+	#user_navigation.not_logged_in {
+		font-size: 1em;
+		padding: 0px 25px 5px 10px;
+	}
+
+		#user_navigation.not_logged_in .links {
+			margin: 8px 8px 0;
+			font-size: 11px;
+			display: block;
+			color: #fff;
+		}
+			
+			#user_navigation.not_logged_in .links a {
+				font-weight: bold;
+			}
+			
+			#user_navigation.not_logged_in #register_link {
+				border-bottom: 1px dotted;
+			}
+			
+		#user_navigation.not_logged_in #sign_in {
+			background: #373737;
+			padding: 8px;
+			display: block;
+			min-width: 250px;
+			margin: 0;
+			padding-right: 8px;
+		}
+		
+			#user_navigation.not_logged_in #sign_in:hover {
+				text-decoration: underline;
+			}
+		
+		/* Notifications */
+		#user_navigation #user_notifications_link {
+			background: #101010 url(http://www.world-garage.com/public/style_images/battlegear/style/sidebar_menu_bg.gif) repeat-x;
+			padding: 3px 15px 3px 5px;
+			margin: 0px;
+			min-width: 25px;
+			-moz-outline: 0px;
+			position: relative;
+			display: inline-block;
+			overflow: hidden;
+			float: right;
+			white-space: nowrap;
+			text-decoration: none;
+		}
+					
+			#user_navigation #user_notifications_link img#notify-down-arrow {
+				right: 5px;
+				top: 8px;
+				position: absolute;
+			}
+
+			#user_navigation #user_notifications_link small {
+				position: relative;
+				background-color: #373737;
+				color: #000;
+				font-weight: bold;
+				top: 0px;
+				right: 0px;
+				padding: 1px 4px;
+				border-radius: 4px;
+				-moz-border-radius: 4px;
+				-webkit-border-radius: 4px;
+			}
+			
+			#user_navigation #user_notifications.no-new small {
+				background-color: transparent;
+				color: #fff;
+			}
+			
+			#user_navigation #user_notifications.no-new small:hover {
+				background-color: #373737;
+				color: #000;
+			}
+			
+			#user_notifications_link_menucontent {
+				border: 1px solid #050505;
+				margin-top: 3px;
+				min-width: 325px;		
+				float: right;
+				z-index: 10000;
+				font-size: 0.85em;
+			}
+			
+			#user_notifications_link_menucontent li {
+				padding: 5px 10px 5px 8px;
+				float: none;
+				clear: both;
+				/*border-top: thin solid #000;*/
+			}
+			
+			#user_notifications_link_menucontent li a {
+				/*text-decoration: none;*/
+			}
+			
+				#user_notifications_link_menucontent li.view-all {
+					text-align: center;
+					background-color: #373737;
+					font-weight: bold;
+				}
+				
+				#user_notifications_link_menucontent li.no-notifications {
+					text-align: center;
+					font-style: italic;
+				}
+
+			#user_notifications_link_menucontent img {
+				float: left;
+				margin: 5px 7px 0 0;
+			}
+	
+				#user_notifications_link_menucontent li.notify:hover {
+					background: #244590;
+				}
+				
+				#user_notifications_link_menucontent li p {
+					display: inline;
+					margin-left: 0px;
+				}
+				
+				#user_notifications_link_menucontent li span.desc {
+					font-size: 0.8em;
+					padding-top: 2px;
+				}
+				
+			#user_notifications_link_menucontent .unread,
+			#user_notifications_link_menucontent .unread a {
+				font-weight: bold;
+			}
+		/* End notifications */
+		
+#search {
+	color: #556b85;
+	font-size: 0.85em;
+	margin: 5px 4px auto auto;	
+	position: relative;
+	right: 0px;
+	float: right;
+	z-index: 5000;
+}
+
+	#search .submit_input {
+		background: #244590 url(http://www.world-garage.com/public/style_images/battlegear/search_icon.png) no-repeat 50%;
+		text-indent: -3000em;
+		width: 25px;
+		height: 23px;
+		border: 1px solid #000;
+		padding: 0;
+		float: left;
+	}
+
+	#search input#main_search {
+		padding: 0;
+		border: 0;
+		width: 165px;
+		background-color: #fff;
+	}
+	
+		#search input#main_search.inactive {
+			color: #a9a9a9;
+			font-style: italic;
+		}
+	
+	#search_wrap {
+		background: #fff;
+		border: 1px solid #000;
+		padding: 3px;
+		float: left;
+	}
+	
+		#search .choice {
+			background: url(http://www.world-garage.com/public/style_images/battlegear/search_expand.png) no-repeat right;
+			border-left: 1px solid #afafaf;
+			padding: 0 9px 0 7px;
+			color: #888888;
+			min-width: 60px;
+			display: inline-block;
+		}
+		
+		#search_options_menucontent {
+			background: #fff;
+			font-size: 13px;
+			border: 1px solid #3c3c3c;
+			margin-top: 4px;
+			min-width: 150px;
+			display: inline-block;
+			z-index: 1000;
+		}
+		
+			#search_options_menucontent li {
+				color: #3c3c3c !important;
+				margin: 0 !important;
+				padding: 9px 5px 9px 10px !important;
+			}
+				
+				#search_options_menucontent li.special {
+					background: #244590;
+				}
+				
+				#search_options_menucontent li.special + li.app,
+				#search_options_menucontent li.title + li.special {
+					border-top: 1px solid #cbcbcb;
+				}
+			
+				#search_options_menucontent li input {
+					margin-right: 5px;
+				}
+		
+	#adv_search {
+		width: 25px;
+		height: 20px;
+		margin: 1px;
+		background: url(http://www.world-garage.com/public/style_images/battlegear/advanced_search.png) no-repeat 50%;
+		text-indent: -3000em;
+		float: left;
+		display: inline-block;
+	}
+	
+		#adv_search:hover {
+			background-color: #244590;
+		}
+		
+#secondary_nav {
+        background-color: #000000;
+	border: 1px solid #525252;
+        font-size:12px;
+        font-weight:bold;
+        margin:0 0 5px;
+        padding:16px;
+	clear: both;
+}
+
+	#secondary_nav li {
+		padding-right: 7px;
+		float: left;
+	}
+
+		#secondary_nav #section_links li {
+			padding: 0 5px;
+		}
+
+	#secondary_nav a {
+		color: #393939;
+		text-decoration: none;
+	}
+
+#rss_menu {
+	background-color: #000;
+	border: 1px solid #525252;
+	padding: 1px;
+	width: 200px;
+	display: block;	
+	z-index: 500;
+}
+
+	#secondary_nav #section_links #rss_menu li {
+		padding: 0;
+		display: block;
+		float: none;
+	}
+
+	#rss_menu a {
+		display: block;
+		padding: 3px;
+		color: #fff;
+                text-decoration: none;
+	}
+
+		#rss_menu a:hover {
+			background-color: #373737;
+			color: #fff;
+                        text-decoration: none;
+		}
+		
+#pm_notification {
+	background: url(http://www.world-garage.com/public/style_images/battlegear/trans_bg.png);
+	color: #515151;
+	padding: 0;
+	margin: 15px 20% 0;
+	width: 60%;
+	position: fixed;
+	z-index: 2000;
+}
+
+	#pm_notification #pm_wrap {
+		background: #f3f3f3;
+		padding: 0px 0 0px 0;
+		margin: 10px;
+	}
+
+	#pm_notification h2 {
+		font-size: 1.1em;
+		font-weight: bold;
+		clear: none;
+		padding-left: 18px;
+		margin: -8px 0 0 10px;
+		color: #1c2837;
+	}
+	
+		#pm_notification.open h2 {
+			background: url(http://www.world-garage.com/public/style_images/battlegear/folder_open.png ) no-repeat 2px 2px;
+		}
+		#pm_notification.closed h2 {
+			background: url(http://www.world-garage.com/public/style_images/battlegear/folder_closed.png ) no-repeat 2px 2px;
+		}
+		
+	#pm_notification p.excerpt { 
+		margin: 15px 20px 0;
+		line-height: 150%;
+		overflow: auto;
+		max-height: 400px;
+	}
+	
+	#pm_notification p.desc {
+		margin: 0px 15px 0;
+		float: right;
+	}
+	
+	body#ipboard_body #pm_notification p.submit {	
+		margin: 15px 0 0;
+		padding-left: 15px;
+		text-align: left;
+	}
+	
+	#pm_notification a.configure {
+		font-size: 0.9em;
+		float: right;
+		margin-right: 15px;
+	}
+	
+	#pm_notification .ok_thanks {
+		text-align: center;
+		padding: 6px;
+		clear: both;
+	}
+	
+	#pm_notification h3 {
+		background-color: #dae4ed;
+		font-size: 1.2em;
+		padding: 6px;
+		margin-bottom: 2px;
+	}
+	
+	#pm_notification h3 a {
+		text-decoration: underline;
+	}
+	
+	#pm_notification h3 img {
+		margin-right: 6px;
+	}
+	
+
+
+/************************************************************************/
+/* FOOTER */
+#board_footer {
+	color: #606060;
+	font-size: 0.85em;
+	padding: 8px 8px 15px 8px;
+	margin: 10px 15px 20px;	
+	top: 20px;
+	clear: both;
+}
+
+	#board_footer ul#utility_links li {
+		float: left;
+		padding-right: 8px;
+	}
+
+	#board_footer p {
+		text-align: right;
+	}
+
+	#board_footer a {
+		color: #606060;
+	}
+	
+#footer_utilities {
+	background: #000000;
+	color: #fff;
+	font-size: 0.9em;
+	padding: 4px 15px;
+	margin: 25px 15px 0 15px;
+}
+
+	#footer_utilities form {
+		margin: 7px 5px 0 5px;
+	}
+
+	#footer_utilities ul {
+		padding: 2px 0;
+		margin: 8px 0 0 0;
+	}
+		#footer_utilities ul li:first-child {
+			color: #fff;
+		}
+
+		#footer_utilities li {
+			float: right;
+			padding: 0 8px 4px 8px;
+		}
+
+/************************************************************************/
+/* GENERAL CONTENT */
+#content {
+	padding: 20px 15px 0px 15px;
+	clear: both;
+}
+
+#ajax_loading {
+	background-color: #000;
+	color: #fff;
+	text-align: center;
+	padding: 5px;
+	width: 8%;
+	top: 0px;
+	left: 46%;
+	border-radius: 0 0 5px 5px;
+	-moz-border-radius: 0 0 5px 5px;
+	-webkit-border-bottom-left-radius: 5px;
+	-webkit-border-bottom-right-radius: 5px;
+	z-index: 10000;
+	position: fixed;
+}
+
+#ipboard_body.redirector {
+	width: 500px;
+	margin: 150px auto 0 auto;
+}
+	
+.topic_options, .generic_bar, .tab_filters {
+	color: #1d3652;
+	font-size: 0.85em;
+	font-weight: bold;
+	height: 33px;
+}
+	.generic_bar, .tab_filters {
+		background: #b6c7db;
+	}
+	
+	.generic_bar {
+		display: none;
+	}
+	
+	.tab_filters {
+		background: #000;
+		color: #fff;
+	}
+	
+	.topic_options {
+		background: #000;
+	}
+	
+	.topic_options li {
+		padding: 10px;
+		float: right;
+	}
+	
+	.topic_options a {
+		text-decoration: none;
+	}
+	
+.general_box h3 {
+	font-size: 1em;
+	border: 0;
+	padding: 5px;
+	margin: -10px -10px 5px -10px;
+}
+
+#index_stats .general_box {
+	margin-bottom: 10px;
+	overflow: hidden;
+	padding: 0px;
+}
+
+	#index_stats .general_box h3 {
+		margin:0px;
+		padding: 5px;
+	}
+	
+	#index_stats.portal .general_box div.inner_portal_box {
+		padding: 5px;
+	}
+
+.general_box.alt {
+	padding: 0px;
+}
+
+.general_box.alt h3 {
+	margin: 0 0 5px 0;
+}
+
+.general_box a {
+	text-decoration: none;
+}
+
+	.general_box .block_list {
+		font-size: 0.9em;
+		padding-top: 5px;
+		margin: 0;
+	}		
+		.general_box .block_list li {
+			padding: 6px;
+		}
+
+.progress_bar {
+	background-color: #000;
+	border: 1px solid #525252;
+}
+
+	.progress_bar span {
+		background: #243f5c url(http://www.world-garage.com/public/style_images/battlegear/gradient_bg.png) repeat-x left 50%;
+		color: #fff;
+		font-size: 0em;
+		font-weight: bold;
+		text-align: center;
+		text-indent: -2000em; /* Safari fix */
+		height: 10px;
+		display: block;
+		overflow: hidden;
+	}
+
+	.progress_bar.limit span {
+		background: #b82929 url(http://www.world-garage.com/public/style_images/battlegear/progressbar_warning.png) repeat-x center;
+	}
+
+	.progress_bar span span {
+		display: none;
+	}
+
+.progress_bar.user_warn {	
+	margin: 0 auto;
+	width: 80%;
+}
+
+	.progress_bar.user_warn span {
+		height: 6px;
+	}
+
+.progress_bar.topic_poll {
+	border: 1px solid #525252;
+	margin-top: 2px;
+	width: 40%;
+}
+
+img.resized {
+	display: block;
+}
+
+.resized_img img {
+	border-style: solid;
+	border-color: #777;
+	border-width: 3px 3px 6px 3px;
+	margin-bottom: 5px;
+}
+
+.resized_img span {
+	background: #777;
+	color: #fff;
+	padding: 4px 8px;
+	font-size: 11px;
+}
+
+.resized_img {
+	clear: right;
+}
+
+li.rating a {
+	-moz-outline: 0;
+}
+
+.antispam_img {
+	margin-left: 215px;
+	margin-bottom: 3px;
+}
+
+.tagList {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+	.tagList li { display: inline; }
+	li.level1 	{ font-size: 12px; }
+	li.level2	{ font-size: 14px; }
+	li.level3	{ font-size: 16px; }
+	li.level4 	{ font-size: 18px; }
+	li.level5	{ font-size: 20px; }
+	li.level6 	{ font-size: 22px; }
+	
+span.error {
+	color: #ad2930;
+	font-weight: bold;
+	clear: both;
+}
+
+.maintitle .desc {
+	font-size: 0.7em;
+	color: #b6c7db;
+}
+
+/************************************************************************/
+/* GENERIC REPEATED STYLES */
+/* Inline lists */
+#admin_bar ul, #admin_bar li, #stat_links li, 
+.tab_filters ul, .tab_filters li,
+fieldset.with_subhead span.desc, fieldset.with_subhead label,
+.user_controls li {
+	display: inline;
+}
+
+/* Floats */
+.right { float: right; }
+.left { float: left; }
+
+/* Visibility */
+.hide { display: none; }
+
+/* Bullets */
+.bullets ul, .bullets ol,
+ul.bullets, ol.bullets {
+	list-style: disc;
+	margin-left: 30px;
+	line-height: 150%;
+	list-style-image: none;
+}
+
+/* Rounded corners */
+#user_navigation #new_msg_count, .message, .popupWrapper, .poll_question h4, .reputation,
+.rounded {
+	border-radius: 6px;
+	-moz-border-radius: 6px;
+	-webkit-border-radius: 6px;
+}
+
+/* Center */
+.short {
+	text-align: center;
+}
+
+/* Description */
+.desc, p.posted_info, .warn_panel strong {
+	font-size: 0.9em;
+	color: #757575;
+}
+
+/* Cancel */
+.cancel {
+	color: #ad2930;
+	font-size: 0.9em;
+	font-weight: bold;
+}
+	
+/* Maintitle */
+body .maintitle {
+	font-size: 12px;
+	font-weight: normal;
+	padding: 0px !important;
+	margin: 0 !important;
+	overflow: hidden;
+}
+
+/* Photo */
+.photo {
+	border: 1px solid #525252;
+}
+
+/* Moderation */
+em.moderated {
+	background: transparent;
+	font-size: 0.8em;
+	font-weight: bold;
+	margin-top: 8px;
+	display: block;
+	clear: both;
+}
+
+/* Positive/Negative */
+.positive {
+	color: #6f8f52;
+}
+.negative {
+	color: #c7172b;
+}
+
+/* Clickable */
+.clickable {
+	cursor: pointer;
+}
+
+/* Clear */
+.clear {
+	clear: both;
+}
+
+	.clearfix, .stats_list {
+		overflow: hidden;
+	}
+
+/* Block wrap */
+.block_wrap {
+	padding: 5px 0;
+	margin-bottom: 10px;
+}
+
+
+
+/* White links */
+#admin_bar a, #stat_links a,
+#primary_nav ul li.active, #primary_nav ul li a:hover, #primary_nav ul li.active a,
+#user_navigation.not_logged_in, #user_navigation.not_logged_in a,
+#user_navigation #user_link, #user_navigation #new_msg_count,
+#user_navigation ul, #user_navigation ul#user_link_menucontent,
+#search .submit_input, .message.user_status #update_status,
+table.ipb_table th a, .topic_buttons li a, .topic_buttons li span,
+.message.user_status #update_status, .tab_bar li.active, .tab_bar li.active a,
+.members li.positive a, .members li.negative a, #footer_utilities a, a.input_submit:hover {
+	color: #fff;
+	text-decoration: none;	
+}
+
+/* Search highlighting */
+.searchlite
+{
+	background-color: yellow;
+	color: red;
+	font-size:14px;
+}
+
+/* Users posting */
+.activeuserposting {
+	font-style: italic;
+}
+	
+/************************************************************************/
+/* COLUMN WIDTHS FOR TABLES */
+.col_f_icon, .col_f_picon,
+.col_m_status, .col_r_icon {
+	width: 3%;
+}
+
+.col_c_icon
+{
+	width:53px;
+}
+
+.col_m_replies
+{
+	width: 5%;
+}
+.col_m_to, .col_m_from {
+	width:15%;
+}
+.col_f_topic, .col_m_subject {
+	width: 49%;
+}
+.col_f_views, .col_f_starter,
+.col_r_total, .col_r_comments {
+	width: 10%;
+}
+.col_f_post, .col_m_date,
+.col_r_updated, .col_r_section {
+	width: 18%;
+}
+.col_c_stats {
+	width: 15%;
+}
+.col_c_post {
+	width: 30%;
+}
+.col_c_forum {
+	width: 55%;
+}
+.col_mod, .col_f_mod, .col_r_mod {
+	width: 3%;
+}
+.col_r_title {
+	width: 26%;
+}
+
+/************************************************************************/
+/* TABLE STYLES */
+
+table.ipb_table {
+	background: transparent;
+	color: #C7C7C7;
+	font-size: 11px;
+	line-height: 135%;
+	/*table-layout: fixed;*/
+}
+	
+	table.ipb_table a {
+		text-decoration: none;
+	}
+	
+		table.ipb_table a:hover,
+		body table.ipb_table th a {
+			text-decoration: underline;
+		}
+		
+	table.ipb_table caption span.desc {
+		font-size: 0.6em;
+	}
+		
+	table.ipb_table h4,
+	table.ipb_table .topic_title {
+		font-size: 1.1em;
+		font-weight: normal;
+		display: inline;
+	}
+	
+	table.ipb_table tr td {
+		/*border-bottom: 1px solid #d8e1ea;*/
+		padding: 10px 8px 8px 8px;
+		background:#242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_sub.gif) repeat-x scroll left bottom;
+                border: 1px solid #050505;
+	}
+	
+		table.ipb_table tr .stats {
+			text-align: right;
+			white-space: nowrap;
+		}
+
+		body table.ipb_table tr td p {
+			font-size: 0.9em;
+		}
+		
+	table.ipb_table th,
+	div#current_calendar ol#week_view li.month_bar {
+		font-size: 0.85em;
+		font-weight: bold;
+		padding: 6px;
+	}
+	
+	table.ipb_table ol.subforums {
+		padding-top: 6px;
+		margin-top: 5px;
+	}
+		
+		table.ipb_table ol.subforums li {
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/bullet_black.png) no-repeat 3px 4px;
+			color: #1d3652;
+			font-size: 0.85em;
+			padding: 0 4px 0 15px;			
+			float: left;
+		}
+		
+		table.ipb_table ol.subforums li.newposts {
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/bullet_green.png) no-repeat 0px 0px;
+			color: #1d3652;
+			font-size: 0.85em;
+			padding: 0 4px 0 16px;			
+			float: left;
+		}
+		
+	table.ipb_table tr.announcement td {
+		font-weight: bold;
+		font-size: 1.1em;
+	}
+	
+	table.ipb_table tr.subhead th {
+		font-weight: bold;
+		font-size: 1.1em;
+		padding: 8px;
+	}
+	
+	table.ipb_table ul li {
+		font-size: 0.95em;
+	}
+	
+/************************************************************************/
+/* FORM STYLES */
+
+body#ipboard_body fieldset.submit,
+body#ipboard_body p.submit {
+	padding: 15px 6px 15px 6px;
+	text-align: center;
+}
+
+body#ipboard_body fieldset.submit .left-align {
+	text-align: left;
+}
+
+.input_text {
+	background: #fff url(http://www.world-garage.com/public/style_images/battlegear/input_text.png) repeat-x;
+	font-size: 0.9em;
+	font-family: arial, verdana, tahoma, sans-serif;
+	border: 1px solid #9f9f9f;
+	padding: 2px;
+}
+
+	.input_text.error {
+		background-color: #f3dddd;
+	}
+	.input_text.accept {
+		background-color: #f1f6ec;
+	}
+
+.input_text.email,
+.input_text.password {
+	width: 18em;
+}
+
+.input_submit {
+	font-weight: bold;
+	font-size: 0.85em;
+	text-decoration: none;
+	border-width: 1px;
+	border-style: solid;
+	padding: 3px 7px;
+	cursor: pointer;
+}
+	
+	.input_submit.alt {
+		text-decoration: none;
+	}		
+
+p.field {
+	padding: 15px;
+}
+
+li.field {
+	padding: 5px;
+	margin-left: 27px;
+}
+
+	li.field label,
+	li.field span.desc {
+		display: block;
+	}
+	
+li.field.error {
+	color: #244590;
+}
+
+	li.field.error label {
+		font-weight: bold;
+	}
+
+li.field.checkbox, li.field.cbox {
+	margin-left: 0;
+}
+
+li.field.checkbox .input_check,
+li.field.checkbox .input_radio,
+li.field.cbox .input_check,
+li.field.cbox .input_radio {
+	margin-right: 10px;
+	vertical-align: middle;
+}
+
+	li.field.checkbox label,
+	li.field.cbox label {
+		width: auto;
+		float: none;
+		display: inline;
+	}
+	
+	li.field.checkbox p,
+	li.field.cbox p {
+		position: relative;
+		left: 245px;
+		display: block;
+	}
+
+	li.field.checkbox span.desc,
+	li.field.cbox span.desc {
+		padding-left: 27px;
+		margin-left: auto;
+		display: block;
+	}
+	
+/************************************************************************/
+/* MESSAGE STYLES */
+
+.message {
+	background: #373737 url(http://www.world-garage.com/public/style_images/battlegear/information.png) no-repeat 8px 10px;
+	padding: 10px 10px 10px 30px;
+	border: 1px solid #050505;
+	color: #fff;
+	line-height: 150%;
+}
+
+	.message h3 {
+		padding: 0;
+		color: #323232;
+	}
+	
+	.message.error {
+		background-color: #f3dddd;
+		background-image: url(http://www.world-garage.com/public/style_images/battlegear/exclamation.png);
+		border-color: #deb7b7;
+		color: #281b1b;
+		font-size: 1.1em;
+	}
+	
+	.message.error.usercp {
+		background-image: none;
+		padding: 4px;
+		float: right;
+	}
+	
+	.message.unspecific {
+		background-color: #f3f3f3;
+		border-color: #d4d4d4;
+		color: #515151;
+		margin: 0 0 10px 0;
+		clear: both;
+	}
+	
+	.message.user_status {
+		background: #000;
+		color: #fff;
+		font-size: 1em;
+		border: 1px solid #525252;
+		padding: 5px 5px 5px 15px;
+		margin-bottom: 10px;
+	}
+	
+		.message.user_status.in_profile {
+			font-size: 1.2em;
+			position: relative;
+			padding-left: 15px;
+			overflow: auto;
+		}
+		
+	.message.user_status #update_status {
+		background: #244590;
+		font-size: 0.8em;
+		font-weight: bold;
+		padding: 3px 8px;
+		margin-left: 10px;
+	}
+	
+	.message.user_status .cancel {
+		font-size: 0.75em;
+	}
+	
+/************************************************************************/
+/* MENU & POPUP STYLES */
+
+.ipbmenu_content, .ipb_autocomplete {
+	font-size: 0.9em;
+	min-width: 85px;
+	padding: 5px;
+	z-index: 2000;
+}
+	
+	.ipbmenu_content li, .ipb_autocomplete li {
+		padding: 5px;
+	}
+	
+	.ipbmenu_content li:last-child {
+		border-bottom: 0;
+		padding-bottom: 0px;
+	}
+	
+	.ipbmenu_content li:first-child {
+		padding-top: 0px;
+	}
+	
+	.ipbmenu_content a {
+		text-decoration: none;
+	}
+
+.popupWrapper {
+	background: url(http://www.world-garage.com/public/style_images/battlegear/trans_bg.png);
+	color: #fff;
+}
+
+	.popupInner {
+		background: #525252;
+		color: #fff;
+		border: 3px solid #525252;
+		-moz-border-radius: 4px;
+		-webkit-border-radius: 4px;
+		margin: 6px;
+		width: 500px;
+		overflow: auto;
+	}
+	
+		.popupInner h3 {
+			background-color: #000;
+			font-size: 1em;
+			border: 0;
+			padding-left: 24px;
+		}
+		
+.popupClose {
+	position: absolute;
+	left: 12px;
+	top: 12px;
+}
+
+.popup_footer {
+	padding: 15px;
+	position: absolute;
+	bottom: 0px;
+	right: 0px;
+}
+
+.popup_body {
+	padding: 10px;
+}
+
+.stem {
+	width: 31px;
+	height: 16px;
+	position: absolute;
+}
+
+	.stem.topleft {
+		background-image: url(http://www.world-garage.com/public/style_images/battlegear/stems/topleft.png);
+	}
+	.stem.topright {
+		background-image: url(http://www.world-garage.com/public/style_images/battlegear/stems/topright.png);
+	}
+	.stem.bottomleft {
+		background-image: url(http://www.world-garage.com/public/style_images/battlegear/stems/bottomleft.png);
+	}
+	.stem.bottomright {
+		background-image: url(http://www.world-garage.com/public/style_images/battlegear/stems/bottomright.png);
+	}
+	
+.modal {
+	background-color: #3e3e3e;
+}
+
+.userpopup {
+	padding-bottom: 25px;
+	overflow: hidden;
+	position: relative;
+}
+
+	.userpopup .info {
+		position: relative;
+	}
+	
+	.userpopup h3 {
+		font-size: 1.2em;
+	}
+	
+	.userpopup > div {
+		padding: 8px;
+	}
+	
+	.userpopup {
+		font-size: 0.9em;
+	}
+	
+		.userpopup dl {
+			border-bottom: 1px solid #525252;
+			padding-bottom: 10px;
+			margin-bottom: 4px;
+		}
+		
+	.userpopup .photo {
+		top: 0px;
+		right: 0px;
+		position: absolute;
+	}
+	
+	.userpopup .user_controls {
+		left: 10px;
+		position: absolute;
+	}
+	
+	.userpopup .reputation {
+		right: 4px;
+		position: absolute;
+	}
+	
+.info dt {
+	float: left;
+	font-weight: bold;
+	padding: 3px 6px;
+	clear: both;
+	width: 30%;
+}
+
+.info dd {
+	padding: 3px 6px;
+	width: 60%;
+	margin-left: 35%;
+        color: #fff;
+}
+
+/************************************************************************/
+/* TOPIC/POST BUTTONS STYLES */
+
+.topic_controls {
+	min-height: 30px;
+}
+
+.topic_buttons li {
+	background: transparent url(http://www.world-garage.com/public/style_images/battlegear/topic_button_left.png) no-repeat top left;
+	padding: 0;
+	margin: 0px 10px 10px 0px;
+	float: right;
+}
+	
+	.topic_buttons li a,
+	.topic_buttons li span {
+		font-size: 0.9em;
+		display: block;
+		margin: auto 0px auto 30px;
+		-moz-outline: 0;
+	}
+	
+	.topic_buttons li span {
+		padding: 8px 12px 7px 3px;
+	}
+	
+	.topic_buttons li a {
+		background: transparent url(http://www.world-garage.com/public/style_images/battlegear/topic_button_right.png) no-repeat top right;
+		padding: 3px 12px 7px 3px;
+	}
+	
+		.topic_buttons li a img,
+		.topic_buttons li span img {
+			margin: -1px 5px 1px 0;
+		}
+		
+		.topic_buttons li a img.arrow { margin-right: -3px; }
+	
+	.topic_buttons li:hover {
+		background: transparent url(http://www.world-garage.com/public/style_images/battlegear/topic_button_left_hover.png) no-repeat top left;
+	}
+		.topic_buttons li:hover a {
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/topic_button_right_hover.png) no-repeat top right;
+		}	
+	.topic_buttons li.disabled {
+		background: transparent url(http://www.world-garage.com/public/style_images/battlegear/topic_button_left_disabled.png) no-repeat top left;
+	}
+		.topic_buttons li.disabled span {
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/topic_button_right_disabled.png) no-repeat top right;
+			color: #8f8e8e;
+		}	
+	.topic_buttons li.closed {
+		background: transparent url(http://www.world-garage.com/public/style_images/battlegear/topic_button_left_closed.png) no-repeat top left;
+	}
+		.topic_buttons li.closed span,
+		.topic_buttons li.closed a {
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/topic_button_right_closed.png) no-repeat top right;
+		}
+	
+ul.post_controls {
+	background-image: transparent;
+	background-repeat: repeat-x;
+	background-position: 50%;
+	font-size: 0.8em;
+	text-align: right;
+	padding: 6px 10px 28px 6px;
+	clear: both;
+}
+
+		ul.post_controls li {
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/post_button_left.png) no-repeat top left;
+			padding: 0;
+	                margin: 0 10px;
+			float: right;
+		}
+
+			ul.post_controls li.report,
+			ul.post_controls li.top,
+			ul.post_controls.left li {
+				float: left;
+			}
+
+		ul.post_controls a {	
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/post_button_right.png) no-repeat top right;
+			color: #fff;
+			text-decoration: none;
+			padding: 3px 9px 3px 4px;
+			margin-left: 30px;
+			display: block;
+		}
+
+		ul.post_controls a img {
+			margin-top: -2px;
+		}
+
+		ul.post_controls a:hover {
+			color: #fff;
+		}
+
+		/* Selected button */
+		ul.post_controls li.selected {
+			background: transparent url(http://www.world-garage.com/public/style_images/battlegear/post_button_left_selected.png) no-repeat top left;
+		}
+
+			ul.post_controls li.selected a {
+				background: transparent url(http://www.world-garage.com/public/style_images/battlegear/post_button_right_selected.png) no-repeat top right;
+				color: #fff;
+			}
+
+body .topic_buttons li a:hover,
+body ul.post_controls a:hover {
+	text-decoration: none;
+}
+
+/************************************************************************/
+/* PAGINATION STYLES */
+
+span.pagination.no_pages {
+	color: #acacac;
+	font-size: 0.9em;
+	padding: 10px;	
+	height: 15px;
+	display: block;
+}
+
+	ul.pagination.top {
+		padding: 0 0 5px 0;
+		margin-bottom: 15px;
+		height: 18px;
+	}
+
+	ul.pagination.bottom {
+		padding: 5px 0 0 0;
+		margin-top: 15px;
+		height: 18px;
+	}
+
+ul.pagination a,
+ul.pagination li.active, 
+ul.pagination li.pagejump,
+ul.pagination li.total {
+	text-decoration: none;
+	padding: 1px 4px;
+	display: block;
+}
+
+ul.pagination li {
+	background: #525252;
+	font-size: 0.9em;
+	border: 1px solid #373737;	
+	margin: 0 2px 0 2px;
+	float: left;
+}
+
+	ul.pagination li.total,
+	ul.pagination li.active {
+		background: none;
+		border: 0;
+		margin-left: 0px;
+	}
+
+	ul.pagination li.active {
+		color: #528f6c;
+		font-size: 1em;
+		font-weight: bold;
+	}
+
+ul.mini_pagination {
+	font-size: 0.75em;
+	display: inline;
+	margin-left: 7px;
+}
+
+	ul.mini_pagination li a {
+		border: 1px solid #373737;
+		padding: 1px 3px;
+	}
+
+	ul.mini_pagination li {
+		display: inline;
+		margin: 0px 2px;
+	}
+
+/************************************************************************/
+/* MODERATION & FILTER STYLES */
+
+.moderation_bar {
+	text-align: right;
+	padding: 6px 35px 6px 10px;
+	margin: 10px 0 0 0;
+}
+
+	.moderation_bar.with_action {
+		background-image: url(http://www.world-garage.com/public/style_images/battlegear/topic_mod_arrow.png);
+		background-repeat: no-repeat;
+		background-position: right center;
+	}
+	
+#topic_mod_2 {
+	border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
+	-moz-border-radius-topleft: 0px;
+	-moz-border-radius-topright: 0px;
+	-webkit-border-top-left-radius: 0px;
+	-webkit-border-top-right-radius: 0px;
+	padding-top: 10px;
+	margin-top: -10px;
+}
+
+#topic_mod p {
+	padding: 7px;
+	font-size: 0.9em;
+}
+
+#topic_mod #forum_mod_options_menucontent {
+	text-align: left;
+}
+
+.filter_bar {
+	font-size: 0.8em;
+	text-align: center;
+	margin: 6px 0 0 0;
+	padding: 6px;
+}
+
+	.filter_bar select {
+		margin-right: 10px;
+	}
+	
+	.filter_bar span.clickable {
+		display: block;
+	}
+	
+/************************************************************************/
+/* TAB BAR STYLES */
+
+.tab_bar {
+	font-size: 0.9em;
+	border-radius: 6px 6px 0 0;
+	-moz-border-radius: 6px 6px 0 0;
+	-webkit-border-top-left-radius: 6px;
+	-webkit-border-top-right-radius: 6px;
+	padding: 7px 15px 25px 15px;
+}
+
+	.tab_bar.no_title {
+		background: url(http://www.world-garage.com/public/style_images/battlegear/th_bg.png);
+		background-repeat: repeat-x;
+		background-position: bottom;
+		padding: 7px 15px 56px 15px;
+	}
+		
+		.tab_bar.no_title.mini {
+			background: transparent;
+			padding: 7px 15px 25px 15px;
+		}
+		
+	.tab_bar li {
+		float: left;
+		padding: 2px 10px;
+	}
+
+		.tab_bar li a {
+			color: #fff;
+			text-decoration: none;
+		}
+		
+		.tab_bar li.active {
+			font-weight: bold;
+			font-size: 1.1em;
+			border-radius: 4px 4px 0 0;
+			-moz-border-radius: 4px 4px 0 0;
+			-webkit-border-top-left-radius: 4px;
+			-webkit-border-top-right-radius: 4px;
+			padding: 7px 10px;
+			margin: -2px 10px 0 10px;
+		}
+		
+.tab_filters {
+	padding: 0 10px;
+}
+
+	.tab_filters ul {
+		padding-top: 10px;
+	}
+
+	.tab_filters a {
+		color: #fff;
+		text-decoration: none;
+		font-weight: normal;
+	}
+
+	.tab_filters li {
+		color: #fff;
+		padding: 0 4px;
+	}
+
+		.tab_filters li.active,
+		.tab_filters li.active a {
+			font-weight: bold;
+			color: #fff;
+		}
+		
+/************************************************************************/
+/* AUTHOR INFO (& RELATED) STYLES */
+
+.author_info {
+	text-align: left;	
+	font-size: 0.9em;
+	border-right: 1px dotted #525252;
+	margin: 15px -5px 10px 0px;
+	width: 225px;
+	float: left;
+}
+
+	.author_info.no_rep {
+		margin-bottom: 15px;
+	}
+	
+	.author_info li.avatar, .author_info li.group_icon, .author_info li.title {
+		text-align: center;
+	}
+	
+	.author_info ul.user_fields li {
+		clear: both;
+		font-size: 0.9em;
+		color: #fff;
+		padding-bottom: 2px;
+		overflow: hidden;
+	}
+	
+	.author_info ul.user_fields {
+		clear: both;
+	}
+	
+	.author_info ul.user_fields li span.ft,
+	.author_info ul.user_fields li span.fc {
+		display: block;
+		float: left;
+	}
+	
+	.author_info ul.user_fields li span.ft {
+		width: 38%;
+		text-align: right;
+		font-weight: bold;
+		padding: 0 0 0 8px;
+	}
+	
+	.author_info ul.user_fields li span.fc {
+		padding: 0 8px 0 8px;
+		max-width: 50%;
+		word-wrap: break-word;
+	}
+	
+	/*.author_info dl {
+		font-size: 0.9em;
+		margin: 8px 8px 15px 8px;
+	}
+	
+	.author_info dt,
+	.author_info dd {
+		display: inline-block;
+		color: #fff;
+		vertical-align: top;
+	}
+	
+	.author_info dt {
+		font-weight: bold;	
+		text-align: right;
+		clear: both;
+	}
+	
+	.author_info dd {
+		text-align: left;
+		background: red;
+	}*/
+	
+	.author_info .title {
+		margin-top: 4px;
+	}	
+	
+.user_controls {
+	text-align: center;
+	margin: 6px 0;
+}
+
+	.user_controls li {
+		margin: 0 2px;
+		display: inline;
+	}
+		
+		.user_controls li a {
+			display: inline-block;
+			background-color: #000;
+			border-radius: 4px;
+			-moz-border-radius: 4px;
+			-webkit-border-radius: 4px;
+			padding: 3px;
+			color: #fff;
+		}
+	
+.warn_panel {
+	text-align: left;
+	padding: 6px;
+	margin: 0 10px;
+}
+	.warn_panel .warn_link {
+		padding-left: 10%;
+		text-decoration: none;
+	}
+
+	.warn_panel .warn_edit {
+		float: right;
+	}
+
+	.warn_panel .warn_edit.up {
+		margin-right: 10%;
+	}
+	
+.rating_mode.user_warn {
+	margin: 0 auto;
+	width: 80%;
+	font-size: 0.9em;
+}
+
+	.rating_mode .warn_edit.down {
+		float: none;
+		margin-right: 3px;
+	}
+	
+	.rating_mode .warn_edit.up {
+		float: none;
+		margin-left: 2px;
+	}
+
+	
+/************************************************************************/
+/* BOARD INDEX STYLES */
+
+a.toggle {	
+	background: url(http://www.world-garage.com/public/style_images/battlegear/style/maintitle_col.gif) no-repeat;
+	text-indent: -3000em;
+        position:relative;
+        left:10px;
+        bottom: 8px;
+	width: 43px;
+	height: 100%;
+	display: block;
+	-moz-outline: 0;
+}
+
+#latest_news {
+	color: #1d3652;
+	font-size: 0.9em;
+	border: 1px solid #d5dde5;
+	padding: 10px;
+	margin: 0 4px 6px;
+}
+
+	#latest_news a {
+		text-decoration: none;
+	}
+
+div#categories {
+	width: 76%;
+}
+
+	div#categories.no_sidebar {
+		width: 100%;
+		float: none;
+	}
+
+#index_stats {
+	padding-bottom: 25px;
+	margin-bottom: 20px;
+	margin-top: 4px;
+	width: 22%;
+}
+
+.sidebar_toggle {
+	text-align: right;	
+	padding: 0px 3px;
+	height: 20px;
+	right: 29px;
+	position: absolute;
+	-moz-outline: 0;
+}
+
+	#open_sidebar.sidebar_toggle {
+		right: 29px;
+		-moz-border-radius-top-right: 0;
+		-moz-border-radius-bottom-right: 0;
+		-webkit-border-top-right-radius: 0;
+		-webkit-border-bottom-right-radius: 0;
+	}
+	
+	#open_sidebar, #close_sidebar {
+		outline: none;
+	}
+
+.category_block h3.collapsed {
+	border-bottom: 0px solid #b91e1e;
+}
+
+	.category_block h3.collapsed a.toggle {
+		background-image: url(http://www.world-garage.com/public/style_images/battlegear/style/maintitle_exp.gif);
+		/*padding-bottom: 6px;*/
+	}
+
+
+.index_stats_collapse
+{
+	text-indent: -3000em;
+	padding-bottom: 2px;
+	width: 15px;
+	height: 15px;
+	display: block;
+	float: right;
+	-moz-outline: 0;
+}
+
+.index_stats_collapse.open
+{
+	background-image: url(http://www.world-garage.com/public/style_images/battlegear/cat_minimize_small.png);
+	opacity:0.6;
+}
+
+.index_stats_collapse.close
+{
+	background-image: url(http://www.world-garage.com/public/style_images/battlegear/cat_maximize_small.png);
+	opacity:0.6;
+}
+
+.statistics {	
+	padding: 15px;
+	margin: 10px 0px 0 0px;
+	min-height: 160px;
+}
+
+	.statistics h2 {
+		font-size: 1.1em;
+		font-weight: bold;
+	}
+		
+		.statistics h2 span {
+			font-size: 0.8em;
+			font-weight: normal;
+			color: #606060;
+		}
+		
+	.statistics #active_users, .statistics #forum_active_users {
+		border-top: 0;
+		padding-top: 0;
+	}
+	
+	body #topic_stats.statistics {
+		min-height: 50px;
+	}
+
+body .stats_list {
+	border-top: 1px dotted #525252;
+	margin-bottom: 10px;
+	padding: 10px 5px 0 0;
+	float: left;
+	width: 60%;
+	line-height: 140%;
+	overflow: hidden;
+}
+
+	.stats_list li,
+	.active_users li {
+		float: left;
+		font-size: 0.9em;
+		padding: 0 5px 0 0;
+		margin-top: 4px;
+	}
+	
+	.stats_list ul, .stats_list p {
+		margin-left: 15px;
+	}
+	
+	.stats_list span.desc {
+		font-weight: normal;
+	}
+	
+.active_users span.name {
+	font-size: 0.9em;
+	padding: 0 5px 0 0;
+	margin-top: 4px;
+}
+
+.active_users p {
+	margin-left: 15px;
+}
+
+#stats {
+	border-left: 1px solid #525252;
+	padding-left: 20px;
+	width: 33%;
+	float: right;
+}
+	#stats dl {
+		margin-left: 10px;
+	}
+	
+	#stats dt,
+	#stats dd {
+		border-top: 1px dotted #525252;
+		font-size: 0.85em;
+		padding: 6px 2px;
+		float: left;
+		width: 45%;
+	}
+	
+	#stats dt {
+		font-weight: bold;
+		clear: both;
+	}
+	
+	#stats .extra {
+		color: #a2a2a2;
+		font-size: 0.9em;
+	}
+	
+#stat_links {	
+	color: #fff;
+	font-size: 0.85em;
+	text-align: center !important;
+	margin-top: 25px;
+}
+
+	#stat_links li {
+		padding: 2px 6px;
+	}
+
+.friend_list ul li,
+#top_posters li {
+	text-align: center;
+	padding: 8px 0 0 0;
+	margin: 5px 0 0 0;
+	min-width: 80px;
+	height: 70px;
+	float: left;
+}
+
+	.friend_list ul li span.name,
+	#top_posters li span.name {
+		font-size: 0.8em;
+	}
+	
+#hook_watched_items ul li {
+	padding: 8px;
+}
+
+	body#ipboard_body #hook_watched_items fieldset.submit {
+		padding: 8px;
+	}
+
+/************************************************************************/
+/* FORUM VIEW (& RELATED) STYLES */
+
+.topic_preview,
+ul.topic_moderation {
+	margin-top: -2px;
+	z-index: 300;
+}
+	ul.topic_moderation li {
+		float: left;
+	}
+	
+	.topic_preview a,
+	ul.topic_moderation li a {
+		padding: 0 3px;
+		display: block;
+		float: left;
+	}
+
+span.mini_rate {
+	margin-right: 12px;
+	display: inline-block;
+}
+
+img.mini_rate {
+	margin-right: -5px;
+}
+
+.topic_prefix {
+	font-size: 0.8em;
+	font-weight: bold;
+	border-radius: 3px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	padding: 0px 4px;	
+	float: left;
+	display: block;
+}
+
+#forum_legend {
+	width: 39%;
+}
+
+	#forum_legend dl {
+		font-size: 0.9em;
+		margin-top: 15px;
+	}
+
+		#forum_legend dt,
+		#forum_legend dd {
+			font-size: 0.9em;
+			border-top: 1px solid #525252;
+			padding: 6px 2px;
+			height: 20px;
+			float: left;
+		}
+
+		#forum_legend dt {
+			text-align: center;
+			width: 9%;
+		}
+
+		#forum_legend dd {
+			width: 38%;
+			max-width: 200px;
+		}
+
+.message.forum_rules {
+	margin-bottom: 20px;
+}
+
+.rules {
+	line-height: 150%;
+}
+
+#forum_table .maintitle .main_forum_title {
+	float: left;
+}
+
+#forum_table .maintitle .desc {
+	float: right;
+}
+
+	#forum_table .maintitle .desc a {
+		color: #d5dde5;
+	}
+
+#filter_form input.input_submit {
+	margin-left: 4px;
+}
+
+.maintitle .desclinks {
+	color: #fff;
+	font-size: 0.6em;
+	padding-top: 4px;
+}
+
+.maintitle .desclinks a {
+	text-decoration: none;
+}
+
+/************************************************************************/
+/* TOPIC VIEW (& RELATED) STYLES */
+
+ul.topic_jump {
+	font-size: 0.8em;
+	padding-top: 4px;
+	margin: 0px auto 15px auto;
+}
+
+ul.topic_jump li {
+	padding: 1px 7px;
+	float: left;
+}
+	ul.topic_jump li a {
+		text-decoration: none;
+	}
+
+	ul.topic_jump li.previous {
+		border-right: 1px solid #8f8f8f;
+	}
+
+	ul.topic_jump li.next {
+		border-left: 1px solid #8f8f8f;
+	}
+	
+/*#ipboard_body .post_block h3,*/
+.poll h3 {
+	background-color: #000;
+}
+
+body .ip {
+	color: #244590;
+	font-style: italic;
+	font-weight: normal;
+	font-size: 11px;
+	padding-top: 4px;
+	margin-right: 10px;
+	margin-left: 15px;
+}
+
+span.post_id {
+	font-size: 11px;	
+	font-weight: normal;
+	padding-top: 4px;
+	display: block;
+	float: right;
+}
+
+input.post_mod {
+	float: right;
+	margin: 0px 6px 0 15px;
+}
+
+.signature {
+	color: #8e8e8e;
+	font-size: 11px;
+	border-top: 1px dotted #525252;
+	padding: 8px;
+	margin: 10px 10px 0 6px;
+}
+
+	.signature a {
+		text-decoration: underline;
+	}
+
+.post_block {
+	margin: 0 0 1px 0;
+	position: relative;
+}
+
+	.post_block.no_sidebar {
+		background-image: none;
+	}
+	
+	.post_block h3 {
+		padding: 8px;
+	}
+	
+	.post_block address {
+		font-weight: bold;
+	}
+	
+	.post_wrap {
+		top: 0px;
+	}
+	
+	.post_block.topic_summary h3 {
+		padding: 4px;
+	}
+	
+	.post_block.topic_summary .posted_info {
+		margin-left: 10px;
+	}
+	
+	.post_block.topic_summary .post_body .post {
+		padding: 3px 10px 15px;
+		margin-top: -15px;
+	}
+	
+	.post_block.with_rep .post_body {
+		margin-bottom: 25px;
+	}
+	
+	
+.post_body {
+	margin-left: 235px;
+	line-height: 100%;
+}
+
+	.post_block.no_sidebar .post_body {
+		margin-left: 0px;
+	}
+	
+	.post_body .post {
+		margin-top: 3px;
+		padding: 10px;
+		line-height: 150%;
+	}
+	
+.post_ignore {	
+	background: #fafbfc;
+	color: #777;
+	font-size: 0.9em;
+	padding: 15px;	
+}
+
+	.post_ignore .reputation {
+		text-align: center;
+		padding: 2px 6px;
+		float: none;
+		display: inline;
+	}
+
+.rep_bar {
+	background: transparent;
+	font-size: 0.8em;
+	border-top-left-radius: 5px;
+	-moz-border-radius-topleft: 5px;
+	-webkit-border-top-left-radius: 5px;
+	padding: 0 10px;
+	right: 0;
+	bottom: 32px;
+	position: absolute;
+}
+	
+/*	.post_block.rep_highlight .rep_bar {
+		max-width: 140px;
+	}*/
+
+	.rep_bar ul {
+		margin-top: 8px;
+		float: left;
+	}
+	
+		.rep_bar ul li {
+			float: left;
+		}
+		
+p.rep_highlight {
+	float: right;
+	display: inline-block;
+	margin: 5px 10px 10px 10px;
+	background: #000;
+	color: #fff;
+	padding: 5px;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	font-size: 0.8em;
+	font-weight: bold;
+	text-align: center;
+}
+
+	p.rep_highlight img {
+		margin-bottom: 4px;
+	}
+	
+p.posted_info {
+	padding: 10px 5px 7px 7px;
+	margin-left: -3px;
+	margin-bottom: -10px;
+}
+
+	p.posted_info strong.event {
+		color: #1c2837;
+		font-size: 1.2em;
+	}
+
+p.edit {
+	background-color: #f3f3f3;
+	color: #515151;
+	font-size: 0.9em;
+	line-height: 120%;
+	padding: 10px;
+	margin-top: 10px;
+}
+
+div.threaded_view ul ul {
+	margin-left: -25px;
+}
+
+div.threaded_view ul li {
+	padding: 0px 0 0px 25px;
+}
+
+	div.threaded_view {
+		line-height: 140%;
+		padding: 5px 0 15px 0;
+	}
+	
+	div.threaded_view .post_title {
+		font-style: italic;
+	}
+
+.topic_share {
+	font-size: 0.9em;
+	padding: 3px;
+	margin-top: 4px;
+}
+
+	.topic_share li {
+		float: left;
+		margin: 0 5px;
+	}
+
+.poll {
+	border-bottom: 6px solid #244590;
+	margin-bottom: 10px;
+}
+
+.poll fieldset {
+	padding: 9px;
+}
+
+.poll_question {
+	padding: 10px;
+	margin: 10px 10px 10px 20px;
+}
+
+	.poll_question h4 {
+		background-color: #373737;
+		margin: 0 -7px;
+		padding: 5px;
+	}
+
+	.poll_question ol {
+		padding: 8px;
+		background-color: #525252;
+	}
+	
+	.poll_question li {
+		font-size: 0.9em;
+		margin: 6px 0;
+	}
+	
+	.poll_question .votes {
+		margin-left: 5px;
+	}
+	
+.snapback { 
+	margin-right: 5px;
+	padding: 1px 0 1px 1px;
+}
+
+.topic .main_topic_title {
+	float: left;
+}
+
+.maintitle .rating {
+	font-size: 11px;
+	margin: 4px 0 0 15px;
+	float: right;
+}
+
+	.maintitle .rating img {
+		margin-top: -2px;
+	}
+	
+/************************************************************************/
+/* POSTING FORM (& RELATED) STYLES */
+
+div.post_form label {
+	text-align: right;
+	padding-right: 15px;
+	width: 275px;
+	float: left;
+	clear: both;
+}
+
+	div.post_form span.desc,
+	fieldset#poll_wrap span.desc {
+		margin-left: 290px;
+		display: block;
+		clear: both;
+	}
+
+	div.post_form .checkbox input.input_check,
+	#mod_form .checkbox input.input_check {
+		margin-left: 315px;
+	}
+	
+	div.post_form .antispam_img {
+		margin-left: 290px;
+	}
+	
+	div.post_form .captcha .input_text {
+		float: left;
+	}
+	
+	div.post_form fieldset {
+		padding-bottom: 15px;
+                background-color: #000;
+	}
+
+	div.post_form h3 {
+		margin-bottom: 10px;
+	}
+	
+fieldset.with_subhead {
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+
+	fieldset.with_subhead h4 {
+		text-align: right;	
+		margin-top: 6px;
+		width: 300px;
+		float: left;
+	}
+
+	fieldset.with_subhead ul {
+		border-bottom: 1px solid #525252;
+		padding-bottom: 6px;
+		margin: 0 15px 6px 320px;
+	}
+
+	fieldset.with_subhead span.desc,
+	fieldset.with_subhead label {
+		margin: 0;
+		width: auto;
+	}
+
+	fieldset.with_subhead #post_icons {
+		border: 0;
+		margin-left: 326px;
+	}
+
+	fieldset.with_subhead #post_icons li {
+		margin-right: 15px;
+		margin-bottom: 6px;
+		float: left;
+	}
+
+	fieldset.with_subhead .checkbox input.input_check {
+		margin-left: 0px;
+	}
+
+#toggle_post_options {
+	background: transparent url(http://www.world-garage.com/public/style_images/battlegear/add.png) no-repeat;
+	font-size: 0.9em;
+	padding: 2px 0 2px 22px;
+	margin: 15px;
+	display: block;
+}
+
+.post_form #poll_wrap .question {
+	margin-bottom: 10px;
+}
+
+	.post_form #poll_wrap .question .wrap {
+		background-color: #244590;
+		padding: 10px;
+		margin-left: 290px;
+		margin-right: 12px;
+	}
+
+		.post_form #poll_wrap .question .wrap ol {
+			margin-left: 25px;
+			margin-top: 16px;
+			list-style: decimal;
+		}
+			.post_form #poll_wrap .question .wrap ol li {
+				margin: 5px;
+			}
+
+	.post_form #poll_wrap .question .wrap input.input_check,
+	.post_form #poll_wrap .question .wrap label,
+	.post_form #poll_wrap .question .wrap span.desc {
+		text-align: left;
+		margin-left: 0;
+		display: inline;
+		width: auto;
+		clear: none;
+		float: none;
+	}
+	
+	.post_form #poll_wrap .question ul.post_controls {
+		text-align: left;
+	}
+	
+.post_form .question_title {
+	font-weight: bold;
+}
+
+.post_form #poll_form .topic_buttons {
+	margin-left: 315px;
+}
+
+	.post_form #poll_form .topic_buttons li,
+	.post_form #poll_form .post_controls li {
+		float: left;
+	}
+
+.post_form #poll_form #poll_stats.desc {
+	margin-left: 320px;
+	margin-bottom: 8px;
+}
+
+/************************************************************************/
+/* ATTACHMENT MANAGER (& RELATED) STYLES */
+
+.swfupload {
+	position: absolute;
+	z-index: 1;
+}
+	
+#attachments {
+	margin: 15px;
+}
+
+	#attachments li {
+		background-color: #244590;
+		border: 1px solid #d5dde5;
+		padding: 6px 20px 6px 42px;
+		margin-bottom: 10px;
+		position: relative;
+	}
+	
+		#attachments li p.info {
+			color: #69727b;
+			font-size: 0.8em;
+			width: 300px;
+		}
+	
+		#attachments li .links, #attachments li.error .links, #attachments.traditional .progress_bar {
+			display: none;
+		}
+			
+			#attachments li.complete .links {
+				font-size: 0.9em;
+				margin-right: 15px;
+				right: 0px;
+				top: 12px;
+				display: block;
+				position: absolute;
+			}
+			
+		#attachments li .progress_bar {
+			margin-right: 15px;
+			width: 200px;
+			right: 0px;
+			top: 15px;
+			position: absolute;
+		}
+	
+		#attachments li.complete, #attachments li.in_progress, #attachments li.error {
+			background-repeat: no-repeat;
+			background-position: 12px 12px;
+		}
+	
+		#attachments li.in_progress {
+			background-image: url(http://www.world-garage.com/public/style_images/battlegear/loading.gif);
+		}
+	
+		#attachments li.error {
+			background-image: url(http://www.world-garage.com/public/style_images/battlegear/exclamation.png);
+			background-color: #e8caca;
+			border: 1px solid #ddafaf;
+		}
+		
+			#attachments li.error .info {
+				color: #8f2d2d;
+			}
+	
+		#attachments li.complete {
+			background-image: url(http://www.world-garage.com/public/style_images/battlegear/accept.png);
+		}
+		
+		#attachments li .thumb_img {
+			left: 6px;
+			top: 6px;
+			width: 30px;
+			height: 30px;
+			overflow: hidden;
+			position: absolute;
+		}
+		
+fieldset.attachments .input_submit, fieldset.attachments .swfupload, fieldset.attachments .input_upload {
+	margin-left: 15px;
+}
+
+div.post_form fieldset.attachments span.desc {
+	margin: 0 0 0 15px;
+	display: inline;
+	clear: none;
+}
+
+#attach_wrap {
+	background: #242424;
+        border: 1px solid #525252;
+	padding: 12px;
+	margin-top: 0px;
+}
+
+	#attach_wrap h4 {
+		font-size: 1em;
+		font-weight: bold;
+	}
+	
+	#attach_wrap li {
+		margin: 5px 6px;
+		float: left;
+	}
+		
+		#attach_wrap .desc.info {
+			margin-left: 24px;
+		}
+
+
+/************************************************************************/
+/* COMMENTS (& RELATED) STYLES */
+
+#comment_list {
+	margin-top: 10px;
+}
+
+#comment_innerwrap .no-form {
+	margin-top: 4px;
+}
+
+.comment_wrap .comment {
+	line-height: 150%;
+	padding: 5px;
+	margin: 8px;
+}
+	.comment_wrap {
+		position: relative;
+	}
+
+		.comment_wrap .rep_bar {
+			position: static;
+			margin: -10px -5px -5px 0;
+			
+		}
+	
+	
+	.comment_wrap .comment .photo {
+		float: left;
+		margin: 0 10px 10px 0;
+	}
+	
+	.comment_wrap .comment h4,
+	.comment_wrap .posted_date,
+	.comment_wrap .comment .comment_content {
+		margin-left: 65px;
+	}
+
+	.comment_wrap .posted_date {
+		display: block;
+	}
+	
+	.comment_wrap .comment h4 {
+		font-size: 1.1em;
+		margin-bottom: -3px;
+		clear: none !important;
+	}
+
+		.comment_wrap .comment h4 a {
+			text-decoration: none;
+		}
+	
+	.comment_wrap .comment .comment_content {
+		padding: 10px 5px;
+	}
+
+.comment_options {
+	float: right;
+}
+
+	.comment_options li {
+		font-size: 0.8em;
+		font-weight: bold;
+		margin: 0 5px;
+		float: left;
+	}
+	
+/************************************************************************/
+/* REPUTATION STYLES */
+
+.reputation
+/*.post_block .rep_highlight*/ {
+	font-weight: bold;
+	padding: 3px 8px;
+	margin: 6px;
+	display: block;
+	float: right;
+}
+	
+	.reputation.positive, .members li.positive {
+		background: #6f8f52;
+	}
+	
+	.reputation.negative, .members li.negative {
+		background: #b82929;
+	}
+	
+	.reputation.positive, .reputation.negative {
+		color: #fff;
+	}
+	
+	.reputation.zero {
+		background: #dedede;
+		color: #6e6e6e;
+	}
+	
+/*body .post_block .rep_highlight {	
+	font-size: 1.1em;
+	float: left;
+}*/
+	
+	
+
+/************************************************************************/
+/*  PORTAL STYLES */
+	
+#index_stats.portal
+{
+	margin-top: 0px;
+}
+	
+#portal_articles {
+	width: 76%;
+	margin-right: 2%;
+}
+
+#portal_active_users ul,
+#portal_active_users li {
+	float: left;
+	padding: 3px;
+}
+
+#portal_active_users ul {
+	margin-bottom: 15px;
+}
+
+/************************************************************************/
+/* Status updates */
+
+#status_recent_actions {
+	width: 20%;
+}
+
+.status_profile_page {
+	width: 65%;
+	margin-right: 10px;
+	float: left;
+}
+
+.status_profile_actions
+{
+	width: 30%;
+	padding: 10px;
+	float: left;
+}
+
+.status_action_left
+{
+	margin-left:4px;
+	float: left;
+}
+.status_action_right
+{
+	margin-left: 35px;
+}
+
+#status_standalone_page {
+	width: 76%;
+}
+
+#status_wrapper {
+}
+
+	#status_wrapper .right {
+		padding-bottom: 8px;
+		padding-right: 8px;
+	}
+
+	#status_wrapper p.no-status, .status_profile_actions p.no-status {
+		padding: 10px;
+		text-align: center;
+		font-size: 1.1em;
+	}
+	
+	.status_profile_actions p.no-status {
+		padding: 4px;
+	}
+
+.status_main_wrap {
+	margin-bottom: 20px;	
+	margin: 10px;
+	padding: 15px;
+	background: #242424 url(http://www.world-garage.com/public/style_images/battlegear/style/gradient_row2.gif) repeat-x bottom left;
+	border: 1px solid #050505;
+	-moz-box-shadow: #050505 2px 2px 2px;
+	-webkit-box-shadow: #050505 2px 2px 2px;
+}
+
+	.status_main_wrap a {
+		text-decoration: none;
+	}
+	
+.status_main_photo {
+	float: left;
+}
+
+.status_main_content {
+	margin-left: 65px;
+	word-wrap: break-word;
+}
+
+.status_main_content h4 {
+	font-weight:normal;
+	font-size:1.2em;
+}
+
+.status_main_content h4 .su_links a { font-weight: normal; }
+
+.status_main_content p {
+	padding: 6px 0px 6px 0px;
+}
+
+.status_main_content h4 a {
+	font-weight:bold;
+	text-decoration: none;
+}
+
+.status_mini_wrap {
+	padding: 7px;
+	font-size: 0.95em;
+	margin-top: 2px;
+}
+.status_mini_photo {
+	float: left;
+}
+
+.status_mini_content {
+	margin-left: 35px;
+}
+
+.status_mini_content p {
+	font-size:10px;
+	padding: 4px 0px 4px 0px;
+}
+
+.status_mini_content h5 {
+	font-weight:normal;
+	padding-top: 4px;
+	font-size:1.0em;
+}
+
+.status_mini_content h5 a {
+	font-weight:bold;
+}
+
+.status_textarea {
+	width: 99%;
+}
+
+.status_submit {
+	padding-right: 5px;
+	text-align: right;
+}
+
+.status_replies_many {
+	height: 300px;
+	overflow: auto;
+}
+
+.status_update {
+	background: #2b4f74;
+	color: #fff;
+	padding: 15px 12px;
+}
+	.status_update input
+	{
+		font-size: 1.1em;
+	}
+	
+	.status_update .desc
+	{
+		color: #FFFFFF;
+	}
+	
+	.status_profile_actions div
+	{
+		padding:5px 0px 5px 0px;
+	}
+
+.status_main_content h4 a.su_links { font-weight: normal;}
+
+/* Fiddle with some stuffs for the status hook */
+#statusHook{
+	background: #000;
+	padding: 0px;
+}
+	#statusHook h3 {
+		margin:0px;
+		padding: 5px;
+	}
+	
+	#statusHook .status_main_photo {
+		padding:6px;
+	}
+	
+	#statusHook .status_main_content {
+		margin-left: 0px;
+	}
+	
+	#statusHook .status_main_content h4 {
+		font-size: 0.95em;
+		padding: 2px 6px 0px 6px;
+		margin-left:28px;
+		line-height: 125%;
+	}
+	
+	#statusHook .status_main_content p {
+		padding: 2px 6px 2px 6px;
+		margin-left:28px;
+	}
+	
+	#statusHook .status_update {
+		margin-bottom: 0px;
+		padding: 6px;
+	}
+	
+	#statusHook .status_main_wrap {
+		margin: 0;
+		background-color: #242424;
+		border-bottom:2px solid #050505;
+		padding: 4px;
+		-moz-box-shadow: none;
+		-webkit-box-shadow: none;
+	}
+	
+	#statusHook .status_mini_wrap {
+		background-color: #242424 !important;
+	}
+	
+	#statusHook .status_mini_wrap h5
+	{
+		color: #fff;
+		font-size: 0.9em;
+	}
+	
+	#statusHook .status_mini_content {
+		margin-left: 45px;
+	}
+	#statusHook #statusUpdate,
+	#statusHook #statusSubmit {
+		font-size: 0.9em !important;
+	}
+	
+	#statusUpdate {
+		padding: 2px;
+	}
+	
+	#statusHook .status_feedback {
+		/*border-left: 2px solid #244590;*/
+		margin: 0 -4px -4px 10px;
+	}
+	
+	#statusHook .status_update .desc
+	{
+		color: #606060;
+	}
+	
+	.status_inactive {
+		color: gray;
+	}
+	
+	.status_smallspace {
+		font-size: 1.0em;
+	}
+
+#notificationlog table td a {
+	text-decoration: underline;
+}
+
+#chat-tab-count {
+	background: transparent;
+	font-weight: bold;
+	font-size: 0.8em;
+	padding: 2px 5px;
+	-moz-border-radius: 6px;
+	-webkit-border-radius: 6px;
+	color: #fff;
+	text-decoration: none;
+	z-index: 5000;
+}
+
+/* reduce images in topic pop-up */
+#topicPreview img
+{
+	max-width: 200px;
+	max-height: 200px;
+	clear:both;
+}
+
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: calendar_select*/
+.calendar_date_select {
+  color:white;
+  border:#777 1px solid;
+  display:block;
+  width:195px;
+  z-index: 1000;
+}
+/* this is a fun ie6 hack to get drop downs to stay behind the popup window.  This should always be just underneath .calendar_date_select */
+iframe.ie6_blocker {
+  position: absolute;
+  z-index: 999;
+}
+
+.calendar_date_select thead th {
+  font-weight:bold;
+  background-color: #000;
+  border-top:1px solid #777;
+  border-bottom:2px solid #333;
+  color: white !important;
+}
+
+.calendar_date_select .cds_buttons {
+  text-align:center;
+  padding:5px 0px;
+  background-color: #555;
+}
+
+.calendar_date_select .cds_footer {
+  background-color: black;
+  padding:3px;
+  font-size:12px;
+  text-align:center;
+}
+
+.calendar_date_select table {
+  margin: 0px;
+  padding: 0px;
+}
+
+
+.calendar_date_select .cds_header {
+  background-color: #ccc;
+  border-bottom: 2px solid #aaa;
+  text-align:center;
+}
+
+.calendar_date_select .cds_header span {
+  font-size:15px;
+  color: black;
+  font-weight: bold;
+}
+
+.calendar_date_select select { font-size:11px;}
+
+.calendar_date_select .cds_header a:hover {
+  color: white;
+}
+.calendar_date_select .cds_header a {
+  width:22px;
+  height:20px;
+  text-decoration: none;
+  font-size:14px;
+  color:black !important;
+}
+
+.calendar_date_select .cds_header a.prev {
+  float:left;
+}
+.calendar_date_select .cds_header a.next {
+  float:right;
+}
+.calendar_date_select .cds_header a.close {
+  float:right;
+  display:none;
+}
+
+.calendar_date_select .cds_header select.month {
+  width:90px;
+}
+
+.calendar_date_select .cds_header select.year {
+  width:61px;
+}
+
+.calendar_date_select .cds_buttons a {
+  color: white;
+  font-size: 9px;
+}
+.calendar_date_select td {
+  font-size:12px;
+  width: 24px;
+  height: 21px;
+  text-align:center;
+  vertical-align: middle;
+  background-color: #666666;
+}
+.calendar_date_select td.weekend {
+  background-color: #606060;
+}
+
+.calendar_date_select td div {
+  color: #fff;
+}
+.calendar_date_select td div.other {
+  color: #888;
+}
+.calendar_date_select td.selected div {
+  color:black;
+}
+
+.calendar_date_select tbody td {
+  border-bottom: 1px solid #555;
+}
+.calendar_date_select td.selected {
+  background-color:white;
+}
+
+.calendar_date_select td:hover {
+  background-color:#ccc;
+}
+
+.calendar_date_select td.today {
+  border: 1px dashed #999;
+}
+
+.calendar_date_select td.disabled div {
+  color: #454545;
+}
+
+
+.fieldWithErrors .calendar_date_select {
+  border: 2px solid red;
+}
+	</style>
+	
+
+	<style type="text/css" media="print">
+		/* Inline CSS */
+		
+/* CSS: ipb_print*/
+* {
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+html #content {
+	font-size: 10pt;
+}
+
+ol,ul { list-style:none; }
+
+ul.pagination {
+	margin-left: -35px;
+}
+
+ul.pagination a,
+ul.pagination li.active, 
+ul.pagination li.pagejump,
+ul.pagination li.total {
+	text-decoration: none;
+	padding: 1px 4px 1px 0px;
+	display: block;
+}
+
+ul.pagination li {
+	font-size: 0.9em;	
+	margin: 0 2px 0 2px;
+	float: left;
+}
+
+	ul.pagination li.total,
+	ul.pagination li.active {
+		background: none;
+		border: 0;
+		margin-left: 0px;
+	}
+
+	ul.pagination li.active {
+		color: #000;
+		font-size: 1em;
+		font-weight: bold;
+	}
+	
+	ul.pagination li.pagejump {
+		display: none;
+	}
+
+#admin_bar,
+#header,
+#footer_utilities,
+#utility_links,
+.post_mod,
+.author_info,
+.rep_bar,
+.post_controls,
+.top,
+#content_jump,
+.topic_buttons,
+.topic_options,
+h1,
+.post_id,
+h3 img,
+.ip,
+hr,
+.moderation_bar,
+.topic_jump,
+.topic_share,
+#fast_reply,
+#reputation_filter,
+.statistics,
+.rating,
+.message,
+#debug_wrapper,
+fieldset,
+.signature {
+	display: none;
+}
+
+#breadcrumb {
+	display: block !important;
+}
+	#breadcrumb li {
+		float: left;
+	}
+
+.topic, .hfeed {
+	clear: both;
+}
+
+.post_block {
+	margin-bottom: 10pt;
+	border-top: 2pt solid gray;
+	line-height: 60%; 
+	padding-top: 10px;
+}
+
+.posted_info {
+	color: gray !important;
+	font-size: 8pt !important;
+	text-decoration: none !important;
+	padding-bottom: 3px;
+	float: right;
+	margin-top: -30px;
+}
+
+span.main_topic_title {
+	font-size: 1.7em;
+	padding-left: 2px;
+}
+
+.post_block h3 {
+	display: inline !important;
+	margin: 0px 0px 10px !important;
+	padding: 0px !important;
+	float: left;
+}
+
+.post_block h3 a {
+	color: black !important;
+	text-decoration: none !important;
+	font-style: normal !important;
+}
+
+	.post_block .post_body a:after {
+	    content: " (" attr(href) ") ";
+	}
+
+.post_body {
+	line-height: 100%;
+	margin-top: 15px;
+	clear: both;
+	display: block;
+	padding: 10px;
+	border-top: 1pt solid #d3d3d3;
+}
+
+h1, h2, h3 {
+	font-weight: bold;
+}
+
+#copyright {
+	text-align: center;
+	color: gray;
+	font-size: 9pt;
+}
+
+a img {
+	border: 0px;
+}
+
+abbr.published {
+	text-decoration: none !important;
+	border: 0px;
+}
+	</style>
+	
+
+<!--[if lte IE 7]>
+	<link rel="stylesheet" type="text/css" title='Main' media="screen" href="http://www.world-garage.com/public/style_css/css_6/ipb_ie.css" />
+<![endif]-->
+		<!--<meta http-equiv="X-UA-Compatible" content="IE=7" />-->
+		
+	
+	<meta name="identifier-url" content="http://www.world-garage.com/" />
+	
+
+		<meta property="og:title" content="World Garage"/>
+		<meta property="og:site_name" content="World Garage"/>
+		<meta property="og:image" content="http://www.world-garage.com/public/style_images/battlegear/meta_image.png"/>
+		
+		<script type='text/javascript' src='http://www.world-garage.com/public/min/index.php?ipbv=31007&amp;g=js'></script>
+	
+	<script type='text/javascript' src='http://www.world-garage.com/public/min/index.php?ipbv=31007&amp;charset=UTF-8&amp;f=public/js/ipb.js,public/js/ips.quickpm.js,public/js/ips.hooks.js,public/js/ips.board.js,cache/lang_cache/1/ipb.lang.js' charset='UTF-8'></script>
+	
+		
+			
+			
+			
+			
+				<link rel="canonical" href="http://www.world-garage.com/" />
+			
+		
+	
+
+		
+			
+			
+				<link rel="alternate feed" type="application/rss+xml" title="WG Public Calendar" href="http://www.world-garage.com/index.php?/rss/calendar/1-wg-public-calendar/" />
+			
+			
+			
+		
+
+			
+			
+				<link rel="alternate feed" type="application/rss+xml" title="Other Community Events" href="http://www.world-garage.com/index.php?/rss/calendar/2-other-community-events/" />
+			
+			
+			
+		
+
+			
+			
+				<link rel="alternate feed" type="application/rss+xml" title="World Garage Blogs RSS feed" href="http://www.world-garage.com/index.php?/rss/blog/" />
+			
+			
+			
+		
+	
+
+	
+
+<script type='text/javascript'>
+	var isRTL	= false;
+	var rtlIe	= '';
+	var rtlFull	= '';
+</script>
+
+		
+		<script type='text/javascript'>
+	//<![CDATA[
+		/* ---- URLs ---- */
+		ipb.vars['base_url'] 			= 'http://www.world-garage.com/index.php?s=alexa=204236235245_session&';
+		ipb.vars['board_url']			= 'http://www.world-garage.com';
+		ipb.vars['loading_img'] 		= 'http://www.world-garage.com/public/style_images/battlegear/loading.gif';
+		ipb.vars['active_app']			= 'forums';
+		ipb.vars['upload_url']			= 'http://www.world-garage.com/uploads';
+		/* ---- Member ---- */
+		ipb.vars['member_id']			= parseInt( 0 );
+		ipb.vars['is_supmod']			= parseInt( 0 );
+		ipb.vars['is_admin']			= parseInt( 0 );
+		ipb.vars['secure_hash'] 		= 'bb2fe024f8a71424996db6d9af08c1fc';
+		ipb.vars['session_id']			= 'alexa=204236235245_session';
+		ipb.vars['can_befriend']		= true;
+		ipb.vars['twitter_id']			= 0;
+		ipb.vars['fb_uid']				= 0;
+		/* ---- cookies ----- */
+		ipb.vars['cookie_id'] 			= '';
+		ipb.vars['cookie_domain'] 		= '';
+		ipb.vars['cookie_path']			= '/';
+		/* ---- Rate imgs ---- */
+		ipb.vars['rate_img_on']			= 'http://www.world-garage.com/public/style_images/battlegear/bullet_star.png';
+		ipb.vars['rate_img_off']		= 'http://www.world-garage.com/public/style_images/battlegear/bullet_star_off.png';
+		ipb.vars['rate_img_rated']		= 'http://www.world-garage.com/public/style_images/battlegear/bullet_star_rated.png';
+		/* ---- Uploads ---- */
+		ipb.vars['swfupload_swf']		= 'http://www.world-garage.com/public/js/3rd_party/swfupload/swfupload.swf';
+		ipb.vars['swfupload_enabled']	= true;
+		ipb.vars['use_swf_upload']		= ( '' == 'flash' ) ? true : false;
+		ipb.vars['swfupload_debug']		= false; /* SKINNOTE: Turn off for production */
+		/* ---- other ---- */
+		ipb.vars['live_search_limit'] 	= 4;
+		ipb.vars['highlight_color']		= "#ade57a";
+		ipb.vars['charset']				= "UTF-8";
+		ipb.vars['use_rte']				= 1;
+		ipb.vars['image_resize']		= 1;
+		ipb.vars['image_resize_force']  = 800;
+		ipb.vars['seo_enabled']			= 1;
+		
+		ipb.vars['seo_params']			= {"start":"-","end":"\/","varBlock":"\/page__","varSep":"__"};
+		
+		/* Templates/Language */
+		ipb.templates['ajax_loading'] 	= "<div id='ajax_loading'>" + ipb.lang['loading'] + "</div>";
+		ipb.templates['close_popup']	= "<img src='http://www.world-garage.com/public/style_images/battlegear/close_popup.png' alt='x' />";
+		ipb.templates['rss_shell']		= new Template("<ul id='rss_menu'>#{items}</ul>");
+		ipb.templates['rss_item']		= new Template("<li><a href='#{url}' title='#{title}'>#{title}</a></li>");
+		ipb.templates['resized_img']	= new Template("<span>Resized to #{percent}% (was #{width} x #{height}) - Click image to enlarge</span>");
+		ipb.templates['m_add_friend']	= new Template("<a href='http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=friends&amp;do=add&amp;member_id=#{id}' title='Add as Friend'><img src='http://www.world-garage.com/public/style_images/battlegear/user_add.png' alt='Add as Friend' /></a>");
+		ipb.templates['m_rem_friend']	= new Template("<a href='http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=friends&amp;do=remove&amp;member_id=#{id}' title='Remove Friend'><img src='http://www.world-garage.com/public/style_images/battlegear/user_delete.png' alt='Remove Friend' /></a>");
+		ipb.templates['autocomplete_wrap'] = new Template("<ul id='#{id}' class='ipb_autocomplete' style='width: 250px;'></ul>");
+		ipb.templates['autocomplete_item'] = new Template("<li id='#{id}'><img src='#{img}' alt='' width='#{img_w}' height='#{img_h}' />&nbsp;&nbsp;#{itemvalue}</li>");
+		ipb.templates['page_jump']		= new Template("<div id='#{id}_wrap' class='ipbmenu_content'><h3 class='bar'>Jump to page</h3><input type='text' class='input_text' id='#{id}_input' size='8' /> <input type='submit' value='Go' class='input_submit add_folder' id='#{id}_submit' /></div>");
+	//]]>
+	</script>
+		<script type='text/javascript'>
+			Loader.boot();
+		</script>
+	</head>
+	<body id='ipboard_body'>
+             <div id="body2">
+		<div id='ipbwrapper'>
+			<h1>World Garage: World Garage</h1>
+			<p id='content_jump'><a id='top'></a><a href='#j_content' title='Jump to content' accesskey='m'>Jump to content</a></p>		
+			
+
+<div id='user_navigation' class='not_logged_in'>
+						<a href='http://www.world-garage.com/index.php?app=core&amp;module=global&amp;section=login' title='Sign In &raquo;' id='sign_in' class='rounded'>
+							<span class='left'>Sign In &raquo;</span>
+							<span class='services right'>
+								<img src='http://www.world-garage.com/public/style_images/battlegear/loginmethods/facebook.png' alt='Log in with Facebook' />
+								
+								
+								
+							</span>
+							<br />
+						</a>
+						<span class='links'>
+							New user? 
+							<a href="http://www.world-garage.com/index.php?app=core&amp;module=global&amp;section=register" title='Register Now!' id='register_link'>Register Now!</a>
+							<a href="http://www.world-garage.com/index.php?app=core&amp;module=help" title='View help' rel="help" accesskey='6' class='right'><img src='http://www.world-garage.com/public/style_images/battlegear/help.png' alt='' /> Help</a>
+						</span>                                              
+					</div>
+<br /><br /><br />
+<div style="text-align:left">
+	<div class="nav">
+		<a href="http://www.world-garage.com/index.php?app=ipchat">Chat</a> &nbsp; - &nbsp;
+		<a href="http://www.world-garage.com/index.php?app=ccs&module=pages&section=pages&folder=&id=7">TeamSpeak</a> &nbsp; - &nbsp;
+		<a href="http://www.world-garage.com/index.php?app=ccs&module=pages&section=pages&folder=&id=4">Shop</a> &nbsp; - &nbsp;
+		<a href="http://www.world-garage.com/index.php?app=ccs&module=pages&section=pages&folder=&id=16">Donate</a>
+	</div>
+
+	                          <a class="logo">&nbsp;
+					</a>				
+                                   </div>
+                       <div class="main">
+                <div class="memberbar">
+	<div class="console">
+		<span>Navigation:</span>
+                
+                				                
+		<a href='http://www.world-garage.com/' title='Go to Forums'>Forums</a><a href='http://www.world-garage.com/index.php?app=members&amp;section=view&amp;module=list'      title='Go to Member List'>Members</a>
+		
+		
+		
+
+		
+
+		                <a href='http://www.world-garage.com/index.php?/garage/' title='Go to %sGarage'>Garage</a>
+
+		
+
+		                <a href='http://www.world-garage.com/index.php?app=awards' title='Go to %sAwards'>Awards</a>
+
+		                <a href='http://www.world-garage.com/index.php?/calendar/' title='Go to %sCalendar'>Calendar</a>
+
+		                <a href='http://www.world-garage.com/index.php?app=ipchat' title='Go to %sChat'>Chat</a>
+
+		                <a href='http://www.world-garage.com/index.php?/blogs/' title='Go to %sBlogs'>Blogs</a>
+
+		                <a href='http://www.world-garage.com/index.php?/links/' title='Go to %sLinks'>Links</a>
+
+		                <a href='http://www.world-garage.com/index.php?/news/' title='Go to %sNews'>News</a>
+
+                
+		<a href='http://www.world-garage.com/index.php?app=core&amp;module=search&amp;do=active&amp;search_filter_app[forums]=1' accesskey='2'>View New Content</a>
+	</div>
+</div>
+<div class="banner">
+
+<div id='chat-tab-count-wrap'><span id='chat-tab-count' title=''>9</span></div>
+<script type='text/javascript'>
+// Hide when page starts loading
+if( $('chat-tab-count') )
+{
+	$('chat-tab-count').hide();
+}
+// And then move
+document.observe("dom:loaded", function(){
+	var _thisHtml	= $('nav_app_ipchat').innerHTML;
+	_thisHtml = _thisHtml.replace( /\<\/a\>/ig, '' ) + "&nbsp;&nbsp;" + $('chat-tab-count-wrap').innerHTML + "</a>";
+	$('nav_app_ipchat').update( _thisHtml );
+	$('chat-tab-count-wrap').remove();
+	$('chat-tab-count').show();
+});
+</script>
+	
+</div>
+
+<table id="main-table" cellpadding="0" cellspacing="0" width="100%">
+<tr valign="top">
+
+	<td class="content">
+					<div id='search'>
+						<form action="http://www.world-garage.com/index.php?app=core&amp;module=search&amp;do=search&amp;fromMainBar=1" method="post" id='search-box' >
+	<fieldset>
+		<label for='main_search' class='hide'>Search</label>
+		<span id='search_wrap'>
+			<input type='text' id='main_search' name='search_term' class='text_input' size='17' tabindex='6' />
+			<span class='choice ipbmenu clickable' id='search_options'></span>
+			<ul id='search_options_menucontent' class='boxShadow' style='display: none'>
+				<li class='title'><strong>Search section:</strong></li>
+				
+				
+				
+				<li class='app'><label for='s_forums' title='Forums'><input type='radio' name='search_app' class='input_radio' id='s_forums' value="forums" checked="checked" />Forums</label></li><li class='app'><label for='s_members' title='Members'><input type='radio' name='search_app' class='input_radio' id='s_members' value="members"  />Members</label></li><li class='app'><label for='s_core' title='Help'><input type='radio' name='search_app' class='input_radio' id='s_core' value="core"  />Help Files</label></li>
+					
+				
+
+					
+				
+
+					
+				
+
+					
+				
+
+					
+				
+
+					<li class='app'><label for='s_calendar' title='Calendar'><input type='radio' name='search_app' class='input_radio' id='s_calendar' value="calendar"  />Calendar</label></li>
+				
+
+					
+				
+
+					
+				
+
+					<li class='app'><label for='s_blog' title='Blogs'><input type='radio' name='search_app' class='input_radio' id='s_blog' value="blog"  />Blogs</label></li>
+				
+
+					
+				
+
+					<li class='app'><label for='s_links' title='Links'><input type='radio' name='search_app' class='input_radio' id='s_links' value="links"  />Links</label></li>
+				
+
+					
+				
+			</ul>
+		</span>
+		<input type='submit' class='submit_input clickable' value='Search' />
+		<a href='http://www.world-garage.com/index.php?app=core&amp;module=search&amp;search_in=forums' title='' accesskey='4' rel="search" id='adv_search'>Advanced</a>
+	</fieldset>
+</form>
+<script type='text/javascript'>
+	document.observe("dom:loaded", function(){
+		ipb.global.contextualSearch();
+	});
+</script>
+					</div>                                         
+			
+                                        
+				<div id='navstrip'>
+					<ul id='breadcrumb' class='left'>
+												<li class='first'><a href='http://www.world-garage.com/'>World Garage</a></li>
+							
+											</ul>
+					<ul id='section_links' class='right'>						
+						<li><img src='http://www.world-garage.com/public/style_images/battlegear/feed.png' alt='RSS Feed' id='rss_feed' class='clickable' /></li>
+					</ul>
+				</div>
+
+			</div>
+			<div id='content' class='clear'>
+				<a id='j_content'></a>
+				
+				
+<script type='text/javascript'>
+//<![CDATA[
+	ipb.global.boardMarkers = ({
+		'f_cat_unread': "<img src='http://www.world-garage.com/public/style_images/battlegear/f_cat_read.png' alt='Read category' title='Read category' />",
+		'f_unread': "<img src='http://www.world-garage.com/public/style_images/battlegear/f_read.png' alt='Read forum' title='Read forum' />",
+		'f_pass_unread': "<img src='http://www.world-garage.com/public/style_images/battlegear/f_pass_read.png' alt='Read forum (password protected)' title='Read forum (password protected)' />"
+	});
+	var markerURL = "http://www.world-garage.com/index.php?app=forums&module=ajax&section=markasread&i=1"; // Ajax URL so don't use &amp;
+//]]>
+</script>
+<a href='http://www.world-garage.com/index.php?app=forums&amp;module=extras&amp;section=toggle&amp;secure_key=bb2fe024f8a71424996db6d9af08c1fc' id='close_sidebar'  class='sidebar_toggle rounded' style='display: none'><img src='http://www.world-garage.com/public/style_images/battlegear/sidebar_close.png' alt='Close' /></a>
+	<a href='http://www.world-garage.com/index.php?app=forums&amp;module=extras&amp;section=toggle&amp;secure_key=bb2fe024f8a71424996db6d9af08c1fc' id='open_sidebar' class='sidebar_toggle rounded' ><img src='http://www.world-garage.com/public/style_images/battlegear/sidebar_open.png' alt='Open' /></a>
+<h2 class='hide'>Board Index</h2>
+<div id='board_index' class='clearfix'>
+	<div id='index_stats' class='right clearfix' >
+			<div class='general_box clearfix'>
+	<h3><img src='http://www.world-garage.com/public/style_images/battlegear/date.png' alt='Latest News' /> Latest News</h3>
+	<ul class='hfeed block_list'>
+		
+						
+				<li class='hentry row1 clearfix'>
+					<a href='http://www.world-garage.com/index.php?/news/view-16-the-week-in-review-24012011/'><strong>The Week In Review - 24/01/2011</strong></a><br />
+					<span class='date'>Yesterday, 08:10 PM</span>
+				</li>
+			
+<li><a href='http://www.world-garage.com/index.php?/news/'><b>View other news items.</b></a></li>
+		
+	</ul>
+	
+</div><link rel='stylesheet' type='text/css' title='Main' media='screen' href='http://www.world-garage.com/public/style_css/css_6/ipb_garage.css' />
+
+<div class='general_box clearfix'>
+	<h3><img src='http://www.world-garage.com/public/style_images/battlegear/garage_system/garage.png' alt='Garage' /> Garage Vehicles</h3>
+	<ul class='hfeed block_list'>
+		
+						
+				<li class='hentry row1 clearfix'>
+
+<span class='left' style='margin-right: 10px;'>
+
+<a href='http://www.world-garage.com/index.php?/garage/vehicle/1110-nissan-silvia-s15/' title='View Nissan Silvia (S15)'>
+
+<img src='http://www.world-garage.com/public/style_images/battlegear/garage_system/no_image.png' width='60px' height='40px' alt='No Image' class='garage_thumb' />
+
+</a>
+
+</span>
+
+<a href='http://www.world-garage.com/index.php?/garage/vehicle/1110-nissan-silvia-s15/' title='View Nissan Silvia (S15)'><h4>Nissan Silvia (S15)</h4></a> Owner: 
+<a href='http://www.world-garage.com/index.php?/user/3322-taj/' title='View Profile'>taj</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/3322-taj/' class='__user __id3322' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+</strong><br />
+<span class='date'>Added: Today, 07:24 PM</span>
+
+				</li>
+			
+
+				<li class='hentry row2 altrow clearfix'>
+
+<span class='left' style='margin-right: 10px;'>
+
+<a href='http://www.world-garage.com/index.php?/garage/vehicle/1107-lamborghini-gallardo-lp-560/' title='View Lamborghini Gallardo LP-560'>
+
+<img src='http://www.world-garage.com/uploads/garage_images/image_url-1815-1295942717_thumb.jpg' width='60px' height='40px' alt='nfsw105.jpg' class='garage_thumb' />
+
+</a>
+
+</span>
+
+<a href='http://www.world-garage.com/index.php?/garage/vehicle/1107-lamborghini-gallardo-lp-560/' title='View Lamborghini Gallardo LP-560'><h4>Lamborghini Gallardo LP-560</h4></a> Owner: 
+<a href='http://www.world-garage.com/index.php?/user/1815-yamiap/' title='View Profile'>Yamiap</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1815-yamiap/' class='__user __id1815' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+</strong><br />
+<span class='date'>Added: Today, 08:04 AM</span>
+
+				</li>
+			
+
+				<li class='hentry row1 clearfix'>
+
+<span class='left' style='margin-right: 10px;'>
+
+<a href='http://www.world-garage.com/index.php?/garage/vehicle/1106-chevrolet-corvette-z06/' title='View Chevrolet Corvette Z06'>
+
+<img src='http://www.world-garage.com/uploads/garage_images/image_url-1815-1295942544_thumb.jpg' width='60px' height='40px' alt='nfsw109.jpg' class='garage_thumb' />
+
+</a>
+
+</span>
+
+<a href='http://www.world-garage.com/index.php?/garage/vehicle/1106-chevrolet-corvette-z06/' title='View Chevrolet Corvette Z06'><h4>Chevrolet Corvette Z06</h4></a> Owner: 
+<a href='http://www.world-garage.com/index.php?/user/1815-yamiap/' title='View Profile'>Yamiap</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1815-yamiap/' class='__user __id1815' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+</strong><br />
+<span class='date'>Added: Today, 08:00 AM</span>
+
+				</li>
+			
+<li class='short'><a href='http://www.world-garage.com/index.php?/garage/'><strong>View Garage System</strong></a></li>
+		
+	</ul>
+
+</div><div class='general_box clearfix'>
+		<h3><img src='http://www.world-garage.com/public/style_images/battlegear/comment_new.png' alt='' /> Recent Blog Entries</h3>
+	<ul class='hfeed block_list'  style='padding:0px'>
+		
+				<li class='row1' style='clear:both'>
+					<img src='http://www.world-garage.com/uploads/profile/photo-thumb-117.jpg' width='18' height='25' alt='' class='photo' style='float:left' />
+					<div class='nexttophoto' style='padding:2px 6px 2px 6px;margin-left:30px'>
+						
+						 <a href="http://www.world-garage.com/index.php?/blog/8/entry-317-chop-contest-challenge-14-2011-subaru-impreza-wrx/page__show__newcomment"><img src='http://www.world-garage.com/public/style_images/battlegear/new_post.png' alt='' title='' /></a>&nbsp;
+						
+						<a href="http://www.world-garage.com/index.php?/blog/8/entry-317-chop-contest-challenge-14-2011-subaru-impreza-wrx/">Chop Contest Challenge #14: 2011 Subaru Impreza Wrx</a>
+						<p class='desc'><a href='http://www.world-garage.com/index.php?/blog/8-the-chop-contest-corner/'><strong>The Chop Contest Corner</strong></a> Yesterday, 05:11 PM</p>
+					</div>
+				</li>
+			
+
+				<li class='row2' style='clear:both'>
+					<img src='http://www.world-garage.com/uploads/profile/photo-thumb-117.jpg' width='18' height='25' alt='' class='photo' style='float:left' />
+					<div class='nexttophoto' style='padding:2px 6px 2px 6px;margin-left:30px'>
+						
+						 <a href="http://www.world-garage.com/index.php?/blog/8/entry-316-chop-contest-challenge-13-winner/page__show__newcomment"><img src='http://www.world-garage.com/public/style_images/battlegear/new_post.png' alt='' title='' /></a>&nbsp;
+						
+						<a href="http://www.world-garage.com/index.php?/blog/8/entry-316-chop-contest-challenge-13-winner/">Chop Contest Challenge #13: Winner</a>
+						<p class='desc'><a href='http://www.world-garage.com/index.php?/blog/8-the-chop-contest-corner/'><strong>The Chop Contest Corner</strong></a> Yesterday, 05:05 PM</p>
+					</div>
+				</li>
+			
+
+				<li class='row1' style='clear:both'>
+					<img src='http://profile.ak.fbcdn.net/hprofile-ak-snc4/hs456.snc4/49940_809985023_4946726_q.jpg' width='25' height='25' alt='' class='photo' style='float:left' />
+					<div class='nexttophoto' style='padding:2px 6px 2px 6px;margin-left:30px'>
+						
+						 <a href="http://www.world-garage.com/index.php?/blog/7/entry-315-my-new-car/page__show__newcomment"><img src='http://www.world-garage.com/public/style_images/battlegear/new_post.png' alt='' title='' /></a>&nbsp;
+						
+						<a href="http://www.world-garage.com/index.php?/blog/7/entry-315-my-new-car/">My New Car</a>
+						<p class='desc'><a href='http://www.world-garage.com/index.php?/blog/7-the-fable-of-fasckira/'><strong>The Fable of Fasckira</strong></a> Yesterday, 03:29 PM</p>
+					</div>
+				</li>
+			
+
+				<li class='row2' style='clear:both'>
+					<img src='http://www.world-garage.com/uploads/profile/photo-thumb-213.jpg' width='25' height='21' alt='' class='photo' style='float:left' />
+					<div class='nexttophoto' style='padding:2px 6px 2px 6px;margin-left:30px'>
+						
+						 <a href="http://www.world-garage.com/index.php?/blog/21/entry-314-drag-racer-demo-released/page__show__newcomment"><img src='http://www.world-garage.com/public/style_images/battlegear/new_post.png' alt='' title='' /></a>&nbsp;
+						
+						<a href="http://www.world-garage.com/index.php?/blog/21/entry-314-drag-racer-demo-released/">Drag Racer Demo Released&#33;</a>
+						<p class='desc'><a href='http://www.world-garage.com/index.php?/blog/21-the-epic-blog-of-rob/'><strong>The Epic Blog of Rob</strong></a> Jan 23 2011 09:31 PM</p>
+					</div>
+				</li>
+			
+
+				<li class='row1' style='clear:both'>
+					<img src='http://www.world-garage.com/uploads/profile/photo-thumb-2079.gif' width='25' height='24' alt='' class='photo' style='float:left' />
+					<div class='nexttophoto' style='padding:2px 6px 2px 6px;margin-left:30px'>
+						
+						 <a href="http://www.world-garage.com/index.php?/blog/46/entry-313-birth-of-the-scavenger-hunt-plus-minor-updates/page__show__newcomment"><img src='http://www.world-garage.com/public/style_images/battlegear/new_post.png' alt='' title='' /></a>&nbsp;
+						
+						<a href="http://www.world-garage.com/index.php?/blog/46/entry-313-birth-of-the-scavenger-hunt-plus-minor-updates/">Birth Of The Scavenger Hunt (Plus Minor Updates)</a>
+						<p class='desc'><a href='http://www.world-garage.com/index.php?/blog/46-the-world-garage-blog-of-haruhi-suzumiya/'><strong>The World-Garage Blog of Haruhi Suzumiya</strong></a> Jan 22 2011 01:44 PM</p>
+					</div>
+				</li>
+			
+		
+	</ul>
+</div><script type='text/javascript' src='http://www.world-garage.com/public/js/ips.status.js'></script><div class='general_box clearfix' id='statusHook'>
+	<h3><img src='http://www.world-garage.com/public/style_images/battlegear/user_comment.png' alt='' /> Recent Status Updates</h3>
+	<div class='_sbcollapsable'>
+		
+		<div id="status_wrapper">
+			
+				<script type="text/javascript">
+ipb.status.maxReplies = 100;
+ipb.status.smallSpace = 1;
+</script>
+	
+	<div class='status_main_wrap' id='statusWrap-4585'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/675-nikodemos/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-675.jpg' width='25' height='19' alt="Nikodemos's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4585">
+				<h4><a href='http://www.world-garage.com/index.php?/user/675-nikodemos/' title='View Profile'>Nikodemos</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/675-nikodemos/' class='__user __id675' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> Tried to win some parts with Pollux and Kiwi, after crashing six times in 30 minutes the result was 0. I hate this game now.</h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4585' style='display:none' alt="Locked Status" />
+					
+					Today, 01:31 PM
+					
+					<span id='statusUnlock-4585' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4585&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4585" class="__sU __u4585">Unlock</a></span>
+					<span id='statusLock-4585' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4585&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4585" class="__sL __l4585">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4585'>
+						
+								<a href="#" class="__sT __t4585">Show comments (9)</a>
+							
+					</p>
+					<p class='desc' id='statusToggleOff-4585' style='display:none'>
+						<a href="#" class="__sTO __to4585">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4585" class='status_feedback' style='display:none'>
+				
+						<div class='status_mini_wrap row2 altrow' id='statusMoreWrap-4585'>
+							<img src="http://www.world-garage.com/public/style_images/battlegear/comments.png" alt="" /> &nbsp;<a href="#" id="statusMore-4585" class='__showAll __x4585'>Show all 9 comments</a>
+						</div>
+					
+					<div id='statusReplies-4585'>
+						
+	<div id='statusReply-7572' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-700.jpg' width='25' height='25' alt="LamboGTR's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile' style='font-weight:bold'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 05:18 PM</span>
+			<h5>Computer specs seem to have little effect on the # of crashes.</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7576' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/198-egh-911gt2rs/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-198.jpg' width='25' height='25' alt="egh_911GT2RS's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/198-egh-911gt2rs/' title='View Profile' style='font-weight:bold'>egh_911GT2RS</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/198-egh-911gt2rs/' class='__user __id198' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 05:21 PM</span>
+			<h5>connection problems probabaly?</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7578' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/199-xd/' title='View Profile'><img src='http://profile.ak.fbcdn.net/hprofile-ak-snc4/hs448.snc4/49293_100000197293701_61046_q.jpg' width='25' height='25' alt="Xd.'s Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/199-xd/' title='View Profile' style='font-weight:bold'>Xd.</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/199-xd/' class='__user __id199' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 07:30 PM</span>
+			<h5>Play on medium or lower :D High and Max are crashing a lot.</h5>
+		</div>
+	</div>
+
+
+					</div>
+				<div id='statusReplyBlank-4585'></div>
+				<div id='statusReply-4585'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4585' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-4583'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/1649-normalaatsra/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-1649.jpg' width='25' height='25' alt="Normalaatsra's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4583">
+				<h4><a href='http://www.world-garage.com/index.php?/user/1649-normalaatsra/' title='View Profile'>Normalaatsra</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1649-normalaatsra/' class='__user __id1649' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> I think I ruined 3 games in a row... World, Hot Pursuit, and even the upcoming Shift 2&#33; Remember when I said that I sent a bad example of a twilight sky to BB? Yep, I ruined everything :(</h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4583' style='display:none' alt="Locked Status" />
+					
+					Today, 10:43 AM
+					
+					<span id='statusUnlock-4583' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4583&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4583" class="__sU __u4583">Unlock</a></span>
+					<span id='statusLock-4583' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4583&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4583" class="__sL __l4583">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4583'>
+						
+								<a href="#" class="__sT __t4583">Show comments (7)</a>
+							
+					</p>
+					<p class='desc' id='statusToggleOff-4583' style='display:none'>
+						<a href="#" class="__sTO __to4583">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4583" class='status_feedback' style='display:none'>
+				
+						<div class='status_mini_wrap row2 altrow' id='statusMoreWrap-4583'>
+							<img src="http://www.world-garage.com/public/style_images/battlegear/comments.png" alt="" /> &nbsp;<a href="#" id="statusMore-4583" class='__showAll __x4583'>Show all 7 comments</a>
+						</div>
+					
+					<div id='statusReplies-4583'>
+						
+	<div id='statusReply-7571' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/1649-normalaatsra/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-1649.jpg' width='25' height='25' alt="Normalaatsra's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/1649-normalaatsra/' title='View Profile' style='font-weight:bold'>Normalaatsra</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1649-normalaatsra/' class='__user __id1649' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 03:31 PM</span>
+			<h5>3-|</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7573' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-700.jpg' width='25' height='25' alt="LamboGTR's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile' style='font-weight:bold'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 05:19 PM</span>
+			<h5>Oh so it was you&#33;</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7577' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/573-pinky/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-573.jpg' width='25' height='25' alt="Pinky's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/573-pinky/' title='View Profile' style='font-weight:bold'>Pinky</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/573-pinky/' class='__user __id573' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 05:56 PM</span>
+			<h5>Noooo i want the blame for the fail.Get your own job &gt;_&gt;</h5>
+		</div>
+	</div>
+
+
+					</div>
+				<div id='statusReplyBlank-4583'></div>
+				<div id='statusReply-4583'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4583' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-4582'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/2079-zeroracergt4/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-2079.gif' width='25' height='24' alt="ZeroRacerGT4's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4582">
+				<h4><a href='http://www.world-garage.com/index.php?/user/2079-zeroracergt4/' title='View Profile'>ZeroRacerGT4</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/2079-zeroracergt4/' class='__user __id2079' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> This T1 Velocicom Tuned Engine has morphed my 240SX.  Have yet to lose a single race with it since I got the drop.</h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4582' style='display:none' alt="Locked Status" />
+					
+					Today, 10:07 AM
+					
+					<span id='statusUnlock-4582' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4582&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4582" class="__sU __u4582">Unlock</a></span>
+					<span id='statusLock-4582' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4582&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4582" class="__sL __l4582">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4582'>
+						
+								<a href="#" class="__sT __t4582">Show comments (1)</a>
+							
+					</p>
+					<p class='desc' id='statusToggleOff-4582' style='display:none'>
+						<a href="#" class="__sTO __to4582">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4582" class='status_feedback' style='display:none'>
+				
+					<div id='statusReplies-4582'>
+						
+	<div id='statusReply-7575' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-700.jpg' width='25' height='25' alt="LamboGTR's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile' style='font-weight:bold'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 05:19 PM</span>
+			<h5>Nice, keep driving ;)</h5>
+		</div>
+	</div>
+
+
+					</div>
+				<div id='statusReplyBlank-4582'></div>
+				<div id='statusReply-4582'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4582' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-4581'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-700.jpg' width='25' height='25' alt="LamboGTR's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4581">
+				<h4><a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> Random car fact of the day: The U.S. uses about half of the world’s gasoline.</h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4581' style='display:none' alt="Locked Status" />
+					
+					Today, 05:17 AM
+					
+					<span id='statusUnlock-4581' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4581&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4581" class="__sU __u4581">Unlock</a></span>
+					<span id='statusLock-4581' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4581&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4581" class="__sL __l4581">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4581'>
+						
+								<a href="#" class="__sT __t4581">Show comments (2)</a>
+							
+					</p>
+					<p class='desc' id='statusToggleOff-4581' style='display:none'>
+						<a href="#" class="__sTO __to4581">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4581" class='status_feedback' style='display:none'>
+				
+					<div id='statusReplies-4581'>
+						
+	<div id='statusReply-7559' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/352-unique/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-352.gif' width='25' height='25' alt="Unique's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/352-unique/' title='View Profile' style='font-weight:bold'>Unique</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/352-unique/' class='__user __id352' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 01:34 PM</span>
+			<h5>yea thats a fact :(</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7574' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-700.jpg' width='25' height='25' alt="LamboGTR's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile' style='font-weight:bold'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 05:19 PM</span>
+			<h5>Ya we need to get of oil</h5>
+		</div>
+	</div>
+
+
+					</div>
+				<div id='statusReplyBlank-4581'></div>
+				<div id='statusReply-4581'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4581' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-4580'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/28-razorbmw/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-28.jpg' width='25' height='25' alt="RaZoRBMW's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4580">
+				<h4><a href='http://www.world-garage.com/index.php?/user/28-razorbmw/' title='View Profile'>RaZoRBMW</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/28-razorbmw/' class='__user __id28' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> Stay tuned. Patch time soon...</h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4580' style='display:none' alt="Locked Status" />
+					
+					Today, 04:52 AM
+					
+					<span id='statusUnlock-4580' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4580&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4580" class="__sU __u4580">Unlock</a></span>
+					<span id='statusLock-4580' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4580&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4580" class="__sL __l4580">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4580'>
+						
+					</p>
+					<p class='desc' id='statusToggleOff-4580' style='display:none'>
+						<a href="#" class="__sTO __to4580">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4580" class='status_feedback' style='display:none'>
+				
+				<div id='statusReplyBlank-4580'></div>
+				<div id='statusReply-4580'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4580' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-4579'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/117-frozenstar/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-117.jpg' width='18' height='25' alt="FrozenStar's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4579">
+				<h4><a href='http://www.world-garage.com/index.php?/user/117-frozenstar/' title='View Profile'>FrozenStar</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/117-frozenstar/' class='__user __id117' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> Pic of the day <a href="http://fav.me/d37waba" rel='nofollow external' class="su_links">http://fav.me/d37waba</a></h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4579' style='display:none' alt="Locked Status" />
+					
+					Today, 04:46 AM
+					
+					<span id='statusUnlock-4579' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4579&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4579" class="__sU __u4579">Unlock</a></span>
+					<span id='statusLock-4579' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4579&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4579" class="__sL __l4579">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4579'>
+						
+								<a href="#" class="__sT __t4579">Show comments (3)</a>
+							
+					</p>
+					<p class='desc' id='statusToggleOff-4579' style='display:none'>
+						<a href="#" class="__sTO __to4579">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4579" class='status_feedback' style='display:none'>
+				
+					<div id='statusReplies-4579'>
+						
+	<div id='statusReply-7555' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-700.jpg' width='25' height='25' alt="LamboGTR's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile' style='font-weight:bold'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 05:14 AM</span>
+			<h5>lmao Stigette&#33;</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7557' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/663-trinidadracer/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-663.jpg' width='25' height='15' alt="TrinidadRacer's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/663-trinidadracer/' title='View Profile' style='font-weight:bold'>TrinidadRacer</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/663-trinidadracer/' class='__user __id663' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 12:08 PM</span>
+			<h5>LMAO</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7566' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/96-samantha%e2%99%a5/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-96.jpg' width='25' height='25' alt="Samantha♥'s Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/96-samantha%e2%99%a5/' title='View Profile' style='font-weight:bold'>Samantha♥</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/96-samantha%e2%99%a5/' class='__user __id96' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 02:34 PM</span>
+			<h5>Epic... :P</h5>
+		</div>
+	</div>
+
+
+					</div>
+				<div id='statusReplyBlank-4579'></div>
+				<div id='statusReply-4579'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4579' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-4578'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/1595-lbj205/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-1595.jpg' width='24' height='25' alt="lbj205's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4578">
+				<h4><a href='http://www.world-garage.com/index.php?/user/1595-lbj205/' title='View Profile'>lbj205</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1595-lbj205/' class='__user __id1595' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> is loving the complete GT-R makeover from tony242&#33;</h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4578' style='display:none' alt="Locked Status" />
+					
+					Today, 12:44 AM
+					
+					<span id='statusUnlock-4578' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4578&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4578" class="__sU __u4578">Unlock</a></span>
+					<span id='statusLock-4578' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4578&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4578" class="__sL __l4578">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4578'>
+						
+								<a href="#" class="__sT __t4578">Show comments (2)</a>
+							
+					</p>
+					<p class='desc' id='statusToggleOff-4578' style='display:none'>
+						<a href="#" class="__sTO __to4578">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4578" class='status_feedback' style='display:none'>
+				
+					<div id='statusReplies-4578'>
+						
+	<div id='statusReply-7551' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/2079-zeroracergt4/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-2079.gif' width='25' height='24' alt="ZeroRacerGT4's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/2079-zeroracergt4/' title='View Profile' style='font-weight:bold'>ZeroRacerGT4</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/2079-zeroracergt4/' class='__user __id2079' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 01:39 AM</span>
+			<h5>He gave it a makeover?</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7552' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/1595-lbj205/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-1595.jpg' width='24' height='25' alt="lbj205's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/1595-lbj205/' title='View Profile' style='font-weight:bold'>lbj205</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1595-lbj205/' class='__user __id1595' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 02:43 AM</span>
+			<h5>lol yea i asked him to work on it this past weekend since he and jessie are bringing back the old crew. check it out&#33;</h5>
+		</div>
+	</div>
+
+
+					</div>
+				<div id='statusReplyBlank-4578'></div>
+				<div id='statusReply-4578'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4578' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-4577'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/656-lord-voldemort/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-656.jpg' width='21' height='25' alt="Lord Voldemort's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4577">
+				<h4><a href='http://www.world-garage.com/index.php?/user/656-lord-voldemort/' title='View Profile'>Lord Voldemort</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/656-lord-voldemort/' class='__user __id656' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> No 24 hour community thing for me, I have to go to a camp out at a nucleur powerplant. I guess becoming radioactive has it&#39;s cons :(</h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4577' style='display:none' alt="Locked Status" />
+					
+					Today, 12:40 AM
+					
+					<span id='statusUnlock-4577' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4577&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4577" class="__sU __u4577">Unlock</a></span>
+					<span id='statusLock-4577' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4577&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4577" class="__sL __l4577">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4577'>
+						
+								<a href="#" class="__sT __t4577">Show comments (2)</a>
+							
+					</p>
+					<p class='desc' id='statusToggleOff-4577' style='display:none'>
+						<a href="#" class="__sTO __to4577">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4577" class='status_feedback' style='display:none'>
+				
+					<div id='statusReplies-4577'>
+						
+	<div id='statusReply-7550' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/656-lord-voldemort/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-656.jpg' width='21' height='25' alt="Lord Voldemort's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/656-lord-voldemort/' title='View Profile' style='font-weight:bold'>Lord Voldemort</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/656-lord-voldemort/' class='__user __id656' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 12:41 AM</span>
+			<h5>I&#39;m gonna go running tonight in below 20 degree F weather lol</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7553' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-700.jpg' width='25' height='25' alt="LamboGTR's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile' style='font-weight:bold'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Today, 04:33 AM</span>
+			<h5>Good luck, stay warm if you can lol</h5>
+		</div>
+	</div>
+
+
+					</div>
+				<div id='statusReplyBlank-4577'></div>
+				<div id='statusReply-4577'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4577' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-4576'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/277-speedy4395/' title='View Profile'><img src='http://profile.ak.fbcdn.net/hprofile-ak-snc4/hs1321.snc4/161273_100000504513094_7160597_q.jpg' width='25' height='25' alt="Speedy4395's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4576">
+				<h4><a href='http://www.world-garage.com/index.php?/user/277-speedy4395/' title='View Profile'>Speedy4395</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/277-speedy4395/' class='__user __id277' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> so im playing "Hell Of A Life" on drums, and im actualy playing a raw cover of it too, and all of a sudder, my had cramps up and i feel an intense pain in my fingers. damn, well, at least i recorded a cover to "Mr Highways Thinking About The End". lol, mabey i shouldnt play drums for 2 hrs straight.</h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4576' style='display:none' alt="Locked Status" />
+					
+					Yesterday, 11:53 PM via Facebook
+					
+					<span id='statusUnlock-4576' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4576&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4576" class="__sU __u4576">Unlock</a></span>
+					<span id='statusLock-4576' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4576&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4576" class="__sL __l4576">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4576'>
+						
+					</p>
+					<p class='desc' id='statusToggleOff-4576' style='display:none'>
+						<a href="#" class="__sTO __to4576">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4576" class='status_feedback' style='display:none'>
+				
+				<div id='statusReplyBlank-4576'></div>
+				<div id='statusReply-4576'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4576' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-4574'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.world-garage.com/index.php?/user/511-blah%e2%98%85head/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-511.png' width='25' height='25' alt="Blah★head's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-4574">
+				<h4><a href='http://www.world-garage.com/index.php?/user/511-blah%e2%98%85head/' title='View Profile'>Blah★head</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/511-blah%e2%98%85head/' class='__user __id511' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> I would like to tell everyone that when a spam thread occurs, do not post in it and just take the link to a mod.</h4>
+				<p class='desc'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/lock_small_gold.gif" id='statusLockImg-4574' style='display:none' alt="Locked Status" />
+					
+					Yesterday, 07:39 PM
+					
+					<span id='statusUnlock-4574' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=4574&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusUnlockLink-4574" class="__sU __u4574">Unlock</a></span>
+					<span id='statusLock-4574' style='display:none'> &middot; <a href="http://www.world-garage.com/index.php?app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=4574&amp;k=bb2fe024f8a71424996db6d9af08c1fc" id="statusLockLink-4574" class="__sL __l4574">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-4574'>
+						
+								<a href="#" class="__sT __t4574">Show comments (2)</a>
+							
+					</p>
+					<p class='desc' id='statusToggleOff-4574' style='display:none'>
+						<a href="#" class="__sTO __to4574">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-4574" class='status_feedback' style='display:none'>
+				
+					<div id='statusReplies-4574'>
+						
+	<div id='statusReply-7544' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/2-fasckira/' title='View Profile'><img src='http://profile.ak.fbcdn.net/hprofile-ak-snc4/hs456.snc4/49940_809985023_4946726_q.jpg' width='25' height='25' alt="Fasckira's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/2-fasckira/' title='View Profile' style='font-weight:bold'>Fasckira</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/2-fasckira/' class='__user __id2' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Yesterday, 08:29 PM</span>
+			<h5>Here, here&#33;</h5>
+		</div>
+	</div>
+
+
+	<div id='statusReply-7546' class='status_mini_wrap row2'>
+		<div class="status_mini_photo">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'><img src='http://www.world-garage.com/uploads/profile/photo-thumb-700.jpg' width='25' height='25' alt="LamboGTR's Photo" class='photo' /></a>	
+		</div>
+		<div class="status_mini_content">
+			<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile' style='font-weight:bold'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a> <span class='desc'>Yesterday, 10:10 PM</span>
+			<h5>Indeed</h5>
+		</div>
+	</div>
+
+
+					</div>
+				<div id='statusReplyBlank-4574'></div>
+				<div id='statusReply-4574'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-4574' style='display:none'>
+					<img src="http://www.world-garage.com/public/style_images/battlegear/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+			
+			<div class="status_main_content" style='text-align:right;padding:4px'>
+				<a class='desc' href='http://www.world-garage.com/index.php?/statuses/all/'>View All Updates &rarr;</a>
+			</div>
+		</div>
+	</div>
+</div><div class='general_box clearfix'>
+		<h3><img src='http://www.world-garage.com/public/style_images/battlegear/comment_new.png' alt='' /> Recent Topics Added</h3>
+		<div class='_sbcollapsable'>
+		<ul class='hfeed block_list'>
+			
+								
+				<li class='hentry row1'><a href='http://www.world-garage.com/index.php?/topic/2833-world-pursuit-survival/' rel='bookmark' title='View Topic'>[World] Pursuit Survival</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.world-garage.com/index.php?/user/959-pepo930/" title='View Profile'>pepo930</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/959-pepo930/' class='__user __id959' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a></address><br />
+				<span class='date'><abbr class="published" title="2011-01-25T14:19:11+00:00">Today, 02:19 PM</abbr></span></li>
+				
+
+				<li class='hentry row2 altrow'><a href='http://www.world-garage.com/index.php?/topic/2832-wg-comic-21/' rel='bookmark' title='View Topic'>Wg Comic #21</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.world-garage.com/index.php?/user/96-samantha%e2%99%a5/" title='View Profile'>Samantha♥</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/96-samantha%e2%99%a5/' class='__user __id96' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a></address><br />
+				<span class='date'><abbr class="published" title="2011-01-25T14:13:56+00:00">Today, 02:13 PM</abbr></span></li>
+				
+
+				<li class='hentry row1'><a href='http://www.world-garage.com/index.php?/topic/2829-sumo-power-2010-retrospective/' rel='bookmark' title='View Topic'>SUMO Power 2010 Retrospective</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.world-garage.com/index.php?/user/586-official-nfs-news/" title='View Profile'>Official NFS News</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/586-official-nfs-news/' class='__user __id586' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a></address><br />
+				<span class='date'><abbr class="published" title="2011-01-25T00:19:30+00:00">Today, 12:19 AM</abbr></span></li>
+				
+
+				<li class='hentry row2 altrow'><a href='http://www.world-garage.com/index.php?/topic/2830-up-all-night-with-need-for-speed-this-friday/' rel='bookmark' title='View Topic'>Up All Night with Need for Speed this Friday&#33;</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.world-garage.com/index.php?/user/586-official-nfs-news/" title='View Profile'>Official NFS News</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/586-official-nfs-news/' class='__user __id586' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a></address><br />
+				<span class='date'><abbr class="published" title="2011-01-24T23:23:04+00:00">Yesterday, 11:23 PM</abbr></span></li>
+				
+
+				<li class='hentry row1'><a href='http://www.world-garage.com/index.php?/topic/2827-the-week-in-review-24012011-discussion-topic/' rel='bookmark' title='View Topic'>The Week In Review - 24/01/2011 Discussion Topic</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.world-garage.com/index.php?/user/1441-world-garage-mechanic/" title='View Profile'>World Garage Mechanic</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1441-world-garage-mechanic/' class='__user __id1441' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a></address><br />
+				<span class='date'><abbr class="published" title="2011-01-24T20:10:32+00:00">Yesterday, 08:10 PM</abbr></span></li>
+				
+			
+		</ul>
+		</div>
+	</div>		</div>
+	
+	<div id='categories' class=' clearfix'>
+		
+	<!-- CATS AND FORUMS -->
+		
+			
+				
+										<div class='category_block block_wrap'>
+                                             <div class='maintitle maintitle_cat'>
+						<h3 id='category_3' class='maintitle_left'><a class='toggle right' href='#' title='Toggle this category'>Toggle this category</a>
+<a href="http://www.world-garage.com/index.php?/forum/3-the-forecourt/" title='View category'>The Forecourt</a></h3></div>
+						<table class='ipb_table' summary="Forums within the category 'The Forecourt'">
+							<tr class='header'>
+								<th scope='col' class='col_c_icon'>&nbsp;</th>
+								<th scope='col' class='col_c_forum'>Forum</th>
+								<th scope='col' class='col_c_stats stats'>Stats</th>
+								<th scope='col' class='col_c_post'>Last Post Info</th>
+							</tr>
+							<!-- / CAT HEADER -->
+							
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_6' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=6&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_6", "f_unread", markerURL + "6" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/6-nfs-world-news/" title='Go to forum'>NFS World News</a></h4>
+											<p class='desc'>The latest news from the NFS World scene. This is where you can find news on official EA information.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>686 Topics</li>
+												<li>3,742 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/2830-up-all-night-with-need-for-speed-this-friday/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/2830-up-all-night-with-need-for-speed-this-friday/page__view__getlastpost' title='View last post'>Today, 05:53 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/2830-up-all-night-with-need-for-speed-this-friday/page__view__getnewpost' title='Go to the first unread post: Up All Night with Need for Speed this Friday&#33;'>Up All Night with Need for ...</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_21' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=21&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_21", "f_unread", markerURL + "21" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/21-world-garage-news/" title='Go to forum'>World Garage News</a></h4>
+											<p class='desc'>For news specifically relating to the World Garage community.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>69 Topics</li>
+												<li>1,452 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/2827-the-week-in-review-24012011-discussion-topic/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/2827-the-week-in-review-24012011-discussion-topic/page__view__getlastpost' title='View last post'>Yesterday, 08:10 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/2827-the-week-in-review-24012011-discussion-topic/page__view__getnewpost' title='Go to the first unread post: The Week In Review - 24/01/2011 Discussion Topic'>The Week In Review - 24/01/...</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/1441-world-garage-mechanic/' title='View Profile'>World Garage Mechanic</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1441-world-garage-mechanic/' class='__user __id1441' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_7' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=7&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_7", "f_unread", markerURL + "7" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/7-introductions/" title='Go to forum'>Introductions</a></h4>
+											<p class='desc'>New to the Garage? Introduce yourself here and get yourself known.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>209 Topics</li>
+												<li>2,187 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/2817-hey-how-ya-doin-new-here/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/2817-hey-how-ya-doin-new-here/page__view__getlastpost' title='View last post'>Yesterday, 05:28 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/2817-hey-how-ya-doin-new-here/page__view__getnewpost' title='Go to the first unread post: Hey, How Ya Doin? New Here.'>Hey, How Ya Doin? New Here.</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/1163-sergeantct920/' title='View Profile'>SergeantCT920</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1163-sergeantct920/' class='__user __id1163' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_8' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=8&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_8", "f_unread", markerURL + "8" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/8-support/" title='Go to forum'>Support</a></h4>
+											<p class='desc'>Confused? Lost? General enquiry? Post here and we'll try to help you.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>92 Topics</li>
+												<li>890 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/2275-badge-request-thread/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/2275-badge-request-thread/page__view__getlastpost' title='View last post'>21 January 2011 - 03:24 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/2275-badge-request-thread/page__view__getnewpost' title='Go to the first unread post: Badge Request Thread'>Badge Request Thread</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/1649-normalaatsra/' title='View Profile'>Normalaatsra</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/1649-normalaatsra/' class='__user __id1649' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+						</table>
+					</div>
+				
+			
+
+				
+										<div class='category_block block_wrap'>
+                                             <div class='maintitle maintitle_cat'>
+						<h3 id='category_4' class='maintitle_left'><a class='toggle right' href='#' title='Toggle this category'>Toggle this category</a>
+<a href="http://www.world-garage.com/index.php?/forum/4-the-garage/" title='View category'>The Garage</a></h3></div>
+						<table class='ipb_table' summary="Forums within the category 'The Garage'">
+							<tr class='header'>
+								<th scope='col' class='col_c_icon'>&nbsp;</th>
+								<th scope='col' class='col_c_forum'>Forum</th>
+								<th scope='col' class='col_c_stats stats'>Stats</th>
+								<th scope='col' class='col_c_post'>Last Post Info</th>
+							</tr>
+							<!-- / CAT HEADER -->
+							
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_17' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=17&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_17", "f_unread", markerURL + "17" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/17-the-world-lounge/" title='Go to forum'>The World Lounge</a></h4>
+											<p class='desc'>Discuss all things NFS World here!</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>349 Topics</li>
+												<li>6,784 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/2818-pokemon-battle/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/2818-pokemon-battle/page__view__getlastpost' title='View last post'>Today, 05:46 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/2818-pokemon-battle/page__view__getnewpost' title='Go to the first unread post: Pokemon Battle&#33;'>Pokemon Battle!</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/663-trinidadracer/' title='View Profile'>TrinidadRacer</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/663-trinidadracer/' class='__user __id663' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_27' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=27&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_27", "f_unread", markerURL + "27" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/27-world-guides/" title='Go to forum'>World Guides</a></h4>
+											<p class='desc'>Want to know the best way to treat your Dodge? Perhaps how to evade those pesky meddling cops? Check in here.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>34 Topics</li>
+												<li>742 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li>Today, 02:45 PM</li>
+													
+													<li><strong>In:</strong> <i>Protected Forum</i></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/748-racerbest/' title='View Profile'>RacerBest</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/748-racerbest/' class='__user __id748' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_30' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=30&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_30", "f_unread", markerURL + "30" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/30-the-seacrest-county-tourist-board/" title='Go to forum'>The Seacrest County Tourist Board</a></h4>
+											<p class='desc'>All things Hot Pursuit (2010) related here. No spitting, running or fiddling by the pool.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>36 Topics</li>
+												<li>595 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/2297-post-your-albums/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/2297-post-your-albums/page__view__getlastpost' title='View last post'>Today, 04:11 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/2297-post-your-albums/page__view__getnewpost' title='Go to the first unread post: Post Your Albums&#33;'>Post Your Albums!</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' title='View Profile'>LamboGTR</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/700-lambogtr/' class='__user __id700' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_10' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=10&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_10", "f_unread", markerURL + "10" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/10-nfs-general-discussion/" title='Go to forum'>NFS General Discussion</a></h4>
+											<p class='desc'>The place to post your threads regarding the other NFS titles.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>68 Topics</li>
+												<li>1,212 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/2769-hii-am-wwwworld-garagecom-member-nowgrate/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/2769-hii-am-wwwworld-garagecom-member-nowgrate/page__view__getlastpost' title='View last post'>20 January 2011 - 06:22 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/2769-hii-am-wwwworld-garagecom-member-nowgrate/page__view__getnewpost' title='Go to the first unread post: Hi,i Am Www.world-Garage.com Member Now,grate &#33;'>Hi,i Am Www.world-Garage.co...</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/2-fasckira/' title='View Profile'>Fasckira</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/2-fasckira/' class='__user __id2' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_11' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=11&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_11", "f_unread", markerURL + "11" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/11-the-pub/" title='Go to forum'>The Pub</a></h4>
+											<p class='desc'>For everything non-NFS:W related. Anything goes here.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>303 Topics</li>
+												<li>10,056 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/1673-cool-and-uncool-game/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/1673-cool-and-uncool-game/page__view__getlastpost' title='View last post'>Today, 07:24 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/1673-cool-and-uncool-game/page__view__getnewpost' title='Go to the first unread post: Cool and uncool game'>Cool and uncool game</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/511-blah%e2%98%85head/' title='View Profile'>Blah★head</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/511-blah%e2%98%85head/' class='__user __id511' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_12' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=12&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_cat_unread.png' alt='Unread category' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_12", "f_cat_unread", markerURL + "12" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/12-fan-creations/" title='Go to forum'>Fan Creations</a></h4>
+											<p class='desc'>Recorded a cool video? Done a fantastic picture? Created a work of art? Post it here for us to admire.</p>
+									
+											
+												<h5 class='hide'>Subforums:</h5>
+												<ol class='subforums' id='subforums_12'>
+												
+													<li class='newposts'><a href="http://www.world-garage.com/index.php?/forum/28-wg-comics/" title='Go to forum'>WG Comics</a></li>
+												
+
+													<li class='newposts'><a href="http://www.world-garage.com/index.php?/forum/34-world-garage-pictures/" title='Go to forum'>World-Garage Pictures</a></li>
+												
+												</ol>
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>166 Topics</li>
+												<li>2,505 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/2832-wg-comic-21/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/2832-wg-comic-21/page__view__getlastpost' title='View last post'>Today, 05:31 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/2832-wg-comic-21/page__view__getnewpost' title='Go to the first unread post: Wg Comic #21'>Wg Comic #21</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/663-trinidadracer/' title='View Profile'>TrinidadRacer</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/663-trinidadracer/' class='__user __id663' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_16' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=16&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_16", "f_unread", markerURL + "16" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/16-challenge-arena/" title='Go to forum'>Challenge Arena</a></h4>
+											<p class='desc'>Done an awesome track record and dont think it can be beaten? Post the video here and we'll see. (All NFS games accepted).</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>73 Topics</li>
+												<li>697 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/2687-star-crossed-lovers-juliet/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/2687-star-crossed-lovers-juliet/page__view__getlastpost' title='View last post'>Today, 07:12 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/2687-star-crossed-lovers-juliet/page__view__getnewpost' title='Go to the first unread post: Star Crossed Lovers - Juliet'>Star Crossed Lovers - Juliet</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/3300-krains-krysis/' title='View Profile'>krain&#39;s krysis</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/3300-krains-krysis/' class='__user __id3300' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_13' href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=13&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.world-garage.com/public/style_images/battlegear/f_cat_unread.png' alt='Unread category' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_13", "f_cat_unread", markerURL + "13" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.world-garage.com/index.php?/forum/13-world-crews/" title='Go to forum'>World Crews</a></h4>
+											<p class='desc'>For all Crew related goodness. If you want to start or join a crew for World, post here.</p>
+									
+											
+												<h5 class='hide'>Subforums:</h5>
+												<ol class='subforums' id='subforums_13'>
+												
+													<li class='newposts'><a href="http://www.world-garage.com/index.php?/forum/20-hyperactive-racing/" title='Go to forum'>HyperActive Racing</a></li>
+												
+
+													<li class='newposts'><a href="http://www.world-garage.com/index.php?/forum/25-racing-girls-league/" title='Go to forum'>Racing Girls League</a></li>
+												
+
+													<li class='newposts'><a href="http://www.world-garage.com/index.php?/forum/26-tame-racing-drivers/" title='Go to forum'>Tame Racing Drivers</a></li>
+												
+												</ol>
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>96 Topics</li>
+												<li>1,488 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.world-garage.com/index.php?/topic/1044-memberlist-and-sign-up/page__view__getlastpost' title='View last post'><img src='http://www.world-garage.com/public/style_images/battlegear/last_post.png' alt='' title='View last post' /></a> <a href='http://www.world-garage.com/index.php?/topic/1044-memberlist-and-sign-up/page__view__getlastpost' title='View last post'>Today, 06:49 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.world-garage.com/index.php?/topic/1044-memberlist-and-sign-up/page__view__getnewpost' title='Go to the first unread post: Memberlist and sign-up'>Memberlist and sign-up</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.world-garage.com/index.php?/user/663-trinidadracer/' title='View Profile'>TrinidadRacer</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/663-trinidadracer/' class='__user __id663' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+						</table>
+					</div>
+				
+			
+		
+	</div>
+</div>
+<ul id='stat_links' class='filter_bar rounded'>
+	<li><a href="http://www.world-garage.com/index.php?app=core&amp;module=search&amp;do=active" title="View today's active content">Today's active content</a></li>
+	<li><a href="http://www.world-garage.com/index.php?app=forums&amp;module=extras&amp;section=stats&amp;do=leaders" title="View the moderating team">The moderating team</a></li>
+	<li><a href="http://www.world-garage.com/index.php?app=forums&amp;module=extras&amp;section=stats" title="View today's top 20 posters">Today's top 20 posters</a></li>
+	<li><a href="http://www.world-garage.com/index.php?app=members&amp;max_results=20&amp;sort_key=posts&amp;sort_order=desc&amp;filter=ALL" title="View the board&#39;s overall top posters">Overall top posters</a></li>
+</ul>
+<div id='board_statistics' class='statistics general_box clearfix'>
+	
+		<div id='stats'>
+			<h2><img src='http://www.world-garage.com/public/style_images/battlegear/style/whosonline.png' alt='Active Users'/>&nbsp; &nbsp;Our Board Statistics</h2>
+			<dl>
+				<dt>Total Posts</dt>
+				<dd>37,943</dd>
+				<dt>Total Members</dt>
+				<dd>2,609</dd>
+				<dt>Newest Member</dt>
+				<dd><a href='http://www.world-garage.com/index.php?/user/3324-caucceesylapy/' title='View Profile'>CaucceesyLapy</a>&nbsp;<a href='http://www.world-garage.com/index.php?/user/3324-caucceesylapy/' class='__user __id3324' title='View Profile'><img src='http://www.world-garage.com/public/style_images/battlegear/user_popup.png' alt='' /></a>&nbsp;</dd>
+				<dt>Online At Once Record</dt>
+				<dd>107<br /><span class='extra'>30 August 2010 - 07:04 PM</span></dd>
+			</dl>
+		</div>
+	
+	<div id='active_users' class='stats_list'>
+			<h2><img src='http://www.world-garage.com/public/style_images/battlegear/style/stats.png' alt='Active Users'/>&nbsp; &nbsp;
+				18 active user(s) <span>(in the past 15 minutes)</span><br />
+				<span class='desc'>7 members, 10 guests, 1 anonymous users | Show by: <a href='http://www.world-garage.com/index.php?app=members&amp;module=online&amp;sort_order=desc'>Last Click</a> or <a href='http://www.world-garage.com/index.php?app=members&amp;module=online&amp;sort_key=name&amp;sort_order=asc&amp;show_mem=reg'>Member Name</a></span>
+			</h2>
+			
+				<p>
+					<span class='name'>Alexa,</span> <span class='name'>Google,</span> <span class='name'>Yahoo,</span> <span class='name'><a href='http://www.world-garage.com/index.php?/user/1618-ochristi/' title='Today, 08:20 PM'>ochristi</a>,</span> <span class='name'><a href='http://www.world-garage.com/index.php?/user/3102-reventon109/' title='Today, 08:19 PM'>Reventon109</a>,</span> <span class='name'><a href='http://www.world-garage.com/index.php?/user/675-nikodemos/' title='Today, 08:18 PM'><span style='color:#ffcc00'>Nikodemos</span></a>,</span> <span class='name'><a href='http://www.world-garage.com/index.php?/user/3268-blueeclipse/' title='Today, 08:18 PM'>BlueEclipse</a>,</span> <span class='name'><a href='http://www.world-garage.com/index.php?/user/1085-crazycanuck/' title='Today, 08:16 PM'><span style='color:#0066cc'>CrazyCanuck</span></a>,</span> <span class='name'><a href='http://www.world-garage.com/index.php?/user/1743-boxout/' title='Today, 08:11 PM'><span style='color:#ffcc00'>Boxout</span></a>,</span> <span class='name'><a href='http://www.world-garage.com/index.php?/user/3290-rexamelia/' title='Today, 08:08 PM'>Rexamelia</a></span>					
+				</p>
+			
+		</div><div id='active_chat' class='stats_list'>
+			<h2>
+				5 Member(s) active in live chat
+			</h2>
+			
+				<ul>
+					<li><a href='http://www.world-garage.com/index.php?/user/511-blah%e2%98%85head/'><span style='color:#0066cc'>Blah★head</span></a>,</li><li><a href='http://www.world-garage.com/index.php?/user/675-nikodemos/'><span style='color:#ffcc00'>Nikodemos</span></a>,</li><li><a href='http://www.world-garage.com/index.php?/user/139-sardonis/'><span style='color:#0066cc'>Sardonis</span></a>,</li><li><a href='http://www.world-garage.com/index.php?/user/199-xd/'><span style='color:#ffcc00'>Xd.</span></a>,</li><li><a href='http://www.world-garage.com/index.php?/user/1618-ochristi/'>ochristi</a></li>
+				</ul>
+			
+		</div>
+	<div id='cal_events' class='stats_list'>
+		<h2><img src='http://www.world-garage.com/public/style_images/battlegear/style/calendar.png' alt='Calendar'/>&nbsp; &nbsp;Upcoming Calendar Events</h2>
+		
+			<p>
+				<span class='name'><a href='http://www.world-garage.com/index.php?/calendar/1/event-44' title='01/14/2011'>Star Crossed Lovers</a></span>
+			</p>
+		
+	</div>
+	
+	
+		<div id='cal_bdays' class='stats_list'>
+			<h2><img src='http://www.world-garage.com/public/style_images/battlegear/style/birthday.png' alt='Birthdays'/>&nbsp; &nbsp;1 member(s) have a birthday today</h2>
+			<p>
+				<span class='name'><a href='http://www.world-garage.com/index.php?/user/2107-jamari01/' title='View Profile'>Jamari01</a> (<strong>29</strong>)</span>					
+			</p>
+		</div>
+	
+	
+</div>
+
+				
+				<br class='clear' />
+			</div>
+			<div id='footer_utilities' class='clearfix clear rounded'>
+				<h2 class='hide'>Skin and Language</h2>
+				
+						<form action="http://www.world-garage.com/index.php?" method="post" class='left'>
+								<input type='hidden' name='k' value='bb2fe024f8a71424996db6d9af08c1fc' />
+								<label for='newSkin' class='hide'>Theme:</label>
+								<select name="settingNewSkin" id='newSkin'>
+									
+<option id='skinSetDD_3'  value="3">IP.Board Mobile</option>
+<option id='skinSetDD_6' selected="selected" value="6">WG Represent</option>
+								</select>
+								<input type='submit' value='Go' class='input_submit alt' id='newSkinSubmit' />
+						</form>
+					
+				<form action="http://www.world-garage.com/index.php?" method="post" class='left'>
+						<input type='hidden' name='k' value='bb2fe024f8a71424996db6d9af08c1fc' />
+						<input type='hidden' name='setlanguage' value='1' />
+						<input type="hidden" name="langurlbits" value="&amp;cal_id=" />
+						<label for='newLang' class='hide'>Language:</label>
+						<select name="langid" id='newLang'>
+								
+<option value='1' selected="selected">English (USA)</option>
+						</select>
+						<input type='submit' class='input_submit alt' value='Go' id='newLangSubmit' />
+				</form>
+				<h2 class='hide'>Execution Stats</h2>
+				<ul class='right'>
+					<li>Time Now: Jan 25 2011 08:21 PM
+						
+					</li>
+					
+				</ul>
+			</div>
+			<!-- __FOOTER__ -->
+			<!-- /__FOOTER__ -->
+			
+			<div id='board_footer'>
+				<ul id='utility_links' class='left'>
+					<li><a href='#top' id='backtotop' title='Go to top'>Back To Top</a></li>
+					<li><a href='http://www.world-garage.com/index.php?' title='Forum Home'>Forum Home</a></li>
+					<li><a href="http://www.world-garage.com/index.php?app=core&amp;module=global&amp;section=login&amp;do=deleteCookies&amp;k=bb2fe024f8a71424996db6d9af08c1fc" title='Delete cookies set by this board'>Delete My Cookies</a></li>
+					<li><a href="http://www.world-garage.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=all&amp;k=bb2fe024f8a71424996db6d9af08c1fc" title='Mark all as read'>Mark Board As Read</a></li>
+				</ul>
+                              <!-- Copyright Information -->
+        				  <p id='copyright'>
+        				  	<a href='http://www.invisionpower.com/products/board/' title='Community Forum Software by Invision Power Services'>Community Forum Software by IP.Board 3.1.4</a>
+        				  </p>
+		<!-- / Copyright -->
+			</div>
+</div>
+			
+			
+		</div>
+              </td>
+           </tr>
+        </table>
+
+</body>
+
+</html>

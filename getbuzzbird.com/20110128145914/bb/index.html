@@ -1,0 +1,209 @@
+ 
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+	<head>
+		<title>Buzzbird : The Open Source Twitter Client for Mac and Linux</title>
+		<link rel="stylesheet" type="text/css" href="http://getbuzzbird.com/bb/wp-content/themes/buzzbird/style/css/reset.css"/>
+		<link rel="stylesheet" type="text/css" href="http://getbuzzbird.com/bb/wp-content/themes/buzzbird/style/css/home.css"/>
+		<link rel="shortcut icon" href="/static/buzzbird/media/favicon.ico"/>
+		<link rel="icon" type="image/x-icon" href="/static/buzzbird/media/favicon.ico" />
+	</head>
+	<body>
+		<div id="content">
+			<div id="top">
+				<div id="logo">
+					<img src="/static/buzzbird/media/logo-160x156.png" alt="Buzzbird Logo"/>
+				</div>
+				<h1>buzz<span class="lightblue">bird</span></h1>
+				<h4>Live, Tweet, Breathe, <span class="bold lightblue">Open Source</span>.</h4>
+			</div>
+			<br/>
+			<div id="middle">
+				<table id="three-panel">
+					<tr>
+						<td class="left-panel">
+							<span class="panel-text">
+								Buzzbird is totally free (as in beer <em>and</em> freedom).  There are no advertisements, and it
+								is completely open-source.
+							</span>
+						</td>
+						<td class="center-panel">
+							<span class="panel-text">
+								<b>Download it now!</b>  Buzzbird is available for Mac OSX and Linux.
+							</span>
+						</td>
+						<td class="right-panel">
+							<span class="panel-text">
+								Buzzbird is still in its nest, and is beta-quality software.
+								If you want to keep up on its progress, check out the blog.
+							</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="left-panel">
+							<div class="panel-button-container">
+								<div class="button">
+									<img class="button-image" src="/static/buzzbird/media/29.png"/>
+									<div class="button-text" onclick="window.location.href='http://getbuzzbird.com/bb/learn';">
+										<a class="button-link" href="http://getbuzzbird.com/bb/pages/learn">Learn More</a>
+									</div>
+								</div>
+							</div>
+						</td>
+						<td class="center-panel">
+							<div class="panel-button-container">
+								<div class="button">
+									<img class="button-image" src="/static/buzzbird/media/35.png"/>
+									<div class="button-text" onclick="window.location.href='downloads';">
+										<a class="button-link" href="downloads">Download It</a>
+									</div>
+								</div>
+							</div>
+						</td>
+						<td class="right-panel">
+							<div class="panel-button-container">
+								<div class="button">
+									<img class="button-image" src="/static/buzzbird/media/13.png"/>
+									<div class="button-text" onclick="window.location.href='http://getbuzzbird.com/bb/category/blog';">
+										<a class="button-link" href="http://getbuzzbird.com/bb/category/blog">Read the Blog</a>
+									</div>
+								</div>
+							</div>
+						</td>
+					</tr>
+				</table>
+			</div>
+			<div id="bottom">
+				<!-- 
+					I really didn't want to use a table, but the twitter widget has some WEIRD issues
+				  where in FF the links in the blog stop working when the widget is there, and rendering
+				  these in separate table columns seems to make the issue go away???
+				-->
+				<table>
+					<tr>
+						<td>
+							<div id="blog-news">
+								<h3>Latest News</h3>
+													
+													
+																		
+											<div class="post" id="post-226">
+												<h2><a href="http://getbuzzbird.com/bb/2010/12/like-a-zombie-buzzbird-wont-die-version-0-9-is-out/" rel="bookmark" title="Permanent Link to Like a Zombie, Buzzbird won&#8217;t stay dead. Version 0.9 is out">Like a Zombie, Buzzbird won&#8217;t stay dead. Version 0.9 is out</a></h2>
+												<p class="post-date">2010.18.12 <!-- by Mike --></p>
+								
+												<p>First, the bad news.  I am discontinuing development of the Windows version of Buzzbird. Here&#8217;s the deal &#8211; it&#8217;s ugly looking, and I don&#8217;t have time to make it better looking. Packaging it is a major pain &#8216;cuz I&#8217;ve got to use a third-party installer thing to build an MSI file. I need to run [...]</p>
+												<br/>
+												<a href="http://getbuzzbird.com/bb/2010/12/like-a-zombie-buzzbird-wont-die-version-0-9-is-out/">Read More...</a>
+											</div>
+																		
+											<div class="post" id="post-223">
+												<h2><a href="http://getbuzzbird.com/bb/2010/12/yeah-buzzbirds-pretty-broken-right-now/" rel="bookmark" title="Permanent Link to Yeah, Buzzbird&#8217;s Pretty Broken Right Now">Yeah, Buzzbird&#8217;s Pretty Broken Right Now</a></h2>
+												<p class="post-date">2010.02.12 <!-- by Mike --></p>
+								
+												<p>So Twitter did some hokery pokery with the tweet IDs in its API.  I kinda knew this was coming, but I didn&#8217;t think we&#8217;d be affected.  Turns out I was wrong.<br />
+Anyway, I know about the problem. I might have a fix eventually &#8211; or if you have one, submit a patch. [...]</p>
+												<br/>
+												<a href="http://getbuzzbird.com/bb/2010/12/yeah-buzzbirds-pretty-broken-right-now/">Read More...</a>
+											</div>
+																									</div>
+						</td>
+						<td>
+							<div id="twitter-widget">
+								<script src="http://widgets.twimg.com/j/2/widget.js"></script>
+								<script>
+								new TWTR.Widget({
+								  version: 2,
+								  type: 'search',
+								  search: 'buzzbird OR #buzzbird OR from:buzzbirdbuzz',
+								  interval: 6000,
+								  title: 'Live Results from search.twitter.com',
+								  subject: 'Buzzbird on Twitter',
+								  width: 250,
+								  height: 300,
+								  theme: {
+								    shell: {
+								      background: '#222224',
+								      color: '#ffffff'
+								    },
+								    tweets: {
+								      background: '#333333',
+								      color: '#ddd8ff',
+								      links: '#868396'
+								    }
+								  },
+								  features: {
+								    scrollbar: false,
+								    loop: true,
+								    live: true,
+								    hashtags: true,
+								    timestamp: false,
+								    avatars: true,
+								    behavior: 'default'
+								  }
+								}).render().start();
+								</script>
+							</div>
+						</td>
+					</tr>
+				</table>
+				<div id="footer">
+					<div id="badges">
+						<span class="badge">
+							<a href="http://oneforty.com/item/buzzbird?utm_source=badge">
+								<img title="Review Buzzbird on oneforty" class="badge-img" src="/static/buzzbird/media/oneforty-badge-blue.png">
+							</a>
+						</span>
+						<span class="badge">
+							<a href="http://www.mozilla.org/projects/mozilla-based.html">
+								<img title="Powered by Mozilla" class="badge-img" src="/static/buzzbird/media/powered-by-mozilla.png">
+							</a>
+						</span>
+						<span class="badge">
+							<a href="http://github.com/mdesjardins/buzzbird">
+								<img title="Source hosted on GitHub" class="badge-img" src="/static/buzzbird/media/github-logo.png">
+							</a>
+						</span>
+						<span class="badge">
+							<a href="http://www.opensource.org/">
+								<img title="Buzzbird is Open Source" class="badge-img" src="/static/buzzbird/media/osi-logo.png">
+							</a>
+						</span>
+						<span class="badge">
+							<a href="http://twitter.com/buzzbirdbuzz">
+							  <img title="Follow Buzzbird on Twitter" class="badge-img" src="/static/buzzbird/media/follow-me.png">
+							</a>
+						</span>
+						<span class="badge">
+							<a href="http://wordpress.org">
+							  <img title="This site is powered by Wordpress" class="badge-img" src="/static/buzzbird/media/wp-logo.png">
+							</a>
+						</span>
+					</div>
+					<div id="footer-menu">
+						<a href="http://getbuzzbird.com/bb">main</a>&nbsp;&nbsp;|&nbsp;
+						<a href="http://mikedesjardins.us">mike</a>&nbsp;&nbsp;|&nbsp;
+						<a href="http://getbuzzbird.com/bb/category/blog">blog</a>&nbsp;&nbsp;|&nbsp;
+						<a href="http://getbuzzbird.com/bb/pages/credits">credits</a>&nbsp;&nbsp;|&nbsp;
+						<a href="http://twitter.com/buzzbird">twitter</a>&nbsp;&nbsp;|&nbsp;
+						<a href="http://github.com/mdesjardins/buzzbird/issues">issues</a>
+					</div>
+				 	&copy; 2011 Mike Desjardins.  All Rights Reserved.
+				</div>
+			</div>
+			<script type="text/javascript">
+				var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+				document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+			</script>
+			<script type="text/javascript">
+				try {
+				var pageTracker = _gat._getTracker("UA-3963480-4");
+				pageTracker._trackPageview();
+				} catch(err) {}
+			</script>
+	</body>
+</html>
+<!-- Dynamic page generated in 0.180 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2011-01-28 09:59:14 -->

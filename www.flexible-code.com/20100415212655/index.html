@@ -1,0 +1,415 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head profile="http://gmpg.org/xfn/11">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<title>Flexible Code - Small strokes making a big difference</title>
+
+<meta name="generator" content="WordPress 2.6.2" />
+<meta name="theme"     content="Mandigo 1.38" />
+
+<link rel="stylesheet" href="http://www.flexible-code.com/wp-content/themes/mandigo/style.css.php" type="text/css" media="screen" />
+<link rel="stylesheet" href="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/scheme.css" type="text/css" media="screen" />
+<link rel="alternate" type="application/rss+xml" title="Flexible Code RSS Feed" href="http://www.flexible-code.com/feed/" />
+<link rel="pingback" href="http://www.flexible-code.com/xmlrpc.php" />
+
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://www.flexible-code.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://www.flexible-code.com/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 2.6.2" />
+
+
+<script type="text/javascript" src="http://www.flexible-code.com/wp-content/themes/mandigo/js/jquery.js"></script>
+<script type="text/javascript" src="http://www.flexible-code.com/wp-content/themes/mandigo/js/jquery.ifixpng.js"></script>
+<script type="text/javascript">jQuery.noConflict();</script>
+
+<style type="text/css">
+  a { font-weight: bold; }
+  .entry img, .entry embed, .entry object { max-width: 434px; width: expression(this.clientWidth > 434 ? 434 : true); }
+  .entry img { height: auto; }</style>
+
+</head>
+
+<body>
+
+<div id="page">
+
+<div id="header" class="png">
+	<div id="headerimg">
+		<h1 class="blogname" id="blogname"><a href="http://www.flexible-code.com/">Flexible Code</a></h1>
+		<h6 class="blogdesc" id="blogdesc">Small strokes making a big difference</h6>
+
+		<ul class="pages png head_overlay">
+			<li class="page_item"><a href="http://www.flexible-code.com/">Home</a></li>
+<li class="page_item page-item-2"><a href="http://www.flexible-code.com/about/" title="About">About</a></li>
+<li class="page_item page-item-3"><a href="http://www.flexible-code.com/gametrack/" title="GameTrack">GameTrack</a></li>
+		</ul>
+	
+	</div>
+	
+</div>
+
+<div id="main" class="png">
+<table>
+<tr>
+	<td id="content" class="narrowcolumn">
+
+		<div class="post" id="post-25">
+			<div class="postinfo">
+				
+						<div class="datestamp">
+							<div>
+								<span class="cal1 cal1x">Oct</span>
+								<span class="cal2">10</span>
+								<span class="cal3">2008</span>
+							</div>
+						</div>
+						<span class="switch-post">
+					<a href="javascript:toggleSidebars();" class="switch-sidebars"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_sidebars_hide.png" alt="" class="png" /></a><a href="javascript:togglePost(25);" id="switch-post-25"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_toggle_minus.png" alt="" class="png" /></a>
+				</span>
+
+				<h3 class="posttitle"><a href="http://www.flexible-code.com/2008/10/10/networking-on-the-iphone/" rel="bookmark" title="Permanent Link to Networking on the iPhone">Networking on the iPhone</a></h3>
+				<small>
+Posted by: <a href="http://www.flexible-code.com/author/bladnman/" title="Posts by bladnman">bladnman</a> in <a href="http://www.flexible-code.com/category/uncategorized/" title="View all posts in Uncategorized" rel="category tag">Uncategorized</a>				</small>
+
+			</div>
+
+			<div class="entry">
+<p>This one has to be listed (more honestly) under the title &#8220;Networking on a Mac (which includes iPhone)&#8221;. But this is a seriously worthwhile read. There are several projects we are looking at that may need this kind of communication.</p>
+<p><a href="http://www.macresearch.org/cocoa-scientists-part-xxviii-bonjour-and-how-do-you-do">Cocoa for Scientists (Part XXVIII): Bonjour and How Do You Do? | MacResearch</a><br />
+<blockquote>Cocoa for Scientists (Part XXVIII): Bonjour and How Do You Do?<br />By drewmccormack at Tue, Oct 7 2008 3:45am |</p>
+<p>    * Tutorials</p>
+<p>Author: Drew McCormack<br />Web Sites: macflashcards.com, macanics.net</p>
+<p>Many of you will have noticed that last week Apple lifted their NDA on the iPhone SDK, which means we are now free to talk about it. You will undoubtedly read a lot about what is in the SDK, on blogs, and in Apple’s own documentation, but one aspect of iPhone development that I found to be poorly covered was networking. I don’t mean downloading a web page, or copying files from an FTP server, I mean the low-level stuff. How do you find and talk to another iPhone or Mac? The options available on the iPhone are also available on the Mac, so it seemed like a good topic for this series.<br />Low-Level Networking</p>
+<p>One of the reasons you won’t find too many articles about low-level networking in Cocoa is two-fold:</p>
+<p>   1. There are good high-level networking options — on the Mac.<br />   2. Low-level networking is quite hard.</p>
+<p>The Mac has a technology called ‘Distributed Objects’ (DO), which makes it quite easy for one process to talk to another, even if it is on another computer. The downside of DO is that it works only on Macs, not on iPhones, and not on any other platform. If you want to communicate iPhone-to-iPhone, Mac-to-iPhone, iPhone-to-PlatformX, or Mac-to-PlatformX, you will need something more low-level.</p>
+<p>This brings us to point (2): low-level networking can be a little tricky, which means you will probably want to build your own ‘Messaging Library’, to reduce the complexity and chance of bugs. This is a set of functions and classes that allow you to easily send messages — chunks of data — from one system to another, without having to think too much about it.</p></blockquote>
+			</div>
+
+			<p class="clear">
+				<img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/comments.gif" alt="Comments" />
+<a href="http://www.flexible-code.com/2008/10/10/networking-on-the-iphone/#comments" title="Comment on Networking on the iPhone">1 Comment &#187;</a>			</p>
+		</div>
+
+
+		<div class="post" id="post-21">
+			<div class="postinfo">
+				
+						<div class="datestamp">
+							<div>
+								<span class="cal1 cal1x">Oct</span>
+								<span class="cal2">01</span>
+								<span class="cal3">2008</span>
+							</div>
+						</div>
+						<span class="switch-post">
+					<a href="javascript:toggleSidebars();" class="switch-sidebars"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_sidebars_hide.png" alt="" class="png" /></a><a href="javascript:togglePost(21);" id="switch-post-21"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_toggle_minus.png" alt="" class="png" /></a>
+				</span>
+
+				<h3 class="posttitle"><a href="http://www.flexible-code.com/2008/10/01/flash-runs-on-iphone/" rel="bookmark" title="Permanent Link to Flash Runs on iPhone!">Flash Runs on iPhone!</a></h3>
+				<small>
+Posted by: <a href="http://www.flexible-code.com/author/bladnman/" title="Posts by bladnman">bladnman</a> in <a href="http://www.flexible-code.com/category/uncategorized/" title="View all posts in Uncategorized" rel="category tag">Uncategorized</a>				</small>
+
+			</div>
+
+			<div class="entry">
+<p><img src="http://www.flashmagazine.com/images/uploads/software/cache/small_iphone-250x375.jpg" alt="Flash for the iPhone confirmed at FOTB" width="250" height="374" align="right" />It&#8217;s coming! We just need to keep pushing on Apple to support it. This could make a huge difference!</p>
+<p><a href="http://www.flashmagazine.com/news/detail/flash_for_the_iphone_confirmed_at_fotb/">Flash Magazine &gt; News &gt; Flash for the iPhone confirmed at FOTB</a></p>
+<blockquote><p>Flash for the iPhone confirmed at FOTB</p>
+<p>Flash for the iPhone confirmed at FOTB</p>
+<p>At the Flash On The Beach (FOTB) conference in Brighton, Sr. Director of Engineering at Adobe Systems Paul Betlem, confirmed that Adobe is indeed developing a Flash Player for the iPhone. However, Apple calls the shots as to when it&#8217;ll be available.</p>
+<p>The Town Hall meeting sessions are usually a great source of Adobe information and the one at this years Flash On The Beach conference was no exception. The session was full of nuggets for Flash users, but the most relevant piece of information for others was about Flash Player for the iPhone. Upon a direct question from the audience, Paul Betlem for the first time publicly confirmed that Adobe is actively developing a Flash Player for Apple&#8217;s popular phone. He said (not direct quote) &#8220;My team is working on Flash on the iPhone, but it&#8217;s a closed platform.&#8221; He noted that Apple makes all the decisions, so in other words, the ball is in Apple&#8217;s yard at this time. If Apple says yes, Adobe will have the player available in a very short time.</p>
+<p>After an interview with Adobe CEO Shantanu Narayan, the rumour mill got into high gear. Now we know that the Player exists within Adobe. Apple may have many reasons for not allowing Flash onto the iPhone, but if anyone has a good shot at getting their technology into the device, it would be Adobe. There were several other nuggets in this session, but we&#8217;ll get back to those in our FOTB conference reports.</p></blockquote>
+			</div>
+
+			<p class="clear">
+				<img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/comments.gif" alt="Comments" />
+<a href="http://www.flexible-code.com/2008/10/01/flash-runs-on-iphone/#respond" title="Comment on Flash Runs on iPhone!">No Comments &#187;</a>			</p>
+		</div>
+
+
+		<div class="post" id="post-19">
+			<div class="postinfo">
+				
+						<div class="datestamp">
+							<div>
+								<span class="cal1 cal1x">Oct</span>
+								<span class="cal2">01</span>
+								<span class="cal3">2008</span>
+							</div>
+						</div>
+						<span class="switch-post">
+					<a href="javascript:toggleSidebars();" class="switch-sidebars"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_sidebars_hide.png" alt="" class="png" /></a><a href="javascript:togglePost(19);" id="switch-post-19"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_toggle_minus.png" alt="" class="png" /></a>
+				</span>
+
+				<h3 class="posttitle"><a href="http://www.flexible-code.com/2008/10/01/apple-drop-iphone-nda/" rel="bookmark" title="Permanent Link to Apple drop iPhone NDA">Apple drop iPhone NDA</a></h3>
+				<small>
+Posted by: <a href="http://www.flexible-code.com/author/bladnman/" title="Posts by bladnman">bladnman</a> in <a href="http://www.flexible-code.com/category/uncategorized/" title="View all posts in Uncategorized" rel="category tag">Uncategorized</a>				</small>
+
+			</div>
+
+			<div class="entry">
+<p>In just GREAT news for the iPhone developers out there we hear that Apple has dropped the NDA that developers signed as part of the Apple Developer Program. This was the thing that kept us all from posting code, creating support groups, and even conducting training programs.</p>
+<p>The NDA was reasonable (perhaps) during the Beta, but since the SDK&#8217;s official release it&#8217;s been nuts to keep it alive. We all hoped this would happen. Now it won&#8217;t be NEARLY as difficult for new developers.</p>
+<p>Bring on the APPS!</p>
+<p><a href="http://www.ipodobserver.com/story/37414">Apple Drops iPhone Dev NDA || The iPod Observer - Now Playing</a><br />
+<blockquote>Apple Drops iPhone Dev NDA</p>
+<p>Wednesday, October 1st, 2008 at 11:20 AM - by Jeff Gamet</p>
+<p>Apple unexpectedly dropped its controversial nondisclosure agreement for iPhone software developers on Wednesday. The move means third party iPhone app developers, authors, and trainers can finally discuss the software development environment and share information with others.</p></blockquote>
+			</div>
+
+			<p class="clear">
+				<img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/comments.gif" alt="Comments" />
+<a href="http://www.flexible-code.com/2008/10/01/apple-drop-iphone-nda/#respond" title="Comment on Apple drop iPhone NDA">No Comments &#187;</a>			</p>
+		</div>
+
+
+		<div class="post" id="post-17">
+			<div class="postinfo">
+				
+						<div class="datestamp">
+							<div>
+								<span class="cal1 cal1x">Sep</span>
+								<span class="cal2">30</span>
+								<span class="cal3">2008</span>
+							</div>
+						</div>
+						<span class="switch-post">
+					<a href="javascript:toggleSidebars();" class="switch-sidebars"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_sidebars_hide.png" alt="" class="png" /></a><a href="javascript:togglePost(17);" id="switch-post-17"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_toggle_minus.png" alt="" class="png" /></a>
+				</span>
+
+				<h3 class="posttitle"><a href="http://www.flexible-code.com/2008/09/30/first-bug-find-and-squash/" rel="bookmark" title="Permanent Link to First bug, find and squash">First bug, find and squash</a></h3>
+				<small>
+Posted by: <a href="http://www.flexible-code.com/author/bladnman/" title="Posts by bladnman">bladnman</a> in <a href="http://www.flexible-code.com/category/uncategorized/" title="View all posts in Uncategorized" rel="category tag">Uncategorized</a>				</small>
+
+			</div>
+
+			<div class="entry">
+<p>It turns out that only moments after the first install of <a href="http://www.flexible-code.com/gametrack/">GameTrack<br /></a> came the first bug. It wasn&#8217;t a hard one to find the bottom of, but messy that it got out in the first place.</p>
+<p>The scenario was that adding something to your &#8220;wish list&#8221; from the detail page didn&#8217;t save between restarts of the application. Adding something to the wish list from the list itself worked just fine.</p>
+<p>Ah well, fun and squash. Awaiting Apple&#8217;s review and repost now.</p>
+			</div>
+
+			<p class="clear">
+				<img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/comments.gif" alt="Comments" />
+<a href="http://www.flexible-code.com/2008/09/30/first-bug-find-and-squash/#comments" title="Comment on First bug, find and squash">2 Comments &#187;</a>			</p>
+		</div>
+
+
+		<div class="post" id="post-1">
+			<div class="postinfo">
+				
+						<div class="datestamp">
+							<div>
+								<span class="cal1 cal1x">Sep</span>
+								<span class="cal2">25</span>
+								<span class="cal3">2008</span>
+							</div>
+						</div>
+						<span class="switch-post">
+					<a href="javascript:toggleSidebars();" class="switch-sidebars"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_sidebars_hide.png" alt="" class="png" /></a><a href="javascript:togglePost(1);" id="switch-post-1"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/images/icons/bullet_toggle_minus.png" alt="" class="png" /></a>
+				</span>
+
+				<h3 class="posttitle"><a href="http://www.flexible-code.com/2008/09/25/hello-world/" rel="bookmark" title="Permanent Link to Welcome to Flexible Code">Welcome to Flexible Code</a></h3>
+				<small>
+Posted by: <a href="http://www.flexible-code.com/author/admin/" title="Posts by admin">admin</a> in <a href="http://www.flexible-code.com/category/uncategorized/" title="View all posts in Uncategorized" rel="category tag">Uncategorized</a>				</small>
+
+			</div>
+
+			<div class="entry">
+<p>Welcome to the home of Flexible Code. You can find information about our most recent releases here as well as some general ramblings about technology and coding.</p>
+			</div>
+
+			<p class="clear">
+				<img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/comments.gif" alt="Comments" />
+<a href="http://www.flexible-code.com/2008/09/25/hello-world/#respond" title="Comment on Welcome to Flexible Code">No Comments &#187;</a>			</p>
+		</div>
+
+
+		<div class="navigation">
+			<div class="alignleft"></div>
+			<div class="alignright"></div>
+		</div>
+
+	</td>
+
+	<td id="sidebar1">
+		<ul class="sidebars">
+			<li><h4 class="widgettitle">Search</h4>
+				<form method="get" id="searchform" action="http://www.flexible-code.com/">
+<div><input type="text" value="" name="s" id="s" /> 
+<input type="image" id="searchsubmit" src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/search.gif" />
+</div>
+</form>
+			</li>
+			<li><h4 class="widgettitle">&nbsp;</h4>
+				<table id="wp-calendar" summary="Calendar">
+	<caption>April 2010</caption>
+	<thead>
+	<tr>
+		<th abbr="Sunday" scope="col" title="Sunday">S</th>
+		<th abbr="Monday" scope="col" title="Monday">M</th>
+		<th abbr="Tuesday" scope="col" title="Tuesday">T</th>
+		<th abbr="Wednesday" scope="col" title="Wednesday">W</th>
+		<th abbr="Thursday" scope="col" title="Thursday">T</th>
+		<th abbr="Friday" scope="col" title="Friday">F</th>
+		<th abbr="Saturday" scope="col" title="Saturday">S</th>
+	</tr>
+	</thead>
+
+	<tfoot>
+	<tr>
+		<td abbr="October" colspan="3" id="prev"><a href="http://www.flexible-code.com/2008/10/" title="View posts for October 2008">&laquo; Oct</a></td>
+		<td class="pad">&nbsp;</td>
+		<td colspan="3" id="next" class="pad">&nbsp;</td>
+	</tr>
+	</tfoot>
+
+	<tbody>
+	<tr>
+		<td colspan="4" class="pad">&nbsp;</td><td>1</td><td>2</td><td>3</td>
+	</tr>
+	<tr>
+		<td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td>
+	</tr>
+	<tr>
+		<td>11</td><td>12</td><td>13</td><td>14</td><td id="today">15</td><td>16</td><td>17</td>
+	</tr>
+	<tr>
+		<td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td>
+	</tr>
+	<tr>
+		<td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td>
+		<td class="pad" colspan="1">&nbsp;</td>
+	</tr>
+	</tbody>
+	</table>			</li>
+<li class="pagenav"><h4 class="widgettitle">Pages</h4><ul><li class="page_item page-item-2"><a href="http://www.flexible-code.com/about/" title="About">About</a></li>
+<li class="page_item page-item-3"><a href="http://www.flexible-code.com/gametrack/" title="GameTrack">GameTrack</a></li>
+</ul></li>
+			<li><h4 class="widgettitle">Categories</h4>
+				<ul>
+	<li class="cat-item cat-item-1"><a href="http://www.flexible-code.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a> (5)
+</li>
+				</ul>
+			</li>
+
+			<li><h4 class="widgettitle">Tags</h4>
+							</li>
+  <li id="linkcat-2" class="linkcat"><h2>Blogroll</h2>
+	<ul>
+<li><a href="http://wordpress.org/development/">Development Blog</a></li>
+<li><a href="http://codex.wordpress.org/">Documentation</a></li>
+<li><a href="http://wordpress.org/extend/plugins/">Plugins</a></li>
+<li><a href="http://wordpress.org/extend/ideas/">Suggest Ideas</a></li>
+<li><a href="http://wordpress.org/support/">Support Forum</a></li>
+<li><a href="http://wordpress.org/extend/themes/">Themes</a></li>
+<li><a href="http://planet.wordpress.org/">WordPress Planet</a></li>
+
+	</ul>
+</li>
+				<li>
+					<h4 class="widgettitle">Meta</h4>
+
+					<span id="rss">
+						<a href="http://www.flexible-code.com/feed/" title="RSS feed for Flexible Code"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/rss_l.gif" alt="Entries (RSS)" id="rssicon" /></a>
+					</span>
+
+					<ul>
+												<li><a href="http://www.flexible-code.com/wp-login.php">Log in</a></li>
+						<li><a href="http://wordpress.org/" title="Powered by WordPress, state-of-the-art semantic personal publishing platform.">WordPress</a></li>
+						<li><a href="http://www.onehertz.com/portfolio/wordpress/" title="More Free WordPress themes by the same author" target="_blank">Mandigo theme</a></li>
+											</ul>
+				</li>
+		</ul>
+	</td>
+</tr>
+</table>
+</div>
+
+<div id="footer" class="png">
+	<p>
+		Powered by <a href="http://wordpress.org/">WordPress</a>, <a href="http://www.onehertz.com/portfolio/wordpress/" target="_blank" title="WordPress themes">Mandigo theme</a> by tom.
+
+		<br /><a href="http://www.flexible-code.com/feed/"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/rss_s.gif" alt="" /> Entries (RSS)</a>
+		and <a href="http://www.flexible-code.com/comments/feed/"><img src="http://www.flexible-code.com/wp-content/themes/mandigo/schemes/code/images/rss_s.gif" alt="" /> Comments (RSS)</a>.
+	</p>
+</div>
+</div>
+
+
+<script type="text/javascript">
+<!-- // <![CDATA[
+
+	jQuery(document).ready(function() {
+		jQuery('#rssicon, #searchsubmit').hover(
+			function() { this.src = this.src.replace('.gif','_hover.gif'); },
+			function() { this.src = this.src.replace('_hover.gif','.gif'); }
+		);
+
+		jQuery('.entry img[align=left]' ).addClass('alignleft' );
+		jQuery('.entry img[align=right]').addClass('alignright');
+		
+		if (jQuery.browser.msie) {
+			if (/^[56]/.test(jQuery.browser.version)) {
+				jQuery.ifixpng('http://www.flexible-code.com/wp-content/themes/mandigo/images/1x1.gif');
+				jQuery('body, .png').ifixpng();
+				jQuery('.commentlist .avatar').height(36);
+			}
+
+		}
+		
+		jQuery('p:has(.dropcap)').append('<br class="clear"/>');
+
+		togglePost = function(id) {
+			if (!id) return;
+			icon = jQuery('#switch-post-'+ id +' img');
+			icon.attr('src', /minus/.test(icon.attr('src')) ? icon.attr('src').replace('minus', 'plus') : icon.attr('src').replace('plus', 'minus'));
+			jQuery('#post-'+ id +' .entry').animate({ height: 'toggle', opacity: 'toggle' }, 1000);
+		}
+
+		toggleComment = function(id) {
+			if (!id) return;
+			icon = jQuery('#switch-comment-'+ id +' img');
+			icon.attr('src', /minus/.test(icon.attr('src')) ? icon.attr('src').replace('minus', 'plus') : icon.attr('src').replace('plus', 'minus'));
+			jQuery('#comment-'+ id +' div.comment').animate({ height: 'toggle', opacity: 'toggle' }, 1000);
+		}
+
+		toggleSidebars = function() {
+			icon = jQuery('.switch-sidebars img');
+			icon.attr('src', /hide/.test(icon.attr('src')) ? icon.attr('src').replace('hide', 'show') : icon.attr('src').replace('show', 'hide'));
+			jQuery('.sidebars').animate({ width: 'toggle', height: 'toggle', padding: 'toggle', border: 'toggle' }, 1000);
+		}
+
+		jQuery('.widgettitle, .linkcat *:first, .wpg2blockwidget h3').click(function() {
+			jQuery(this).siblings().animate({ height: 'toggle', opacity: 'toggle' }, 1000);
+		}).css({cursor: 'n-resize'});
+
+		jQuery('#header .page_item').hover(
+			function() {
+				ul = jQuery(this).find('ul');
+				if (ul.hasClass('sliding')) return;
+				a  = jQuery(this).find('a' );
+				y = a.position().top + a.height();
+				x = a.position().left + a.width() - ul.width();
+				jQuery(this)
+					.find('ul')
+					.css({left:x, top:y})
+					.addClass('sliding')
+					.slideDown(300, function() { jQuery(this).removeClass('sliding'); });
+			},
+			function() {
+				jQuery(this)
+					.find('ul')
+					.addClass('sliding')
+					.slideUp(500, function() { jQuery(this).removeClass('sliding'); });
+			}
+		);
+
+		jQuery('.commentlist li:even').addClass('alt');
+});
+// ]]> -->
+</script>
+</body>
+</html>

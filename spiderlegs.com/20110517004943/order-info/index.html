@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Order Info at spiderlegs.com</title>
+<meta name="google-site-verification" content="8W37WhATar18AG7FJWNJVrDLLEXRFjN42Z8d4YKxWLQ" />
+<link rel="stylesheet" href="http://spiderlegs.com/wp-content/themes/mk3/style.css" type="text/css" media="screen" title="default" />
+<link rel="alternate" type="application/rss+xml" title="spiderlegs.com RSS Feed" href="http://spiderlegs.com/feed/" />
+<link rel="pingback" href="http://spiderlegs.com/xmlrpc.php" />
+<script src="http://spiderlegs.com/wp-content/themes/mk3/ajCart/jquery.js" type="text/javascript"></script>
+<script src="http://spiderlegs.com/wp-content/themes/mk3/ajCart/jquery.form.js" type="text/javascript"></script>
+<script src="http://spiderlegs.com/wp-content/themes/mk3/ajCart/thickbox.js" type="text/javascript"></script>
+<script type="text/javascript">
+	$(document).ready(function() {
+		var CARTDIR="http://spiderlegs.com/wp-content/themes/mk3/ajCart/";
+		var PPEmail="buzz.shabram@gmail.com";
+		imgLoader.src = CARTDIR + "loadingAnimation.gif";
+		
+		   $('.crtAdd').ajaxForm({
+		   //intercept the submit event with a callback
+		   beforeSubmit:  function(formData, jqForm, options) {
+		     //serialize form data; append to the form action; tack on ThickBox params
+		     var URL = jqForm[0].action + "?" + $.param(formData);
+		     URL += "&PPEmail="+PPEmail+"&CARTDIR="+CARTDIR;
+			 
+			 var form = jqForm[0]; 
+				 if (form.shp){
+					 var shipping = form.shp.value;
+					  if (form.shp.selectedIndex==0) {          // force a selection
+						alert ("Make a shipping selection!");
+						return false;
+						}
+					
+					 var ary = shipping.split (" ");          // break apart
+					  for (j=0; j<ary.length; j++) {  
+					    if (ary[j].length < 4) continue;
+						    tok = ary[j].substring (0,3); // first 3 chars
+						    val = ary[j].substring (3);   // get data
+						    if (tok == "hn=")             // value for item handling
+						      URL += "&" + "handling=" + val;
+						    if (tok == "hc=")             // value for handling cart
+						      URL += "&" + "handling_cart=" + val;
+						    if (tok == "s1=")             // value for shipping
+						      URL += "&" + "shipping=" + val;
+						    if (tok == "s2=")             // value for shipping2
+						      URL += "&" + "shipping2=" + val;
+					  }
+				 }	  
+		     //call ThickBox directly
+		     var caption = "My Shopping Cart";
+		     var imageGroup = false;
+		     tb_show(caption,URL,imageGroup);
+		     //cancel the form submission by returning false
+		       return false;
+		   }
+		 }); 
+		 
+	});
+</script>
+<link rel="stylesheet" href="http://spiderlegs.com/wp-content/themes/mk3/ajCart/thickbox.css" type="text/css" media="screen" title="default" />
+<script src="http://spiderlegs.com/wp-content/themes/mk3/js/FancyZoom.js" type="text/javascript"></script>
+<script src="http://spiderlegs.com/wp-content/themes/mk3/js/FancyZoomHTML.js" type="text/javascript"></script>
+	<style type="text/css">
+	body { background-color: #eaf3f2; }
+	#bar { background-color: #ffffff; }
+	#nav { background-color: #fbdd64; }
+	#nav li a { color: #000000; }
+	#bar .barhead { width: 890px; }
+	#nav .navbar { width: 890px; }
+	#wrap { width: 890px; }	
+	#content .news { width: 440px; }
+	#content .products { width: 400px; }	
+	#content .products .post { width: 216px; }
+	#content .products .widgetcase { width: 375px; }	
+	#content .grid { width: 890px; }
+	/* The following is if widget sidebar is enabled */
+	//#content .grid { width: 490px; }
+	</style>
+	<link rel="stylesheet" href="http://spiderlegs.com/wp-content/plugins/i-love-social-bookmarking/includes/style.css" type="text/css" media="screen" /><style type="text/css">div.ilsb-parent , div.ilsb-child {background-color:#FFFFFF;}div.ilsb-child {border-bottom:2px solid #FFFFFF}div.ilsb-child span {display:block;}</style><link rel="alternate" type="application/rss+xml" title="spiderlegs.com &raquo; Order Info Comments Feed" href="http://spiderlegs.com/order-info/feed/" />
+<link rel='stylesheet' id='gdsr_style_main-css'  href='http://spiderlegs.com/wp-content/plugins/gd-star-rating/css/gdsr.css.php?t=1266637362&amp;s=a05i05m20k20c05r05%23121620243046%23121620243240%23s1pchristmas%23s1pcrystal%23s1pdarkness%23s1poxygen%23s1goxygen_gif%23s1pplain%23s1ppumpkin%23s1psoft%23s1pstarrating%23s1pstarscape%23t1pclassical%23t1pstarrating%23t1gstarrating_gif%23lsgtriangles%23lsg&#038;ver=1.8.1' type='text/css' media='' />
+<link rel='stylesheet' id='gdsr_style_xtra-css'  href='http://spiderlegs.com/wp-content/gd-star-rating/css/rating.css?ver=1.8.1' type='text/css' media='' />
+<script type='text/javascript' src='http://spiderlegs.com/wp-includes/js/jquery/jquery.js?ver=1.3.2'></script>
+<script type='text/javascript' src='http://spiderlegs.com/wp-content/plugins/gd-star-rating/script.js.php?ver=1.8.1'></script>
+<script type='text/javascript' src='http://spiderlegs.com/wp-content/plugins/i-love-social-bookmarking/includes/ilsb.js?ver=0.3'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://spiderlegs.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://spiderlegs.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='spiderlegs.com' href='http://spiderlegs.com' />
+<meta name="generator" content="WordPress 2.9.1" />
+
+<!-- All in One SEO Pack 1.6.10.1 by Michael Torbert of Semper Fi Web Design[33,71] -->
+<meta name="description" content="Spiderlegs makes folding tables that are collapsible and portable. We have a wide variety of portable folding tables and collapsable furniture." />
+<link rel="canonical" href="http://spiderlegs.com/order-info/" />
+<!-- /all in one seo pack -->
+<!--[if IE]><style type="text/css">.ratemulti .starsbar .gdcurrent { -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=70)"; filter: alpha(opacity=70); }</style><![endif]-->
+<script type="text/javascript" src="http://spiderlegs.com/assets/showdiv.js"></script>
+</head>
+<body onload="setupZoom()">
+<div id="bar">
+ <div class="barhead">
+  <div style="clear:both;"></div>
+  <div class="header"><object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,0,0" width="601" height="173" id="folding-tables2" align="middle">
+         <param name="wmode" value="transparent">
+	<param name="allowScriptAccess" value="sameDomain" />
+	<param name="allowFullScreen" value="false" />
+	<param name="movie" value="http://spiderlegs.com/wp-content/themes/mk3/folding-tables2.swf" /><param name="quality" value="high" /><param name="bgcolor" value="#ffffff" /><embed src="http://spiderlegs.com/wp-content/themes/mk3/folding-tables2.swf" wmode="transparent" quality="high" bgcolor="#ffffff" width="601" height="173" name="folding-tables2" align="middle" allowScriptAccess="sameDomain" allowFullScreen="false" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />
+	</object>
+</div><!-- close header div --><div class="sdl">
+    <div class="topsearchbar">
+    <img src="http://spiderlegs.com/wp-content/themes/mk3/imgs/gold_medal.jpg" width="210" height="96" border="0" />
+        <p></p>
+        <form style="margin-bottom:0;margin:0;" method="get" action="/index.php">
+          <input class="postform" type="text" name="s" value="Search our products" size="42" id="search_input" /> 
+          <input type="image" src="http://spiderlegs.com/wp-content/themes/mk3/imgs/search-magnify.gif" value="Search" alt="Search" title="Search" />
+        </form>
+<br/><div class="ilsb-parent ilsb-arial"><a href="#" class="ilsb ilsb-share"><img src="http://www.spiderlegs.com/wp-content/plugins/i-love-social-bookmarking/includes/share.png" border="0" width="260" height="20"/></a><br /><div class="ilsb-child"><span><a rel="nofollow" href="http://digg.com/submit?phase=2&amp;url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-digg" title="Add to Digg">Digg</a></span><span><a rel="nofollow" href="http://del.icio.us/post?url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-delicious" title="Add to del.icio.us">del.icio.us</a></span><span><a rel="nofollow" href="http://www.facebook.com/share.php?u=http://spiderlegs.com/order-info/" class="ilsb ilsb-facebook" title="Share on Facebook">Facebook</a></span><span><a rel="nofollow" href="http://www.furl.net/storeIt.jsp?u=http://spiderlegs.com/order-info/&amp;t=Order+Info" class="ilsb ilsb-furl" title="Add to Furl">Furl</a></span><span><a rel="nofollow" href="http://ma.gnolia.com/bookmarklet/add?url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-magnolia" title="Add to Magnolia">Ma.gnolia</a></span><span><a rel="nofollow" href="http://reddit.com/submit?url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-reddit" title="Add to Reddit">Reddit</a></span><span><a rel="nofollow" href="http://www.stumbleupon.com/submit?url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-stumbleupon" title="Add to StumbleUpon">StumbleUpon</a></span></div></div>    </div></div><div style="clear:both;"></div></div></div>
+<div id="nav" style="">
+  <div class="navbar">
+    <ul>
+      <li><a href="http://spiderlegs.com">Home</a></li>
+      <li class="page_item page-item-95"><a href="http://spiderlegs.com/shop-2/" title="Shop">Shop</a></li>
+<li class="page_item page-item-21"><a href="http://spiderlegs.com/category/shop-folding-tables/custom-folding-tables/" title="Custom Tables">Custom Tables</a></li>
+<li class="page_item page-item-67"><a href="http://spiderlegs.com/folding-tables-reviews/" title="Reviews">Reviews</a></li>
+<li class="page_item page-item-31 current_page_item"><a href="http://spiderlegs.com/order-info/" title="Order Info">Order Info</a></li>
+<li class="page_item page-item-29"><a href="http://spiderlegs.com/media/" title="Media">Media</a></li>
+<li class="page_item page-item-2"><a href="http://spiderlegs.com/about/" title="About Spiderlegs">About Spiderlegs</a></li>
+<li class="page_item page-item-7"><a href="http://spiderlegs.com/contact-us/" title="Contact Us">Contact Us</a></li>
+	  <!-- The following line adds a "View Cart" link to the navigation menu. You may remove it if you don't want it shown -->
+      <li><a href="http://spiderlegs.com/wp-content/themes/mk3/ajCart/cart.php?cart=true&CARTDIR=http://spiderlegs.com/wp-content/themes/mk3/ajCart/&PPEmail=buzz.shabram@gmail.com" class="thickbox" title="My Shopping Cart">View Cart</a></li>
+      <!-- End of "View Cart" menu option-->
+    </ul>
+    <div style="clear:both;"></div>
+  </div>
+</div>
+<div style="clear:both;"></div>
+<div id="wrap">
+<div id="content">
+<div class="news2">
+  <div class="breadcrumbs">
+    <p><strong><a href="http://spiderlegs.com">
+      spiderlegs.com      </a></strong> &#8250;
+      Order Info    </p>
+  </div>
+      <div class="post" id="post-31">
+    <h2>
+      Order Info    </h2>
+    <p><strong>Shipping &amp; Handling:</strong></p>
+<p>We offer shipping through the United Parcel Service (UPS) or Fedex for domestic orders, UPS or US Postal Servive (USPS) to Canada, and USPS to the United Kingdom, Spain and Germany.</p>
+<p>Please  <a title="Spiderlegs folding tables contact page" href="http://spiderlegs.com/contact-us/">contact us</a> on our <a title="Spiderlegs folding tables contact page" href="http://spiderlegs.com/contact-us/">contact page</a> for mor information about ordering outside of the United States.</p>
+<hr size="1" noshade="noshade" />
+<p><br class="spacer_" /></p>
+<p><strong>Sales Tax:</strong></p>
+<p>8.25% sales tax will be charged to all orders shipping to a California address.</p>
+<hr size="1" noshade="noshade" />
+<p><br class="spacer_" /></p>
+<p><strong>Payment Options:</strong></p>
+<p>We accept the following major credit cards:</p>
+<div><img src="http://www.spiderlegs.com/assets/logo_ccVisa.gif" border="0" alt="Visa" align="absMiddle" /><img src="http://www.spiderlegs.com/assets/logo_ccMC.gif" border="0" alt="Mastercard" align="absMiddle" /> <img src="http://www.spiderlegs.com/assets/logo_ccAmex.gif" border="0" alt="American Express" align="absMiddle" /> <img src="http://www.spiderlegs.com/assets/logo_ccDiscover.gif" border="0" alt="Discover" align="absMiddle" /> <img src="http://www.spiderlegs.com/assets/PayPal_mark_37x23.gif" border="0" alt="PayPal" align="absMiddle" /></div>
+<hr size="1" noshade="noshade" />
+<p><strong>Where else to find our products :</strong></p>
+<p><a title="Spiderlegs tables retailers" href="http://spiderlegs.com/retailers">Click here</a> to see a full list of <a title="Spiderlegs online retailers" href="http://spiderlegs.com/retailers">online retailers</a> that carry our folding tables and furniture.  </p>
+<p><br class="spacer_" /></p>
+<hr size="1" noshade="noshade" />
+<p><br class="spacer_" /></p>
+<p><strong>Refund Policy:</strong></p>
+<p>Spiderlegs Tables, Inc. will gladly accept returns on all non-damaged merchandise within thirty (30) days from the date of purchase . For damaged merchandise, Spiderlegs Tables, Inc. will accept returns for merchandise within thirty (30) days of purchase for all merchandise covered under the terms of Spiderlegs two-year warranty.  Custom Tables may not be returned without approval. (A copy of the written warranty is included with each warrantied item. To get a copy before ordering, please write Spiderlegs Tables, Inc. , P.O. Box 136, Carmel Valley, California 93924).</p>
+<p>Please send returns to:</p>
+<p>Spiderlegs Tables, Inc.<br />
+ 8 Via Contenta, Ste D<br />
+Carmel Valley, California 93924<br />
+(831) 659-5818</p>
+<p>You must include your name, address, and telephone. To provide serve our customers, we would greatly appreciate a note letting us know why you are returning your merchandise. An original sales receipt is not required. All return refunds will be made in the form of original payment except cash sales, which will be made via check.</p>
+<hr size="1" noshade="noshade" />
+<p><br class="spacer_" /></p>
+<p><strong>Privacy Policy:</strong></p>
+<p>In order to service our customers and to better track warranty information, Spiderlegs Tables, Inc. does collect limited information on our customers including name, phone number, address, email address and credit card information. Additionally, we will collect information on individuals who have expressed and requested product, service, or organizational information on Spiderlegs Tables. By visiting SpiderlegsTables.com or Spiderlegs.com you are agreeing to the terms of this Privacy Policy.</p>
+<p>At no time will we share this information with any other company, including affiliates, without your consent except as needed by investors, hired third parties providing services to Spiderlegs Tables, Inc., or in the case of acquisition or transfer of ownership. In the case of investors and/or hired third parties, Spiderlegs Tables, Inc. will take steps to assure private information is not shared except as needed to complete an appropriate evaluation of Spiderlegs Tables, Inc. or in the course of conducting the necessary tasks needed as it pertains to doing business with Spiderlegs Tables, Inc. At no time will we give, sell, or otherwise distribute your personal information to any third party outside the circumstances mentioned above.</p>
+<p>For marketing or public relations, aggregate information on our clients may be distributed. In no case will information on individuals be distributed for any purpose other than those instances listed above.</p>
+<p>Customers using SpiderlegsTables.com or Spiderlegs.com must be 18 years of age. Minors may only use SpiderlegsTables.com or Spiderlegs.com with adult supervision. By using SpiderlegTables.com or Spiderlegs.com, you are declaring that you are 18 years of age or above or are using this site with adult supervision.</p>
+<p>Spiderlegs products are offered through other retail websites. Spiderlegs Tables, Inc. Privacy Policy does not cover information collected from these websites. Please refer to your retailer&#8217;s Privacy Policy.</p>
+<p>Spiderlegs Tables, Inc. believes in protecting the privacy of our customers. Nevertheless, because of changing business conditions, we may have to make future adjustments to our Privacy Policy. Any changes to our Privacy Policy will be posted on Spiderlegs.com.</p>
+<hr size="1" noshade="noshade" />
+<p><br class="spacer_" /></p>
+<p><strong>Customer Service:</strong></p>
+<p>For all customer service and order questions, please <a title="Contact us about our folding tables" href="http://spiderlegs.com/contact-us/">Contact Us</a>.</p>
+  </div>
+  <br/><div class="ilsb-parent ilsb-arial"><a href="#" class="ilsb ilsb-share"><img src="http://www.spiderlegs.com/wp-content/plugins/i-love-social-bookmarking/includes/share.png" border="0" width="260" height="20"/></a><br /><div class="ilsb-child"><span><a rel="nofollow" href="http://digg.com/submit?phase=2&amp;url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-digg" title="Add to Digg">Digg</a></span><span><a rel="nofollow" href="http://del.icio.us/post?url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-delicious" title="Add to del.icio.us">del.icio.us</a></span><span><a rel="nofollow" href="http://www.facebook.com/share.php?u=http://spiderlegs.com/order-info/" class="ilsb ilsb-facebook" title="Share on Facebook">Facebook</a></span><span><a rel="nofollow" href="http://www.furl.net/storeIt.jsp?u=http://spiderlegs.com/order-info/&amp;t=Order+Info" class="ilsb ilsb-furl" title="Add to Furl">Furl</a></span><span><a rel="nofollow" href="http://ma.gnolia.com/bookmarklet/add?url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-magnolia" title="Add to Magnolia">Ma.gnolia</a></span><span><a rel="nofollow" href="http://reddit.com/submit?url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-reddit" title="Add to Reddit">Reddit</a></span><span><a rel="nofollow" href="http://www.stumbleupon.com/submit?url=http://spiderlegs.com/order-info/&amp;title=Order+Info" class="ilsb ilsb-stumbleupon" title="Add to StumbleUpon">StumbleUpon</a></span></div></div><br/><br/><br/><br/><br/><br/><br/>
+</div>
+<div style="clear: both"></div>
+</div>
+<div id="footer">
+<script type="text/javascript"><!--
+google_ad_client = "pub-5738302895408769";
+/* 728x90 Spiderlegs.com */
+google_ad_slot = "3019596836";
+google_ad_width = 728;
+google_ad_height = 90;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+  <div class="col1">
+    <p>Search for an item:</p>
+    <form style="margin-bottom:0;margin:0;" method="get" action="/index.php">
+      <input class="postform" type="text" name="s" value="" size="42" id="search_input" />
+      <input type="image" src="http://spiderlegs.com/wp-content/themes/mk3/imgs/sf.gif" value="Search" alt="Search" title="Search" />
+    </form>
+  </div>
+  <div class="col2">
+    <p>Have items in your cart?<br />
+      <img src="http://spiderlegs.com/wp-content/themes/mk3/imgs/calc.png"> <a href="http://spiderlegs.com/wp-content/themes/mk3/ajCart/cart.php?cart=true&CARTDIR=http://spiderlegs.com/wp-content/themes/mk3/ajCart/&PPEmail=buzz.shabram@gmail.com" class="thickbox" title="My Shopping Cart">View it now to checkout</a></p> 
+  </div>
+  <div style="clear: both"></div>
+</div>
+<div id="copyright">
+  <p>
+    <a href="http://www.portable-folding-tables.com">Home</a> | <a href="http://spiderlegs.com/shop-2/">Shop</a> | <a href="http://spiderlegs.com/category/shop-folding-tables/custom-folding-tables/">Custom Tables</a> | <a href="http://spiderlegs.com/folding-tables-reviews/">Reviews</a> | <a href="http://spiderlegs.com/order-info/">Order Info</a> | <a href="http://spiderlegs.com/media/">Media</a> | <a href="http://spiderlegs.com/about/">About</a> | <a href="http://spiderlegs.com/contact-us/">Contact Us</a> | <a href="http://spiderlegs.com/wp-content/themes/mk3/ajCart/cart.php?cart=true&CARTDIR=http://spiderlegs.com/wp-content/themes/mk3/ajCart/&PPEmail=buzz.shabram@gmail.com">View Cart</a><br/><br/>
+Copyright © 2004-2010 Spiderlegs Handcrafted Portable Tables, LP   |   US PAT. #'s 6,799,466 & 7,337,728 European Patent 1 466 644</div>
+<div style="clear: both"></div>
+</div>
+<div id="lightbox">
+<div id="lbox2">
+<p><img src="http://spiderlegs.com/assets/loader.gif" width="32" height="32" border="0" alt="Loading" align="absmiddle" class="lightimg" /><b>Please wait.</b> We're transferring your order to a secure server...</p>
+</div>
+</div>
+
+<!-- tracker added by Ultimate Google Analytics plugin v1.6.0: http://www.oratransplant.nl/uga -->
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-15146299-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script>
+</body></html>

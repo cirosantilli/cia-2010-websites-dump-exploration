@@ -1,0 +1,951 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=euc-kr" />
+<title>::7070월드::스포츠정보의신페러다임</title>
+<link href="common/css/main_structure.css" rel="stylesheet" type="text/css" />
+<script language="javascript" src="common/js/global.js"></script>
+<script type="text/javascript" src="common/js/global_url.js"></script>
+<script type="text/javascript" src="common/js/jquerypack.js"></script>
+<script type="text/javascript" src="common/js/stepcarousel.js"></script>
+
+<!-- 통계관련 -->
+<script type="text/javascript" charset="euc-kr" src="http://log.inside.daum.net/dwi_log/js/dwi.js"></script>
+
+<!--팝업관련-->
+<script language="JavaScript">
+	function popupOpen2(){
+		if(GetCookie("popup2") != "done"){
+		    win2 = window.open("/popup/20110125.html","popup2",'width=350,height=345, scrollbars=no,top=0,left=470');
+		}
+	}
+	
+	function popupOpen3(){
+		if(GetCookie("popup3") != "done"){
+		    win1 = window.open("/popup/20101231.html","popup3",'width=400,height=420, scrollbars=no,top=0,left=830');
+		}
+	}
+	
+	function popupOpen1(){
+		if(GetCookie("popup1") != "done"){
+		    win1 = window.open("/popup/20101207.html","popup1",'width=463,height=582, scrollbars=no,top=0,left=0');
+		}
+	}
+
+	function GetCookie(name){
+	    var arg = name + "=";
+	    var alen = arg.length;
+	    var clen = document.cookie.length;
+	    var i = 0;
+	    
+	    while(i < clen)
+	 {
+	        var j = i + alen;
+	        if(document.cookie.substring(i, j) == arg)
+	        return getCookieVal(j)
+	        i = document.cookie.indexOf(" ", i) + 1
+	        if(i == 0) break
+	    }
+	    return null
+	}
+
+	function getCookieVal(offset){
+	    var endstr = document.cookie.indexOf(";", offset)
+	    if(endstr == -1)
+	        endstr = document.cookie.length
+	    return unescape(document.cookie.substring(offset, endstr))
+	}
+
+    try {
+        popupOpen2();
+        popupOpen1();
+        popupOpen3();
+    }
+    catch(e) {}
+ </script>
+<!--팝업관련-->
+
+
+<script type="text/javascript" >
+ _dwiPID="d-SBE-218";
+ if(typeof(_dwiCatch) == "function") { _dwiCatch();}
+</script>
+<!-- 통계관련 -->
+
+<script language='JavaScript'>
+<!--
+function CheckForm(Form){ 
+	if (document.loginForm.ID.value==''){
+		alert('ID를 입력하여 주십시요.');
+		document.loginForm.ID.focus();
+
+	}else	if (document.loginForm.PASS.value==''){
+		alert('비밀번호를 입력하여 주십시요.');
+		document.loginForm.PASS.focus();
+
+	}else	{
+		document.loginForm.action="/member/login.php";
+		document.loginForm.submit();
+	}
+}
+//-->
+</script>
+
+
+<!-- div 팝업숨김
+<script language="Javascript">
+function setCookie( name, value, expiredays ) {
+    var todayDate = new Date();
+        todayDate.setDate( todayDate.getDate() + expiredays );
+        document.cookie = name + "=" + escape( value ) + "; path=/; expires=" + todayDate.toGMTString() + ";"
+}
+
+function closeWin(div, chk, cookname) {
+    if ( document.getElementById(chk).checked ){
+        setCookie(cookname, "done", 1);
+    }
+    document.getElementById(div).style.visibility = "hidden";
+}
+
+window.onload = function() {
+   cookiedata = document.cookie;  
+   /* popup1 */
+   if ( cookiedata.indexOf("maindiv=done") < 0 ){    
+     document.getElementById('divpop').style.visibility = "visible";
+   } else {
+     document.getElementById('divpop').style.visibility = "hidden";
+   }
+
+   popup2
+   if ( cookiedata.indexOf("maindiv2=done") < 0 ){
+     document.getElementById('divpop2').style.visibility = "visible";	
+   } else {	*/
+    document.getElementById('divpop2').style.visibility = "hidden";
+   }
+}
+
+</script>
+-->
+
+<!--중앙layer이벤트-->
+<script style="text/javascript"> 
+//<![CDATA[
+// 쿠키를 만듭니다. 아래 closeWin() 함수에서 호출됩니다 
+function setCookie( name, value, expiredays ) 
+{ 
+var todayDate = new Date(); 
+todayDate.setDate( todayDate.getDate() + expiredays ); 
+document.cookie = name + "=" + escape( value ) + "; path=/; expires=" + todayDate.toGMTString() + ";" 
+} 
+// 체크후 닫기버튼을 눌렀을때 쿠키를 만들고 창을 닫습니다 
+function closeWin() { 
+	setCookie( "out_layer2", "done" , 0); // 오른쪽 숫자는 쿠키를 유지할 기간을 설정합니다 
+	//parent.ClosePro();
+	document.all.out_layer2.style.display='none';	
+} 
+//]]>
+</script>
+
+</head>
+<body bgcolor="#FFFFFF" text="#000000" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+
+ <!--중앙layer이벤트-->
+	<div style="position: relative; top: 0pt; left: 0pt; z-index:50000;display: block;" id="out_layer2">
+		<div style="position: absolute;top:410px; left:553px;z-index:500000; background:#fff; border:1px solid #c7c5c6;">
+			
+			<div style="width:449px; position: absolute;top:-15px; left:-1px; z-index:5000; text-align:right; padding:7px 5px; background:#000; border:1px solid #c7c5c6; border-bottom:none; ">
+			<img border="0" style="cursor:hand" alt="close" onfocus="blur()" onclick="closeWin();" src="http://7070world.co.kr/image/btn_close.gif" /></div>
+			<object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000"
+				codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,0,0"
+				width="459" height="284">
+				<param name="movie" value="http://7070world.co.kr/image/banner_20101229.swf" />
+				<param name="wmode" value="window" />
+				<!--[if !IE]>-->
+				<object type="application/x-shockwave-flash" data="http://7070world.co.kr/images/banner_20101229.swf" width="459" height="284">
+				<!--<![endif]-->
+				<param name="wmode" value="window" />
+				<p>스마트폰 전용어플 M-토돌이</p>
+				<!--[if !IE]>-->
+				</object>
+				<!--<![endif]-->
+			</object>
+			
+		</div>
+	</div>
+ <!--//중앙layer이벤트-->
+<!-- div popup1숨김
+<div id="divpop" style="position:absolute; left:200px; top:100; z-index:20000000; visibility:hidden;"> 
+<table class="tbl_01"> 
+<tr> 
+    <td height=86> 
+    </td> 
+</tr> 
+<tr> 
+    <td align=center bgcolor=white> 
+    <img src="http://7070world.co.kr/image/event_popup.jpg" border="0" usemap="#Map" /><map name="Map"><area shape="rect" coords="126,279,282,323" href="http://www.7070world.co.kr/customer/event_view.php?page=1&num=1&g_num=1&sub_depth=0&sub_num=0"></map>
+    </td> 
+</tr> 
+<tr><form name="notice_form"> 
+    <td align=right bgcolor=e3e3e3><input type="checkbox" id="chkbox" value="checkbox">오늘 하루 이 창을 열지 않음 
+        <a href="javascript:closeWin('divpop', 'chkbox', 'maindiv');"><img src="../bbs/image/close_bt.gif" width="42" height="20" align="absmiddle" /></a> 
+    </td> 
+</tr> 
+    </form> 
+</table> 
+</div>
+-->
+<!-- POPUP2 -->
+<!--
+<div id="divpop2" style="position:absolute; left:200px; top:100; z-index:10000000; visibility:hidden;"> 
+<table class="tbl_01"> 
+<tr> 
+    <td height=86> 
+    </td> 
+</tr> 
+<tr> 
+    <td align=center bgcolor=white> 
+    <img src="http://7070world.co.kr/image/popup_20100507.jpg" border="0" />
+    </td> 
+</tr> 
+<tr><form name="notice_form"> 
+    <td align=right bgcolor=e3e3e3><input type="checkbox" id="chkbox2" value="checkbox">오늘 하루 이 창을 열지 않음 
+        <a href="javascript:closeWin('divpop2', 'chkbox2', 'maindiv2');"><img src="../bbs/image/close_bt.gif" width="42" height="20" align="absmiddle" /></a> 
+    </td> 
+</tr> 
+    </form> 
+</table> 
+</div>
+-->
+<!--//팝업-->
+</head>
+<!-- <body onBeforeUnload="closewin()"> -->
+<body  oncontextmenu='return false' ondragstart='return false' onselectstart='return false' >
+<!--outer-->
+<div id="outer">
+<div id="openmenu"><script type="text/javascript">flashWrite('image/topmenu_big.swf',900,160,'','#ffffff','transparent')</script><noscript>메인메뉴
+</noscript></div>
+  <!--top_outer-->
+<div id="top_outer">
+    <div id="event"><img src="image/top_evnt.gif" width="342" height="86" /></div>
+    <div id="top_right">
+      <div id="logo"><a href="#" onclick="link(0); return false;"><img src="image/logo.gif" alt="7070월드" width="210" height="46" /></a></div>
+      <ul class="global">
+        <li><a href="#" onclick="link(0); return false;"><img src="image/home_icon.gif" alt="HOME"  /></a></li>
+        <li><a href="#" onclick="link(10,1); return false;"><img src="image/login_bt.gif" alt="로그인" width="38" height="13" /></a></li>
+        <li><a href="#" onclick="link(10,3); return false;"><img src="image/join_bt.gif" alt="회원가입" width="49" height="13" /></a></li>
+        <li><a href="#" onclick="link(15,1); return false;"><img src="image/customer_bt.gif" alt="고객센터" width="49" height="13" /></a></li>
+        <li><a href="#" onclick="link(11,1); return false;"><img src="image/sitemap_bt.gif" alt="사이트맵" width="44" height="13" /></a></li>
+      </ul>
+      <ul class="btn">
+        <li style="width:85px;"><!--<a href="#" onclick="link(19); return false;" onfocus='blur()'><img src="image/use_bt.gif" alt="수익률대회" width="85" height="26" /></a>--></li>
+        
+        <li><font color="#FFFFFF">------------------------</font></li>
+        
+		<li><a href="#" onclick="link(8,1); return false;" onfocus='blur()' onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image73','','/image/score2_bt02.gif',1)"><img src="/image/score2_bt.gif" name="Image73" border="0" id="Image73" alt="국내외 실시간 경기정보" /></a></li>
+        
+        <!--쇼핑센타 <li><a href="#" onclick="link(17); return false;" onfocus='blur()' onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image74','','/image/data_bt02.gif',1)"><img src="/image/data_bt.gif" alt="놀이마당" name="Image74" border="0" id="Image74" /></a></li>-->
+        
+      </ul>
+    </div>
+  </div>
+  <!--//top_outer-->
+  <!--content_outer-->
+  <div id="content_outer">
+    <!--content_left-->
+    <div id="content_left">
+	 <div style="height: 68px;"></div>
+      <!--topmenu-->
+	  <!--<script type="text/javascript">flashWrite('image/topmenu.swf?PageNum='+hn+'&subNum='+sn,900,68,'','#ffffff','transparent')</script><noscript>메인메뉴</noscript>-->
+      <!--//topmenu-->
+      <!--left-->
+      <div id="left">
+       <!--login-->
+        <div id="login">
+          <table width="100%" class="tbl_01">
+		  <form action="" method="post" name="loginForm"  onsubmit='return false'>
+		  <input name="reurl" type="hidden" value="" />
+		  <tr>
+            <td height="33" colspan="3" valign="top"><img src="image/mainlogin_tit.gif" width="95" height="20" /></td></tr>
+            <tr>
+            <tr>
+              <td width="30"><img src="image/id.gif" width="30" height="20" /></td>
+              <td>
+                  <input name="ID" type="text" class="input_login" id="IDWord" style="width: 120px;"  tabindex=1/>
+              </td>
+              <td width="53" rowspan="2">
+			  <img src="image/btn_login.gif"  alt="로그인" align="middle" tabindex="3" style="cursor:hand" onclick="CheckForm(this)" onkeyup="if(event.keyCode==13){CheckForm();}" tabindex=3/>              </td>
+            </tr>
+            <tr>
+              <td><img src="image/pw.gif" width="30" height="20" align="absmiddle" /></td>
+              <td>
+                  <input name="PASS" type="password" class="input_login" id="PWWord" style="width: 120px;"  tabindex=2 onkeyup="if(event.keyCode==13){CheckForm();}"/>
+              </td>
+            </tr>
+			 <tr>
+              <td height="10" colspan="3"></td>
+            </tr>
+            <tr>
+              <td height="30"  colspan="3" style="padding-left: 20px;"><a href="/member/join_1.php"><img src="image/loginjoin_bt.gif" alt="회원가입" width="54" height="16" /></a><a href="/member/idpw_find.php"><a href="/member/idpw_find.php"><img src="image/idpw_find.gif" alt="아이디/비밀번호찾기" width="101" height="16" /></a></a></td>
+            </tr>
+          </form>
+		  </table>
+		  <!--로그인했을때-->
+<!--무료회원
+		<table width="100%" class="tbl_01">
+            <tr>
+              <td colspan="3"><img src="image/free_login_tit.gif" alt="무료회원" width="126" height="14" /></td>
+            </tr>
+            <tr>
+              <td height="24" colspan="3" align="center" valign="bottom" class="white"><span class="yellow">아니디</span>님 안녕하세요.</td>
+            </tr>
+            <tr>
+              <td colspan="3"><img src="image/login_line.gif" width="205" height="2" /></td>
+            </tr>
+            <tr>
+              <td height="4" colspan="3"></td>
+            </tr>
+            <tr>
+              <td colspan="3" class="white"><table width="100%" class="tbl_01">
+                  <tr>
+                    <td><img src="image/login_tit01.gif" alt="회원등급" width="59" height="16" align="absmiddle" /><span class="yellow">무료회원<a href="#"><img src="image/mainlogin_bt01.gif" alt="유료회원전환" width="69" height="19" hspace="3" align="absmiddle" /></a></span></td>
+                  </tr>
+                  <tr>
+                    <td><img src="image/login_tit02.gif" alt="클로버" width="59" height="16" align="absmiddle" /><strong><span class="yellow">XXX</span></strong>개</td>
+                  </tr>
+                  <tr>
+                    <td><img src="image/login_tit03.gif" alt="SMS 문자서비스" width="91" height="16" align="absmiddle" /><a href="#"><img src="image/mainlogin_bt02.gif" alt="SMS 추가신청" width="69" height="19" hspace="18" align="absmiddle" /></a></td>
+                  </tr>
+                </table></td>
+            </tr>
+            <tr>
+              <td height="4" colspan="3"></td>
+            </tr>
+            <tr>
+              <td colspan="3"><img src="image/login_line.gif" width="205" height="2" /></td>
+            </tr>
+            <tr>
+              <td height="30" colspan="3" align="center"><a href="#" onclick="link(12); return false;"><img src="image/my_mainbt.gif" alt="마이페이지" width="59" height="16" /></a><a href="#" onclick="link(10,4); return false;" ><img src="image/logout_mainbt.gif" alt="로그아웃" width="54" height="16" /></a></td>
+            </tr>
+          </table>
+-->
+<!--유료회원
+<table width="100%" class="tbl_01">
+            <tr>
+              <td colspan="3"><img src="image/paid_login_tit.gif" alt="유료회원" width="126" height="14" /></td>
+            </tr>
+            <tr>
+              <td height="24" colspan="3" align="center" valign="bottom" class="white"><span class="yellow">아니디</span>님 안녕하세요.</td>
+            </tr>
+            <tr>
+              <td colspan="3"><img src="image/login_line.gif" width="205" height="2" /></td>
+            </tr>
+            <tr>
+              <td height="4" colspan="3"></td>
+            </tr>
+            <tr>
+              <td colspan="3" class="white"><table width="100%" class="tbl_01">
+                  <tr>
+                    <td width="57%"><img src="image/login_tit01.gif" alt="회원등급" width="59" height="16" align="absmiddle" /><span class="yellow">유료회원</span></td>
+                    <td width="43%" height="19"><strong>XX월 XX일</strong></td>
+                  </tr>
+                  <tr>
+                    <td colspan="2"><img src="image/login_tit02.gif" alt="클로버" width="59" height="16" align="absmiddle" /><strong><span class="yellow">XXX</span></strong>개</td>
+                  </tr>
+                  <tr>
+                    <td height="19" colspan="2"><img src="image/login_tit03.gif" alt="SMS 문자서비스" width="91" height="16" align="absmiddle" /><strong><span class="yellow">수신중</span></strong> <strong>XX일</strong></td>
+                  </tr>
+                </table></td>
+            </tr>
+            <tr>
+              <td height="4" colspan="3"></td>
+            </tr>
+            <tr>
+              <td colspan="3"><img src="image/login_line.gif" width="205" height="2" /></td>
+            </tr>
+            <tr>
+              <td height="30" colspan="3" align="center"><a href="#" onclick="link(12); return false;"><img src="image/my_mainbt.gif" alt="마이페이지" width="59" height="16" /></a><a href="#" onclick="link(10,4); return false;" ><img src="image/logout_mainbt.gif" alt="로그아웃" width="54" height="16" /></a></td>
+            </tr>
+          </table>
+		  -->
+		  <!--예측전문가
+		  <table width="100%" class="tbl_01">
+            <tr>
+              <td colspan="3"><img src="image/master_login_tit.gif" alt="예측전문가" width="136" height="14" /></td>
+            </tr>
+            <tr>
+              <td height="24" colspan="3" align="center" valign="bottom" class="white"><span class="yellow">아니디</span>님 안녕하세요.</td>
+            </tr>
+            <tr>
+              <td colspan="3"><img src="image/login_line.gif" width="205" height="2" /></td>
+            </tr>
+            <tr>
+              <td height="4" colspan="3"></td>
+            </tr>
+            <tr>
+              <td colspan="3" class="white"><table width="100%" class="tbl_01">
+                  <tr>
+                    <td height="19"><img src="image/login_tit01.gif" alt="회원등급" width="59" height="16" align="absmiddle" /><span class="yellow">예측전문가</span></td>
+                  </tr>
+                  <tr>
+                    <td><img src="image/login_tit02.gif" alt="클로버" width="59" height="16" align="absmiddle" /><strong><span class="yellow">XXX</span></strong>개</td>
+                  </tr>
+                  <tr>
+                    <td height="19"><img src="image/login_tit03.gif" alt="SMS 문자서비스" width="91" height="16" align="absmiddle" /><strong><span class="yellow">수신중</span></strong> <strong>XX일</strong></td>
+                  </tr>
+                </table></td>
+            </tr>
+            <tr>
+              <td height="4" colspan="3"></td>
+            </tr>
+            <tr>
+              <td colspan="3"><img src="image/login_line.gif" width="205" height="2" /></td>
+            </tr>
+            <tr>
+              <td height="30" colspan="3" align="center"><a href="#" onclick="link(12); return false;"><img src="image/my_mainbt.gif" alt="마이페이지" width="59" height="16" /></a><a href="#" onclick="link(10,4); return false;" ><img src="image/logout_mainbt.gif" alt="로그아웃" width="54" height="16" /></a></td>
+            </tr>
+          </table>-->
+<!--관리자
+<table width="100%" class="tbl_01">
+            <tr>
+              <td colspan="3"><img src="image/admin_login_tit.gif" alt="관리자" width="118" height="14" /></td>
+            </tr>
+            <tr>
+              <td height="24" colspan="3" align="center" valign="bottom" class="white"><span class="yellow">아니디</span>님 안녕하세요.</td>
+            </tr>
+            <tr>
+              <td colspan="3"><img src="image/login_line.gif" width="205" height="2" /></td>
+            </tr>
+            <tr>
+              <td height="4" colspan="3"></td>
+            </tr>
+            <tr>
+              <td colspan="3" class="white"><table width="100%" class="tbl_01">
+                  <tr>
+                    <td height="19"><img src="image/login_tit01.gif" alt="회원등급" width="59" height="16" align="absmiddle" /><span class="yellow">관리자</span></td>
+                  </tr>
+                  <tr>
+                    <td><img src="image/login_tit02.gif" alt="클로버" width="59" height="16" align="absmiddle" /><strong><span class="yellow">XXX</span></strong>개</td>
+                  </tr>
+                  <tr>
+                    <td height="19"><img src="image/login_tit03.gif" alt="SMS 문자서비스" width="91" height="16" align="absmiddle" /><strong><span class="yellow">수신중</span></strong> <strong>XX일</strong></td>
+                  </tr>
+                </table></td>
+            </tr>
+            <tr>
+              <td height="4" colspan="3"></td>
+            </tr>
+            <tr>
+              <td colspan="3"><img src="image/login_line.gif" width="205" height="2" /></td>
+            </tr>
+            <tr>
+              <td height="30" colspan="3" align="center"><a href="#" onclick="link(12); return false;"><img src="image/my_mainbt.gif" alt="마이페이지" width="59" height="16" /></a><a href="#" onclick="link(10,4); return false;" ><img src="image/logout_mainbt.gif" alt="로그아웃" width="54" height="16" /></a></td>
+            </tr>
+          </table>
+-->
+		</div>
+		<!--//login-->
+        <!--deadline-->
+        <div id="deadline">
+          <table width="94%" class="tbl_01 white">
+            <tr>
+              <td width="36%" bgcolor="#0d1d5c" class="t_c bold">게임명</td>
+              <td width="22%" bgcolor="#0d1d5c" class="t_c bold">회차</td>
+              <td width="42%" bgcolor="#0d1d5c" class="t_c bold">마감시간</td>
+            </tr>
+
+			<tr onclick=location.href='/soccer/soccer_2.php?ing=Y&year=2011&num=5' style='cursor:hand' onMouseOver="this.style.backgroundColor='#0d1d5c'" onMouseOut="this.style.backgroundColor=''">
+              <td height='22' align='left' style='padding-left:5px'>축구스페셜</td>
+              <td align='center'>5회차</td>
+              <td align='center' class='yellow'>01일 00:35 전</td>
+            </tr>
+	
+			<tr onclick=location.href='/proto/proto_1.php?ing=Y&year=2011&num=10' style='cursor:hand' onMouseOver="this.style.backgroundColor='#0d1d5c'" onMouseOut="this.style.backgroundColor=''">
+              <td height='22' align='left' style='padding-left:5px'>프로토승부식</td>
+              <td align='center'>10회차</td>
+              <td align='center' class='yellow'>01일 00:35 전</td>
+            </tr>
+	
+			<tr onclick=location.href='/golf/golf_1.php?ing=Y&year=2011&num=3' style='cursor:hand' onMouseOver="this.style.backgroundColor='#0d1d5c'" onMouseOut="this.style.backgroundColor=''">
+              <td height='22' align='left' style='padding-left:5px'>골프승무패</td>
+              <td align='center'>3회차</td>
+              <td align='center' class='yellow'>02일 00:25 전</td>
+            </tr>
+	
+			<tr onclick=location.href='/golf/golf_2.php?ing=Y&year=2011&num=3' style='cursor:hand' onMouseOver="this.style.backgroundColor='#0d1d5c'" onMouseOut="this.style.backgroundColor=''">
+              <td height='22' align='left' style='padding-left:5px'>골프스페셜</td>
+              <td align='center'>3회차</td>
+              <td align='center' class='yellow'>02일 00:25 전</td>
+            </tr>
+	
+			<tr onclick=location.href='/basketball/basketball_3.php?ing=Y&year=2011&num=13' style='cursor:hand' onMouseOver="this.style.backgroundColor='#0d1d5c'" onMouseOut="this.style.backgroundColor=''">
+              <td height='22' align='left' style='padding-left:5px'>농구매치</td>
+              <td align='center'>13회차</td>
+              <td align='center' class='yellow'>01일 17:25 전</td>
+            </tr>
+	<!-- 			<tr>
+              <td height="22" align="center">축구스페셜</td>
+              <td align="center">15회차</td>
+              <td align="center" class="yellow">마감 hh:ss 전</td>
+            </tr>
+            <tr>
+              <td height="22" align="center">축구스페셜</td>
+              <td align="center">15회차</td>
+              <td align="center" class="yellow">마감 hh:ss 전</td>
+            </tr>
+            <tr>
+              <td height="22" align="center">축구스페셜</td>
+              <td align="center">15회차</td>
+              <td align="center" class="yellow">마감 hh:ss 전</td>
+            </tr>
+            <tr>
+              <td height="22" align="center">축구스페셜</td>
+              <td align="center">15회차</td>
+              <td align="center" class="yellow">마감 hh:ss 전</td>
+            </tr>
+            <tr>
+              <td height="22" align="center">축구스페셜</td>
+              <td align="center">15회차</td>
+              <td align="center" class="yellow">마감 hh:ss 전</td>
+            </tr> -->
+          </table>
+        </div>
+        <!--//deadline-->
+        <!--issue-->
+        <div id="issue" >
+       
+		<!-- <p><a href="/member/sms_service.php"><img src="image/banner_1.gif" alt="sms신청" /></a></p>
+		<p style="padding-bottom: 8px;"><a href="#" onclick="link(222); return false;"><img src="image/banner_2.gif" alt="동영상편성표" /></a></p>-->
+        
+        <p style="padding-top:5px;"></p>
+        
+          <p class="tit"><img src="image/issue_tit.gif" alt="배팅긴급속보" /></p>
+          <p class="more"><a href="/data/data_2.php"><img src="image/more.gif" alt="more" width="44" height="18" /></a></p>
+          <dl style="padding-top:8px;">
+                
+			<dt class="bbs"><img src='/image/issue_s.gif' width='30' height='16' style='margin-bottom: -4px;'/> <a href="javascript:val2('',341,'75','0','0')"><프로토 10회> 최근 이적 ..</a><img src='image/new.gif' width='11' height='11' /></dt>
+            <dd class="bbs"></dd>
+                
+			<dt class="bbs"><img src='/image/issue_s.gif' width='30' height='16' style='margin-bottom: -4px;'/> <a href="javascript:val2('',340,'74','0','0')"><프로토10회차> 파르마</a><img src='image/new.gif' width='11' height='11' /></dt>
+            <dd class="bbs"></dd>
+                
+			<dt class="bbs"><img src='/image/issue_s.gif' width='30' height='16' style='margin-bottom: -4px;'/> <a href="javascript:val2('',339,'73','0','0')"><프로토 10회차> 칼리아리</a><img src='image/new.gif' width='11' height='11' /></dt>
+            <dd class="bbs"></dd>
+                
+			<dt class="bbs"><img src='/image/issue_s.gif' width='30' height='16' style='margin-bottom: -4px;'/> <a href="javascript:val2('',338,'72','0','0')"><프로토10회차> 주중 경기 ..</a><img src='image/new.gif' width='11' height='11' /></dt>
+            <dd class="bbs"></dd>
+                
+			<dt class="bbs"><img src='/image/issue_s.gif' width='30' height='16' style='margin-bottom: -4px;'/> <a href="javascript:val2('',336,'71','0','0')"><프로토9회차> 일본</a></dt>
+            <dd class="bbs"></dd>
+                
+
+            <!-- <dt class="bbs"><img src="image/issue_b.gif" width="30" height="16" style="margin-bottom: -4px;"/><a href="#" onclick="link(5,2); return false;">성남 4강진출 ...</a></dt>
+            <dd class="bbs"></dd>
+            <dt class="bbs"><img src="image/issue_s.gif" width="30" height="16" style="margin-bottom: -4px;"/><a href="#" onclick="link(5,2); return false;">성남 4강진출 ...</a></dt>
+            <dd class="bbs"></dd>
+            <dt class="bbs"><img src="image/issue_s.gif" width="30" height="16" style="margin-bottom: -4px;"/><a href="#" onclick="link(5,2); return false;">성남 4강진출 ...</a></dt>
+            <dd class="bbs"></dd>
+            <dt class="bbs"><img src="image/issue_s.gif" width="30" height="16" style="margin-bottom: -4px;"/><a href="#" onclick="link(5,2); return false;">성남 4강진출 ...</a></dt>
+            <dd class="bbs"></dd> -->
+          </dl>
+          
+        </div>
+        <!--//issue-->
+        <!--new-->  
+				<!--날씨-->
+				<div id="new">
+					<span style="padding-left:0px; padding-top: 5px;">
+						<table><tr><td><img src="image/today_weather.gif" border="0"></td><td><iframe src="http://freewiw.kweather.co.kr/freenal/result/type2_oneday1.htm?area_name=서울|인천|부산&code=11B10101|11B20201|11H20200&bg=1" width="159" height="140" scrolling="no" frameborder="0" allowtransparency="true" style="padding-left:3px;"></iframe></td></tr></table>
+					</span><!--날씨end-->
+				<!--날씨자리 월드컵으로 대체<div id="new">
+						월드컵 배너 <a href="http://www.7070world.co.kr/2010_worldcup/worldcup.html" target="_self"><img src="image/ban_01_worldcup_1.jpg" width="224" height="145" border="0" alt="2010남아공월드컵특집"/></a>-->
+
+          <!-- <p class="tit"><img src="image/new_tit.gif" alt="최신분석글" /></p>
+          <p class="more"><a href="#"><img src="image/more.gif" alt="more" width="44" height="18" /></a></p>
+          <dl>
+            <dt><a href="#"><img src="image/new_img.gif" alt="샘플이미지"></a></dt>
+            <dd class="tit"><a href="#">[프로토승부식] XX차</a></dd>
+            <dd><a href="#">이한순의 필승전략</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="#"><img src="image/new_img.gif" alt="샘플이미지"></a></dt>
+            <dd class="tit"><a href="#">[프로토승부식] XX차</a></dd>
+            <dd><a href="#">이한순의 필승전략</a></dd>
+          </dl>
+          <dl>
+            <dt><a href="#"><img src="image/new_img.gif" alt="샘플이미지"></a></dt>
+            <dd class="tit"><a href="#">[프로토승부식] XX차</a></dd>
+            <dd><a href="#">이한순의 필승전략</a></dd>
+          </dl>
+		  	-->
+        </div>
+        <!--//new-->
+      </div>
+      <!--//left-->
+      <!--right-->
+      <div id="right">
+        <!--banner-->
+        <div id="banner">
+          <p class="promotion"><script type="text/javascript">flashWrite('image/event_banner.swf',416,188,'','#ffffff','transparent')</script><noscript>배너</noscript></p>
+          <p class="ad"><script type="text/javascript">flashWrite('image/smartphone.swf',209,181,'','#ffffff','transparent')</script><noscript>배너</noscript></p>
+	
+		<!--//실시간 소식-->
+        </div>
+        <!--//banner-->     			     
+        <!--broadcast-->
+<style type="text/css">
+
+.stepcarousel{
+position: relative; /*leave this value alone*/
+border: 0px solid gray;
+overflow: scroll; /*leave this value alone*/
+width: 545px;
+height: 115px; /*Height should enough to fit largest content's height*/
+}
+
+.stepcarousel .belt{
+position: absolute; /*leave this value alone*/
+left: 0;
+top: 0;
+}
+
+.stepcarousel .panel{
+float: left; /*leave this value alone*/
+overflow: hidden; /*clip content that go outside dimensions of holding panel DIV*/
+margin: px; /*margin around each panel*/
+width: 120px; /*Width of each panel holding each content. If removed, widths should be individually defined on each content DIV then. */
+}
+#
+</style>
+
+
+<script type="text/javascript">
+
+stepcarousel.setup({
+    galleryid: 'mygallery', //id of carousel DIV
+    beltclass: 'belt', //class of inner "belt" DIV containing all the panel DIVs
+    panelclass: 'panel', //class of panel DIVs each holding content
+    statusvars: ['statusA', 'statusB', 'statusC'], //register 3 variables that contain current panel (start), current panel (last), and total panels
+    contenttype: ['inline'] //content setting ['inline'] or ['external', 'path_to_external_file']
+})
+
+</script>
+<div id="newsbg">
+<table  border="0" cellpadding="0" cellspacing="0">
+<tr><td width="140"> </td>
+<td style="padding-top:7px;">
+				  <!-- 뉴스티커 -->
+										<style type="text/css">#pscroller2{width: 420px;height: 20px;}</style>
+
+										<script type="text/javascript">
+										var pausecontent2=new Array()
+
+												pausecontent2[0]='<a href="7070WORLD.CO.KR" style="font-family:verdana;font-size:12px;letter-spacing:-0.2em;color:#EB5A93;font-weight:bold;">갤럭시s 와 아이폰에서 1월말까지  어플 무료 사용</a>'
+												pausecontent2[1]='<a href="www.7070WORLD.CO.KR" style="font-family:verdana;font-size:12px;letter-spacing:-0.2em;color:#EB5A93;font-weight:bold;">12월 12일 부터 7070월드 회원 운영 변경 - 월 6000원으로 할인</a>'
+												pausecontent2[2]='<a href="7070WORLD.CO.KR" style="font-family:verdana;font-size:12px;letter-spacing:-0.2em;color:#EB5A93;font-weight:bold;">7070을 사칭한 불법사이트에 조심하십시요</a>'
+											</script>
+										<script type="text/javascript" src=common/js/scroll_txt.js></script>
+										<script type="text/javascript">
+										new pausescroller(pausecontent2, "pscroller2", "someclass", 2200)
+										</script>
+										
+										</td>
+				  <td width="50" ></td>
+				  </tr></table>
+				  </div>
+
+
+
+		
+		
+		<div id="broadcast">
+          <p class="tit"><a href="http://www.7070world.co.kr/company/smart.php"><img src="image/m_app.jpg" alt="m-토돌이" border="0" /></a></p>
+      </div>
+		<!--//broadcast-->
+		
+		<div id="bbs">
+          <!--live_left-->
+<div id="live_left">
+            <p class="tit"><img src="image/live_tit.gif" alt="라이브스코어" width="217" height="45" /></p>
+            <p class="more"><!-- <a href="#"><img src="image/more.gif" alt="more" width="44" height="18" /></a> --></p>
+            <div id="live_bg">
+              <!--LiveScore-->
+              <table width="95%" align="center" class="tbl_01">
+                <tr>
+                  <td height="15" colspan="4"></td>
+                </tr>
+                <tr style="background:url(image/main_bbs.gif);">
+                  <td width="27%" height="27" class="t_c"><img src="image/bbs_1.gif" width="32" height="16" /></td>
+                  <td width="18%" align="center"><span class="t_c"><img src="image/bbs_2.gif" width="32" height="16" /></span></td>
+                  <td width="55%" align="center"><span class="t_c"><img src="image/bbs_5.gif" width="34" height="16" /></span></td>
+                 <!--  <td width="21%" align="center"><span class="t_c"><img src="image/bbs_4.gif" width="34" height="16" /></span></td> -->
+                </tr>
+
+				<tr class="t_c">
+                  <td height="25" class="blue" align='left'><img src="bbs/image/proto_icon.gif" width="20" height="20" align="absmiddle" />프로토승부식</td>
+                  <td>10회차</td>
+                  <td align="left"><a href=proto/analysis_1_1_view.php?ing=&menu=1_1&num_idx=156&gidx=&loidx=3481&year=2011&num=10&a_id=daun1002>주말에  좋지 못했던팀을 고르자</a></td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+
+				<tr class="t_c">
+                  <td height="25" class="blue" align='left'><img src="bbs/image/proto_icon.gif" width="20" height="20" align="absmiddle" />프로토승부식</td>
+                  <td>10회차</td>
+                  <td align="left"><a href=proto/analysis_1_1_view.php?ing=&menu=1_1&num_idx=156&gidx=&loidx=3477&year=2011&num=10&a_id=jhjh4466>적지 않은 배당으로 명절을 알차..</a></td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+
+				<tr class="t_c">
+                  <td height="25" class="blue" align='left'><img src="bbs/image/basketball_icon.gif" width="20" height="20" align="absmiddle" />농구매치</td>
+                  <td>13회차</td>
+                  <td align="left"><a href=basketball/analysis_4_3_view.php?ing=&menu=4_3&num_idx=187&gidx=&loidx=3476&year=2011&num=13&a_id=pwseock>꿀맛같은 휴식을 취하고 나서</a></td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+
+				<tr class="t_c">
+                  <td height="25" class="blue" align='left'><img src="bbs/image/basketball_icon.gif" width="20" height="20" align="absmiddle" />농구매치</td>
+                  <td>13회차</td>
+                  <td align="left"><a href=basketball/analysis_4_3_view.php?ing=&menu=4_3&num_idx=187&gidx=&loidx=3475&year=2011&num=13&a_id=lys2040>홈강세의 전자랜드 우세</a></td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+
+				<tr class="t_c">
+                  <td height="25" class="blue" align='left'><img src="bbs/image/proto_icon.gif" width="20" height="20" align="absmiddle" />프로토승부식</td>
+                  <td>10회차</td>
+                  <td align="left"><a href=proto/analysis_1_1_view.php?ing=&menu=1_1&num_idx=156&gidx=&loidx=3470&year=2011&num=10&a_id=jsw01160>주중 경기라 조심해야 한다</a></td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+
+				<tr class="t_c">
+                  <td height="25" class="blue" align='left'><img src="bbs/image/proto_icon.gif" width="20" height="20" align="absmiddle" />프로토승부식</td>
+                  <td>10회차</td>
+                  <td align="left"><a href=proto/analysis_1_1_view.php?ing=&menu=1_1&num_idx=156&gidx=&loidx=3467&year=2011&num=10&a_id=ojiktoto>홈 수비력이 승리의 요건</a></td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+
+<!-- 				<tr class="t_c">
+                  <td height="25" class="blue"><img src="bbs/image/soccer_icon.gif" width="20" height="20" align="absmiddle" />축구승무패</td>
+                  <td>XX회차</td>
+                  <td>행복한사람</td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+				<tr class="t_c">
+                  <td height="25" class="blue"><img src="bbs/image/soccer_icon.gif" width="20" height="20" align="absmiddle" />축구승무패</td>
+                  <td>XX회차</td>
+                  <td>행복한사람</td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+				<tr class="t_c">
+                  <td height="25" class="blue"><img src="bbs/image/soccer_icon.gif" width="20" height="20" align="absmiddle" />축구승무패</td>
+                  <td>XX회차</td>
+                  <td>행복한사람</td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+				<tr class="t_c">
+                  <td height="25" class="blue"><img src="bbs/image/soccer_icon.gif" width="20" height="20" align="absmiddle" />축구승무패</td>
+                  <td>XX회차</td>
+                  <td>행복한사람</td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr>
+				<tr class="t_c">
+                  <td height="25" class="blue"><img src="bbs/image/soccer_icon.gif" width="20" height="20" align="absmiddle" />축구승무패</td>
+                  <td>XX회차</td>
+                  <td>행복한사람</td>
+                </tr>
+                <tr>
+                  <td height="1" colspan="4" bgcolor="#c4d1f1"></td>
+                </tr> -->
+              </table>
+              <!--//LiveScore-->
+            </div>
+          </div>
+          <!--//live_left-->
+          <!--noti_right-->
+          <div id="noti_right">
+            <p class="tit"><img src="image/noti_tit.gif" alt="공지사항" width="174" height="45" /></p>
+            <p class="more"><a href="#" onclick="link(15,1); return false;"><img src="image/more.gif" alt="more" width="44" height="18" /></a></p>
+            <!--notice-->
+            <div id="noti_bg">
+              <dl style="padding-top:10px; padding-left:10px;">
+                
+				<dt class="bbs"><a href="javascript:val('',117,'111','0','0')">설날을 맞아 새해 복많..</a></dt>
+                <dd class="bbs">2011-02-01</dd>
+                
+				<dt class="bbs"><a href="javascript:val('',116,'110','0','0')">스마트폰 오픈 관련 (아..</a></dt>
+                <dd class="bbs">2011-02-01</dd>
+                
+				<dt class="bbs"><a href="javascript:val('',115,'109','0','0')">프로토 승부식 9회차 적..</a></dt>
+                <dd class="bbs">2011-01-31</dd>
+                
+				<dt class="bbs"><a href="javascript:val('',114,'108','0','0')">프로토9회차 볼로냐와 a..</a></dt>
+                <dd class="bbs">2011-01-30</dd>
+                
+				<dt class="bbs"><a href="javascript:val('',113,'107','0','0')">배구는 휴식기휴 2월 9일..</a></dt>
+                <dd class="bbs">2011-01-30</dd>
+                
+				<dt class="bbs"><a href="javascript:val('',112,'106','0','0')"><프로토8회차> 7070월..</a></dt>
+                <dd class="bbs">2011-01-27</dd>
+                
+				<dt class="bbs"><a href="javascript:val('',111,'105','0','0')">스마트폰 업그레이드 내..</a></dt>
+                <dd class="bbs">2011-01-26</dd>
+                
+              </dl>
+            </div>
+            <!--//notice-->
+          </div>
+          <!--//noti_right-->
+        </div>
+      </div>
+      <!--//right-->
+    </div>
+    <!--//content_left-->
+    <!--quick-->
+   <!--
+<div id="rightQuickMenu" style="float: left; width: 75px; text-align: right;"><img src="../image/quick.gif" width="71" height="360" />
+<script type="text/javascript" src="../../common/js/rightScroll.js"></script>
+<script type="text/javascript">
+var ACG = new ScroolTop("ACG", "rightQuickMenu","500");
+</script>
+</div>
+-->
+
+
+
+
+<script type="text/javascript" src="/common/js/Scroll.js"></script>
+<div id="floating"  style="position:absolute;" >
+  <script type="text/javascript">flashWrite('../image/quick.swf',71,510,'','#ffffff','transparent')</script><!--<A HREF="/member/price_info.php"><img src='http://www.7070world.com/image/coin.jpg'></A>--><noscript>퀵링크</noscript>
+  
+</div>
+<script>
+$(document).ready(function(){
+  var $doc           = $(document);
+  var position       = 0;
+  var top = $doc.scrollTop(); //현재 스크롤바 위치
+  var screenSize     = 0;        // 화면크기
+  var halfScreenSize = 0;    // 화면의 반
+
+  /*사용자 설정 값 시작*/
+  var pageWidth      = 1100; // 페이지 폭, 단위:px
+  var leftOffet      = 415;  // 중앙에서의 폭(왼쪽 -, 오른쪽 +), 단위:px
+  var leftMargin     = 1000; // 페이지 폭보다 화면이 작을때 옵셋, 단위:px, leftOffet과 pageWidth의 반만큼 차이가 난다.
+  var speed          = 1500;     // 따라다닐 속도 : "slow", "normal", or "fast" or numeric(단위:msec)
+  var easing         = 'swing'; // 따라다니는 방법 기본 두가지 linear, swing
+  var $layer         = $('#floating'); // 레이어 셀렉팅
+  var layerTopOffset = 90;   // 레이어 높이 상한선, 단위:px
+  $layer.css('z-index', 10);   // 레이어 z-인덱스
+  /*사용자 설정 값 끝*/
+
+  //좌우 값을 설정하기 위한 함수
+  function resetXPosition()
+  {
+    $screenSize = $('body').width();// 화면크기
+    halfScreenSize = $screenSize/2;// 화면의 반
+    xPosition = halfScreenSize + leftOffet;
+    if ($screenSize < pageWidth)
+      xPosition = leftMargin;
+    $layer.css('left', xPosition);
+  }
+
+  // 스크롤 바를 내린 상태에서 리프레시 했을 경우를 위해
+  if (top > 0 )
+    $doc.scrollTop(layerTopOffset+top);
+  else
+    $doc.scrollTop(0);
+
+  // 최초 레이어가 있을 자리 세팅
+  $layer.css('top',layerTopOffset);
+  resetXPosition();
+
+  //윈도우 크기 변경 이벤트가 발생하면
+  $(window).resize(resetXPosition);
+
+  //스크롤이벤트가 발생하면
+  $(window).scroll(function(){
+    yPosition = $doc.scrollTop()+layerTopOffset;
+    $layer.animate({"top":yPosition }, {duration:speed, easing:easing, queue:false});
+  });
+});
+</script>
+<!--레이어 HTML 마크업은 아주 간단하게. ID만 주는정도로 끝..(position:absolute는 줘야 합니다..)-->
+
+
+  </div>
+  <!--//quick-->
+  <!--//content_outer-->
+</div>
+<!--//outer-->
+<!--footer-->
+<!--footer-->
+<div class="space20"></div>
+<div id="footer">
+  <p class="logo"><img src="../image/copy_logo.gif" width="200" height="50" /></p>
+  <ul class="ban">
+    <li><a href="#" onclick="link(18,1); return false;"><img src="../image/copy_ban1.gif" alt="7070WORLD소개" /></a></li>
+    <li><a href="#" onclick="link(15,1); return false;"><img src="../image/copy_ban2.gif" alt="고객센터" /></a></li>
+	<li><a href="#" onclick="link(15,4); return false;"><img src="../image/copy_ban22.gif" alt="이벤트" /></a></li>
+    <li><a href="#" onclick="link(100,1); return false;"><img src="../image/copy_ban3.gif" alt="개인정보취급방침" /></a></li>
+    <li><a href="#" onclick="link(100,2); return false;"><img src="../image/copy_ban4.gif" alt="이용약관" /></a></li>
+  </ul>
+  <p class="address"> <img src="../image/copy_img_01.gif" width="620" height="43" /></p>
+</div>
+<!--//footer--><!--//footer-->
+<form name="f" method="post" action="/customer/bbs_view.php">
+ 	<input type="hidden" name="page">
+ 	<input type="hidden" name="num">
+ 	<input type="hidden" name="g_num">
+ 	<input type="hidden" name="sub_depth">
+ 	<input type="hidden" name="sub_num">
+</form>
+<form name="f2" method="post" action="/data/data_2_view.php">
+ 	<input type="hidden" name="page">
+ 	<input type="hidden" name="num">
+ 	<input type="hidden" name="g_num">
+ 	<input type="hidden" name="sub_depth">
+ 	<input type="hidden" name="sub_num">
+</form>
+
+</body>
+</html>
+
+<script language="javascript">
+function val(page,num,g_num,sub_depth,sub_num)
+{
+	f.page.value = page;
+	f.num.value = num;
+	f.g_num.value = g_num;
+	f.sub_depth.value = sub_depth;
+	f.sub_num.value = sub_num;
+	
+	f.submit();
+}
+function val2(page,num,g_num,sub_depth,sub_num)
+{
+	f2.page.value = page;
+	f2.num.value = num;
+	f2.g_num.value = g_num;
+	f2.sub_depth.value = sub_depth;
+	f2.sub_num.value = sub_num;
+	
+	f2.submit();
+}
+</script>

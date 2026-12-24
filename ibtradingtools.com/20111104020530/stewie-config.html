@@ -1,0 +1,91 @@
+<html>
+    <head>
+        <title>IB Trading Tools - Configuring Stewie Robot</title>
+		<link type="text/css" href="menu.css" rel="stylesheet" />
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+		<link rel="icon" type="image/gif" href="/favicon.gif" />
+        
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-16809000-1']);
+  _gaq.push(['_trackPageview']);
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+
+    </head>
+    <body>
+<div id="container">
+<div id="header">
+<a href="/">IB Trading Tools</a>
+</div>
+<div id="menu">
+    <ul class="menu">
+        <li><a href="stewie-about.html" class="parent"><span>Stewie Robot</span></a>
+            <div><ul>
+                <li><a href="stewie-about.html"><span>About</span></a></li>
+                <li><a href="stewie-faq.html"><span>FAQ</span></a></li>
+                <li><a href="stewie-install.html"><span>Installing</span></a></li>
+                <li><a href="stewie-config.html"><span>Configuring the Bot</span></a></li>
+                <li><a href="stewie-configtws.html"><span>Configuring TWS</span></a></li>
+                <li><a href="downloads.html"><span>Downloads</span></a></li>
+                <li><a href="ordering.html"><span>Ordering</span></a></li>
+            </ul></div>
+        </li>
+        <li><a href="gridtrader-about.html" class="parent"><span>Grid Trader</span></a>
+            <div><ul>
+                <li><a href="gridtrader-about.html"><span>About</span></a></li>
+                <li><a href="gridtrader-configtws.html"><span>Configuring TWS</span></a></li>
+                <li><a href="gridtrader-downloads.html"><span>Downloads</span></a></li>
+                <li><a href="ordering.html"><span>Ordering</span></a></li>
+                <li><a href="gridtrader-faq.html"><span>FAQ (Frequently Asked Questions)</span></a></li>
+				<li><a href="gridtrader-help.html"><span>Help</span></a>
+					<div>
+						<ul>
+							<li><a href="gridtrader-preferences.html"><span>Preferences</span></a></li>
+							<li><a href="gridtrader-strategies.html"><span>Strategies</span></a></li>
+							<li><a href="gridtrader-DOM.html"><span>DOM Panel</span></a></li>
+							<li><a href="gridtrader-trade.html"><span>Trade Column</span></a></li>
+						</ul>
+					</div>
+				</li>
+            </ul></div>
+        </li>
+        <li><a href="tibot-about.html" class="parent"><span>Trade-Ideas Robot</span></a>
+            <div><ul>
+                <li><a href="tibot-about.html"><span>About</span></a></li>
+            </ul></div>
+        </li>
+        <li><a href="downloads.html"><span>Downloads</span></a>
+            <div><ul>
+                <li><a href="downloads.html"><span>All Downloads</span></a></li>
+            </ul></div>
+        </li>
+        <li><a href="ordering.html" class="parent"><span>Ordering</span></a>
+        </li>
+        <li><a href="/blog" class="parent"><span>News and Tips</span></a></li>
+    </ul>
+</div>
+<div id="sidebar">
+<h1>Our Products</h1>
+<div class="project"><a href="stewie-about.html"><img src="images/Stewie-robot.png" alt="" /><br/>Stewie Trading Robot</a></div>
+<div class="project"><a href="gridtrader-about.html"><img src="images/gridtrader-about1.png" alt="" /><br/>Grid Trader</a></div>
+<div class="project"><a href="tibot-about.html"><img src="images/tibot-about1.png" alt="" /><br/>Trade-Ideas Robot</a></div>
+</div>
+
+        <div id="main"><div id="text"><h1>Configuring the Stewie Trading Robot</h1>The Stewie Robot offers a wide range of options to allow each user to respond to alerts the way they want.<br /> <h2>E-Mail</h2><br /> <img border="0" height="400" src="images/Stewiebot-email-preferences-big.png" width="358" /><br /> <ul><li>Protocol: If you're using GMail, select IMAPs. &nbsp;The Stewie Robot supports POP, IMAP and IMAPS. &nbsp;Please contact your local service provider to learn which you should use.</li> <li>Mail Host: If you're using GMail, enter imap.gmail.com, otherwise contact your local service provider to learn which host you should use</li> <li>User Name: your e-mail login user name</li> <li>Password: your e-mail password</li> <li>Refresh: how many seconds to wait between e-mail checks. &nbsp;Different hosts may place restrictions on how frequently you check your e-mail. &nbsp;5-10 seconds appears safe for GMail.</li> <li>Alert timeout - for the rare occasions that there are e-mail delays or an internet outage or the robot gets restarted and is re-checking the alerts, the timeout prevents the robot from acting on old or stale alerts. Set this value high enough that it allows for normal Internet delays and differences in clocks but prevents major outages. &nbsp;I suggest 120 seconds (2 minutes) as a good starting point.</li> <li>Test Connection: click this button to see if you can establish a connection using your current settings</li> </ul><h2>IB (Interactive Brokers)</h2><br /> <img border="0" height="400" src="images/Stewiebot-broker-preferences-big.png" width="358" /><br /> <ul><li>Host Name: the IP address or name of the computer running Trader Workstation (TWS). &nbsp;If you are running Stewie Bot on the same computer as TWS, this will be "127.0.0.1"</li> <li>Port: the API port for TWS, by default this is 7496</li> <li>Account Name: your IB account name, found in the upper-left corner of TWS, commonly of the form U123456</li> <li>Client: the client number to connect to IB. &nbsp;If you don't run many automated programs, you can leave the client number at 0. &nbsp;This will allow the Stewie Bot to manage all of the stop and entry orders for a symbol, even those which were created by other applications. &nbsp;If you prefer to restrict Stewie Bot or you find there are conflicts with other programs, set the client number to something random - the number doesn' t matter, so long as it is different than the other clients. &nbsp;The bot will still try to manage orders but won't be able to manage orders that were placed outside of the Stewie Robot&nbsp;</li> <li>Test Connection: attempts to connect to TWS using the new settings</li> </ul><h2>Risk Management</h2><br /> <img border="0" height="400" src="images/Stewiebot-risk-preferences-big.png" width="358" /><br /> <ul><li>Position size: the target maximum position size for all swing/daytrade trade alerts</li> <li>Max shares: the maximum number of shares for a swing/daytrade alert</li> <li>Max risk: the maximum amount of money that may be lost if the initial stop is hit for an alert</li> </ul><h2>Order</h2><br /> <img border="0" height="400" src="images/Stewiebot-order-preferences-big.png" width="358" /><br /> <ul><li>Round shares to nearest: when placing an order, the number of shares can be rounded down to the nearest 100, 10, or 1. &nbsp;By selecting the nearest 100 you may pay less commissions and have less slippage but the sizing may be too large for smaller accounts, especially with expensive stocks.</li> <li>Max display size: when a limit order is used, instead of displaying all of the size you wish to buy or sell, you can set the maximum to display. &nbsp;If this is smaller than the number of shares in an alert, an Iceberg order will be sent.</li> <li>Transmit order: when checked, each robot alert will send a buy or sell signal to IB. &nbsp;If you uncheck this, the bot will create the entry and stop orders and place them in TWS but will not submit them to the broker. You can then adjust the size or price before clicking 'transmit' or you may cancel the order outright. &nbsp;This is a handy option for advanced traders who wish to review all trades before sending but who want the advantages of the robot's risk management calculations and fast response</li> <li>Order Type: for entries and exits, this selects the type of order to use:<br /> <ul><li>A&nbsp;<a href="http://www.interactivebrokers.com/en/trading/orders/market.php">MARKET</a>&nbsp;order will buy or sell at the current market price. &nbsp;It will fill immediately and guarantee that you get in (or out) of the trade but may fill outside the currently displayed bid/ask and may be worse than the alert price</li> <li>A&nbsp;<a href="http://www.interactivebrokers.com/en/trading/orders/limit.php">LIMIT</a>&nbsp;order will buy or sell at a specified price or better. &nbsp;It guarantees that your fill price will be "good", but if the market is moving fast then you may not be filled. &nbsp;To get better odds of entry, you may use an offset which will be added to the price for longs or subtracted for shorts</li> </ul></li> <li>Limit Offset Type: &nbsp;an offset is the amount added to longs (or subtracted for shorts) to make your entry price more or less aggressive. &nbsp;This offset may be a percent of the alert price or pennies</li> <li>Limit Offset: the percent or number of pennies added to the alert for longs or subtracted for shorts. &nbsp;If the number is positive, your entry will be more aggressive than the alert; if the number is negative you will be less aggressive and "fish" for a better price but may miss out on the fast moving alerts. &nbsp;Set to '0' to use Stewie's alert price.</li> <li>Duration: the number of seconds to leave the entry limit order before cancelling. &nbsp;If the order isn't filled after a certain period of time, you may wish to cancel so that you don't get filled on a reversal. &nbsp;If you wish to leave the order out and not cancel automatically, set the duration to 0.</li> <li>Automatic Exit: Check this to have the Stewie Bot automatically submit an exit order when Stewie exits. &nbsp;This will first cancel all outstanding orders for the symbol and then submit an order to go flat. &nbsp;Uncheck this if you wish to exit your trades manually. &nbsp;If you wish to have the bot exit most trades but not all, select "Automatic Exit" and then in the positions pane of the bot, you can select individual positions which will be manual and which will be automatic.</li> </ul> </div></div>
+<div class="clear"></div>
+</div>
+<div id="footer">
+<a href="/stewie-about.html">Stewie Robot</a> | <a href="/gridtrader-about.html">Grid Trader</a> | <a href="tibot-about.html">Trade-Ideas Robot</a> | <a href="/downloads.html">Downloads</a> | <a href="/ordering.html">Ordering</a> | <a href="/contacts.html">Contact Us</a><br/>
+&copy;2008-10 IB Trading Tools &nbsp;<span class="separator">|</span> &nbsp; 
+<!-- DO NOT DELETE THIS LINK! READ THE LICENSE! -->
+Design by <a href="http://www.realitysoftware.ca" title="Website Design">Reality Software</a>
+<!-- ****************************************** -->
+</div>
+</div>
+    </body>	
+</html>

@@ -1,0 +1,380 @@
+/* -------------------------------------------------------------------------------------------
+7070월드 메인페이지 구조 CSS
+
+* CSS Version 	: 1.0
+* 최초작성일 	: 2010.02.16
+* 마지막갱신일	: 2010.02.16
+* 작성자		: 김정은
+* 연락처		: artjung82@naver.com
+---------------------------------------------------------------------------------------------*/
+
+/*공용 CSS*/
+@import url("global.css");
+div#openmenu {
+	width:980px;
+	height: 145px;
+	position: absolute;
+	z-index:10000;
+	top: 86px;
+}
+div#outer {
+	width:980px;
+	margin:0px auto;
+}
+div#top_outer {
+	width:980px;
+	height: 86px;
+}
+div#event {
+	width: 342px;
+	height: 86px;
+	float: left;
+}
+div#top_right {
+	width: 561px;
+	height: 86px;
+	float: left;
+}
+div#logo {
+	width: 210px;
+	height: 46px;
+	float: left;
+	margin-top: 21px;
+	position: absolute;
+}
+.global {
+	margin-top: 9px;
+    float: right;
+}
+.global li {
+	display:inline;
+	float: left;
+}
+.btn {
+	margin-top: 60px;
+	margin-left: 330px;
+	position: absolute;
+}
+.btn li {
+	display:inline;
+	float: left;
+}
+div#content_outer {
+	width: 980px;
+	height: 800px;
+	background-image:url(../../image/main_bg.gif);
+	background-repeat:no-repeat;
+	clear: both;
+}
+
+div#content_outer2 {
+	width: 980px;
+	height: 800px;
+	background-image:url(../../image/main_bg2.gif);
+	background-repeat:no-repeat;
+	clear: both;
+}
+
+
+div#content_left {
+	width: 900px;
+	float: left;
+	clear: both;
+}
+div#left {
+	width: 244px;
+	float: left;
+}
+div#login {
+	width: 210px;
+	height: 100px;
+	margin-top: 10px;
+	margin-left: 20px;
+	position: absolute;
+}
+div#login p.id {
+	margin-top: 3px;
+	margin-left: 18px;
+	position: absolute;
+}
+div#login p.pw {
+	margin-top: 25px;
+	margin-left: 18px;
+	position: absolute;
+}
+div#login p.loginbt {
+	margin-top:4px;
+	margin-left:176px;
+	position: absolute;
+}
+div#login p.bt {
+	margin-top:70px;
+	margin-left:43px;
+	position: absolute;
+}
+div#deadline {
+	width: 230px;
+	margin-top:175px;
+	margin-left:15px;
+	position: absolute;
+}
+div#issue {
+	width: 228px;
+	margin-top:335px;
+	margin-left:7px;
+	position: absolute;
+}
+div#issue p.tit {
+	background-image:url(../../image/issue_bg.gif);
+	height:37px;
+}
+div#issue p.more {
+	margin-left:185px;
+	margin-top: -35px;
+	margin-bottom: 15px;
+}
+div#issue dt.bbs {
+	float:left;
+	width:220px;
+	color:#9d9d9d;
+	padding-bottom: 5px;
+}
+div#issue dd.bbs {
+	color:#989898;
+	font-family:Dotum, 돋움;
+	font-size:11px;
+	padding-bottom: 5px;
+}
+div#new {
+	width: 224px;
+	height: 146px;
+	margin-top:500px;
+	margin-left:7px;
+	position: absolute;
+	/*background-image:url(../../image/weather_bg.gif);*/
+}
+div#new p.tit {
+	background-image:url(../../image/issue_bg.gif);
+	height:37px;
+}
+div#new p.more {
+	margin-left:185px;
+	margin-top: -35px;
+	margin-bottom: 25px;
+}
+div#new dl {
+	float:left;
+	width: 235px;
+}
+div#new dt {
+	float:left;
+	padding-right: 5px;
+}
+div#new dd.tit {
+	font-weight:bold;
+	color:#333;
+	margin-top:8px;
+}
+div#right {
+	width: 656px;
+	float: right;
+	margin-top: 13px;
+}
+div#banner {
+	width: 416px;
+	height: 221px;
+}
+div#banner p.event_banner {
+	width: 416px;
+	position: absolute;
+	margin-left: 10px;
+}
+div#banner p.promotion {
+	width: 416px;
+	position: absolute;
+	margin-left: 10px;
+}
+/*
+div#barrer.p.newsbg {
+	width: 601px;	
+	margin-top: 0px;
+	margin-left: 25px;
+	background-image:url(../../image/news.jpg);
+	background-repeat: no-repeat;
+	padding-left: 135px;
+	padding-top: 5px;
+	
+}
+*/
+
+div#broadcast {
+	width: 630px;
+	height: 220px;
+	margin-top: 15px;
+	margin-left: 10px;
+}
+div#broadcast p.tit {
+	width: 187px;
+	margin-bottom: 10px;
+}
+.broadcast_list {
+	line-height: 1.3em;
+	color:#FFF;
+	text-align: center;
+	font-size:	11px;
+}
+
+div#right p.ad {
+	width: 209px;
+	position: absolute;
+	margin-left: 428px;
+}
+div#bbs {
+	width: 656px;
+/*	padding-top: 0px;  */
+  }
+div#live_left {
+	width: 386px;
+	float: left;
+}
+div#live_left p.tit {
+	width: 209px;
+	height: 45px;
+}
+div#live_left p.more {
+	margin-left:340px;
+	margin-top: -36px;
+}
+div#live_bg {
+	width: 386px;
+	height: 198px;
+	background-image: url(../../image/live_bg.gif);
+	margin-top: 40px;
+}
+div#noti_right {
+	width: 252px;
+	margin-left: 8px;
+	float: left;
+}
+div#noti_right p.tit {
+	width: 174px;
+	height: 45px;
+}
+div#noti_right p.more {
+	margin-left:195px;
+	margin-top: -36px;
+}
+div#noti_bg {
+	width: 252px;
+	height: 198px;
+	background-image:url(../../image/noti_bg.gif);
+	margin-top: 22px;
+}
+div#noti_right dt.bbs {
+	float:left;
+	width:160px;
+	color:#9d9d9d;
+	background:url(../../image/zum.gif) 2px 7px no-repeat;
+	padding-left:11px;
+	padding-bottom: 5px;
+}
+div#noti_right dd.bbs {
+	color:#989898;
+	font-family:Dotum, 돋움;
+	font-size:11px;
+	padding-bottom: 5px;
+}
+div#content_right {
+	width: 75px;
+	float: left;
+	text-align: right;
+}
+div#footer {
+	width: 980px;
+	height: 84px;
+	margin:0px auto;
+	background-image:url(../../image/copy_r.gif);
+	clear: both;
+}
+div#footer p.logo {
+	width: 101px;
+	height: 32px;
+	margin-top: 28px;
+	margin-left: 0px;
+	position: absolute;
+}
+/*
+div#counter {
+	width: 151px;
+	height: 60px;
+	margin-top: 16px;
+	margin-left: 196px;
+	position: absolute;
+	background-image:url(../../image/counter.gif);
+}
+div#counter p.today {
+	width: 83px;
+	height: 20px;
+	margin-top: 11px;
+	margin-left: 50px;
+	color:#F30;
+	font-weight:bold;
+}
+div#counter p.total {
+	width: 83px;
+	height: 20px;
+	margin-left: 50px;
+	font-weight:bold;
+}
+*/
+div#footer p.address {
+	width: 151px;
+	height: 43px;
+	margin-top: 35px;
+	margin-left: 250px;
+	position: absolute;
+}
+.ban {
+	margin-top: 16px;
+	margin-left: 251px;
+	position: absolute;
+	float: left;
+}
+.ban li {
+	display:inline;
+	float: left;
+}
+
+/* -------------------------------------------------------------------------------------------
+2010.6.29. 추가 실시간 소식
+---------------------------------------------------------------------------------------------*/
+
+div#newsbg {
+	width: 640px;
+	height: 33px;
+	margin-top: -37px;
+	background:url(../../image/news.gif); no-repeat;
+}
+
+div#all {
+	margin-top: -20px;
+	
+}
+/*
+div#banner {
+	width: 416px;
+	height: 188px;
+}
+div#banner p.event_banner {
+	width: 416px;
+	position: absolute;
+	margin-left: 10px;
+}
+div#banner p.promotion {
+	width: 416px;
+	position: absolute;
+	margin-left: 10px;
+}
+
+
+*/

@@ -1,0 +1,271 @@
+/////////////////////////////////////////////////////////////////////////////////////////////////
+	var thumbTotal = 0,
+    	api = 0,
+    	prevSpot = 0,
+    	isiOS = false;
+/////////////////////////////////////////////////////////////////////////////////////////////////
+$(document).ready(function() {
+	$(document).trigger("pageReady");
+	changeHorizNav(1);
+	$(document).trigger("initNextProject");
+	
+	if (/Version[\/\s](\d+\.\d+)/.test(navigator.userAgent)){
+		var safari_version=new Number(RegExp.$1);
+	} else var safari_version= 0;
+	
+	if((navigator.userAgent.match(/iPhone/i)) || (navigator.userAgent.match(/iPod/i)) || (navigator.userAgent.match(/iPad/i))) {
+		isiOS = true;
+    }
+	
+	var wheelSpeed = 16; //($.browser.webkit && navigator.appVersion.indexOf("Mac")!=-1 && parseInt(safari_version) >= 5) ? 0.3 : 16;
+	
+	defaultThumbStyle();
+	
+	if($(".project_thumb").length > 0) {
+        var container_size = getContainerSize();
+		var thumbHeight,thumbWidth,thumbMargin,thumbTotal,thumbContainer,thumbContainerHeight,containerMargin = false;
+		thumbHeight = container_size[0];
+		thumbWidth = container_size[1];
+		thumbMargin = container_size[2];
+		thumbTotal = container_size[3];
+		thumbContainer = container_size[4];
+		thumbContainerHeight = container_size[5];
+		containerMargin = container_size[6];
+		
+        $("#maincontainer_scroll").css("bottom", containerMargin);
+        
+        $("#thumb_scroll").css({
+					"width" : thumbContainer, 
+					"height" : thumbContainerHeight, 
+					"paddingTop" : thumbMargin, 
+					"paddingBottom" : thumbMargin, 
+					"paddingLeft" : thumbMargin
+				});
+        
+	
+	} // end if thumb
+		
+        $(".scroll_pane").each(function() {
+           var animateScroll = ($(this).attr("id") == "thumb_container") ? true : false;
+		   var maintainPosition = false;
+           $(this).jScrollPane({
+               animateScroll: animateScroll,
+               verticalDragMinHeight: thumbMargin + thumbMargin,
+               horizontalDragMaxWidth: thumbWidth,
+               horizontalDragMinWidth: thumbWidth,
+               mouseWheelSpeed: wheelSpeed,
+			   maintainPosition : maintainPosition
+           });
+            
+            var scrolling = $(this).data("jsp");
+            var throttleTimeout;
+            
+            $(window).resize(function() {
+                if ($.browser.msie) {
+                    if (!throttleTimeout) {
+                        throttleTimeout = setTimeout(function()    {
+							reinitializeScrolling(false);
+                            throttleTimeout = null;
+                        }, 50 );
+                    }
+                } else {
+					reinitializeScrolling(false);
+                }
+				$(document).trigger("pageChange", ["1"]);
+				
+            });
+        });
+        
+        $("#maincontainer .xjspContainer").css("overflow", "hidden");
+        
+        var thumbBackground = $("#thumb_container").css("backgroundColor");
+        $("#thumb_container").prepend("<div id='crop_left' />").append("<div id='crop_right' />");
+        $("#crop_left, #crop_right").css({"backgroundColor" : thumbBackground, "width" : thumbMargin});
+        $(".view_tag_info").css("bottom", containerMargin);
+       	if($(".project_thumb").length > 0) $(".cargo_link a").css({ "bottom" : containerMargin + 15, "right" : "45px" });
+	   	else $(".cargo_link").css("display","none");
+	   
+	   	$("#thumb_scroll").attr({
+			"paginating":"false",
+			"limit":$("#limit").val(),
+			"startRow":$("#limit").val()	
+		});
+		
+	$("#thumb_container, .cargo_link").css("visibility","visible");
+		
+	// Hide thumbnail hover on iPad
+	if (navigator.platform == "iPad") {
+   		 $(".thumb_title").css("display", "none !important");
+	} else if (navigator.platform == "iPhone") {
+		$(".thumb_title").css("display", "none !important");
+	}
+});
+
+/////////////////////////////////////////////////////////////////////////////////////////////////
+
+function defaultThumbStyle() {
+	$(".cardimgcrop img[width]").parent().removeClass("cardimgcrop").addClass("cardimgcrop_default");
+}
+
+/////////////////////////////////////////////////////////////////////////////////////////////////
+
+$(document).bind("projectLoadStart", function(e, pid) {	
+	$(".project_thumb").removeClass("active");
+	$("#item_"+pid).addClass("active");
+});
+
+/////////////////////////////////////////////////////////////////////////////////////////////////
+
+$(document).bind("projectLoadComplete", function(e, pid) {	
+	var content = $("#maincontainer_scroll").data('jsp');
+	if(content) content.reinitialise();
+	$("#thumb_container .jspPane").css("top","0");
+        
+	$(".project_next a").text("→");
+    
+	var thumbnails = $("#thumb_container").data('jsp');
+	var thisSpot = parseInt($('#this_spot').val());
+
+	if(array_search($("#current_open").val(),pr_list) && thumbnails) {	
+		if(thisSpot >= pr_list.length-1) {
+			thumbnails.scrollBy((thisSpot*thumbTotal));
+		} else if(thisSpot > prevSpot) {
+            thumbnails.scrollBy(thumbTotal);
+        } else if (thisSpot == -1) {
+            thumbnails.scrollTo(thumbTotal);
+        } else {
+            thumbnails.scrollBy(parseInt("-" + thumbTotal));
+        }
+		prevSpot = thisSpot;
+	}
+	
+	checkForPaginate(pid);
+});
+
+/////////////////////////////////////////////////////////////////////////////////////////////////
+
+$(document).bind("slideshowTransitionFinish", function(e){
+	reinitializeScrolling(false,"main");
+});
+
+/////////////////////////////////////////////////////////////////////////////////////////////////
+
+function getContainerSize() {
+	var thumbHeight = $(".project_thumb").height();
+    	thumbHeight = parseInt(thumbHeight);
+    var thumbWidth = $(".project_thumb").width();
+	    thumbWidth = parseInt(thumbWidth);
+    var thumbMargin = $(".project_thumb").css("marginRight").replace("px", "");
+        thumbMargin = parseInt(thumbMargin);
+       
+    thumbTotal = thumbWidth + thumbMargin;
+        
+    var thumbNumber = $(".project_thumb").size();
+    var thumbContainer = thumbTotal * thumbNumber;
+    var thumbContainerHeight = thumbHeight;
+        
+    var containerMargin = thumbContainerHeight + thumbMargin + thumbMargin + 30;
+        containerMargin = parseInt(containerMargin);
+			
+	return Array(thumbHeight,thumbWidth,thumbMargin,thumbTotal,thumbContainer,thumbContainerHeight,containerMargin);
+}
+
+////////////////////////////////////////////////////////////////////////////////////////////////
+
+function checkForPaginate(pid) {
+	var limit = parseInt($("#limit").val());
+	var spot = parseInt(array_search(pid, pr_list))+1;
+	var d = (spot/limit)+"";
+	if((spot+1)/limit == 1) {
+		if($("#item_"+pr_list[(spot+2)]).length == 0) getMoreHistory("click");
+	
+	} else if(d.indexOf(".") < 0) {
+		if($("#item_"+pr_list[(spot+1)]).length == 0) getMoreHistory("click");
+	}
+}
+
+/////////////////////////////////////////////////////////////////////////////////////////////////
+function getMoreHistory(which) {
+	var startRow = $("#thumb_scroll").attr("startRow");
+	var limit = $("#limit").val();
+	var ispaginating = $("#thumb_scroll").attr("paginating");
+	
+	if(ispaginating == "false") {
+		$("#thumb_scroll .moreload img").css("display","block");
+		$("#thumb_scroll").attr("paginating","true");
+		
+		$.post("/designs/limelight/thumb-pagination.php", { 
+			url:$("#url").val(), 
+	    	startRow: startRow, 
+	    	limit: limit, 
+	    	paginate:true,
+	    	cat : Cargo.Location.GetUserFilter()
+    	},function(data) { 
+			if(data != "Complete") {
+				var this_page = (parseInt(startRow)+parseInt(limit))/limit;
+				data = data.replace('id="page_1"','id="page_'+this_page+'"');
+				$("#thumb_scroll #moreload").before(data);
+				$("#thumb_scroll").attr({
+					"paginating":"true",
+					"limit":"true",
+					"startRow":(parseInt(startRow)+parseInt(limit))	
+				});
+				
+				// Set up the history object
+				Cargo.History.InitPagination(this_page);
+				
+				var container_size = getContainerSize();
+				var thumbContainer = container_size[4];
+				$("#thumb_scroll").css("width",thumbContainer).attr("paginating","false");
+				
+				defaultThumbStyle();
+				reinitializeScrolling(200,which);
+				
+			}
+			
+			$("#thumb_scroll .moreload img").css("display","none");
+			
+			$(document).trigger("paginationComplete");
+			
+		});
+	}
+	return false;
+}
+
+/////////////////////////////////////////////////////////////////////////////////////////////////
+
+function reinitializeScrolling(thumb_move,which) {
+	// Do not reinitialize for IOS
+	if(isiOS) {
+		// do nothing
+	} 
+	else if($("#thumb_container .jspDrag").hasClass('jspActive')) {
+		setTimeout("reinitializeScrolling('"+thumb_move+"','"+which+"')",100);
+		
+	} else {
+		if($(".jspPane").length > 0) {
+			var top_pos = $("#maincontainer_scroll .jspPane").css("top").replace("px","");
+			var m_scroller = $("#maincontainer_scroll").data('jsp');
+			if(m_scroller)  {
+				m_scroller.scrollTo(0,0,false);
+				m_scroller.reinitialise();
+				m_scroller.scrollTo(0,-parseInt(top_pos),false);
+			}
+			
+			if(which != "main") {
+				$("#thumb_container .jspTrack").css("display","none");
+				var left_pos = $("#thumb_container .jspPane").css("left").replace("px","");
+				var t_scroller = $("#thumb_container").data('jsp');
+				t_scroller.scrollTo(0,0,false);
+				if(t_scroller) t_scroller.reinitialise();
+				t_scroller.scrollTo(-parseInt(left_pos),0,false);
+				if(thumb_move && which != "scroll") t_scroller.scrollTo(-parseInt(left_pos)+thumb_move);
+				else t_scroller.scrollTo(-parseInt(left_pos)+1);
+				$("#thumb_container .jspTrack").css("display","block");
+			}
+		}		
+		
+	}
+}
+
+/////////////////////////////////////////////////////////////////////////////////////////////////

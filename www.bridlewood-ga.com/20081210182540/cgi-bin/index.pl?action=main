@@ -1,0 +1,453 @@
+<html>
+<head>
+<title>Community Association of Bridlewood</title>
+<meta name="description" content="The web site for residents of the Community Association of Bridlewood">
+<meta name="keywords" content="Community Association of Bridlewood,">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="cache-control" content="no-cache">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+</head>
+
+<style TYPE="text/css">
+ <!--
+ 	 A { text-decoration: none }
+	 A:hover {  color: #508CFE }
+	 
+    div.popupoverlay {
+        position: absolute; left: 0px; top: 0px;
+        width: 0px;
+        height: 0px;
+        background: #EAEBFF;
+        z-index: 10001;
+    }
+
+    .menu {
+    	width: 130px;
+    }
+
+    .menu, .menu ul {	
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .menu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	word-wrap: break-word;
+    	width: 115px;
+    	display: block;
+    	position: relative;
+    	z-index: 5;		
+    }
+
+    .menu li:hover {
+    	z-index: 10000;
+    	white-space: normal;
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu ul {
+    	visibility: hidden;	
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;	
+    	top: 0;		
+    }
+
+    .menu li:hover>ul {
+    	visibility: visible;
+    	left: 130px;
+    }
+
+    .menu:after, .menu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+    
+    .menu, .menu ul {
+    	min-height: 0;
+    }
+
+    .menu ul {
+    	background-image: url(empty.gif);
+    	padding: 8px 8px 8px 8px;
+    	margin: -12px 0 0 0px;
+    }
+
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu, .menu ul li {
+    	color: #2E45C7;
+    	background: none;
+    	padding: 2px;
+     	word-wrap: break-word;
+        width: 145px;
+    }
+
+    .menu {
+    	width: 130px;
+    }
+
+    .menu ul {
+     	width: 145px;
+        background: #EAEBFF;
+        border: 1px;
+        border-style: solid;
+        border-color: #5372EE;
+    }
+
+    .menu a {
+    	text-decoration: none;
+    	color: #2E45C7;
+    	padding: 1px;
+    	display: block;
+    }
+
+    .menu a:hover, .menu li:hover>a {
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu li {	
+    	border: 0;
+    }
+    .menu>li + li, .menu ul>li + li {
+    	border-top: 0;
+    }
+
+    .menu li:hover>ul {
+    	top: 5px;
+    	left: 100%;
+    }
+
+    /*]]>*/
+    </style>
+
+    <!--[if lte IE 6]>
+    <style type="text/css" media="screen, tv, projection">
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: BASIC styles - - - */
+    .menu, .menu ul {
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .menu .adxmhoverUL {	
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {	
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu ul a {
+    	zoom: 1;
+    }
+
+    .menu li {
+    	float: left;
+    	width: 115px;
+    }
+
+    .menu li {
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu .adxmhoverUL {
+    	top: 5px;
+    	left: 90%;
+    }
+-->
+</style>
+
+<script type="text/javascript" src="http://www.bridlewood-ga.com/java/misc.js"></script>
+<script type="text/javascript" src="http://www.bridlewood-ga.com/java/ADxMenu.js"></script>
+<script type="text/javascript" src="http://www.bridlewood-ga.com/tiny_mce/tiny_mce.js"></script>
+<script type="text/javascript" src="http://www.bridlewood-ga.com/tiny_mce/tiny_mce_init.js"></script>
+
+<script type="text/javascript">
+function ShowImage(filename,title,width,height) {
+  var x = (screen.width/2)-(width/2);
+  var y = (screen.height/2)-(height/2);
+  myWindow = window.open(filename,"imagewin","width=" + width + ",height=" + height + ",top=" + y + ",left=" + x + ",screenX=0,screenY=0,scrollbars=yes,resizable=yes");
+  myWindow.document.open();
+  myWindow.document.write("<html><head><title>" + title + "</title></head><body><center><img src=\"" + filename + "\"></center></body></html>");
+  myWindow.document.close();
+  if (!myWindow.opener) myWindow.opener = self;
+}
+function ShowPopup(filename,title,width,height) {
+  var x = (screen.width/2)-(width/2);
+  var y = (screen.height/2)-(height/2);
+  myWindow = window.open(filename,"popupwin","width=" + width + ",height=" + height + ",top=" + y + ",left=" + x + ",screenX=0,screenY=0");
+  myWindow.document.open();
+  myWindow.document.write("<html><head><title>" + title + "</title></head><body><center><iframe src=\"" + filename + "\" width=" + (width-30) + " height=" + (height-30) + " frameborder=no></iframe></center></body></html>");
+  myWindow.document.close();
+  if (!myWindow.opener) myWindow.opener = self;
+}
+
+function myVoid() {;}
+
+function ToggleMenuItem(item) {
+   obj = document.getElementById(item);
+   visible = (obj.style.display != "none")
+   key = document.getElementById("img_" + item);
+   if (visible) {
+     obj.style.display = "none";
+     key.innerHTML = "<img src='http://www.bridlewood-ga.com/images/plus.jpg' width=11 height=11 border=0>";
+   } else {
+     obj.style.display = "block";
+     key.innerHTML = "<img src='http://www.bridlewood-ga.com/images/minus.jpg' width=11 height=11 border=0>";
+   }
+}
+
+function closeOverlay() {
+   obj = document.getElementById('overlay_popup');
+   obj.style.display = "none";
+}
+</script>
+
+<!-- ^CHATSCRIPT^ -->
+
+<body bgcolor="#FFFFFF"  topmargin="0" leftmargin="0" rightmargin="0" marginwidth="0" marginheight="0" text="#000000" alink="#2E45C7" link="#2E45C7" vlink="#2E45C7" >
+
+
+
+
+
+<!-- Borderless table to place ad in rightmost cell -->
+<table width="684" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:684px">
+<tr>
+  <td valign=top>
+
+  <!-- Table to create border around page -->
+  <table width="673" bgcolor="#FFFFFF" border=0 cellspacing=1 cellpadding=0 style="table-layout:fixed; width:673">
+  <tr>
+    <td valign=top>
+
+    <!-- Title Image -->
+    <table width="100%" bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0>
+    <tr>
+       <td height=140 background="http://www.bridlewood-ga.com/images/title_community.jpg" style="background-repeat: no-repeat;">
+       <a href="http://www.bridlewood-ga.com/cgi-bin/index.pl">            <table border=0 height=100% width=350 cellspacing=0 cellpadding=5 style="margin:0px; width:350px; height:100%">
+            <tr>
+              <td width=15 style="width:15px">&nbsp;</td>
+              <td height=100% style="height:100%;">
+              <div style="position:relative; top:0">
+              <font face="Georgia" color="000000" size=4 style="font-size:18; text-decoration=none;">
+              <center><b><i> Community Association of Bridlewood </i></b></center>
+              </font>
+              </div>
+              </td>
+            </tr>
+          </table>
+</a>
+       </td>
+    </tr>
+    </table>
+
+    <!-- Main Page with Menu and Content -->
+    <table width="100%" bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:100%" >
+    <tr>
+    
+      <!-- Side Navigation Bar -->
+      <td width="130" style="width:130px;" height="100%" valign="top" bgcolor="#FFFFFF" background="http://www.bridlewood-ga.com/images/sidebar_community.jpg">
+        <table height="130" width="130" style="width:130px;" border=0 cellspacing=0 cellpadding=6>
+        <tr>
+        <td valign="top" width="130%" style="width:130%;">
+<ul class="adxm menu"><li><br></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <a href="http://www.bridlewood-ga.com/cgi-bin/index.pl" ><b>Home</b></a></font></li>
+<li><br></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <a href="http://www.bridlewood-ga.com/cgi-bin/register.pl" ><b>Register</b></a></font></li>
+<li><br></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <a href="http://www.bridlewood-ga.com/cgi-bin/loginout.pl?action=login" ><b>Login</b></a></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Logout</b></font></font></li>
+<li><br></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>My Profile</b></font></font></li>
+<li><br></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Board</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Calendar</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Classifieds</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Committees</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Contractors</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Discussions</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Documents</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <a href="http://www.bridlewood-ga.com/cgi-bin/faq.pl" ><b>FAQ</b></a></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Members</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>News</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <a href="http://www.bridlewood-ga.com/cgi-bin/petreg.pl" ><b>Pet Registry</b></a></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Photos</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Recipes</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Surveys</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Utilities</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Violations</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Weather</b></font></font></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Web Links</b></font></font></li>
+<li><br></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> <font color="#808080"><b>Search</b></font></font></li>
+<li><br></li>
+<li><font size=1 color="#000000" style="font-size: 11px;font-family: arial,verdana,helvetica,sans-serif;"> Visitors 3321
+</font></li>
+</ul>        </td>
+        </tr>
+        </table>
+      </td>
+    
+      <!-- Document Body -->
+      <td width="100%" style="width:100%;" bgcolor="#FFFFFF" valign="top">
+        <table height="100%" width="100%" style="width:100%;" bgcolor="#FFFFFF" align=left border=0 cellspacing=0 cellpadding=0>
+        <tr>
+          <td valign="top" width="5"  style="width:5px;">&nbsp;</td>
+          <td valign="top" height="450" width="100%"  style="width:100%;">
+          <font face="Arial,sanserif" size="2" color="#000000">
+          
+          <div align="left"></div>
+          
+          <!-- Dynamic Content -->
+
+    	<font size=3 color="#000000" face="Arial,sanserif"><strong>Home</strong></font>
+    	<hr align=left size=1 width="95%" color="#5372EE">
+    	<font color="#000000" face="Arial,sanserif" size=2>
+
+<center><img src="http://www.bridlewood.hoaspace.com/custom/banner1.jpg" width=448></center>        <font face="Arial,Tahoma,Verdana,sanserif" color="#000000" size="2"><p>Welcome to the Community Association of Bridlewood web site. This site will provide a single place where Community Association of Bridlewood residents can find news and information or discuss issues about the community. </p>
+  <ul>
+    <li>Feel free to browse the site and participate in the <a href="http://www.bridlewood-ga.com/cgi-bin/bbs/YaBB.pl">Discussion Forums.</a> You can ask questions about the community or just sound off about any community-related topic. </li>
+    <li>The latest community news can always be found posted on the <a href="http://www.bridlewood-ga.com/cgi-bin/news.pl">News</a> page. </li>
+    <li>If you've got something to sell or give away, try posting an ad in the <a href="http://www.bridlewood-ga.com/cgi-bin/classifieds.pl">Classifieds</a>. And don't forget to check them out if you're looking to buy something. </li>
+    <li>Be sure to check the <a href="http://www.bridlewood-ga.com/cgi-bin/calendar.pl">Community Calendar</a> for upcoming events, or submit a community event and let everyone know about it. </li>
+  </ul>
+  <p>For questions about the Community Association of Bridlewood community or association, please contact an <a href="mailto:board@bridlewood-ga.com?Subject=Message By Bridlewood Web:">association board member</a>. If you find incorrect information posted on this site or have any questions about the web site, please e-mail the <a href="mailto:webmaster@bridlewood-ga.com">webmaster</a></p>
+  <p>For Closing Letters, or any other Real Estate related matter. Please contact an <a href="mailto:board@bridlewood-ga.com?Subject=Message By Bridlewood Web:">association board member</a> or by using the Community Association of Bridlewood mailing address: 
+    <br />Community Association of Bridlewood 
+    <br />PO Box 772 
+    <br />Duluth, GA 30096</p>
+  <p><strong>A FRIENDLY REMINDER THAT THE DUMPSTER LOCATED DOWN AT THE RECREATION AREA IS NOT TO BE USED FOR RESIDENTIAL TRASH.</strong> The City Of Duluth&nbsp;offers&nbsp;trash&nbsp;service&nbsp;every Wednesday&nbsp;for&nbsp;residential trash. All&nbsp;other&nbsp;types&nbsp;of&nbsp;trash&nbsp;can&nbsp;be&nbsp;disposed&nbsp;of&nbsp;at&nbsp;the City&nbsp;of Duluth&nbsp;dumpsters&nbsp;located&nbsp;at the City of Duluth Public Works Facility , 2450 Chattahoochee Drive . Chattahoochee Drive can be accessed from Peachtree Industrial Boulevard or Rogers Bridge Road. A dumpster card is required to use this service. For more information about the dumpster card, visit <a href="http://www.duluthga.net/dt/public_works/dumpster-info.html#1">www.duluthga.net/dt/public_works/dumpster-info.html#1</a>&nbsp;</p>
+  <p><font size="3">
+      <table cellspacing="1" cellpadding="1" border="0" style="width: 100%">
+        <tbody>
+          <tr>
+            <td>    <table width=200 bgcolor="#5372EE" border=0 cellpadding=1 cellspacing=1>
+    <tr bgcolor="#5372EE">
+        <td bgcolor="#5372EE">
+
+        <table width=100% cellpadding=1 cellspacing=1 bgcolor="#EAEBFF">
+        <tr bgcolor="#5372EE">
+            <td colspan=2><b><font face="arial,sanserif" size=2 color=#FFFFFF><center>Recent News</center></font></b></td>
+        </tr>
+                <tr bgcolor="#EAEBFF" valign=top>
+                    <td width=50>
+                    <font face="arial,sanserif" color="#000000" size="1">
+                    12/7/2008
+                    </font>
+                    </td>
+                    <td>
+                    <font face="arial,sanserif" color="#000000" size="1">
+                    <a href="http://www.bridlewood-ga.com/cgi-bin/news.pl?action=displaystory&storyid=1228660378&return=index.pl">New Board Members</a>
+                    </font>
+                    </td>
+                </tr>
+        </table>
+        </td>
+    </tr>
+    </table>
+ 
+              <br /> </td>
+            <td>    <table bgcolor="#5372EE" width=200 border=0 cellpadding=1 cellspacing=1 style="display:table">
+        <tr bgcolor="#5372EE">
+            <td bgcolor="#5372EE">
+
+            <table width=100% cellpadding=1 cellspacing=1 bgcolor="#EAEBFF">
+            <tr bgcolor="#5372EE">
+                <td><b><font face="arial,sanserif" size=2 color=#FFFFFF><center>Upcoming Events</center></font></b></td>
+            </tr>
+            <tr bgcolor="#EAEBFF">
+                <td bgcolor="#EAEBFF">
+                <font face="Arial,sanserif" size="1" color="#000000">
+<br>            </td>
+        </tr>
+        </table>
+        </td>
+    </tr>
+    </table>
+ </td>
+          </tr>
+        </tbody>
+      </table></font></p>
+  <p><img alt="Aerial View of Bridlewood" hspace="0" src="http://www.bridlewood-ga.com/custom/aerial.jpg" align="baseline" border="0" /></p></font>
+        <br>
+          <!-- START OF FOOTER -->
+
+          </font>
+          </td>
+          <td width=5>&nbsp;</td>  <!-- small bit of whitespace to right of body text before right border -->
+        </tr>
+        <tr>
+          <td colspan=2><center></center></td>
+        </tr>
+        </table>
+      </td>
+
+    </tr>
+    </table>  <!-- end of main page menu and content -->
+
+    <!-- Page Footer Area -->
+    <table width="100%" bgcolor="#FFFFFF" border=0>
+    <tr>
+      <td colspan=3>
+      <hr width="100%" size="2" align="center" color="#DDE1CC">
+      </td>
+    </tr>
+    <tr>
+      <td width=10% valign=top>
+      
+      </td>
+      <td width=75%>
+      <font face="arial,verdana,sanserif" size="1" color="#808080">
+      <div align="center">An <a href="http://www.hoaspace.com/" target="_blank">HOASpace.com</a> Partner.<br />© Copyright 2005 Software with Brains, LLC  All Rights Reserved.<br />You are currently not logged in.</div><br>
+      </font>
+      </td>
+      <td width=15% valign=top>
+      <font face="Arial,Verdana,sanserif" size="1" color="#000080">
+      <div align="right">
+      &nbsp;<a href="javascript:myVoid()" onClick="ShowPopup('http://www.bridlewood-ga.com/cgi-bin/help.pl?context=index.pl&action=main','Help',610,450);return false"><img src="http://www.bridlewood-ga.com/images/helpicon.jpg" align="middle" border=0>&nbsp;Help</a>&nbsp;&nbsp;<br>
+      &nbsp;&nbsp;
+      </div>
+      </font>
+      </td>
+    </tr>
+    </table>
+
+    </td>
+  </tr>
+  </table> <!-- end of border table -->
+
+  </td>
+  <td width="1" valign=top><br><br><br><br><br><br><br><br><br></td>
+</tr>
+</table> <!-- end of borderless table for ad placement -->
+
+
+
+</body>
+</html>
+

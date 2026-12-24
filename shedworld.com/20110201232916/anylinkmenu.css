@@ -1,0 +1,146 @@
+.selectedanchor{ /*CSS class that gets added to the currently selected anchor link (assuming it's a text link)*/
+background: yellow;
+}
+
+/* ######### Default class for drop down menus ######### */
+
+.anylinkmenu{
+	position: absolute;
+	left: 0;
+	top: 0;
+	visibility: hidden;
+	border-bottom-width: 1px;
+	z-index: 100;
+	width: 200px; /* default width for menu */
+	font-family: Verdana;
+	font-size: 10px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	border-top-width: 1px;
+	border-right-width: 1px;
+	border-left-width: 1px;
+	border-top-style: solid;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-top-color: #999999;
+	border-right-color: #999999;
+	border-bottom-color: #999999;
+	border-left-color: #999999;
+}
+
+.anylinkmenu ul{
+margin: 0;
+padding: 0;
+list-style-type: none;
+}
+
+.anylinkmenu ul li a{
+	width: 100%;
+	display: block;
+	text-indent: 3px;
+	text-decoration: none;
+	font-weight: normal;
+	text-indent: 5px;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #999999;
+	padding-top: 2px;
+	padding-right: 0;
+	padding-bottom: 2px;
+	padding-left: 0;
+	color: #1E4579;
+	border-top-width: 1px;
+	border-top-style: solid;
+	border-top-color: #999999;
+	margin-bottom: 1px;
+	margin-top: 1px;
+}
+
+.anylinkmenu a:hover{ /*hover background color*/
+background: #D00000;
+color: white;
+}
+
+/* ######### Alternate multi-column class for drop down menus ######### */
+
+
+.anylinkmenucols{
+	position: absolute;
+	width: 300px;
+	left: 0;
+	top: 0;
+	visibility: hidden;
+	padding: 5px;
+	z-index: 100; /*zIndex should be greater than that of shadow's below*/
+	background: #ffffff;
+	border-top-width: 1px;
+	border-right-width: 1px;
+	border-bottom-width: 1px;
+	border-left-width: 1px;
+	border-top-style: solid;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-top-color: #CCCCCC;
+	border-right-color: #666666;
+	border-bottom-color: #666666;
+	border-left-color: #CCCCCC;
+	font-family: Verdana;
+	font-size: 10px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+}
+
+.anylinkmenucols li{
+padding-bottom: 0px;
+}
+
+.anylinkmenucols .column{
+	float: left;
+	margin-right: 5px;
+	padding-top: 2px;
+	padding-right: 2px;
+	padding-bottom: 2px;
+	padding-left: 2px;
+	background-color: #FFFFFF;
+}
+
+.anylinkmenucols .column ul{
+	margin: 0;
+	list-style-type: none;
+	border-right-width: 1px;
+	border-right-style: solid;
+	border-left-width: 1px;
+	border-left-style: solid;
+	padding-top: 0;
+	padding-right: 4px;
+	padding-bottom: 0;
+	padding-left: 4px;
+	border-right-color: #CCCCCC;
+	border-left-color: #CCCCCC;
+}
+
+.anylinkmenucols ul li a{
+	width: 100%;
+	display: block;
+	text-decoration: none;
+	font-weight: normal;
+	color: #1E4579;
+	margin-right: 0;
+	margin-left: 0;
+	padding-top: 4px;
+	padding-right: 0;
+	padding-bottom: 4px;
+	padding-left: 0;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #CCCCCC;
+}
+
+.anylinkmenucols a:hover{ /*hover background color*/
+background: #D00000;
+color: white;
+}

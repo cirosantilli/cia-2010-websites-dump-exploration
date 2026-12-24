@@ -1,0 +1,78 @@
+function comment_loading() {
+	$('form-comment-submit-button').disabled = true;
+	$('notice-comment').innerHTML = 'Adding comment..'
+	Element.show('loading');
+}
+
+function comment_added() {
+	//new Effect.Appear($('comments-list').lastChild);
+	$('comment_poster').value = '';
+	$('comment_text').value = '';
+	$('form-comment-submit-button').disabled = false;
+	$('notice-comment').innerHTML = 'Write a comment'
+	Element.hide('loading');
+}
+
+function goTo(url) {
+	window.location.href = url;
+}
+
+function format_server_image(target) {
+  var server_name = $('form_server-name').value;
+  var foreground = $('form_color-foreground').value;
+  var background = $('form_color-background').value;
+  var format = $('form_format-string').value;
+  
+  if (server_name.length == 0) {
+    $(target).innerHTML = "Missing server name";
+    return;
+  }
+  if (format.length == 0) {
+    $(target).innerHTML = "Missing format string";
+    return;
+  }
+
+  var link = "http://statistics.graal.us/server/image/" + server_name + "/" + format;
+  if (background.length > 0) {
+    link += "/" + background.replace("#","%23");
+    if (foreground.length > 0)
+      link += "/" + foreground.replace("#","%23");
+  }
+  
+  var content = "";
+  content += "<p>Link: <a href='" + link + "'>" + link + "</a></p>";
+  content += "<p>Image: <img src='" + link + "' /></p>";
+  $(target).innerHTML = content;
+}
+
+function format_player_image(target) {
+  var player_account = $('form_player-account').value;
+  var foreground = $('form_color-foreground').value;
+  var background = $('form_color-background').value;
+  var format = $('form_format-string').value;
+  
+  if (player_account.length == 0) {
+    $(target).innerHTML = "Missing player account";
+    return;
+  }
+  if (format.length == 0) {
+    $(target).innerHTML = "Missing format string";
+    return;
+  }
+
+  var link = "http://statistics.graal.us/player/image/" + player_account + "/" + format;
+  if (background.length > 0) {
+    link += "/" + background.replace("#","%23");
+    if (foreground.length > 0)
+      link += "/" + foreground.replace("#","%23");
+  }
+  
+  var content = "";
+  content += "<p>Link: <a href='" + link + "'>" + link + "</a></p>";
+  content += "<p>Image: <img src='" + link + "' /></p>";
+  $(target).innerHTML = content;
+}
+
+function format_object(target, url) {
+  $(target).innerHTML = '<object type="image/svg+xml" data="' + url + '" width="620" height="350"></object>';
+}

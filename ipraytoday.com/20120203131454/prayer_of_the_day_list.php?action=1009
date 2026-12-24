@@ -1,0 +1,433 @@
+
+  <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Prayer Requests - Prayer of the Day</title>
+<meta name="description" content="I Pray Today is a Prayer Request Site bringing prayer needs to prayer warriors! Post a prayer request and have it viewed on the website and answered by others who generously pray for you" />
+<meta name="keywords" content="Prayer Requests, online prayers requests, Prayer Request, prayers" />
+<meta name="robots" content="index, follow" />
+<style type="text/css">
+<!--
+body,td,th { color: #300000; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px; }
+body { background-color: #000; margin: 0; }
+
+a:link { color: #000; text-decoration: none; }
+a:visited { text-decoration: none; color: #000; }
+a:hover { text-decoration: none; }
+a:active { text-decoration: none; }
+a.bodylink { color: #009; }
+
+.black1 { color: #000; font-size: 12px; text-decoration: underline; }
+a.black1:link { color: #000; text-decoration: underline }
+a.black1:visited { color: #000; text-decoration: underline }
+a.black1:active { color: #000; text-decoration: underline }
+a.black1:hover { color: #000; text-decoration: underline; }
+.style5 { font-size: 10 }
+.style6 { color: #FFFFFF }
+.style7 { font-size: 9px }
+.leftbar { background: url("images/leftbg.png") center no-repeat; text-align:center; }
+a.leftNav { font-family: Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; letter-spacing:-1px; }
+a.leftNav:hover { color: #ff0; text-decoration: none; }
+
+.STYLE8 { color: #000000; font-weight: bold; }
+a.STYLE9:link{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:hover{color: #FF0000; text-decoration:none; font-weight:bold}
+a.STYLE9:visited{color: #FF0000; text-decoration:none; font-weight:bold}
+.STYLE9 { color: #0000FF; font-weight: bold; }
+
+a.STYLE10:link{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:hover{color: #0000ff; text-decoration:none; font-weight:bold}
+a.STYLE10:visited{color: #0000ff; text-decoration:none; font-weight:bold}
+.STYLE10 { color: #0000ff; font-weight: bold; }
+//-->
+</style>
+<script type="text/javascript">
+<!--
+function MM_preloadImages() { //v3.0
+var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+var p,i,x; if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v6.0
+var i,img,nbArr,args=MM_nbGroup.arguments;
+if (event == "init" && args.length > 2) {
+if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+nbArr[nbArr.length] = img;
+for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = args[i+1];
+nbArr[nbArr.length] = img;
+} }
+} else if (event == "over") {
+document.MM_nbOver = nbArr = new Array();
+for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = (img.MM_dn && args[i+2]) ? args[i+2] : ((args[i+1])? args[i+1] : img.MM_up);
+nbArr[nbArr.length] = img;
+}
+} else if (event == "out" ) {
+for (i=0; i < document.MM_nbOver.length; i++) {
+img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+} else if (event == "down") {
+nbArr = document[grpName];
+if (nbArr)
+for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+document[grpName] = nbArr = new Array();
+for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+if (!img.MM_up) img.MM_up = img.src;
+img.src = img.MM_dn = (args[i+1])? args[i+1] : img.MM_up;
+nbArr[nbArr.length] = img;
+} }
+}
+
+function checkEmail(obj) {
+	var checkEmail = /^\w+((-\w+)|(\.\w+))*\@[A-Za-z0-9]+((\.|-)[A-Za-z0-9]+)*\.[A-Za-z0-9]+$/;
+	if (checkEmail.test(obj.pp_email.value) == false) {
+		alert("Please enter a valid email address!");
+		obj.pp_email.value = "";
+		obj.pp_email.focus();
+		return false;
+	}
+}
+//-->
+</script>
+</head>
+<body>
+
+<table align="center" width="80%" cellpadding="3" cellspacing="3" border="0">
+  <tr>
+    <td><iframe width="100%" height="50" frameborder="0" scrolling="no" src="scripture.php"></iframe></td>
+  </tr>
+</table>
+
+<table width="932" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+  <tr><td>&nbsp;</td></tr>
+  <tr>
+    <td>
+      <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#FF1FFF">
+        <tr>
+          <td valign="top">
+            <table border="0" align="center" cellpadding="0" cellspacing="0" bordercolor="#2A1FFF">
+              <tr>
+                <td width="700"><img src="http://www.ipraytoday.com/imagesnew/HEADERprayofday.jpg" width="772" height="221" alt="prayers requests" /></td>
+              </tr>
+            </table>
+
+            <table width="772" border="0" align="center" bordercolor="#2A1FFF">
+              <tr>
+                <td width="190" valign="top">
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_1.jpg" width="190" height="366" border="0" usemap="#Map2"></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_2.jpg" width="190" height="85" border="0" usemap="#Map4" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_3.jpg" width="190" height="171" border="0" usemap="#Map5" ></td>
+                    </tr>
+                    <tr>
+                      <td valign="top"><img src="http://www.ipraytoday.com/imagesnew/BannerButton_4.jpg" width="190" height="83" border="0" usemap="#Map6" ></td>
+                    </tr>
+                  </table>
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td><img src="http://www.ipraytoday.com/imagesnew/BannerButton_Blog.jpg" width="190" height="85" border="0" usemap="#Map3"></td>
+                    </tr>
+                  </table>
+
+                  
+
+                  <table align="center" border="0" cellpadding="0" cellspacing="0">
+                    <tr><td height="10"></td></tr>
+                    <tr>
+                      <td>
+                        
+						<script type="text/javascript">
+						<!--
+						google_ad_client = "pub-3658705219559863";
+						/* 120x600, åˆ›å»ºäºŽ 10-5-3 */
+						google_ad_slot = "9028936301";
+						google_ad_width = 120;
+						google_ad_height = 600;
+						//-->
+						</script>
+						<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+						</script>						
+						
+                      </td>
+                    </tr>
+                  </table>
+				  
+				  
+				  
+
+                  <table width="100" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td height="10" valign="top"></td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="574" valign="top">
+                  <table width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td valign="top" height="525"><div style="text-align:left;padding:10px;">
+<p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">September 28, 2010, 8:09 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Mario Longus, Age 2, Hagerstown, Maryland</p>
+<p style="font-size:1.2em;text-align:justify;">Hagerstown, Maryland - Mario Longus, a 2-year-old boy from Hagerstown, Maryland is in critical condition after he found a handgun under a bed and shot himself. Mario is now at Children's National Medical Center in D.C. with a gunshot wound to the chest.<br />
+<br />
+Lord, we lift up Mario and the doctors and nurses that attend him. Grant a miracle of your healing love for Mario and all children suffering from wounds spiritual or physical. May your perfect will be done in their lives and increase your wisdom and grace in the minds and hearts of all parents and family members in charge of the health and safety of all children.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17405"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">September 24, 2010, 9:04 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Nicolai K. Denykin, Age 10, Dimitrov, Russia</p>
+<p style="font-size:1.2em;text-align:justify;">Dimitrov, Russia - Imagine losing the use of your legs and what that would mean to your mobility, independence and activities. Now think of what it might be like to not have legs at all.<br />
+<br />
+That’s how Nicholai “Kolya” Denykin age 10 was born. Through God's merciful love caring people and technology are making life-changing measures possible for the 10-year-old Russian boy.<br />
+<br />
+The Rev. Kathryn Adams met Kolya in 2006 when she led a To Russia with Love volunteer-in-mission team to the Renewal Orphanage in Dimitrov, Russia. The Rev. Mrs. Adams has spearheaded 17 mission teams to orphanages in Russia. Mrs. Adams is director of Protestant Campus Ministries at Youngstown State University; "To Russia with Love" is a nonprofit organization and extension of PCM.<br />
+<br />
+“The doctor at the orphanage asked if we could do anything to help Kolya,” Mrs. Adams said. So the team of volunteers took on the task of bringing Kolya to America and having him fitted with prosthetics. <br />
+<br />
+Lord, we pray for Nicolai and all physically challenged children in the world. Be their consolation, light and tender loving Father in this world and the next. Raise up generous magnanimous souls like Rev. Adams to assist them on their journey. Keep all your children close to your heart and flood them with your mercy. </p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17357"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">September 21, 2010, 9:00 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Fr Richard Ho Lung, Founder of MOP</p>
+<p style="font-size:1.2em;text-align:justify;">Kingston, Jamaica - The Missionaries of the Poor (MOP) was founded by Father Richard Ho Lung, a Catholic priest, in 1981, in Kingston, Jamaica. Father Ho Lung ventured into the depressed community in Kingston Jamaica, and listened and shared the struggles of the people. <br />
+<br />
+Many of his earliest musical compositions came out of these encounters, expressing the cries of the people, both of joy and of pain. <br />
+<br />
+Father Ho Lung always points out: “The poor possess a joy that is pure and highly contagious, for it doesn’t come from material comfort and prosperity but from the very gift of being alive each day.”<br />
+<br />
+We pray for Father Richard, all the Priests and Brothers of Missionaries of the Poor, as well as all those they serve. We pray for the Little Ones of Christ the sick, the poor, the dying, the homeless, the forgotten and all those who suffer and have no one to pray for them. May the Lord continue to richly bless their efforts to serve Christ in our brothers and sisters and all those in need. Let us celebrate the gift of missionaries everywhere by being generous with our time, talent and resources.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17313"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">September 17, 2010, 9:23 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Ahmad Staples, Age 2, Brooklyn, NY</p>
+<p style="font-size:1.2em;text-align:justify;">Brooklyn, New York - Ahmad Staples, age 2, and Dominique Rodriguez, age 20 are in critical condition after a suspicious fire - possibly set as an act of revenge after a petty fight - ripped through an illegally converted Bronx building.<br />
+<br />
+Flames raced through the two-story West Farms home, which was carved up into a warren of tiny apartments, and trapped Dominique Rodriguez, 20, and her girlfriend's son Ahmad at 6:15 a.m., officials said.<br />
+<br />
+Firefighter Steven Troche brought the woman and child to safety. We pray for their recovery and all those suffering as burn victims. The quick response of many firefighters and police save thousands of lives each day. May God continue to bless all those involved in community service who risk their lives for the good of others.<br />
+<br />
+<br />
+<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17268"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">September 14, 2010, 12:17 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Yulisa, Age 10, Nepal</p>
+<p style="font-size:1.2em;text-align:justify;">Nepal - Yulisa is one of the lucky ones of her village. She is learning to read and write thanks to Care and many relief organizations in her country. She is overcoming poverty one day at a time by the education she is receiving. Instead of becoming a child bride or being sold into slavery she will have a chance to study and work toward becoming self-sufficient.<br />
+<br />
+There are so many girls like Yulisa in other parts of the world. Assist them with your prayerful support. Change the destiny of one child and you change the world. Pray often and be generous with your time and resources.<br />
+<br />
+Lord, we lift up all those suffering from spiritual and physical poverty. Come to the aid of our suffering children. Be generous so we may be generous. Help us to be a blessing to all those we pray for today. We entrust all these intentions and those in the silence of our hearts to your mercy. Continue to triumph over evil with good. Help our children live their divine destiny in your tender loving care.</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17233"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">September 10, 2010, 3:00 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Phoenix Baker,  Age 4, Louisville, KY</p>
+<p style="font-size:1.2em;text-align:justify;">LOUISVILLE, Ky. – Phoenix Baker is a bright eyed 4-year-old girl with a smile to match, and quite impressive for her age. Phoenix sat in with the big kids at Sunday School in church last week. "She was learning her memory verses and was kind of shy about it, but she wanted to recite them for me. She obviously had been taught to love the Lord and it's really exciting to see a child doing that," said Michael Troy Shells, Pastor of Baptist Tabernacle Church.<br />
+ <br />
+Around 2:30pm Monday, her family found her unconscious in the kiddie pool in the backyard of her house. Pastor Shells spent several hours with the family at Kosair Children’s Hospital. <br />
+ <br />
+"She's in very grave condition, and they're just hoping that she makes it over the next 24 hours and they'll know a lot more."<br />
+ <br />
+Pastor Shells says he's not sure how long Baker was in the pool before someone found her, but right now he just wants everyone to pray for her and her family. "I've been with all of them. They're just rallying around each other and praying, just waiting and hoping."<br />
+<br />
+Lord, rally 'round Phoenix and her family at this critical time. Come to their aid with your healing love and unfathomable Divine Mercy. We also lift up all families experiencing life threatening situations. Be with them Lord, all our trust is in you.<br />
+<br />
+ <br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17171"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">September 6, 2010, 11:40 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">www.PurpleLetter.org</p>
+<p style="font-size:1.2em;text-align:justify;">Dear Friends,<br />
+<br />
+I thank you for helping change the world one prayer at a time and for your continued support of the iPrayToday mission. It has been an unbelievable source of strength and encouragement for so many all over the world. My hopes today are that you will choose to support and participate in my most recent endeavor www.PurpleLetter.org. I present this website to you with the same level of compassion and integrity that I have displayed over the years on the iPrayToday website. PurpleLetter is a unique communication website which provides individuals the means to exercise their right to free speech with amazing ease and efficiency. I ask that you become a part of this movement which will increase transparency, responsiveness and accountability within our government and the media. <br />
+<br />
+May the Lord continue to send you who and what you need. Please join me today as we pray for the success of the PurpleLetter website.<br />
+<br />
+God Bless, <br />
+<br />
+Paige Maurer-Wheeler<br />
+Founder, iPrayToday.com & PurpleLetter.org<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17114"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">September 6, 2010, 11:15 am</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">www.PurpleLetter.org</p>
+<p style="font-size:1.2em;text-align:justify;">Dear Friends,<br />
+<br />
+I thank you for helping change the world one prayer at a time and for your continued support of the iPrayToday mission.  It has been an unbelievable source of strength and encouragement for so many all over the world.  My hopes today are that you will choose to support and participate in my most recent endeavor www.PurpleLetter.org. I present this website to you with the same level of compassion and integrity that I have displayed over the years on the iPrayToday website.  PurpleLetter is a unique communication website which provides individuals the means to exercise their right to free speech with amazing ease and efficiency. I ask that you become a part of this movement which will increase transparency, responsiveness and accountability within our government and the media. May the Lord continue to bless you and send you who and what your need.<br />
+<br />
+Paige Maurer-Wheeler<br />
+Founder, iPrayToday.com & PurpleLetter.org</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17113"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p><p><table cellpadding="10" align="center"><tr><td>
+<p style="font-size:1.2em;text-align:justify;">September 3, 2010, 2:15 pm</p>
+<p style="font-size:1.5em; font-weight:bold; text-align:center;">Martha Poerner, Age 43, San Angelo, TX</p>
+<p style="font-size:1.2em;text-align:justify;">SAN ANGELO, Texas — A San Angelo woman struck by a pickup truck while crossing the street  remains in critical condition. Martha Poerner, 43, was taken to Shannon Medical Center by ambulance after being hit by a Dodge pickup driven by J. Lee Cauthen, 58, of San Angelo. Investigators believe Cauthen was driving south on South Chadbourne Street and was turning east onto East Avenue when he struck Poerner. The accident is under investigation.<br />
+<br />
+Lord, we pray for safe travel for all those celebrating this Labor Day weekend. We pray for continued healing for Martha and all those who have asked our prayers, especially those suffering this day.<br />
+<br />
+ <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+</p></td></tr><tr><td><p align="right"><a href="postcomments.php?id=17084"><span style="color:blue;font-weight:bold;text-decoration:underline;">View Comments</span></a></p></td></tr></table></p>
+                      </div></td>
+                    </tr>
+                  </table>
+
+                  <!-- form name="pose_page" action="/post_page.php" method="post" onsubmit="return checkEmail(this);">
+                  <table align="center" width="100%" border="0" bordercolor="#2A1FFF">
+                    <tr>
+                      <td align="right">Email this Page: <input type="text" name="pp_email" /></td>
+                      <td align="left"><button type="submit" name="submit" style="background-color: #fff; border: 0;"><img src="http://www.ipraytoday.com/imagesnew/envelope.jpg" alt="Send" border="0" /></button></td>
+                    </tr>
+                  </table>
+                  </form -->
+
+                </td>
+              </tr>
+            </table>
+            <img src="http://www.ipraytoday.com/imagesnew/BannerBottom.jpg" width="773" height="59" border="0" usemap="#Map">
+            <table width="773" border="0" cellpadding="0" cellspacing="0">
+              <tr><td height="13"></td></tr>
+              <tr><td align="center" valign="top">
+                <a href="https://www.purpleletter.org/letters/gallery" target="_blank"><span style="font-size: 48px; line-height:70px; text-decoration:none; font-family: Arial, Helvetica, sans-serif;"><font style="color: #CCCCCC">Your Voice,</font>   Heard!</span>   Â <img height="77" src="http://ipraytoday.com/images/image001.jpg" width="171" align="baseline" border="0" /></a>
+				
+              </td></tr>
+            </table>
+          </td>
+
+          <td width="6"></td>
+
+          <td width="150" valign="top">
+            <!-- Add Right side adv. by Louis on Nov 27th, 2008 -->
+            <table align="center" width="122" cellpadding="0" cellspacing="0" border="0">
+              <!-- tr>
+                <td>
+                  <a href="http://www.cafepress.com/ipraytoday" target="_blank"><img alt="Prayerorist" src="http://www.ipraytoday.com/imagesnew/Shirt.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                  <a href="http://www.cafepress.com/StimulateIPT" target="_blank"><img alt="Obama stickers" src="http://www.ipraytoday.com/imagesnew/Stimulate.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr -->
+			  <tr>
+                <td>
+                  <a href="http://www.purpleletter.org/" target="_blank"><img alt="the purple letter" src="http://www.ipraytoday.com/imagesnew/PurpleLetter_WindowVinyl.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  <tr>
+                <td>
+                  <a href="http://genesispure.com/blessings/" target="_blank"><img alt="Healthy Fruit Drink" src="http://www.ipraytoday.com/imagesnew/banner-2.jpg" width="120" border="0" /></a>
+                </td>
+              </tr>
+			  
+			  <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600,  10-5-3 */
+				google_ad_slot = "0336955789";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              <tr><td height="10"></td></tr>
+              
+              <tr><td height="10"></td></tr>
+              <tr>
+                <td>
+                <script type="text/javascript">
+				<!--
+				google_ad_client = "pub-3658705219559863";
+				/* 120x600, åˆ›å»ºäºŽ 10-5-4 */
+				google_ad_slot = "0052923073";
+				google_ad_width = 120;
+				google_ad_height = 600;
+				//-->
+				</script>
+				<script type="text/javascript"	src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+				</script>
+                </td>
+              </tr>
+              
+            </table>
+            <!-- End Add -->
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+      <script type="text/javascript">
+      _uacct = "UA-2832391-1";
+      urchinTracker();
+      </script>
+      <!-- Start of StatCounter Code -->
+      <script type="text/javascript">
+      var sc_project=3495128;
+      var sc_invisible=1;
+      var sc_partition=33;
+      var sc_security="e984c322";
+      </script>
+      <script type="text/javascript" src="http://www.statcounter.com/counter/counter_xhtml.js"></script>
+      <noscript>
+      <div class="statcounter"><a href="http://www.statcounter.com/" target="_blank"><img class="statcounter" src="http://c34.statcounter.com/3495128/0/e984c322/1/" alt="free log" ></a></div>
+      </noscript>
+      <!-- End of StatCounter Code -->
+    </td>
+  </tr>
+</table>
+
+<map name="Map">
+  <area shape="rect" coords="45,21,156,40" alt="contact prayer request website" href="contact.php" />
+  <area shape="rect" coords="180,19,303,40" alt="terms of use" href="index1.php?page=privacypolicy" />
+  <area shape="rect" coords="326,19,452,38" alt="power of prayers" href="index1.php?page=testimonials" />
+  <area shape="rect" coords="478,20,653,40" alt="prayers reqeusts website mission" href="index1.php?page=mission" />
+  <area shape="rect" coords="677,22,727,39" alt="prayers requests news" href="index1.php?page=press" alt="" />
+</map>
+
+  <map name="Map3">
+  <area shape="rect" coords="66,27,128,68" alt="Prayer Request Blog" href="http://www.ipraytoday.com/blog" />
+</map>
+
+<map name="Map2">
+  <area shape="rect" coords="65,55,130,80" alt="Prayer Requests Home" href="prayer_of_the_day.php" />
+  <area shape="rect" coords="64,131,159,179" alt="request your prayer" href="needprayer.php" />
+  <area shape="rect" coords="62,215,160,260" alt="prayers request sanctuary" href="praynow.php" />
+  <area shape="rect" coords="63,301,149,347" alt="broadcast prayer request website" href="tellfriend.php" />
+</map>
+
+<map name="Map4">
+  <area shape="rect" coords="64,22,131,63" alt="prayer ideas" href="prayerideas.php" />
+</map>
+
+<map name="Map5">
+  <area shape="rect" coords="62,23,141,71" alt="prayer request gifts" href="gifts.php" />
+  <area shape="rect" coords="64,116,145,146" alt="prayer requests sign up" href="signup.php" />
+</map>
+
+<map name="Map6">
+  <area shape="rect" coords="61,21,141,62" alt="Today's Link" href="index1.php?page=todaylink" />
+</map>
+
+</body></html>

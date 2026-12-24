@@ -1,0 +1,84 @@
+<html>
+<head>
+<title>后台管理登入</title>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<link rel="stylesheet" href="size.css" type="text/css">
+</head>
+<style>
+.huikuan {  border: #cccccc; border-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px}
+
+body {
+	background-color: #D9E6FF;
+}
+</style>
+<body text="#000000" leftmargin="18" topmargin="18">
+<script language="JavaScript" src="datacheck.js"></script>
+<script language="JavaScript">
+<!--
+	function checkdata()
+	{
+		if(!CheckIsNull(form1.user,"请输入用户名！")) return false;
+		if(!CheckIsNull(form1.password,"请输入用户密码！")) return false;
+	}
+//-->
+</script>
+<table width="95%" border="0" cellpadding="0" cellspacing="0" class="huikuan">
+  <tr> 
+    <td bgcolor="#D9E6FF">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td bgcolor="#D9E6FF" align="center" valign="middle" height="241"> 
+      <table width="88%" border="0" cellpadding="0" cellspacing="0" align="center" class="kuan">
+        <tr> 
+          <td align="left" valign="top" bgcolor="#799AE1"> 
+            <table width="100%" border="0" cellpadding="0" cellspacing="2">
+              <tr> 
+                <td  bgcolor="#799AE1" height="25" align="center">此系统仅供内部人员使用，禁止他人进入</td>
+              </tr>
+              <tr> 
+                <td bgcolor="#D9E6FF" class="linkfont" align="center" valign="middle"> 
+                  <form name="form1" method="post" action="admin/checklogin.asp" onsubmit="return checkdata()">
+                    <br>
+                    <br>
+                    <table width="257" border="0" cellpadding="0" cellspacing="0">
+                      <tr> 
+                        <td width="33%" class="font" align="right" valign="middle" height="37">用户名称：</td>
+                        <td width="67%" align="left" valign="middle" height="37"> 
+                          <input type="text" name="user" size="18" class="textinput">
+                        </td>
+                      </tr>
+                      <tr> 
+                        <td width="33%" class="font" align="right" valign="middle" height="37">用户密码：</td>
+                        <td width="67%" align="left" valign="middle"> 
+                          <input type="password" name="password" size="18" class="textinput">
+                        </td>
+                      </tr>
+					        <tr> 
+                        <td width="33%" class="font" align="right" valign="middle" height="37">验证码：</td>
+                        <td width="67%" align="left" valign="middle">  <input name="getcode" type="text" class="input01" id="getcode" size="6">
+                  <img src="GetCode.asp" alt="">
+                        </td>
+                      </tr>
+                      <tr align="center" valign="middle"> 
+                        <td colspan="2" height="36"> <br>
+                          <input type="submit" name="Submit" value="登入" class="textbotton">
+                          <input type="reset" name="Submit2" value="重置" class="textbotton">
+                        </td>
+                      </tr>
+                    </table>
+                  </form>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#D9E6FF" align="center" valign="middle" height="37" class="font">@2008 
+      版权所有 <br>    </td>
+  </tr>
+</table>
+</body>
+</html>

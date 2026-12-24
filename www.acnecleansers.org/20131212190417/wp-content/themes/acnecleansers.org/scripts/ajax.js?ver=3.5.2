@@ -1,0 +1,27 @@
+jQuery(function() {
+	
+	//control the mouse-over for the faux drop-down sorter
+	jQuery('.review-sorter').live({
+		mouseenter:
+			function() { jQuery(this).children('.review-sorter-container').fadeIn(75); },
+		mouseleave:
+			function() { jQuery(this).children('.review-sorter-container').fadeOut(150); }
+	});
+	
+	jQuery('.sort-list li a').live('click', function(e) {	
+		e.preventDefault();
+		jQuery('.review-sorter-container').hide();
+		jQuery('#all-items-container').html('<div class="ajax-loader"></div>');
+		var sort = jQuery(this).attr('href');		
+		sort = sort.replace("#","");	
+		var link = jQuery(location).attr('href') + '?sort=' + sort;		
+		jQuery('#all-items-container').load(link + ' #all-items-list', function(e) {			
+			
+		});
+		
+	});
+	
+	
+	
+
+});

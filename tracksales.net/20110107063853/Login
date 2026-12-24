@@ -1,0 +1,79 @@
+<html>
+<head>
+<title>Marked - Sales Tracking Sign In</title>
+<link href="./css/main.css" type="text/css" rel="stylesheet">
+</head>
+<body onload="document.loginForm.username.focus()">
+<div>
+<script language="javascript">
+function validatePrompt (Ctrl, PromptStr)
+{
+	PromptStr = "<html><body><font size=2 color=red>"+PromptStr+"</font></body></html>";
+	document.getElementById("loginerror").innerHTML= PromptStr;
+	Ctrl.focus();
+	return;
+}
+
+
+function ToSubmit(form)
+{
+	un = form.username;
+	if (un.value==null || un.value.length < 4 || un.value.length >32 )
+	{
+		validatePrompt (form.username, "Username must be at least 4 characters")
+		return (false);
+	} 
+	pw1 = form.password;
+	if (pw1.value==null || pw1.value.length ==0)
+	{
+		validatePrompt (form.password, "Please Enter your password.")
+		return (false);
+	}
+	pw1 = form.j_captcha_response;
+	if (pw1.value==null || pw1.value.length ==0)
+	{
+		validatePrompt (form.j_captcha_response, "Please Enter your SEC.")
+		return (false);
+	}
+	return true; 	
+}
+</script>
+<form action=./Login method="post" id="loginForm" name="loginForm" target="_top" onSubmit="return ToSubmit(this);" autocomplete="off">
+<table id="login" align="center">
+
+<Th>
+<label for=loginpage tabindex="0">
+Sign In to WorkPlace
+</label>
+
+</Th>
+<TR>
+<TD><div id="loginerror">
+</div></TD>
+</TR>
+<TR><TD>
+<p><label for=username tabindex="1">User Name:</label>
+<INPUT TYPE="TEXT" NAME="username" SIZE="20" MAXLENGTH="40" tabindex="2" value=>
+</p>
+
+<p><label for=password>Password:</label>
+<INPUT TYPE="PASSWORD" NAME="password" SIZE="20" MAXLENGTH="30" tabindex="3"></p>
+<p>
+<label for=password></label>
+<img  border=1 id="securitycheck" src="./myjcaptcha">
+</p>
+<p>
+<label for=password>Enter SEC:</label>
+<INPUT TYPE="TEXT" NAME="j_captcha_response" SIZE="20" MAXLENGTH="30" tabindex="3"></p>
+</p>
+</TD></TR>
+
+
+<TR><TD class="submit"><B><input type="submit"  value=" Sign In "  tabindex="5" alt="Sign In" title="Sign In"/></B></TD></TR>
+
+</table>
+
+</form>
+</div>
+</body>
+</html>

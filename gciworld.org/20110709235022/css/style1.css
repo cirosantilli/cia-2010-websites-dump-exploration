@@ -1,0 +1,755 @@
+body {
+font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+font-size: 11px;
+color: Gray;
+margin-top: 0px;
+margin:0px;
+padding:0px;
+}
+
+td.mainStaff {
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: Black;
+	padding-left: 0px;
+	padding-top: 4px;
+	border-top: 1px solid #dfdfdf;
+	font-weight: bold;
+}
+
+td.mainQuestion {
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: Black;
+	padding: 5;
+	border: 1px solid #990000;
+	font-weight: bold;
+}
+
+td.mainAnswer {
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: Black;
+	margin-left: 30px;
+	padding: 5;
+}
+
+td.mainStaff2, div.mainStaff2 {
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	height: 8px;
+	font-size: 12px;
+	color: Black;
+	padding-left: 1px;
+	padding-bottom: 0px;
+}
+
+td.mainStaff3, div.mainStaff3 {
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	height: 10px;
+	font-size: 12px;
+	color: Black;
+	padding-left: 1px;
+	border-bottom: 1px solid #dfdfdf;
+}
+
+div.notvis {
+	position: absolute; top: 1000px; right: 0px;
+	visibility: hidden;
+}
+
+td.one {
+	background-color: #001F71;
+}
+
+/*td.topNav {
+background-image: url(../i/topnavbg.jpg);
+background-repeat: repeat-x;
+height: 20px;
+}*/
+
+td.footer {
+	color: #000000;
+	font-size: 9px;
+	text-align: center;
+	vertical-align: top;
+}
+
+td.footer a {
+	color: Gray;
+}
+
+td.banner {
+	height: 40px;
+}
+
+td.botNav {
+	text-align: center;
+	vertical-align: middle;
+	font-size: 12px;
+	height: 40px;
+}
+
+td.botNav a {
+	padding-left: 10px;
+	padding-right: 10px;
+	color: Gray;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+td.botNav a:link:hover {
+	color: Black;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+img.shadow {
+	float:right;
+}
+
+img.tag {
+	float: right;
+	margin-top: 25px;
+}
+
+img.tagInside {
+	float: right;
+	margin-top: 15px;
+}
+
+td.topNav {
+height: 22px;
+}
+
+td.topNav img {
+	margin-left: 25px;
+}
+
+/*td.detail1 {
+	background-color: #001F71;
+	height: 1px;
+}*/
+
+hr.detail1 {
+	color: #001F71;
+	background-color: #001F71;
+}
+
+div.topNav img {
+	margin-top: 3px;
+	margin-right: 30px;
+	margin-left: 30px;
+
+}
+
+div.topNav2{
+background-color: #001F71;
+color: #FFFFFF;
+text-align: center;
+margin-top: -15px;
+}
+
+div.topNav2 img {
+	margin-top: 3px;
+	margin-right: 30px;
+	margin-left: 30px;
+
+}
+
+table.main {
+	margin-top: 3px;
+}
+
+table.leftnav {
+	border: 1px #B5B5FF solid;
+}
+
+td.leftnav{
+	width: 130px;
+}
+
+table.leftnavAux {
+	margin-top: 3px;
+	border: 1px solid #FF9595;
+}
+
+td.leftnavAux{
+	width: 130px;
+}
+
+/*left menu stuff*/
+
+td.here{
+	background-color: #B5B5FF;
+	padding: 2px;
+	width: 130px;
+	color: #FFFFFF;
+	font-size: 10px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+a.here{
+	background-color: #B5B5FF;
+	padding: 2px;
+	width: 130px;
+	color: #FFFFFF;
+	font-size: 10px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+td.nothere{
+	background-color: #FFFFFF;
+	padding: 2px;
+	width: 130px;
+	color: gray;
+	font-size: 10px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+a.nothere:link, a.nothere:visited {
+	text-decoration: none;
+	width: 130px;
+	padding: 2px;
+	font-size: 10px;
+	font-weight: bold;
+	color: Gray;
+}
+
+a.nothere:hover{
+	background-color: #F1F1F1;
+	text-decoration: none;
+	padding: 2px;
+	font-size: 10px;
+	font-weight: bold;
+	color: Black;
+}
+
+a.emp_view:link, a.emp_view:visited {
+	height: 15px;
+	vertical-align: middle;
+  text-decoration: none;
+	padding: 2px;
+	font-size: 10px;
+	font-weight: bold;
+	color: white; 
+  background-color: #333366; 
+}
+
+a.emp_view:hover{
+  
+  text-decoration: none;
+  background-color: #000000; 
+}
+
+/*sub menu */
+
+td.heresub{
+	background-color: #B5B5FF;
+	padding: 4px;
+	width: 130px;
+	color: #FFFFFF;
+	font-size: 10px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+a.heresub{
+	background-color: #B5B5FF;
+	padding: 1px;
+	width: 130px;
+	color: #FFFFFF;
+	font-size: 10px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+td.notheresub{
+	background-color: #FFFFFF;
+	padding: 1px;
+	width: 130px;
+	color: gray;
+	font-size: 10px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+a.notheresub:link, a.notheresub:visited {
+	text-decoration: none;
+	width: 130px;
+	padding: 1px;
+	font-size: 10px;
+	font-weight: bold;
+	color: Gray;
+}
+
+a.notheresub:hover{
+	background-color: #F1F1F1;
+	text-decoration: none;
+	padding: 1px;
+	font-size: 10px;
+	font-weight: bold;
+	color: Black;
+}
+
+td.header {
+	color: #333366;
+	font-size: 18px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+td.headerSmall {
+	color: #333366;
+	font-size: 16px;
+	font-weight: bold;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+tr.headerVerySmall, td.headerVerySmall {
+	color: #333366;
+	font-size: 10px;
+	font-weight: bold;
+	padding-top: 4px;
+	text-align: left;
+}
+
+td.headerSmallRed {
+	color: #990000;
+	font-size: 16px;
+	font-weight: bold;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+td.headerSmallRedemp, span.headerSmallRedemp {
+	color: #990000;
+	background-color: #F1F1F1;
+	font-size: 14px;
+	font-weight: bold;
+	padding-top: 1px;
+	padding-bottom: 1px;
+}
+
+td.body {
+	font-size: 12px;
+	color: #000000;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	text-align: left;
+}
+
+td.bodySmall {
+	font-size: 10px;
+	color: #000000;
+	padding-top: 2px;
+	padding-bottom: 2px;
+	text-align: left;
+}
+
+
+td.bodyTop {
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+td.box1 {
+	background-color: #B5B5FF;
+	color: #FFFFFF;
+	font-weight: bold;
+	font-size: 12px;
+	padding: 5px;
+}
+
+td.box2 {
+	border: 1px #B5B5FF solid;
+	color: #000000;
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	padding:5px;
+}
+
+/*  emp app status  */
+
+table.statusbar {
+	height: 25px;
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+}
+td.statusbar, a.statusbar:link, a.statusbar:visited {
+  background-color: #AEB4D8;
+  color: black;
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	padding-left: 4px;
+	padding-right: 4px;
+	
+}
+
+a.statusbar:hover {
+  color: white;
+}
+
+div.announce {
+  border-top: 1px solid #cacaca;
+  border-left: 1px solid #cacaca; 
+  border-right: 1px solid #000000; 
+  border-bottom: 1px solid #000000;  
+  padding-left: 10px;  
+  width: 744px; 
+  height: 35px; 
+  background-color: #001F71; 
+  position: relative; 
+  left: 5px; 
+  top: -95px;
+  filter:alpha(opacity=90); 
+  opacity: 0.9; 
+  -moz-opacity:0.9;
+}
+
+a.announce:link, a.announce:visited {
+  color: white;
+	text-decoration: underline;
+}
+
+a.announce:hover {
+  color: yellow;
+  text-decoration: none;
+}
+
+td.statushere, a.statushere:link, a.statushere:visited,  a.statushere:hover {
+  color: #ffff33;
+  background-color: #29166F;
+  padding-left: 4px;
+	padding-right: 4px;
+	text-decoration: none;
+}
+
+/*  end emp app status  */
+
+
+td.box2 a {
+	color: #990000;
+	font-weight: normal;
+}
+
+table.box3 {
+	margin-top: 15px;
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+}
+
+table.box3_alone {
+	margin-top: 37px;
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+}
+
+td.box3 {
+	color: #FFFFFF;
+	font-weight: bold;
+	font-size: 12px;
+	background-color: #990000;
+	padding: 5px;
+}
+
+td.box3 a {
+	color: #FFCC33;
+	font-weight: bold;
+}
+
+.box3head {
+	font-size: 12px;
+	font-weight: bold;
+}
+.button{
+	color: white;
+	background: #001F71;
+	font-size: 12px;
+	font-weight: bold;
+	border: 1px solid #B5B5FF;
+	padding-right: 2px;
+	padding-left: 2px;
+	vertical-align: middle;
+}
+
+select{
+	font-size: 12px;
+	border: 1px solid #000000;
+	vertical-align: middle;
+  padding-right: 2px;
+	padding-left: 2px;
+}
+td.letter {
+	border: 1px #B5B5FF solid;
+	color: #000000;
+	font-family: Geneva, Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	padding:15px;
+	background-color: #ffffff;
+}
+
+
+
+/* --------------------------------------------------------------------------------------------*/
+/* top-of-form sort of styles */
+
+.system_error_div {
+	color: #FF0000;
+	font-weight: bold;
+	background-color: #FFFF44;
+	border: 1px solid black;
+	padding: 4px;
+	margin: 8px;
+}
+
+.validation_message_div {
+	color: #FF0000;
+	font-weight: bold;
+	background-color: #FFEEEE;
+	border: 1px solid black;
+	padding: 4px;
+	margin: 8px;
+}
+
+.processing_error_div {
+	color: #FF0000;
+	font-weight: bold;
+	background-color: #FFEEEE;
+	border: 1px solid black;
+	padding: 4px;
+	margin: 8px;
+}
+
+.processing_confirmation_div {
+	color: #004400;
+	font-weight: bold;
+	background-color: #EEFFEE;
+	border: 1px solid black;
+	padding: 4px;
+	margin: 8px;
+}
+
+.privilege_error_div {
+	color: #004466;
+	font-weight: bold;
+	background-color: #EEFFFF;
+	border: 1px solid black;
+	padding: 4px;
+	margin: 8px;
+}
+
+
+/* --------------------------------------------------------------------------------------------*/
+/* default styles used by the dtui_input_regions_c class */
+.dtui_input_regions_table {
+}
+.dtui_input_regions_prompt_td {
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: Black;
+  margin-top: 4px;
+	text-align: right;
+	font-weight: bold;
+	vertical-align: middle;
+	padding: 0px;
+	padding-top: 1px;
+}
+.dtui_input_regions_input_td, .dtproperty_radiotd, .dtproperty_checkbox {
+	color: Black;
+  font-size: 12px;
+  margin-top: 1px;
+  margin-left: 10px;
+	vertical-align: baseline;
+	padding: 1px;
+	padding-left: 5px;
+}
+						/* cell containing space between the rows */
+
+.dtui_input_regions_gutter_td {
+height: 2px;
+}
+						/* contents of the cell space between the rows */
+.dtui_input_regions_gutter_div {
+  
+}
+
+/* --------------------------------------------------------------------------------------------*/
+/* individual property styles */
+.dtproperty_textbox,
+.dtproperty_short,
+.dtproperty_dateonly,
+.dtproperty_zipcode,
+.dtproperty_date,
+.dtproperty_phone,
+.dtproperty_veryshort,
+.dtproperty_medium,
+.dtproperty_mediumwide,
+.dtproperty_wide,
+.dtproperty_verywide,
+.dtproperty_600,
+.dtproperty_tall,
+.dtproperty_medtall,
+.dtproperty_220,
+.dtproperty_150,
+.dtproperty_80 {
+  font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: Black;
+	margin-left: 10px;
+	border: 1px solid gray;
+}
+										/* these styles are added to modify other dtproperty styles */
+.dtproperty_short {
+	width: 52px;
+}
+.dtproperty_dateonly {
+	width: 80px;
+}
+.dtproperty_zipcode {
+	width: 72px;
+}
+.dtproperty_date {
+	width: 80px;
+}
+.dtproperty_phone {
+	width: 100px;
+}
+.dtproperty_veryshort {
+	width: 24px;
+}
+.dtproperty_medium {
+	width: 180px;
+}
+.dtproperty_mediumwide {
+	width: 180px;
+}
+.dtproperty_wide {
+	width: 280px;
+}
+.dtproperty_verywide {
+	width: 400;
+}
+.dtproperty_600 {
+	width: 600;
+}
+.dtproperty_tall {
+	height: 100px;
+}
+.dtproperty_medtall {
+	height: 50px;
+}
+
+/* these styles are for the emp application form tables */
+
+.dtproperty_220 {
+	width: 220px;
+}
+.dtproperty_150 {
+	width: 150px;
+}
+.dtproperty_80 {
+	width: 80px;
+}
+
+										/* this style is used for a required property */
+.dtproperty_required {
+  background-color: #E3E1FF;
+}
+										/* this style is used for a property with a validation problem */
+.dtproperty_invalid {
+  background-color: #FFCCCC;
+}
+										/* this style is used near propertys with validation problems */
+.dtproperty_error {
+  color: red;
+  font-size: 10px;
+  font-style: italic;
+}
+
+.head3 {
+	color: #990000;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+a.slideshowpics:link, a.slideshowpics:visited {
+  font-size: 11px;
+	font-weight: bold;
+	border: solid 0px black;
+  background-color: #ffffff;
+  text-decoration: underline;
+	color: black;
+	padding-left: 5px;
+	padding-right: 5px;
+	
+}
+a.slideshowpics:hover{
+	font-size: 11px;
+	font-weight: bold;
+	border: solid 0px black;
+  text-decoration: none;
+	color: #rgb(0,31,113);
+	background-color: #dddddd;
+}
+div.homepagetext{
+position: relative; 
+width: 300px; 
+font-family: Arial; 
+font-size: 18px; 
+font-weight: bold; 
+color: black;
+}
+
+div.topleft{
+top: -420px; 
+left: 20px;
+text-align: left; 
+}
+
+div.topright{
+top: -420px; 
+left: 440px;
+text-align: right; 
+}
+
+div.midleft{
+top: -270px; 
+left: 20px;
+text-align: left; 
+}
+
+div.midright{
+top: -270px; 
+left: 440px;
+text-align: right; 
+}
+
+div.lowerleft{
+top: -140px; 
+left: 20px;
+text-align: left; 
+}
+
+div.lowerright{
+top: -140px; 
+left: 440px;
+text-align: right; 
+}
+
+div.bluetext{
+color: #0d358d;
+}
+
+div.whitetext{
+color: #d8d8d8;
+}
+/* --------------------------------------------------------------------------------------------*/
+/* DTACK STYLES */
+.tohtml_table {margin-top: 24px; background-color: #E9FFCA; color: #2A4600; border: 1px solid #2A4600; font-size: 8pt;}
+.tohtml_td {vertical-align: top; padding-left: 4; padding-right: 4; font-size: 8pt;}
+.dttracker_table {color: #600000; font-size: 8pt; background-color: #F4DCDC;}
+

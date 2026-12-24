@@ -1,0 +1,643 @@
+@charset "UTF-8";
+
+/* SpryMenuBarHorizontal.css - version 0.6 - Spry Pre-Release 1.6.1 */
+
+/* Copyright (c) 2006. Adobe Systems Incorporated. All rights reserved. */
+
+/*******************************************************************************
+
+ LAYOUT INFORMATION: describes box model, positioning, z-order
+
+ *******************************************************************************/
+
+/* The outermost container of the Menu Bar, an auto width box with no margin or padding */
+ul.MenuBarHorizontal
+{
+	list-style-type: none;
+	font-size: 100%;
+	cursor: default;
+	width: 850px;
+	margin-top: 0;
+	margin-bottom: 0;
+	padding-top: 0;
+	padding-right: 0;
+	padding-bottom: 0;
+	margin-right: auto;
+	margin-left: auto;
+}
+/* Set the active Menu Bar with this class, currently setting z-index to accomodate IE rendering bug: http://therealcrisp.xs4all.nl/meuk/IE-zindexbug.html */
+ul.MenuBarActive
+{
+	z-index: 1000;
+}
+/* Menu item containers, position children relative to this container and are a fixed width */
+ul.MenuBarHorizontal li
+{
+	margin: 0;
+	list-style-type: none;
+	font-size: 7.5pt;
+	position: relative;
+	cursor: pointer;
+	width: 100px;
+	float: left;
+	font-weight: bold;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	vertical-align: middle;
+	padding-top: 1px;
+}
+
+ul.MenuBarHorizontal li a
+{
+text-align:center;
+
+	
+}
+/* Submenus should appear below their parent (top: 0) with a higher z-index, but they are initially off the left side of the screen (-1000em) */
+ul.MenuBarHorizontal ul
+{
+	/* [disabled]margin: 4px 0 0 0; */
+	list-style-type: none;
+	font-size: 100%;
+	z-index: 1020;
+	cursor: default;
+	width: 180px;
+	position: absolute;
+	left: -1000em;
+	padding-top: 6;
+	padding-right: 0;
+	padding-bottom: 0;
+	padding-left: 0;
+}
+/* Submenu that is showing with class designation MenuBarSubmenuVisible, we set left to auto so it comes onto the screen below its parent menu item */
+ul.MenuBarHorizontal ul.MenuBarSubmenuVisible
+{
+	left: auto;
+	background-color: #CACA32;
+}
+/* Menu item containers are same fixed width as parent */
+ul.MenuBarHorizontal ul li
+{
+	width: 180px;
+	/* [disabled]margin-top: 5px; */
+}
+/* Submenus should appear slightly overlapping to the right (95%) and up (-5%) */
+ul.MenuBarHorizontal ul ul
+{
+	position: absolute;
+}
+/* Submenu that is showing with class designation MenuBarSubmenuVisible, we set left to 0 so it comes onto the screen */
+ul.MenuBarHorizontal ul.MenuBarSubmenuVisible ul.MenuBarSubmenuVisible
+{
+	left: auto;
+	top: 0px;
+}
+
+/*******************************************************************************
+
+ DESIGN INFORMATION: describes color scheme, borders, fonts
+
+ *******************************************************************************/
+
+/* Submenu containers have borders on all sides */
+ul.MenuBarHorizontal ul
+{
+	border: 1px solid #74CEE2;
+
+}
+/* Menu items are a light gray block with padding and no text decoration */
+ul.MenuBarHorizontal a
+{
+	display: block;
+	cursor: pointer;
+	background-color: #CACA32;
+	vertical-align: middle;
+	color: #333;
+	text-decoration: none;
+	height: 25px;
+	padding-top: 0.3em;
+	padding-right: 0.75em;
+	padding-bottom: 0.3em;
+	padding-left: 0.75em;
+	background-image: url(../images/turqueline.gif);
+}
+
+ul.MenuBarHorizontal ul a
+{
+	background-repeat: repeat-x;
+	height: 10px;
+	line-height: 14px;
+	padding-top: 4px;
+	background-color: #CACA32;
+	background-image: none;
+	padding-bottom: 8px;
+}
+
+
+ul.MenuBarHorizontal a:hover
+{
+	background-image: url(../images/turqueline.gif);
+	background-repeat: repeat-x;
+}
+
+ul.MenuBarHorizontal li ul li a
+{
+text-align:left;
+	
+	
+}
+/* Menu items that have mouse over or focus have a blue background and white text */
+ul.MenuBarHorizontal a:hover, ul.MenuBarHorizontal a:focus
+{
+	color: #FFF;
+}
+/* Menu items that are open with submenus are set to MenuBarItemHover with a blue background and white text */
+ul.MenuBarHorizontal a.MenuBarItemHover, ul.MenuBarHorizontal a.MenuBarItemSubmenuHover, ul.MenuBarHorizontal a.MenuBarSubmenuVisible
+{
+	color: #FFF;
+}
+/* Menu items that have a submenu have the class designation MenuBarItemSubmenu and are set to use a background image positioned on the far left (95%) and centered vertically (50%) */
+ul.MenuBarHorizontal ul a.MenuBarItemSubmenu
+{
+	background-repeat: no-repeat;
+	background-position: 95% 50%;
+}
+/* Menu items that are open with submenus have the class designation MenuBarItemSubmenuHover and are set to use a "hover" background image positioned on the far left (95%) and centered vertically (50%) */
+ul.MenuBarHorizontal a.MenuBarItemSubmenuHover
+{
+	background-repeat: no-repeat;
+	background-position: 95% 50%;
+	background-image: url(../images/turqueline.gif);
+}
+/* Menu items that are open with submenus have the class designation MenuBarItemSubmenuHover and are set to use a "hover" background image positioned on the far left (95%) and centered vertically (50%) */
+ul.MenuBarHorizontal ul a.MenuBarItemSubmenuHover
+{
+	background-repeat: no-repeat;
+	background-position: 95% 50%;
+}
+
+/*******************************************************************************
+
+ BROWSER HACKS: the hacks below should not be changed unless you are an expert
+
+ *******************************************************************************/
+
+/* HACK FOR IE: to make sure the sub menus show above form controls, we underlay each submenu with an iframe */
+ul.MenuBarHorizontal iframe
+{
+	position: absolute;
+	z-index: 1010;
+	filter:alpha(opacity:0.1);
+}
+/* HACK FOR IE: to stabilize appearance of menu items; the slash in float is to keep IE 5.0 from parsing */
+@media screen, projection
+{
+	ul.MenuBarHorizontal li.MenuBarItemIE
+	{
+	display: inline;
+	f\loat: left;
+	/* [disabled]background: #FFF; */
+	}
+}
+.spaced_textCover {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 9pt;
+	line-height: 16px;
+	padding: 8px;
+}
+.back1 {
+	background-image: url(../images/borderB1_02.gif);
+	background-repeat: repeat-y;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 11.5pt;
+	font-weight: bold;
+	color: #FFF;
+	padding-left: 10px;
+}
+
+.back2 {
+	background-image: url(../images/borderB2_02.gif);
+	background-repeat: repeat;
+	float: none;
+	padding-left: 10px;
+}
+.back3 {
+	background-image: url(../images/borderB3_02.gif);
+	background-repeat: repeat;
+	padding-left: 10px;
+}
+.back4 {
+	background-image: url(../images/borderB4_02.gif);
+	background-repeat: repeat;
+	padding-left: 10px;
+}
+.back5 {
+	background-image: url(../images/borderB5_02.gif);
+	background-repeat: repeat;
+	padding-left: 10px;
+}
+.back6 {
+	background-image: url(../images/borderB6_02.gif);
+	background-repeat: repeat;
+	padding-left: 10px;
+}
+.back7 {
+	background-image: url(../images/borderB7_02.gif);
+	background-repeat: repeat;
+	padding-left: 10px;
+}
+
+.linker1 {
+	color: #900;
+	font-family: Verdana, Geneva, sans-serif;
+	text-decoration: none;
+}
+.linker2 {
+	color: #FFF;
+	text-decoration: none;
+}
+.linker3 {
+	color: #333;
+	text-decoration: none;
+}
+
+.center {
+	text-align: center;
+}
+.bluegrade {
+	background-image: url(../images/second8_04.gif);
+	background-repeat: repeat;
+}
+
+.bodytext {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 10pt;
+}
+.headerback {
+	background-repeat: no-repeat;
+	background-image: url(../images/Header1.gif);
+	font-family: "Courier New", Courier, monospace;
+	font-size: 16pt;
+	font-weight: normal;
+	font-style: normal;
+	padding-top: 10px;
+	padding-left: 20px;
+	color: #FFF;
+}
+.couriertext {
+	font-family: "Courier New", Courier, monospace;
+	font-size: 15px;
+	font-weight: 900;
+	text-transform: uppercase;
+}
+
+.sidelink {
+	font-family: "Courier New", Courier, monospace;
+	font-size: 11.5pt;
+	font-weight: bold;
+	color: #FFF;
+	text-decoration: none;
+	float: none;
+}
+
+.sidelink a:link
+{
+	color: #FFF;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 11.5pt;
+	font-weight: bold;
+}
+
+.sidelink a:hover
+{
+	color: #6FE6F4;
+	text-decoration: none;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 11.5pt;
+	font-weight: bold;
+}
+.sidelinkRT {
+	font-family: "Courier New", Courier, monospace;
+	font-size: 11.5pt;
+	font-weight: bold;
+	color: #FFF;
+	text-decoration: none;
+	float: none;
+	text-align: left;
+	margin-left: 20px;
+}
+.sidelinkRT a:link {
+	color: #FFF;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 11.5pt;
+	font-weight: bold;
+}
+
+.sidelinkRT a:visited {
+	text-decoration: none;
+	color: #FFF;
+}
+.sidelinkRT a:hover {
+	color: #6FE6F4;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 11.5pt;
+	font-weight: bold;
+	
+
+}
+
+
+.SideTextRight {
+	font-family: "Courier New", Courier, monospace;
+	font-size: 11.5pt;
+	font-weight: bold;
+	color: #FFF;
+	text-decoration: none;
+	margin-right: 10px;
+	margin-left: 20px;
+}
+
+.sidepic {
+	margin-top: 100px;
+	margin-bottom: 100px;
+	text-align: center;
+}
+
+.TitleBlock1 {
+	background-image: url(../images/Atitleblock.gif);
+	background-repeat: no-repeat;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 12pt;
+	color: #FFF;
+	font-weight: normal;
+}
+.TitleBlock2 {
+	background-image: url(../images/Atitleblock.gif);
+	background-repeat: repeat;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 12pt;
+	color: #FFF;
+	font-weight: normal;
+	padding-left: 10px;
+}
+.headertext {
+	color: #FFF;
+}
+.picmargleft {
+	margin-left: 10px;
+}
+.picmargright {
+	margin-right: 10px;
+}
+.picmargrightThumb {
+	margin-right: 4px;
+}
+
+.captionpic {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 7pt;
+	font-style: normal;
+	color: #900;
+}
+.bioback {
+	font-family: "Courier New", Courier, monospace;
+	font-size: 13pt;
+	font-weight: bold;
+	color: #000;
+	padding-left: 5px;
+	margin-top: 0px;
+	padding-top: 0px;
+	text-transform: uppercase;
+}
+.bioback2 {
+	font-family: "Courier New", Courier, monospace;
+	font-size: 10pt;
+	font-weight: bold;
+	color: #000;
+	padding-left: 5px;
+	margin-top: 0px;
+	padding-top: 0px;
+}
+
+.biotext {
+	padding-left: 5px;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 10pt;
+	padding-right: 20px;
+}
+.biopic {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 9pt;
+	margin-top: 5px;
+	margin-right: 8px;
+	margin-bottom: 15px;
+	margin-left: 5px;
+}
+
+
+.couriertextPlum {
+	font-family: "Courier New", Courier, monospace;
+	font-size: 11pt;
+	font-weight: 900;
+	text-transform: uppercase;
+	color: #903;
+}
+.underliner {
+	background-repeat: repeat-x;
+	background-position: -5px;
+}
+.headliner {
+	font-family: "Courier New", Courier, monospace;
+	font-size: 13pt;
+	font-weight: bold;
+	color: #000;
+	margin-top: 0px;
+	padding-top: 0px;
+	text-transform: uppercase;
+}
+.backerblue {
+	font-family: "Courier New", Courier, monospace;
+	color: #FFF;
+	font-size: 14pt;
+	line-height: 12px;
+	font-weight: bold;
+	background-color: #030;
+	padding: 4px;
+}
+.backerblue2 {
+	font-family: "Courier New", Courier, monospace;
+	color: #000;
+	text-align: left;
+	padding-left: 12px;
+	font-size: 12pt;
+	background-image: url(../images/backerOrange.jpg);
+	line-height: 26px;
+}
+
+.backerblue a:link
+{
+	color: #FFF;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 14pt;
+	font-weight: bold;
+}
+
+.backerblue a:hover
+{
+	color: #F00;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 14pt;
+	font-weight: bold;
+}
+.backerblue a:visited
+{
+	color: #FFF;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 14pt;
+	font-weight: bold;
+}
+.PanelTab {
+	background-color: #CACA32;
+	border-bottom: solid 1px #a7b62d;
+	margin: 0px;
+	padding: 2px;
+	-khtml-user-select: none;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 10pt;
+	font-weight: bold;
+	background-position: right;
+	color: #030;
+}
+.PanelTabSm {
+	background-color: #B5C732;
+	border-bottom: solid 1px #a7b62d;
+	margin: 0px;
+	padding: 2px;
+	-khtml-user-select: none;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 10pt;
+	font-weight: normal;
+	background-position: right;
+	color: #000;
+}
+.framing {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 10pt;
+	background-color: #fff5bc;
+	border: thin solid #B20461;
+}
+.gradeback1 {
+	background-image: url(../images/index_07.gif);
+}
+.Orangeer {
+	background-image: url(../images/organgeer.gif);
+	background-repeat: no-repeat;
+}
+
+.NewserHead {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 12pt;
+	font-weight: bold;
+	color: #900;
+}
+
+}
+
+.menubarwhite {
+	font-size: 8.5pt;
+	font-weight: bold;
+	color: #333;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	padding: 0.5em 0.75em;
+}
+.textbox {
+	background-image: url(../images/index11_28.jpg);
+}
+.covertitle {
+	font-family: Verdana, Geneva, sans-serif;
+	font-weight: normal;
+	color: #353944;
+	font-size: 12pt;
+}
+.covertitleTop {
+	font-family: Verdana, Geneva, sans-serif;
+	font-weight: normal;
+	color: #030;
+	font-size: 12pt;
+	/* [disabled]line-height: 26px; */
+}
+
+.Blogtitle {
+	font-family: Verdana, Geneva, sans-serif;
+	font-weight: bold;
+	color: #353944;
+	font-size: 12pt;
+	margin-top: 8px;
+	margin-left: 8px;
+}
+
+.bold {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	font-weight: bold;
+}
+.boxmargright {
+	padding-right: 16px;
+	margin-right: 16px;
+}
+
+.Bluegrad {
+	background-image: url(../images/Templater_06.jpg);
+	background-repeat: repeat;
+}
+.Blueshadow {
+	background-image: url(../images/blueshadow.jpg);
+	background-repeat: repeat;
+}
+
+.borderback1 {
+	background-image: url(../images/borderB1.jpg);
+	background-repeat: repeat;
+}
+.bottomline {
+	border-bottom-width: thin;
+	border-bottom-style: solid;
+	border-bottom-color: #000;
+}
+
+.mainbackW {
+	background-image: url(../images/index30_12.gif);
+}
+.borderlineL {
+	border-left-width: thin;
+	border-left-style: solid;
+	border-left-color: #333;
+}
+
+
+div.feedburnerFeedBlock ul li span.headline {
+font-weight:bold;
+display:block;
+margin:8px 0 0 0;
+color:#900
+}
+
+}
+div.feedburnerFeedBlock ul li span.headline a:link 
+{	
+	text-decoration: none;
+	color:#900
+}
+div.feedburnerFeedBlock ul li span.headline a:visited {
+	text-decoration: none;
+	color:#900
+}
+div.feedburnerFeedBlock ul li span.headline a:hover {
+	text-decoration: underline;
+	color:#F00
+}
+div.feedburnerFeedBlock ul li span.headline a:active {
+	text-decoration: none;
+	color:#900
+
+}

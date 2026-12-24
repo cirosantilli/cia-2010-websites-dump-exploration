@@ -1,0 +1,535 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en"><head>
+
+
+<html>
+<head>
+<title>One World Connect Ltd | Ensemble développons l'avenir</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta name="keywords" content="One World Connect, Douala, Cameroun, Information Technology, Help Desk" />
+<meta name="description" content="One World Connect, Votre Partenaire Technolique Africain" />
+ 
+
+
+<link href="css/default.css" rel="stylesheet" type="text/css" />
+<meta name="verify-v1" content="lEKLHTm6gbEFNEd8Kb8vTRPVlhA4MwWb3KW9nhOAF+A=" />
+
+<style type="text/css">
+
+.progress{
+	width: 2px;
+	height: 12px;
+	color: black;
+	font-size: 10px;
+  overflow: hidden;
+	background-color: white;
+	padding-left: 5px;
+}
+
+</style>
+
+<script type="text/JavaScript">
+
+
+
+function textCounter(field,counter,maxlimit,linecounter) {
+	// text width//
+	var fieldWidth =  parseInt(field.offsetWidth);
+	var charcnt = field.value.length;        
+
+	// trim the extra text
+	if (charcnt > maxlimit) { 
+		field.value = field.value.substring(0, maxlimit);
+	}
+
+	else { 
+	// progress bar percentage
+	var percentage = parseInt(100 - (( maxlimit - charcnt) * 100)/maxlimit) ;
+	document.getElementById(counter).style.width =  parseInt((fieldWidth*percentage)/107)+"px";
+	document.getElementById(counter).innerHTML="Limit: "+percentage+"%"
+	// color correction on style from CCFFF -> CC0000
+	setcolor(document.getElementById(counter),percentage,"background-color");
+	}
+}
+
+function setcolor(obj,percentage,prop){
+	obj.style[prop] = "rgb(80%,"+(100-percentage)+"%,"+(100-percentage)+"%)";
+}
+
+</script>
+
+
+</head>
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<div align="left">
+  <!-- ImageReady Slices (template.psd) -->
+<table id="Tabella_01" border="0" cellpadding="0" cellspacing="0">
+	
+	<tr>
+		<td width="10%" background="images/template_0001.jpg">&nbsp;</td>
+		<td colspan="4" background="images/template_11.jpg">
+
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="766" height="326">
+          <param name="movie" value="head.swf">
+		  <param NAME="wmode" VALUE="transparent">
+
+          <param name="quality" value="high">
+          <embed src="head.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="766" height="326" wmode="transparent"></embed>
+        </object>
+	 
+
+
+</td>
+		<td background="images/template_11.jpg" width="200">;</td>
+	    <td background="images/template_11.jpg" width="50%">&nbsp;</td>
+	</tr>
+	<tr>
+		<td background="images/backleft1.jpg">&nbsp;</td>
+		<td bgcolor="#F1F1F1">
+			<img src="images/template_14.jpg" width="210" height="42" alt=""></td>
+	  <td width="301" background="images/template_15.jpg">
+	  <div align="center" class="style1">
+	 
+NOS SERVICES
+
+
+</div>	   </td>
+	  <td colspan="2" bgcolor="#F1F1F1">&nbsp;</td>
+		<td background="images/template_16._17.jpg" bgcolor="#F1F1F1">&nbsp;</td>
+		<td background="images/template_16._17.gif" bgcolor="#F1F1F1">&nbsp;</td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="top" bgcolor="#027498">
+	      <table width="100%" border="0" cellspacing="2" cellpadding="2">
+          <tr>
+            <td valign="top">&nbsp;&nbsp;</td>
+            <td valign="top">
+		<br />
+	    <p><div align="left" class="style3">
+
+Support technique 
+ </div>
+	    <div align="justify">
+<br />
+<html>
+<head>
+ <script language="JavaScript" src="gen_validatorv2.js" type="text/javascript"></script>
+
+</head>
+
+
+<table width="200" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td>&nbsp;</td>
+    <td>
+	
+
+<form method="post"  name="myform" action="http://localhost/owc/message.php">
+ 
+<p><div class="style2">Entreprise</div>
+<input size="24" id="login_email" name="company" value="" type="text"></p>
+
+<p><div class="style2">Email</div>
+<input size="24" id="login_email" name="email" value="" type="text"></p>
+
+<p><div class="style2">Requête</div>
+
+<textarea rows='7' cols='19' name="maxcharfield" id="maxcharfield" 
+onKeyDown="textCounter(this,'progressbar1',100)" 
+onKeyUp="textCounter(this,'progressbar1',100)" 
+onFocus="textCounter(this,'progressbar1',100)" >
+
+
+
+</textarea><br /></p>
+
+<div id="progressbar1" class="progress"></div>
+<script>textCounter(document.getElementById("maxcharfield"),"progressbar1",10)</script>
+<br>
+
+
+</p>
+
+
+<input name="submit.x" value="Enregistrer" class="button primary" type="submit">
+
+</form>
+
+<script language="JavaScript" type="text/javascript">
+//You should create the validator only after the definition of the HTML form
+  var frmvalidator  = new Validator("myform");
+  frmvalidator.addValidation("company","req","Votre Entreprise");
+  frmvalidator.addValidation("company","maxlen=120",
+	"Max length  is 120");
+ 
+  
+   frmvalidator.addValidation("email","maxlen=50");
+  frmvalidator.addValidation("email","req","Saisie un adresse e-mail valide");
+  frmvalidator.addValidation("email","email");
+  
+   
+ frmvalidator.addValidation("maxcharfield","req","Saisie un message S.V.P");
+  frmvalidator.addValidation("maxcharfield","maxlen=100",
+	"Max length  is 100");
+
+
+</script>
+
+	</td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+
+
+</html>
+
+ 
+
+
+</div></td>
+           
+
+          </tr>
+        </table>
+	    
+
+	    </td>
+		<td valign="top" bgcolor="#FFFFFF">
+		  <div align="center">
+			<br>
+			
+			<table width="100%" border="0" cellspacing="0" cellpadding="10">
+  <tr>
+    <td width="5%">&nbsp;</td>
+    <td width="90%">
+
+	<div align="left">
+		
+	
+<span class="style6">
+
+<a class="menulink" href="vpn.php">
+ X-trix VPN (Virtual Private Network)</a>
+
+C’est un réseau d'informations (Données, <a class="menulink" href="vpn.php">...</a>
+
+<br> <br> 
+
+<a class="menulink" href="backup.php">
+Sauvegarde Automatique</a>
+la sauvegarde (backup en anglais) est l'opération qui <a class="menulink" href="backup.php">...</a>
+<br> <br> 
+
+<a class="menulink" href="ezimbra.php">
+Mail Server</a>
+
+</a>
+ est un serveur de messagerie avec des fonctionnalités <a class="menulink" href="ezimbra.php">...</a>
+ 
+ <br> <br>
+ 
+ 
+ <a class="menulink" href="informatique.php">
+Mintenance Informatique</a>
+
+</a>
+la maintenance se définie comme étant l’ensemble des  <a class="menulink" href="informatique.php">...</a>
+<br> <br> 
+
+<a  class="menulink"  href="video.php">
+La Video Survellance
+</a>
+
+La vidéo surveillance consiste à installer des <a  class="menulink"  href="video.php">...</a>
+<br> <br> 
+
+<a  class="menulink" href="vmware.php">
+VMware</a>   
+est une suite logicielle permettant de gérer et optimiser <a  class="menulink" href="vmware.php">...</a>
+<br> <br> 
+
+
+<a  class="menulink"  href="glpi.php">
+GLPI</a>  
+Solution open-source de gestion de parc informatique et <a  class="menulink"  href="glpi.php">...</a>
+<br><br>
+
+<a  class="menulink"  href="egroupware.php">
+Travail collaboratif</a> 
+
+
+
+Cette évolution implique donc un remaniement des modes de <a  class="menulink"  href="egroupware.php">...</a>
+
+<br> <br> 
+
+<a class="menulink" href="ehylafax.php">
+Fax par IP</a> 
+
+ est un système de télécommunications pour les systèmes <a class="menulink href="ehylafax.php">...</a>
+
+
+<br> <br> 
+
+<a class="menulink" href="interconnexion.php">
+Interconnexion des sites</a>  
+
+On parlera d’interconnexion des réseaux la possibilité <a class="menulink" href="interconnexion.php">...</a>
+
+<br> <br> 
+
+
+<a class="menulink" href="voip.php">
+VoIP</a>
+La voix sur réseau IP, ou « VoIP » pour Voice over IP <a class="menulink" href="voip.php">...</a>
+
+<br> <br> 
+
+
+<a class="menulink" href="web.php">
+Développement et Hébergement des sites Web.</a>  
+
+Pour l'exploitation maximale des opportunités qu'offre le web <a class="menulink" href="web.php">...</a>
+<br> <br> 
+
+<a class="menulink" href="erp.php">ERP et Leur Architecture Modulaire</a>   
+L'acronyme ERP signifie "Enterprise Ressource Planning" <a class="menulink" href="erp.php">...</a>
+<br> <br> 
+
+<a class="menulink" href="pay.php">
+Pay Gateway</a>   Money transfer protocol that enable finacial institutions to <a class="menulink" href="pay.php">...</a>
+<br> <br />
+
+
+<a class="menulink" href="emr.php">
+Electronic medical record (EMR)</a>  Patient's medical archives that helps medical <a class="menulink" href="emr.php">...</a>
+
+
+
+</span></div></td>
+    <td width="5%">&nbsp;</td>
+  </tr>
+</table>
+
+
+					
+
+			</div>
+			
+			
+
+	
+	
+			
+			</td>
+		<td colspan="3" rowspan="4" bgcolor="#F1F1F1" valign="top"><div align="center">
+		<br>
+		
+          <table width="100%" border="0" cellspacing="0" cellpadding="10">
+            <tr>
+              <td width="5%">&nbsp;</td>
+              <td width="90%">
+
+<div align="left" class="style3">
+
+Actualité
+ </div>
+
+
+</td>
+              <td width="5%">&nbsp;</td>
+            </tr>
+          </table>
+		   
+          <table width="100%" border="0" cellspacing="0" cellpadding="10">
+            <tr>
+              <td width="5%">&nbsp;</td>
+              <td width="90%" bgcolor="#FFFFFF"><div align="justify">
+
+
+
+ 
+
+
+
+</span></div></td>
+              <td width="5%">&nbsp;</td>
+            </tr>
+          </table>
+		  
+		   <br>
+		       <br>
+          <table width="100%" border="0" cellspacing="0" cellpadding="10">
+            <tr>
+              <td width="5%">&nbsp;</td>
+              <td width="90%"bgcolor="#FFFFFF">
+			    <div align="center">
+				<img src="images/optical_fiber.jpg" alt="" width="237" height="167" / border="0">			    </div></td>
+              <td width="5%">&nbsp;</td>
+            </tr>
+          </table>
+		  <br> <br>
+		  
+		            <table width="100%" border="0" cellspacing="0" cellpadding="10">
+            <tr>
+              <td width="5%">&nbsp;</td>
+              <td width="90%"bgcolor="#FFFFFF">
+			    <div align="center">
+				<img src="images/palo.jpg" alt="" width="235" height="163" / border="0">			    </div></td>
+              <td width="5%">&nbsp;</td>
+            </tr>
+          </table>
+		  <br> <br>
+		  
+		            <table width="100%" border="0" cellspacing="0" cellpadding="10">
+            <tr>
+              <td width="5%">&nbsp;</td>
+              <td width="90%"bgcolor="#FFFFFF">
+			    <div align="center">
+				<img src="images/laptop.jpg" alt="" width="235" height="167" / border="0">			    </div></td>
+              <td width="5%">&nbsp;</td>
+            </tr>
+          </table>
+		  <br> <br>
+		  
+		  
+
+		</div>
+		     </td>
+		<td rowspan="4" background="images/rss.jpg">&nbsp;</td>
+	</tr>
+	
+	<tr>
+		<td height="1" colspan="2" bgcolor="#FFFFFF"><img src="images/1pixel.jpg" width="1" height="1"></td>
+	  <td rowspan="3">
+		
+			    <div align="center">
+		  
+<table width="100%" border="0" cellspacing="0" cellpadding="10">
+  <tr>
+    <td width="5%">&nbsp;</td>
+    <td width="90%">
+</div></td>
+    <td width="5%">&nbsp;</td>
+  </tr>
+</table>
+
+	
+
+	    <div align="center"></td>
+	</tr>
+	<tr>
+	  <td height="5" colspan="2" bgcolor="#6D6D6D" valign="top">
+  <table width="100%" border="0" cellspacing="2" cellpadding="2">
+          <tr>
+		       <td valign="top">&nbsp;&nbsp;</td>
+            <td valign="top">
+			
+			<br />
+<p><div align="left" class="style3"> Publicité  </div>
+<br />
+	    <div align="left">
+
+
+		   <div align="left"><img src="images/3-12-08-moto-logo.jpg" width="150" height="36" border="0" /></div>
+ 
+
+	<br />    
+
+
+</td>
+            <td>&nbsp;&nbsp;</td>
+          </tr>
+        </table>
+	  </td>
+    </tr>
+	<tr height="1">
+	  <td colspan="2" bgcolor="#FFFFFF"><img src="images/pixel.jpg" width="1" height="1"></td>
+    </tr>
+	<tr>
+		<td bgcolor="#B1B1B1">&nbsp;</td>
+		<td bgcolor="#FFFFFF">
+			<img src="images/template_32.jpg" width="210" height="25" alt=""></td>
+		<td>&nbsp;</td>
+		<td colspan="3" bgcolor="#FFFFFF"><img src="images/template_32_colonna2.jpg" width="301" height="25"></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFFF">&nbsp;</td>
+		<td bgcolor="#FFFFFF">&nbsp;</td>
+		<td width="301">
+			<img src="images/template_39.jpg" width="301" height="17" alt="">			</td>
+		<td background="images/template_41.jpg">&nbsp;</td>
+		<td>
+			<img src="images/template_41.jpg" width="121" height="17" alt=""></td>
+		<td bgcolor="#FFFFFF">&nbsp;</td>
+	    <td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td colspan="3" background="images/template_45.jpg">
+<div align="center">
+		<a class="navigator" href="index.php">Home</a>
+		<span class="style5"> | </span>
+		<a class="navigator" href="services.php">Services</a>
+		<span class="style5"> | </span>
+		<a class="navigator" href="vosbesoin.php">Vos Besoins</a>
+		<span class="style5"> | </span>
+		<a class="navigator" href="team.php">Team OWC</a>
+		<span class="style5"> | </span>
+		<a class="navigator" href="contacts.php">Contacts</a>
+		<span class="style5"> | </span>
+	    <a class="navigator" href="formations.php">Formations</a>
+		<span class="style5"> | </span>
+		<a class="navigator" href="projets.php">Projets</a>			
+		<span class="style5"> | </span> 
+		<a class="navigator" href="references.php">References</a>	
+        <span class="style5"> | </span> 
+		<a class="navigator" href="http://webmail.opentransfer.com/horde/imp/login.php?new_lang=fr_FR" target="_new">Mail Horde</a>	
+
+	</div> 
+
+		</td>
+		<td background="images/template_47.jpg">
+			<img src="images/template_46.jpg" width="132" height="89" alt=""></td>
+		<td colspan="2" align="right" valign="middle" background="images/template_47.jpg">
+		<br><br>
+		<SPAN class="style2">meilleure vue   jusqu'&agrave;&nbsp; </SPAN></td>
+		<td valign="middle" background="images/template_47.jpg">
+		<br><br>
+		<span class="style2"> 1024 x 768</span></td>
+	</tr>
+	<tr>
+		<td colspan="6">
+<span class="style6">&nbsp;One World Connect Ltd &reg; - www.oneworldconnects.com - info@oneworldconnects.com</span>
+ 
+</td>
+		<td>&nbsp;</td>
+	</tr>
+</table>
+</div>
+<!-- End ImageReady Slices -->
+</body>
+</html>
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+

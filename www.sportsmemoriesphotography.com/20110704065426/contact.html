@@ -1,0 +1,762 @@
+<html lang="en">
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=iso-8859-1">
+	<title>Sports Memories Photography offers Youth Sports Photo Services from Port Orange, FL</title>
+	<meta name="keywords" content="youth sports photography, sports team photography, league, pictures,
+	indiana, florida, sports memories photography, hockey, football, baseball, soccer, band, softball, basketball, plaques, memory mates, trading cards">
+	<meta name="description" content="Sports Memories Photography specializes in Youth Sports Photography. Come to Sports Memories Photography for excellent photography, a large variety of quality products, and attentive service.">
+	<meta name="generator" content="BBEdit 8.2">
+	<script type="text/javascript" src="js/add_load_listener.js"></script>
+	<script type="text/javascript" src="js/animationlib_1_0.js"></script>
+	<script type="text/javascript" src="js/header.js"></script>
+	<script type="text/javascript">
+	
+		var ssn = new Image();
+		ssn.src = 'images/new_standard_styles_link_normal.png';
+		var sso = new Image();
+		sso.src = 'images/new_standard_styles_link_over.png';
+		var csn = new Image();
+		csn.src = 'images/new_custom_styles_link_normal.png';
+		var cso = new Image();
+		cso.src = 'images/new_custom_styles_link_over.png';
+		var psn = new Image();
+		psn.src = 'images/new_plaque_styles_link_normal.png';
+		var pso = new Image();
+		pso.src = 'images/new_plaque_styles_link_over.png';
+
+		function styleBrowserButtonsRollover(e) {
+		
+			var targ;
+			if (!e) var e = window.event;
+			if (e.target) targ = e.target;
+			else if (e.srcElement) targ = e.srcElement;
+
+			if (targ.id == 'standard_browse_img') {
+				if (e.type == 'mouseover') {
+					targ.src = sso.src;
+				} else if (e.type == 'mouseout') {
+					targ.src = ssn.src;
+				}
+			} else if (targ.id == 'custom_browse_img') {
+				if (e.type == 'mouseover') {
+					targ.src = cso.src;
+				} else if (e.type == 'mouseout') {
+					targ.src = csn.src;
+				}
+			} else if (targ.id == 'plaque_browse_img') {
+				if (e.type == 'mouseover') {
+					targ.src = pso.src;
+				} else if (e.type == 'mouseout') {
+					targ.src = psn.src;
+				}
+			}
+		}
+
+
+		function initStyleBrowserButtons() {
+		
+		
+			document.getElementById("standard_browse_img").onmouseover = styleBrowserButtonsRollover;	
+			document.getElementById("standard_browse_img").onmouseout = styleBrowserButtonsRollover;	
+			document.getElementById("custom_browse_img").onmouseover = styleBrowserButtonsRollover;	
+			document.getElementById("custom_browse_img").onmouseout = styleBrowserButtonsRollover;	
+			document.getElementById("plaque_browse_img").onmouseover = styleBrowserButtonsRollover;	
+			document.getElementById("plaque_browse_img").onmouseout = styleBrowserButtonsRollover;	
+		
+		}
+
+		function openProdStylesViewerWindow()
+		{
+			var url = 'product_styles_viewer.html';
+			var windowName = 'stylesViewer';
+			var features = 'width=760,height=590,menubar=no,resizable=no,'
+						 + 'scrollbars=no,status=no,toolbar=no';
+			
+			var compWinRef = window.open(url, windowName, features);
+			compWinRef.focus();
+		}
+	
+		function openCustStylesViewerWindow()
+		{
+			var url = 'custom_styles_viewer.html';
+			var windowName = 'customStylesViewer';
+			var features = 'width=760,height=590,menubar=no,resizable=no,'
+						 + 'scrollbars=no,status=no,toolbar=no';
+			
+			var compWinRef = window.open(url, windowName, features);
+			compWinRef.focus();
+		}
+
+		function openCoachSponsorViewerWindow()
+		{
+			var url = 'coach_sponsor_prod_viewer.html';
+			var windowName = 'CoachProdViewer';
+			var features = 'width=760,height=590,menubar=no,resizable=no,'
+						 + 'scrollbars=no,status=no,toolbar=no';
+			
+			var compWinRef = window.open(url, windowName, features);
+			compWinRef.focus();
+		}
+
+
+		var contactCards = new Object();
+		var mapLinks = new Array();
+		var cards = new Array();
+		var formFields;
+
+		function initContactPage()
+		{
+			
+			var divs = document.getElementById("content_left_col_div").getElementsByTagName("div");
+			for (var n=0;n<divs.length;n++) {
+				if ( divs.item(n).className == 'rolodex' ) {
+					contactCards[divs.item(n).id] = new Object();
+					contactCards[divs.item(n).id].card = divs.item(n);
+					contactCards[divs.item(n).id].entries = divs.item(n).getElementsByTagName("span");
+					divs.item(n).onclick = officeClicked;
+				}
+			}
+			
+			//window.alert(contactCards["fort_wayne_div"].card.id);
+			
+			mapLinks = document.getElementById("map_div").getElementsByTagName("a");				
+			for (var z=0;z<mapLinks.length;z++) {
+				mapLinks.item(z).onclick = officeClicked;
+			}
+			
+			formFields = document.getElementById("contact_keepsake_form").getElementsByTagName("input");
+			for (var j=0;j<formFields.length;j++) { 
+				formFields.item(j).onfocus = fieldFocus;
+				formFields.item(j).onblur = fieldFocus;
+			}
+
+			var txtAreas = document.getElementById("contact_keepsake_form").getElementsByTagName("textarea");
+			txtAreas.item(0).onfocus = fieldFocus;
+			txtAreas.item(0).onblur = fieldFocus;
+			var popupLists = document.getElementById("contact_keepsake_form").getElementsByTagName("select");
+			popupLists.item(0).onfocus = fieldFocus;
+			popupLists.item(0).onblur = fieldFocus;
+				
+			document.getElementById("contact_keepsake_form").onsubmit = formSubmit;
+
+		}
+			
+
+		function officeClicked(e)
+		{
+			
+			if(!e) var e = window.event;
+			
+			var office;
+				
+			if (e.type == "load") {
+			
+				var matchingID = window.location.search.split("=")[1];
+				
+				for (var b=0;b<mapLinks.length;b++) {
+					if (mapLinks.item(b).id == matchingID) { 
+						mapLinks.item(b).className = "hl_maplink";
+						matchingID = mapLinks.item(b).id;
+					} else {
+						mapLinks.item(b).className = "maplink";
+					}
+				}
+				
+
+				for (contactCard in contactCards) {
+					
+					office = contactCards[contactCard].card.id.slice(0,-4);
+
+					if ( office ==  matchingID ){
+						for(var i=0;i<contactCards[contactCard].entries.length;i++) {
+							contactCards[contactCard].entries.item(i).className = "highlighted";
+						}
+					} else {
+						for(var i=0;i<contactCards[contactCard].entries.length;i++) {
+							contactCards[contactCard].entries.item(i).className = "normal";
+						}
+					}
+				}
+			}
+
+			else if (e.type == "click") {
+			
+				if ( this.tagName == 'A') {
+				
+					for (var y=0;y<mapLinks.length;y++) {
+						if (this == mapLinks.item(y)) { 
+							this.className = "hl_maplink";
+							office = this.id;
+						} else {
+							mapLinks.item(y).className = "maplink";
+						}
+					}
+				
+					for (contactCard in contactCards) {
+					
+						if (contactCards[contactCard].card.id.search(office) != -1){
+							for(var i=0;i<contactCards[contactCard].entries.length;i++) {
+								contactCards[contactCard].entries.item(i).className = "highlighted";
+							}
+						} else {
+							for(var i=0;i<contactCards[contactCard].entries.length;i++) {
+								contactCards[contactCard].entries.item(i).className = "normal";
+							}
+						}
+					}
+
+				} else { // card clicked directly
+				
+					office = this.id.slice(0,-4);
+				
+					for (contactCard in contactCards) {
+					
+						if (contactCards[contactCard].card.id.search(office) != -1){
+							for(var i=0;i<contactCards[contactCard].entries.length;i++) {
+								contactCards[contactCard].entries.item(i).className = "highlighted";
+							}
+						} else {
+							for(var i=0;i<contactCards[contactCard].entries.length;i++) {
+								contactCards[contactCard].entries.item(i).className = "normal";
+							}
+						}
+					}
+
+					for (var y=0;y<mapLinks.length;y++) {
+						if ( mapLinks.item(y).id == office  ) { 
+							mapLinks.item(y).className = "hl_maplink";
+						} else {
+							mapLinks.item(y).className = "maplink";
+						}
+					}
+
+
+				} // END card clicked directly
+			}
+		}
+	
+
+		function fieldFocus(e) {
+			
+			if(!e) var e = window.event;
+				
+			if (e.type == "focus") this.className = "focus_bg"; 
+			else if (e.type == "blur") this.className = "blur_bg";
+		}
+				
+	
+		function formSubmit() {
+			
+			// make regex patterns
+			var organizationRegex = /\S{3,}/;
+			var activityRegex = /[A-Za-z]{3,}/;
+			var numParticipantRegex = /\d+/;
+			var nameRegex = activityRegex;
+			var phoneRegex = /\d{3}\D+\d{4}/;
+			var emailRegex = /^[_a-zA-Z0-9-]+(\.[_a-zA-Z0-9-]+)*@[a-zA-Z0-9-]+(\.[a-zA-Z0-9-]+)*\.(([0-9]{ 1,3})|([a-zA-Z]{2,3})|(aero|coop|info|museum|name))$/;
+			var streetRegex = activityRegex;
+			var cityRegex = activityRegex;
+			var stateRegex = /[A-Za-z]{2,}/;
+			var zipRegex = /^(\d{5}|\d{5}-\d{4})$/;
+				
+			var fieldsList = this.getElementsByTagName("input");
+			var contactSelection = this.getElementsByTagName("select").item(0);
+			var badFields = new Array();
+				
+			if (fieldsList.item(0).value.search(organizationRegex) == -1) badFields[badFields.length] = "League/Organization";
+			if (fieldsList.item(1).value.search(activityRegex) == -1) badFields[badFields.length] = "Sport/Activity";
+			if (fieldsList.item(2).value.search(numParticipantRegex) == -1) badFields[badFields.length] = "Number of Participants";
+			if (fieldsList.item(3).value.search(nameRegex) == -1) badFields[badFields.length] = "Name";
+			if (fieldsList.item(4).value.search(phoneRegex) == -1) badFields[badFields.length] = "Phone";
+			if (fieldsList.item(5).value.search(emailRegex) == -1) badFields[badFields.length] = "Email Address";
+			if (fieldsList.item(6).value.search(streetRegex) == -1) badFields[badFields.length] = "Street";
+			if (fieldsList.item(7).value.search(cityRegex) == -1) badFields[badFields.length] = "City";
+			if (fieldsList.item(8).value.search(stateRegex) == -1) badFields[badFields.length] = "State";
+			if (fieldsList.item(9).value.search(zipRegex) == -1) badFields[badFields.length] = "ZIP Code";
+			if (contactSelection.value == "unselected") badFields[badFields.length] = "Contact Method";
+
+			if (badFields.length > 0) {
+
+				var errorUL = document.getElementById("errors_ul");
+				var warningDIV = document.getElementById("warning_div");
+				var errorList = "";
+
+				for (var q=0;q<badFields.length;q++) {
+					errorList += "<li>" + badFields[q] + "</li>\n";
+				}
+				
+				errorUL.innerHTML = "";
+				errorUL.innerHTML = errorList;
+				warningDIV.className = "show";
+				return false;
+
+			} else {
+				
+				warningDIV.className = "hide";
+				return true;
+			}
+			
+			
+		}
+		
+
+		if (typeof XMLHttpRequest == 'undefined') {
+			addLoadListener(officeClicked);
+			addLoadListener(initContactPage);
+		} else {
+			addLoadListener(initContactPage);
+			addLoadListener(officeClicked);
+		}
+		
+		addLoadListener(initStyleBrowserButtons);
+
+	</script>
+	<link rel="stylesheet" type="text/css" href="css/main.css">
+	<style type="text/css">
+		a.hl_maplink {
+			font: normal normal 11px Helvetica,Arial,Verdana,sans-serif;
+			border: 1px solid black;
+			background: #fafa77;
+			color: black;
+			text-decoration: none;
+			width: 85px;
+			padding: 3px 0 2px 3px;
+			margin: 0;
+			display: block;
+			}
+		#content_left_col_div {
+			width: 305px;
+			background: white;
+			float: left;
+			margin: 0 0 0 0;
+			padding: 0 0 0 0;
+			}
+		#content_right_col_div {
+			width: 385px;
+			background: white;
+			float: left;
+			margin: 0 0 0 0;
+			padding: 0 0 0 0;
+			}
+		#content_left_col_div h2, #content_right_col_div h2 {
+			margin: 0 0 5px 5px;
+			padding: 0 0 0 0;
+			}
+		#content_left_col_div p,  #content_right_col_div p {
+			font: normal normal 11px Verdana,Helvetica,Arial,sans-serif;
+			line-height: 16px;
+			padding: 0;
+			margin: 0 5px 10px 25px;
+			}
+		#content_left_col_div div.rolodex {
+			width: 280px;
+			height: 205px;
+			background: transparent url(images/rolodex_card_bg.png) no-repeat;
+			padding-top: 1px;
+			margin: 0 0 10px 25px;
+			}
+		#content_left_col_div div.rolodex h3 {
+			font: normal bold 14px "Courier New",monospace;
+			padding: 0 0 0 0;
+			margin: 5px 0 15px 24px;
+			}
+		#content_left_col_div div.rolodex h3 span.normal {
+			background: transparent;
+			}
+		#content_left_col_div div.rolodex h3 span.highlighted {
+			background: #fafa77;
+			}
+		#content_left_col_div div.rolodex h4 {
+			padding: 0;
+			margin: 5px 0 0 24px;
+			}
+		#content_left_col_div div.rolodex h4 span {
+			font: normal normal 12px "Courier New",monospace;
+			}
+		#content_left_col_div div.rolodex h4 span.normal {
+			background: transparent;
+			}
+		#content_left_col_div div.rolodex h4 span.highlighted {
+			background: #fafa77;
+			}
+		#contact_keepsake_form {
+			width: 360px;
+			background: white;
+			margin: 0 0 0 15;
+			border: 3px double black;
+			}
+		#contact_keepsake_form #thank_you_div {
+			width: 360px;
+			height: 510px;
+			background: #f5f5eb url(images/contact_form_background.jpg);
+			text-align: center;
+			font-family: Helvetica,Arial,Verdana,sans-serif;
+			color: #56b
+			}
+		#contact_keepsake_form #thank_you_div h3 {
+			font-weight: bold;
+			font-size: 30px;
+			margin: 0 0 0 0;
+			padding: 30px 0 0 0;
+			}
+		#contact_keepsake_form #thank_you_div h4 {
+			font-size: 18px;
+			margin: 0 0 0 0;
+			padding: 10px 0 0 0;
+			}
+		#contact_keepsake_form #thank_you_div h5 {
+			font-size: 18px;
+			margin: 0 0 0 0;
+			padding: 15px 0 0 0;
+			}
+		#contact_keepsake_form table {
+			width: 340px;
+			background: white;
+			margin: 10px 10px 0 10px;
+			}
+		#contact_keepsake_form table tr.odd {
+			background: #ddf;
+			}
+		#contact_keepsake_form table tr.even {
+			background: white;
+			}
+		#contact_keepsake_form table tr td {
+			border-bottom: 1px solid white;
+			border-top: 1px solid white;
+			height: 30px;
+			}
+		#contact_keepsake_form table tr td.c1 {
+			width: 160px;
+			}
+		#contact_keepsake_form table tr td.c2 {
+			width: 180px;
+			}
+		#comments_label_cell.c1, #comments_text_cell.c2 {
+			height: 90px;
+			}
+		#comments_text_cell.c2 textarea{
+			border: 1px solid #666;
+			}
+		#contact_keepsake_form table tr td label {
+			font: normal normal 11px Verdana,Helvetica,Arial,sans-serif;
+			margin-left: 5px;
+			}
+		#contact_keepsake_form table tr td input {
+			border: 1px solid #666;
+			}
+		#contact_keepsake_form p {
+			border-top: 1px solid black;
+			margin: 5px 10px 0 10px;
+			}
+		#contact_keepsake_form button {
+			margin: 10px 0 10px 0;
+			color: black;
+			}
+		#contact_keepsake_form button:hover {
+			color: #0b0;
+			}
+		.blur_bg {
+			background: white;
+			}
+		.focus_bg {
+			background: #fafa77;
+			}
+		#contact_keepsake_form #warning_div {
+			color: red;
+			font: normal normal 11px Verdana,Helvetica,Arial,sans-serif;
+			margin: 7px 10px 3px 10px;
+			}
+		#contact_keepsake_form #warning_div p{
+			border-top: 0px;
+			}
+		#contact_keepsake_form #warning_div ul li {
+			margin-bottom: 5px;
+			}
+		.show {
+			display: block;
+			}
+		.hide {
+			display: none;
+			}
+		#map_cell {
+			background: #ffffff url('images/superior_products_bg.png') no-repeat top left;
+			}
+		#map_cell_text_div {
+			width: 120px;
+			font: normal normal 10px Verdana,Helvetica,Arial,sans-serif; 
+			padding: 0 0 12px 7px;
+			}
+		#add_fund_raise_div {
+			font: normal bold 11px Verdana,Helvetica,Arial,sans-serif; 
+			color: #d00;
+			width: 135px;
+			height: 75px;
+			margin: 5px 0 0 5px;
+			border-top: 1px dotted black;
+			padding: 5px 0 0 0;
+			}
+		#add_fund_raise_div p {
+			margin: 2px 0 0 0;
+			padding: 0 0 0 0;
+			}
+	</style>
+</head>
+<body>
+<table id="main_layout_table" border="0" width="100%" cellspacing="0" cellpadding="0">
+	<tr id="r1">
+		<td id="r1c1" >
+		</td>
+		<td id="r1c2" nowrap="nowrap">
+			<table id="header_table" border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td id="header_cell_left">
+						<img id="keep_img" name="keep_img" src="images/keep.gif" border="0" width="125" height="71"/><img id="sake_img"
+						name="sake_img" src="images/sake.gif" border="0" width="112" height="71" /><img id="e_space_p_img"
+						name="e_space_p_img" src="images/e_space_p.gif" border="0" width="22" height="71" /><img id="pho_img"
+						name="pho_img" src="images/pho.gif" border="0" width="94" height="71" /><img id="tos_img"
+						name="tos_img" src="images/tos.gif" border="0" width="87" height="71" /><img id="point_img"
+						name="point_img" src="images/point.gif" border="0" width="49" height="71" /></td>
+					<td id="header_cell_right" valign="top">
+						<table id="header_animation_table" width="361" height="71" border="0" cellpadding="0" cellspacing="0">
+							<tr>
+								<td width="36" height="8">
+									</td>
+								<td width="8" height="8">
+									</td>
+								<td width="36" height="8">
+									</td>
+								<td width="68" height="8">
+									</td>
+								<td width="15" height="8">
+									</td>
+								<td width="59" height="8">
+									</td>
+								<td width="6" height="8">
+									</td>
+								<td width="50" height="8">
+									</td>
+								<td width="12" height="8">
+									</td>
+								<td width="71" height="8">
+									</td>
+							</tr>
+							<tr>
+								<td width="36" height="26">
+									</td>
+								<td id="the_cell" style="opacity: 1.0; filter: alpha(opacity=100);" align="center" valign="middle" width="44" height="26" colspan="2">
+									The</td>
+								<td id="youth_cell" style="opacity: 1.0; filter: alpha(opacity=100);" align="center" valign="middle" width="68" height="26">
+									Youth</td>
+								<td id="sports_cell" style="opacity: 1.0; filter: alpha(opacity=100);" align="center" valign="middle" width="74" height="26" colspan="2">
+									Sports</td>
+								<td id="photo_cell" style="opacity: 1.0; filter: alpha(opacity=100);" align="center" valign="middle" width="68" height="26" colspan="3">
+									Photo</td>
+								<td width="71" height="26">
+									</td>
+							</tr>
+							<tr>
+								<td width="36" height="30">
+									</td>
+								<td width="8" height="30">
+									</td>
+								<td id="specialists_cell" style="opacity: 1.0; filter: alpha(opacity=100);" align="center" valign="middle" width="119" height="30" colspan="3">
+									Specialists</td>
+								<td id="since_cell" style="opacity: 1.0; filter: alpha(opacity=100);" align="center" valign="middle" width="65" height="30" colspan="2">
+									Since</td>
+								<td id="year_cell" style="opacity: 1.0; filter: alpha(opacity=100);" align="center" valign="middle" width="50" height="30">
+									1971</td>
+								<td width="12" height="30">
+									</td>
+								<td width="71" height="30">
+									</td>
+							</tr>
+							<tr>
+								<td width="36" height="7">
+									</td>
+								<td width="8" height="7">
+									</td>
+								<td width="36" height="7">
+									</td>
+								<td width="68" height="7">
+									</td>
+								<td width="15" height="7">
+									</td>
+								<td width="59" height="7">
+									</td>
+								<td width="6" height="7">
+									</td>
+								<td width="50" height="7">
+									</td>
+								<td width="12" height="7">
+									</td>
+								<td width="71" height="7">
+									</td>
+							</tr>
+						</table></td>
+				</tr>
+			</table>
+		</td>
+		<td id="r1c3">
+		</td>
+	</tr>
+	<tr id="r2">
+		<td id="r2c1">
+		</td>
+		<td id="r2c2">
+			<a id="home_link" name="home_link" href="home.html"><img id="home_img" name="home_img" class="main_nav" src="images/main_navigation/normal/home_img.gif" border="0" width="50" height="20" alt="Sports Memories Photography Home"/></a><a id="about_link"
+			name="about_link" href="about.html"><img id="about_img" name="about_img" class="main_nav" src="images/main_navigation/normal/about_img.gif" border="0" width="55" height="20" alt="About Sports Memories Photography"/></a><a id="products_link"
+			name="products_link" href="products.html"><img id="products_img" name="products_img" class="main_nav" src="images/main_navigation/normal/products_img.gif" border="0" width="77" height="20" alt="Sports Memories Photography Products"/></a><a id="services_link"
+			name="services_link" href="services.html"><img id="services_img" name="services_img" class="main_nav" src="images/main_navigation/normal/services_img.gif" border="0" width="72" height="20" alt="Sports Memories Photography Services"/></a><a id="contact_link"
+			name="contact_link" href="contact.html"><img id="contact_img" name="contact_img" class="main_nav_there" src="images/main_navigation/there/contact_img.gif" border="0" width="68" height="20" alt="Contact Sports Memories Photography"/></a><a id="action_shots_link"
+			name="action_shots_link" href="action.html"><img id="action_shots_img" name="action_shots_img" class="main_nav" src="images/main_navigation/normal/action_shots_img.gif" border="0" width="101" height="20" alt="Sports Memories Photography Action Shots"/></a><a id="preschool_link"
+			name="preschool_link" href="schools.html"><img id="schools_img" name="schools_img" class="main_nav" src="images/main_navigation/normal/schools_img.gif" border="0" width="71" height="20" alt="Sports Memories Photography School Photography"/></a><a id="leagues_link"
+			name="leagues_link" href="leagues.html"><img id="leagues_img" name="leagues_img" class="main_nav" src="images/main_navigation/normal/leagues_img.gif" border="0" width="67" height="20" alt="Sports Memories Photography League Programs"/></a><a id="employment_link"
+			name="employment_link" href="employment.html"><img id="employment_img" name="employment_img" class="main_nav" src="images/main_navigation/normal/employment_img.gif" border="0" width="90" height="20" alt="Employment at Sports Memories Photography"/></a><img id="blank_img"
+			name="blank_img" src="images/main_navigation/normal/blank_img.gif" border="0" width="199" height="20"/></a></td>
+		<td id="r2c3">
+		</td>
+	</tr>
+	<tr id="r3">
+		<td id="r3c1">
+		</td>
+		<td id="r3c2" valign="top">
+			<table id="main_content_table" width="851" border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td id="map_cell" valign="top" width="140">
+						<div id="map_cell_empty_div" style="width: 140px; height: 100px;">
+						</div>
+						<div id="map_cell_text_div">
+							Click on the links below to browse through examples of our products
+							and graphic styles. 
+						</div>
+						<div id="map_cell_standard_div" style="width: 140px; height: 28px;">
+							<a href="javascript:openProdStylesViewerWindow();"><img id="standard_browse_img" src="images/new_standard_styles_link_normal.png" width="122" height="17" border="0"/></a>
+						</div>
+						<div id="map_cell_custom_div" style="width: 140px; height: 28px;">
+							<a href="javascript:openCustStylesViewerWindow()"><img id="custom_browse_img" src="images/new_custom_styles_link_normal.png" width="122" height="17" border="0"/></a>
+						</div>
+						<div id="map_cell_plaque_div" style="width: 140px; height: 28px;">
+							<a href="javascript:openCoachSponsorViewerWindow()"><img id="plaque_browse_img" src="images/new_plaque_styles_link_normal.png" width="122" height="17" border="0"/></a>
+						</div>
+						<div id="add_fund_raise_div">
+							<p>Attention League Organizers!</p>
+							<p style="font-weight: normal; color: black; font-size: 10px;">Check Out Our</p>
+							<p><a href="leagues.html">Fundraising Options</a></p>
+							<p style="font-weight: normal; color: black; font-size: 10px;">And</p>
+							<p><a href="http://www.orderezonline.com/sportsmemories.htm">More Fundraising Options!</a></p>
+						</div>
+					</td>
+					<td id="content_cell" valign="top" width="711">
+						<div id="content_header_div">
+							<h1><em>C</em>ONTACT</h1>
+						</div>
+						<div id="content_left_col_div">
+							<h2><img src="images/info_bullet.gif" alt="Sports Memories Photography Offices" id="info_bullet_img" class="bullet_ball" width="18" height="16" border="0">Office Contact Info</h2>
+							<p>
+								Sports Memories Photography's corporate office is located in <cite>Altamonte Springs, Florida</cite>.
+							</p>
+							<p>
+								Organization leaders interested in contacting Sports Memories Photography for more information are
+								encouraged to use the contact form on the right.
+							</p>
+							<div id="port_orange_div" class="rolodex">
+								<h3><span class="normal">Sports Memories Photo</span></h3>
+								<h4><span class="normal">478 E. Altamonte Drive</span></h4>
+								<h4><span class="normal">Suite 108-153</span></h4>
+								<h4><span class="normal">Altamonte Springs, FL 32701</span></h4>
+								<h4><span class="normal">PHONE: (407) 956-4164</span></h4>
+								<h4><span class="normal">TOLL FREE: (800) 448-5220</span></h4>
+								<h4><span class="normal">EMAIL: <a href="MAILTO:sportsmemories@excite.com">sportsmemories@excite.com</a></span></h4>
+							</div>
+						</div>
+						<div id="content_right_col_div">
+							<h2><img src="images/comm_bullet.gif" alt="Sports Memories Photography Contact Form" id="info_comm_img" class="bullet_ball" width="18" height="16" border="0">Contact Form</h2>
+							<p>
+								If you have a serious interest in finding out more about how Sports Memories Photography can help
+								your organization's photographic needs, please use the form below to contact us.
+							</p>
+							<p>
+								Your inquiry will be received at our home office, and you will receive a reply promptly.
+							</p>
+							<p>
+								Please fill the form in completely; all fields, except for Comments, are required.
+							</p>
+							<form action="contactreq" method="post" id="contact_keepsake_form" name="contact_keepsake_form">
+								<div id="warning_div" class="hide">
+									<p>
+										<strong>ATTENTION!</strong> Form was not submitted because of missing or mis-formatted
+										information. Please correct the following fields and re-submit:
+									</p>
+									<ul id="errors_ul">
+									</ul>
+								</div>
+								<table border="0" cellpadding="0" cellspacing="0">
+								<tr class="odd">
+									<td class="c1"><label>League&#047;Organization:</label></td><td class="c2"><input type="text" name="organization" size="20" maxlength="30" class="unfocus_bg"></td>
+								</tr>
+								<tr class="even">
+									<td class="c1"><label>Sport&#047;Activity:</label></td><td class="c2"><input type="text" name="activity" size="20" maxlength="20" class="unfocus_bg"></td>
+								</tr>
+								<tr class="odd">
+									<td class="c1"><label>Number of Participants:</label></td><td class="c2"><input type="text" name="num_participants" size="20" maxlength="6" class="unfocus_bg"></td>
+								</tr>
+								<tr class="even">
+									<td class="c1"><label>Your Name:</label></td><td class="c2"><input type="text" name="full_name" size="20" maxlength="30" class="unfocus_bg"></td>
+								</tr>
+								<tr class="odd">
+									<td class="c1"><label>Phone:</label></td><td class="c2"><input type="text" name="phone" size="20" maxlength="18" class="unfocus_bg"></td>
+								</tr>
+								<tr class="even">
+									<td class="c1"><label>Email Address:</label></td><td class="c2"><input type="text" name="email" size="20" maxlength="35" class="unfocus_bg"></td>
+								</tr>
+								<tr class="odd">
+									<td class="c1"><label>Street:</label></td><td class="c2"><input type="text" name="street" size="20" maxlength="25" class="unfocus_bg"></td>
+								</tr>
+								<tr class="even">
+									<td class="c1"><label>City:</label></td><td class="c2"><input type="text" name="city" size="20" maxlength="25" class="unfocus_bg"></td>
+								</tr>
+								<tr class="odd">
+									<td class="c1"><label>State:</label></td><td class="c2"><input type="text" name="state" size="20" maxlength="15" class="unfocus_bg"></td>
+								</tr>
+								<tr class="even">
+									<td class="c1"><label>ZIP Code:</label></td><td class="c2"><input type="text" name="zip_code" size="20" maxlength="10" class="unfocus_bg"></td>
+								</tr>
+								<tr class="odd">
+									<td id="comments_label_cell" class="c1" valign="top"><label>Comments &amp; Questions:</label></td><td id="comments_text_cell" class="c2" valign="top" class="unfocus_bg"><textarea cols="19" rows="4" name="comments"></textarea></td>
+								</tr>
+								<tr class="even">
+									<td class="c1"><label>Preferred Contact Method:</label></td><td class="c2"><select name="contact_method"><option value="unselected">Select Method</option><option value="any">No Preference</option><option value="email">Email</option><option value="phone">Phone</option><option value="mail">Mail</option></select></td>
+								</tr>
+								</table>
+								<p>
+									<button type="submit" class="normal">Submit Form</button>
+								</p>
+							</form>
+						</div>
+					</td>
+				</tr>
+			</table>
+			<div id="footer_div">
+				<p id="footer_links_p">
+					<a href="home.html">HOME</a> <span>&#149;</span>
+					<a href="about.html">ABOUT</a> <span>&#149;</span>
+					<a href="products.html">PRODUCTS</a> <span>&#149;</span>
+					<a href="services.html">SERVICES</a><span>&#149;</span>
+					<a href="contact.html">CONTACT</a> <span>&#149;</span>
+					<a href="action.html">ACTION SHOTS</a> <span>&#149;</span>
+					<a href="schools.html">SCHOOLS</a> <span>&#149;</span>
+					<a href="leagues.html">LEAGUES</a> <span>&#149;</span>
+					<a href="employment.html">EMPLOYMENT</a> <span>&#149;</span>
+					<a href="MAILTO:webmaster@keepsakesports.com">WEBMASTER</a>
+				</p>
+				<p id="credits_p">
+					Copyright &copy; 2009 Sports Memories Photography :: Site Design by <a href="MAILTO:pete@webmasterpete.com">Webmaster Pete</a>
+				</p>
+			</div>
+		</td>
+		<td id="r3c3">
+		</td>
+	</tr>
+</table>
+</body>
+</html>

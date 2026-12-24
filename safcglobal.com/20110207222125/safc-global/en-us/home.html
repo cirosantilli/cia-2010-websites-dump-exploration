@@ -1,0 +1,1292 @@
+ 
+
+
+	
+	
+
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head>    
+	
+<!-- BEGINNING OF META DATA TEMPLATE -->
+<title>SAFC Global® - Inspiring Science</title>
+<meta name="keywords" content="Test Global Keywords, SAFC, SAFCGlobal, SAFC Global, SAFC Supply Solutions, SAFC Biosciences, SAFC Pharma, SAFC Hitech, biopharmaceutical, vaccines, risk management, diagnostics, high technology, flavors and fragrances, nucleic acid synthesis, pharmaceutical, industrial cgmp capabilities, silicon semiconductor, certified organics, aroma raw materials, halal products, kosher parve certified, essential oils, dna oligo raw materials, rna oligo raw materials, cgmp api manufacturing, high-potency manufacturing, solid-state chemistry, smb chromatography" />
+<meta name="description" content="SAFC® ? where innovative scientists come to find the innovative science they need to develop and market groundbreaking products. We provide world-class chemistry and biochemistry support at all levels of your development process." />
+<meta http-equiv="Content-Language" content="en" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<!-- END OF META DATA TEMPLATE -->
+
+
+
+
+
+<link media="all" type="text/css" href="/etc/design/defaultstyle.Css.l2fWChmVD2vIC2L0zs90zw1WBgf0zxmVAg9TzxbHz2u-.css" rel="stylesheet" />
+
+<link media="all" type="text/css" href="/safc-global/en-us/home.stylesheets.GlobalHome.css" rel="stylesheet" />
+
+
+<script type="text/javascript" src="/js/prototype.js">
+</script>
+
+<script type="text/javascript" src="/js/scriptaculous.js">
+</script>
+<script type="text/javascript" src="/js/core/scripts.js">
+</script>
+<script type="text/javascript" src="/js/core/fontsizer.js">
+</script>
+<script type="text/javascript" src="/js/core/validation.js">
+</script>
+<script type="text/javascript" src="/js/sigma_functions.js">
+</script>
+
+
+<script type="text/javascript">
+	function CFC_popup(/*String*/ url, /*String*/ name, /*String*/ features)
+		{
+		var defaultWidth = 500;
+		var defaultHeight = 400;
+		
+		if (url.indexOf("/") == 0) url = "" + url;
+		if (features.indexOf("width") == -1) features += ",width=" + defaultWidth;
+		if (features.indexOf("height") == -1) features += ",height=" + defaultHeight;
+		var w = window.open(url, name, features);
+		w.focus();
+		}
+</script>
+
+<meta name="verify-v1" content="N1h17QDjNAD2xEshxkO4Fa3Nsi1mo2mLJLx1mJzXDfs=" />
+
+<meta name="google-site-verification" content="3NpvxWZM3w8hCJ0SWA_csi1mzJPBbeTdj0Y3LRtdPms" />
+
+<SCRIPT language=JavaScript>
+
+function doOnLoad() {
+	compactMenu('about',true, oPl);
+	compactMenu('services',true, oPl);
+	compactMenu('products',true, oPl);
+	compactMenu('industries',true, oPl);
+	compactMenu('technologies',true, oPl);
+	compactMenu('hitech',true, oPl);
+	selfLink('about','samePage',true);
+	selfLink('about','samePage',true);
+	stateToFromStr('markets',retrieveCookie('menuState'));
+	activateTabLoad(0,1);
+}
+</script>
+
+
+
+
+<style type="text/css" media="screen, print">
+
+#about { 
+			border-left: 4px; 
+			border-right: 4px; 
+			margin-bottom: 4px; 
+			margin-left: -25px; 
+			}
+		ul ul { margin-left: 10px; }
+		ul, li { padding: 0px; margin: 0px; list-style-type: none; color: #9c9c9c;}
+		li a { 
+			margin-left: 5px; padding: 2px; 
+			text-decoration: none; width: 100%; height: 100%; color: #9c9c9c; 
+			font-weight: bold; font-family: Tahoma,Verdana,Segoe,sans-serif; FONT-SIZE: 1.2em; display: block; }
+		li { display: inline; } /* fix for IE blank line bug */
+		ul > li { display: list-item; }
+		li > a { width: auto; height: auto; }
+		li li a { background-color: #c40203; }
+		li li li a { background-color: #c40203; }
+		li a:hover { color: #FFFFFF; }
+		li a.samePage { color: #FFFFFF; font-style: italic; font-weight: bold; }
+
+</style>
+<script type="text/javascript">
+function notA() {
+			window.alert('This is not a real link ;-)');
+		}
+		var openLists = [], oIcount = 0;
+		//*******************************************************************************
+		var oPl = '<img src="/images/standardglobal/plus.gif" align="baseline" border="0" hspace="9" height="9" width="9">'
+		var oPlImg = '/images/standardglobal/plus.gif';
+		var oMnImg = '/images/standardglobal/minus.gif';
+		//*******************************************************************************
+
+		function compactMenu(oID,oAutoCol,oPlMn,oMinimalLink) {
+			if( !document.getElementsByTagName || !document.childNodes || !document.createElement ) { return; }
+			var baseElement = document.getElementById( oID ); if( !baseElement ) { return; }
+			compactChildren( baseElement, 0, oID, oAutoCol, oPlMn, baseElement.tagName.toUpperCase(), oMinimalLink && oPlMn );
+		}
+		function compactChildren( oOb, oLev, oBsID, oCol, oPM, oT, oML ) {
+			if( !oLev ) { oBsID = escape(oBsID); if( oCol ) { openLists[oBsID] = []; } }
+			for( var x = 0, y = oOb.childNodes; x < y.length; x++ ) { if( y[x].tagName ) {
+				//for each immediate LI child
+				var theNextUL = y[x].getElementsByTagName( oT )[0];
+				if( theNextUL ) {
+					//collapse the first UL/OL child
+					theNextUL.style.display = 'none';
+					//create a link for expanding/collapsing
+					var newLink = document.createElement('A');
+					newLink.setAttribute( 'href', '#' );
+					newLink.onclick = new Function( 'clickSmack(this,' + oLev + ',\'' + oBsID + '\',' + oCol + ',\'' + escape(oT) + '\');return false;' );
+					//wrap everything upto the child U/OL in the link
+					if( oML ) { var theHTML = ''; } else {
+						var theT = y[x].innerHTML.toUpperCase().indexOf('<'+oT);
+						var theA = y[x].innerHTML.toUpperCase().indexOf('<a');
+						var theHTML = y[x].innerHTML.substr(0, ( theA + 1 && theA < theT ) ? theA : theT );
+						while( !y[x].childNodes[0].tagName || ( y[x].childNodes[0].tagName.toUpperCase() != oT && y[x].childNodes[0].tagName.toUpperCase() != 'A' ) ) {
+							y[x].removeChild( y[x].childNodes[0] ); }
+					}
+					y[x].insertBefore(newLink,y[x].childNodes[0]);
+					y[x].childNodes[0].innerHTML = oPM + theHTML.replace(/^\s*|\s*$/g,'');
+					theNextUL.MWJuniqueID = oIcount++;
+					compactChildren( theNextUL, oLev + 1, oBsID, oCol, oPM, oT, oML );
+		} } } }
+		function clickSmack( oThisOb, oLevel, oBsID, oCol, oT ) {
+			if( oThisOb.blur ) { oThisOb.blur(); }
+			oThisOb = oThisOb.parentNode.getElementsByTagName( unescape(oT) )[0];
+			if( oCol ) {
+				for( var x = openLists[oBsID].length - 1; x >= oLevel; x-=1 ) { if( openLists[oBsID][x] ) {
+					openLists[oBsID][x].style.display = 'none'; 
+					//*******************************************************************************
+					openLists[oBsID][x].previousSibling.innerHTML = openLists[oBsID][x].previousSibling.innerHTML.replace(oMnImg,oPlImg); 
+					//*******************************************************************************
+					if( oLevel != x ) { openLists[oBsID][x] = null; }
+				} }
+				if( oThisOb == openLists[oBsID][oLevel] ) { openLists[oBsID][oLevel] = null; }
+				else {	oThisOb.style.display = 'block'; 
+						//*******************************************************************************
+						oThisOb.previousSibling.innerHTML = oThisOb.previousSibling.innerHTML.replace(oPlImg,oMnImg); 
+						//*******************************************************************************
+						openLists[oBsID][oLevel] = oThisOb; }
+			} else { oThisOb.style.display = ( oThisOb.style.display == 'block' ) ? 'none' : 'block'; }
+		}
+		function stateToFromStr(oID,oFStr) {
+			if( !document.getElementsByTagName || !document.childNodes || !document.createElement ) { return ''; }
+			var baseElement = document.getElementById( oID ); if( !baseElement ) { return ''; }
+			if( !oFStr && typeof(oFStr) != 'undefined' ) { return ''; } if( oFStr ) { oFStr = oFStr.split(':'); }
+			for( var oStr = '', l = baseElement.getElementsByTagName(baseElement.tagName), x = 0; l[x]; x++ ) {
+				if( oFStr && MWJisInTheArray( l[x].MWJuniqueID, oFStr ) && l[x].style.display == 'none' ) { l[x].parentNode.getElementsByTagName('a')[0].onclick(); }
+				else if( l[x].style.display != 'none' ) { oStr += (oStr?':':'') + l[x].MWJuniqueID; }
+			}
+			return oStr;
+		}
+		function MWJisInTheArray(oNeed,oHay) { for( var i = 0; i < oHay.length; i++ ) { if( oNeed == oHay[i] ) { return true; } } return false; }
+		function selfLink(oRootElement,oClass,oExpand) {
+			if(!document.getElementsByTagName||!document.childNodes) { return; }
+			oRootElement = document.getElementById(oRootElement);
+			for( var x = 0, y = oRootElement.getElementsByTagName('a'); y[x]; x++ ) {
+				if( y[x].getAttribute('href') && !y[x].href.match(/#$/) && getRealAddress(y[x]) == getRealAddress(location) ) {
+					y[x].className = (y[x].className?(y[x].className+' '):'') + oClass;
+					if( oExpand ) {
+						oExpand = false;
+						for( var oEl = y[x].parentNode, ulStr = ''; oEl != oRootElement && oEl != document.body; oEl = oEl.parentNode ) {
+							if( oEl.tagName && oEl.tagName == oRootElement.tagName ) { ulStr = oEl.MWJuniqueID + (ulStr?(':'+ulStr):''); } }
+						stateToFromStr(oRootElement.id,ulStr);
+		} } } }
+		function getRealAddress(oOb) { return oOb.protocol + ( ( oOb.protocol.indexOf( ':' ) + 1 ) ? '' : ':' ) + oOb.hostname + ( ( typeof(oOb.pathname) == typeof(' ') && oOb.pathname.indexOf('/') != 0 ) ? '/' : '' ) + oOb.pathname + oOb.search; }
+
+		
+		function retrieveCookie( cookieName ) {
+	/* retrieved in the format
+	cookieName4=value; cookieName3=value; cookieName2=value; cookieName1=value
+	only cookies for this domain and path will be retrieved */
+	var cookieJar = document.cookie.split( "; " );
+	for( var x = 0; x < cookieJar.length; x++ ) {
+		var oneCookie = cookieJar[x].split( "=" );
+		if( oneCookie[0] == escape( cookieName ) ) { return unescape( oneCookie[1] ); }
+	}
+	return null;
+}
+
+function setCookie( cookieName, cookieValue, lifeTime, path, domain, isSecure ) {
+	if( !cookieName ) { return false; }
+	if( lifeTime == "delete" ) { lifeTime = -10; } //this is in the past. Expires immediately.
+	/* This next line sets the cookie but does not overwrite other cookies.
+	syntax: cookieName=cookieValue[;expires=dataAsString[;path=pathAsString[;domain=domainAsString[;secure]]]]
+	Because of the way that document.cookie behaves, writing this here is equivalent to writing
+	document.cookie = whatIAmWritingNow + "; " + document.cookie; */
+	document.cookie = escape( cookieName ) + "=" + escape( cookieValue ) +
+		( lifeTime ? ";expires=" + ( new Date( ( new Date() ).getTime() + ( 1000 * lifeTime ) ) ).toGMTString() : "" ) +
+		( path ? ";path=" + path : "") + ( domain ? ";domain=" + domain : "") + 
+		( isSecure ? ";secure" : "");
+	//check if the cookie has been set/deleted as required
+	if( lifeTime < 0 ) { if( typeof( retrieveCookie( cookieName ) ) == "string" ) { return false; } return true; }
+	if( typeof( retrieveCookie( cookieName ) ) == "string" ) { return true; } return false;
+}
+
+
+function expandCollapseAll(oElID,oState) {
+	if(!document.getElementsByTagName||!document.childNodes) { return; }
+	var oEl = document.getElementById(oElID);
+	var oT = oEl.tagName;
+	var oULs = oEl.getElementsByTagName(oT);
+	for( var i = 0, oLnk; i < oULs.length; i++ ) {
+		if( typeof(oULs[i].MWJuniqueID) != 'undefined' ) {
+			oLnk = oULs[i].parentNode.getElementsByTagName( 'a' )[0];
+			if( oLnk && ( ( oState && oULs[i].style.display == 'none' ) || ( !oState && oULs[i].style.display != 'none' ) ) ) {
+				oLnk.onclick();
+} } } }
+
+
+
+
+function getObject(elementId) { if (document.getElementById) { return document.getElementById(elementId); } else if (document.all) { return document.all[elementId]; } else if (document.layers) { return document.layers[elementId]; } }
+
+function getObjectsByTagAndClass(tag, cls) { var array = document.getElementsByTagName(tag); var output = new Array(); var matches = 0; for(var i=0;i<array.length;i++) { var parts = array[i].className.split(' '); for(var j=0;j<parts.length;j++) { if(parts[j]==cls) { output[matches++]=array[i]; } } } return output; }
+
+function getTargetFromEvent(e) { if (!e) var e = window.event; if (e.target) var tg = e.target; else if (e.srcElement) var tg = e.srcElement; while (tg.nodeType != 1) tg = tg.parentNode; return tg; }
+
+function getBrowserWidth() { if(window.innerWidth) return window.innerWidth; else if(document.body.clientWidth) return document.body.clientWidth; else return -1; }
+
+function getBrowserHeight() { return document.documentElement.clientHeight; }
+
+function getBodyHeight() { if(document.body.clientHeight) return document.body.clientHeight; else return -1; }
+
+function getObjectHeight(i) { return i.offsetHeight; }
+
+function uLS() { document.write("<!"+"--"); }
+
+function wFlO(fs,w,h) { if(w==undefined)w=''; if(h==undefined)h=''; if(gFV()>=6) { document.write("<object "+(w!=''?" width='"+w+"'":"")+(h!=''?" height='"+h+"'":"")+" classid='clsid:D27CDB6E-AE6D-11cf-96B8-444553540000'><param name='movie' value='"+fs+"'><param name='allowScriptAccess' value='sameDomain'><param name='quality' value='high'><param name='wmode' value='transparent'><embed "+(w!=''?" width='"+w+"'":"")+(h!=''?" height='"+h+"'":"")+" src='"+fs+"' quality='high' bgcolor='#ffffff' align='middle' allowScriptAccess='sameDomain' type='application/x-shockwave-flash' pluginspage='http:/"+"/www.macromedia.com/go/getflashplayer' wmode='transparent'></object>"); return 1; } return 0; } var fV=0;var fVer=-1;
+
+function gFV() { var lfv=12; var ag=navigator.userAgent.toLowerCase(); if(ag.indexOf("mozilla/3")!=-1&&ag.indexOf("msie")==-1) { fV=0; } if(fVer!=-1)return fVer; if(navigator.plugins!=null&&navigator.plugins.length>0) { var fP=navigator.plugins['Shockwave Flash']; if(typeof fP=='object') { for(var i=lfv;i>=3;i--) { if(fP.description.indexOf(i+'.')!=-1) { fV=i;break; } } } } else if(ag.indexOf("msie")!=-1&&parseInt(navigator.appVersion)>=4&&ag.indexOf("win")!=-1&&ag.indexOf("16bit")==-1) { var doc='<scr'+'ipt language="VBScript"\> \r';doc+='On Error Resume Next \r';doc+='Dim obFlash \r';doc+='For i='+lfv+' To 3 Step -1 \r';doc+=' Set obFlash=CreateObject("ShockwaveFlash.ShockwaveFlash." & i) \r';doc+=' If IsObject(obFlash) Then \r';doc+=' fV=i \r';doc+=' Exit For \r';doc+=' End If \r';doc+='Next \r';doc+='</scr'+'ipt\>';document.write(doc); } else { fV=0; } fVer=fV; return fV; } var wpfeVer=-1;
+
+function MNFocus(which) { if(null==which)which='q'; var o=getObject(which); if(null!=o)o.focus(); } var currentTabGroup = 0; var currentTabIndex = 0; var activeTabIndeces = new Array(); var activeTabTimers = new Array();
+
+function activateTabLoad(tabGroup,index)
+{ clearTimeout(activeTabTimers[tabGroup]);
+currentTabGroup = tabGroup;
+currentTabIndex = index;
+if(activeTabIndeces.length <= tabGroup)
+	{ activeTabIndeces[tabGroup] = 0; }
+	var activeTabIndex = activeTabIndeces[tabGroup];
+if(index != activeTabIndex)
+	{ activeTabTimers[tabGroup] = setTimeout("activateTabTimer()",1); } 
+}
+
+function activateTab(tabGroup,index)
+{ clearTimeout(activeTabTimers[tabGroup]);
+currentTabGroup = tabGroup;
+currentTabIndex = index;
+if(activeTabIndeces.length <= tabGroup)
+	{ activeTabIndeces[tabGroup] = 0; }
+	var activeTabIndex = activeTabIndeces[tabGroup];
+if(index != activeTabIndex)
+	{ activeTabTimers[tabGroup] = setTimeout("activateTabTimer()",250); } 
+}
+
+function mouseOutTab(tabGroup,index){ clearTimeout(activeTabTimers[tabGroup]); }
+
+function activateTabTimer() { var activeTabIndex = activeTabIndeces[currentTabGroup]; if(currentTabIndex != activeTabIndex) { var h = 'tbh' + currentTabGroup + '_'; var c = 'tbc' + currentTabGroup + '_'; var activeTab = getObject(h + activeTabIndex); var activeTabPanel = getObject(c + activeTabIndex); var newTab = getObject(h + currentTabIndex); var newTabPanel = getObject(c + currentTabIndex); activeTab.className = 'tab'; activeTabPanel.className = 'tabPanel tabHiddenPanel'; newTab.className = 'tab tabActive'; newTabPanel.className = 'tabPanel tabActivePanel'; activeTabIndeces[currentTabGroup] = currentTabIndex; impT = setTimeout("swtI("+currentTabIndex+")", 500); clearTimeout(impT); } } var TVIEWHEIGHT = 0;
+
+function collapseTabs() { var ih=0; var i=0; var objects = getObjectsByTagAndClass("h3","dlh"); for(i=0;i<objects.length;i++) { objects[i].style.display = 'none'; } objects = getObjectsByTagAndClass("div","tbc"); for(i=0;i<objects.length;i++) { ih= getObjectHeight(objects[i]); if(ih>TVIEWHEIGHT)TVIEWHEIGHT=ih; } var objects = getObjectsByTagAndClass("div","dlTabs"); for(i=0;i<objects.length;i++) { objects[i].style.display = 'none'; } objects = getObjectsByTagAndClass("div","ulTabs"); for(i=0;i<objects.length;i++) { objects[i].style.display = 'block'; } objects = getObjectsByTagAndClass("h3","dlh"); for(i=0;i<objects.length;i++) { objects[i].style.display = 'none'; } objects = getObjectsByTagAndClass("div","dlTabSpacer"); for(i=0;i<objects.length;i++) { objects[i].style.display = 'none'; } objects = getObjectsByTagAndClass("div","tabContentPanel"); for(i=0;i<objects.length;i++) { objects[i].className = 'tabContentPanel'; objects[i].style.height = TVIEWHEIGHT+"px"; } objects = getObjectsByTagAndClass("div","tabPanel"); for(i=0;i<objects.length;i++) { if(i==0) { objects[i].className = 'tabPanel tabActivePanel'; } else { objects[i].className = 'tabPanel tabHiddenPanel'; } } } var mnl; var mnl_h; var mnl_oh; var isE=true; var timer; var closeWhileCollapse=false;
+
+//SCRIPT TO OPEN POPUP WINDOW
+    
+    function OpenWin(URL, windowattributes) {
+    //help=window.open(URL,"Help",'window attributes');
+    help=window.open(URL,"Help",windowattributes);
+    help.focus();
+    }
+    
+    //another script to Open a popup window   
+    function openBrWindow(theURL,winName,features) { //v2.0
+    window.open(theURL,winName,features);
+   }
+
+</SCRIPT>	
+	
+<script type="text/javascript" src="/foresee/foresee-trigger.js"></script>
+<script language="JavaScript">
+var CountryCookie = document.cookie.indexOf("country="); 
+if (CountryCookie != -1) 
+{ 
+        var start = CountryCookie + 8;                             // Start of cookie value 
+        var end = document.cookie.indexOf(";", start);            // End of cookie value 
+        if (end == -1) end = document.cookie.length; 
+        var Country=unescape(document.cookie.substring(start, end)); 
+        } 
+        else 
+        { 
+        var Country="NONE";  
+} 
+
+if (Country != "NONE") 
+  { 
+  if ((Country == "USA") || (Country == "USAX")) 
+     { 
+      Region = "USA"; 
+     }else if ((Country == "ISR") || (Country == "SAF") || (Country == "AST") || (Country == "CHIT") || (Country == "IND") || (Country == "MAL") || (Country == "ZEA") || (Country == "SNG") || (Country == "CANE") || (Country == "CANF") || (Country == "MEX")) 
+     { 
+      Region = "International"; 
+     } else { 
+      Region = "Europe"; 
+     } 
+  }else { 
+    Region = "NONE"; 
+  } 
+
+ForeSee.CPPS.fsr$set('COUNTRY',Country);
+ForeSee.CPPS.fsr$set('REGION',Region);
+ForeSee.CPPS.fsr$set('ClientId',getClientId());
+ForeSee.CPPS.fsr$set('MemberId',getMemberId());
+ForeSee.CPPS.fsr$set('SiteId',getSiteId());
+
+</script> 
+
+</head><body marginheight="0" topmargin="0" marginwidth="0" leftmargin="0" onLoad="doOnLoad(); ;" class="home">
+
+	<!-- BEGIN COREMETRICS SUPPORT -->
+	<script language="javascript1.1" src="/js/eluminate.js" type="text/javascript"></script> 
+		<script language="javascript1.1" src="/js/cmdatatagutils.js" type="text/javascript"></script>
+		<script language="javascript" type="text/javascript">
+			//cmSetProduction();
+			if(window.location.hostname.match(/www\d*\.sigmaaldrich\.com/)){cmSetProduction();}
+			if(window.location.hostname.match(/www\d*\.safcglobal\.com/)){cmSetProduction();}      
+		</script><!-- END COREMETRICS -->
+
+
+	
+<!-- BEGIN COREMETRICS SUPPORT --> 
+			<script language="javascript1.1" type="text/javascript"> 
+			 cmCreatePageviewTag("/safc-global/en-us/home.html", "ffcc0ec0-cfd1-4bef-8586-1fa9ad55db89"); 
+ 			 if(getMemberId() != "Unknown")
+			 	{cmCreateRegistrationTag(getMemberId());}
+			</script> 
+			<!-- END COREMETRICS --><script type="text/javascript" src="/js/jquery-min.js"></script>
+
+ 
+	
+	
+	
+	
+
+	
+	
+	
+
+<div id="wrapper" style="margin: 0px; padding: 0px;">
+<a name="top"></a>
+
+	 
+
+  
+
+
+<DIV id="page">
+    <DIV id="pageC">
+        <a style="POSITION: absolute" name="top">&nbsp;</A>
+
+         
+	
+        <DIV class="header">
+	<!--CONTAINER FOR SECOND LINE OF HEADER-->
+<script language="Javascript" type="text/javascript" src="/js/SAcommon.js">
+</script>
+<script language="Javascript">
+var protocolString = "http"; //for ManualUtilityNav component
+</script> 
+	<div id="headersecondline">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+<table border="0" cellspacing="0" cellpadding="0"><tr><td class="pad5">&nbsp;</td><td class="pad"><script type="text/javascript">var TempHost = location.host;document.write('<a href="'+protocolString+'://'+TempHost+'/safc-global/en-us/home/safc-and-you.html" class="globalnav">About SAFC</a>');</script></td><td class="pad5">&nbsp;</td><td class="pad"><a class="globalnav" href="http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal">Contact SAFC</a></td><td class="pad5">&nbsp;</td><td class="pad"><script type="text/javascript">var TempHost = location.host;document.write('<a href="https://'+TempHost+'/webapp/wcs/stores/servlet/OrderCenterView?storeId=12001" class="globalnav">Order Center</a>');</script></td><td class="pad5">&nbsp;</td><td class="pad"><a class="globalnav" href="https://eroom.sigma-aldrich.com/eroom">Extranet</a></td></tr></table>
+
+
+	</div>
+	<!--CONTAINER FOR FIRST LINE OF HEADER-->
+	<div id="headerfirstline">
+	<!--LINKS FOR WEBSPHERE TOOLS-->
+		<script language="Javascript" type="text/javascript" src="/js/safcgloballinks.js"></script>
+		<script language="Javascript">
+			var TempHost=location.host;
+			//var TempHost ="www.sigmaaldrich.com";
+			function formHandlerSAFC(SAFCsearch)
+			{
+				//var mystring="SiteSearch";
+				var entry=document.SAFCsearch.Query.value;
+				if (entry != ''){
+				  window.location.href="http://" + TempHost + "/catalog/search/SearchResultsPage?Query=#TEXT#&Scope=SearchAll".replace(/#TEXT#/g,encodeURI(entry));
+				}else {
+					alert ("Please enter a search string.");
+					document.SAFCsearch.Query.focus();
+				}
+			}
+		</script>
+	</div>
+	<!--CONTAINER FOR SEARCH BOX-->
+	<div id="searchbox">
+		<form method="POST" name="SAFCsearch" ID="Form3" action="javascript:formHandlerSAFC()">
+			<input type="text" size="20" name="Query" class="searchFIELD">
+		</form>	
+	</div>
+	<!--CONTAINER FOR SEARCH BUTTON-->
+	<div>
+		<a class="searchbutton" href="javascript:formHandlerSAFC()" name="search"></a>
+	</div>
+	<!--CONTAINER FOR ADVANCED SEARCH LINK-->
+	<div id=advanced>
+	<script type="text/javascript">
+		var TempHost=location.host;
+		document.write('<a href="'+protocolString+'://'+TempHost+'/catalog/search/AdvancedSearchPage" class="userwelcome">Advanced Search</a>');
+	</script>
+	</div>	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<img alt="Welcome to SAFC Global" src="/etc/medialib/safc/global/global_logo.Par.0001.Image.gif" class="imagelink" />
+
+	<!--INSERT THE TOP LEFT LOGO-->
+    
+        </DIV>
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+	     
+
+
+<div id="main">
+<div class="verticalTabs">
+<div class="tabs ulTabs">
+<ul>
+    <li onkeydown="return KP(event);" id="tbh0_1" class="tab" onmouseover="activateTab(0,1)" onmouseout="activateTab(0,1)">About SAFC<span style="POSITION: relative; BOTTOM: 0.6em; FONT-SIZE: 60%">&reg;</span> </li>
+    <li onkeydown="return KP(event);" id="tbh0_2" class="tab" onmouseover="activateTab(0,2)" onmouseout="activateTab(0,2)">Services </li>
+    <li onkeydown="return KP(event);" id="tbh0_3" class="tab" onmouseover="activateTab(0,3)" onmouseout="activateTab(0,3)">Products </li>
+    <li onkeydown="return KP(event);" id="tbh0_4" class="tab" onmouseover="activateTab(0,4)" onmouseout="activateTab(0,4)">Industries </li>
+    <li onkeydown="return KP(event);" id="tbh0_5" class="tab" onmouseover="activateTab(0,5)" onmouseout="activateTab(0,5)">Technologies </li>
+    <li onkeydown="return KP(event);" id="tbh0_6" class="tab" onmouseover="activateTab(0,6)" onmouseout="activateTab(0,6)">SAFC Hitech<span style="POSITION: relative; BOTTOM: 0.6em; FONT-SIZE: 60%">&reg;</span> </li>
+    <li onkeydown="return KP(event);" id="tbh0_0" class="tab" onmouseover="activateTab(0,6)" onmouseout="activateTab(0,6)">&nbsp; </li>
+</ul>
+</div>
+<div class="tabContentPanel dl"><!-- this is the blank line to fix the ie6 positioning-->
+<div class="tbc">
+<h3 class="dlh">&nbsp;</h3>
+<div id="tbc0_0" class="tabPanel dlTabP">&nbsp;</div>
+</div>
+<div class="tbc">
+<h3 class="dlh">About SAFC<a name="AboutNAV" HREF=>&nbsp;</a></h3>
+<div id="tbc0_1" class="tabPanel dlTabP">
+<div class="d1">
+<div class="nav">
+<ul id="about">
+    <li>&nbsp;SAFC &amp; You
+    <ul class="NoBullet">
+        <li><a href="/safc-global/en-us/home/safc-and-you.html" id="Information on SAFC">&raquo; Overview</a> </li>
+        <li><a href="/safc-global/en-us/home/safc-and-you/inside-safc.html" id="Inside SAFC Global">&raquo; Inside SAFC</a> </li>
+        <li><a href="/safc-global/en-us/home/safc-and-you/our-beliefs.html" id="SAFCs Core Beliefs">&raquo; Core Beliefs</a> </li>
+        <li><a href="/safc-global/en-us/home/safc-and-you/our-brands.html" id="Brands of SAFC">&raquo; Our Brands</a> </li>
+        <li><a href="/safc-global/en-us/home/safc-and-you/our-future.html" id="The Future SAFC">&raquo; Our Future</a> </li>
+    </ul>
+    </li>
+    <li>&nbsp;Quality Management Systems
+    <ul class="NoBullet">
+        <li><a href="/safc-global/en-us/home/quality-management-systems.html" id="Quality Management Systems">&raquo; Overview</a> </li>
+        <li><a href="/safc-global/en-us/home/quality-management-systems/iso-certificates.html" id="ISO Certificates">&raquo; ISO Certificates</a> </li>
+        <li><a href="/safc-global/en-us/home/quality-management-systems/quality-systems-overview.html" id="Quality Overview">&raquo; Quality Overview</a> </li>
+        <li><a href="/safc-global/en-us/home/quality-management-systems/quality-organization.html" id="Quality Organization">&raquo; Quality Organization</a> </li>
+        <li><a href="/safc-global/en-us/home/quality-management-systems/quality-sytems.html" id="Quality Systems">&raquo; Quality Systems</a> </li>
+        <li><a href="/safc-global/en-us/home/quality-management-systems/commitment-letter.html" id="Commitment Letter">&raquo; Commitment Letter</a> </li>
+    </ul>
+    </li>
+    <li>&nbsp;Enhanced Quality Program
+    <ul class="NoBullet">
+        <li><a href="/safc-global/en-us/home/eqp.html" id="Enhanced Quality Program">&raquo; Overview</a> </li>
+        <li><a href="/safc-global/en-us/home/eqp/program-overview.html" id="EQP Overview">&raquo; EQP Overview</a> </li>
+        <li><a href="/safc-global/en-us/home/eqp/product-list.html" id="EQP Products">&raquo; EQP Full Product List</a> </li>
+        <li><a href="/safc-global/en-us/home/vaccines/risk-mitigation-partner.html" id="Vaccine EQP">&raquo; EQP Vaccine Product List</a> </li>
+    </ul>
+    </li>
+    <li>&nbsp;Risk Mitigation
+    <ul class="NoBullet">
+        <li><a href="/safc-global/en-us/home/risk-capabilities.html" id="Risk Mitigation">&raquo; Overview</a> </li>
+        <li><a href="/safc-global/en-us/home/risk-capabilities/risk-mitigation.html" id="What is Risk Mitiagation">&raquo; What is Risk Mitiagation</a> </li>
+        <li><a href="/safc-global/en-us/home/risk-capabilities/risk-assessment.html" id="Risk Assesment">&raquo; Risk Assesment</a> </li>
+        <li><a href="/safc-global/en-us/home/risk-capabilities/risk-resources.html" id="Risk Resources">&raquo; Risk Resources</a> </li>
+        <li><a href="/safc-global/en-us/home/risk-capabilities/risk-management-process.html" id="Risk Management Process">&raquo; Process</a> </li>
+    </ul>
+    </li>
+    <li><a href="/safc-global/en-us/home/manufacturing-facilities.html" id="Manufacturing Facilities">&raquo; Manufacturing Facilities</a> </li>
+    <li><a href="/safc-global/en-us/home/press-releases.html" id="News / Public Relations">&raquo; News / Public Relations</a> </li>
+    <li><a href="/safc-global/en-us/home/events-calendar.html" id="Events &amp; Exhibits">&raquo; Events &amp; Exhibits</a> </li>
+    <li><a href="/safc-global/en-us/home/social-media.html" id="SAFC's Social Media">&raquo; SAFC's Social Media</a> </li>
+    <li><a id="Contact SAFC / Inquires" target="_blank" href="http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal">&raquo; Contact SAFC / Inquires</a> </li>
+</ul>
+<ul>&nbsp;</ul>
+    </div>
+    </div>
+    <div class="d2">
+    <div class="heading">Feel Confident</div>
+    <div class="headline image">
+    <div style="POSITION: absolute">
+    <div class="imgBorder" title="Feel Confident.  With complete supply chain services.  Feel It."><a href="/safc-global/en-us/home/questions-inquiries.html" id="/content/safc-global/en-us/home/questions-inquiries"><img id="Confidence. With complete supply chain services.  Feel It." border="0" alt="Feel Confident.  With complete supply chain services.  Feel It." width="310" height="344" src="/etc/medialib/safc/home_page/2010-rebrand/about-safc.Par.0001.Image.310.jpg" /></a></div>
+    </div>
+    <br />
+    <div class="descMI">With complete<br />supply chain<br />services.<br /><a href="/safc-global/en-us/home/safc-and-you.html" id="/content/safc-global/en-us/home/safc-and-you">Feel It</a></div>
+    </div>
+    <span><br /><br /><br /><br /><br /><br /><br /><br /><font color="#ffffff">Questions? Inquiries?</font> <br /><a id="Contact SAFC Global" class="normalred" target="_blank" href="http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal"><font color="#ffffff">Fill out our online form.</font></a><br />&nbsp;<br /></span></div>
+    </div>
+    </div>
+    <!-- END MARKETS --><!-- START SERVICES -->
+    <div class="tbc">
+    <h3 class="dlh">Services<a name="ServicesNAV" HREF=>&nbsp;</a></h3>
+    <div id="tbc0_2" class="tabPanel dlTabP">
+    <div class="d1">
+    <div style="POSITION: absolute">
+    <div class="imgBorder" title="Services">&nbsp;</div>
+    </div>
+    <div class="nav">
+    <ul id="services">
+        <li><a href="/safc-global/en-us/home/services.html" id="Services Overview">&raquo; Services Overview</a> </li>
+        <li>&nbsp;Contract Manufacturing
+        <ul class="NoBullet">
+            <li><a href="/safc-pharma/en-us/home/overview.html" id="/content/safc-pharma/en-us/home/overview">&raquo; Overview</a> </li>
+            <li><a href="/safc-pharma/en-us/home/small-molecule-api.html" id="Small Molecule APIs">&raquo; Small Molecule APIs</a> </li>
+            <li><a href="/safc-pharma/en-us/home/large-molecule-biologics.html" id="Large Molecule Biologics">&raquo; Large Molecule Biologics</a> </li>
+            <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies.html" id="Complex Technologies">&raquo; Complex Technologies</a> </li>
+            <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/highly-potent-api.html" id="High Potency Manufacturing">&raquo; High Potency Manufacturing</a> </li>
+            <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/viral-vectors-vaccines.html" id="Viral Manufacturing">&raquo; Viral Manufacturing</a> </li>
+            <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/bioconjugation.html" id="Bioconjugation">&raquo; Bioconjugation</a> </li>
+            <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/potent-fermentation0.html" id="Bacterial / Fungal Fermentation">&raquo; Bacterial / Fungal Fermentation</a> </li>
+        </ul>
+        </li>
+        <li>&nbsp;Supply Chain Services
+        <ul class="NoBullet">
+            <li><a href="/safc-biosciences/en-us/home/disposables.html" id="Supply Chain Overview">&raquo; Overview</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/pharma-raw-materials/our-offer/packaging-services.html" id="Packaging Servies Overview">&raquo; Packaging Servies Overview</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/pharma-raw-materials/our-offer/sourcing-services.html" id="Sourcing Services">&raquo; Sourcing Services</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances/our-offer/custom-blending-and-packaging.html" id="F&amp;F Blending &amp; Packaging">&raquo; F&amp;F Blending &amp; Packaging</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/our-offer/packaging-services.html" id="Proligo Reagent Packaging">&raquo; Proligo Reagent Packaging</a> </li>
+            <li><a href="/safc-hitech/en-us/home/overview/manufacturing-sites/shipping-handling.html" id="Hitech Shipping &amp; Handling">&raquo; Hitech Shipping &amp; Handling</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/packaging-services.html" id="Diagnostic Packaging">&raquo; Diagnostic Packaging</a> </li>
+            <li><a href="/safc-global/en-us/home/quality-management-systems/audit-services.html" id="Audit Services">&raquo; Audit Services</a> </li>
+        </ul>
+        </li>
+        <li>&nbsp;Analytical Testing / Services
+        <ul class="NoBullet">
+            <li><a id="Analytical Testing Overview" href="/safc-global/en-us/home/analytical-testing-services.html">&raquo; Overview</a> </li>
+            <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/pharmorphix-solid.html" id="Solid State Chemistry">&raquo; Solid State Chemistry</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/pharma-raw-materials/our-offer/services.html" id="Pharma Raw Materials">&raquo; Pharma Raw Materials</a> </li>
+        </ul>
+        </li>
+        <li><a href="/safc-global/en-us/home/custom-cell-engineering-services.html" id="Custom Cell Engineering">&raquo; Custom Cell Engineering</a> </li>
+        <li><a href="/safc-biosciences/en-us/home/services.html" id="Media Development Services">&raquo; Media Development Services</a> </li>
+    </ul>
+    </div>
+    </div>
+    <div class="d2">
+    <div class="heading">Feel Serene</div>
+    <div class="headline image">
+    <div style="POSITION: absolute">
+    <div class="imgBorder" title="Feel Serene.  With full regulatory support.  Feel It."><a href="/safc-global/en-us/home/services.html" id="/content/safc-global/en-us/home/services"><img id="SAFC Services" border="0" alt="Feel Serene.  With full regulatory support.  Feel It." width="310" height="344" src="/etc/medialib/safc/home_page/2010-rebrand/safc-services.Par.0001.Image.310.jpg" /></a></div>
+    </div>
+    <br />
+    <div class="descMI">With full<br />regulatory<br />support.<br /><a href="/safc-global/en-us/home/services.html" id="/content/safc-global/en-us/home/services">Feel It</a></div>
+    </div>
+    <span><br /><br /><br /><br /><br /><br /><br /><br /><font color="#ffffff">Questions? Inquiries?</font> <br /><a id="Contact SAFC Global" class="normalred" target="_blank" href="http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal"><font color="#ffffff">Fill out our online form.</font></a><br />&nbsp;<br /></span></div>
+    </div>
+    </div>
+    <!-- END SERVICES --><!-- START PRODUCTS -->
+    <div class="tbc">
+    <h3 class="dlh">Key Product Groups<a name="ProductsNAV" HREF=>&nbsp;</a></h3>
+    <div id="tbc0_3" class="tabPanel dlTabP">
+    <div class="d1">
+    <div style="POSITION: absolute">
+    <div class="imgBorder" title="Products">&nbsp;</div>
+    </div>
+    <div class="nav">
+    <ul id="products">
+        <li><a href="/safc-global/en-us/home/key-product-groups.html" id="Key Product Group Overview">&raquo; Key Product Group Overview</a> </li>
+        <li>&nbsp;Flavors and Fragrances
+        <ul class="NoBullet">
+            <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances.html" id="Flavors and Fragrances">&raquo; Overview</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances/manufacturing-sites.html" id="Manufacturing Sites">&raquo; Manufacturing Sites</a> </li>
+            <li><a href="/safc-global/en-us/home/eqp/program-overview.html" id="EQP Quality System">&raquo; EQP Quality System</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances/our-offer/certified-organics.html" id="Flavors and Fragrances Product Group">&raquo; F&amp;F Product Group</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances/our-offer/prepackaged-samples.html" id="Flavors and Fragrances Packaging">&raquo; F&amp;F Packaging</a><br /></li>
+            <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances/flavors-fragrances-catalog.html" id="Flavors and Fragrances Catalog">&raquo; F&amp;F Catalog</a> </li>
+        </ul>
+        </li>
+        <li>&nbsp;Amidites
+        <ul class="NoBullet">
+            <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials.html" id="Amidites">&raquo; Overview</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/overview.html" id="Biotechnological Solutions">&raquo; Biotechnological Solutions</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/our-offer.html" id="Amidites Product Group">&raquo; Amidites Product Group</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/our-offer/quality-assurance.html" id="Quality Assurance">&raquo; Quality Assurance</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/our-offer/analytical-services.html" id="Analytical Services">&raquo; Analytical Services</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/our-offer/packaging-services.html" id="Amidites Packaging">&raquo; Packaging</a> </li>
+        </ul>
+        </li>
+        <li>&nbsp;High-purity Organometallics / organics
+        <ul class="NoBullet">
+            <li><a href="/safc-hitech/en-us/home/overview.html" id="Ultra-pure Organics">&raquo; Overview</a> </li>
+            <li><a href="/safc-hitech/en-us/home/silicon-semiconductor.html" id="Silicon Semiconductors">&raquo; Silicon Semiconductors</a> </li>
+            <li><a href="/safc-hitech/en-us/home/compound-semiconductor.html" id="Compound Semiconductors">&raquo; Compound Semiconductors</a> </li>
+            <li><a href="/safc-hitech/en-us/home/performance-materials.html" id="Performance Materials">&raquo; Performance Materials</a> </li>
+            <li><a href="/safc-hitech/en-us/home/overview/products.html" id="Deposition Precursor Products">&raquo; Deposition Precursor Product</a> </li>
+        </ul>
+        </li>
+        <li>&nbsp;Media and Feeds
+        <ul class="NoBullet">
+            <li><a href="/safc-biosciences/en-us/home/media-serum-supplements.html" id="Media and Feeds">&raquo; Overview</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/cell-culture/sera.html" id="Diagnostic Sera">&raquo; Diagnostic Sera</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/cell-culture/media.html" id="Diagnostic Media">&raquo; Diagnostic Media</a> </li>
+            <li><a href="/safc-biosciences/en-us/home/media-serum-supplements/ebx.html" id="EX-CELL EBx Platform">&raquo; EX-CELL EBx Platform</a> </li>
+            <li><a href="/safc-biosciences/en-us/home/media-serum-supplements/media.html" id="Serum Free Media">&raquo; Serum Free Media</a> </li>
+            <li><a href="/safc-biosciences/en-us/home/media-serum-supplements/serum.html" id="Cell Culture Serum">&raquo; Cell Culture Serum</a> </li>
+            <li><a href="/safc-biosciences/en-us/home/media-serum-supplements/supplements.html" id="Cell Culture Supplements">&raquo; Cell Culture Supplements</a> </li>
+        </ul>
+        </li>
+        <li>&nbsp;Disposables
+        <ul class="NoBullet">
+            <li><a href="/safc-biosciences/en-us/home/disposables/disposables-products.html" id="Disposables">&raquo; Overview</a> </li>
+            <li><a href="/safc-biosciences/en-us/home/disposables/disposables-services.html" id="Services">&raquo; Services</a> </li>
+            <li><a href="/safc-biosciences/en-us/home/disposables/disposables-products.html" id="EQP Quality System">&raquo; Product Group</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/cell-culture/disposables.html" id="Single Use Disposables">&raquo; Single Use Disposables</a> </li>
+        </ul>
+        </li>
+        <li>&nbsp;Molecular Diagnostics
+        <ul class="NoBullet">
+            <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/molecular-diagnostics.html" id="Molecular Diagnostics">&raquo; Overview</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/molecular-diagnostics/molecular-raw-materials.html" id="Molecular Raw Materials">&raquo; Molecular Raw Materials</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/molecular-diagnostics/proligo-raw-materials.html" id="Proligo Raw Materials">&raquo; Proligo Raw Materials</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/molecular-diagnostics/specialty-products.html" id="Specialty Molecular Products">&raquo; Specialty Molecular Products</a> </li>
+            <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/molecular-diagnostics/custom-oligo-synthesis.html" id="DNA &amp; RNA Oligonucleotides">&raquo; DNA &amp; RNA Oligonucleotides</a> </li>
+        </ul>
+        </li>
+        <li>&nbsp;Enhanced Quality Products
+        <ul class="NoBullet">
+            <li><a href="/safc-global/en-us/home/eqp/product-list.html" id="EQP Product Group">&raquo; EQP Full Product List</a> </li>
+            <li><a href="/safc-global/en-us/home/vaccines/risk-mitigation-partner.html" id="Vaccine EQP">&raquo; EQP Vaccine Product List</a> </li>
+        </ul>
+        </li>
+        <li><a href="/safc-global/en-us/home/buffers.html" id="Buffers">&raquo; Buffers</a> </li>
+        <li><a href="/safc-pharma/en-us/home/overview.html" id="Active Pharmaceutical Ingredients">&raquo; Active Pharmaceutical Ingredients</a> </li>
+    </ul>
+    <ul>&nbsp;</ul>
+        </div>
+        </div>
+        <div class="d2">
+        <div class="heading"><span style="FONT-SIZE: 95%">Feel Worry Free</span></div>
+        <div class="headline image">
+        <div style="POSITION: absolute">
+        <div class="imgBorder" title="Feel Worry Free.  With the best global resources.  Feel It."><a href="/safc-global/en-us/home/key-product-groups.html" id="/content/safc-global/en-us/home/key-product-groups"><img id="SAFC Product Groups" border="0" alt="Feel Worry Free.  With the best global resources.  Feel It." width="310" height="344" src="/etc/medialib/safc/home_page/2010-rebrand/safc-product-groups.Par.0001.Image.310.jpg" /></a></div>
+        </div>
+        <br />
+        <div class="descMI">With dedicated<br />global resources.<br /><a href="/safc-global/en-us/home/key-product-groups.html" id="/content/safc-global/en-us/home/key-product-groups">Feel It</a></div>
+        </div>
+        <span><br /><br /><br /><br /><br /><br /><br /><br /><br /><font color="#ffffff">Questions? Inquiries?</font> <br /><a id="Contact SAFC Global" class="normalred" target="_blank" href="http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal"><font color="#ffffff">Fill out our online form.</font></a><br />&nbsp;<br /></span></div>
+        </div>
+        </div>
+        <!-- END PRODUCTS --><!-- START INSUSTRIES -->
+        <div class="tbc">
+        <h3 class="dlh">Industries<a name="IndustriesNAV" HREF=>&nbsp;</a></h3>
+        <div id="tbc0_4" class="tabPanel dlTabP">
+        <div class="d1">
+        <div class="nav">
+        <ul id="industries">
+            <li><a href="/safc-global/en-us/home/industries.html" id="Industries Overview">&raquo; Industries Overview</a> </li>
+            <li>&nbsp;Biopharmaceutical
+            <ul class="NoBullet">
+                <li><a href="/safc-biosciences/en-us/home/services.html" id="Biopharmaceutical">&raquo; Introduction</a> </li>
+                <li><a href="/safc-biosciences/en-us/home/overview/introduction.html" id="Overview">&raquo; Overview</a> </li>
+                <li><a href="/safc-biosciences/en-us/home/services.html" id="Capabilities &amp; Services">&raquo; Capabilities &amp; Services</a> </li>
+                <li><a href="/safc-biosciences/en-us/home/media-serum-supplements.html" id="Media &amp; Feeds">&raquo; Media &amp; Feeds</a> </li>
+                <li><a href="/safc-biosciences/en-us/home/downstream-processing.html" id="Processing &amp; Reagents ">&raquo; Processing &amp; Reagents </a></li>
+            </ul>
+            </li>
+            <li>&nbsp;Diagnostics
+            <ul class="NoBullet">
+                <li><a href="/safc-supply-solutions/en-us/home/diagnostics.html" id="Diagnostics">&raquo; Overview</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/product-breadth/biocides-amp-preservatives.html" id="Diagnostic Products">&raquo; Diagnostic Products</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/cell-culture.html" id="Diagnostic Cell Culture">&raquo; Diagnostic Cell Culture</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/molecular-diagnostics.html" id="Molecular Diagnostics">&raquo; Molecular Diagnostics</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/manufacturing-services.html" id="OEM &amp; Contract Manufacturing">&raquo; OEM &amp; Contract Manufacturing</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/analytical-services.html" id="Analytical Services">&raquo; Analytical Services</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/packaging-services.html" id="Diagnoistic Packaging">&raquo; Diagnoistic Packaging</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/quality-assurance.html" id="Diagnoistic Quality">&raquo; Diagnoistic Quality</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/supply-chain-services.html" id="Supply Chain Services">&raquo; Supply Chain Services</a> </li>
+            </ul>
+            </li>
+            <li>&nbsp;Animal Health
+            <ul class="NoBullet">
+                <li><a href="/safc-global/en-us/home/vaccines.html" id="Animal Health">&raquo; Overview</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/manufacturing-steps.html" id="Manufacturing Steps">&raquo; Manufacturing Steps</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/risk-mitigation-partner.html" id="Risk Mitigation">&raquo; Risk Mitigation</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/upstream-products.html" id="Upstream Products">&raquo; Upstream Products</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/downstream-purification.html" id="Downstream Purification">&raquo; Downstream Purification</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/cgmp-adjuvants.html" id="cGMP Adjuvants">&raquo; cGMP Adjuvants</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/viral-vaccine-mfg.html" id="Manufacturing Services">&raquo; Manufacturing Services</a> </li>
+            </ul>
+            </li>
+            <li>&nbsp;High Technology
+            <ul class="NoBullet">
+                <li><a href="/safc-hitech/en-us/home/overview.html" id="High Technology">&raquo; Overview</a> </li>
+                <li><a href="/safc-hitech/en-us/home/silicon-semiconductor.html" id="Silicon Semiconductor">&raquo; Silicon Semiconductor</a> </li>
+                <li><a href="/safc-hitech/en-us/home/compound-semiconductor.html" id="Compound Semiconductor">&raquo; Compound Semiconductor</a> </li>
+                <li><a href="/safc-hitech/en-us/home/performance-materials.html" id="Performance Materials">&raquo; Performance Materials</a> </li>
+                <li><a href="/safc-hitech/en-us/home/overview/products.html" id="Product Group">&raquo; Product Group</a> </li>
+            </ul>
+            </li>
+            <li>&nbsp;Food &amp; Beverage
+            <ul class="NoBullet">
+                <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances.html" id="Food &amp; Beverage">&raquo; Overview</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances/our-offer/certified-organics.html" id="Product Groups">&raquo; Product Groups</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances/our-offer/prepackaged-samples.html" id="Prepackaged Samples">&raquo; Prepackaged Samples</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances/our-offer/redipacks.html" id="Packaging Redi-Pack">&raquo; Packaging Redi-Pack</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/flavors-and-fragrances/flavors-fragrances-catalog.html" id="Catalog">&raquo; Catalog</a> </li>
+            </ul>
+            </li>
+            <li>&nbsp;Oligonucleotides
+            <ul class="NoBullet">
+                <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials.html" id="Nucletic Acid Synthesis">&raquo; Overveiew</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/overview.html" id="Proligo Reagents">&raquo; Proligo Reagents</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/our-offer.html" id="Product Groups">&raquo; Product Groups</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/our-offer/quality-assurance.html" id="Quality Assurnace">&raquo; Quality Assurnace</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/our-offer/analytical-services.html" id="Analytical Services">&raquo; Analytical Services</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/oligo-raw-materials/our-offer/packaging-services.html" id="Packaging &amp; Filling">&raquo; Packaging &amp; Filling</a> </li>
+            </ul>
+            </li>
+            <li>&nbsp;Pharmaceutical
+            <ul class="NoBullet">
+                <li><a href="/safc-global/en-us/home/pharmaceutical.html" id="Pharmaceutical">&raquo; Overview</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/biopharma-raw-materials.html" id="Bio Pharma Capabilites">&raquo; Bio Pharma Capabilites</a> </li>
+                <li><a href="/safc-pharma/en-us/home/large-molecule-biologics.html" id="Large Molecule Biologics">&raquo; Large Molecule Biologics</a> </li>
+                <li><a href="/safc-pharma/en-us/home/small-molecule-api.html" id="Small Molecule API Services">&raquo; Small Molecule API Services</a> </li>
+                <li><a href="/safc-supply-solutions/en-us/home/pharma-raw-materials.html" id="Raw Materials &amp; Advanced Intermediates">&raquo; Raw Materials &amp; Advanced Intermediates</a> </li>
+            </ul>
+            </li>
+            <li>&nbsp;Vaccines
+            <ul class="NoBullet">
+                <li><a href="/safc-global/en-us/home/vaccines.html" id="Vaccines">&raquo; Overveiew</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/manufacturing-steps.html" id="Manufacturing Steps">&raquo; Manufacturing Steps</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/risk-mitigation-partner.html" id="Risk Mitigation">&raquo; Risk Mitigation</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/upstream-products.html" id="Upstream Products">&raquo; Upstream Products</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/downstream-purification.html" id="Analytical Services">&raquo; Downstream Purifiction</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/cgmp-adjuvants.html" id="cGMP Adjuvants">&raquo; cGMP Adjuvants</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines/viral-vaccine-mfg.html" id="cGMP Adjuvants">&raquo; Vaccine Manufacturing</a> </li>
+            </ul>
+            </li>
+        </ul>
+        <ul>&nbsp;</ul>
+            </div>
+            </div>
+            <div class="d2">
+            <div class="heading">Feel Supported</div>
+            <div class="headline image">
+            <div style="POSITION: absolute">
+            <div class="imgBorder" title="Feel Supported.  Wtih a partner who understands you.  Feel It."><a href="/safc-global/en-us/home/safc-and-you.html" id="/content/safc-global/en-us/home/safc-and-you"><img id="Feel Supported.  Wtih a partner who understands your needs.  Feel It." border="0" alt="Feel Supported.  Wtih a partner who understands your needs.  Feel It." width="310" height="344" src="/etc/medialib/safc/home_page/2010-rebrand/safc-industries.Par.0001.Image.310.jpg" /></a></div>
+            </div>
+            <br />
+            <div class="descMI">With a partner<br />who<br />understands<br />your needs.<br /><a href="/safc-global/en-us/home/safc-and-you.html" id="/content/safc-global/en-us/home/safc-and-you">Feel It.</a></div>
+            </div>
+            <span><br /><br /><br /><br /><br /><br /><br /><font color="#ffffff">Questions? Inquiries?</font> <br /><a id="Contact SAFC Global" class="normalred" target="_blank" href="http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal"><font color="#ffffff">Fill out our online form.</font></a><br />&nbsp;<br /></span></div>
+            </div>
+            </div>
+            <!-- END iNDUSTRIES --><!-- START TECHNOLOGIES -->
+            <div class="tbc">
+            <h3 class="dlh">Technologies<a name="TechnologiesNAV" HREF=>&nbsp;</a></h3>
+            <div id="tbc0_5" class="tabPanel dlTabP">
+            <div class="d1">
+            <div class="nav">
+            <ul id="technologies">
+                <li><a href="/safc-global/en-us/home/technologies-and-capabilities.html" id="Technologies / Capabilites Overview">&raquo; Technologies / Capabilites Overview</a> </li>
+                <li>&nbsp;Analytical Services
+                <ul class="NoBullet">
+                    <li><a href="/safc-supply-solutions/en-us/home/pharma-raw-materials/our-offer/services.html" id="Analytical Services">&raquo; Overview</a> </li>
+                    <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/pharmorphix-solid/crystallization-development.html" id="Crystalization Development">&raquo; Crystalization Development</a> </li>
+                    <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/pharmorphix-solid/physico-chemical-properties.html" id="Physico-Chemical">&raquo; Physico-Chemical</a> </li>
+                    <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/pharmorphix-solid/solid-form-modification.html" id="Solid Form Modification">&raquo; Solid Form Modification</a> </li>
+                </ul>
+                </li>
+                <li>&nbsp;Cell Culture Components
+                <ul class="NoBullet">
+                    <li><a href="/safc-biosciences/en-us/home/media-serum-supplements.html" id="Cell Culture Components">&raquo; Overview</a> </li>
+                    <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/cell-culture/sera.html" id="Media - Serum Supplments">&raquo; Media - Serum Supplments</a> </li>
+                    <li><a href="/safc-biosciences/en-us/home/downstream-processing.html" id="Downstream Reagents">&raquo; Downstream Reagents</a> </li>
+                    <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/cell-culture/disposables.html" id="Bioeze Use Disposables">&raquo; Bioeze Use Disposables</a> </li>
+                </ul>
+                </li>
+                <li>&nbsp;Supply Chain Services
+                <ul class="NoBullet">
+                    <li><a href="/safc-biosciences/en-us/home/disposables.html" id="Supply Chain Services">&raquo; Overview</a> </li>
+                    <li><a href="/safc-supply-solutions/en-us/home/pharma-raw-materials/our-offer/packaging-services.html" id="Packaging Services">&raquo; Packaging Services</a> </li>
+                    <li><a href="/safc-supply-solutions/en-us/home/pharma-raw-materials/our-offer/sourcing-services.html" id="Sourcing Services">&raquo; Sourcing Services</a> </li>
+                    <li><a href="/safc-hitech/en-us/home/overview/manufacturing-sites/shipping-handling.html" id="Hitech Shipping">&raquo; Hitech Shipping</a> </li>
+                    <li><a href="/safc-global/en-us/home/quality-management-systems/audit-services.html" id="Audit Services">&raquo; Audit Services</a> </li>
+                </ul>
+                </li>
+                <li>&nbsp;Semiconductors
+                <ul class="NoBullet">
+                    <li><a href="/safc-hitech/en-us/home/overview.html" id="Semiconductors">&raquo; Overview</a> </li>
+                    <li><a href="/safc-hitech/en-us/home/silicon-semiconductor.html" id="Silicon Semiconductor">&raquo; Silicon Semiconductor</a> </li>
+                    <li><a href="/safc-hitech/en-us/home/compound-semiconductor.html" id="Compound Semiconductor">&raquo; Compound Semiconductor</a> </li>
+                    <li><a href="/safc-hitech/en-us/home/performance-materials.html" id="Performance Materials">&raquo; Performance Materials</a> </li>
+                    <li><a href="/safc-hitech/en-us/home/overview/products.html" id="Product Group">&raquo; Product Group</a> </li>
+                </ul>
+                </li>
+                <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/highly-potent-api.html" id="High Potency Manufacturing">&raquo; High Potency Manufacturing</a> </li>
+                <li><a href="/safc-global/en-us/home/custom-cell-engineering-services.html" id="Custom Cell Engineering">&raquo; Custom Cell Engineering</a> </li>
+                <li><a href="/safc-pharma/en-us/home/large-molecule-biologics/complex-technologies/fermentation-technology.html" id="Fermentation Technology">&raquo; Fermentation Technology</a> </li>
+                <li><a href="/safc-pharma/en-us/home/complex-emerging-technologies/bioconjugation.html" id="High Potency Conjugation">&raquo; High Potency Conjugation</a> </li>
+                <li><a href="/safc-global/en-us/home/vaccines.html" id="Viral Manufacturing">&raquo; Viral Manufacturing</a> </li>
+            </ul>
+            <ul>&nbsp;</ul>
+                </div>
+                </div>
+                <div class="d2">
+                <div class="heading">Feel in Control</div>
+                <div class="headline image">
+                <div style="POSITION: absolute">
+                <div class="imgBorder" title="Feel in Control.  With technologies that accelerates your progress.  Feel It."><a href="/safc-global/en-us/home/technologies-and-capabilities.html" id="/content/safc-global/en-us/home/technologies-and-capabilities"><img id="/etc/medialib/safc/global/main4#Par.0001.Image PageUrl(176529)" border="0" alt="Feel in Control.  With technologies that accelerates your progress.  Feel It." width="310" height="344" src="/etc/medialib/safc/home_page/2010-rebrand/safc-techologies.Par.0001.Image.310.jpg" /></a></div>
+                </div>
+                <br />
+                <div class="descMI">With technology<br />that accelerates<br />your process.<br /><a href="/safc-global/en-us/home/technologies-and-capabilities.html" id="/content/safc-global/en-us/home/technologies-and-capabilities">Feel It.</a></div>
+                </div>
+                <span><br /><br /><br /><br /><br /><br /><br /><br /><font color="#ffffff">Questions? Inquiries?</font> <br /><a id="Contact SAFC Global" class="normalred" target="_blank" href="http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal"><font color="#ffffff">Fill out our online form.</font></a><br />&nbsp;<br /></span></div>
+                </div>
+                </div>
+                <!-- END TECHNOLOGIES --><!-- START HITECH -->
+                <div class="tbc">
+                <h3 class="dlh">SAFC Hitech<a name="HitechNAV" HREF=>&nbsp;</a></h3>
+                <div id="tbc0_6" class="tabPanel dlTabP">
+                <div class="d1">
+                <div class="nav">
+                <ul id="hitech">
+                    <li>&nbsp;SAFC Hitech
+                    <ul class="NoBullet">
+                        <li><a href="/safc-hitech/en-us/home/overview.html" id="Hitech">&raquo; Overview</a> </li>
+                        <li><a href="/safc-hitech/en-us/home/overview/inside-hitech.html" id="About Hitech">&raquo; About Hitech</a> </li>
+                        <li><a href="/safc-hitech/en-us/home/overview/quality-safety.html" id="Quality &amp; Safety">&raquo; Quality &amp; Safety</a> </li>
+                        <li><a href="/safc-hitech/en-us/home/overview/manufacturing-sites.html" id="Manufacturing Sites">&raquo; Manufacturing Sites</a> </li>
+                        <li><a href="/safc-hitech/en-us/home/overview/products.html" id="Product Groups">&raquo; Product Groups</a> </li>
+                        <li><a href="/safc-hitech/en-us/home/overview/request-information.html" id="Request Information">&raquo; Request Information</a> </li>
+                        <li><a href="/safc-hitech/en-us/home/contact-us.html" id="Contact SAFC Hitech">&raquo; Contact SAFC Hitech</a> </li>
+                    </ul>
+                    </li>
+                    <li><a href="/safc-hitech/en-us/home/silicon-semiconductor.html" id="Silicon Semiconductor">&raquo; Silicon Semiconductor</a> </li>
+                    <li><a href="/safc-hitech/en-us/home/compound-semiconductor.html" id="Compound Semiconductor">&raquo; Compound Semiconductor</a> </li>
+                    <li><a href="/safc-hitech/en-us/home/performance-materials.html" id="Performance Materials">&raquo; Performance Materials</a> </li>
+                </ul>
+                <ul>&nbsp;</ul>
+                    </div>
+                    </div>
+                    <div class="d2">
+                    <div class="heading">SAFC Hitech</div>
+                    <div class="headline image">
+                    <div style="POSITION: absolute">
+                    <div class="imgBorder" title="Changing the face of materials technology."><a href="/safc-hitech/en-us/home/overview.html" id="/content/safc-hitech/en-us/home/overview"><img id="SAFC Hitech" border="0" alt="Changing the face of materials technology.  Learn more." width="310" height="344" src="/etc/medialib/safc/home_page/2010-rebrand/safc-hitech.Par.0001.Image.310.jpg" /></a></div>
+                    </div>
+                    <br />
+                    <div class="descMI">Changing the<br />face of<br />materials<br />technology.<br /><a href="/safc-hitech/en-us/home/overview.html" id="/content/safc-hitech/en-us/home/overview">Learn more</a></div>
+                    </div>
+                    <span><br /><br /><br /><br /><br /><br /><br /><font color="#ffffff">Questions? Inquiries?</font> <br /><a id="Contact SAFC Global" class="normalred" target="_blank" href="http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal"><font color="#ffffff">Fill out our online form.</font></a><br />&nbsp;<br /></span></div>
+                    </div>
+                    </div>
+                    </div>
+                    </div>
+                    </div>
+                    <table border="0" cellspacing="0" cellpadding="10" width="900" align="center">
+                        <tbody>
+                            <tr>
+                                <td class="normal" colspan="2">
+                                <div style="BACKGROUND-IMAGE: url(/etc/medialib/safc/global/safc-banner-background.Par.0001.Image.420.gif); PADDING-BOTTOM: 5px; PADDING-LEFT: 5px; WIDTH: 410px; PADDING-RIGHT: 5px; COLOR: white; PADDING-TOP: 5px" class="normal"><span style="FONT-SIZE: 12px; FONT-WEIGHT: bold">SAFC</span> &ndash; a trusted manufacturer of specialty chemicals and biologics for life sciences and high technology commerical applications. We provide unique and innovative technologies and services for customers requiring a reliable partner throughout the development and manufacturing process.</div>
+                                </td>
+                                <td valign="top" rowspan="2" align="left">
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tbody>
+                                        <tr>
+                                            <td><style type="text/css">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.anythingSlider		{ width: 450px; height: 300px; position: relative; margin: 0 auto 15px; left:0px;}
+.anythingSlider .wrapper	{ width: 450px; overflow: hidden; height: 300px; margin: 0;padding: 0; position: absolute; top: 0; left: 0px; }
+.anythingSlider .wrapper ul	{ width: 99999px; list-style: none; position: relative;padding: 0; top: 0; left: 0px; background: #eee; margin: 0;}
+.anythingSlider ul li		{ display: block; float: left; padding: 0; height: 300px; width: 450px; margin: 0; position:relative;}
+#start-stop			{ font-size:10px; color: #ffffff; padding: 0; margin:0; width: 40px; text-align: center; position: absolute; right: 8px; top: 285px; }
+#slider a:link 		{ font-size:10px; color: #ffffff; display: inline-block; padding: 0; height: 18px; margin: 0; text-align: center;}
+#slider a:visited 		{ font-size:10px; color: #ffffff; display: inline-block; padding: 0; height: 18px; margin: 0; text-align: center;}
+#slider a:hover		{ font-weight: bold; color: #ffffff; text-decoration: none;}
+#thumbNav		{ position: relative; top: 270px; left: 190px; text-align: center; color: #ffffff;}
+#thumbNav a:link 		{ font-size:10px; color: #ffffff; display: inline-block; padding: 0; padding-right: 5px; height: 18px; margin: 0; text-align: center;}
+#thumbNav a:visited 		{ font-size:10px; color: #ffffff; display: inline-block; padding: 0; padding-right: 5px; height: 18px; margin: 0; text-align: center;}
+#thumbNav a.cur		{ font-weight: bold; padding-right: 5px; }</style><script type="text/javascript" src="/etc/medialib/sigma-aldrich/headers/jquery-easing-1-2.Par.0001.File.tmp/jquery-easing-1-2.js"></script><script type="text/javascript" src="/etc/medialib/sigma-aldrich/headers/jquery-anythingslider.Par.0001.File.tmp/jquery-anythingslider.js"></script><script type="text/javascript">
+        function formatText(index, panel) {
+		  return index + "";
+	    }
+    
+        $(function () {
+        
+            $('.anythingSlider').anythingSlider({
+                easing: "easeInOutExpo",        // Anything other than "linear" or "swing" requires the easing plugin
+                autoPlay: true,                 // This turns off the entire FUNCTIONALY, not just if it starts running or not.
+                delay: 6000,                    // How long between slide transitions in AutoPlay mode
+                startStopped: false,            // If autoPlay is on, this can force it to start stopped
+                animationTime: 800,             // How long the slide transition takes
+                hashTags: true,                 // Should links change the hashtag in the URL?
+                buildNavigation: true,          // If true, builds and list of anchor links to link to each slide
+        	pauseOnHover: false,             // If true, and autoPlay is enabled, the show will pause on hover
+        		startText: "Go",             // Start text
+		        stopText: "Stop",               // Stop text
+		navigationFormatter: formatText       // Details at the top of the file on this use (advanced use)
+            });
+            
+            $("#slide-jump").click(function(){
+                $('.anythingSlider').anythingSlider(6);
+            });
+            
+        });
+</script></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <div id="slider" class="anythingSlider">
+                                <div class="wrapper">
+                                <ul>
+                                    <li><a id="safclive.com" href="http://www.safclive.com/"><img id="/etc/medialib/safc/slider-images/safc-live#Par.0001.Image.jpg" alt="SAFC Live Blog" target="_blank" src="/etc/medialib/safc/slider-images/safc-live.Par.0001.Image.jpg" /></a> </li>
+                                    <li><a href="/safc-supply-solutions/en-us/home/diagnostics.html" id="/content/safc-supply-solutions/en-us/home/diagnostics"><img id="/etc/medialib/safc/slider-images/diagnostics-slider#Par.0001.Image.jpg" alt="Feel it." src="/etc/medialib/safc/slider-images/diagnostics-slider.Par.0001.Image.jpg" /></a> </li>
+                                    <li><a href="/safc-biosciences/en-us/home/services.html" id="/content/safc-biosciences/en-us/home/services"><img id="/etc/medialib/safc/slider-images/biopharmaceutical-sliders#Par.0001.Image.jpg" alt="Feel it." src="/etc/medialib/safc/slider-images/biopharmaceutical-slider.Par.0001.Image.jpg" /></a> </li>
+                                    <li><a href="/safc-supply-solutions/en-us/home/diagnostics/our-offer/manufacturing-services.html" id="/content/safc-supply-solutions/en-us/home/diagnostics/our-offer/manufacturing-services"><img id="/etc/medialib/safc/slider-images/contract-manufacturing-slider#Par.0001.Image.jpg" alt="Feel it." src="/etc/medialib/safc/slider-images/contract-manufacturing-slider.Par.0001.Image.jpg" /></a> </li>
+                                    <li><a href="/safc-hitech/en-us/home/overview.html" id="/content/safc-hitech/en-us/home/overview"><img id="/etc/medialib/safc/slider-images/hitech-eye#Par.0001.Image.jpg" alt="Enabling Technology.  SAFC Hitech" src="/etc/medialib/safc/slider-images/hitech-eye.Par.0001.Image.jpg" /></a> </li>
+                                </ul>
+                                </div>
+                                </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <!-- td valign="top" width="3%">&nbsp;</td -->
+                                <td valign="top" rowspan="2" width="21%">
+                                <div class="eventsnews"><img id="/etc/medialib/safc/global/SAFC_latest_news#Par.0001.Image " title="SAFC Latest News" border="0" alt="SAFC Latest News" width="201" height="35" src="/etc/medialib/safc/global/SAFC_latest_news.Par.0001.Image.201.gif" />
+                                <div id="content"><span class="date"><strong>December 2, 2010 - Press Release</strong></span>&nbsp;<br /><a href="/safc-global/en-us/home/press-releases/2010-press-releases/taiwan-plant-expansion.html" id="/content/safc-global/en-us/home/press-releases/2010-press-releases/taiwan-plant-expansion">SAFC Hitech&reg; Facility Expansion in Taiwan Enhances Global Capacity for High-Brightness LED Manufacturing</a> <br /><br /><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><strong>November 10, 2010 - Press Release</strong></span>&nbsp;<br /><a href="/safc-global/en-us/home/press-releases/2010-press-releases/compozr-zfn-expansion.html" id="/content/safc-global/en-us/home/press-releases/2010-press-releases/compozr-zfn-expansion">SAFC Extends Gene Editing Technology Platform with Readily Available&nbsp;Zinc Finger Nuclease Products and Services</a></span></span></span></span> <br /><br /><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><strong>October 6, 2010 - Press Release</strong></span>&nbsp;<br /><a href="/safc-global/en-us/home/press-releases/2010-press-releases/israel-facility-expansion.html" id="/content/safc-global/en-us/home/press-releases/2010-press-releases/israel-facility-expansion">SAFC Completes Expansion of High-Potentcy Fermentation Capabilities at Israel Site</a></span></span></span></span></span></span></span></span></span></span> <br /><br /><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><strong>October 5, 2010 - Press Release</strong></span>&nbsp;<br /><a href="/safc-global/en-us/home/press-releases/2010-press-releases/mark-cassidy.html" id="/content/safc-global/en-us/home/press-releases/2010-press-releases/mark-cassidy">Mark Cassidy Appointed Vice President of SAFC Contract Manufacturing Services</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span> <br /><br />
+                                <div align="right">&raquo;&nbsp; <a href="/safc-global/en-us/home/press-releases.html">Read more SAFC News</a> </div>
+                                </div>
+                                <div></div>
+                                </div>
+                                </td>
+                                <!--td valign="top" width="3%" rowspan="2">&nbsp;</td -->
+                                <td valign="top" rowspan="2" width="20%" align="left">
+                                <div id="neeContent1"><img id="/etc/medialib/safc/global/SAFC_events_exhibits#Par.0001.Image " title="SAFC Events and Exhibits" border="0" alt="SAFC Events and Exhibits" width="201" height="35" src="/etc/medialib/safc/global/SAFC_events_exhibits.Par.0001.Image.201.gif" />
+                                <div class="eventsnews"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><strong>An SAFC Conference Event</strong></span>&nbsp;<br /><a id="/content/safc-global/en-us/home/events-calendar" target="_blank" href="http://safc.sigmaaldrich.com/g/?MXTOIVU48N=clicksrc:SAFC%20events%20website">Seminar: &quot;Downstream Processing Day &ndash; Liverpool&quot;</a>.<br />January &nbsp;26, 2011<br /></span></span>Liverpool, UK<br /></span></span></span></span><br /><span class="date"><span class="date"><span class="date"><span class="date"><span class="date"><strong>An SAFC Conference Event</strong></span>&nbsp;<br /><a id="218th ECS Meeting" target="_blank" href="http://safc.sigmaaldrich.com/g/?N4F9RQUBVR=clicksrc:SAFC%20events%20website">Seminar:&nbsp;&quot;What to consider in early development biologics&quot;</a>.<br />February 3, 2011<br /></span></span></span></span>Stockholm, Sweden&nbsp;<br /><br />
+                                <div align="right">&raquo;&nbsp; <a href="/safc-global/en-us/home/events-calendar.html" title="Read about more SAFC events and exhibits." id="/content/safc-global/en-us/home/events-calendar">Find more SAFC Events &amp; Exhibits</a> </div>
+                                </div>
+                                </div>
+                                </td>
+                                <!--td valign="top" align="left" width="3%" rowspan="2">&nbsp;</td> -->
+                            </tr>
+                        </tbody>
+                    </table>
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+	     
+
+
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+ 
+
+
+
+
+	
+	
+
+	
+	
+
+	
+
+<style type="text/css">
+	.footer {
+		MARGIN-LEFT: AUTO; MARGIN-RIGHT: AUTO; PADDING-RIGHT: 10px; PADDING-BOTTOM: 10px; COLOR: #9c9c9c; PADDING-TOP: 10px; BACKGROUND-COLOR: #26292e; TEXT-ALIGN: right
+	}
+	.footer A {
+		COLOR: #9c9c9c; TEXT-DECORATION: none
+	}
+	.footer P {
+		COLOR: #9c9c9c; TEXT-DECORATION: none
+	}
+	.footer A:visited {
+		COLOR: #9c9c9c; TEXT-DECORATION: none
+	}
+	.footer A:hover {
+		COLOR: #ffffff; BORDER-BOTTOM: #ffffff 1px dotted; TEXT-DECORATION: none
+	}
+	.footer A:active {
+		COLOR: #ffffff; BORDER-BOTTOM: #ffffff 1px dotted; TEXT-DECORATION: none
+	}
+</style>
+
+<div class="footer">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div align="center">
+	
+			<p class="footer">&copy; 2011 SAFC -- Reproduction forbidden without permission.<br />SAFC brand products are sold exclusively through <SCRIPT>var TempHost=location.host;document.write("<a href=\"javascript:OpenWin('/sigma-aldrich/home.html','height=500,width=800,scrollbars=yes,menubar=1,resizable=1,toolbar=1,status=1')\">Sigma-Aldrich, Inc</a> <br /><a id=\"http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal\" target=\"_blank\" href=\"http://safc.sigmaaldrich.com/g/?C7U8RLUE54=clicksrc:safcglobal\">Contact SAFC</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; <a id=\"/content/safc-global/en-us/home/trademark\" href=\"http://"+TempHost+"/safc-global/en-us/home/trademark.html\">Trademark Acknowledgements</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; <a id=\"/content/safc-global/en-us/home/terms-and-conditions\" href=\"http://"+TempHost+"/safc-global/en-us/home/terms-and-conditions.html\">Terms and Conditions</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; <a id=\"/content/safc-global/en-us/home/privacy-statement\" href=\"http://"+TempHost+"/safc-global/en-us/home/privacy-statement.html\">Privacy Statement</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; <a target=_blank id=\"/content//site-level/career-opportunites\" href=\"http://"+TempHost+"/site-level/career-opportunites.html\">Careers</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; <a id=\"/content/safc-global/en-us/home/help\" href=\"http://"+TempHost+"/safc-global/en-us/home/help.html\">Help</a>");</SCRIPT></p><table border="0" cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td height="35" valign="bottom" width="50%" align="right"><a target="_blank" href="http://twitter.com/safcglobal"><img id="/etc/medialib/sigma-aldrich/social/twitter-25x25#Par.0001.Image " border="0" alt="Follow us on Twitter!" width="25" height="25" src="/etc/medialib/sigma-aldrich/social/twitter-25x25.Par.0001.Image.25.gif" /></a>&nbsp;&nbsp;<a target="_blank" href="http://www.facebook.com/SAFC.Global?ref=ts"><img id="/etc/medialib/sigma-aldrich/social/fb-25x25#Par.0001.Image " border="0" alt="Join us on Facebook!" width="25" height="25" src="/etc/medialib/sigma-aldrich/social/fb-25x25.Par.0001.Image.25.gif" /></a>&nbsp;&nbsp;<a target="_blank" href="http://www.linkedin.com/groups?home=&amp;gid=2756992&amp;trk=anet_ug_hm"><img id="/etc/medialib/sigma-aldrich/social/linkedin-25x25#Par.0001.Image " border="0" alt="Join us on LinkedIn!" width="25" height="25" src="/etc/medialib/sigma-aldrich/social/linkedin-25x25.Par.0001.Image.25.gif" /></a>&nbsp;&nbsp;<a target="_blank" href="http://www.youtube.com/user/safcglobal"><img id="/etc/medialib/sigma-aldrich/social/youtube-25x25#Par.0001.Image " border="0" alt="Watch our videos on YouTube!" width="25" height="25" src="/etc/medialib/sigma-aldrich/social/youtube-25x25.Par.0001.Image.25.gif" /></a>&nbsp; <img id="/etc/medialib/sigma-aldrich/social/safc-live-25x25#Par.0001.Image " alt="" width="0" height="0" src="/etc/medialib/sigma-aldrich/social/safc-live-25x25.Par.0001.Image.gif" /><a target="_blank" href="http://safclive.com"><img id="/etc/medialib/sigma-aldrich/social/safc-live-25x25#Par.0001.Image " border="0" alt="Share your voice on SAFCLive" width="25" height="25" src="/etc/medialib/sigma-aldrich/social/safc-live-25x25.Par.0001.Image.gif" /></a></td><td valign="bottom" width="50%" align="right"><a href="/sigma-aldrich/home.html"><img id="/etc/medialib/sigma-aldrich/headers/endeca-search-and/sigma-aldrich-logo#Par.0001.Image.gif /content/sigma-aldrich/home" border="0" alt="" width="158" height="12" src="/etc/medialib/sigma-aldrich/headers/endeca-search-and/sigma-aldrich-logo.Par.0001.Image.gif" /></a></td></tr></tbody></table><p>&nbsp;</p><script type="text/javascript">var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));</script><script type="text/javascript">var pageTracker = _gat._getTracker("UA-3400356-1");pageTracker._initData();pageTracker._trackPageview();</script>
+	
+</div>
+
+</div>
+	
+
+
+        <SCRIPT type=text/javascript>try{collapseTabs()}catch(e){}</SCRIPT>
+     </DIV>
+</DIV>
+
+
+
+</div>
+	
+	
+	
+
+
+
+ 
+
+
+	
+	
+
+ 
+
+
+
+	
+		
+</body>
+<!-- total page load time = 340 milliseconds -->
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,1 @@
+<link rel="stylesheet" type="text/css" href="default.css" /><script language='JavaScript' type='text/javascript'>window.location='login.php?relayURL=control_panel.php';</script><a href='login.php?relayURL=control_panel.php'>click here</a>redirection

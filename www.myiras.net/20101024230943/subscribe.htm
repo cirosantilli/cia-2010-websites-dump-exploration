@@ -1,0 +1,226 @@
+<html>
+<head>
+<META HTTP-EQUIV="pragma" CONTENT="no-cache">   
+<META HTTP-EQUIV="Cache-Control" CONTENT="no-cache,must-revalidate">   
+<META HTTP-EQUIV="expires" CONTENT="-1">
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<title>MyIARs.net- Subscribe</title>
+<link href="css/css.css" rel="stylesheet" type="text/css">
+<style type="text/css">
+<!--
+body,td,th {
+	font-size: 11px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+body {
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	background-color: #ffffff;
+}
+.SectionHdr {	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #333333; FONT-FAMILY: arial, helvetica, ms sans serif, sans-serif
+}
+.defaultSM {
+	FONT-SIZE: 10px;
+	COLOR: #000000;
+	FONT-FAMILY: arial, helvetica, "ms sans serif", sans-serif;
+	line-height: 20px;
+}
+
+.servertype {padding-left:30px;}
+.style8 {color: #0000FF}
+-->
+</style>
+<script language="javaScript">
+	function mycheck(){
+	if(form2.uName.value==""){
+		alert("Please input userID.");form2.uName.focus();return;}
+	if(form2.uName.value.length<=7){
+		alert("Please input userID at least 8 characters in length.");form2.uName.focus();return;}
+	if(form2.uPwd1.value==""){
+		alert("Please input password.");form2.uPwd1.focus();return;}
+	if(form2.uPwd1.value.length<=7){
+		alert("Please input password at least 8 characters in length.");form2.uPwd1.focus();return;}
+	if(form2.uPwd2.value==""){
+		alert("Please confirm password.");form2.uPwd2.focus();return;}
+	if(form2.uPwd1.value!=form2.uPwd2.value){
+		alert("Two Passwords do not agree. Please re-enter password.");
+		form2.uPwd1.value="";form2.uPwd2.value="";form2.uPwd1.focus();return;}
+		
+		var temp=document.getElementsByName("uServerType");
+	for (i=0;i<temp.length;i++){
+	if(temp[i].checked)
+	{
+		document.form2.uServerType.value=temp[i].value;
+	}
+	}
+	form2.submit();
+	}
+</script>
+</head>
+<body>
+<table width="780" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td bgcolor="#FFFFFF"><!-- Page Head Start -->
+		<table width="778" border="0" align="center" cellpadding="0" cellspacing="0">
+		  <tr>
+			<td><iframe src="pgtop.htm" width="100%" height="83" frameborder="0" scrolling="no"></iframe></td>
+		  </tr>
+		</table>
+      <!-- Page Head End -->
+      <table width="778" height="30" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" valign="bottom" bgcolor="#06334A"><table height="30" border="0" align="center" cellpadding="0" cellspacing="0">
+        <tr>
+          <td height="28"><a href="index.jsp"><img src="images/menu/new1_1.gif" alt="" width="96" height="28" border="0" id="muImages1"></a></td>
+          <td height="28"><a href="subscribe.htm"><img src="images/menu/new2_2.gif" alt="" width="96" height="28" border="0" id="muImages2"></a></td>
+          <td height="28"><a href="strategy.jsp"><img src="images/menu/new3_1.gif" alt="" width="95" height="28" border="0" id="muImages3"></a></td>
+          <td height="28"><a href="performance.jsp"><img src="images/menu/new4_1.gif" alt="" width="95" height="28" border="0" id="muImages4"></a></td>
+          <td height="28"><a href="faq.jsp"><img src="images/menu/new5_1.gif" alt="" width="96" height="28" border="0" id="muImages5"></a></td>
+          <td height="28"><a href="ser.jsp"><img src="images/menu/new6_1.gif" alt="" width="95" height="28" border="0" id="muImages6"></a></td>
+          <td height="28"><a href="contact_us.jsp"><img src="images/menu/new7_1.gif" alt="" width="95" height="28" border="0" id="muImages7"></a></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+      <!--Page Login Form Start-->
+      <table width="778" border="0" cellspacing="0" cellpadding="0" align ="center">
+        <tr>
+          <td height ="10" valign="top" background="images/userTitleLine.gif"  ></td>
+        </tr>
+      </table>
+      <!--Page Login Form End -->
+      <!--Page Content Start -->
+      <table width="778" border="0" align="center" cellpadding="0" cellspacing="0">
+        <tr>
+          <td  style="color:#FF0000" align="center">&nbsp;</td>
+        </tr>
+        <tr>
+          <td colspan="2"><TABLE width=730 border=0 align="center" cellPadding=5 cellSpacing=0>
+              <!--DWLayoutTable-->
+              <TBODY>
+              <FORM  action="MemberSubscribe"  method="post" autocomplete="Off" name="form2">
+                <INPUT type=hidden value=ad8b42b719 
+  name=flowid>
+                <INPUT type=hidden value=loginregister name=fromflowstage>
+                <TR>
+                  <TD width="223" height="25" align=right class=SectionHdr>Login Information</TD>
+                  <TD colspan="2"><BR></TD>
+                </TR>
+                <TR>
+                  <TD height="25" align=right valign="top"><SPAN style="COLOR: #cc0000">*</SPAN><SPAN 
+      style="COLOR: #000000">User ID: </SPAN></TD>
+                  <TD colspan="2" align="left"><INPUT maxLength="100" id="uName"
+      name="uName">
+                    &nbsp;&nbsp;
+                    <input type="Button" value="cheeck userID" onClick="chkuser();" class="button" name="Button" style="width: 120px;
+">
+                    <script language="JavaScript">
+  <!--
+  function chkuser()
+  {
+  var uname;
+  uname=form2.uName.value;
+	if (uname=="") 
+	{
+		alert("Please input userID");
+		form2.uName.focus();
+		return false;
+	}else if(uname.length<8){
+		alert("Please input userID at least 8 characters in length.");
+		form2.uName.focus();
+		return false;
+	}else{
+	var hPage = (document.body.clientHeight)/2-100;
+	var wPage = (document.body.clientWidth)/2-150;
+	//window.open("/CheckUser?searchid=" + uname ,"","myirasCheck","height=50,width=200,top=0,left=0,toolbar=no,menubar=no,scrollbars=no,resizable=no,location=no,status=no");//one line ;
+	window.open("checkusername.jsp?searchid=" + uname ,'','width=300,height=200,top='+hPage+',left='+wPage);
+	//window.open("dialog/fullscreen.htm?style="+config.StyleName, 'FullScreen'+sLinkFieldName, 'toolbar=no,location=no,directories=no,status=yes,menubar=no,scrollbars=yes,resizable=yes,fullscreen=yes');
+	}
+  }
+  //-->
+</script>
+                    <br>
+                    <SPAN 
+      class=defaultSM>&nbsp;&nbsp;&nbsp;&nbsp;User ID at least 8 characters in 
+                      length</SPAN></TD>
+                </TR>
+                <TR>
+                  <TD height="25" align=right valign="top"><SPAN style="COLOR: #cc0000">*</SPAN><SPAN 
+      style="COLOR: #000000">Password: </SPAN></TD>
+                  <TD colspan="2" align="left"><INPUT type=password maxLength=30 
+      name=uPwd1>
+                    &nbsp;&nbsp;<SPAN 
+      class=defaultSM><br>
+                      &nbsp;&nbsp;&nbsp;&nbsp;                    Password at least 8 characters in 
+                      length</SPAN></TD>
+                </TR>
+                <TR>
+                  <TD height="25" align=right valign="top"><SPAN style="COLOR: #cc0000">*</SPAN><SPAN 
+      style="COLOR: #000000">Re-type Password: </SPAN></TD>
+                  <TD colspan="2" align="left"><INPUT type=password maxLength=30 
+      name=uPwd2></TD>
+                </TR>
+                
+                <TR>
+                  <TD height="11" colSpan=2 align=right><HR align=right width=700 color=#cccccc noShade SIZE=1>                  </TD>
+                </TR>
+                <TR>
+                  <TD height="116" colspan="2" valign="top"><TABLE bgcolor="#FFFFFF" cellpadding="0" cellspacing="0" width="100%">
+                      <!--DWLayoutTable-->
+                      <TR>
+                        <TD height="27"  valign="top" class=SectionHdr colspan="2" style="padding-left:100px;">Payment Plan: </TD>
+                      </TR>
+                      <TR>
+                        <TD width="465" height="80"><TABLE width="304" align="center" style="border:#CCC 1PX solid">
+                            <TR>
+                              <TD width="304" height="30" class="servertype"><input type=radio value="1" name=uServerType checked="yes" class="InputNoBorder">
+                                &nbsp; &nbsp;One Month Trial&nbsp;&nbsp;$49.95 </TD>
+                            </TR>
+                            <TR>
+                              <TD height="30"  class="servertype"><input type=radio value="12" name=uServerType class="InputNoBorder">
+                                &nbsp; &nbsp;Annual Service &nbsp;$480.00
+                                </INPUT></TD>
+                            </TR>
+                        </TABLE></TD>
+                        <TD width="253"  align=right valign="bottom"><img  width="100%"src="images/horizontal_solution_PPeCheck.gif" /></TD>
+                      <tr>
+                        <td ><table width="304" border="0" align="center" cellpadding="5" cellspacing="5"><tr>
+                          <td style="padding-left:16px;line-height:20px;"><p><strong>One Month Special Trial</strong>: This offer allows you to try our service for a month for $49.95. It will be converted into annual service automatically afer the trial  if you do not cancel it during trial period.</p>
+                            <p><strong>Annual Service</strong>: Start using our service for 12 months now for only $480.00. </p></td>
+                          </tr>
+                        </table>
+                        </td>
+                        <td valign="top" style="padding-left:8px;"><p><br>
+                        Paypal is our official secure payment processing center.</p>
+                          <p>If you not have a Paypal account, you can also pay our service by a<span class="porttextnormalred"> personal check</span>. Please send an e-mail to <span class="style8"> jshaw@myIRAs.net </span> for the details. </p>
+                          <p>If you have any problems or questions of using our service, please also send us an -email to the above e-mail address</p>                        </td>
+                      <tr>
+                    </TABLE></TD>
+                </TR>
+                <TR>
+                  <TD height="11" colSpan=2 align=right><HR align=right width=700 color=#cccccc noShade SIZE=1>                  </TD>
+                </TR>
+                <TR>
+                  <TD height="36"></TD>
+                  <TD width="487" align="center" valign="top"><INPUT style="BORDER-LEFT-COLOR: #b7b7b7; BACKGROUND: #06334A; BORDER-BOTTOM-COLOR: #b7b7b7; COLOR: white; BORDER-TOP-STYLE: outset; BORDER-TOP-COLOR: #b7b7b7; BORDER-RIGHT-STYLE: outset; BORDER-LEFT-STYLE: outset; BORDER-RIGHT-COLOR: #b7b7b7; BORDER-BOTTOM-STYLE: outset;" onClick="mycheck()" type=button alt=Continue value=" Continue " border=0 name=button></TD>
+                </TR>
+              </FORM>
+            </table>
+            <br>
+            <br>
+      </table>
+      <!--Page Content End -->
+      <!--Page Bottom Start -->
+      <table width="778" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><iframe width="100%" height="60" frameborder="0" scrolling="no" src="pgbottom.htm"></iframe></td>
+        </tr>
+      </table>
+      <!--Page Bottom End -->
+    </td>
+  </tr>
+</table>
+</body>
+</html>

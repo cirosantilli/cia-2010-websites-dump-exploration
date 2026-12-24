@@ -1,0 +1,696 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>青岛经济技术开发区工委宣传部</title>
+<link href="style/style.css" rel="stylesheet" type="text/css" />
+<script language="javascript">
+function show(j){
+	for(var i=1;i<4;i++){	
+			if(i==j){
+				document.getElementById("linktit"+i).className = 'show';
+				document.getElementById("link"+i).style.display = '';
+				document.getElementById("a"+i).className = 'blue';
+			}else{
+				document.getElementById("linktit"+i).className = 'noshow';
+				document.getElementById("link"+i).style.display = 'none';
+				document.getElementById("a"+i).className = 'gay';
+			}
+	}
+}
+</script>
+</head>
+
+<body>
+<div id="wk">
+<div id="wrap">
+  <script language="javascript">
+function isValid()
+{
+if(document.getElementById("keyTxt").value=="")
+  {
+    alert("请输入搜索关键字！");
+	document.getElementById("keyTxt").focus();
+	return false;
+  }
+}
+</script>
+<div id="top">
+    <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="999" height="169">
+      <param name="movie" value="images/top_banner.swf" />
+      <param name="quality" value="high" />
+      <embed src="images/top_banner.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="999" height="169"></embed>
+    </object>
+  </div>
+<div id="dh">
+    <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0">
+	  <tr>
+		<td>
+		 <div id="dh_bj"><a href="index.php">首&nbsp;&nbsp;&nbsp;页</a></div>
+		 <div id="dh_bj"><a href="zwgk.php">政务公开</a></div>
+		 <div id="dh_bj"><a href="xcdt.php">宣传动态</a></div>
+		 <div id="dh_bj"><a href="llyd.php">理论园地</a></div>
+		 <div id="dh_bj"><a href="wmfhd.php">文明凤凰岛</a></div>
+		 <div id="dh_bj"><a href="ztgz.php">专题关注</a></div>
+		 <div id="dh_bj"><a href="sxsd.php">四德四心</a></div>
+		 <div id="dh_bj"><a href="/wma/index.php" target="_blank" title="第二届中国武术职业联赛">WMA</a></div>
+		 <div id="dh_bj"><a href="http://www.iener.com.cn/jfh3/" target="_blank">中国凤凰岛网站</a></div>
+	    </td>
+	  </tr>
+	</table>
+  </div>
+<div id="time">
+     <table width="100%" height="34" border="0" cellpadding="0" cellspacing="0">
+       <tr>
+         <td width="50%"><div style="height:34px; float:left; line-height:34px; overflow:hidden;">&nbsp;&nbsp;&nbsp;今天是：<span id="localtime"></span></div>
+          <div style=" float:left; overflow:hidden;"><iframe src="http://m.weather.com.cn/m/pn7/weather.htm " width="260" height="20" marginwidth="0" marginheight="0" hspace="0" vspace="" frameborder="0" allowtransparency="true" scrolling="no" style=" margin-top:6px;"></iframe></div></td>
+         <td width="33%" valign="middle"><form id="form1" name="form1" method="post" action="search.php">
+           <table width="100%" border="0" cellspacing="0" cellpadding="0">
+             <tr>
+               <td width="6%" align="left" valign="middle"><img src="images/index_08.gif" width="19" height="21" /></td>
+               <td width="21%" align="left" valign="middle">站内搜索：</td>
+               <td width="48%" align="left" valign="middle"><input name="keyTxt" id="keyTxt" type="text" size="20" /></td>
+               <td width="25%" align="left" valign="middle"><input type="submit" name="submit" id="submit" onclick="return isValid();" class="btn_submit" value=""></td>
+             </tr>
+           </table>
+         </form>         </td>
+         <td width="17%" align="right"><img src="images/index_11.gif" width="11" height="10" />&nbsp;<a href="javascript:" onclick="var strHref=window.location.href;this.style.behavior='url(#default#homepage)';this.setHomePage('http://www.huangdaonews.com');"  
+style="CURSOR: hand">设为首页</a>&nbsp;&nbsp;&nbsp;<img src="images/gif-0128.gif" width="10" height="9" />&nbsp;<a href="javascript:" onClick=window.external.addFavorite('http://www.huangdaonews.com','青岛经济技术开发区工委宣传部') target="_self" title="青岛经济技术开发区工委宣传部">收藏本站</a>&nbsp;&nbsp;</td>
+       </tr>
+     </table>
+   </div>
+   <script type="text/javascript">
+function showLocale(objD)
+{
+	var str,colorhead,colorfoot;
+	var yy = objD.getYear();
+	if(yy<1900) yy = yy+1900;
+	var MM = objD.getMonth()+1;
+	if(MM<10) MM = '0' + MM;
+	var dd = objD.getDate();
+	if(dd<10) dd = '0' + dd;
+	var hh = objD.getHours();
+	if(hh<10) hh = '0' + hh;
+	var mm = objD.getMinutes();
+	if(mm<10) mm = '0' + mm;
+	var ss = objD.getSeconds();
+	if(ss<10) ss = '0' + ss;
+	var ww = objD.getDay();
+	if  ( ww==0 )  colorhead="<font color=\"#FF0000\">";
+	if  ( ww > 0 && ww < 6 )  colorhead="<font color=\"#373737\">";
+	if  ( ww==6 )  colorhead="<font color=\"#008000\">";
+	if  (ww==0)  ww="星期日";
+	if  (ww==1)  ww="星期一";
+	if  (ww==2)  ww="星期二";
+	if  (ww==3)  ww="星期三";
+	if  (ww==4)  ww="星期四";
+	if  (ww==5)  ww="星期五";
+	if  (ww==6)  ww="星期六";
+	colorfoot="</font>"
+	str = colorhead + yy + "-" + MM + "-" + dd + " " + hh + ":" + mm + ":" + ss + "  " + ww + colorfoot;
+	return(str);
+}
+function tick()
+{
+	var today;
+	today = new Date();
+	document.getElementById("localtime").innerHTML = showLocale(today);
+	window.setTimeout("tick()", 1000);
+}
+tick();
+</script>  
+  <div id="main">
+   <div id="main_top">
+    <div id="main_t_l">
+	  <div id="dbdk">
+	    <div id="dbdk_t"></div>
+		<div id="dbdk_m">
+		<table width="86%" height="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+		  <tr>
+			<td><a href="http://paper.people.com.cn/rmrb/html/2008-12/08/node_1922.htm" target="_blank"><img src="images/index_43.gif" width="176" height="34" border="0" /></a></td>
+		  </tr>
+		  <tr>
+			<td><a href="http://www.gmw.cn/01gmrb/2008-12/08/default.htm" target="_blank"><img src="images/index_50.gif" width="176" height="34" border="0" /></a></td>
+		  </tr>
+		  <tr>
+			<td><a href="http://paper.ce.cn/jjrb/html/2008-12/08/node_2.htm" target="_blank"><img src="images/index_51.gif" width="176" height="34" border="0" /></a></td>
+		  </tr>
+		  <tr>
+			<td><a href="http://epaper.jfdaily.com/jfdaily/html/2008-12/08/node_2.htm" target="_blank"><img src="images/index_56.gif" width="176" height="34" border="0" /></a></td>
+		  </tr>
+		  <tr>
+			<td><a href="http://whb.news365.com.cn/" target="_blank"><img src="images/index_61.gif" width="176" height="34" border="0" /></a></td>
+		  </tr>
+		  <tr>
+			<td><a href="http://www.jfdaily.com/zbsh/" target="_blank"><img src="images/index_63.gif" width="176" height="34" border="0" /></a></td>
+		  </tr>
+		</table>
+		</div>
+		<div id="dbdk_d"></div>
+	  </div>	  <div id="button" style="margin-bottom:5px;">
+	    <div id="button_1"><a href="bzxx.php"><img src="images/button_01.gif" border="0" /></a></div>
+		<div id="button_1"><a href="yjzq.php"><img src="images/button_02.gif" border="0" /></a></div>
+		<div id="button_1"><a href="tsjb.php"><img src="images/button_03.gif" border="0" /></a></div>
+	  </div>	</div> 
+	<div id="zwgk">
+	  <div id="zwgk_title">
+	    <div id="zwgk_bt"><img src="images/index_27.gif" /></div>
+		<div id="zwgk_r"><a href="zwgk.php"><img src="images/index_31.gif" border="0" style="margin-top:6px;"></a></div>
+	  </div>
+	  <div id="new_top">
+	    <div id="news_pic"><a href="zwgk-detail.php?id=252"><img src="control/FileUpload/upfile/101203100704gg6ys837urfm.jpg" width="160px" height="145px" /></a></div>
+		<div id="news_nr">
+		  <div id="news_d_t"><a href="zwgk-detail.php?id=252">我区召开青岛凤凰岛·2010WMA组委会工作会议</a></div>
+		  <div id="news_wz">&nbsp;&nbsp;&nbsp;&nbsp;11月30日上午，工委副书记苟训林在世贸海悦大酒店主持召开青岛凤凰岛&middot;2010WMA（中国武术职业联赛）组委会工作会议。
+
+&nbsp;&nbsp;&nbsp; 会议明确了组委会各工作组、各责任单位的职责和任务，并对下一步工作提出要求。苟训林在讲话时指出，各责任单位要按照会议要求，立即成立相应工作组织，制定本单位的具体工作计划，各司其职，各...</div>
+		</div>
+	  </div>
+	  <div id="news_footer">
+	    <div id="news_f_nr">
+		  <table width="100%" height="98%" border="0" cellpadding="0" cellspacing="0">
+		               <tr>
+              <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="4%" align="center">&#8226;</td>
+                  <td width="82%"><div class="clip" style="width:420px;"><a href="zwgk-detail.php?id=836" title="青岛西海岸出口加工区召开迎新春茶话会">青岛西海岸出口加工区召开迎新春茶话会</a></div></td>
+                  <td width="14%">2011-01-24</td>
+                </tr>
+              </table></td>
+            </tr>
+			            <tr>
+              <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="4%" align="center">&#8226;</td>
+                  <td width="82%"><div class="clip" style="width:420px;"><a href="zwgk-detail.php?id=835" title="苟训林走访慰问区政协老领导">苟训林走访慰问区政协老领导</a></div></td>
+                  <td width="14%">2011-01-24</td>
+                </tr>
+              </table></td>
+            </tr>
+			            <tr>
+              <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="4%" align="center">&#8226;</td>
+                  <td width="82%"><div class="clip" style="width:420px;"><a href="zwgk-detail.php?id=834" title="苟训林走访慰问挂钩帮扶社区">苟训林走访慰问挂钩帮扶社区</a></div></td>
+                  <td width="14%">2011-01-24</td>
+                </tr>
+              </table></td>
+            </tr>
+			            <tr>
+              <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="4%" align="center">&#8226;</td>
+                  <td width="82%"><div class="clip" style="width:420px;"><a href="zwgk-detail.php?id=833" title="欢快的歌声警营飞">欢快的歌声警营飞</a></div></td>
+                  <td width="14%">2011-01-24</td>
+                </tr>
+              </table></td>
+            </tr>
+			            <tr>
+              <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="4%" align="center">&#8226;</td>
+                  <td width="82%"><div class="clip" style="width:420px;"><a href="zwgk-detail.php?id=827" title="黄岛环保分局开展2010年环境统计年报工作(两篇)">黄岛环保分局开展2010年环境统计年报工作(两篇)</a></div></td>
+                  <td width="14%">2011-01-21</td>
+                </tr>
+              </table></td>
+            </tr>
+			            <tr>
+              <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="4%" align="center">&#8226;</td>
+                  <td width="82%"><div class="clip" style="width:420px;"><a href="zwgk-detail.php?id=825" title="政协青岛市黄岛区第七届委员会第四次会议胜利闭幕">政协青岛市黄岛区第七届委员会第四次会议胜利闭幕</a></div></td>
+                  <td width="14%">2011-01-21</td>
+                </tr>
+              </table></td>
+            </tr>
+			            <tr>
+              <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="4%" align="center">&#8226;</td>
+                  <td width="82%"><div class="clip" style="width:420px;"><a href="zwgk-detail.php?id=824" title="科瑞特再度扩资进军农业装备制造业">科瑞特再度扩资进军农业装备制造业</a></div></td>
+                  <td width="14%">2011-01-21</td>
+                </tr>
+              </table></td>
+            </tr>
+			            <tr>
+              <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="4%" align="center">&#8226;</td>
+                  <td width="82%"><div class="clip" style="width:420px;"><a href="zwgk-detail.php?id=823" title="黄岛区综合交通规划征求人大代表政协委员意见">黄岛区综合交通规划征求人大代表政协委员意见</a></div></td>
+                  <td width="14%">2011-01-21</td>
+                </tr>
+              </table></td>
+            </tr>
+			            <tr>
+              <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td width="4%" align="center">&#8226;</td>
+                  <td width="82%"><div class="clip" style="width:420px;"><a href="zwgk-detail.php?id=822" title="政协青岛市黄岛区七届四次会议举行选举大会">政协青岛市黄岛区七届四次会议举行选举大会</a></div></td>
+                  <td width="14%">2011-01-21</td>
+                </tr>
+              </table></td>
+            </tr>
+			          </table>
+		</div>
+	  </div>
+	</div>
+	<div id="main_t_r">
+	  <div id="ztgz_t"><img src="images/index_24.gif" border="0" usemap="#Map" />
+<map name="Map" id="Map"><area shape="rect" coords="152,15,198,36" href="ztgz.php" />
+</map></div>
+       <div id="ztgz_m">
+	     <table width="84%" height="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+           <tr>
+             <td><a href="zt.php?sid=11"><img src="images/index_49.gif" width="171" height="88" border="0" title="深入学习科学发展观" /></a></td>
+           </tr>
+           <tr>
+             <td><a href="zt.php?sid=14"><img src="images/index_57.gif" width="171" height="88" border="0" /></a></td>
+           </tr>
+           <tr>
+             <td><a href="zt.php?sid=15"><img src="images/index_68.gif" width="171" height="88" border="0" /></a></td>
+           </tr>
+           <tr>
+             <td><a href="zt.php?sid=16"><img src="images/index_78.gif" width="171" height="88" border="0" /></a></td>
+           </tr>
+         </table>
+	   </div>
+	   <div id="ztgz_d"></div>
+	</div>
+   </div>
+   <div id="pic" ><img src="images/index_35.jpg" /></div>
+   <div id="main_m">
+     <div id="main_m_l">
+	   <div id="video">
+  <div id="video_t"><img src="images/index_79.gif" border="0" usemap="#Map1" />
+<map name="Map1" id="Map1"><area shape="rect" coords="150,18,189,33" href="video.php" />
+</map></div>
+	   <div id="video_m">
+	     <table width="90%" border="0" align="center" cellpadding="0" cellspacing="0">
+			           <tr>
+             <td><table width="100%" height="24" border="0" cellpadding="0" cellspacing="0">
+               <tr>
+                 <td width="9%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                 <td width="91%"><a href="video-detail.php?id=221" title="第12届金凤凰奖颁奖典礼">第12届金凤凰奖颁奖典礼</a>&nbsp;<img src="images/ico_3.jpg" width="16" height="10" /></td>
+               </tr>
+             </table></td>
+           </tr>
+		             <tr>
+             <td><table width="100%" height="24" border="0" cellpadding="0" cellspacing="0">
+               <tr>
+                 <td width="9%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                 <td width="91%"><a href="video-detail.php?id=72" title="第10届国际儿童电影节">第10届国际儿童电影节</a>&nbsp;<img src="images/ico_3.jpg" width="16" height="10" /></td>
+               </tr>
+             </table></td>
+           </tr>
+		           </table>
+	   </div>
+	   <div id="video_d"></div>
+</div>	  <div id="fwdh">
+	   <div id="fwdh_t"><img src="images/index_115.gif" /></div>
+	   <div id="fwdh_m">
+<table width="90%" height="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+           <tr>
+             <td align="center"><a href="http://www.qda.gov.cn/Get/gzfw/bmfw/bmdh/index.htm" target="_blank"><img src="images/ny_34.gif" width="88" height="22" border="0" /></a></td>
+             <td align="center"><a href="http://www.qda.gov.cn/Get/gzfw/bmfw/gjcx/index.htm" target="_blank"><img src="images/ny_36.gif" width="88" height="22" border="0" /></a></td>
+           </tr>
+           <tr>
+             <td align="center"><a href="http://www.qda.gov.cn/Get/bjsswsb/jtcx/cxcxxx/index.htm" target="_blank"><img src="images/ny_39.gif" width="88" height="22" border="0" /></a></td>
+             <td align="center"><a href="http://www.qdhcz.net/listmain.asp?dip=menu03" target="_blank"><img src="images/ny_40.gif" width="88" height="22" border="0" /></a></td>
+           </tr>
+           <tr>
+             <td align="center"><a href="http://qdqx.qingdao.gov.cn/yb/tqyb.aspx" target="_blank"><img src="images/ny_43.gif" width="88" height="22" border="0" /></a></td>
+             <td align="center"><a href="http://www.qishi.com/" target="_blank"><img src="images/ny_44.gif" width="88" height="22" border="0" /></a></td>
+           </tr>
+         </table>
+	   </div>
+	   <div id="fwdh_d"></div>
+	 </div>	 </div>
+	 <div id="main_m_r">
+	   <div id="xcdt">
+	     <div id="xcdt_t">
+	       <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0">
+             <tr>
+               <td width="18%"><img src="images/index_92.gif" width="104" height="25" /></td>
+               <td width="82%" align="right"><a href="xcdt.php"><img src="images/index_31.gif" border="0" style="margin-top:6px;" /></a>&nbsp;&nbsp;&nbsp;</td>
+             </tr>
+           </table>
+	     </div>
+		 <div id="xcdt_d">
+		   <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0">
+		                <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="xcdt-detail.php?id=840" title="残疾人工作又谱新篇章">残疾人工作又谱新篇章</a></td>
+                   <td width="20%" class="date">2011-01-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="xcdt-detail.php?id=810" title="我区2010年城市基础设施配套费征收额大幅增长">我区2010年城市基础设施配套费征收额大幅增长</a></td>
+                   <td width="20%" class="date">2011-01-19</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="xcdt-detail.php?id=809" title="我区城维费支出创历年最高">我区城维费支出创历年最高</a></td>
+                   <td width="20%" class="date">2011-01-19</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="xcdt-detail.php?id=804" title="2010年度中国新闻摄影“金镜头”优秀作品评选在我区举行">2010年度中国新闻摄影“金镜头”优秀作品评选在我区举行</a></td>
+                   <td width="20%" class="date">2011-01-19</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="xcdt-detail.php?id=803" title="我区2011年春运工作正式启动">我区2011年春运工作正式启动</a></td>
+                   <td width="20%" class="date">2011-01-19</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="xcdt-detail.php?id=793" title="2010年我区六大产业集群保持快速发展势头">2010年我区六大产业集群保持快速发展势头</a></td>
+                   <td width="20%" class="date">2011-01-18</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="xcdt-detail.php?id=792" title="2010年我区外资企业发展呈现四个特点">2010年我区外资企业发展呈现四个特点</a></td>
+                   <td width="20%" class="date">2011-01-18</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="xcdt-detail.php?id=791" title="市建委来我区检查可再生能源建筑应用工作">市建委来我区检查可再生能源建筑应用工作</a></td>
+                   <td width="20%" class="date">2011-01-18</td>
+                 </tr>
+               </table></td>
+             </tr>
+			            </table>
+		 </div>
+	   </div>
+	   <div id="kxfzg">
+	    <div id="kxfzg_t">
+	       <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0">
+             <tr>
+               <td width="18%"><img src="images/index_96.gif" width="104" height="25" /></td>
+               <td width="82%" align="right"><a href="kxfzg.php"><img src="images/index_31.gif" style="margin-top:6px;" /></a>&nbsp;&nbsp;&nbsp;</td>
+             </tr>
+           </table>
+	     </div>
+		 <div id="kxfzg_d">
+		   <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0">
+		 		                <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="kxfzg-detail.php?id=230" title="习近平：从基层实际出发精心谋划第三批学习实践活动">习近平：从基层实际出发精心谋划第三批学习实践活动</a></td>
+                   <td width="20%" class="date">2010-11-29</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="kxfzg-detail.php?id=229" title="习近平：第二批单位要不满足现状 不因循守旧">习近平：第二批单位要不满足现状 不因循守旧</a></td>
+                   <td width="20%" class="date">2010-11-29</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="kxfzg-detail.php?id=218" title="胡锦涛：努力把贯彻落实科学发展观提高到新水平">胡锦涛：努力把贯彻落实科学发展观提高到新水平</a></td>
+                   <td width="20%" class="date">2010-11-25</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="kxfzg-detail.php?id=209" title="习近平：要在影响和制约科学发展的突出问题上下功夫">习近平：要在影响和制约科学发展的突出问题上下功夫</a></td>
+                   <td width="20%" class="date">2010-11-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="kxfzg-detail.php?id=208" title="温家宝：实现更长时间、更高水平、更好质量的发展">温家宝：实现更长时间、更高水平、更好质量的发展</a></td>
+                   <td width="20%" class="date">2010-11-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="kxfzg-detail.php?id=207" title="胡锦涛：管党治党任务比过去任何时候都更为繁重">胡锦涛：管党治党任务比过去任何时候都更为繁重</a></td>
+                   <td width="20%" class="date">2010-11-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="kxfzg-detail.php?id=203" title="李忠杰：如何提高学习水平">李忠杰：如何提高学习水平</a></td>
+                   <td width="20%" class="date">2010-11-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="kxfzg-detail.php?id=202" title="杨胜群：中国共产党是重视学习和善于学习的政党">杨胜群：中国共产党是重视学习和善于学习的政党</a></td>
+                   <td width="20%" class="date">2010-11-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			           </table>
+		 </div>
+	   </div>
+	   <div id="mtjj">
+	    <div id="mtjj_t">
+	       <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0">
+             <tr>
+               <td width="18%"><img src="images/index_106.gif" width="104" height="25" /></td>
+               <td width="82%" align="right"><a href="mtjj.php"><img src="images/index_31.gif" border="0" style="margin-top:6px;" /></a>&nbsp;&nbsp;&nbsp;</td>
+             </tr>
+           </table>
+	     </div>
+		 <div id="mtjj_d">
+		   <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0">
+		 		 		                <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="mtjj-detail.php?id=693" title="辛安街道办2010年办事处级财政收入突破亿元">辛安街道办2010年办事处级财政收入突破亿元</a></td>
+                   <td width="20%" class="date">2011-01-10</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="mtjj-detail.php?id=692" title="1月6日 金农网：黄岛区“情系三农”畜牧科技行活动成效显著">1月6日 金农网：黄岛区“情系三农”畜牧科技行活动成效显著</a></td>
+                   <td width="20%" class="date">2011-01-10</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="mtjj-detail.php?id=671" title="1月6日《大众日报》：山东通用航空产业园落户青岛开发区">1月6日《大众日报》：山东通用航空产业园落户青岛开发区</a></td>
+                   <td width="20%" class="date">2011-01-07</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="mtjj-detail.php?id=664" title="1月6日 大众网—齐鲁晚报：山东工业30强县出炉 青岛黄岛夺头名">1月6日 大众网—齐鲁晚报：山东工业30强县出炉 青岛黄岛夺头名</a></td>
+                   <td width="20%" class="date">2011-01-06</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="mtjj-detail.php?id=663" title="1月5日 人民政协网：青岛市黄岛区将“农转非”纳入养老保险范围">1月5日 人民政协网：青岛市黄岛区将“农转非”纳入养老保险范围</a></td>
+                   <td width="20%" class="date">2011-01-06</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="mtjj-detail.php?id=651" title="12月5日《青岛日报》：开发区组织工作重心下移见成效">12月5日《青岛日报》：开发区组织工作重心下移见成效</a></td>
+                   <td width="20%" class="date">2011-01-05</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="mtjj-detail.php?id=605" title="12月31日《青岛财经日报》：开发区将建省通用航空产业园 发展直升机产业">12月31日《青岛财经日报》：开发区将建省通用航空产业园 发展直升机产业</a></td>
+                   <td width="20%" class="date">2010-12-31</td>
+                 </tr>
+               </table></td>
+             </tr>
+			              <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="mtjj-detail.php?id=604" title="12月30日：党组织和党员有诺必践">12月30日：党组织和党员有诺必践</a></td>
+                   <td width="20%" class="date">2010-12-31</td>
+                 </tr>
+               </table></td>
+             </tr>
+			            </table>
+		 </div>
+	   </div>
+	   <div id="wmdw">
+	    <div id="wmdw_t">
+	       <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0">
+             <tr>
+               <td width="18%"><img src="images/index_108.gif" width="104" height="25" /></td>
+               <td width="82%" align="right"><a href="wmdw.php"><img src="images/index_31.gif" border="0" style="margin-top:6px;" /></a>&nbsp;&nbsp;&nbsp;</td>
+             </tr>
+           </table>
+	     </div>
+		 <div id="wmdw_d">
+		   <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0">
+		 	             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="wmdw-detail.php?id=842" title="区文体中心开展送春联、送年画进社区活动">区文体中心开展送春联、送年画进社区活动</a></td>
+                   <td width="20%" class="date">2011-01-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="wmdw-detail.php?id=841" title="区质监分局开展春节期间食品安全检查">区质监分局开展春节期间食品安全检查</a></td>
+                   <td width="20%" class="date">2011-01-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="wmdw-detail.php?id=839" title="工商分局干部职工踊跃为患病同事献爱心">工商分局干部职工踊跃为患病同事献爱心</a></td>
+                   <td width="20%" class="date">2011-01-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="wmdw-detail.php?id=838" title="黄岛法院工作报告获得人大代表高度评价并全票通过">黄岛法院工作报告获得人大代表高度评价并全票通过</a></td>
+                   <td width="20%" class="date">2011-01-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="wmdw-detail.php?id=837" title="区安康敬老院院长宋娜获“全国孝亲敬老之星”称号">区安康敬老院院长宋娜获“全国孝亲敬老之星”称号</a></td>
+                   <td width="20%" class="date">2011-01-24</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="wmdw-detail.php?id=829" title="我区召开疏港交通物流企业座谈会">我区召开疏港交通物流企业座谈会</a></td>
+                   <td width="20%" class="date">2011-01-21</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="wmdw-detail.php?id=828" title="工委党校多措并举扎实推进创先争优活动">工委党校多措并举扎实推进创先争优活动</a></td>
+                   <td width="20%" class="date">2011-01-21</td>
+                 </tr>
+               </table></td>
+             </tr>
+			             <tr height="25px">
+               <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                 <tr>
+                   <td width="5%" align="center"><img src="images/dot.gif" width="4" height="6" /></td>
+                   <td width="75%"><a href="wmdw-detail.php?id=826" title="区妇联创先争优工作实现“五个好”">区妇联创先争优工作实现“五个好”</a></td>
+                   <td width="20%" class="date">2011-01-21</td>
+                 </tr>
+               </table></td>
+             </tr>
+			           </table>
+		 </div>
+	   </div>
+	 </div>
+   </div>
+  <div id="link">
+    <div id="link_tit">
+	<ul>
+	 <li id="linktit1" class="show" style="margin-left:0px;"><img src="images/gif-0056.gif" />&nbsp;<a href="javascript:" id="a1" onmouseover="show('1')" class="blue">政府部门网站</a></li>
+	 <li id="linktit2" class="noshow"><img src="images/gif-0056.gif" />&nbsp;<a href="javascript:" id="a2" onmouseover="show('2')">街道办事处网站</a></li>
+	 <li id="linktit3" class="noshow"><img src="images/gif-0056.gif" />&nbsp;<a href="javascript:" id="a3" onmouseover="show('3')">公共服务网站</a></li>
+	</ul>
+	</div>
+	<div id="link_cont">
+	  <div id="link1" class="links"><a href="http://www.qda.gov.cn/" target="_blank">青岛开发区政务网</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://renda.qda.gov.cn/" target="_blank">黄岛区人大</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://zhengxie.qda.gov.cn/" target="_blank">黄岛区政协 </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;纪工委（监察局）&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.qwepz.gov.cn/" target="_blank">西海岸出口加工管委会</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;工委管委办公室&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 组织部&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;统战部&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br />
+	    政法委（司法局）&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://qzjggw.qda.gov.cn/" target="_blank">&nbsp;区直机关工委</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://fayuan.qda.gov.cn/" target="_blank">法院</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.hd.qdjcy.gov.cn/" target="_blank">&nbsp;检察院&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;发展改革局</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.stats-qd.gov.cn/qdhdtj/index/index.asp" target="_blank">统计局</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.hd.qdedu.net/index.aspx" target="_blank">教育体育局</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.qwepz.gov.cn/" target="_blank">出口加工管理局</a></div>
+	  <div id="link2" class="links" style="display:none">长江路街道办事处&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;黄岛街道办事处 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;薛家岛街道办事处&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;辛安街道办事处&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;灵珠山街道办事处&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;红石崖街道办事处</div>
+	  <div id="link3" class="links" style="display:none">国税局 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.qdds.net/n1093/n249188/n249431/index.html"> 地税分局</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;黄岛海关&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 黄岛供电部&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.huanghaicollege.com/" target="_blank">青岛黄海职业学院</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;邮政局&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 银监局黄岛监督办&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;盐务管理处&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;人民银行&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.qtech.edu.cn/" target="_blank">青岛理工大学</a><br /><a href="http://www.sdust.edu.cn/" target="_blank">山东科技大学</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.upc.edu.cn/" target="_blank">中国石油大学</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.qtc.edu.cn/" target="_blank">青岛职业技术学院</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.qdgw.com/" target="_blank">青岛港湾职业技术学院</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.binhaicollege.com/" target="_blank">青岛滨海学院</a></div>
+	</div>
+  </div>
+  </div>
+  <div id="footer"><br />
+    Copyright © 2010&nbsp;&nbsp; 凤凰岛&nbsp;&nbsp; Inc. All rights reserved.  &nbsp;&nbsp;鲁ICP备01000005号<br />
+  青岛经济技术开发区工委宣传部<div style="display:none"></div></div></div>
+</div>
+</body>
+</html>

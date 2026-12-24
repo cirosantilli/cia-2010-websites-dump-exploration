@@ -1,0 +1,629 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<link rel='stylesheet' class='component' type='text/css' href='/spicecorner/a4j_3_2_0-SNAPSHOTorg/richfaces/renderkit/html/css/basic_classes.xcss/DATB/eAHrvMB4AgAFYgIj.faces' /><link rel='stylesheet' class='component' type='text/css' href='/spicecorner/a4j_3_2_0-SNAPSHOTorg/richfaces/renderkit/html/css/extended_classes.xcss/DATB/eAHrvMB4AgAFYgIj.faces' /><script type='text/javascript' src='/spicecorner/a4j_3_2_0-SNAPSHOTorg.ajax4jsf.javascript.AjaxScript.faces'></script><meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>SpiceCorner</title>
+<link href="../css/main.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+<table width="1000" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="1000" height="280" align="center" valign="middle">
+	<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<link href="../css/main.css" rel="stylesheet" type="text/css" /></head>
+
+
+
+<form id="header:main1" name="header:main1" method="post" action="/spicecorner/common/welcome.faces" enctype="application/x-www-form-urlencoded" onkeypress="if (event.keyCode == 13) {javascript:submitForm(); return false;}; return true;">
+<input type="hidden" name="header:main1" value="header:main1" />
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td valign="top" background="../images/top.jpg"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="50%" align="left" valign="top"><img src="../images/logo.jpg" width="500" height="76" hspace="10" /></td>
+            <td width="50%" align="left" valign="middle"><table width="100%" height="20" border="0" align="right" cellpadding="0" cellspacing="0" class="top">
+              <tr>
+             
+                <td align="right" valign="top">
+               Shopping Cart <!--: 
+                   0
+                 
+                
+                Item(s)  -->
+                Total : $
+                0.0 
+                
+
+                 &nbsp;&nbsp; </td>
+              </tr>
+              <tr>
+                <td valign="top">&nbsp;</td>
+              </tr>
+              <tr>
+                <td valign="top">&nbsp;</td>
+              </tr>
+              <tr>
+                <td align="right" valign="middle">
+                <b> 
+               		
+<script type="text/javascript" language="Javascript">function dpf(f) {var adp = f.adp;if (adp != null) {for (var i = 0;i < adp.length;i++) {f.removeChild(adp[i]);}}};function apf(f, pvp) {var adp = new Array();f.adp = adp;var ps = pvp.split(',');for (var i = 0,ii = 0;i < ps.length;i++,ii++) {var p = document.createElement("input");p.type = "hidden";p.name = ps[i];p.value = ps[i + 1];f.appendChild(p);adp[ii] = p;i += 1;}};function jsfcljs(f, pvp, t) {apf(f, pvp);if (t) {f.target = t;}f.submit();dpf(f);};</script>
+<a id="header:main1:EditDetails" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['header:main1'],'header:main1:EditDetails,header:main1:EditDetails','');}return false" class="txtMainMenuHyperlink">Edit Profile</a></b>&nbsp;
+                
+                
+                <b><a id="header:main1:ViewCart" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['header:main1'],'header:main1:ViewCart,header:main1:ViewCart','');}return false" class="txtMainMenuHyperlink">View Cart</a></b>
+                
+               &nbsp;<b> 
+               		<script type="text/javascript">
+
+	function oamSetHiddenInput(formname, name, value)
+	{
+		var form = document.forms[formname];
+		if(typeof form.elements[name]=='undefined')
+		{
+			var newInput = document.createElement('input');
+			newInput.setAttribute('type','hidden');
+			newInput.setAttribute('name',name);
+			newInput.setAttribute('value',value);
+			form.appendChild(newInput);
+		}
+		else
+		{
+			form.elements[name].value=value;
+		}
+		
+	}
+	
+	
+	function oamClearHiddenInput(formname, name, value)
+	{
+		var form = document.forms[formname];
+		if(typeof form.elements[name]!='undefined')
+		{
+			form.elements[name].value=null;
+		}
+		
+	}
+	
+	function oamSubmitForm(formName, linkId, target, params)
+	{
+		
+		var clearFn = 'clearFormHiddenParams_'+formName.replace(/-/g, '\$:').replace(/:/g,'_');
+		if(typeof eval('window.'+clearFn)!='undefined')
+		{
+			eval('window.'+clearFn+'(formName)');
+		}
+		
+		var oldTarget = '';
+		if((typeof target!='undefined') && target != null)
+		{
+			oldTarget=document.forms[formName].target;
+			document.forms[formName].target=target;
+		}
+		if((typeof params!='undefined') && params != null)
+		{
+			for(var i=0; i<params.length; i++)
+			{
+				oamSetHiddenInput(formName,params[i][0], params[i][1]);
+			}
+			
+		}
+		
+		oamSetHiddenInput(formName,formName +':'+'_idcl',linkId);
+		
+		if(document.forms[formName].onsubmit)
+		{
+			var result=document.forms[formName].onsubmit();
+			if((typeof result=='undefined')||result)
+			{
+				document.forms[formName].submit();
+			}
+			
+		}
+		else 
+		{
+			document.forms[formName].submit();
+		}
+		if(oldTarget==null) oldTarget='';
+		document.forms[formName].target=oldTarget;
+		if((typeof params!='undefined') && params != null)
+		{
+			for(var i=0; i<params.length; i++)
+			{
+				oamClearHiddenInput(formName,params[i][0], params[i][1]);
+			}
+			
+		}
+		
+		oamClearHiddenInput(formName,formName +':'+'_idcl',linkId);return false;
+	}
+	
+</script><a href="#" onclick="return oamSubmitForm('header:main1','header:main1:ContactUs');" id="header:main1:ContactUs" class="txtMainMenuHyperlink">Contact Us </a></b></td>
+              </tr>
+              
+            </table></td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td valign="top"><img src="../images/top-banner.jpg" width="1000" height="152" /></td>
+      </tr>
+      <tr>
+        <td height="49" align="left" valign="middle" background="../images/banner_link.jpg" class="top"><table width="100%" border="0" align="left" cellpadding="0" cellspacing="5">
+          <tr>
+            <td width="10%" align="left" valign="top">
+            	<a id="header:main1:homelink" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['header:main1'],'header:main1:homelink,header:main1:homelink','');}return false" class="txtMainMenuHyperlinkMain">Home</a></td>	
+			<td width="16%" align="left" valign="top">
+				<a id="header:main1:schedulelink" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['header:main1'],'header:main1:schedulelink,header:main1:schedulelink','');}return false" class="txtMainMenuHyperlinkMain">Delivery Schedule</a></td>
+            <td width="50%" align="left" valign="top">
+            
+            	
+                <a id="header:main1:link" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['header:main1'],'header:main1:link,header:main1:link','');}return false" class="txtMainMenuHyperlinkMain">Sign In</a><a id="header:main1:link2" href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['header:main1'],'header:main1:link2,header:main1:link2','');}return false" class="txtMainMenuHyperlinkMain"></a></td>
+			<td width="24%" valign="top" align="right">
+				<strong>Search </strong>              
+			
+              		<input type="text" name="header:main1:j_id_jsp_1045496614_18pc2" size="20" /></td>
+            <td width="3%" valign="top" align="left">
+				<a href="#" onclick="return oamSubmitForm('header:main1','submitSearch');" id="submitSearch"><img src="../images/go.jpg" class="button1" /></a></td>
+            
+			
+           
+            
+          </tr>
+        </table></td>
+      </tr>
+    </table>
+ <input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id493" />
+</form><script type="text/javascript" language="javascript">
+<!--
+function submitForm(){
+	document.getElementById('submitSearch').onclick();
+	return false;
+}
+
+
+//-->
+</script>
+
+
+</td>
+  </tr>
+  <tr>
+  	<td align="left" valign="top">
+  	 <table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="995" align="center" valign="top" style="padding:10px;">
+        <link rel="stylesheet" href="../utils/main.css" type="text/css">
+<body>
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="225" align="center" valign="top">
+          <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<link rel="stylesheet" href="../utils/style.css" type="text/css">
+
+
+<form id="body:leftMenu:main2" name="body:leftMenu:main2" method="post" action="/spicecorner/common/welcome.faces" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="body:leftMenu:main2" value="body:leftMenu:main2" />
+<table border="0" cellpadding="0" cellspacing="0" rules="all" width="225">
+<thead>
+<tr><th colspan="1" scope="colgroup"><img src="../images/red.jpg" height="33" width="225" /></th></tr>
+</thead>
+<tbody>
+<tr>
+<td><table id="body:leftMenu:main2:productCatList" class="table2" cellpadding="2" cellspacing="3" width="100%">
+<tbody>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:0:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:0:j_id_jsp_2118932948_5pc4,categoryId,14','');}return false" class="txtTable1Row">Fresh Fruits &amp; Vegetables</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:1:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:1:j_id_jsp_2118932948_5pc4,categoryId,25','');}return false" class="txtTable1Row">Frozen Appetizers &amp; Vegetables</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:2:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:2:j_id_jsp_2118932948_5pc4,categoryId,30','');}return false" class="txtTable1Row">Frozen Naans &amp; Meals</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:3:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:3:j_id_jsp_2118932948_5pc4,categoryId,31','');}return false" class="txtTable1Row">Pickles &amp; Chutneys</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:4:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:4:j_id_jsp_2118932948_5pc4,categoryId,32','');}return false" class="txtTable1Row">Sauces &amp; Gravy Mixes</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:5:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:5:j_id_jsp_2118932948_5pc4,categoryId,33','');}return false" class="txtTable1Row">Dals (Lentils)</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:6:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:6:j_id_jsp_2118932948_5pc4,categoryId,34','');}return false" class="txtTable1Row">Wheat Flours</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:7:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:7:j_id_jsp_2118932948_5pc4,categoryId,35','');}return false" class="txtTable1Row">Rice</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:8:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:8:j_id_jsp_2118932948_5pc4,categoryId,36','');}return false" class="txtTable1Row">Ghee &amp; Cooking Oils</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:9:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:9:j_id_jsp_2118932948_5pc4,categoryId,37','');}return false" class="txtTable1Row">Gud (Jaggery) &amp; Rewdi</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:10:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:10:j_id_jsp_2118932948_5pc4,categoryId,38','');}return false" class="txtTable1Row">Snacks &amp; Sweets</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:11:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:11:j_id_jsp_2118932948_5pc4,categoryId,39','');}return false" class="txtTable1Row">Jams &amp; Jelly</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:12:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:12:j_id_jsp_2118932948_5pc4,categoryId,40','');}return false" class="txtTable1Row">Mukhwas (Mouth Freshners)</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:13:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:13:j_id_jsp_2118932948_5pc4,categoryId,41','');}return false" class="txtTable1Row">Maggi (Noodles) and Soups</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:14:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:14:j_id_jsp_2118932948_5pc4,categoryId,42','');}return false" class="txtTable1Row">Beverages</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:15:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:15:j_id_jsp_2118932948_5pc4,categoryId,43','');}return false" class="txtTable1Row">Canned Foods</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:16:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:16:j_id_jsp_2118932948_5pc4,categoryId,44','');}return false" class="txtTable1Row">Dairy Foods (Paneer, Milk, Eggs etc)</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:17:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:17:j_id_jsp_2118932948_5pc4,categoryId,45','');}return false" class="txtTable1Row">Instant Mixes (Gits, MTR etc)</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:18:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:18:j_id_jsp_2118932948_5pc4,categoryId,46','');}return false" class="txtTable1Row">Ready to Eat</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:19:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:19:j_id_jsp_2118932948_5pc4,categoryId,47','');}return false" class="txtTable1Row">Papad &amp; Waffers</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:20:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:20:j_id_jsp_2118932948_5pc4,categoryId,48','');}return false" class="txtTable1Row">Masalas</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:21:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:21:j_id_jsp_2118932948_5pc4,categoryId,49','');}return false" class="txtTable1Row">Flours (Rava/Sooji) &amp; Poha</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:22:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:22:j_id_jsp_2118932948_5pc4,categoryId,50','');}return false" class="txtTable1Row">Tea, Coffee, &amp; Milk Pwds</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:23:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:23:j_id_jsp_2118932948_5pc4,categoryId,51','');}return false" class="txtTable1Row">Spices</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:24:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:24:j_id_jsp_2118932948_5pc4,categoryId,52','');}return false" class="txtTable1Row">Cookies &amp; Chikkis</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:25:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:25:j_id_jsp_2118932948_5pc4,categoryId,53','');}return false" class="txtTable1Row">Waters &amp; Food Colors</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:26:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:26:j_id_jsp_2118932948_5pc4,categoryId,54','');}return false" class="txtTable1Row">Dry Fruits &amp; Nuts</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:27:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:27:j_id_jsp_2118932948_5pc4,categoryId,55','');}return false" class="txtTable1Row">Pooja Items</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:28:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:28:j_id_jsp_2118932948_5pc4,categoryId,56','');}return false" class="txtTable1Row">Health &amp; Beauty</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:29:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:29:j_id_jsp_2118932948_5pc4,categoryId,57','');}return false" class="txtTable1Row">Incense (Agarbati/Dhoop)</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:30:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:30:j_id_jsp_2118932948_5pc4,categoryId,59','');}return false" class="txtTable1Row">Fresh Chapatis</a></td>
+</tr>
+<tr class="odd1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:31:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:31:j_id_jsp_2118932948_5pc4,categoryId,60','');}return false" class="txtTable1Row">Fresh Sweets  **NEW</a></td>
+</tr>
+<tr class="even1">
+<td><a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:leftMenu:main2'],'body:leftMenu:main2:productCatList:32:j_id_jsp_2118932948_5pc4,body:leftMenu:main2:productCatList:32:j_id_jsp_2118932948_5pc4,categoryId,61','');}return false" class="txtTable1Row">Student Special</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id493" />
+</form></td>
+       
+      
+	   <td width="773" align="center" valign="top" style="padding:10px;">          
+			
+<form id="body:mainForm" name="body:mainForm" method="post" action="/spicecorner/common/welcome.faces" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="body:mainForm" value="body:mainForm" />
+<table width="71%" border="0" align="center" cellpadding="0" cellspacing="0">
+			  <tr>
+			    <td valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+			      <tr>
+			        <td align="center" valign="middle">
+			        	<a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:mainForm'],'body:mainForm:j_id_jsp_1708903739_2pc3,body:mainForm:j_id_jsp_1708903739_2pc3','');}return false"><img src="../images/freehd.jpg" height="146" width="194" class="button1" /></a></td>
+			        <td align="center" valign="middle">
+			        	<a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:mainForm'],'body:mainForm:j_id_jsp_1708903739_4pc3,body:mainForm:j_id_jsp_1708903739_4pc3','');}return false"><img src="../images/latestarrvals.jpg" height="143" width="185" class="button1" /></a></td>
+			        <td align="center" valign="middle">
+			        	<a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:mainForm'],'body:mainForm:j_id_jsp_1708903739_6pc3,body:mainForm:j_id_jsp_1708903739_6pc3,categoryId,2','');}return false"><img src="../images/collegeStudents.jpg" height="138" width="182" class="button1" /></a></td>
+			      </tr>
+			    </table></td>
+			  </tr>
+			  <tr>
+			    <td valign="top">&nbsp;</td>
+			  </tr>
+			   <tr>
+			    <td valign="top"><span id="body:mainForm:errorMsg1"></span>&nbsp;
+			    <span id="body:mainForm:errorMsg"></span></td>
+			  </tr>
+			  <tr>
+			  	<td colspan="2" valign="top" ><p>
+                <font style="font-size:29px;color:red;font-weight:bold;"> <I> HAPPY DIWALI </I> </font> TO ALL. <br />
+                  <br />
+                <a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:mainForm'],'body:mainForm:j_id_jsp_1708903739_11pc3,body:mainForm:j_id_jsp_1708903739_11pc3,categoryId,60','');}return false">CLICK HERE </a>
+                TO ORDER DIWALI SWEETS<br />
+                  <br />
+                
+                OR CALL US AT (781) 769-4600 
+
+              
+            
+              </td>
+              
+			  </tr>
+			  <tr>
+			    <td valign="top"><table width="95%" border="0" align="center" cellpadding="0" cellspacing="0">
+			      <tr>
+			        <td width="8" valign="top" ></td>
+			        <td valign="top" style="background-image:url(../images/body_mid.jpg);" align="left">
+			        
+			        
+			        <table width="100%" border="0" cellspacing="0" cellpadding="0" >
+			          <tr>
+			            <td height="38" class="name" bgcolor="#AA9262" align="center">Vegetables</td>
+			          </tr>
+			          <tr>
+			            <td class="mid">&nbsp;
+			                  <table border="0" cellpadding="1" cellspacing="1"  bgcolor="#714F2A">
+          						<tr>
+						            <td width="129" rowspan="4" align="center" valign="top" bgcolor="#E9D1A1">
+						            	<p>
+						            	  <img src="/spicecorner/image?file=Okra3.jpg" height="100" width="70" /></p>
+						            </td>
+						            <td width="138" valign="top" bgcolor="#E9D1A1" align="center">
+						             	<p>
+						                  <span class="titleStrong">Our Price: $ 2.49</span></p>
+						            </td>
+
+						            <td width="102" rowspan="4" align="center" valign="top" bgcolor="#E9D1A1" >
+						            	<p>
+						            		<img src="/spicecorner/image?file=mooli.jpg" height="100" width="70" /></p>
+						            </td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1" align="center">
+						            	<p>
+						            		<span class="titleStrong">Our Price: $ 1.29</span></p>
+						            </td>
+						          </tr>
+						          <tr>
+						            <td width="138" valign="top" bgcolor="#E9D1A1" align="center">
+						            	<p>
+						            		<span class="titleStrong">Size: 1.0  lb</span></p>
+						            </td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1" align="center">
+						            	<p>
+						            		<span class="titleStrong">Size: 1.0  lb</span></p>
+						            </td>
+						
+						          </tr>
+						          <tr>
+						            <td width="138" valign="top" bgcolor="#E9D1A1" align="center"><p>Quantity : 
+						              <input id="body:mainForm:txtQty" type="text" name="body:mainForm:txtQty" value="0.0" size="7" /></p></td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1" align="center"><p>Quantity : 
+						              <input id="body:mainForm:txtQty1" type="text" name="body:mainForm:txtQty1" value="0.0" size="7" /></p></td>
+						          </tr>
+						          <tr>
+						
+						            <td width="138" valign="top" bgcolor="#E9D1A1" align="center">
+						            	<p>
+						            	<a class="CartFont" href="#" id="body:mainForm:j_id_jsp_1708903739_23pc3" name="body:mainForm:j_id_jsp_1708903739_23pc3" onclick="A4J.AJAX.Submit('j_id_jsp_974392516_0','body:mainForm',event,{'parameters':{'isNew':'featuredVeg','productId':916,'body:mainForm:j_id_jsp_1708903739_23pc3':'body:mainForm:j_id_jsp_1708903739_23pc3'} ,'actionUrl':'/spicecorner/common/welcome.faces'} );return false;"><img src="../images/a2c.jpg" height="22" width="76" class="button1" /></a></p>
+						            </td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1" align="center">
+						            	<p>
+										 <a class="CartFont" href="#" id="body:mainForm:j_id_jsp_1708903739_27pc3" name="body:mainForm:j_id_jsp_1708903739_27pc3" onclick="A4J.AJAX.Submit('j_id_jsp_974392516_0','body:mainForm',event,{'parameters':{'body:mainForm:j_id_jsp_1708903739_27pc3':'body:mainForm:j_id_jsp_1708903739_27pc3','isNew':'featuredVeg','productId':926} ,'actionUrl':'/spicecorner/common/welcome.faces'} );return false;"><img src="../images/a2c.jpg" height="22" width="76" class="button1" /></a></p></td>
+						          </tr>
+			                     <tr>
+						            <td width="129" valign="top" bgcolor="#E9D1A1" align="right">
+						            	<p><strong>
+						            	  <span class="titleStrong">Fresh Okra (Bhindi)</span></strong></p>
+						            </td>
+						            <td width="138" valign="top" bgcolor="#E9D1A1"><p>&nbsp;</p></td>
+						            <td width="102" valign="top" bgcolor="#E9D1A1" align="center"><p><strong>
+						            	<span class="titleStrong">Fresh Radish (Mooli)</span></strong></p></td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1"><p>&nbsp;</p></td>
+						
+						          </tr>
+								</table>	                 
+			        
+			        
+			            </td>
+			          </tr>
+			          
+			        </table></td>
+			      </tr>
+			    </table></td>
+			  </tr>
+			  <tr>
+			    <td valign="top">&nbsp;</td>
+			  </tr>
+			  <tr>
+			    <td align="center" valign="top"><table width="95%" border="0" align="center" cellpadding="0" cellspacing="0">
+			      <tr>
+			        <td width="8" valign="top"></td>
+			        <td valign="top" style="background-image:url(../images/body_mid.jpg);">
+			        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+			          <tr>
+			            <td height="38" class="name" bgcolor="#AA9262" align="center">Groceries</td>
+			          </tr>
+			          
+			          <tr>
+			            <td class="mid">&nbsp;
+			                  <table border="0" cellpadding="1" cellspacing="1" bgcolor="#714F2A">
+          						<tr>
+						            <td width="129" rowspan="4" align="center" valign="top" bgcolor="#E9D1A1">
+						            	<p>
+						            	  <img src="/spicecorner/image?file=Mirch_Masala_Ganthia.jpg" height="100" width="70" /></p>
+						            </td>
+						            <td width="138" valign="top" bgcolor="#E9D1A1">
+						             	<p>
+						                  <span class="titleStrong">Our Price: $ 2.99</span></p>
+						            </td>
+
+						            <td width="102" rowspan="4" align="center" valign="top" bgcolor="#E9D1A1">
+						            	<p>
+						            		<img src="/spicecorner/image?file=Mirch_Masala_Ganthia.jpg" height="100" width="70" /></p>
+						            </td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1">
+						            	<p>
+						            		<span class="titleStrong">Our Price: $ 2.99</span></p>
+						            </td>
+						          </tr>
+						          <tr>
+						            <td width="138" valign="top" bgcolor="#E9D1A1">
+						            	<p>
+						            		<span class="titleStrong">Size: 14.0  ounce</span></p>
+						            </td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1">
+						            	<p>
+						            		<span class="titleStrong">Size: 14.0  ounce</span></p>
+						            </td>
+						
+						          </tr>
+						          <tr>
+						            <td width="138" valign="top" bgcolor="#E9D1A1"><p>Quantity : 
+						              <input id="body:mainForm:txtQty3" type="text" name="body:mainForm:txtQty3" value="0.0" size="7" /></p></td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1"><p>Quantity : 
+						              <input id="body:mainForm:txtQty4" type="text" name="body:mainForm:txtQty4" value="0.0" size="7" /></p></td>
+						          </tr>
+						          <tr>
+						
+						            <td width="138" valign="top" bgcolor="#E9D1A1">
+						            	<p>
+						            	<a class="CartFont" href="#" id="body:mainForm:j_id_jsp_1708903739_43pc3" name="body:mainForm:j_id_jsp_1708903739_43pc3" onclick="A4J.AJAX.Submit('j_id_jsp_974392516_0','body:mainForm',event,{'parameters':{'isNew':'featured','body:mainForm:j_id_jsp_1708903739_43pc3':'body:mainForm:j_id_jsp_1708903739_43pc3','productId':1321} ,'actionUrl':'/spicecorner/common/welcome.faces'} );return false;"><img src="../images/a2c.jpg" height="22" width="76" class="button1" /></a></p>
+						            </td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1" align="center">
+						            	<p>
+										 <a class="CartFont" href="#" id="body:mainForm:j_id_jsp_1708903739_47pc3" name="body:mainForm:j_id_jsp_1708903739_47pc3" onclick="A4J.AJAX.Submit('j_id_jsp_974392516_0','body:mainForm',event,{'parameters':{'isNew':'featured','body:mainForm:j_id_jsp_1708903739_47pc3':'body:mainForm:j_id_jsp_1708903739_47pc3','productId':1320} ,'actionUrl':'/spicecorner/common/welcome.faces'} );return false;"><img src="../images/a2c.jpg" height="22" width="76" class="button1" /></a></p></td>
+						          </tr>
+			                     <tr>
+						            <td width="129" valign="top" bgcolor="#E9D1A1" align="center">
+						            	<p><strong>
+						            	  <span class="titleStrong">Mirch Masala Dal Moth</span></strong></p>
+						            </td>
+						            <td width="138" valign="top" bgcolor="#E9D1A1"><p>&nbsp;</p></td>
+						            <td width="102" valign="top" bgcolor="#E9D1A1" align="center"><p><strong>
+						            	<span class="titleStrong">Mirch Masala Dal Moth</span></strong></p></td>
+						            <td width="144" valign="top" bgcolor="#E9D1A1"><p>&nbsp;</p></td>
+						
+						          </tr>
+								</table>	                 
+			            </td>
+			          </tr>
+			         </table>
+			         </td> </tr>
+			          
+			          
+			    </table></td>
+			  </tr>
+			  <tr>
+			    <td align="center" valign="top">&nbsp;</td>
+			  </tr>
+			  <tr>
+			     <td align="center" valign="top">
+			     <table width="95%" border="0" align="center" cellpadding="0" cellspacing="0">
+			      <tr>
+			        <td width="8" valign="top"></td>
+			        <td valign="top" style="background-image:url(../images/body_mid.jpg);">
+			        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+			          <tr>
+			            <td height="38" class="name" bgcolor="#AA9262" align="center">Events</td>
+			          </tr>
+			          
+			          <tr>
+			            <td valign="top" width="100%">
+			                  <table valign="top" border="0" cellpadding="1" width="100%" cellspacing="1" bgcolor="#714F2A">
+          						<tr class="cell2">
+						            <td height="20px" width="129" align="center" valign="top" bgcolor="#E9D1A1"> <strong>
+			                           <span class="headerText">MA practice driving tests(http://www.skill-guru.com)</span></strong>
+			            			
+				            	   	</td>
+				            	   	<td height="20px" width="129" align="center" valign="top" bgcolor="#E9D1A1"><strong>
+			                            <span class="headerText">22/11/2009</span></strong>
+			            			&nbsp;&nbsp;
+				            	  	</td>
+				            	  </tr>
+				            	  <tr class="cell2">
+				            	    <td width="129" height="20px" align="center" valign="top" bgcolor="#E9D1A1">
+				            	    <strong>
+			                           <span class="headerText">Free MA Driving test</span></strong>
+			            			&nbsp;&nbsp;
+				            	   	</td>
+				            	   	<td width="129" height="20px" align="center" valign="top" bgcolor="#E9D1A1">
+				            	   	<strong>
+			                            <span class="headerText">11/21/2009</span></strong>
+			            			&nbsp;&nbsp;
+				            	  	</td>
+				            	  </tr>
+				            	  <tr class="cell2">
+				            	    <td colspan="2" height="20px" align="right" valign="top" bgcolor="#E9D1A1"> <strong> <font color="black">
+				            	    	<a href="#" onclick="if(typeof jsfcljs == 'function'){jsfcljs(document.forms['body:mainForm'],'body:mainForm:j_id_jsp_1708903739_57pc3,body:mainForm:j_id_jsp_1708903739_57pc3','');}return false" class="txtMainMenuHyperlinkBody">Add events &gt;&gt;</a></font> </strong>
+				            	    </td>
+				            	  </tr>
+				            	</table>
+				           </td>
+				          </tr>
+                 
+			    </table>
+			    </td>
+			  </tr>
+			  </table> </td></tr>
+			  <tr>
+			    <td valign="top">&nbsp;</td>
+			  </tr>
+			</table>
+			 <input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id493" />
+</form></td>
+		
+      </tr>
+    </table>
+
+ </body>             
+ 
+
+ 
+
+</td>
+        <td width="162" align="right" valign="top">
+        <script type="text/javascript"><!--
+google_ad_client = "pub-9513211920929157";
+/* 120x600, created 3/31/08 */
+google_ad_slot = "6328429990";
+google_ad_width = 120;
+google_ad_height = 600;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="51" align="center" valign="middle">
+    <body>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td height="35" align="center" valign="middle" background="../images/bootum.jpg" class="top">Copyright &copy; 2008 Spice Corner </td>
+  </tr>
+</table>
+</body>
+
+</td>
+  </tr>
+</table>
+<!-- MYFACES JAVASCRIPT -->
+
+</body>
+</html>

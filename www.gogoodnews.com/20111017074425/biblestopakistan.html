@@ -1,0 +1,420 @@
+<HTML>
+<HEAD>
+
+<script type="text/javascript">
+/***********************************************
+* Ultimate Fade-In Slideshow (v1.5): © Dynamic Drive (http://www.dynamicdrive.com)
+* This notice MUST stay intact for legal use
+* Visit http://www.dynamicdrive.com/ for this script and 100s more.
+***********************************************/
+ 
+var fadeimages=new Array()
+//SET IMAGE PATHS. Extend or contract array as needed
+fadeimages[0]=["images/bible-ss1.jpg", "", ""]
+fadeimages[1]=["images/bible-ss2.jpg", "", ""]
+fadeimages[2]=["images/bible-ss3.jpg", "", ""]
+fadeimages[3]=["images/bible-ss4.jpg", "", ""]
+fadeimages[4]=["images/bible-ss5.jpg", "", ""]
+ 
+var fadebgcolor="f1e4cb"
+ 
+////NO need to edit beyond here/////////////
+ 
+var fadearray=new Array() //array to cache fadeshow instances
+var fadeclear=new Array() //array to cache corresponding clearinterval pointers
+ 
+var dom=(document.getElementById) //modern dom browsers
+var iebrowser=document.all
+ 
+function fadeshow(theimages, fadewidth, fadeheight, borderwidth, delay, pause, displayorder){
+this.pausecheck=pause
+this.mouseovercheck=0
+this.delay=delay
+this.degree=10 //initial opacity degree (10%)
+this.curimageindex=0
+this.nextimageindex=1
+fadearray[fadearray.length]=this
+this.slideshowid=fadearray.length-1
+this.canvasbase="canvas"+this.slideshowid
+this.curcanvas=this.canvasbase+"_0"
+if (typeof displayorder!="undefined")
+theimages.sort(function() {return 0.5 - Math.random();}) //thanks to Mike (aka Mwinter) :)
+this.theimages=theimages
+this.imageborder=parseInt(borderwidth)
+this.postimages=new Array() //preload images
+for (p=0;p<theimages.length;p++){
+this.postimages[p]=new Image()
+this.postimages[p].src=theimages[p][0]
+}
+ 
+var fadewidth=fadewidth+this.imageborder*2
+var fadeheight=fadeheight+this.imageborder*2
+ 
+if (iebrowser&&dom||dom) //if IE5+ or modern browsers (ie: Firefox)
+document.write('<div id="master'+this.slideshowid+'" style="position:relative;width:'+fadewidth+'px;height:'+fadeheight+'px;overflow:hidden;"><div id="'+this.canvasbase+'_0" style="position:absolute;width:'+fadewidth+'px;height:'+fadeheight+'px;top:0;left:0;filter:progid:DXImageTransform.Microsoft.alpha(opacity=10);-moz-opacity:10;-khtml-opacity:10;background-color:'+fadebgcolor+'"></div><div id="'+this.canvasbase+'_1" style="position:absolute;width:'+fadewidth+'px;height:'+fadeheight+'px;top:0;left:0;filter:progid:DXImageTransform.Microsoft.alpha(opacity=10);-moz-opacity:10;background-color:'+fadebgcolor+'"></div></div>')
+else
+document.write('<div><img name="defaultslide'+this.slideshowid+'" src="'+this.postimages[0].src+'"></div>')
+ 
+if (iebrowser&&dom||dom) //if IE5+ or modern browsers such as Firefox
+this.startit()
+else{
+this.curimageindex++
+setInterval("fadearray["+this.slideshowid+"].rotateimage()", this.delay)
+}
+}
+
+function fadepic(obj){
+if (obj.degree<100){
+obj.degree+=10
+if (obj.tempobj.filters&&obj.tempobj.filters[0]){
+if (typeof obj.tempobj.filters[0].opacity=="number") //if IE6+
+obj.tempobj.filters[0].opacity=obj.degree
+else //else if IE5.5-
+obj.tempobj.style.filter="alpha(opacity="+obj.degree+")"
+}
+else if (obj.tempobj.style.MozOpacity)
+obj.tempobj.style.MozOpacity=obj.degree/101
+else if (obj.tempobj.style.KhtmlOpacity)
+obj.tempobj.style.KhtmlOpacity=obj.degree/100
+}
+else{
+clearInterval(fadeclear[obj.slideshowid])
+obj.nextcanvas=(obj.curcanvas==obj.canvasbase+"_0")? obj.canvasbase+"_0" : obj.canvasbase+"_1"
+obj.tempobj=iebrowser? iebrowser[obj.nextcanvas] : document.getElementById(obj.nextcanvas)
+obj.populateslide(obj.tempobj, obj.nextimageindex)
+obj.nextimageindex=(obj.nextimageindex<obj.postimages.length-1)? obj.nextimageindex+1 : 0
+setTimeout("fadearray["+obj.slideshowid+"].rotateimage()", obj.delay)
+}
+}
+ 
+fadeshow.prototype.populateslide=function(picobj, picindex){
+var slideHTML=""
+if (this.theimages[picindex][1]!="") //if associated link exists for image
+slideHTML='<a href="'+this.theimages[picindex][1]+'" target="'+this.theimages[picindex][2]+'">'
+slideHTML+='<img src="'+this.postimages[picindex].src+'" border="'+this.imageborder+'px">'
+if (this.theimages[picindex][1]!="") //if associated link exists for image
+slideHTML+='</a>'
+picobj.innerHTML=slideHTML
+}
+ 
+ 
+fadeshow.prototype.rotateimage=function(){
+if (this.pausecheck==1) //if pause onMouseover enabled, cache object
+var cacheobj=this
+if (this.mouseovercheck==1)
+setTimeout(function(){cacheobj.rotateimage()}, 100)
+else if (iebrowser&&dom||dom){
+this.resetit()
+var crossobj=this.tempobj=iebrowser? iebrowser[this.curcanvas] : document.getElementById(this.curcanvas)
+crossobj.style.zIndex++
+fadeclear[this.slideshowid]=setInterval("fadepic(fadearray["+this.slideshowid+"])",50)
+this.curcanvas=(this.curcanvas==this.canvasbase+"_0")? this.canvasbase+"_1" : this.canvasbase+"_0"
+}
+else{
+var ns4imgobj=document.images['defaultslide'+this.slideshowid]
+ns4imgobj.src=this.postimages[this.curimageindex].src
+}
+this.curimageindex=(this.curimageindex<this.postimages.length-1)? this.curimageindex+1 : 0
+}
+ 
+fadeshow.prototype.resetit=function(){
+this.degree=10
+var crossobj=iebrowser? iebrowser[this.curcanvas] : document.getElementById(this.curcanvas)
+if (crossobj.filters&&crossobj.filters[0]){
+if (typeof crossobj.filters[0].opacity=="number") //if IE6+
+crossobj.filters(0).opacity=this.degree
+else //else if IE5.5-
+crossobj.style.filter="alpha(opacity="+this.degree+")"
+}
+else if (crossobj.style.MozOpacity)
+crossobj.style.MozOpacity=this.degree/101
+else if (crossobj.style.KhtmlOpacity)
+crossobj.style.KhtmlOpacity=obj.degree/100
+}
+ 
+ 
+fadeshow.prototype.startit=function(){
+var crossobj=iebrowser? iebrowser[this.curcanvas] : document.getElementById(this.curcanvas)
+this.populateslide(crossobj, this.curimageindex)
+if (this.pausecheck==1){ //IF SLIDESHOW SHOULD PAUSE ONMOUSEOVER
+var cacheobj=this
+var crossobjcontainer=iebrowser? iebrowser["master"+this.slideshowid] : document.getElementById("master"+this.slideshowid)
+crossobjcontainer.onmouseover=function(){cacheobj.mouseovercheck=1}
+crossobjcontainer.onmouseout=function(){cacheobj.mouseovercheck=0}
+}
+this.rotateimage()
+}
+ 
+</script>
+
+<title>Gospel Revival Ministries</title>
+	<script language="JavaScript" src="menu.js"></script>
+	<script language="JavaScript" src="menu_items.js"></script>
+	<script language="JavaScript" src="menu_tpl.js"></script>
+	<link rel="stylesheet" href="menu.css">
+
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<style type="text/css">
+<!--
+.style12 {font-size: 12px;
+	font-weight: bold;
+}
+a:link {
+	color: #0000FF;
+	text-decoration: none;
+}
+a:visited {
+	text-decoration: none;
+	color: #0000FF;
+}
+a:hover {
+	text-decoration: underline;
+	color: #660000;
+}
+a:active {
+	text-decoration: none;
+	color: #FF0000;
+}
+.style19 {
+	font-family: Tahoma, Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 14;
+}
+.style21 {
+	font-size: 16px;
+	color: #FFFFFF;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-style: italic;
+}
+.style26 {font-size: 12px}
+.style28 {font-size: 12px; font-family: Verdana, Arial, Helvetica, sans-serif;}
+.style29 {
+	font-size: 12px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-style: italic;
+	color: #660000;
+}
+.style30 {font-size: 16px; font-family: Verdana, Arial, Helvetica, sans-serif; font-weight: bold; }
+.style32 {font-size: 12px; font-family: Verdana, Arial, Helvetica, sans-serif; font-weight: bold; }
+.style33 {color: #660000}
+.style34 {font-family: Verdana, Arial, Helvetica, sans-serif}
+.style35 {
+	color: #660000;
+	font-style: italic;
+	font-weight: bold;
+	font-size: 32px;
+}
+.style36 {color: #000000}
+.style37 {color: #FF0000}
+.style38 {font-size: 12px; font-family: Verdana, Arial, Helvetica, sans-serif; font-weight: bold; font-style: italic; }
+.style43 {color: #FF0000; font-size: 14px; }
+.style44 {font-size: 16px; font-family: Verdana, Arial, Helvetica, sans-serif; font-weight: bold; color: #0000FF; }
+-->
+</style>
+</HEAD>
+<BODY BGCOLOR=663300 LEFTMARGIN=0 TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0  background="images/bg-grad.jpg"  style="background-repeat:repeat-x;background-position:top">
+<script language=JavaScript>
+<!--
+
+//Disable right click script III- By Renigade (renigade@mediaone.net)
+//For full source code, visit http://www.dynamicdrive.com
+
+var message="";
+///////////////////////////////////
+function clickIE() {if (document.all) {(message);return false;}}
+function clickNS(e) {if 
+(document.layers||(document.getElementById&&!document.all)) {
+if (e.which==2||e.which==3) {(message);return false;}}}
+if (document.layers) 
+{document.captureEvents(Event.MOUSEDOWN);document.onmousedown=clickNS;}
+else{document.onmouseup=clickNS;document.oncontextmenu=clickIE;}
+
+document.oncontextmenu=new Function("return false")
+// --> 
+</script>
+<table><tr><td width=50>&nbsp;</td>
+<td>
+
+
+
+<table width="780" border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+  <tr>
+    <td align="center" valign="top"><div align="center">
+      <TABLE WIDTH=778 BORDER=0 align="center" CELLPADDING=0 CELLSPACING=0>
+        
+        <TR align="left" valign="top" bgcolor="#FFFFFF">
+          <TD COLSPAN=4 bgcolor=ffffcc>
+
+
+
+
+<table id="Table_01" width="778" height="159" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td background="images/header-template_01.jpg" width="778" height="98">&nbsp;
+			</td>
+	</tr>
+	<tr>
+		<td background="images/header-template_02.jpg" width="778" height="61">&nbsp;
+		<script language="JavaScript">
+	new menu (MENU_ITEMS, MENU_TPL);
+</script>
+		
+			</td>
+	</tr>
+</table>
+<!--text-->
+
+<table cellpadding="0" cellspacing="0">
+  <tr>
+    <td width=204 align="left" valign="top"><table width="204" cellpadding="0" cellspacing="0" bgcolor="#CCCCCC">
+      <tr>
+        <td height="30" valign=middle><div align="center" class="TM2o0  style21"><a href="breakingnews.html"><font color=white>
+          Breaking News</font></a>
+        </div></td>
+      </tr>
+      <tr>
+        <td bgcolor="#CCCCCC" class="style12"><span class="style19"><br>
+          <span class="style26">&nbsp;&nbsp;&bull; <a href="letters.html">Letters from the President </a><br />
+&nbsp;&nbsp;&bull; <a href="newsletters.html">Newsletters</a><br />
+&nbsp;&nbsp;&bull; <a href="call.html">Call to Action </a> <br />
+&nbsp;&nbsp;&bull; <a href="praise.html">Praise Reports </a> </span></span></td>		  
+      </tr>
+	  <tr><td><img src="images/navfade1.jpg"></td></tr>	  
+    </table></td>
+    <td width=564 align="left" valign="top"><table border="0" align="center" cellpadding="10" cellspacing="3">
+      <tr>
+        <td valign="top">
+            
+            <h1 align="center"><img src="images/bibles-title.jpg" alt="Bibles to Pakistan" width="500" height="200"></h1>
+            <hr></td>
+      </tr>
+      <tr>
+        <td valign="top">
+		
+		
+		
+		
+		
+		<table align="right"><tr><td align="center"><script type="text/javascript">
+//new fadeshow(IMAGES_ARRAY_NAME, slideshow_width, slideshow_height, borderwidth, delay, pause (0=no, 1=yes), optionalRandomOrder)
+new fadeshow(fadeimages, 220, 130, 0, 3000, 1)</script>
+
+<p class="style30"><a href="https://www.gogoodnews.com/donate">Click Here to Donate Now...</a></p>
+
+</td></tr></table> 
+
+<p align="center" class="style29">Gospel  Revival Ministries equips native workers around the world! When our director from Pakistan requested our help providing Urdu Bibles we jumped at the opportunity. The success was  immediate! Pastors and church workers traveled hundreds of miles just to  receive one copy of God&rsquo;s Word. <br>
+  <br>
+</p>
+         <p class="style28">Then a new  request came in, the Urdu Children&rsquo;s Bible with pictures! This project  generated so many testimonies and letters of thanks that we had to continue the  project. We now have hundreds of requests. </p>
+          <p class="style38">&quot;The hunger  for God&rsquo;s Word in Pakistan  right now is the greatest we have seen in any country in 27 years of sending  gospel literature to over 100 countries of the world! We are urgently appealing to God's people to help us.  Every day we are getting the most heart rending requests, not for money but for just one copy of God's Word. Please help us TODAY!&quot; John Musser, president of Gospel Revival Ministries </p>
+          <p align="center" class="style35">Please join  us in purchasing and sending these beautifully colored picture Bibles for $7.00 a copy.&nbsp;</p>
+          <p align="center" class="style35"><span class="style36">As a token of our appreciation for a donation of any size, <span class="style37">request a FREE copy</span> of the book, <span class="style37"><em>“God and the Nations,”</em> by Henry Morris.</span></span> </p>
+          <p align="center" class="style30"><span class="style26"><span class="style43">&quot;A MUST for any student of prophecy!!! </span>Subjects include: God's purpose for the nations, the dominion mandate, how nations began, God's appointed bounds and times, the chosen nation, the nations today, judgments on the nations, the times of the Gentiles, the missionary mandate...&quot; </span></p>
+          <p align="center" class="style44"><span class="style26">(Please request this book in the comments section of our donate page.</span>)</p>
+          <p align="left" class="style30"><a href="https://www.gogoodnews.com/donate"><img src="images/childbible.jpg" alt="Urdu language children's Bible" width="89" height="126" border="0"> &nbsp;&nbsp;&nbsp;&nbsp;Click Here to Donate Now...&nbsp;&nbsp;&nbsp;&nbsp; </a><a href="donate"></a><a href="donate"><img src="images/god-nations.jpg" alt="Request your free copy with a donation now" width="97" height="120" border="0"></a></p>
+          <hr>
+          <p><span class="TM1i0 style26"><span class="style34"><img src="images/2003-Memb-Seal.jpg" alt="" name="ecfa" width="75" height="93" border="1" align="right"></span><strong>Gospel Revival Ministries is a 501c3  non-profit Christian Missionary Agency, governed by a board of respected  leaders, and financially accountable to ECFA. </strong></span></p>
+          <p align="center" class="style30">&nbsp;</p>
+          <hr>
+          <p class="style32 style33">Below are  just a few of the many testimonies from people who have received these Children's Bibles....Full names and some pictures of leaders are cut out due to persecution. These testimones are less than two months old. </p></td>
+        </tr>
+      <tr>
+        <td valign="top">
+		
+		
+		
+		<p align="left" class="style28">
+		-- &ldquo;I am evangelist M and I am  also working with natives. I am heartily thankful to GRM (USA) for giving me 5  Children&rsquo;s Bibles for kids. I have planted a church in a village and kids have  needed this course for 2 years. Now they will have a Children&rsquo;s Bible and they  will learn more deeply God&rsquo;s Word according to their ages. I need 50 more  Children&rsquo;s Bibles for kids of my church. Please pray for us.&rdquo; </p>
+          <p class="style28">-- &ldquo;I am  evangelist S and I have planted church in a village. We have needed Children&rsquo;s Bibles  for the past three years. I am thankful to GRM (USA) for supporting us with Children&rsquo;s  Bibles for our church kids. We need 60 more Bibles for our church people. Please  pray for us and support us to support native people in food and education of  their children.&rdquo;</p>
+          <table>
+            <tr><td>
+		<img src="images/bible-1.jpg" alt="Bibles to Pakistan" width="136" height="182">
+		</td><td valign="top"><p class="style28">-- &ldquo;I am  Sunday school teacher Fozia in ... church. It was very difficult for me to  teach children without having course and Children&rsquo;s Bible. It became easier for  me to teach kids because Children&rsquo;s Bible has very beautiful, colorful pictures  in it. You may see that children are taking interest in studying Children&rsquo;s Bible  and also taking notes from it. We are all very happy after getting it. We do  have many more students that are waiting for Children Bible. Moreover it is  very nice way to preach in homes of unbelievers because this Bible has very  easy language Urdu.&rdquo;&nbsp; </p></td></tr></table>
+          <table>
+            <tr><td valign="top"><p class="style28">-- &nbsp;&ldquo;I  am Emanial and studying in 4th grade. It was hard for me to read  regular Urdu Bible version but the Children&rsquo;s Bible is very easy for me to read  and understand.&nbsp; I am thankful to GRM  (USA) for supporting me with a Children&rsquo;s Bible.&nbsp; Please pray for me.&nbsp; I want to be a preacher in future.&rdquo;</p></td><td>
+		<img src="images/bible-2.jpg" alt="Bibles to Pakistan">
+		</td></tr></table>
+         <table>
+            <tr><td>
+		<img src="images/bible-3.jpg" alt="Bibles to Pakistan">
+		</td><td valign="top"> <p class="style28">-- &ldquo;I am Faisal and left school because of poverty.&nbsp; I can read Urdu only.&nbsp; The Children&rsquo;s Bible made it easy for me to  understand God&rsquo;s Word deeply.&nbsp; I am  thankful to GRM (USA) for supporting me with Urdu Children&rsquo;s Bible.&rdquo;</p></td></tr></table>
+          <table>
+            <tr><td valign="top"><p class="style28">-- &ldquo;I never go  to school but now in Sunday School, I can read Bible and about Jesus  Christ.&nbsp; We are all very happy in our  family after accepting Jesus Christ as our Savior and Lord. We are very poor  but my father always said that now we have Jesus Christ, He will prosper us in  our life. We have salvation and are happy in Him.&rdquo;</p></td><td>
+		<img src="images/bible-4.jpg" alt="Bibles to Pakistan" border="1">
+		</td>
+            </tr></table>
+         <table>
+            <tr><td>
+		<img src="images/bible-5.jpg" alt="Bibles to Pakistan">
+		</td><td valign="top"> <p class="style28">-- &ldquo;My name is  Rukhsar and I am studying in 5th grade.&nbsp; For last four years I am attending Sunday  School but I was not having my personal Bible/course and now I have.&nbsp; I am very happy to receive it.&nbsp; I am praying to God for GRM (USA).&nbsp; God may bless them.&nbsp;  It is very difficult in Pakistan for  female children to learn in school. Please pray for me.&rdquo;</p></td></tr></table>
+          <table>
+            <tr><td valign="top">
+                <table align="left">
+                  <tr>
+                    <td align="center"><p class="style30"><a href="https://www.gogoodnews.com/donate">Click Here to <br>
+                      Donate Now</a></p></td>
+                  </tr>
+                </table>
+                <p class="style28">-- &ldquo;I am  studying in 3 classes and can read Urdu. I am attending Sunday school for the  past year. It is very helpful for to understand God and how to pray to Him. I  am thankful to GRM (USA) for supporting me with a Children&rsquo;s Bible.&rdquo; </p></td><td valign="top">
+		<img src="images/bible-6.jpg" alt="Bibles to Pakistan">
+		</td>
+            </tr></table>
+          <table>
+            <tr><td>
+		<img src="images/bible-7.jpg" alt="Bibles to Pakistan">
+		</td><td valign="top"><p class="style28">-- &ldquo;I am Tabsam  and I never go to school but I am attending Sunday School for the last four  years. I can read Urdu because of Sunday School. Please pray for us. I am  thankful to GRM (USA) for supporting me with a Children&rsquo;s Bible.&rdquo; </p></td></tr></table>
+          <table>
+            <tr><td valign="top"><p class="style28"><br>
+              -- &ldquo;We are  brother and sister. It is very nice to receive Bibles. We are learning in  school. Our parents are  struggling hard for us but it became harder always due to poverty to support  us in education and food. It is very good opportunity for us to learn more  about God from Children&rsquo;s Bible.&rdquo;</p></td><td>
+		<img src="images/bible-8.jpg" alt="Bibles to Pakistan" border="1"><br><br>
+		</td>
+            </tr></table>
+          <table>
+            <tr><td valign="top">
+		<img src="images/bible-9.jpg" alt="Bibles to Pakistan">
+		</td>
+            <td valign="top"><p class="style28">-- &ldquo;We are sisters. Two months ago we started to go  to school with the support of GRM (USA). We are very happy to receive  Bible/course. It is very colorful and having stories of Bible.  Our papa always gives us time and teaches us in Bible and other  education. Once again we both sisters are thankful to you and we are praying  for you and for your ministry.&rdquo;</p></td></tr></table>
+		
+        
+        
+        <table align="center">
+          <tr><td align="center">
+<p class="style30"><a href="https://www.gogoodnews.com/donate">Click Here to Donate Now...</a></p>
+</td></tr></table>		</td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+
+          </TD>
+        </TR>
+        <TR>
+          <TD COLSPAN=4> <IMG SRC="images/design_10.jpg" WIDTH=778 HEIGHT=28 ALT=""></TD>
+        </TR>
+        <TR>
+          <TD COLSPAN=4> <IMG SRC="images/design_11.gif" WIDTH=778 HEIGHT=21 ALT=""></TD>
+        </TR>
+        <TR>
+          <TD>&nbsp;</TD>
+          <TD> <IMG SRC="images/spacer.gif" WIDTH=198 HEIGHT=1 ALT=""></TD>
+          <TD> <IMG SRC="images/spacer.gif" WIDTH=99 HEIGHT=1 ALT=""></TD>
+          <TD> <IMG SRC="images/spacer.gif" WIDTH=148 HEIGHT=1 ALT=""></TD>
+        </TR>
+      </TABLE>
+    </div></td>
+  </tr>
+</table>
+
+</td></tr></table>
+
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-373281-2";
+urchinTracker();
+</script>
+  
+</BODY>
+</HTML>

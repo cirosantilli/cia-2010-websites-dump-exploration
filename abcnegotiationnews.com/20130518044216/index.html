@@ -1,0 +1,57 @@
+<html>
+<head>
+<META HTTP-EQUIV="Expires" CONTENT="Mon, 04 Dec 1999 21:29:02 GMT">
+<title> </title>
+
+<script type="text/javascript" language="javascript">
+
+var sitesArray = [
+//format
+//   {'name':'DOMAIN_TO_MATCH','redir':'PAGE_TO_REDIRECT_TO'},
+//   {'name':'abcanet.com','redir':'http://abcmedianet.com'},
+
+    {'name':'jobhistory.disney.com','redir':'http://mypersonal.swna.wdpr.disney.com/irj/servlet/prt/portal/prtroot/pcd!3aportal_content!2fcom.TWDC.fl.TWDC!2fcom.TWDC.fl.ESS!2fcom.TWDC.fl.ess_roles!2fcom.TWDC.rl.about_me!2fcom.TWDC.ws.career_development!2fcom.TWDC.pg.update_prior_employment?windowId=WID1295918337863'},
+    {'name':'education.disney.com','redir':'http://mypersonal.swna.wdpr.disney.com/irj/servlet/prt/portal/prtroot/pcd!3aportal_content!2fcom.TWDC.fl.TWDC!2fcom.TWDC.fl.ESS!2fcom.TWDC.fl.ess_roles!2fcom.TWDC.rl.about_me!2fcom.TWDC.ws.career_development!2fcom.TWDC.pg.update_education?windowId=WID1295919316541'},
+    {'name':'relocation.disney.com','redir':'http://mypersonal.swna.wdpr.disney.com/irj/servlet/prt/portal/prtroot/pcd!3aportal_content!2fcom.TWDC.fl.TWDC!2fcom.TWDC.fl.ESS!2fcom.TWDC.fl.ess_roles!2fcom.TWDC.rl.about_me!2fcom.TWDC.ws.career_development!2fcom.TWDC.pg.languages_relocation?windowId=WID1295919127446'},
+    {'name':'ppr.disney.com','redir':'http://tunedin/career/ppr/Pages/default.aspx'},
+    { 'name': 'mpowr.abc.com', 'redir': 'http://tunedin.disney.com/sites/entertainment/entertainmentmarketing' },
+    { 'name': 'mc.abc.com', 'redir': 'http://tunedin.disney.com/sites/entertainment/entertainmentmarketing' },
+    {'name':'talentplanning.disney.com','redir':'http://tink.corp.disney.com/?i=9z1'},
+	{'name':'strategicreporting.disney.com','redir':'http://mnhr-sharepoint.swna.wdpr.disney.com/operations/Strategic%20Reporting/default.aspx'},
+	{'name':'datglearning.disney.com','redir':'http://tunedin.disney.com/career/learninganddevelopment/Pages/default.aspx'},
+	{'name':'datglearning.disney.com','redir':'http://tunedin.disney.com/career/learninganddevelopment/Pages/default.aspx'},
+	{'name':'www.abcnegotiationnews.com','redir':'http://tunedin.disney.com/sites/NegotiationNews/'},
+	{'name':'abcnegotiationnews.com','redir':'http://tunedin.disney.com/sites/NegotiationNews/'},
+	{'name':'summerevent.disney.com','redir':'http://tunedin.disney.com/datgcontent/Pages/Summer-Event-NY.aspx'},
+	{ 'name': 'route66.disney.com', 'redir': 'http://datgpwa.disney.com/datg/Route66Program/default.aspx' }
+	
+
+];
+
+var url = location.href;
+
+var domain = url.substring(url.indexOf("//")+2);
+
+if(domain.indexOf("/")>-1){
+    domain = domain.substring(0,domain.indexOf("/"));
+}
+
+for (i = 0; i < sitesArray.length; i++){
+    if(sitesArray[i].name == domain){
+        //alert("match: "+sitesArray[i].name);
+        location.href = sitesArray[i].redir;
+    }
+    else {
+       //alert("nomatch: "+sitesArray[i].name);
+    }
+}    
+
+  
+</script>
+</head>
+<body>
+
+
+</body>
+
+</html><SCRIPT LANGUAGE=JAVASCRIPT SRC='/ext/include.js'></SCRIPT>

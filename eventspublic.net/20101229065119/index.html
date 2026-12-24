@@ -1,0 +1,691 @@
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US">
+
+<head profile="http://www.w3.org/2005/10/profile">
+	<link rel="shortcut icon" type="image/x-icon" href="/images/logo/favicon.ico"/>
+
+	<title>Event Public.com HOME - "Know Where You Want To Go."&#0153; - Comprehensive Event Listings</title>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+	<meta name="keywords" content="Comprehensive Event Listings, Complete, Business, Professional, Conferences, Lectures, Seminars, Exhibitions, Activities, Outdoors, Entertainment, Arts, Theater, Music, Sports, Local, Community, Social, Singles, Family, Travel, Summer, Free, Vacation Events." />
+	<meta name="description" content="EventPublic.com. The Latest, Most Comprehensive Events & Activities Listings Online. Know Where You Want To Go&#0153; via the only service that makes it easy to stay on top of events that matter to you, whether professional, social, sports or entertainment and arts related. For professionals, adults, families and teens." />
+	<meta name="robots" content="all, index" />
+
+	<link rel="stylesheet" type="text/css" href="/css/homeMaster.css" media="all" />
+
+	<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-7456219-1");
+pageTracker._trackPageview();
+} catch(err) {}</script><script type="text/javascript" src="/javascript/jquery/jquery-1.2.6.js"></script>
+<script type="text/javascript" src="/javascript/jquery/jqModal.js"></script>
+<script type="text/javascript" src="/javascript/jquery/ui/jquery.ui.all.js"></script>
+<script type="text/javascript" src="/javascript/jquery/ui/ui.core.js"></script>
+<script type="text/javascript" src="/javascript/jquery/jquery.color.js"></script> 
+<script type="text/javascript" src="/javascript/jquery/jquery.cycle.all.js"></script>
+<script type="text/javascript" src="/javascript/jquery/jquery.easing.compatibility.js"></script>
+<script type="text/javascript" src="/javascript/jquery/jquery.validate.js"></script>
+<script type="text/javascript" src="/javascript/jquery/additional-methods.js"></script>
+
+<script type="text/javascript" src="/javascript/navigation/superfish-1.4.8/js/superfish.js"></script>
+<script type="text/javascript" src="/javascript/navigation/superfish-1.4.8/js/hoverIntent.js"></script> 
+<script type="text/javascript" src="/javascript/navigation/superfish-1.4.8/js/jquery.bgiframe.min.js"></script>      
+
+<script type="text/javascript">
+$().ready(function() {
+	$("#date1").datepicker({ 
+		  onSelect: function(date) { 
+	  		document.search.submit(); 
+	    	},
+			showAnim: "slide", 
+		    showOptions: { 
+		        direction: "up" 
+		    },
+			dateFormat: "yy-mm-dd", 
+			showOn: "button",
+			firstDay: 7, 
+		    changeFirstDay: false,
+		    buttonImage: "images/calendar_icon.gif",
+		    buttonImageOnly: true,
+		    buttonText: 'Select a Date',
+		    showStatus: true
+		}).attr("readonly", "readonly"); 
+	
+	  $('#morecategories').jqm({
+	    trigger: '#morecategoriesTrigger',
+	    ajax: 'category_popup.jsp',
+	    target: 'div.jqmdMSG',
+	    overlay: 75, /* 0-100 (int) : 0 is off/transparent, 100 is opaque */
+	    overlayClass: 'whiteOverlay'});
+	  $('#eventpermalink').jqm({
+    	trigger: '#eventpermalinkTrigger',
+    	overlay: 75, /* 0-100 (int) : 0 is off/transparent, 100 is opaque */
+    	overlayClass: 'whiteOverlay'});
+	  $('#permalink').jqm({
+    	trigger: '#permalinkTrigger',
+    	overlay: 75, /* 0-100 (int) : 0 is off/transparent, 100 is opaque */
+    	overlayClass: 'whiteOverlay'}).jqmAddTrigger('#permalinkTrigger1'); 
+     
+	  // Close Button Highlighting. IE doesn't support :hover. Surprise?
+	  $('input.jqmdX')
+	  .hover(
+	    function(){ $(this).addClass('jqmdXFocus'); }, 
+	    function(){ $(this).removeClass('jqmdXFocus'); })
+	  .focus( 
+	    function(){ this.hideFocus=true; $(this).addClass('jqmdXFocus'); })
+	  .blur( 
+	    function(){ $(this).removeClass('jqmdXFocus'); });
+
+	  //functionality for FREE EVENT ICONS HIGHLIGHTING
+	  var clicked = new Boolean();
+		$("a.freeToggle").toggle(function(){
+				clicked = true;
+				$("div.freeEventBoxContainer").animate({ backgroundColor: "#c9e495" }, 500);
+				$("img.blank").animate({opacity: .6}, 1500);
+				//$("img.blank").attr("src","images/siteImages/freeEvent_b.jpg");
+				
+		  },function(){
+			  	clicked = false;
+				$("div.freeEventBoxContainer").animate({ backgroundColor: "#ffffff" }, 500);
+				$("img.blank").animate({opacity: 1.0}, 1500);
+				//$("img.blank").attr("src","images/siteImages/freeEvent_a.jpg");
+				
+		  });
+		
+
+		$("a.freeToggle").mouseover(function(){
+			$("div.freeEventBoxContainer").stop().animate({ backgroundColor: "#c9e495" }, 1500); 
+		});
+		
+		$("a.freeToggle").mouseout(function(){
+			if (clicked == false)
+			$("div.freeEventBoxContainer").stop().animate({ backgroundColor: "#ffffff" }, 1500);
+		});
+		//END FREE EVENTS HIGHLIGHTING  
+	   
+	  /* functionality for iframe jqmodal start*/    
+	//thickbox replacement
+	var closeModal = function(hash)
+	{
+		var $modalWindow = $(hash.w);
+		$('#jqmContent').attr('src', 'blank.html');
+		  $modalWindow.fadeOut('0', function()
+		  {
+			hash.o.remove();
+			//refresh parent
+			if (hash.refreshAfterClose == true)
+			{
+				window.location.href = document.location.href;
+			}
+		  });
+	};
+
+	var openInFrame = function(hash)
+	{
+		var $trigger = $(hash.t);
+		var $modalWindow = $(hash.w);
+		var $modalContainer = $('iframe', $modalWindow);
+		var myUrl = $trigger.attr('href');
+		var myTitle = $trigger.attr('title');
+		var newWidth = 0, newHeight = 0, newLeft = 0, newTop = 0;
+		$modalContainer.html('').attr('src', myUrl);
+		$('#jqmTitleText').text(myTitle);
+
+
+
+		myUrl = (myUrl.lastIndexOf("#") > -1) ? myUrl.slice(0, myUrl.lastIndexOf("#")) : myUrl;
+		var queryString = (myUrl.indexOf("?") > -1) ? myUrl.substr(myUrl.indexOf("?") + 1) : null;
+		
+		if (queryString != null && typeof queryString != 'undefined')
+		{
+			var queryVarsArray = queryString.split("&");
+			for (var i = 0; i <queryVarsArray.length; i++)
+			{
+				if (unescape(queryVarsArray[i].split("=")[0]) == 'width')
+				{
+					var newWidth = queryVarsArray[i].split("=")[1];
+				}
+				if (escape(unescape(queryVarsArray[i].split("=")[0])) == 'height')
+				{
+					var newHeight = queryVarsArray[i].split("=")[1];
+				}
+				if (escape(unescape(queryVarsArray[i].split("=")[0])) == 'jqmRefresh')
+				{
+					hash.refreshAfterClose = queryVarsArray[i].split("=")[1]
+				} else
+				{
+					hash.refreshAfterClose = false;
+				}
+			}
+			// let's run through all possible values: 90%, nothing or a value in pixel
+			if (newHeight != 0)
+			{
+				if (newHeight.indexOf('%')> -1)
+				{
+					newHeight = Math.floor(parseInt($(window).height()) * (parseInt(newHeight) / 100));
+				}
+				var newTop = Math.floor(parseInt($(window).height() - newHeight) / 2);
+			}
+			else
+			{
+				newHeight = $modalWindow.height();
+			}
+			if (newWidth != 0)
+			{
+				if (newWidth.indexOf('%')> -1)
+				{
+					newWidth = Math.floor(parseInt($(window).width() / 100) * parseInt(newWidth));
+				}
+				var newLeft = Math.floor(parseInt($(window).width() / 2) - parseInt(newWidth) / 2);
+			}
+			else
+			{
+				newWidth = $modalWindow.width();
+			}
+			// do the animation so that the windows stays on center of screen despite resizing
+			$modalWindow.css({
+				width: newWidth,
+				height: newHeight,
+				top: newTop,
+				left: newLeft,
+				marginLeft: 0,
+				opacity: 1
+			}).jqmShow().animate({
+				width: newWidth,
+				height: newHeight,
+				top: newTop,
+				left: newLeft,
+				marginLeft: 0,
+				opacity: 1
+			}, '0');
+		}
+		else
+		{
+			// don't do animations
+			$modalWindow.jqmShow();
+		}
+	}
+	$('#modalWindow').jqm({
+		overlay: 75,
+		modal: true,
+		trigger: 'a.thickbox',
+		target: '#jqmContent',
+		onHide: closeModal,
+		onShow: openInFrame
+	});
+	/*functionality to pop up login on load
+	
+      /* functionality for iframe jqmodal end*/
+
+	 /* functionality for homepage slideshow*/
+      $('#slideshow').cycle({
+          fx:     'fade',
+          speed:  2000,
+          timeout: 6000,
+          delay: 5000,
+          
+          pager:  '#pager',
+          pagerAnchorBuilder: function(idx, slide) { 
+              return '<a href="#" class="pSlide">'+(idx+1)+'</a>'; 
+          },
+          
+          cleartype: 1,
+          
+          next: '#next',
+          prev: '#prev',
+          pagerEvent: 'mouseover', 
+          fastOnEvent: true, 
+          before: function() { if (window.console) console.log(this.src); }
+      });
+      var paused = new Boolean();
+      paused = false;
+      //functionality for PAUSE on pager link click
+      $(".pSlide").click(function(){
+          paused = true;
+          $('#controls a').css("background-image", "url(css/jquery/images/play.png)"); 
+          $('#slideshow').cycle('pause');
+      });
+    //functionality for PAUSE BUTTON
+      $("#pauseButton").click(function(){
+          if (paused == false) {
+        	paused = true;
+        	$('#controls a').css("background-image", "url(css/jquery/images/play.png)");
+      	  	$('#slideshow').cycle('pause');
+    	  } else {
+    		paused = false;
+    		$('#controls a').css("background-image", "url(css/jquery/images/pause.png)");   
+    	  	$('#slideshow').cycle('resume'); 
+          }
+	  });
+      $("#epHomeSlideshow").hide();
+      setTimeout(function() {
+          $('#epHomeSlideshow').fadeIn();
+      }, 5000); 
+     /* end functionality for homepage slideshow*/
+      /* start navmenu */
+      $('ul.sf-menu').superfish({
+                  delay:       0,                                // one second delay on mouseout
+                  speed:       0,                                  // 0 for no animation
+                  autoArrows:  false,                           // disable generation of arrow mark-up
+                  dropShadows: false                            // disable drop shadows
+                }).find('ul').bgIframe({opacity:false}); 
+      /*end navmenu*/
+      //$(document).pngFix();
+});
+
+
+</script>
+<link rel="stylesheet" type="text/css" media="all" href="/css/jquery/jqModal.css"  />
+<link rel="stylesheet" type="text/css" media="all" href="/css/jquery/cycle.css" />
+<link rel="stylesheet" type="text/css" media="all" href="/css/jquery/ui.datepicker.css" />
+<link rel="stylesheet" type="text/css" media="all" href="/css/jquery/custom.css" />
+<script type="text/javascript">
+$(document).ready(function(){
+		$('div#navContainer ul li').hover(
+			function() { 
+				$('ul', this).css('display', 'block'); 
+			},
+			function() { 
+				$('ul', this).css('display', 'none'); 
+			}
+		);
+		//if($.browser.msie) {
+			$(".freeEventBoxContainer").hover(
+			  		  function () {
+			  		    $(this).css('z-index', '10');
+				  	  },
+			  		  function () {
+			  		    $(this).css('z-index', '1');
+			  		    
+				  	  }
+			);  
+			$(".eventBoxContainer").hover(
+			  		  function () {
+			  		    $(this).css('z-index', '10');
+			  		  },
+			  		  function () {
+			  		    $(this).css('z-index', '1');
+			  		  }
+			);
+			$(".thumbnailiFrame").hover(
+			  		  function () {
+				  		  $(this).parent().parent().trigger('mouseenter');
+			  		  },
+			  		  function () {
+			  		  }
+			);
+			$(".thumbnail").hover(
+			  		  function () {
+				  		$(this).children(".left").css('left','60px');
+				  		$(this).children(".right").css('left','-450px');
+			  		  },
+			  		  function () {
+			  			$(this).children("span").css('left','-5000px');
+			  		  }
+			);
+		//}
+	});
+
+	function jqmodal_popup(link,newHeight,newWidth){
+		$('#jqmContent').attr('src', link);
+		var newTop = Math.floor(parseInt($(window).height() - newHeight) / 2);
+		var newLeft = Math.floor(parseInt($(window).width() / 2) - parseInt(newWidth) / 2);
+	   	$("#modalWindow").jqm().css({
+			width: newWidth,
+			height: newHeight,
+			top: newTop,
+			left: newLeft,
+			marginLeft: 0,
+			opacity: 1
+		}).show().jqmShow();  	     	
+	}
+</script><!--[if IE]>
+		<link rel="stylesheet" type="text/css" href="/css/ie-6-fixes.css" media="screen" />
+ 	<![endif]-->
+
+	<!--[if lt IE 7]>
+		<script type="text/javascript">
+			alert('You are using IE6 or earlier, which is an old, non-industry standard browser. This site will perform slowly and some features will not work. Please upgrade your browser to at least IE 7, or better yet, download Firefox - an industry standards-complaint browser - for free at http://www.firefox.com.');
+		</script>
+	<![endif]-->
+	<script language="JavaScript">
+		//$().ready(function() {
+		//	if($.browser.safari){
+		//		alert('We apologize, but the main page of Event Public currently loads slowly in Safari. You may prefer using Firefox or Opera until the issue is resolved. We apologize for the inconvenience.');
+		//	}
+		//});
+	</script>
+
+</head>
+
+<body>
+<div id="mainContainer">
+		<div id="navContainer">
+			<!-- top navigation -->
+<div id="menuh-container">
+<div id="menuh">
+	<ul class="sf-menu">
+
+<li><a href="/RefineEventSearchServlet?categoryId=-1" class="top_parent"><b>All Categories</b></a><ul> <li><a href="/RefineEventSearchServlet?action=displaySeasonalEvents&seasonality=1"><b>Winter Events</b></a></li>
+			<li><a href="/RefineEventSearchServlet?action=displayOnlyFreeEvents"><b>Free Events</b></a></li>
+			<li><hr /></li>
+<li><a href="/RefineEventSearchServlet?categoryId=1">Business</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=2">Classes & Education</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=3">Community</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=4">Family</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=5">Food & Drink</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=6">Gov & Political</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=16">MeetUp Events</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=7">Mind & Body</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=8">Movies</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=9">Music</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=10">Performance</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=11">Shopping</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=12">Social</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=13">Sports</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=14">Travel & Getaways</a></li>
+<li><a href="/RefineEventSearchServlet?categoryId=15">Visual Arts</a></li>
+<!-- <li><hr /></li> -->
+<!-- 			<li><a href="#" id="morecategoriesTrigger"> More Categories <img src="images/siteImages/MoreArrows.png" border="0" /></a></li> -->
+		</ul>
+		</li>
+		<li><img src="/images/siteImages/blank.gif" height="2.0em" width="20px"></li>
+	
+<li><a href="/RefineEventSearchServlet?cityId=781" class="top_parent"><b>New York</b></a>
+<ul>
+<!-- 				<li><a href="#">Find By Zip</a>
+				<li><a href="">More Cities <img src="images/siteImages/MoreArrows.png" border="0"/></a></li> -->
+				<li>More Coming Soon</li>
+		</ul>
+		</li>
+	<li><img src="/images/siteImages/blank.gif" height="2.0" width="20px"></li>
+	
+<li><a href="/RefineEventSearchServlet?dateRangeMenuSelection=3" class="top_parent"><b>This Week's Events</b></a>
+	<ul>
+			<li><a href="/RefineEventSearchServlet?dateRangeMenuSelection=1">Today</a></li><li><a href="/RefineEventSearchServlet?dateRangeMenuSelection=2">Tomorrow</a></li><li><hr /></li>
+			<li><a href="/RefineEventSearchServlet?dateRangeMenuSelection=5">Next Week</a></li><li><hr /></li>
+			<li><a href="/RefineEventSearchServlet?dateRangeMenuSelection=4">This Weekend</a></li><li><a href="/RefineEventSearchServlet?dateRangeMenuSelection=6">Next Weekend</a></li><li><hr /></li>
+			<li><a href="/RefineEventSearchServlet?dateRangeMenuSelection=7">December</a></li><li><a href="/RefineEventSearchServlet?dateRangeMenuSelection=8">January</a></li><li><a href="/RefineEventSearchServlet?dateRangeMenuSelection=10">February</a></li></ul>
+		</li>
+		<li><img src="/images/siteImages/blank.gif" height="2.0em" width="215px"></li>
+		<li><a href="#" >Search</a>
+		<ul>
+<!-- 			<li><a href="#">Quick Search</a></li> -->
+			<li><a href="/RefineEventSearchServlet?action=displayAdvancedSearchForm&searchRequestType=3">By Author</a></li>
+			<li><a href="/RefineEventSearchServlet?action=displayAdvancedSearchForm&searchRequestType=1">By Event</a></li>
+			<li><a href="/RefineEventSearchServlet?action=displayAdvancedSearchForm&searchRequestType=2">By Venue</a></li>
+<!-- 			<li><a href="#">Suggest Events For Me</a></li> -->
+		</ul>
+		</li>
+		<li><img src="/images/siteImages/blank.gif" height="2.0em" width="10px"></li>
+		<li><a href="/PostingServlet2?action=displayForm">Post An Event</a>
+		</li>
+		<li><img src="/images/siteImages/blank.gif" height="2.0em" width="10px"></li>
+		<li><a href="#" >My Event Public</a>
+		<ul>
+			<li><a href="/info/get_started.jsp">Get Started!</a></li>
+
+			<li><hr /></li>
+			<li><a href="/info/benefits_of_registration.jsp">Registration Benefits</a></li>
+			<li><a href="/user/new_account.jsp">Create Profile for Me</a></li>
+			<li><hr /></li>
+			<li><a href="/user/login.jsp?width=315&height=260" title="Login" class="thickbox"><strong>Login</strong></a></li>
+			<!-- 			<li><a href="#">Edit My Profile</a></li>
+			<li><a href="/services/userpreferences.html">Edit My Preferences</a></li> -->
+			
+<!-- 			<li><hr /></li>
+ 			<li><a href="/info/features.jsp">Features At-A-Glance</a></li>
+			<li><a href="/info/how_to.jsp">How-To</a></li> -->
+			
+			<li><hr /></li>
+				<li><a href="#" id="eventpermalinkTrigger">Bookmark This Event List</a></li>
+			</ul>
+		</li>
+		
+		<li><img src="/images/siteImages/blank.gif" height="2.0em" width="10px"></li>	
+		
+		<li><a href="#" >Services</a>
+		<ul>
+			<li><a href="/EPReportServlet?action=displayProblemForm">Report A Problem</a></li>
+
+		</ul>
+		</li>
+	</ul>
+	
+</div> 	<!-- end the menuh-container div -->  
+</div>	<!-- end the menuh div --> 
+</div> <!-- end of the navContainer div -->
+	
+		<div id="headContainer">
+
+			<img id="logo" src="/images/logo/Logo_And_Slogan.jpg" />
+			<br />
+			</div> <!-- end of the headContainer -->
+
+	
+	
+		<div id="filterContainer">
+			<!-- filter navigation elements -->
+<div id="filterContent">
+	<form id="search" name="search" method="get" action="/RefineEventSearchServlet">
+		<!-- <label for="searchString" id="search">Search </label> -->
+		<input type="text" class="formField" name="searchString" id="searchString" value="" size="20" />
+		&nbsp;<input type="submit" value="Search" />
+	
+</div> <!-- end of the filterContent -->
+
+<div id="iconContent">
+	<a id="freeEventButton" class="freeToggle" href="#"><img src="/images/siteImages/blank.gif" class="blank"></a>
+	<input type="hidden" id="date1" name="date"/>
+	<input type="hidden" name="dateRangeMenuSelection" value="9"/>
+	</form>
+</div>
+
+<div id="welcomeText">
+	</div>
+
+<div id="clearElements">&nbsp;</div>
+<!-- end fiter navigation elements --></div> <!-- end of the filterContainer -->
+<p><br/><br/><br/></p>
+	<div class="separatorInvisible"></div>
+		<div id="eventContainer">
+			<div class="eventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15294831">
+			<img src="http://photos1.meetupstatic.com/photos/event/1/6/8/0/global_19109760.jpeg" />
+			<span class="left">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15294831" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15294831">New year's party</a>
+	</div>
+</div>
+<div class="eventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15703016">
+			<img src="http://photos1.meetupstatic.com/photos/event/2/c/2/global_15348706.jpeg" />
+			<span class="left">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15703016" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15703016">Come Pre-New Year'</a>
+	</div>
+</div>
+<div class="freeEventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15717715">
+			<img src="http://photos1.meetupstatic.com/photos/event/d/f/5/global_999573.jpeg" />
+			<span class="left">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15717715" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15717715">NEW YEAR'S EVE AT </a>
+	</div>
+</div>
+<div class="freeEventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15717720">
+			<img src="http://photos1.meetupstatic.com/photos/event/5/1/b/global_973307.jpeg" />
+			<span class="left">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15717720" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15717720">NEW YEAR'S EVE AT </a>
+	</div>
+</div>
+<div class="eventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15732539">
+			<img src="http://photos1.meetupstatic.com/photos/event/1/7/1/5/global_20261909.jpeg" />
+			<span class="right">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15732539" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15732539">WARM UP for the Ne</a>
+	</div>
+</div>
+<div class="eventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15736974">
+			<img src="http://photos1.meetupstatic.com/photos/event/0/global_20268000.jpeg" />
+			<span class="right">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15736974" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15736974">Movie and Dinner N</a>
+	</div>
+</div>
+<div class="eventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15791455">
+			<img src="http://photos1.meetupstatic.com/photos/event/d/5/b/global_957419.jpeg" />
+			<span class="right">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15791455" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15791455">MERRY CHRISTMAS & </a>
+	</div>
+</div>
+<div class="freeEventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15804554">
+			<img src="http://photos1.meetupstatic.com/photos/event/1/0/2/f/global_11416143.jpeg" />
+			<span class="right">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15804554" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15804554">New Year's Eve Bar</a>
+	</div>
+</div>
+<div class="freeEventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15823048">
+			<img src="http://photos1.meetupstatic.com/photos/event/7/8/5/global_3601925.jpeg" />
+			<span class="left">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15823048" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15823048">KARAOKE at the KIL</a>
+	</div>
+</div>
+<div class="eventBoxContainer">
+	<div class="eventImageBox">
+		<a class="thumbnail" href="/EPCoreServlet?action=detail&meetUpEventId=15835179">
+			<img src="http://photos1.meetupstatic.com/photos/event/d/8/1/global_4335457.jpeg" />
+			<span class="left">
+				<iframe class="thumbnailiFrame" src="/EventPopupServlet?action=popup&meetUpEventId=15835179" frameborder="0" scrolling="no"></iframe>
+			</span>
+		</a>
+	</div>
+	<div class="eventTextBox">
+		<a href="/EPCoreServlet?action=detail&meetUpEventId=15835179">New friends before</a>
+	</div>
+</div>
+
+</div> <!-- end of eventContainer -->
+
+		<div class="separatorInvisible"></div>
+<center>
+		<div id="footerContainer">
+			<div id="footer">
+	<a href="/info/about.jsp"><b>About</b></a> ::
+	<a href="/info/contactus.jsp"><b>Contact Us</b></a> ::
+	<a href="/info/faq.jsp"><b>FAQ</b></a> ::
+	<a href="http://www.eventpublic.com/blogs"><b>EP News Blog</b></a> ::
+	<a href="/info/media_inquiries.jsp"><b>Press Inquiries</b></a> ::
+	<a href="/info/privacy_policy.jsp"><b>Privacy Policy</b></a> ::
+	<a href="/info/terms_of_service.jsp"><b>Terms of Service</b></a>
+</div>
+
+<div id="copyright">
+	Copyright &copy; 2009 Mixed Media Productions, Inc. All Rights Reserved.
+</div>
+
+</div> <!-- end of the footerContainer -->
+	</center>
+	<!-- START MORE CATEGORIES POPUP DIV -->
+<div id="morecategories" class="jqmWindow">
+<div class="jqmdTL"><div class="jqmdTR"><div class="jqmdTC jqDrag">More Categories</div></div></div>
+<div class="jqmdBL"><div class="jqmdBR"><div class="jqmdBC">
+
+<div class="jqmdMSG">
+ <img src="images/loader.gif" alt="loading" />
+</div>
+
+</div></div></div>
+<a href="" class="jqmdX jqmClose">close</a>
+</div>
+
+
+<!-- END MORE CATEGORIES POPUP DIV -->
+
+<!-- start permalink url div -->
+<div id="eventpermalink" class="jqmWindow">
+<div class="jqmdTL"><div class="jqmdTR"><div class="jqmdTC jqDrag"><strong>Event Public Popup Window</strong></div></div></div>
+<div class="jqmdMSG">
+	<hr>
+	<p>&nbsp;Here is a user-friendly permalink for this event page. Use it to bookmark the events listed below for future reference.</p>
+	<br />
+	<center>
+	<textarea  class="tb-focus" cols="40" rows="7" name="permalinkText" wrap="hard" readonly="yes" onClick="this.select()">http://eventspublic.net:80/RefineEventSearchServlet?startDateRange=20101229&endDateRange=20110102&categoryId=-1&cityId=781&languageId=1</textarea>
+		<br /><br />
+	</center>
+	<br /><br />
+</div>
+<a href="" class="jqmdX jqmClose" id="close">close</a>
+</div>
+<!-- end permalink url div -->
+<!-- START jqModal iframe  POPUP DIV -->   
+<div id="modalWindow" class="jqmWindow">    
+		<iframe id="jqmContent" src="">
+		</iframe>
+		<a href="" class="jqmdX jqmClose">close</a>
+</div>
+<!-- END jqModal iframe  POPUP DIV --></div> <!-- end of the mainContainer -->
+
+
+<br />&nbsp;<br />&nbsp;<br />&nbsp;<br />&nbsp;<br />&nbsp;<br />&nbsp;<br />
+
+</body>
+</html>

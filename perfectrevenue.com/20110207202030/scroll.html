@@ -1,0 +1,110 @@
+<html>
+<style type="text/css">
+<!--
+body {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	color: #666666;
+}
+a {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #666666;
+}
+a:link {
+	text-decoration: none;
+}
+a:visited {
+	text-decoration: none;
+}
+a:hover {
+	text-decoration: none;
+	color: #000000;
+}
+a:active {
+	text-decoration: none;
+}
+-->
+</style>
+<body>
+<div id="datacontainer" align="justify" style="position:absolute;left:1px;top:10px;width:100%;" onMouseover="scrollspeed=0" onMouseout="scrollspeed=cache">
+
+<!-- ADD YOUR SCROLLER CONTENT INSIDE HERE -->
+<center>
+			<img src="logo/ODSbanner_120x60.gif" /><br/><br/><br/>
+					<img src="logo/JOD_logo.png" /><br/><br/><br/>
+					<img src="logo/edu_rgroup.gif" /><br/><br/><br/>
+					<img src="logo/banner-2.jpg" /><br/><br/><br/>
+					<img src="logo/points-logo.png" /><br/><br/><br/>
+		</center>
+<!-- END SCROLLER CONTENT -->
+
+</div>
+
+<div id="datacontainer2" align="justify" style="position:absolute;left:1px;top:430px;width:100%; " onMouseover="scrollspeed=0" onMouseout="scrollspeed=cache">
+
+<center>
+			<img src="logo/ODSbanner_120x60.gif" /><br/><br/><br/>
+					<img src="logo/JOD_logo.png" /><br/><br/><br/>
+					<img src="logo/edu_rgroup.gif" /><br/><br/><br/>
+					<img src="logo/banner-2.jpg" /><br/><br/><br/>
+					<img src="logo/points-logo.png" /><br/><br/><br/>
+		</center>
+<!-- END SCROLLER CONTENT -->
+
+</div>
+
+
+<script type="text/javascript">
+
+/***********************************************
+* IFRAME Scroller script- © Dynamic Drive DHTML code library (www.dynamicdrive.com)
+* This notice MUST stay intact for legal use
+* Visit Dynamic Drive at http://www.dynamicdrive.com/ for full source code
+***********************************************/
+
+//Specify speed of scroll. Larger=faster (ie: 5)
+var scrollspeed=cache=1 //1
+
+//Specify intial delay before scroller starts scrolling (in miliseconds):
+var initialdelay=500
+
+//Get the height of the Div with Scroll Contents
+var divHeight = document.getElementById('datacontainer').offsetHeight; 
+
+function initializeScroller(){
+dataobj=document.all? document.all.datacontainer : document.getElementById("datacontainer")
+dataobj.style.top="10px"
+setTimeout("getdataheight()", initialdelay)
+}
+
+function getdataheight(){
+thelength=dataobj.offsetHeight
+if (thelength==0)
+setTimeout("getdataheight()",10)
+else
+scrollDiv()
+}
+
+function scrollDiv()
+{
+	dataobj.style.top=parseInt(dataobj.style.top)-scrollspeed+"px"
+	document.getElementById("datacontainer2").style.top= document.getElementById('datacontainer').offsetHeight + parseInt(dataobj.style.top)+"px"
+	if (parseInt(dataobj.style.top)<thelength*(-1)) {
+	dataobj.style.top= "0px"  
+	}
+	setTimeout("scrollDiv()",40)
+}
+
+if (window.addEventListener)
+window.addEventListener("load", initializeScroller, false)
+else if (window.attachEvent)
+window.attachEvent("onload", initializeScroller)
+else
+window.onload=initializeScroller
+
+</script>
+
+</body>
+</html>
+

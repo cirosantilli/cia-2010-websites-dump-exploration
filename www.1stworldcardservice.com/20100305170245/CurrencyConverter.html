@@ -1,0 +1,267 @@
+<HTML>
+<HEAD>
+   <TITLE>1stWorldCardService.com - Currency Converter</TITLE>
+</HEAD>
+<BODY BGCOLOR="#FFFFFF">
+<CENTER><!-- This entire page is a copyrighted work of 1stWorldCardService.com (c) 1999-2000 All rights reserved. -->
+<SCRIPT LANGUAGE=JavaScript><!-- Hide Script from Old Browsers
+/* 
+*/
+function roundToPennies(n)
+{
+   pennies = n * 100;
+   pennies = Math.round(pennies);
+   strPennies = "" + pennies;
+   len = strPennies.length;
+   first = strPennies.substring(0, len - 2) + ".";
+   last = strPennies.substring(len - 2, len);
+
+   if(first == ".")
+   {
+      first = "0."
+   }
+
+   if(last.length == 1)
+   {
+      last += "0";
+   }
+   return first + last;
+}
+
+function Compute()
+{
+   MoneyValue = document.forms['MoneyForm'].elements['MoneyFormIn'].value;
+   UnitPlace = document.forms['MoneyForm'].elements['Unit'].selectedIndex;
+   Unit2Place = document.forms["MoneyForm"].elements["Unit2"].selectedIndex;
+   UnitValue = document.forms['MoneyForm'].elements['Unit'].options[UnitPlace].value;
+   Unit2Value = document.forms['MoneyForm'].elements['Unit2'].options[Unit2Place].value;
+   UnitName = document.forms['MoneyForm'].elements['Unit'].options[UnitPlace].text;
+   Unit2Name = document.forms['MoneyForm'].elements['Unit2'].options[Unit2Place].text;
+
+   if(MoneyValue == "")
+   window.alert("You must choose an amout to convert");
+
+   else
+
+   if(UnitValue == "Alert")
+   window.alert("You must choose a first currency");
+
+   else
+
+   if(Unit2Value == "Alert")
+   window.alert("You must choose a second currency");
+
+   else
+   {
+      Money = eval(MoneyValue);
+
+      if(UnitName == Unit2Name)
+      document.forms['0'].elements['MoneyFormOut'].value = roundToPennies(Money);
+
+      else
+      {
+         ToTRL = eval(UnitValue);
+         FromTRL = eval(Unit2Value);
+
+         TRL = Money * ToTRL;
+         Money = TRL * FromTRL;
+
+         document.forms['0'].elements['MoneyFormOut'].value = roundToPennies(Money);
+     }
+   }
+}
+// --></SCRIPT> </HEAD><IMG SRC="Images/1stWorldCardServiceLogo-50.JPG" WIDTH=215 HEIGHT=104 ALIGN=bottom></CENTER>
+
+<H1><CENTER><FONT FACE="Helvetica">World Currency
+Converter</FONT></CENTER></H1>
+
+<CENTER><FONT FACE="Helvetica"><FORM ACTION="" METHOD=POST name=MoneyForm>
+   <CENTER><FONT FACE="Helvetica"><TABLE BORDER=0>
+      <TR>
+         <TD WIDTH=182>
+            <P ALIGN=right><FONT FACE="Helvetica">Enter In Your
+            Primary Currency: </FONT>
+         </TD>
+         <TD>
+            <P><FONT FACE="Helvetica"><INPUT TYPE=text NAME=MoneyFormIn VALUE="" SIZE=20></FONT>
+         </TD>
+         <TD>
+            <P><FONT FACE="Helvetica"><SELECT NAME=Unit>
+               <OPTION VALUE=Alert SELECTED>- Choose A Currency  -
+               <OPTION VALUE="2900.0000">DZD Algerian Dinars
+               <OPTION VALUE="170000.00">USD American Dollars
+               <OPTION VALUE="170000.00">ARP Argentinian Pesos
+               <OPTION VALUE="120000.00">AUD Australian Dollars
+               <OPTION VALUE="13000.000">ATS Austrian Schillings
+               <OPTION VALUE="170000.00">BSD Bahamian Dollars
+               <OPTION VALUE="82000.000">BBD Barbados Dollars
+               <OPTION VALUE="4400.0000">BEF Belgian Francs
+               <OPTION VALUE="170000.00">BMD Bermudian Dollars
+               <OPTION VALUE="150000.00">BRR Brazilian Real
+               <OPTION VALUE="270000.00">GBP British Pounds
+               <OPTION VALUE="92.000000">BGL Bulgarian Lev
+               <OPTION VALUE="120000.00">CAD Canadian Dollars
+               <OPTION VALUE="400.00000">CLP Chilean Pesos
+               <OPTION VALUE="20000.000">CNY Chinese Renmimbi
+               <OPTION VALUE="310000.00">CYP Cyprus Pounds
+               <OPTION VALUE="4900.0000">CSK Chech Coruna
+               <OPTION VALUE="24000.000">DKK Danish Croner
+               <OPTION VALUE="81000.000">NLG Dutch Guilders
+               <OPTION VALUE="61000.000">XEC Eastern Caribbean Units
+               <OPTION VALUE="49000.000">EGP Egyptian Pounds
+               <OPTION VALUE="180000.00">XEU European Currency Units
+               <OPTION VALUE="120000.00">FJD Fijian Dollars
+               <OPTION VALUE="30000.000">FIM Finnish Markka
+               <OPTION VALUE="27000.000">FRF French Francs
+               <OPTION VALUE="91000.000">DEM German Marks
+               <OPTION VALUE="54000000.0">XAU Gold Onces (New York)
+               <OPTION VALUE="580.00000">GRD Greek Drachmas
+               <OPTION VALUE="21000.000">HKD Hong Kong Dollars
+               <OPTION VALUE="840.00000">HUF Hungarian Forint
+               <OPTION VALUE="2300.0000">ISK Icelandic Krona
+               <OPTION VALUE="4600.0000">INR Indian Rupees
+               <OPTION VALUE="61.000000">IDR Indonesian Rupiah
+               <OPTION VALUE="240000.00">IEP Irish Punt
+               <OPTION VALUE="47000.000">ILS Israeli New Shekels
+               <OPTION VALUE="93.000000">ITL Italian Lira
+               <OPTION VALUE="4800.0000">JMD Jamacian Dollars
+               <OPTION VALUE="1400.0000">JPY Japanese Yen
+               <OPTION VALUE="230000.00">JOD Jordanian Dinar
+               <OPTION VALUE="110.00000">LBP Lebanese Pounds
+               <OPTION VALUE="4400.0000">LUF Luxembourg Francs
+               <OPTION VALUE="60000.000">MYR Malaysian Ringgit
+               <OPTION VALUE="21000.000">MXP Mexican New Pesos
+               <OPTION VALUE="110000.00">NZD New Zealand Dollars
+               <OPTION VALUE="22000.000">NOK Norwegian Kroner
+               <OPTION VALUE="4100.0000">PKR Pakistan Rupees
+               <OPTION VALUE="5600.0000">PHP Philippines Pesos
+               <OPTION VALUE="68000000.0">XPT Platinum Ounces (New York)
+               <OPTION VALUE="48000.000">PLZ Polish Zloty
+               <OPTION VALUE="900.00000">PTE Portuguese Escudo
+               <OPTION VALUE="22.000000">ROL Romanian Leu
+               <OPTION VALUE="28.000000">SUR Russian Rubles
+               <OPTION VALUE="44000.000">SAR Saudi Arabian Riyal
+               <OPTION VALUE="760000.00">XAG Silver Ounces (New York)
+               <OPTION VALUE="110000.00">SGD Singapore Dollars
+               <OPTION VALUE="4800.0000">SKK Slovakian Koruna
+               <OPTION VALUE="35000.000">ZAR South Afrikan Rand
+               <OPTION VALUE="180.00000">KRW South Korean Won
+               <OPTION VALUE="1100.0000">ESP Spanish Pesetas
+               <OPTION VALUE="230000.00">XDR Special Drawing Right
+               <OPTION VALUE="1000.0000">SDD Sudanese Dinar
+               <OPTION VALUE="21000.000">SEK Swedish Krona
+               <OPTION VALUE="110000.00">CHF Swiss Francs
+               <OPTION VALUE="5800.0000">TWD Taiwan Dollars
+               <OPTION VALUE="4900.0000">THB Thai Baht
+               <OPTION VALUE="27000.000">TTD Trinidad and Tobago Dollars
+               <OPTION VALUE="1.0000000">TRL Turkish Lira
+               <OPTION VALUE="330.00000">VEB Venezuelan Bolivar
+               <OPTION VALUE="130.00000">ZMK Zambian Kwacha
+            </SELECT></FONT>
+         </TD>
+      </TR>
+      <TR>
+         <TD WIDTH=182>
+            <P ALIGN=right><FONT FACE="Helvetica">Enter In Your
+            ConvertedCurrency: </FONT>
+         </TD>
+         <TD>
+            <P><FONT FACE="Helvetica"><INPUT TYPE=text NAME=MoneyFormOut VALUE="" SIZE=20></FONT>
+         </TD>
+         <TD>
+            <P><FONT FACE="Helvetica"><SELECT NAME=Unit2>
+               <OPTION VALUE=Alert SELECTED>- Choose A Currency  -
+               <OPTION VALUE="0.0003500">DZD Algerian Dinars
+               <OPTION VALUE="0.0000060">USD American Dollars
+               <OPTION VALUE="0.0000060">ARP Argentinian Pesos
+               <OPTION VALUE="0.0000081">AUD Australian Dollars
+               <OPTION VALUE="0.0000770">ATS Austrian Schillings
+               <OPTION VALUE="0.0000060">BSD Bahamian Dollars
+               <OPTION VALUE="0.0000120">BBD Barbados Dollars
+               <OPTION VALUE="0.0002300">BEF Belgian Francs
+               <OPTION VALUE="0.0000060">BMD Bermudian Dollars
+               <OPTION VALUE="0.0000066">BRR Brazilian Real
+               <OPTION VALUE="0.0000038">GBP British Pounds
+               <OPTION VALUE="0.0110000">BGL Bulgarian Lev
+               <OPTION VALUE="0.0000084">CAD Canadian Dollars
+               <OPTION VALUE="0.0025000">CLP Chilean Pesos
+               <OPTION VALUE="0.0000500">CNY Chinese Renmimbi
+               <OPTION VALUE="0.0000032">CYP Cyprus Pounds
+               <OPTION VALUE="0.0002000">CSK Chech Coruna
+               <OPTION VALUE="0.0000420">DKK Danish Croner
+               <OPTION VALUE="0.0000120">NLG Dutch Guilders
+               <OPTION VALUE="0.0000160">XEC Eastern Caribbean Units
+               <OPTION VALUE="0.0000200">EGP Egyptian Pounds
+               <OPTION VALUE="0.0000056">XEU European Currency Units
+               <OPTION VALUE="0.0000087">FJD Fijian Dollars
+               <OPTION VALUE="0.0000330">FIM Finnish Markka
+               <OPTION VALUE="0.0000370">FRF French Francs
+               <OPTION VALUE="0.0000110">DEM German Marks
+               <OPTION VALUE="0.000000019">XAU Gold Onces (New York)
+               <OPTION VALUE="0.0017000">GRD Greek Drachmas
+               <OPTION VALUE="0.0000470">HKD Hong Kong Dollars
+               <OPTION VALUE="0.0012000">HUF Hungarian Forint
+               <OPTION VALUE="0.0004400">ISK Icelandic Krona
+               <OPTION VALUE="0.0002200">INR Indian Rupees
+               <OPTION VALUE="0.0160000">IDR Indonesian Rupiah
+               <OPTION VALUE="0.0000041">IEP Irish Punt
+               <OPTION VALUE="0.0000210">ILS Israeli New Shekels
+               <OPTION VALUE="0.0110000">ITL Italian Lira
+               <OPTION VALUE="0.0002100">JMD Jamacian Dollars
+               <OPTION VALUE="0.0007200">JPY Japanese Yen
+               <OPTION VALUE="0.0000043">JOD Jordanian Dinar
+               <OPTION VALUE="0.0093000">LBP Lebanese Pounds
+               <OPTION VALUE="0.0002300">LUF Luxembourg Francs
+               <OPTION VALUE="0.0000170">MYR Malaysian Ringgit
+               <OPTION VALUE="0.0000470">MXP Mexican New Pesos
+               <OPTION VALUE="0.0000093">NZD New Zealand Dollars
+               <OPTION VALUE="0.0000460">NOK Norwegian Kroner
+               <OPTION VALUE="0.0002400">PKR Pakistan Rupees
+               <OPTION VALUE="0.0001800">PHP Philippines Pesos
+               <OPTION VALUE="0.000000015">XPT Platinum Ounces (New York)
+               <OPTION VALUE="0.0000210">PLZ Polish Zloty
+               <OPTION VALUE="0.0011000">PTE Portuguese Escudo
+               <OPTION VALUE="0.0440000">ROL Romanian Leu
+               <OPTION VALUE="0.0350000">SUR Russian Rubles
+               <OPTION VALUE="0.0000230">SAR Saudi Arabian Riyal
+               <OPTION VALUE="0.0000013">XAG Silver Ounces (New York)
+               <OPTION VALUE="0.0000090">SGD Singapore Dollars
+               <OPTION VALUE="0.0002100">SKK Slovakian Koruna
+               <OPTION VALUE="0.0000280">ZAR South Afrikan Rand
+               <OPTION VALUE="0.0054000">KRW South Korean Won
+               <OPTION VALUE="0.0009300">ESP Spanish Pesetas
+               <OPTION VALUE="0.0000044">XDR Special Drawing Right
+               <OPTION VALUE="0.0009700">SDD Sudanese Dinar
+               <OPTION VALUE="0.0000480">SEK Swedish Krona
+               <OPTION VALUE="0.0000091">CHF Swiss Francs
+               <OPTION VALUE="0.0001700">TWD Taiwan Dollars
+               <OPTION VALUE="0.0002000">THB Thai Baht
+               <OPTION VALUE="0.0000370">TTD Trinidad and Tobago Dollars
+               <OPTION VALUE="1.0000000">TRL Turkish Lira
+               <OPTION VALUE="0.0030000">VEB Venezuelan Bolivar
+               <OPTION VALUE="0.0080000">ZMK Zambian Kwacha
+            </SELECT></FONT>
+         </TD>
+      </TR>
+   </TABLE>
+    <INPUT TYPE=button NAME=Button VALUE="Convert Currency" onclick="Compute()"></FONT></CENTER>
+   
+   <BLOCKQUOTE><BLOCKQUOTE><FONT SIZE="-2" FACE="Helvetica">NOTICE:
+         The Currency Converter is not to be used for actual
+         transactions. It only produces a result that is close to the
+         ratio of various currencies, but it is not exact. Check
+         actual currency authorities for a final amount. </FONT>
+         
+         <P>&nbsp;</BLOCKQUOTE></BLOCKQUOTE>
+   
+   <CENTER><FONT SIZE="-2" FACE="Helvetica"><INPUT TYPE=button NAME=Button VALUE=" Close Window  " onclick="window.close()"></FONT></CENTER>
+</FORM> </FONT><FONT SIZE="-1" FACE="Helvetica"><!-- Simba says Roar. --></FONT>
+
+<P><FONT SIZE="-1" FACE="Helvetica">&copy; 2000
+1stWorldCardService.com. All rights reserved. </FONT>
+
+<P>&nbsp;
+
+<P></CENTER>
+</BODY>
+</HTML>

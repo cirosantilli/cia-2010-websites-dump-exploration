@@ -1,0 +1,154 @@
+ <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content=""/>
+<title>Global Waste</title>
+<link href="main.css" rel="stylesheet" type="text/css" />
+
+<script type='text/javascript' src='validation.js'></script>
+<script type="text/javascript">
+<!--
+var rules = new Array(); // stores the validation rules
+
+// standard form fields
+rules.push("required,q1,Please enter your First Name.");
+rules.push("required,q2,Please enter your Last Name.");
+rules.push("required,q3,Please enter your email address.");
+rules.push("valid_email,q3,Please enter a valid email address.");
+rules.push("required,q4,Please enter your Address.");
+rules.push("same_as,security,ss,Please enter a valid security code!");	
+-->
+</script>
+
+</head>
+<body >
+<div class="bodydiv" align="center">
+ <div class="container" align="left">
+ <div style="width:100%; float:left;">
+ 
+ <div class="logo"></div>
+ <div class="headright">
+ <div class="phone"></div>
+ <div id="mainNav">
+   
+   <ul id="menuTop" class="clearfix">
+    
+   
+    
+    <li class="item1"><a href="index.html">Home</a></li>
+    <li class="despartitor"></li>
+    <li class="item2"><a  href="about.html" >About Us</a></li>
+        <li class="despartitor"></li>
+    <li class="item3"><a href="services.html">Our Services</a></li>
+        <li class="despartitor"></li>
+	<li class="item4"><a  href="https://www.globalwastellc.com/order.php" >Order Now</a></li>
+        <li class="despartitor"></li>
+    <li class="item5"><a href="contact.html">Contact Us</a></li>
+        <li class="item"></li>
+   
+   </ul>
+    
+   </div>
+   
+   </div>
+   </div>
+  <div class="header" > </div>
+  
+
+  
+
+  <div class="content" >
+
+
+<div style="width:100%; float:left;">
+
+          <h1>Contact<span style=" color:#a47f0a; font-size:18px"></span></h1>
+          <div class="par" style="background-image:url(images/logo.jpg); background-position:center; background-repeat:no-repeat;">
+          <div style="float:left; width:300px;"><strong>Our main office is conveniently located at:</strong><br />
+561 W Roosevelt Blvd.<br />
+Philadelphia, PA 19120<br /><br />
+
+
+<strong>You can also email us with any questions:</strong><br />
+<a href="mailto:info@globalwastellc.com">info@globalwastellc.com</a><br /><br />
+
+<strong style="padding:8px 0px 0px 0px;">Or give us a call at:</strong><br />
+Tel: 215-914-0509<br />
+Toll free: 1 877-914-0509<br />
+Or fax us at:<br />
+215-455-3300<br />
+</div>
+<div class="contactform">
+<form method='post' action="email.php" onsubmit="return validateFields(this, rules)">
+                            <input type='hidden' name='recipient' value='info@globalwastellc.com' />
+                            <input type='hidden' name='email_from' value='info@globalwastellc.com' />
+							<input type='hidden' name='redirect_page' value='contact_info.html' />
+                            <input type='hidden' name='reply_to' value='%email%' />
+                            <input type='hidden' name='email_subject' value='Global Waste  _______ Contactform ' />
+                            <input type="hidden" name="email_html_template" value="email_tpl.html" />
+      <table width="100%" border="0" cellpadding="2" cellspacing="0" class="ntext">
+       <tr>
+          <td colspan="2" valign="top"><strong>Please fill this form to contact us.</strong></td>
+          </tr>
+          
+          <tr>
+          <td colspan="2" valign="top" style="height:10px;"></td>
+          </tr>
+        <tr>
+        
+          <td width="17%" valign="top"> *First Name: </td>
+          <td width="83%" valign="top"><input class="field" name="q1" type="text" id="Name" /></td>
+        </tr>
+        <tr>
+          <td valign="top">*Last Name: </td>
+          <td valign="top"><input name="q2" class="field" type="text" id="E-mail" /></td>
+        </tr>
+        <tr>
+          <td valign="top">*Email: </td>
+          <td valign="top"><input name="q3" class="field" type="text" id="Phone" /></td>
+        </tr>
+        <tr>
+          <td valign="top">*Address: </td>
+          <td valign="top"><input name="q4" class="field" type="text" id="Expected_budget" /></td>
+        </tr>
+        
+        <tr>
+          <td valign="top">Message:</td>
+          <td valign="top"><textarea name="q5" class="field1" cols="30" rows="5" id="Comments_Questions"></textarea></td>
+        </tr>
+         <tr>
+          <td valign="top"></td>
+          <td valign="top" style="font-size:11px;">*Required Fields </td>
+        </tr>
+        <tr>
+          <td valign="top">&nbsp;</td>
+          <td valign="top"><input type="submit" name="Submit" value="Submit" class="submit" /> <input type="reset" name="Submit2" value="Reset" class="submit" /></td>
+        </tr>
+      </table>
+    </form>
+
+          </div>
+          
+          </div>
+
+</div>
+
+    
+    </div>
+    
+ <div class="footer">
+    
+
+        <div class="meniufooter"><a href="index.html">home</a> | <a  href="about.html" >about us</a> | <a href="services.html">our services</a> | <a  href="https://www.globalwastellc.com/order.php" >order now</a> | <a href="contact.html">contact us</a></div>
+  </div>   
+
+    <div class="copy"><span id="Copyright">Copyright &copy; 2010  <strong>Global Waste</strong>  - All rights reserved. </span></div>
+ </div>
+
+ 
+
+ </div>
+</div>
+</body>
+</html>

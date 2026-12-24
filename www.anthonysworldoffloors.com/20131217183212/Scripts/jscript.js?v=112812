@@ -1,0 +1,30 @@
+﻿//ajax
+function pageLoad() {
+    addWaterMarks();
+}
+
+//no ajax
+$(document).ready(function () {
+    addWaterMarks();
+});
+
+function addWaterMarks()
+{
+    $('.watermark').focus(function () {
+        if ($(this).val() == $(this).attr('placeholder')) {
+            $(this).val('');
+        }
+    }).blur(function () {
+        if ($(this).val() == '') {
+            $(this).val($(this).attr('placeholder'));
+        }
+    });
+}
+
+function OnClientFileUploading(sender, args) {
+    $("input.buttonSubmit").attr("disabled", "disabled");
+}
+
+function OnClientFilesUploaded(sender) {
+    $("input.buttonSubmit").removeAttr("disabled");
+}

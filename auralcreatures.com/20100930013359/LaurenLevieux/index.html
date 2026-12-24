@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="author" content="Trevor LeVieux" />
+<link rel="stylesheet" type="text/css" href="shadowbox.css">
+<script type="text/javascript" src="shadowbox.js"></script>
+<script type="text/javascript">
+Shadowbox.init();
+</script>
+ <script src="js/fx.js" type="text/javascript" charset="utf-8"></script>
+<script type="text/javascript">
+
+	var width = 0;
+	var height = 0;
+	var divs=["a1","b1","c1","d1","e1","f1","g1","h1","i1","j1","k1","l1","m1","n1","o1","p1","q1","r1","s1","t1","u1","v1","w1","x1","y1","z1","aa1","bb1","cc1","dd1","ee1"];
+        var fade = {type: 'opacity', from:0, to:100, step: 2, delay:30};
+
+	window.onload = init;
+
+	function init()  {
+		alertSize();
+		document.getElementById("background").style.width = width + 'px';
+		var centerWPad = (width - 1070)/2;
+		var centerHPad = (height - 610)/2;
+		if(centerWPad > 0){
+			for(var i = 0; i<divs.length; i++){
+				var temp = document.getElementById(divs[i]).style.left;
+				document.getElementById(divs[i]).style.left = parseFloat(temp) + centerWPad + 'px';
+			}
+		}
+		if(centerHPad > 0){
+			for(var i = 0; i<divs.length; i++){
+				var temp = document.getElementById(divs[i]).style.top;
+				document.getElementById(divs[i]).style.top = parseFloat(temp) + centerHPad + 'px';
+			}
+		}
+                for(var i = 0; i<divs.length; i++){
+                    $fx('#'+divs[i]).fxAdd(fade).fxRun();
+                    document.getElementById(divs[i]).style.visibility = 'visible';
+                }
+	}
+
+	window.onresize = function (){
+		alertSize();
+		var centerWPad = (width - 1070)/2;
+		var centerHPad = (height - 610)/2;
+		if(centerWPad > 0 && centerHPad > 0){
+			document.getElementById("background").style.width = width + 'px';
+		}
+	}
+
+	function alertSize() {
+	  if( typeof( window.innerWidth ) == 'number' ) {
+		//Non-IE
+		width = window.innerWidth;
+		height = window.innerHeight;
+	  } else if( document.documentElement && ( document.documentElement.clientWidth || document.documentElement.clientHeight ) ) {
+		//IE 6+ in 'standards compliant mode'
+		width = document.documentElement.clientWidth;
+		height = document.documentElement.clientHeight;
+	  } else if( document.body && ( document.body.clientWidth || document.body.clientHeight ) ) {
+		//IE 4 compatible
+		width = document.body.clientWidth;
+		height = document.body.clientHeight;
+	  }
+	}
+
+</script>
+<style type="text/css">
+		html, body {height:100%; margin:0; padding:0;}
+</style>
+<title>Lauren LeVieux - Charcoal Wall</title>
+</head>
+
+<body>
+
+	<div align=center id="background"><img border=0 width="100%" src="wall2.gif"></div>
+	<div style=" visibility:hidden; position:absolute; left:192px; top:305px; width:170px; height:230px; background-color:black;" id="bb1" ></div>
+    <div style=" visibility:hidden; position:absolute; left:386px; top:304px; width:180px; height:230px; background-color:black;" id="cc1" ></div>
+    <div style=" visibility:hidden; position:absolute; left:584px; top:262px; width:196px; height:253px; background-color:black;" id="dd1" ></div>
+    <div style=" visibility:hidden; position:absolute; left:564px; top:60px; width:244px; height:183px; background-color:grey;" id="ee1" ></div>
+    <div style=" visibility:hidden; position:absolute; left:2px; top:179px;" id="a1"><a href="jpgs/horseHead.jpg" rel="shadowbox"><img border=0 id="a" src="largeWall/horseHead.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:190px; top:23px;" id="b1"><a href="jpgs/man.jpg" rel="shadowbox"><img border=0 id="b" src="largeWall/man.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:187px; top:139px;" id="c1"><a href="jpgs/ladyF.jpg" rel="shadowbox"><img border=0 id="c" src="largeWall/ladyF.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:196px; top:141px;" id="d1"><a href="jpgs/lady.jpg" rel="shadowbox"><img border=0 id="d" src="largeWall/lady.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:193px; top:318px;" id="e1"><a href="jpgs/manGun.jpg" rel="shadowbox"><img border=0 id="e" src="largeWall/manGun.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:386px; top:12px;" id="f1"><a href="jpgs/girl.jpg" rel="shadowbox"><img border=0 id="f" src="largeWall/girl.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:385px; top:247px;" id="g1"><a href="jpgs/gun.jpg" rel="shadowbox"><img border=0 id="g" src="largeWall/gun.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:386px; top:311px;" id="h1"><a href="jpgs/portrait4.jpg" rel="shadowbox"><img border=0 id="h" src="largeWall/portrait4.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:387px; top:536px;" id="i1"><a href="jpgs/knife.jpg" rel="shadowbox"><img border=0 id="i" src="largeWall/knife.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:568px; top:65px;" id="j1"><a href="jpgs/portrait2.jpg" rel="shadowbox"><img border=0 id="j" src="largeWall/portrait2.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:591px; top:272px;" id="k1"><a href="jpgs/shoe.jpg" rel="shadowbox"><img border=0 id="k" src="largeWall/shoe.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:812px; top:2px;" id="l1"><a href="jpgs/horse.jpg" rel="shadowbox"><img border=0 id="l" src="largeWall/horse.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:803px; top:254px;" id="m1"><a href="jpgs/portrait.jpg" rel="shadowbox"><img border=0 id="m" src="largeWall/portrait.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:835px; top:254px;" id="n1"><a href="jpgs/portrait3.jpg" rel="shadowbox"><img border=0 id="n" src="largeWall/portrait3.jpg"></a></div>
+
+    <div style=" visibility:hidden; position:absolute; left:1009px; top:241px;" id="o1"><a href="jpgs/1.jpg" rel="shadowbox"><img border=0 id="o" src="largeWall/1.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:396px; top:230px;" id="p1"><a href="jpgs/2.jpg" rel="shadowbox"><img border=0 id="p" src="largeWall/2.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:371px; top:317px;" id="q1"><a href="jpgs/3.jpg" rel="shadowbox"><img border=0 id="q" src="largeWall/3.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:169px; top:30px;" id="r1"><a href="jpgs/4.jpg" rel="shadowbox"><img border=0 id="r" src="largeWall/4.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:171px; top:360px;" id="s1"><a href="jpgs/5.jpg" rel="shadowbox"><img border=0 id="s" src="largeWall/5.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:171px; top:182px;" id="t1"><a href="jpgs/6.jpg" rel="shadowbox"><img border=0 id="t" src="largeWall/6.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:370px; top:10px;" id="u1"><a href="jpgs/7.jpg" rel="shadowbox"><img border=0 id="u" src="largeWall/7.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:554px; top:71px;" id="v1"><a href="jpgs/8.jpg" rel="shadowbox"><img border=0 id="v" src="largeWall/8.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:570px; top:269px;" id="w1"><a href="jpgs/9.jpg" rel="shadowbox"><img border=0 id="w" src="largeWall/9.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:624px; top:241px;" id="x1"><a href="jpgs/10.jpg" rel="shadowbox"><img border=0 id="x" src="largeWall/10.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:782px; top:58px;" id="y1"><a href="jpgs/11.jpg" rel="shadowbox"><img border=0 id="y" src="largeWall/11.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:786px; top:253px;" id="z1"><a href="jpgs/12.jpg" rel="shadowbox"><img border=0 id="z" src="largeWall/12.jpg"></a></div>
+    <div style=" visibility:hidden; position:absolute; left:1011px; top:51px;" id="aa1"><a href="jpgs/13.jpg" rel="shadowbox"><img border=0 id="aa" src="largeWall/13.jpg"></a></div>
+
+
+
+</body>
+</html>

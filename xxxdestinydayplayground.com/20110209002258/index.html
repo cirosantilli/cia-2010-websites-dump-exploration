@@ -1,0 +1,207 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-GB">
+<head>
+	<title>rawsuga records</title>
+	  <link href="jquery.tweet.css" rel="stylesheet">
+  <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
+<script src="tweet/jquery.tweet.js" charset="utf-8"></script>
+   <script>
+    jQuery(document).ready(function($) {
+      $(".tweet").tweet({
+        join_text: "auto",
+        username: "rawsugarecs",
+        avatar_size: 0,
+        count: 3,
+        auto_join_text_default: "we said,", 
+        auto_join_text_ed: "we",
+        auto_join_text_ing: "we were",
+        auto_join_text_reply: "we replied",
+        auto_join_text_url: "we were checking out",
+        loading_text: "loading tweets..."
+      });
+      $("#query").tweet({
+        avatar_size: 32,
+        count: 4,
+        query: "tweet.seaofclouds.com",
+        loading_text: "searching twitter..."
+      });
+      $("#userandquery").tweet({
+        count: 3,
+        query: "from:seaofclouds http",
+        loading_text: "searching twitter..."
+      });
+      $("#fromtwo").tweet({
+        avatar_size: 32,
+        count: 4,
+        username: ["seaofclouds", "laughingsquid"],
+        loading_text: "searching twitter...",
+        refresh_interval: 10
+      });
+      $("#list").tweet({
+        avatar_size: 32,
+        count: 4,
+        username: "twitter",
+        list: "team",
+        loading_text: "loading list..."
+      });
+      $("#empty").tweet({
+        avatar_size: 32,
+        count: 4,
+        query: "cieR8oog",
+        loading_text: "searching twitter..."
+      }).bind("empty", function() { $(this).append("No matching tweets found"); });
+    })
+  </script>
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+	<style media="screen" type="text/css">
+	#header {
+	background-image: url(images/microphone.png);
+}
+    </style>
+    <link href="raw.css" rel="stylesheet" type="text/css" />
+    <link href="crt-ie.css" rel="stylesheet" type="text/css" />
+    <link href="crt.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+<div id="header">
+<ul><li><a href="index.php">HOME</a></li>
+		<li><a href="aboutus.php">ABOUT US</a></li>
+	<li><a href="equipment.php">EQUIPMENT</a></li>
+  <li><a href="pix.php">PIX</a></li>
+  <li><a href="contact.php">CONTACT US</a></li>
+  <li><a href="rr.php">READ/RESPOND</a></li>
+  <li><a href="#">BLOG</a></li>
+	<li><a href="#">LINKS</a></li>
+  </ul>
+
+  <br clear="all" />
+</div><div id="studio"><div id="container" >
+<div class="colmask threecol">
+	<div class="colmid">
+		<div class="colleft">
+			<div class="col1">
+				<!-- Column 1 start -->
+				<h2>RAW SUGA SHACK STUDIOS</h2>
+				<p>We are a private appointment-only recording studio located in Torrance, CA.  Our studio has a professionally tuned control room and custom-built recording booth.  We utilize analog and digital equipment as well as recoding on the most popular platforms Protools and Logic.  We offer an additional pre-production station within the control room.  So while your recording session is going on, your team can simultaneously produce - silently.  An intimate setting and private lobby with 24/7 video-taped security access makes comfortability a plus during your creative process.</p>
+			  <!-- Column 1 end -->
+			</div>
+			
+			</div>
+	</div>
+</div>
+<div class="colmask blogstyle">
+	<div class="colmid">
+		<div class="colleft">
+			<div class="col1">
+				<!-- Column 1 start -->
+				<h2>music</h2>
+				<img style="visibility:hidden;width:0px;height:0px;" border="0" width="0" height="0" src="http://counters.gigya.com/wildfire/IMP/CXNID=2000002.0NXC/bT*xJmx*PTEyODQyMzEzMzE2MzUmcHQ9MTI4NDIzMTMzNjYxMiZwPTI3MDgxJmQ9cHJvX3BsYXllcl9maXJzdF9nZW4mZz*xJm89/OGM2MThhY2VmOTEwNDcxMTk3ZmRhZWQzMDAxNzVkNTgmb2Y9MA==.gif" />
+      <embed type="application/x-shockwave-flash" src="http://cache.reverbnation.com/widgets/swf/40/pro_widget.swf" height="199" width="350" align="top" bgcolor="#ffffff" loop="False" wmode="transparent" quality="best" allowscriptaccess="always" allownetworking="all" allowfullscreen="true" seamlesstabbing="true" flashvars="id=artist_575811&posted_by=artist_575811&skin_id=PWAS1008&font_color=b3afb3&auto_play=false&shuffle=false"/>
+      </embed>
+				<!-- Column 1 end -->
+			</div>
+			<div class="col2" id="gossip">
+				<!-- Column 2 start -->
+				<h2>Gossip</h2>
+              <script src="http://feeds.feedburner.com/theybf/DhvA?format=sigpro" type="text/javascript" ></script><noscript><p>Subscribe to RSS headline updates from: <a href="http://feeds.feedburner.com/theybf/DhvA"></a><br/>Powered by FeedBurner</p> </noscript>
+			  <!-- Column 2 end -->
+			</div>
+			<div class="col3">
+				<!-- Column 3 start -->
+				<h2>twitter</h2>
+				 <div class='tweet' id="twitter">
+                 </div>
+			  <!-- Column 3 end -->
+			</div>
+		</div>
+	</div>
+</div>
+<div class="colmask leftmenu">
+	<div class="colleft">
+		<div class="col1">
+			<!-- Column 1 start -->
+		<div id="scrolling"><div id="inside_scroll"><img src="images/IMG_2130.jpg" alt="" /><img src="images/IMG_2132.jpg" alt="" /><img src="images/IMG_2133.jpg" alt="" />
+        <img src="images/IMG_2134.jpg" alt="" /><img src="images/IMG_2135.jpg" alt="" /><img src="images/IMG_2136.jpg" alt="" /><img src="images/IMG_2137.jpg" alt="" />
+        <img src="images/IMG_2138.jpg" alt="" /><img src="images/IMG_2139.jpg" alt="" /><img src="images/IMG_2140.jpg" alt="" /><img src="images/IMG_2141.jpg" alt="" />
+        <img src="images/IMG_2142.jpg" alt="" /></div></div><!-- Column 1 end -->
+		</div>
+		<div class="col2">
+			<!-- Column 2 start -->
+			<h2>Studio Shots</h2>
+			<p>Click images to see details of our studio</p>
+			<!-- Column 2 end -->
+		</div>
+	</div>
+</div>
+<div class="colmask doublepage">
+	<div class="colleft">
+		<div class="col1" id="equip">
+			<img src="images/equipment.gif" alt="" />
+			<p>A list of some of the equipment avaliable on site:</p>
+		  <h3>CONSOLE</h3>
+			<ul>
+				<li>Mackie Mixing Board</li>
+			</ul>
+			<h3>MICROPHONE:</h3>
+			<ul>
+				<li>AKG</li>
+			</ul>
+            <h3>OUTBOARD GEAR:</h3>
+			<ul>
+				<li>Avalon MicPre</li>
+		  </ul>
+            <h3>RECORDERS:</h3>
+			<ul>
+				<li>Digidesign Protools 8</li>
+			    <li>Logic 9</li>
+			</ul>
+          <h3>software:</h3>
+			<ul>
+			 <li> Reason
+			  </li>
+			</ul>
+            <h3>monitoring:</h3>
+			<ul>
+				<li>Makie</li>
+			</ul>
+            <h3>instruments:</h3>
+			<ul>
+				<li>Bass</li>
+			    <li>Guitar</li>
+			</ul>
+		  <h3>hardware & midi</h3>
+			<ul>
+				<li>M-Audio Midi Keyboard, </li>
+				<li>Akai MPC 200XL</li>
+			    <li>Korg Triton </li>
+			    <li>Korg </li>
+			    <li>Trinity </li>
+			    <li>Technic Vinyl Turntables & CD turntables</li>
+			</ul>
+		  <!-- Column 1 end -->
+          </div>
+		<div class="col2">
+			<!-- Column 2 start -->
+			<h2>Links</h2>
+		  <p id="links"><a href="#">facebook</a> <a href="#">reverbnation</a> <a href="#">twitter</a> </p>
+		  
+		  <h2>Contact Us</h2>
+            <form action="" method="post">NAME <input name="name" type="text" /><br /><br />
+            EMAIL <input name="email" type="text" /><br /><br />
+            <textarea name="messege" cols="30" rows="10"></textarea><br /><br />
+            <input id="submitb" name="" type="submit" />
+            
+            </form>
+		  <!-- Column 2 end -->
+		</div>
+	</div>
+</div>
+<br clear="all" /><div id="footer">
+	<p align="center">2011&copy; RAWSUGARECORDS all rights reserved Site Designed by:sixor12.com</p>
+</div></div></div>
+
+
+
+</body>
+</html>

@@ -1,0 +1,762 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>World-airport-transfer.com : Airport shuttle and private transfer worldwide.</title>
+<META NAME="description" content="Airport shuttle service and private transfer service worldwide. Book now your airport transfer and save your precious vacation time with world-airport-transfer.com!">
+<META NAME="keywords" content="Airport shuttle, hotel transfer, airport bus service, airport transportation, airport shuttle, Airport transportation.">
+<link href="css/all.css" type="text/css" rel="stylesheet" />
+<!--[if lt IE 7]><link rel="stylesheet" type="text/css" href="css/ie6.css" media="screen"/><![endif]-->
+<!--[if IE]><link rel="stylesheet" type="text/css" href="css/lt7.css" media="screen"/><![endif]-->
+<link href="http://www.world-airport-transfer.com/config/ui.datepicker.css" type="text/css" rel="stylesheet" />
+<link href="http://www.world-airport-transfer.com/css/general.css" type="text/css" rel="stylesheet" />
+<script language='javascript' type='text/javascript' src='http://www.world-airport-transfer.com/config/jquery-1.3.2.js'></script>
+<script language='javascript' type='text/javascript' src='http://www.world-airport-transfer.com/config/ui.core.js'></script>
+<script language='javascript' type='text/javascript' src='http://www.world-airport-transfer.com/config/ui.datepicker.js'></script>
+<script language='javascript' type='text/javascript' src='http://www.world-airport-transfer.com/config/general.js'></script>
+<script src="http://www.world-airport-transfer.com/config/bubbletip/jQuery.bubbletip-1.0.6.js" type="text/javascript"></script>
+<link href="http://www.world-airport-transfer.com/css/bubbletip.css" rel="stylesheet" type="text/css" />
+<!--[if IE]>
+<link href="http://www.world-airport-transfer.com/css/bubbletip-IE.css" rel="stylesheet" type="text/css" />
+<![endif]-->
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-8039965-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script><script language="javascript">
+function xgetCountry(continent)
+{
+	var requestUrl;
+	document.getElementById('x_countries').innerHTML = "";
+    requestUrl = "showCountries.php?country=" + encodeURIComponent(continent);
+    CreateXmlHttpObj();
+
+    if(XmlHttpObj_2){
+        XmlHttpObj_2.onreadystatechange = process_xcountry;
+        XmlHttpObj_2.open("GET", requestUrl, true);
+        XmlHttpObj_2.send( null );
+    }
+}
+
+function process_xcountry()
+{
+	document.getElementById('x_countries').innerHTML = 'Loading please wait...';
+
+    if( XmlHttpObj_2.readyState == 4 ){
+        if( XmlHttpObj_2.status == 200 ){            
+            xpopulate_countries(XmlHttpObj_2.responseXML.documentElement);
+        }else{
+            alert("problem retrieving data from the server, status code: "  + XmlHttpObj_2.status);
+        }
+    }
+}
+
+function xpopulate_countries(countryNode){
+	
+    var countryNodes = countryNode.getElementsByTagName('city_xml');
+    var idValue;
+    var textValue;
+    var optionItem = "";
+
+    for( var count = 0; count < countryNodes.length; count++ ){
+        textValue = GetInnerText_region(countryNodes[count]);
+        if((textValue!="undefined")	&& (textValue!="Countries"))
+			optionItem += "<li><a href=\"#\" onclick=\"xgetAirport('"+ textValue +"');return false;\">"+ textValue +"</a></li>";
+    }
+	
+	document.getElementById('x_countries').innerHTML = optionItem;
+}
+
+function xgetAirport(country){
+    var requestUrl;
+	document.getElementById('x_airport').innerHTML = "";
+    requestUrl = "showCities.php?country=" + encodeURIComponent(country);
+    CreateXmlHttpObj();
+
+    if(XmlHttpObj_2){
+        XmlHttpObj_2.onreadystatechange = process_xairport;
+        XmlHttpObj_2.open("GET", requestUrl, true);
+        XmlHttpObj_2.send( null );
+    }
+}
+
+function process_xairport(){
+    document.getElementById('x_airport').innerHTML = 'Loading please wait...';
+
+    if( XmlHttpObj_2.readyState == 4 ){
+        if( XmlHttpObj_2.status == 200 ){            
+            xpopulate_cities(XmlHttpObj_2.responseXML.documentElement);
+        }else{
+            alert("problem retrieving data from the server, status code: "  + XmlHttpObj_2.status);
+        }
+    }
+}
+
+function xpopulate_cities(countryNode){
+	
+    var countryNodes = countryNode.getElementsByTagName('city_xml');
+    var idValue;
+    var textValue;
+    var optionItem = "";
+
+    for( var count = 0; count < countryNodes.length; count++ ){
+        textValue = GetInnerText_region(countryNodes[count]);
+        if((textValue!="undefined")	&& (textValue!="Airport, Port")) {
+			var sName = textValue.split("+");
+			var cleanStrAirport = str_replace (' ', '_', sName[2]);
+			optionItem += "<li><a href='"+ escape(sName[0]) +"'><b>"+ sName[2] +"</b> - "+ sName[1] +" - "+ sName[3] +"</a></li>";
+		}	
+    }
+	
+	document.getElementById('x_airport').innerHTML = optionItem;
+}
+</script>
+</head>
+<body>
+<input type="hidden" name="hidAirport" id="hidAirport" />
+	<div id="wrapper">
+		<div id="main">
+			<div class="logo"><a href="http://www.world-airport-transfer.com/index.php" title="Book all your ground transportation needs, airport transfers, airport shuttle and shore transfers with World-Airport-Transfer.com">WorldAirportTransfer.com</a></div>			<div id="container">
+				<div class="content">
+					<div class="visuel-box">
+						<div class="visuel-content">
+							<div class="holder">
+								<div class="frame">
+									<img src="images/img-06.jpg" alt="image description" />
+									<h2 class="number-one"> N1 Airport  Transfer Company</h2>
+									<div class="news-box">
+										<div class="news">
+											<h3>News</h3>
+											<p>+ 400 airports worldwide in 90 countries </p>
+											<!--<a href="#" class="btn-next">btn</a>!-->
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="visuel-sidear">
+							<ul class="visuel-list">
+								<li>
+									<div>
+										<strong>Fast and reliable</strong>
+									</div>
+								</li>
+								<li>
+									<div>
+										<strong>Economic</strong>
+									</div>
+								</li>
+								<li>
+									<div>
+										<strong>Easy booking process</strong>
+									</div>
+								</li>
+							</ul>
+							<div class="garantee-box">
+								<h3><strong>Our price</strong> guarantee</h3>
+								
+							</div>
+						</div>
+					</div>
+					<div class="books-content">
+						<div class="holder">
+							<div class="frame">
+								<h2 style="font-size:24px; padding-left:3px;"><strong>Book in 3 easy steps</strong></h2>
+								<div class="books-holder">
+									<div class="books-box" style="margin-top:13px;">
+										<h3>1 - Select  continent</h3>
+										
+                                        <div style="height:242px; overflow-y:scroll; margin-top:15px; margin-right:5px; margin-bottom:10px;">
+                                                                                <ul>
+                                        											<li><a href="#" onclick="xgetCountry('Africa'); return false;">Africa</a></li>
+																					<li><a href="#" onclick="xgetCountry('Asia'); return false;">Asia</a></li>
+																					<li><a href="#" onclick="xgetCountry('Australia And Oceania'); return false;">Australia And Oceania</a></li>
+																					<li><a href="#" onclick="xgetCountry('Caribbean'); return false;">Caribbean</a></li>
+																					<li><a href="#" onclick="xgetCountry('Central America'); return false;">Central America</a></li>
+																					<li><a href="#" onclick="xgetCountry('Europe'); return false;">Europe</a></li>
+																					<li><a href="#" onclick="xgetCountry('North America'); return false;">North America</a></li>
+																					<li><a href="#" onclick="xgetCountry('South America'); return false;">South America</a></li>
+											                                        
+                                        </ul>
+                                        </div>
+                                        
+									</div>
+									<div class="books-box"  style="margin-top:13px;">
+										<h3>2 - Select country</h3>
+										
+                                        <div style="height:242px; overflow-y:scroll; margin-top:15px; margin-right:5px; margin-bottom:10px;">
+                                        <ul id="x_countries">
+										</ul>
+                                        </div>
+                                        
+									</div>
+									<div class="books-box" style="margin-top:13px;">
+										<h3>3 - Select airport / port</h3>
+                                        
+                                        <div style="height:242px; overflow-y:scroll; margin-top:15px; margin-right:5px; margin-bottom:10px;">
+										<ul id="x_airport">
+										</ul>
+                                        </div>
+                                        
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="cruises-content" style="margin-top:8px;">
+						<div class="holder">
+							<div class="frame">
+								<h2 style="font-size:22px;padding-left:3px;"><strong>Airport, port, or train station transfer</strong></h2>
+								<div class="cruises-holder">
+									<div class="cruises-box" style="margin-top:15px;">
+										<a href="#"><img src="images/img-07.jpg" alt="image description" /></a>
+                                        <form name="frm_search_code" method="post" action="search_code.php">
+                                        <div class="cruises-txt">
+                                        	
+											                                        	<h3><span class="B16Blue">Search Airport</span></h3>
+                                            <p>Airport Code <input name="code" type="text" size="10" /></p>
+                                            <span class="link"><a href="#" title="more2" onclick="javascript:document.frm_search_code.submit();return false;">Search</a></span>
+                                        </div>
+                                        </form>
+									</div>
+									<div class="cruises-box indent" style="margin-top:15px;">
+										<a href="http://www.world-airport-transfer.com/boat-transfer"><img src="images/img-08.jpg" alt="image description" /></a>
+										<div class="cruises-txt">
+											<h3>Shore and Port Transfers</h3>
+											<p>Book with us your transfer to or from your cruise ship.</p>
+											<span class="link"><a href="http://www.world-airport-transfer.com/boat-transfer" title="more2">more</a></span>
+										</div>
+									</div>
+									<div class="cruises-box" style="margin-top:15px;">
+										<a href="http://www.world-airport-transfer.com/train-station"><img src="images/img-09.jpg" alt="image description" /></a>
+										<div class="cruises-txt">
+											<h3>Train Station transfers</h3>
+											<p>Arrive in style! Book with us your transfer from the train station to the city.</p>
+											<span class="link"><a href="http://www.world-airport-transfer.com/train-station" title="more3">more</a></span>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="sidebar">
+				<div class="form-transfer">
+						<div>
+                        	<div class="holder">
+                            	<div style="margin-left:10px; padding-top:10px;"><h3>Book a transfer</h3></div>
+                            </div>
+							<div class="frame">
+								
+								<form action="http://www.world-airport-transfer.com/quick_quote.php" name="frm_transfer_quote" method="get">
+									<fieldset>
+										<div class="form-holder">
+											<label for="country">In</label>
+											<select id="country" name="country" onChange="show_airports(this.value)">
+												<option value="">Country</option>
+                                                <option value="Australia">Australia</option>
+												<option value="France">France</option>
+                                                <option value="Greece">Greece</option>
+                                                <option value="Italy">Italy</option>
+                                                <option value="Netherlands">Netherlands</option>
+                                                <option value="Singapore">Singapore</option>
+                                                <option value="Spain">Spain</option>
+                                                <option value="United Kingdom" title="United Kingdom">United Kingdom</option>
+                                                <option value="Usa">USA</option>
+                                                <option value="">---------------</option>
+												<option value="Antigua And Barbuda">Antigua And Barbuda</option><option value="Argentina">Argentina</option><option value="Aruba">Aruba</option><option value="Australia">Australia</option><option value="Austria">Austria</option><option value="Azerbaijan">Azerbaijan</option><option value="Bahamas">Bahamas</option><option value="Belgium">Belgium</option><option value="Bolivia">Bolivia</option><option value="Botswana">Botswana</option><option value="Brazil">Brazil</option><option value="British Virgin Islands">British Virgin Islands</option><option value="Brunei">Brunei</option><option value="Bulgaria">Bulgaria</option><option value="Cambodia">Cambodia</option><option value="Canada">Canada</option><option value="Chile">Chile</option><option value="China">China</option><option value="Colombia">Colombia</option><option value="Costa Rica">Costa Rica</option><option value="Croatia">Croatia</option><option value="Cyprus">Cyprus</option><option value="Czech Republic">Czech Republic</option><option value="Denmark">Denmark</option><option value="Dominican Republic">Dominican Republic</option><option value="Ecuador">Ecuador</option><option value="Egypt">Egypt</option><option value="El Salvador">El Salvador</option><option value="Estonia">Estonia</option><option value="Fiji">Fiji</option><option value="Finland">Finland</option><option value="France">France</option><option value="French Caribbean">French Caribbean</option><option value="French Polynesia">French Polynesia</option><option value="Germany">Germany</option><option value="Greece">Greece</option><option value="Grenada">Grenada</option><option value="Guatemala">Guatemala</option><option value="Hong Kong">Hong Kong</option><option value="Hungary">Hungary</option><option value="Iceland">Iceland</option><option value="India">India</option><option value="Indonesia">Indonesia</option><option value="Ireland">Ireland</option><option value="Israel">Israel</option><option value="Italy">Italy</option><option value="Jamaica">Jamaica</option><option value="Japan">Japan</option><option value="Jordan">Jordan</option><option value="Kazakhstan">Kazakhstan</option><option value="Kenya">Kenya</option><option value="Korea">Korea</option><option value="Lithuania">Lithuania</option><option value="Luxembourg">Luxembourg</option><option value="Macau">Macau</option><option value="Madagascar">Madagascar</option><option value="Malaysia">Malaysia</option><option value="Malta">Malta</option><option value="Mexico">Mexico</option><option value="Morocco">Morocco</option><option value="Netherlands">Netherlands</option><option value="New Caledonia">New Caledonia</option><option value="Nicaragua">Nicaragua</option><option value="Oman">Oman</option><option value="Panama">Panama</option><option value="Paraguay">Paraguay</option><option value="Peru">Peru</option><option value="Philippines">Philippines</option><option value="Poland">Poland</option><option value="Portugal">Portugal</option><option value="Qatar">Qatar</option><option value="Romania">Romania</option><option value="Russia">Russia</option><option value="Singapore">Singapore</option><option value="Slovak Republic">Slovak Republic</option><option value="Slovenia">Slovenia</option><option value="South Africa">South Africa</option><option value="Spain">Spain</option><option value="Sri Lanka">Sri Lanka</option><option value="Switzerland">Switzerland</option><option value="Taiwan">Taiwan</option><option value="Tanzania">Tanzania</option><option value="Thailand">Thailand</option><option value="Tunisia">Tunisia</option><option value="Turkey">Turkey</option><option value="U.A.E.">U.A.E.</option><option value="Ukraine">Ukraine</option><option value="United Kingdom">United Kingdom</option><option value="Uruguay">Uruguay</option><option value="USA">USA</option><option value="Vietnam">Vietnam</option><option value="Zambia">Zambia</option><option value="Zimbabwe">Zimbabwe</option>											</select>
+											<div style="overflow: hidden; height:20px;width:130px;">
+                                            <select id="city" name="city" class="type-city" onchange="show_resorts(this.value)" style="z-index:100;">
+												<option value=""></option>
+											</select>
+                                            </div>
+										</div>
+										<div class="form-holder">
+											<label for="city">To</label>
+											<select name="price_name" id="price_name" class="type-end">
+												<option value=""></option>
+											</select>
+										</div>
+										<div class="form-holder calend">
+											<label for="on">On</label>
+                                                                                        <select name="d" style="width:40px;"  onchange="SelectDateOfTour()">
+												<option value="01">1</option><option value="02">2</option><option value="03" selected>3</option><option value="04">4</option><option value="05">5</option><option value="06">6</option><option value="07">7</option><option value="08">8</option><option value="09">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option><option value="26">26</option><option value="27">27</option><option value="28">28</option><option value="29">29</option><option value="30">30</option><option value="31">31</option>                                            </select>&nbsp;&nbsp;
+                                            <select name="m" style="width:80px;"  onchange="SelectDateOfTour()">
+                                            <option value="02/2011">Feb 2011</option><option value="03/2011">Mar 2011</option><option value="04/2011">Apr 2011</option><option value="05/2011">May 2011</option><option value="06/2011">Jun 2011</option><option value="07/2011">Jul 2011</option><option value="08/2011">Aug 2011</option><option value="09/2011">Sep 2011</option><option value="10/2011">Oct 2011</option><option value="11/2011">Nov 2011</option><option value="12/2011">Dec 2011</option><option value="01/2012">Jan 2012</option><option value="02/2012">Feb 2012</option><option value="03/2012">Mar 2012</option><option value="04/2012">Apr 2012</option><option value="05/2012">May 2012</option><option value="06/2012">Jun 2012</option><option value="07/2012">Jul 2012</option><option value="08/2012">Aug 2012</option><option value="09/2012">Sep 2012</option><option value="10/2012">Oct 2012</option><option value="11/2012">Nov 2012</option><option value="12/2012">Dec 2012</option><option value="01/2013">Jan 2013</option><option value="02/2013">Feb 2013</option><option value="03/2013">Mar 2013</option><option value="04/2013">Apr 2013</option><option value="05/2013">May 2013</option><option value="06/2013">Jun 2013</option><option value="07/2013">Jul 2013</option><option value="08/2013">Aug 2013</option><option value="09/2013">Sep 2013</option><option value="10/2013">Oct 2013</option><option value="11/2013">Nov 2013</option><option value="12/2013">Dec 2013</option><option value="01/2014">Jan 2014</option><option value="02/2014">Feb 2014</option><option value="03/2014">Mar 2014</option><option value="04/2014">Apr 2014</option><option value="05/2014">May 2014</option><option value="06/2014">Jun 2014</option><option value="07/2014">Jul 2014</option><option value="08/2014">Aug 2014</option><option value="09/2014">Sep 2014</option><option value="10/2014">Oct 2014</option><option value="11/2014">Nov 2014</option><option value="12/2014">Dec 2014</option>                                            </select>
+                                            
+											<input type="hidden" value="02/03/2011" name="datearrival" id="datearrival" />
+                     								
+											
+										</div>
+                                        
+                                        <div class="form-holder">
+                                        <label class="type-label" for="at">At</label>
+											<input type="text" name="hour" value="" class="type-date" id="hour"/>   
+                                            <label class="type-label" for="h" style="width:15px;">H</label>
+                                            <input type="text" value="" class="type-date" name="minute" id="minute" />
+                                        </div>
+                                        
+										<div class="form-holder" style="margin-left:10px;">
+											<div class="radio" style="width:90px;">
+												<input type="radio" name="trip" id="way" value="1"  checked="checked" />
+												<label for="way">One Way</label>
+											</div>
+											<div class="radio" style="margin-left:5px;">
+												<input type="radio" name="trip" id="trip" value="2"  />
+												<label for="trip">Round Trip</label>
+											</div>
+										</div>
+										<div class="quote-holder">
+											<label for="persons">No of persons</label>
+											<select id="persons" name="persons">
+												<option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option>											</select>&nbsp;&nbsp;
+											<img src="http://www.world-airport-transfer.com/images/btn-quote.gif" style="cursor:pointer;" onclick="javascript: validateQuickQuote()" />
+                                            
+										</div>
+									</fieldset>
+								</form>
+							</div>
+						</div>
+					</div>
+                    
+					<div class="contact-box">
+						<div class="contact-image"></div>
+						<strong>Call us at</strong>
+						<strong>+ 1 415 992 5625</strong>
+						<p>Contact us by <a class="linkB14White" rel="nofollow" href="http://www.world-airport-transfer.com/contact-us.php#formcontact">email</a> | <a id="chat" rel="nofollow" href='http://server.iad.liveperson.net/hc/42623859/?cmd=file&file=visitorWantsToChat&site=42623859&byhref=1&imageUrl=http://server.iad.liveperson.net/hcp/Gallery/ChatButton-Gallery/English/General/1a' target='chat42623859'  onClick="javascript:window.open('http://server.iad.liveperson.net/hc/42623859/?cmd=file&file=visitorWantsToChat&site=42623859&imageUrl=http://server.iad.liveperson.net/hcp/Gallery/ChatButton-Gallery/English/General/1a&referrer='+escape(document.location),'chat42623859','width=475,height=400,resizable=yes');return false;" class="linkB14White" >
+chat</a></p>
+					</div>
+					<div class="sidebar-menu">
+						<div class="holder">
+							<div class="frame">
+								<ul class="menu">
+									<li>
+                                    	<div class="menu-home"></div>
+                                        <div style="menu-a"><a href="http://www.world-airport-transfer.com/index.php">Home</a></div>
+                                    </li>
+									<li>
+                                    	<div class="menu-about"></div>
+                                        <div style="menu-a"><a href="http://www.world-airport-transfer.com/aboutus.php" rel="nofollow">About Us</a></div>
+                                    </li>
+									<li>
+                                    	<div class="menu-corporate"></div>
+                                        <div style="menu-a"><a href="http://www.world-airport-transfer.com/corporate-travel.php" rel="nofollow">Corporate</a></div>
+                                    </li>
+									<li>
+                                    	<div class="menu-question"></div>
+                                        <div style="menu-a"><a href="http://www.world-airport-transfer.com/faq.php" rel="nofollow">Frequently Asked Questions</a></div>
+                                    </li>
+									<li>
+                                    	<div class="menu-airport"></div>
+                                        <div style="menu-a"><a href="http://www.world-airport-transfer.com/airport_guide.php">Airport Guide</a></div>
+                                    </li>
+									<li>
+                                    	<div class="menu-find"></div>
+                                        <div style="menu-a"><a href="http://www.city-discovery.com">Find Tours &amp; Activities</a></div>
+                                    </li>
+									<li>
+                                    	<div class="menu-map"></div>
+                                        <div style="menu-a"><a href="http://www.world-airport-transfer.com/list-airport-transfers.php">All our airport transfers / SiteMap</a></div>
+                                    </li>
+									<li>
+                                    	<div class="menu-links"></div>
+                                        <div style="menu-a"><a href="http://www.world-airport-transfer.com/links.php"  rel="nofollow">Links</a></div>
+                                    </li>
+								</ul>
+							</div>
+						</div>
+					</div>
+                    					<!-- 
+                    <div class="mobile-box">
+						<h3><strong>Mobile</strong> Boarding Pass</h3>
+						<p>Reiceive your boarding pass on your mobile device!</p>
+						<a href="#" class="read-more">coming soon</a>
+					</div>
+                    !-->
+					<div class="price-box">
+						<div class="price-content">
+							<h3>New York</h3>
+							<h4>JFK / Manhattan</h4>
+
+						</div>
+						<div class="price">
+							<p><span>from</span>21<em>$</em></p>
+							<a href="http://www.world-airport-transfer.com/new_york/27/JFK/john_f_kennedy_international_airport" class="btn-bookmark">Book now</a>
+						</div>
+					</div>
+                    		
+<div id="tip_hour" style="display:none; width:250px;" class='R11DarkBlue'>(european format) i.e. for 3pm please write 15 H 00. Please indicate the actual time of your arrival provided by the airline company</div>			
+<script language="javascript">
+$('#hour').bubbletip($('#tip_hour'), { positionAtElement: $('#minute'),deltaDirection: 'right' });
+$.each(jQuery.browser, function(i) {
+   if($.browser.msie){
+      $(function() {
+	
+		$("#city")
+	
+			.mouseover(function(){
+				$(this)
+					.data("origWidth", $(this).css("width"))
+					.css("width", "auto");
+			})
+	
+			.blur(function(){
+				$(this).css("width", "120px");
+			});
+		
+	
+	});
+   }
+});
+</script>				</div>
+			</div>
+		</div>
+		<div id="footer">
+			<div class="footer-holder">
+				
+                
+                   
+                <!-- 
+                <div class="pub-content">
+					<div class="holder">
+						<div class="frame">
+							<div class="pub-holder">
+								<div class="pub-box">
+									<a href="#"><img src="images/img-01.gif" alt="image description" /></a>
+									<div class="pub-txt">
+										<h3>New year saving </h3>
+										<p>Boloboloo olo Bololobo oloboloo olo Bolo loboBoloboloo</p>
+										<span class="link"><a href="#">Let’s go</a></span>
+									</div>
+								</div>
+								<div class="pub-box">
+									<a href="#"><img src="images/img-02.gif" alt="image description" /></a>
+									<div class="pub-txt">
+										<h3>January  cruise event</h3>
+										<p>Boloboloo olo Bololobo  oloboloo olo Bolo lobo Boloboloo</p>
+										<span class="link"><a href="#">Let’s go</a></span>
+									</div>
+								</div>
+								<div class="pub-box">
+									<a href="#"><img src="images/img-03.gif" alt="image description" /></a>
+									<div class="pub-txt">
+										<h3>New year saving</h3>
+										<p>Boloboloo olo Bololobo  oloboloo olo Bolo loboBoloboloo</p>
+										<span class="link"><a href="#">Let’s go</a></span>
+									</div>
+								</div>
+								<div class="pub-box">
+									<a href="#"><img src="images/img-04.gif" alt="image description" /></a>
+									<div class="pub-txt">
+										<h3>Earn <br /> 10,000 points</h3>
+										<p>Boloboloo olo Bololobo  oloboloo olo Bolo loboBoloboloo</p>
+										<span class="link"><a href="#">Let’s go</a></span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+                !-->
+                
+              <div class="footer">
+					<ul class="contact-list">
+						<li>CONTACT US: TOLL FREE 1-866-988-TOUR</li>
+						<li><a  rel="nofollow" id="chat" href='http://server.iad.liveperson.net/hc/42623859/?cmd=file&file=visitorWantsToChat&site=42623859&byhref=1&imageUrl=http://server.iad.liveperson.net/hcp/Gallery/ChatButton-Gallery/English/General/1a' target='chat42623859'  onClick="javascript:window.open('http://server.iad.liveperson.net/hc/42623859/?cmd=file&file=visitorWantsToChat&site=42623859&imageUrl=http://server.iad.liveperson.net/hcp/Gallery/ChatButton-Gallery/English/General/1a&referrer='+escape(document.location),'chat42623859','width=475,height=400,resizable=yes');return false;">CHAT</a></li>
+						<li><a  rel="nofollow" id="call" href='http://server.iad.liveperson.net/hc/42623859/?cmd=file&file=visitorWantsToTalk&site=42623859&byhref=1&imageUrl=http://server.iad.liveperson.net/hcp/Gallery/CallButton-Gallery/English/General/1a' target='call42623859'  onClick="javascript:window.open('http://server.iad.liveperson.net/hc/42623859/?cmd=file&file=visitorWantsToTalk&site=42623859&imageUrl=http://server.iad.liveperson.net/hcp/Gallery/CallButton-Gallery/English/General/1a&referrer='+escape(document.location),'call42623859','width=472,height=320,resizable=yes');return false;" >
+CALL BACK</a></li>
+					</ul>
+					<div class="footer-box">
+						<div class="box-txt">
+							<h4>The Company:</h4> 
+							<ul>
+								<li><a href="http://www.world-airport-transfer.com/aboutus.php" rel="nofollow">About World Airport Transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/media.php" rel="nofollow">Media Corner</a></li>
+								<li><a href="http://www.world-airport-transfer.com/contact-us.php" rel="nofollow">Contact Us</a></li>
+								<li><a href="http://www.world-airport-transfer.com/partners.php" rel="nofollow">Partners</a></li>
+								<li><a href="http://www.world-airport-transfer.com/suppliers.php" rel="nofollow">Suppliers</a></li>
+								<li><a href="http://www.world-airport-transfer.com/terms-and-conditions.php" rel="nofollow">Terms &amp; Conditions</a></li>
+								<li><a href="http://www.world-airport-transfer.com/privacy.php" rel="nofollow">Privacy Policy</a></li>
+							</ul>
+						</div>
+						<div class="box-txt">
+							<h4>Services:  </h4>
+                            <ul>
+								<li><a href="http://www.world-airport-transfer.com/group_bookings.php" rel="nofollow">Group Bookings</a></li>
+								<li><a href="http://www.world-airport-transfer.com/list-airport-transfers.php">All our airport transfers / SiteMap</a></li>
+							</ul>
+                            <br />
+							<h4>Our top destinations:  </h4>
+                            <ul>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Amsterdam">Amsterdam airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Athens">Athens airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Barcelona">Barcelona airport transfer</a></li>
+                                <li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Beijing">Beijing airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Brussels">Brussels airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Dublin">Dublin airport transfer </a></li>
+								
+								
+							</ul>
+						</div>
+						<div class="box-txt">
+							<ul>
+                            	<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Florence">Florence airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Kuala Lumpur">Kuala Lumpur airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Las Vegas">Las Vegas airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=London">London airport transfer</a></li>
+                                <li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Los Angeles">Los Angeles airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Madrid">Madrid airport transfer</a></li>
+                                <li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Milan">Milan airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=New York">New York airport transfer</a></li>
+                                <li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Nice">Nice airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Paris">Paris airport transfer</a></li>
+                            </ul>
+						</div>
+						<div class="box-txt">
+							<ul>
+								
+								
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Prague">Prague airport transfer`</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Rome">Rome airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=San Francisco">San Francisco airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Shanghai">Shanghai airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Singapore">Singapore airport transfer</a></li>
+                                <li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Tokyo">Tokyo airport transfer</a></li>
+								<li><a href="http://www.world-airport-transfer.com/airport-transfer.php?airport_transfer_city=Venice">Venice airport transfer</a></li>
+							
+                            </ul>
+						</div>
+						<div class="box-txt">
+							<ul>
+								
+								<li><a href="#">Security Guarantees: </a></li>
+							</ul>
+							<span class="footer-ad">
+                            
+                            <!-- START SCANALERT CODE -->
+<iframe src="http://www.world-airport-transfer.com/mcafee_iframe.php" frameborder="0" width="150" height="50" scrolling="no"></iframe><!-- END SCANALERT CODE -->
+                            
+                            </span>
+							<ul class="icons">
+								<li class="icon-visa"></li>
+								<li class="icon-mastercard"></li>
+								<li class="icon-amex"></li>
+							</ul>
+                            
+                            <span class="footer-ad">
+                            <img src="http://www.world-airport-transfer.com/images/carbon-neutral-seal.jpg" width="150" />
+                            </span>
+						</div>
+                        
+					</div>
+				</div>
+<!-- BEGIN HumanTag Monitor. DO NOT MOVE! MUST BE PLACED JUST BEFORE THE /BODY TAG --><script language='javascript' src='http://server.iad.liveperson.net/hc/42623859/x.js?cmd=file&file=chatScript3&site=42623859&&imageUrl=http://server.iad.liveperson.net/hcp/Gallery/ChatButton-Gallery/English/Travel/1a'> </script><!-- END HumanTag Monitor. DO NOT MOVE! MUST BE PLACED JUST BEFORE THE /BODY TAG -->                  
+			</div>
+		</div>
+		<script src="http://www.world-airport-transfer.com/config/dropdown.js" type="text/javascript"></script>
+<script src="http://www.world-airport-transfer.com/config/dropdown1.js" type="text/javascript"></script>
+<script src="http://www.world-airport-transfer.com/config/uncompressed.jquery.dd.js" type="text/javascript"></script>
+<link rel="stylesheet" type="text/css" href="http://www.world-airport-transfer.com/config/dd.css" />
+<style>
+.menu { display: block; width: 100%; text-decoration: none; margin-top:0px; border:0; }
+.menu-hover { background-color: #fe9601; color: #FFFFFF; text-decoration: none; }
+
+.sub-menu { text-decoration: none; text-align: left;}
+:hover.sub-menu { text-decoration: bold; }
+
+.sub { width: 125px; border-bottom:#CCCCCC 1px solid; background:url(http://www.world-airport-transfer.com/new_version/images/bg-menu-list.gif); text-decoration: none; padding-left:10px; }
+</style>
+<div id="header">
+			<div class="holder">
+				<div class="frame">
+					<div class="header">
+						<ul class="top-nav">
+
+                            
+                            <li><a href="http://www.world-airport-transfer.com/prestatus.php"  rel="nofollow">My Bookings</a></li>
+                            <li><a href="http://www.world-airport-transfer.com/travel_agents.php" rel="nofollow">Travel Agents</a></li>
+							<li><a href="http://www.world-airport-transfer.com/contact-us.php" rel="nofollow">Customer Support</a></li>
+							<li><a href="http://www.world-airport-transfer.com/contact-us.php?do=feedback#formcontact" rel="nofollow">Feedback </a></li>
+                            						</ul>
+						<span class="header-ad">
+                        <!-- START SCANALERT CODE -->
+						<iframe src="http://www.world-airport-transfer.com/mcafee_iframe.php" frameborder="0" width="150" height="50" scrolling="no" allowtransparency="true" style="background-color: transparent;"></iframe>
+						<!-- END SCANALERT CODE -->
+                        </span>
+						                            <h1 class="slogan">Door to door airport transfers</h1>
+                            
+						<ul id="navigation">
+							<li><a href="http://www.world-airport-transfer.com/">Home</a></li>
+							<li><a href="http://www.world-airport-transfer.com/travel_agents.php">Travel Agents</a></li>
+							<li><a href="http://www.world-airport-transfer.com/group_bookings.php">Group Bookings </a></li>
+                            <li><a href="http://www.world-airport-transfer.com/contact-us.php">Contact Us </a></li>
+                            <li id="green-tab"><a href="http://www.world-airport-transfer.com/travel-green.php">Travel Green</a></li>
+							
+						</ul>
+                        
+                        
+                        <div style="right:130px; top:120px; border:0px; width:125px; position:absolute; z-index: 99; text-align:left; padding:3px;">
+                        	<div style="padding-left:20px;">
+                                    
+                                    <input type="hidden" name="hid_languageselected" id="hid_languageselected" value="http://www.world-airport-transfer.com/" />
+                                    <select name="languageselected" id="languageselected" style="width:90px;" onchange="showValue(this.value);">
+                                      <option value="http://www.world-airport-transfer.com/" selected="selected" title="http://www.world-airport-transfer.com/flags/lang-uk.gif">English</option>
+                                      <option value="http://www.world-airport-transfer.com/fr/" title="http://www.world-airport-transfer.com/flags/lang-fr.gif">Fran&ccedil;ais</option>
+                                      <option value="http://www.world-airport-transfer.com/it/" title="http://www.world-airport-transfer.com/flags/lang-it.gif">Italiano</option>
+									  <option value="http://www.world-airport-transfer.com/es/" title="http://www.world-airport-transfer.com/flags/lang-es.gif">Espa&#241;ol</option>
+                                      <option value="http://www.world-airport-transfer.com/po/" title="http://www.world-airport-transfer.com/flags/lang-po.gif">Portugu&#234;s</option>
+                                      <option value="http://www.world-airport-transfer.com/de/" title="http://www.world-airport-transfer.com/flags/lang-de.gif">Deutsch</option>
+                                      <option value="http://www.world-airport-transfer.com/da/" title="http://www.world-airport-transfer.com/flags/lang-da.gif">Dansk</option>
+                                      <option value="http://www.world-airport-transfer.com/sv/" title="http://www.world-airport-transfer.com/flags/lang-sv.gif">Svenska</option>
+                                      <option value="http://www.world-airport-transfer.com/no/" title="http://www.world-airport-transfer.com/flags/lang-no.gif">Norsk</option>
+                                      <option value="http://www.world-airport-transfer.com/su/" title="http://www.world-airport-transfer.com/flags/lang-fi.gif">Suomi</option>
+                                      <option value="http://www.world-airport-transfer.com/jp/" title="http://www.world-airport-transfer.com/flags/lang-jp.gif">&#26085;&#26412;&#35486;</option>
+                                      <option value="http://www.world-airport-transfer.com/ko/" title="http://www.world-airport-transfer.com/flags/lang-ko.gif">&#54620;&#44397;&#50612;</option>
+                                      <option value="http://www.world-airport-transfer.com/cn/" title="http://www.world-airport-transfer.com/flags/lang-cn.gif">&#20027;&#39029;</option>
+                                      <option value="http://www.world-airport-transfer.com/du/" title="http://www.world-airport-transfer.com/flags/lang-du.gif">Dutch</option>
+                                    </select> 
+                                    
+                                    <script language="javascript">
+									$(document).ready(function() {
+										/*
+										$("#languageselected").msDropDown({visibleRows:14, rowHeight:23});
+										$("#head_currency").msDropDown({visibleRows:14, rowHeight:23});
+										*/
+										
+										/*
+										$("#languageselected").change(function () {
+											window.location.href = $("#languageselected").value;
+										});
+										
+										$("#head_currency").change(function () {
+											document.frm_currency.submit();
+										});
+										*/
+									})
+									
+									function showValue(arg) {
+										if(arg!=document.getElementById('hid_languageselected').value)
+										{
+											window.location.href = arg;
+										}
+									}
+									
+									function showValue2(arg) {
+										if(arg!=document.getElementById('hid_head_currency').value)
+										{
+											document.frm_currency.submit();
+										}
+									}
+									</script>
+                                    
+                                    
+                             </div>  
+                        </div>
+                        
+						<ul class="language">
+							<li>
+                                       
+                                             
+                            
+                            </li>
+							
+                            <li>
+                            
+                            </li>
+                            
+						</ul>
+                        
+                        <div style="right:-5px; top:120px; border:0px; width:125px; position:absolute; z-index: 99; text-align:left; padding:3px;">
+                        	<div style="padding-left:20px;">
+                            <form name="frm_currency" method="post" action=""  >
+                            <input type="hidden" name="hid_head_currency" id="hid_head_currency" value="USD" />
+                            <select name="head_currency" id="head_currency" style="width:75px;"  onchange="showValue2(this.value);">
+                            	            
+                                  <option value="AUD" >$ AUD </option>
+                                  <option value="EUR" >&euro; EUR</option>
+                                  <option value="GBP" >&pound; GBP</option>
+                                  <option value="USD" selected>$ USD </option>
+                                  <option value="USD"></option>
+                                  <option value="USD">--------</option>
+                    
+                                  
+                                  <option value="AUD">$ AUD </option>
+                                  <option value="CAD" >$ CAD</option>
+                                  <option value="CHF" >CHF</option>
+                                  <option value="CNY" >&yen; CNY</option>
+                                  <option value="DKK" >kr DKK</option>
+                                  <option value="EUR">&euro; EUR</option>
+                    
+                                  <option value="GBP">&pound; GBP</option>
+                                  <option value="HKD" >HKD</option>
+                                  <option value="INR" >INR</option>
+                                  <option value="JPY" >&yen; JPY</option>
+                                  <option value="MYR" >RM MYR</option>
+                    
+                                  <option value="NOK" >kr NOK</option>
+                                  <option value="BRL" >R$ BRL</option>
+                                  <option value="PHP" >PHP</option>
+                                  <option value="SGD" >$ SGD</option>
+                                  <option value="SEK" >kr SEK</option>
+                                  <option value="THB" >THB</option>
+                    
+                                  <option value="USD">$ USD </option>
+
+
+                            </select>
+                            
+                                                        
+                            </form>
+                            </div>
+                        </div>     
+                        
+                        
+					</div>
+				</div>
+	  </div>
+      <div style="width:100%;height:20px;margin-bottom:10px; position:relative;">
+      
+      
+      	<div style="margin-left:8px; padding:5px;"><a href="http://www.world-airport-transfer.com/" class="linkB12Black">Home</a></div>
+      
+	  </div>
+</div>      
+	</div>
+</body>
+</html>
+<script type="text/javascript" defer="true">
+$("#datearrival").datepicker({ 
+		buttonImage: 'images/icon-calendar.gif', 
+		minDate: new Date(2011, 02 - 1, 03), 
+		yearRange: '-0:+5', 
+		firstDay: 1,	
+		dateFormat: 'mm/dd/yy',
+		showOn: 'button', buttonImageOnly: true, buttonImage: 'http://www.world-airport-transfer.com/images/icon-calendar.gif',
+		onSelect: function(dateSelected)
+		{
+			var dateSel = dateSelected.split("/");	
+			//alert(dateSel[2]);
+			document.frm_transfer_quote.m.value = dateSel[0]+ "/" + dateSel[2];
+			document.frm_transfer_quote.d.value = dateSel[1];
+			document.frm_transfer_quote.datearrival.value = dateSel[0] + "/" + dateSel[1] + "/" + dateSel[2];
+		//form1
+		} });
+		
+function SelectDateOfTour()
+{
+	var mx1 = document.frm_transfer_quote.m.value;
+	var mx2 = document.frm_transfer_quote.d.value;
+	var mxstr = mx2 + "/" + mx1; // day month year
+	var dateSel = mxstr.split("/");	
+		
+	document.frm_transfer_quote.datearrival.value =  dateSel[1] + "/" + dateSel[0] + "/" + dateSel[2];
+}		
+</script>

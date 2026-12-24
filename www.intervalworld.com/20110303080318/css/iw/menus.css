@@ -1,0 +1,825 @@
+/* Tabs */
+/* ------------------------------------------------------ */
+#tabmenu {
+	width: 520px; 	
+	background-color: #FFFFFF;		
+	font-weight: bolder;
+	border-left:5px solid white; 	
+	font-family: Verdana, Arial, Helvetica, sans-serif; 
+	/* font-size: bigger; */	
+	bottom:0px;
+}
+#tabmenu h5 {
+	display:none;
+}
+#tabmenu ul {
+	margin: 0px;
+	padding: 0px;		
+}
+#tabmenu li {
+	float:left;	
+	list-style-type: none;
+	margin:0px;
+	padding:0px;
+}
+#tabmenu li a {
+	margin:0px;
+	position:relative;	
+	display: block;
+	text-decoration: none;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	text-align: center;
+	width: 103px;
+	height:16px;
+	background-image: url(/images/menu_tab_bg.gif);
+	background-repeat: no-repeat;
+	background-position: right;	
+}
+
+/* ----------------------------------------------------- */
+/* Settings: tab menu */
+/* ----------------------------------------------------- */
+#page_exchange_availability #tabexchange,
+#page_exchange_no_availability #tabexchange,
+#page_exchange_additional_info #tabexchange,
+#page_exchange_myunit #tabexchange,
+#page_exchange #tabexchange,
+#page_exchange_1col #tabexchange,
+#page_exchange_2col #tabexchange,
+#template_exchange #tabexchange,
+
+#page_offers #taboffers,
+
+#page_getaways #tabgetaway,
+#page_getaway_1col #tabgetaway,
+#page_getaway_2col #tabgetaway,
+
+#page_planning_1col #tabplanning,
+#page_planning_2col #tabplanning,
+#page_planning #tabplanning,
+
+#page_travel #tabtravel,
+#page_travel_2col #tabtravel,
+
+/* for ii_setTab('tabClass') */
+.tabexchange #tabexchange,
+.tabgetaway #tabgetaway,
+.tabtravel #tabtravel,
+.taboffers #taboffers,
+.tabplanning #tabplanning {
+	top:1px; /* offset */	
+	left:-1px; /* cover up tab line */		
+	color:#6A6969;
+	border-top-color: #CCCCCC;
+	border-top-style: solid;
+	border-top-width: 1px;
+	border-right-color: #CCCCCC;
+	border-right-style: solid;
+	border-right-width: 1px;
+	border-left-color: #CCCCCC;
+	border-left-style: solid;
+	border-left-width: 1px;
+	background-color: #FFF5CE;	
+	background-image: none;
+	position:relative;
+	z-index:1;
+	
+	
+}
+#tabmenu span li a {
+	background-image: none;
+}
+/* Side Menu */
+/* ----------------------------------------------------- */
+#sidemenu {	
+	font-family: Verdana, Arial, Helvetica, sans-serif; 
+	font-size:11px;							
+}
+#sidemenu a {
+	display:block;
+	text-decoration:none;
+	padding-top:3px;
+	padding-bottom:5px;
+	margin-top:0px;
+	margin-bottom:3px;	
+}
+#sidemenu h5 {	
+	background-image: url(/images/sidemenu_header_bg.gif);	
+	color: gray;
+	padding-left:10px;
+	padding-top:5px;
+	padding-bottom:5px; 
+	background-position: left center;
+	background-repeat: repeat-x;	
+	margin-bottom:10px;
+	margin-left:-10px;
+	margin-right:-10px;
+}
+#sidemenu ul {	
+	margin: 0px;
+	padding: 0px;			
+}
+#sidemenu li {
+	margin:0px;
+	padding:0px; 
+	list-style-type:none; 
+	border-bottom:1px dotted #F6F6F6;
+}
+#sidemenu ul li a { 
+	padding-left:10px;
+	padding-right:5px;
+	margin-left:-9px;
+	margin-right:-10px;
+	font-weight:bold; 	
+}
+#sidemenu ul li ul li a { 
+	padding-left:20px;
+	margin-left:-9px;
+	margin-right:-10px;
+	font-weight:normal;
+	background-image:none;	
+}
+#sidemenu ul li ul li ul li a {
+	padding-left: 30px;
+	font-size: smaller;	
+}
+#sidemenu ul li ul {
+	display: none;	
+}
+#sidemenu ul li ul li ul {
+	display: none !important;	
+}
+
+
+
+/* Community Side Menu -- NEW */
+#community_sidemenu ul {	
+	font-family: Verdana, Arial, Helvetica, sans-serif; 
+	font-size:11px;
+}
+
+#community_sidemenu a {
+	display:block;
+	text-decoration:none;
+	padding-top:3px;
+	padding-bottom:5px;
+	margin-top:0px;
+	margin-bottom:3px;	
+}
+#community_sidemenu a:link, #community_sidemenu a:visited {
+	color:#2377A4;
+}
+#community_sidemenu a:hover, #community_sidemenu a:active {
+	color:#DF5B03;
+}
+#community_sidemenu ul {	
+	margin: 0px;
+	padding: 0px;			
+}
+#community_sidemenu ul li {
+	margin:0px;
+	padding:0px;
+	list-style-type:none;
+	border-bottom:2px dotted #F6F6F6;
+}
+#community_sidemenu ul li ul li{
+	margin:0px;
+	padding:0px;
+	list-style-type:none;
+}
+#community_sidemenu ul li a { 
+	padding-left:20px;
+	padding-right:5px;
+	margin-left:-9px;
+	margin-right:-10px;
+	font-weight:bold; 	
+}
+#community_sidemenu ul li ul li a { 
+	padding-left:30px;
+	margin-left:-9px;
+	margin-right:-10px;
+	font-weight:normal;
+	background-image:none;
+	list-style:circle;
+}
+
+
+/* ----------------------------------------------------- */
+/* Settings: Side menu */
+/* ----------------------------------------------------- */
+/* Settings: Highlight top-menu item */
+/* ----------------------------------------------------- */
+.menu_interval_member_benefits #menuli_interval_member_benefits,
+.menu_interval_gold_benefits #menuli_interval_gold_benefits,
+.menu_interval_platinum_benefits #menuli_interval_platinum_benefits,
+
+
+
+/* travel */
+.menu_travel_air #menuli_travel_air,
+.menu_travel_hotels #menuli_travel_hotels,
+.menu_resort_deals #menuli_resort_deals,
+.menu_travel_car #menuli_travel_car,
+.menu_travel_cruise #menuli_travel_cruise,
+.menu_travel_vacation #menuli_travel_vacation,
+.menu_travel_advisories #menuli_travel_advisories,
+.menu_travel_insurance #menuli_travel_insurance,
+.menu_travel_airport #menuli_travel_airport,
+.menu_travel_tickets #menuli_travel_tickets,
+.menu_travel_overseas #menuli_travel_overseas,
+.menu_travel_us #menuli_travel_us,
+.menu_travel_interval #menuli_travel_interval,
+
+/* Customer Service */
+
+
+.menu_customer_service_forgot_info #menua_customer_service_forgot_info,
+
+.menu_view_profile #menuli_view_profile,
+.menu_contact_us #menuli_contact_us,
+.menu_faq #menuli_faq,
+
+/* Travel Advisories */
+
+.menu_new_passport_requirements #menua_new_passport_requirements,
+
+/* My Account */
+.menu_renew_your_membership #menua_renew_your_membership,
+body#my_profile a#menuli_my_profile,
+body#my_memberships a#menuli_my_memberships,
+body#forgot_sign_in_info a#menuli_forgot_sign_in_info
+{ 
+	color:#F06203;
+	background-color: white; 
+}
+
+
+
+/* Legal */
+
+    .menu_legal_information #menuli_legal_information,
+    .menu_dmca_notice #menuli_dmca_notice,
+    .menu_states_rights #menuli_states_rights,
+    
+    .menu_states_rights_arizona_information #menuli_states_rights_arizona_information,
+	.menu_states_rights_california_information #menuli_states_rights_california_information,
+	.menu_states_rights_florida_information #menuli_states_rights_florida_information,
+	.menu_states_rights_georgia_information #menuli_states_rights_georgia_information,
+	.menu_states_rights_iowa_information #menuli_states_rights_iowa_information,
+	.menu_states_rights_kentucky_information #menuli_states_rights_kentucky_information,
+	.menu_states_rights_minnesota_information #menuli_states_rights_minnesota_information,
+	.menu_states_rights_missouri_information #menuli_states_rights_missouri_information,
+	.menu_states_rights_newhampshire_information #menuli_states_rights_newhampshire_information,
+	.menu_states_rights_northcarolina_information #menuli_states_rights_northcarolina_information,
+	.menu_states_rights_tennesse_information #menuli_states_rights_tennesse_information,
+	.menu_states_rights_virgina_information #menuli_states_rights_virgina_information
+    
+
+
+/* ShortStays */
+.menu_how_to_shortstays #menuli_how_to_shortstays,
+.menu_legal_shortstays  #menuli_legal_shortstays,
+.menu_faq_shortstays  #menuli_faq_shortstays
+{ 
+	color:#F06203;
+	background-color: white; 
+}
+
+/* Settings: Show sub-menu(s) */
+/* ----------------------------------------------------- */
+/* II menu-member-benefits */
+.menu_interval_member_benefits #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_directory #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_vacation #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_travel #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_getaways #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_conde_nast #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_banking_center #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_visa #menu_li_interval_member_benefits ul,	
+	.menu_interval_member_benefits_publications #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_information #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_coupons #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_golf #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_resort_program #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_golf_access #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_golf #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_insurance #menu_li_interval_member_benefits ul,	 
+	.menu_interval_member_benefits_certificates #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_flexchange #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_magazine #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_newsletter #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_gold #menu_li_interval_member_benefits ul,
+	.menu_interval_member_benefits_devere #menu_li_interval_member_benefits ul,
+	.menu_interval_gold_benefits #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_benefits_shortstay #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_benefits_getaway #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_benefits_concierge #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_benefits_hertz #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_benefits_hotel #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_benefits_kit #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_benefits_options #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_benefits_travel #menu_li_interval_gold_benefits ul,
+	
+	/* Platinum */
+	.menu_interval_platinum_benefits_getaways #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_escapes #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_guest_cert #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_priority_pass #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_concierge_services #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_private_jet #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_companion_air_voucher #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_discounts #menu_li_interval_platinum_benefits ul,	
+	.menu_interval_platinum_benefits #menu_li_interval_platinum_benefits ul,
+	
+	.menu_interval_platinum_benefits_priority_getaway_access #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_shortstay #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_options #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_hotel_dining #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_hertz #menu_li_interval_platinum_benefits ul,
+	.menu_interval_platinum_benefits_quality_service #menu_li_interval_platinum_benefits ul,
+	
+	
+	
+	
+	/* EU menu-member-benefits */	
+	.menu_interval_gold_uk_benefits_shortstay #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_travel #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_getaways #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_hertz #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_options #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_hotel #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_dining #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_concierge #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_leisure #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_style #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_golf #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_uk_offers #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_finland #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_france #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_germany #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_holland #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_italy #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_middleeast #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_norway #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_spain #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_sweden #menu_li_interval_gold_benefits ul,
+	.menu_interval_gold_other #menu_li_interval_gold_benefits ul,
+	/* AS member gold */
+	.menu_interval_gold_benefits_hertz #menuli_interval_gold_benefits ul,
+	/* OC memeber gold */
+	.menu_interval_gold_benefits_travel_assistance #menu_li_interval_gold_benefits ul,
+	
+/* about */
+.menu_employment #menu_li_employment ul,
+.menu_employment_1 #menu_li_employment ul,
+.menu_employment_2 #menu_li_employment ul,
+.menu_employment_3 #menu_li_employment ul,
+.menu_employment_4 #menu_li_employment ul,
+.menu_employment_5 #menu_li_employment ul,
+.menu_employment_6 #menu_li_employment ul,
+/* travel */
+.menu_travel_air #menu_li_travel_air ul,
+	.menu_travel_air_charter #menu_li_travel_air ul,
+	.menu_travel_air_schedule #menu_li_travel_air ul,
+.menu_travel_insurance #menu_li_travel_insurance ul,	
+	.menu_travel_insurance_annual #menu_li_travel_insurance ul,
+	.menu_travel_insurance_premier #menu_li_travel_insurance ul,
+	.menu_travel_insurance_instant #menu_li_travel_insurance ul,
+	.menu_travel_insurance_timecare #menu_li_travel_insurance ul,
+	.menu_travel_insurance_benefits #menu_li_travel_insurance ul,
+	.menu_travel_insurance_information #menu_li_travel_insurance ul,
+.menu_travel_airport #menu_li_travel_airport ul
+.menu_eastern_us #menu_li_eastern_us ul,
+	.menu_eastern_us_indiana #menu_li_eastern_us ul,
+	.menu_eastern_us_louisiana #menu_li_eastern_us ul,
+	.menu_eastern_us_maine #menu_li_eastern_us ul,
+	.menu_eastern_us_massachusetts_boston #menu_li_eastern_us ul,
+	.menu_eastern_us_massachusetts_cape #menu_li_eastern_us ul,
+	.menu_eastern_us_new_england_mountains #menu_li_eastern_us ul,
+	.menu_eastern_us_new_england_lakes #menu_li_eastern_us ul,
+	.menu_eastern_us_new_jersey_atlantic #menu_li_eastern_us ul,
+	.menu_eastern_us_new_york_catskill #menu_li_eastern_us ul,
+	.menu_eastern_us_pennsylvania_pocono #menu_li_eastern_us ul,
+	.menu_eastern_us_south_carolina_hilton #menu_li_eastern_us ul,
+	.menu_eastern_us_south_carolina_myrtle #menu_li_eastern_us ul,
+	.menu_eastern_us_tennessee #menu_li_eastern_us ul,
+	.menu_eastern_us_virginia_colonial #menu_li_eastern_us ul,
+	.menu_eastern_us_virginia_beach #menu_li_eastern_us ul,
+	.menu_eastern_us_wisconsin #menu_li_eastern_us ul,
+	.menu_interval_destinations #menu_li_eastern_us ul,
+
+.menu_florida #menu_li_florida ul,
+	.menu_florida_broward #menu_li_florida ul,
+	.menu_florida_daytona #menu_li_florida ul,
+	.menu_florida_key_west #menu_li_florida ul,
+	.menu_florida_miami #menu_li_florida ul,
+	.menu_florida_miami_beach #menu_li_florida ul,
+	.menu_florida_naples #menu_li_florida ul,
+	.menu_florida_palm_beach_county #menu_li_florida ul,
+	.menu_florida_panhandle #menu_li_florida ul,
+	.menu_florida_polk_county #menu_li_florida ul,
+	.menu_florida_petersburg_beach #menu_li_florida ul,
+	.menu_florida_space_coast #menu_li_florida ul,
+	.menu_florida_volusia_county #menu_li_florida ul,
+	.menu_interval_destinations #menu_li_florida ul,
+
+.menu_western_us #menu_li_western_us ul,
+	.menu_western_us_arizona_lake #menu_li_western_us ul,
+	.menu_western_us_arizona_mesquite #menu_li_western_us ul,
+	.menu_western_us_arizona_phoenix #menu_li_western_us ul,
+	.menu_western_us_arizona_sedona #menu_li_western_us ul,
+	.menu_western_us_california_palm #menu_li_western_us ul,
+	.menu_western_us_california_southern #menu_li_western_us ul,
+	.menu_western_us_california_lake #menu_li_western_us ul,
+	.menu_western_us_colorado_breckenridge #menu_li_western_us ul,
+	.menu_western_us_colorado_vail #menu_li_western_us ul,
+	.menu_western_us_hawaii_big #menu_li_western_us ul,
+	.menu_western_us_hawaii_kauai #menu_li_western_us ul,
+	.menu_western_us_hawaii_maui #menu_li_western_us ul,
+	.menu_western_us_hawaii_oahu #menu_li_western_us ul,
+	.menu_western_us_missouri #menu_li_western_us ul,
+	.menu_western_us_nevada_vegas #menu_li_western_us ul,
+	.menu_western_us_nevada_reno #menu_li_western_us ul,
+	.menu_western_us_utah #menu_li_western_us ul,
+	.menu_interval_destinations #menu_li_western_us ul,
+
+.menu_canada #menu_li_canada ul,
+	.menu_canada_fairmont #menu_li_canada ul,
+	.menu_canada_kelowna #menu_li_canada ul,
+	.menu_interval_destinations #menu_li_canada ul,
+
+.menu_carribean #menu_li_carribean ul,
+	.menu_carribean_aruba #menu_li_carribean ul,
+	.menu_carribean_curacao #menu_li_carribean ul,
+	.menu_carribean_grand_cayman #menu_li_carribean ul,
+	.menu_carribean_puerto_rico #menu_li_carribean ul,
+	.menu_carribean_st_maarten #menu_li_carribean ul,
+	.menu_carribean_venezuela #menu_li_carribean ul,
+	.menu_interval_destinations #menu_li_carribean ul,
+
+.menu_latin_america #menu_li_latin_america ul,
+	.menu_latin_america_argentina #menu_li_latin_america ul,
+	.menu_latin_america_argentina_mountains #menu_li_latin_america ul,
+	.menu_latin_america_brazil #menu_li_latin_america ul,
+	.menu_latin_america_guatemala #menu_li_latin_america ul,
+	.menu_latin_america_mexico_acapulco #menu_li_latin_america ul,
+	.menu_latin_america_mexico_baja #menu_li_latin_america ul,
+	.menu_latin_america_mexico_cancun #menu_li_latin_america ul,
+	.menu_latin_america_mexico_mazatlan #menu_li_latin_america ul,
+	.menu_latin_america_mexico_puerto_vallarta #menu_li_latin_america ul,
+	.menu_latin_america_mexico_san #menu_li_latin_america ul,
+	.menu_interval_destinations #menu_li_latin_america ul,
+
+.menu_europe #menu_li_europe ul,
+	.menu_europe_austria #menu_li_europe ul,
+	.menu_europe_england_central #menu_li_europe ul,
+	.menu_europe_england_lake #menu_li_europe ul,
+	.menu_europe_france_normandy #menu_li_europe ul,
+	.menu_europe_france_paris #menu_li_europe ul,
+	.menu_europe_portugal #menu_li_europe ul,
+	.menu_europe_spain_balearic #menu_li_europe ul,
+	.menu_europe_spain_canary_gran #menu_li_europe ul,
+	.menu_europe_spain_canary_tenerife #menu_li_europe ul,
+	.menu_europe_spain_costa_blanca #menu_li_europe ul,
+	.menu_europe_spain_costa_del_sol #menu_li_europe ul,
+	.menu_interval_destinations #menu_li_europe ul,
+
+.menu_africa #menu_li_africa ul,
+	.menu_africa_cape #menu_li_africa ul,
+
+.menu_asia #menu_li_asia ul,
+	.menu_asia_china #menu_li_asia ul,
+	.menu_asia_caledonia #menu_li_asia ul,
+	.menu_interval_destinations #menu_li_asia ul,
+	
+	/* menu customer support  */
+.menu_customer_service_forgot_info #menuli_customer_service_forgot_info ul,
+.menu_customer_service_password_hint #menuli_customer_service_forgot_info ul,
+
+/*legal*/
+    
+ 
+	.menu_states_rights #menu_li_states_rights ul,
+	
+	.menu_states_rights_arizona_information #menu_li_states_rights ul,
+	.menu_states_rights_california_information #menu_li_states_rights ul,
+	.menu_states_rights_florida_information #menu_li_states_rights ul,
+	.menu_states_rights_georgia_information #menu_li_states_rights ul,
+	.menu_states_rights_iowa_information #menu_li_states_rights ul,
+	.menu_states_rights_kentucky_information #menu_li_states_rights ul,
+	.menu_states_rights_minnesota_information #menu_li_states_rights ul,
+	.menu_states_rights_missouri_information #menu_li_states_rights ul,
+	.menu_states_rights_newhampshire_information #menu_li_states_rights ul,
+	.menu_states_rights_northcarolina_information #menu_li_states_rights ul,
+	.menu_states_rights_tennesse_information #menu_li_states_rights ul,
+	.menu_states_rights_virgina_information #menu_li_states_rights ul
+	 
+{
+	display: block;
+}
+/* Settings: Highlight sub-menu item */
+/* ----------------------------------------------------- */
+/* II menu-member-benefits */
+	.menu_interval_member_benefits_vacation #menuli_interval_member_benefits_vacation,
+	.menu_interval_member_benefits_travel #menuli_interval_member_benefits_travel,
+	.menu_interval_member_benefits_getaways #menuli_interval_member_benefits_getaways,
+	.menu_interval_member_benefits_conde_nast #menuli_interval_member_benefits_conde_nast,
+	.menu_interval_member_benefits_banking_center #menuli_interval_member_benefits_banking_center,
+	.menu_interval_member_benefits_visa #menuli_interval_member_benefits_visa,
+	.menu_interval_member_benefits_directory #menuli_interval_member_benefits_directory,
+	.menu_interval_member_benefits_publications #menuli_interval_member_benefits_publications,
+	.menu_interval_member_benefits_information #menuli_interval_member_benefits_information,
+	.menu_interval_member_benefits_coupons #menuli_interval_member_benefits_coupons,
+	.menu_interval_member_benefits_golf #menuli_interval_member_benefits_golf,
+	.menu_interval_member_benefits_insurance #menuli_interval_member_benefits_insurance,
+	.menu_interval_member_benefits_certificates #menuli_interval_member_benefits_certificates,	
+	.menu_interval_member_benefits_flexchange #menuli_interval_member_flexchange,
+	.menu_interval_member_benefits_magazine #menuli_interval_member_magazine,
+	.menu_interval_member_benefits_newsletter #menuli_interval_member_newsletter,
+	.menu_interval_member_benefits_gold #menuli_interval_member_gold,
+	.menu_interval_member_benefits_devere #menuli_interval_member_devere,
+	.menu_interval_gold_benefits_shortstay #menuli_interval_gold_benefits_shortstay,
+	.menu_interval_gold_benefits_getaway #menuli_interval_gold_benefits_getaway,
+	.menu_interval_gold_benefits_concierge #menuli_interval_gold_benefits_concierge,
+	.menu_interval_gold_benefits_hertz #menuli_interval_gold_benefits_hertz,
+	.menu_interval_gold_benefits_hotel #menuli_interval_gold_benefits_hotel,
+	.menu_interval_gold_benefits_kit #menuli_interval_gold_benefits_kit,
+	.menu_interval_gold_benefits_options #menuli_interval_gold_benefits_options,
+	.menu_interval_gold_benefits_travel #menuli_interval_gold_benefits_travel,
+	.menu_interval_gold_benefits_hertz #menuli_interval_gold_benefits_hertz,
+	.menu_interval_gold_benefits_shortstay #menuli_interval_gold_benefits_shortstay,
+	
+/* Platinum */
+	.menu_interval_platinum_benefits_getaways #menuli_interval_platinum_benefits_getaways,
+	.menu_interval_platinum_benefits_escapes #menuli_interval_platinum_benefits_escapes,
+	.menu_interval_platinum_benefits_guest_cert #menuli_interval_platinum_benefits_guest_cert,
+	.menu_interval_platinum_benefits_priority_pass #menuli_interval_platinum_benefits_priority_pass,
+	.menu_interval_platinum_benefits_concierge_services #menuli_interval_platinum_benefits_concierge_services,
+	.menu_interval_platinum_benefits_private_jet #menuli_interval_platinum_benefits_private_jet,
+	.menu_interval_platinum_benefits_companion_air_voucher #menuli_interval_platinum_benefits_companion_air_voucher,
+	.menu_interval_platinum_benefits_priority_getaway_access #menuli_interval_platinum_benefits_priority_getaway_access,
+	.menu_interval_platinum_benefits_shortstay #menuli_interval_platinum_benefits_shortstay,
+	.menu_interval_platinum_benefits_options #menuli_interval_platinum_benefits_options,
+	.menu_interval_platinum_benefits_hotel_dining #menuli_interval_platinum_benefits_hotel_dining,
+	.menu_interval_platinum_benefits_hertz #menuli_interval_platinum_benefits_hertz,
+	.menu_interval_platinum_benefits_quality_service #menuli_interval_platinum_benefits_quality_service,
+	
+	
+
+	
+/* EU menu-member-benefits */
+	.menu_interval_gold_uk #menuli_interval_gold_benefits,
+	.menu_interval_gold_uk #menuli_interval_gold_uk,
+	.menu_interval_gold_finland #menuli_interval_gold_finland,
+	.menu_interval_gold_france #menuli_interval_gold_france,
+	.menu_interval_gold_germany #menuli_interval_gold_germany,
+	.menu_interval_gold_holland #menuli_interval_gold_holland,
+	.menu_interval_gold_italy #menuli_interval_gold_italy,
+	.menu_interval_gold_middleeast #menuli_interval_gold_middleeast,
+	.menu_interval_gold_norway #menuli_interval_gold_norway,
+	.menu_interval_gold_spain #menuli_interval_gold_spain,
+	.menu_interval_gold_sweden #menuli_interval_gold_sweden,
+	.menu_interval_gold_other #menuli_interval_gold_other,
+	
+	/* AS member gold */
+	.menu_interval_gold_benefits_hertz #menulis_interval_gold_benefits_hertz,
+	
+	/* OC member gold */
+	.menu_interval_gold_benefits_travel_assistance #menuli_interval_gold_travel_assistance,
+	
+	/* about */	
+	.menu_employment_1 #menuli_employment_1,
+	.menu_employment_2 #menuli_employment_2,
+	.menu_employment_3 #menuli_employment_3,
+	.menu_employment_4 #menuli_employment_4,
+	.menu_employment_5 #menuli_employment_5,
+	.menu_employment_6 #menuli_employment_6,
+	/* Travel */
+	.menu_travel_air_charter #menuli_travel_air_charter,
+	.menu_travel_air_schedule #menuli_travel_air_schedule,
+	.menu_travel_insurance_annual #menuli_travel_insurance_annual,
+	.menu_travel_insurance_premier #menuli_travel_insurance_premier,
+	.menu_travel_insurance_instant #menuli_travel_insurance_instant,
+	.menu_travel_insurance_timecare #menuli_travel_insurance_timecare,
+	.menu_travel_insurance_benefits #menuli_travel_insurance_benefits,
+	.menu_travel_insurance_information #menuli_travel_insurance_information,
+	.menu_travel_airport_hotels #menuli_travel_airport_hotels,
+	.menu_travel_airport_lounges #menuli_travel_airport_lounges,
+	.menu_travel_airport_parking #menuli_travel_airport_parking,
+
+/* destination articles */
+	.menu_eastern_us_indiana #menu_a_eastern_us_indiana,
+	.menu_eastern_us_louisiana #menu_a_eastern_us_louisiana,
+	.menu_eastern_us_maine #menu_a_eastern_us_maine,
+	.menu_eastern_us_massachusetts_boston #menu_a_eastern_us_massachusetts_boston,
+	.menu_eastern_us_massachusetts_cape #menu_a_eastern_us_massachusetts_cape,
+	.menu_eastern_us_new_england_mountains #menu_a_eastern_us_new_england_mountains,
+	.menu_eastern_us_new_england_lakes #menu_a_eastern_us_new_england_lakes,
+	.menu_eastern_us_new_jersey_atlantic #menu_a_eastern_us_new_jersey_atlantic,
+	.menu_eastern_us_new_york_catskill #menu_a_eastern_us_new_york_catskill,
+	.menu_eastern_us_pennsylvania_pocono #menu_a_eastern_us_pennsylvania_pocono,
+	.menu_eastern_us_south_carolina_hilton #menu_a_eastern_us_south_carolina_hilton,
+	.menu_eastern_us_south_carolina_myrtle #menu_a_eastern_us_south_carolina_myrtle,
+	.menu_eastern_us_tennessee #menu_a_eastern_us_tennessee,
+	.menu_eastern_us_virginia_colonial #menu_a_eastern_us_virginia_colonial,
+	.menu_eastern_us_virginia_beach #menu_a_eastern_us_virginia_beach,
+	.menu_eastern_us_wisconsin #menu_a_eastern_us_wisconsin,
+
+	.menu_florida_broward #menu_a_florida_broward,
+	.menu_florida_daytona #menu_a_florida_daytona,
+	.menu_florida_key_west #menu_a_florida_key_west,
+	.menu_florida_miami #menu_a_florida_miami,
+	.menu_florida_miami_beach #menu_a_florida_miami_beach,
+	.menu_florida_naples #menu_a_florida_naples,
+	.menu_florida_palm_beach_county #menu_a_florida_palm_beach_county,
+	.menu_florida_panhandle #menu_a_florida_panhandle,
+	.menu_florida_polk_county #menu_a_florida_polk_county,
+	.menu_florida_petersburg_beach #menu_a_florida_petersburg_beach,
+	.menu_florida_space_coast #menu_a_florida_space_coast,
+	.menu_florida_volusia_county #menu_a_florida_volusia_county,
+
+	.menu_western_us_arizona_lake #menu_a_western_us_arizona_lake,
+	.menu_western_us_arizona_mesquite #menu_a_western_us_arizona_mesquite,
+	.menu_western_us_arizona_phoenix #menu_a_western_us_arizona_phoenix,
+	.menu_western_us_arizona_sedona #menu_a_western_us_arizona_sedona,
+	.menu_western_us_california_palm #menu_a_western_us_california_palm,
+	.menu_western_us_california_southern #menu_a_western_us_california_southern,
+	.menu_western_us_california_lake #menu_a_western_us_california_lake,
+	.menu_western_us_colorado_breckenridge #menu_a_western_us_colorado_breckenridge,
+	.menu_western_us_colorado_vail #menu_a_western_us_colorado_vail,
+	.menu_western_us_hawaii_big #menu_a_western_us_hawaii_big,
+	.menu_western_us_hawaii_kauai #menu_a_western_us_hawaii_kauai,
+	.menu_western_us_hawaii_maui #menu_a_western_us_hawaii_maui,
+	.menu_western_us_hawaii_oahu #menu_a_western_us_hawaii_oahu,
+	.menu_western_us_missouri #menu_a_western_us_missouri,
+	.menu_western_us_nevada_vegas #menu_a_western_us_nevada_vegas,
+	.menu_western_us_nevada_reno #menu_a_western_us_nevada_reno,
+	.menu_western_us_utah #menu_a_western_us_utah,
+
+	.menu_canada_fairmont #menu_a_canada_fairmont,
+	.menu_canada_kelowna #menu_a_canada_kelowna,
+
+	.menu_carribean_aruba #menu_a_carribean_aruba,
+	.menu_carribean_curacao #menu_a_carribean_curacao,
+	.menu_carribean_grand_cayman #menu_a_carribean_grand_cayman,
+	.menu_carribean_puerto_rico #menu_a_carribean_puerto_rico,
+	.menu_carribean_st_maarten #menu_a_carribean_st_maarten,
+	.menu_carribean_venezuela #menu_a_carribean_venezuela,
+
+	.menu_latin_america_argentina #menu_a_latin_america_argentina,
+	.menu_latin_america_argentina_mountains #menu_a_latin_america_argentina_mountains,
+	.menu_latin_america_brazil #menu_a_latin_america_brazil,
+	.menu_latin_america_guatemala #menu_a_latin_america_guatemala,
+	.menu_latin_america_mexico_acapulco #menu_a_latin_america_mexico_acapulco,
+	.menu_latin_america_mexico_baja #menu_a_latin_america_mexico_baja,
+	.menu_latin_america_mexico_cancun #menu_a_latin_america_mexico_cancun,
+	.menu_latin_america_mexico_mazatlan #menu_a_latin_america_mexico_mazatlan,
+	.menu_latin_america_mexico_puerto_vallarta #menu_a_latin_america_mexico_puerto_vallarta,
+	.menu_latin_america_mexico_san #menu_a_latin_america_mexico_san,
+
+	.menu_europe_austria #menu_a_europe_austria,
+	.menu_europe_england_central #menu_a_europe_england_central,
+	.menu_europe_england_lake #menu_a_europe_england_lake,
+	.menu_europe_france_normandy #menu_a_europe_france_normandy,
+	.menu_europe_france_paris #menu_a_europe_france_paris,
+	.menu_europe_portugal #menu_a_europe_portugal,
+	.menu_europe_spain_balearic #menu_a_europe_spain_balearic,
+	.menu_europe_spain_canary_gran #menu_a_europe_spain_canary_gran,
+	.menu_europe_spain_canary_tenerife #menu_a_europe_spain_canary_tenerife,
+	.menu_europe_spain_costa_blanca #menu_a_europe_spain_costa_blanca,
+	.menu_europe_spain_costa_del_sol #menu_a_europe_spain_costa_del_sol,
+	
+	.menu_africa #menu_a_africa_cape,
+	.menu_africa_cape #menu_a_africa_cape,
+
+	.menu_asia_china #menu_a_asia_china,
+	.menu_asia_caledonia #menu_a_asia_caledonia,
+	
+	/* menu customer support  */
+	.menu_customer_service_password_hint #menua_customer_service_password_hint,
+	.menu_customer_service_login_faqs #menua_customer_service_login_faqs,
+	.menu_customer_service_faq #menua_customer_service_faq,
+	.menu_customer_service_email_us #menua_customer_service_email_us,
+	.menu_customer_service_our_offices #menua_customer_service_our_offices,
+	.menu_customer_service_my_account #menua_customer_service_my_account
+	
+	/*legal*/
+    
+	
+	
+	
+	.menu_states_rights_arizona_information #menuli_states_rights_arizona_information,
+	.menu_states_rights_california_information #menuli_states_rights_california_information,
+	.menu_states_rights_florida_information #menuli_states_rights_florida_information,
+	.menu_states_rights_georgia_information #menuli_states_rights_georgia_information,
+	.menu_states_rights_iowa_information #menuli_states_rights_iowa_information,
+	.menu_states_rights_kentucky_information #menuli_states_rights_kentucky_information,
+	.menu_states_rights_minnesota_information #menuli_states_rights_minnesota_information,
+	.menu_states_rights_missouri_information #menuli_states_rights_missouri_information,
+	.menu_states_rights_newhampshire_information #menuli_states_rights_newhampshire_information,
+	.menu_states_rights_northcarolina_information #menuli_states_rights_northcarolina_information,
+	.menu_states_rights_tennesse_information #menuli_states_rights_tennesse_information,
+	.menu_states_rights_virgina_information #menuli_states_rights_virgina_information
+{	
+	color:#F06203;	
+	background-color: white !important;	
+}
+/* Settings: Show sub-sub-menu item */
+/* ----------------------------------------------------- */
+	/* US Golf Sub*/
+	.menu_interval_member_benefits_golf #menu_sli_interval_member_benefits_golf ul,
+	.menu_interval_member_benefits_resort_program #menu_sli_interval_member_benefits_golf ul,
+	.menu_interval_member_benefits_golf_access #menu_sli_interval_member_benefits_golf ul,
+	/* EU menu-member-benefits */
+	.menu_interval_gold_uk #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_travel #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_getaways #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_hertz #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_options #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_hotel #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_dining #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_concierge #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_leisure #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_style #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_golf #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_offers #menu_li_interval_gold_uk ul,
+	.menu_interval_gold_uk_benefits_shortstay #menu_li_interval_gold_uk ul
+	
+	.menu_arizona_information #menu_li_arizona_information,
+	.menu_california_information #menu_li_california_information,
+	.menu_florida_information #menu_li_florida_information,
+	.menu_georgia_information #menu_li_georgia_information,
+	.menu_iowa_information #menu_li_iowa_information,
+	.menu_kentucky_information #menu_li_kentucky_information,
+	.menu_minnesota_information #menu_li_minnesota_information,
+	.menu_missouri_information #menu_li_missouri_information, 
+	.menu_newhampshire_information #menu_li_newhampshire_information,
+	.menu_nortcarolina_information #menu_li_nortcarolina_information,
+	.menu_tennesse_information #menu_li_tennesse_information,
+	.menu_virgina_information #menu_li_virgina_information
+	
+{
+	display:block !important;
+}
+/* Settings: Highlight sub-sub-menu item */
+/* ----------------------------------------------------- */
+
+	/* US Golf Sub*/
+	.menu_interval_member_benefits_resort_program #menuli_interval_member_benefits_resort_program,
+	.menu_interval_member_benefits_golf_access #menuli_interval_member_benefits_golf_access,
+	/* EU menu-member-benefits */
+	.menu_interval_gold_uk_travel #menuli_interval_gold_uk_travel, 
+	.menu_interval_gold_uk_getaways #menuli_interval_gold_uk_getaways,
+	.menu_interval_gold_uk_hertz #menuli_interval_gold_uk_hertz,
+	.menu_interval_gold_uk_options #menuli_interval_gold_uk_options,
+	.menu_interval_gold_uk_hotel #menuli_interval_gold_uk_hotel,
+	.menu_interval_gold_uk_dining #menuli_interval_gold_uk_dining,
+	.menu_interval_gold_uk_concierge #menuli_interval_gold_uk_concierge,
+	.menu_interval_gold_uk_leisure #menuli_interval_gold_uk_leisure,
+	.menu_interval_gold_uk_style #menuli_interval_gold_uk_style,
+	.menu_interval_gold_uk_golf #menuli_interval_gold_uk_golf,
+	.menu_interval_gold_uk_offers #menuli_interval_gold_uk_offers,
+	.menu_interval_gold_uk_benefits_shortstay #menuli_interval_gold_uk_benefits_shortstay,
+	.menu_interval_gold_spain #menuli_interval_gold_uk_leisure_2,
+	.menu_interval_gold_france #menuli_interval_gold_benefits,
+	.menu_interval_gold_germany #menuli_interval_gold_benefits,
+	.menu_interval_gold_finland #menuli_interval_gold_benefits,
+	.menu_interval_gold_italy #menuli_interval_gold_benefits,
+	.menu_interval_gold_norway #menuli_interval_gold_benefits,
+	.menu_interval_gold_spain #menuli_interval_gold_benefits,
+	.menu_interval_gold_middleeast #menuli_interval_gold_benefits,
+	.menu_interval_gold_other #menuli_interval_gold_benefits
+
+{
+	color:#F06203;	
+	background-color: white;
+} 
+/* Special: menu_interval_destinations */
+/* ----------------------------------------------------- */
+.menu_interval_destinations h5 {
+	display:none;
+}
+.menu_interval_destinations #sidemenu ul li
+{
+	clear:both;	
+}
+.menu_interval_destinations #sidemenu ul li a {
+	float:left !important; 
+	clear:both;	 
+	width:100%;
+	margin-top:10px;
+	margin-left:0px;				
+}
+.menu_interval_destinations #sidemenu ul li ul {		
+	/* height:330px; */
+	display:block!important;	
+}
+.menu_interval_destinations #sidemenu ul li ul li {
+	width:96px;
+	height:60px;	
+	float:left;
+	margin-right:15px;
+	clear:none;	
+}zz

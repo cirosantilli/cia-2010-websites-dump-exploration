@@ -1,0 +1,14 @@
+function comment_loading() {
+	$('form-comment-submit-button').disabled = true;
+	$('notice-comment').innerHTML = 'Adding comment..'
+}
+
+function comment_added() {
+	new Effect.Appear($('comments').lastChild);
+	$('form-comment-submit-button').disabled = false;
+	$('notice-comment').innerHTML = 'Write a comment'
+}
+
+function goTo(url) {
+	window.location.href = url;
+}

@@ -1,0 +1,2836 @@
+@font-face {  
+  font-family: 'Ashwood Condensed WF';  
+  src: url(Font/ASHWOCWF.eot );  
+  src: local('Ashwood Condensed WF'), url(Font/ASHWOCWF.TTF) format('truetype'); 
+   
+}  
+
+@font-face {  
+  font-family: 'Asphaltum WF';  
+  src: url(Font/ASPHALWF.eot); 
+  src: local('Asphaltum WF'), url(Font/ASPHALWF.TTF) format('truetype'); 
+}
+
+a {color:#666e24; text-decoration:none;}
+a:hover {text-decoration:underline}
+
+a.whroll:link { color: #ffffff; text-decoration: underline }
+a.whroll:active { color: #ffffff; text-decoration: underline }
+a.whroll:visited { color: #ffffff; text-decoration: underline }
+a.whroll:hover { color: #ffffff; text-decoration: none }
+
+a.wh2roll:link { color: #ffffff; text-decoration: none }
+a.wh2roll:active { color: #ffffff; text-decoration: none }
+a.wh2roll:visited { color: #ffffff; text-decoration: none }
+a.wh2roll:hover { color: #ffffff; text-decoration: underline }
+
+a.bkroll:link { color: #000000; text-decoration: underline }
+a.bkroll:active { color: #000000; text-decoration: underline }
+a.bkroll:visited { color: #000000; text-decoration: underline }
+a.bkroll:hover { color: #c4862f; text-decoration: none }
+
+a.bk2roll:link { color: #000000; text-decoration: none }
+a.bk2roll:active { color: #000000; text-decoration: none }
+a.bk2roll:visited { color: #000000; text-decoration: none }
+a.bk2roll:hover { color: #c4862f; text-decoration: none }
+
+a.bk3roll:link { color: #333333; text-decoration: underline }
+a.bk3roll:active { color: #333333; text-decoration: underline }
+a.bk3roll:visited { color: #333333; text-decoration: underline }
+a.bk3roll:hover { color: #666e24; text-decoration: none }
+
+a.bkwroll:link { color: #000000; text-decoration: underline }
+a.bkwroll:active { color: #000000; text-decoration: underline }
+a.bkwroll:visited { color: #000000; text-decoration: underline }
+a.bkwroll:hover { color: #ffffff; text-decoration: none }
+
+a.grroll4:link { color: #666e24; text-decoration: underline }
+a.grroll4:active { color: #666e24; text-decoration: underline }
+a.grroll4:visited { color: #d59c44; text-decoration: none }
+a.grroll4:hover { color: #666e24; text-decoration: none }
+
+a.grroll:link { color: #666e24; text-decoration: underline }
+a.grroll:active { color: #666e24; text-decoration: underline }
+a.grroll:visited { color: #666e24; text-decoration: underline }
+a.grroll:hover { color: #d59c44; text-decoration: none }
+
+a.grrollblk:link { color: #000000; text-decoration: none }
+a.grrollblk:active { color: #000000; text-decoration: none }
+a.grrollblk:visited { color: #000000; text-decoration: none }
+a.grrollblk:hover { color: #666e24; text-decoration: none }
+
+a.grrollblk2:link { color: #666e24; text-decoration: none }
+a.grrollblk2:active { color: #666e24; text-decoration: none }
+a.grrollblk2:visited { color: #666e24; text-decoration: none }
+a.grrollblk2:hover { color: #000000; text-decoration: underline }
+
+a.grrollblk3:link { color: #666e24; text-decoration: underline }
+a.grrollblk3:active { color: #666e24; text-decoration: underline }
+a.grrollblk3:visited { color: #666e24; text-decoration: underline }
+a.grrollblk3:hover { color: #000000; text-decoration: underline }
+
+a.grroll3:link {color: #666e24}
+a.grroll3:active { color: #666e24; text-decoration: underline }
+a.grroll3:visited {color: #666e24}
+a.grroll3:hover { color: #d59c44; text-decoration: none }
+
+a.yelroll:link {color: #ffb400}
+a.yelroll:active { color: #ffb400;}
+a.yelroll:visited {color: #ffb400}
+a.yelroll:hover { color: #000000; text-decoration: underline }
+
+a.gr2roll:link { color: #546b14; text-decoration: underline }
+a.gr2roll:active { color: #546b14; text-decoration: underline }
+a.gr2roll:visited { color: #546b14; text-decoration: underline }
+a.gr2roll:hover { color: #ffffff; text-decoration: none }
+
+a.blroll:link { color: #52a8bf; text-decoration: underline }
+a.blroll:active { color: #52a8bf; text-decoration: underline }
+a.blroll:visited { color: #52a8bf; text-decoration: underline }
+a.blroll:hover { color: #000000; text-decoration: none }
+
+a.bluroll:link { color: #155d7d; text-decoration: none }
+a.bluroll:active { color: #155d7d; text-decoration: none }
+a.bluroll:visited { color: #155d7d; text-decoration: none }
+a.bluroll:hover { color: #000000; text-decoration: none }
+
+a.blu2roll:link { color: #16506a; text-decoration: underline }
+a.blu2roll:active { color: #16506a; text-decoration: underline }
+a.blu2roll:visited { color: #16506a; text-decoration: underline }
+a.blu2roll:hover { color: #000000; text-decoration: none }
+
+a.bl2roll:link { color: #163f5e; text-decoration: underline }
+a.bl2roll:active { color: #163f5e; text-decoration: underline }
+a.bl2roll:visited { color: #163f5e; text-decoration: underline }
+a.bl2roll:hover { color: #ffffff; text-decoration: none }
+
+a.brroll:link { color: #c4862f; text-decoration: none }
+a.brroll:active { color: #c4862f; text-decoration: none }
+a.brroll:visited { color: #c4862f; text-decoration: none }
+a.brroll:hover { color: #666e24; text-decoration: none }
+
+a.br2roll:link { color: #c4862f; text-decoration: underline }
+a.br2roll:active { color: #c4862f; text-decoration: underline }
+a.br2roll:visited { color: #c4862f; text-decoration: underline }
+a.br2roll:hover { color: #666e24; text-decoration: none }
+
+a.rdroll:link { color: #883113; text-decoration: underline }
+a.rdroll:active { color: #883113; text-decoration: underline }
+a.rdroll:visited { color: #883113; text-decoration: underline }
+a.rdroll:hover { color: #666e24; text-decoration: none }
+
+.footerwh {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	line-height: 16px;
+}
+.bottompaper {
+	background-image: url(http://www.global-outfitters.com/images/bottompage.png);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+}
+.bottompubtab {
+	background-image: url(http://www.global-outfitters.com/images/bkgd_pubtabsbottom.png);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	height: 25px;
+}
+.bkgdnavart {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_topnavArt.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.bkgdnav {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_topnav.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.bkgdhome {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_home2.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+
+}
+.bkgdmain {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_main.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+
+}
+.bkgdmainart {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_main_art.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+
+}
+.bkgdart {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_main_art.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.bkgdreg {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/reg_bkgdbody.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.midpaper {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/midpage.jpg);
+	background-repeat: repeat-y;
+	background-position: center top;
+}
+.midpaperpubtab {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_pubtabsmid.png);
+	background-repeat: repeat-y;
+	background-position: center top;
+}
+.midpaperbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/midpagebl_feature.png);
+	background-repeat: repeat-y;
+	background-position: center top;
+}
+.bottompaperbl {
+	background-image: url(http://www.global-outfitters.com/images/bottompaperbl.png);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+}
+.bkgdhunt {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_huntlg.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.bkgdmainlg {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_main.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.bkgdshootlg {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_shootlg.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.bkgdfishlg {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_featurefish.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.bkgdhuntlg {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_hunt.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.navwh {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFFFFF;
+	line-height: 18px;
+	font-weight: normal;
+}
+.fontbrsmall {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #d59c44;
+	font-weight: normal;
+}
+.fontbrheadingpad {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #B97313;
+	font-weight: normal;
+	padding-left: 15px;
+	text-transform: uppercase;
+	letter-spacing:0.1em;
+}
+.fontgrheadingpad {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #666e24;
+	font-weight: normal;
+	padding-left: 15px;
+	text-transform: uppercase;
+	letter-spacing:0.1em;
+}
+.fontblheadingpad {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #155d7d;
+	font-weight: normal;
+	padding-left: 15px;
+	text-transform: uppercase;
+	letter-spacing:0.1em;
+}
+.fontbrheading {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #B97313;
+	font-weight: normal;
+}
+.fontgrheading {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #769911;
+	font-weight: normal;
+}
+.fontblheadingash {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #155d7d;
+	font-weight: normal;
+}
+.fontbrlgheading {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 40px;
+	letter-spacing:0.13em;
+	color: #B97313;
+	font-weight: normal;
+	padding-top: 10px;
+	padding-left: 15px;
+}
+.fontgrlgheading {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 40px;
+	letter-spacing:0.13em;
+	color: #769911;
+	font-weight: normal;
+	padding-top: 10px;
+	padding-left: 15px;
+}
+.fontbrlgheadingnopad {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 40px;
+	letter-spacing:0.13em;
+	color: #B97313;
+	font-weight: normal;
+}
+.fontblheading {
+	font-family: Georgia;
+	font-size: 25px;
+	color: #155d7d;
+	font-weight: normal;
+	top: auto;
+	right: auto;
+	bottom: auto;
+	font-style: normal;
+	line-height: normal;
+	text-transform: uppercase;
+	padding-left: 0px;
+	padding-bottom: 0px;
+	letter-spacing: 0.1em;
+}
+.fontbrheadinggasm {
+	font-family: Georgia;
+	font-size: 18px;
+	color: #B97313;
+	font-weight: normal;
+	top: auto;
+	right: auto;
+	bottom: auto;
+	font-style: normal;
+	line-height: normal;
+	text-transform: uppercase;
+	padding-left: 0px;
+	padding-bottom: 0px;
+	letter-spacing: 0.1em;
+}
+.fontbrheadingga {
+	font-family: Georgia;
+	font-size: 25px;
+	color: #B97313;
+	font-weight: normal;
+	top: auto;
+	right: auto;
+	bottom: auto;
+	font-style: normal;
+	line-height: normal;
+	text-transform: uppercase;
+	padding-left: 0px;
+	padding-bottom: 0px;
+	letter-spacing: 0.1em;
+}
+.fontgrheadingga {
+	font-family: Georgia;
+	font-size: 25px;
+	color: #666e24;
+	font-weight: normal;
+	top: auto;
+	right: auto;
+	bottom: auto;
+	font-style: normal;
+	line-height: normal;
+	text-transform: uppercase;
+	padding-left: 0px;
+	padding-bottom: 0px;
+	letter-spacing: 0.1em;
+}
+.mainfontpad15blk {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	line-height: 18px;
+	text-align: justify;
+	padding-right: 15px;
+	padding-left: 15px;
+	padding-top: 0px;
+	padding-bottom: 0px;
+}
+.pad15 {
+	padding-right: 15px;
+	padding-left: 15px;
+}
+
+.colspecials {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_specialdeals.jpg);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 207px;
+}
+.colspecials {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_specialdeals.jpg);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 207px;
+}
+.colspecials2 {
+	background-image: url(http://www.global-outfitters.com/images/bkgd_specialdeals2.jpg);
+	background-repeat: repeat;
+	background-attachment: scroll;
+}
+
+.specialsheaderbr {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #483108;
+	font-weight: bold;
+}
+.specialslocation {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 12px;
+	color: #555555;
+	font-weight: bold;
+	font-style: italic;
+}
+.specialscopyblk {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #333333;
+	font-weight: normal;
+	font-style: normal;
+}
+.specialsfontsm {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #555555;
+	font-weight: bold;
+	font-style: italic;
+}
+.colart {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_art.jpg);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 192px;
+	
+}
+.bkgdartwork {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artwork.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 151px;
+
+}
+.bkgdartwork {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artwork.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 151px;
+
+}
+.gotcloginsm {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gotc_login.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 210px;
+	
+}
+.hdrfeatureline {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_featurebl_line.png);
+	background-repeat: no-repeat;
+	background-position: left bottom;
+   height: 20px;
+}
+.mainfontblk {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	line-height: 15px;
+}
+.mainfontblklg {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #333333;
+	line-height: 15px;
+	font-weight: bold;
+}
+.mainfontblklineht {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	line-height: 18px;
+}
+.mainfontblklinehtlg {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #333333;
+	line-height: 18px;
+}
+.mainfontblklineheight {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	line-height: 25px;
+	}
+	.mainfontblkact {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	padding-left: 0px;
+}
+.artheaderbr {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #c4862f;
+	font-weight: bold;
+	line-height: 14px;
+}
+.billheadergr {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #666e24;
+	font-weight: bold;
+	line-height: 14px;
+}
+.artistfont {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 12px;
+	color: #555555;
+	font-weight: normal;
+	font-style: italic;
+}
+.mainfontblksm {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #555555;
+}
+.colfindoutfitter {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_findanoutfitter.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 422px;
+}
+.genericinfo {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_generic_info.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 359px;
+}
+.joingobox {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_joingo.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 258px;
+}
+.navbox {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/nav_box.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 260px;
+}
+.mainfontwhbold {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+.mainfontgrbold {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #666e24;
+	font-weight: bold;
+}
+.formtext {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #555555;
+	width: 100%;
+}
+.coltravelclub {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gotravelclub.gif);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 448px;
+}
+.coltravelclubsm {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gotravelclubsm.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 400px;
+}
+.colartadleft {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_art_ad.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 625px;
+}
+.colartadbottom {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_art_bottom_ad.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 315px;
+}
+.colartadbottomlong {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_art_bottomlong_ad.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 88px;
+}
+.gospacelinks {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gospacelinks.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 60px;
+}
+.colproductdetail {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_productdetail.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 558px;
+}
+.colactivities {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_activities_feature.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 400px;
+	}
+.activities_box_top{
+	height:18px;
+	background:url(http://www.global-outfitters.com/images/bkgd_activities_top.png); 
+	background-repeat: no-repeat;
+	padding:0; 
+	margin:0 0 0 10px;
+}
+.activities_box_mid{
+	width:862px; 
+	height:auto; 
+	background:url(http://www.global-outfitters.com/images/bkgd_activities_mid.png);
+	background-repeat: repeat-y;
+	padding:0;
+ margin:0 0 0 10px;
+ overflow:hidden;
+}
+.activities_content{
+	width:820px;
+	padding:0;
+	margin:0 10px 0 20px;
+	}
+.activities_box_bottom{
+	width:862px; 
+	height:23px;
+	background:url(http://www.global-outfitters.com/images/bkgd_activities_bot.png); 
+	background-repeat: no-repeat;
+	padding:0; 
+ margin:0 0 0 10px;
+	}
+.twocol_box_top{
+	height:18px;
+	background:url(http://www.global-outfitters.com/images/bkgd_twocol_top.png); 
+	background-repeat: no-repeat;
+	padding:0; 
+	margin:0;
+}
+.twocol_box_mid{
+	width:640px; 
+	height:auto; 
+	background:url(http://www.global-outfitters.com/images/bkgd_twocol_mid.png);
+	background-repeat: repeat-y;
+	padding:0;
+ margin:0;
+ overflow:hidden;
+}
+.twocol_content{
+	width:600px;
+	padding:0;
+	margin:0 10px 0 20px;
+	}
+.twocol_box_bottom{
+	width:640px; 
+	height:23px;
+	background:url(http://www.global-outfitters.com/images/bkgd_twocol_bot.png); 
+	background-repeat: no-repeat;
+	padding:0; 
+ margin:0;
+}
+.mainfontwhsm {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+.mainfontwhsmcap {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFFFFF;
+	font-weight: bold;
+	text-transform: uppercase;
+}
+.colvideo {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_video.gif);
+	background-repeat: no-repeat;
+	height: 212px;
+	background-position: center center;
+}
+.colfeatoutfitter {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_featoutfitter.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 426px;
+}
+.colotheroutfitters {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_otheroutfitter.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 229px;
+}
+.brheaderlarge {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #c4862f;
+	font-weight: bold;
+	line-height: 14px;
+}
+.coloutfitterlogin {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_outfitterlogin.gif);
+	background-repeat: no-repeat;
+	height: 140px;
+	background-position: center center;
+}
+.colmemberloginsm {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_memberloginsm.png);
+	background-repeat: no-repeat;
+	height: 140px;
+	background-position: center center;
+}
+.actfontyellow {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	color: #AB5F10;
+	font-style: italic;
+	font-weight: bold;
+}
+.artfontyellow {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	color: #ffb400;
+	font-style: italic;
+	font-weight: bold;
+}
+.actfontyellowlg {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 20px;
+	color: #AB5F10;
+	font-style: italic;
+	font-weight: bold;
+}
+.formtext2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #555555;
+	width: 110px;
+}
+.formtextInt {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #555555;
+	width: 20px;
+}
+.bkgdhomebanner {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_maintopbanner.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 285px;
+}
+.formtext5 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #555555;
+	width: 150px;
+}
+.formtext6 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #555555;
+	width: 25px;
+}
+.formtext3 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #555555;
+	width: 150px;
+	text-align: center;
+}
+.formtext7 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #555555;
+	width: 150px;
+	text-align: left;
+}
+.formlog {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #555555;
+	width: 150px;
+	text-align: left;
+}
+.formlog3 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #555555;
+	width: 150px;
+	text-align: left;
+}
+.formlog2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #555555;
+	width: 300px;
+	text-align: left;
+}
+.formtext4 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #555555;
+	width: 250px;
+	text-align: left;
+}
+.listblack {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	list-style-position: outside;
+	list-style-type: decimal;
+}
+.bkgdartandmag {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artandmag.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 131px;
+}
+.mainfontblkpad4 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	line-height: 15px;
+	padding-right: 4px;
+	padding-left: 4px;
+	padding-top: 0px;
+	padding-bottom: 0px;
+}
+.mainfontblkpadright {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	line-height: 15px;
+	padding-right: 250px;
+	padding-left: 4px;
+	padding-top: 0px;
+	padding-bottom: 0px;
+}
+#specialdeals {
+	position:relative;
+	width:253px;
+	height:87px;
+	left: 0px;
+}
+.bkgdsubbanner {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_mainsubbanner.gif);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 285px;
+}
+.bkgdsubbannermember {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_subbanner_member.gif);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 205px;
+}
+.breadcrumbgreen {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #546b14;
+	font-weight: bold;
+	padding-left: 20px;
+	letter-spacing: 1px;
+	position: relative;
+	top: 8px;
+}
+.greensmall {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #546b14;
+	font-weight: bold;
+	letter-spacing: 1px;
+	position: relative;
+	}
+.greensmallupper {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #546b14;
+	font-weight: bold;
+	letter-spacing: 1px;
+	position: relative;
+	text-transform: uppercase;	
+}
+.breadcrumbbrownnopad {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #c4862f;
+	font-weight: bold;
+	padding-left: 0px;
+	letter-spacing: 1px;
+	position: relative;
+	top: 0px;
+	width: 901px;
+}
+
+.breadcrumbbrown {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #c4862f;
+	font-weight: bold;
+	padding-left: 20px;
+	letter-spacing: 1px;
+	position: relative;
+	top: 8px;
+}
+.breadcrumbbluenopad {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #163f5e;
+	font-weight: bold;
+	padding-left: 0px;
+	position: relative;
+	top: 0px;
+	letter-spacing: 1px;
+	width: 944px;
+}
+
+.breadcrumbblue {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #163f5e;
+	font-weight: bold;
+	padding-left: 20px;
+	position: relative;
+	top: 8px;
+	letter-spacing: 1px;
+}
+
+.bkgdcrumbgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_crumbgr.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 38px;
+}
+.fontgrsmall {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #769911;
+	font-weight: normal;
+}
+.fontblsmall {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #52a8bf;
+	font-weight: normal;
+}
+.colfindoutfittergr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_findanoutfittergr.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 341px;
+}
+.coltravelclubgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gotravelclubgr.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 448px;
+}
+.colfeatoutfittergr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_featoutfittergr.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 426px;
+}
+.colotheroutfittersgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_otheroutfittergr.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 229px;
+}
+.coloutfitterlogingr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_outfitterlogingr.gif);
+	background-repeat: no-repeat;
+	height: 140px;
+	background-position: center center;
+}
+.colfeatureart{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_featureart.png);
+	background-repeat: no-repeat;
+	height: 393px;
+	background-position: center center;
+}
+.colfeatureproshop{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_featureart2.png);
+	background-repeat: no-repeat;
+	height: 393px;
+	background-position: center center;
+}
+.colgosites{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gosites_lg.png);
+	background-repeat: no-repeat;
+	height: 400px;
+	background-position: center center;
+}
+.colshopgosites{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_shopgosites.png);
+	background-repeat: no-repeat;
+	height: 186px;
+	background-position: center center;
+}
+.colgositestbr{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gosites_br.png);
+	background-repeat: no-repeat;
+	height: 319px;
+	background-position: center center;
+}
+.colgositestgr{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gosites_gr.png);
+	background-repeat: no-repeat;
+	height: 319px;
+	background-position: center center;
+}
+.colgositesbl{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gosites_bl.png);
+	background-repeat: no-repeat;
+	height: 319px;
+	background-position: center center;
+}
+.colworldmap {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/worldmap.gif);
+	background-repeat: no-repeat;
+	height: 222px;
+
+}
+.verticalline {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/vertical_line_spacer.png);
+	background-repeat:repeat-y;
+	background-position: right;
+	
+}
+.verticallineright {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/vertical_line_spacer.png);
+	background-repeat: repeat-y;
+	background-position: left;
+}
+.verticallineright2 {
+	background-attachment: inherit;
+	background-image: url(http://www.global-outfitters.com/images/vertical_line_spacer.png);
+	background-repeat: repeat-x;
+	background-position: left;
+}
+.horizontalline {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/horizontal_line_spacer.png);
+	background-repeat:no-repeat;
+	background-position: left top;
+	height: 11px;
+	width: 615px;
+}
+.brheadersm {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #c4862f;
+	font-weight: bold;
+}
+.colmygospace {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_mygospace.png);
+	background-repeat: no-repeat;
+	height: 250px;
+	background-position: center center;
+}
+.mainfontbrsm {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #68452f;
+}
+.colworldmapgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/worldmapgr.gif);
+	background-repeat: no-repeat;
+	height: 222px;
+	background-position: center center;
+}
+.bkgdfish {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_fish.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.colworldmapbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/worldmapbl.gif);
+	background-repeat: no-repeat;
+	height: 222px;
+	background-position: center center;
+}
+.colfindoutfitterbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_findanoutfitterbl.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 341px;
+}
+.bkgdcrumbbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_crumbbl.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 38px;
+}
+.bkgdcrumbbl2 {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_breadcrumb_bl.jpg);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 38px;
+}
+.bkgdcrumbgr2 {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_breadcrumb_gr.jpg);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 38px;
+}
+.bkgdcrumbbr2 {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_breadcrumb_br.jpg);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 38px;
+}
+.coltravelclubbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gotravelclubbl.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 448px;
+}
+.colfeaturepubs {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_smfeaturemag.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 315px;
+}
+.billingshipping {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_billandshipform.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 1000px;
+}
+.memberprofile {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_profileinfo.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 728px;
+}
+.colfeatoutfitterbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_featoutfitterbl.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 426px;
+}
+.colotheroutfittersbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_otheroutfitterbl.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 229px;
+}
+.coloutfitterloginbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_outfitterloginbl.gif);
+	background-repeat: no-repeat;
+	height: 140px;
+	background-position: center center;
+}
+.bkgdcrumbbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_crumbbr.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 38px;
+}
+.bkgdmainlinks {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_main_links.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 38px;
+}
+.colfindoutfitterbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_findanoutfitterbr.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 341px;
+}
+.colotheroutfittersbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_otheroutfitterbr.gif);
+	background-repeat: no-repeat;
+	background-position: left bottom;
+	height: 229px;
+}
+.colalabamamap {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_statemapbr.png);
+	background-repeat: no-repeat;
+	height: 513px;
+	background-position: center center;
+}
+.colloginoutfitter {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_loginMainOutfitter.png);
+	background-repeat: no-repeat;
+	height: 192px;
+	background-position: center top;
+}
+.collogintraveler {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_loginMainTraveler.png);
+	background-repeat: no-repeat;
+	height: 192px;
+	background-position: center top;
+}
+.collogin {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_loginMain.png);
+	background-repeat: no-repeat;
+	height: 192px;
+	background-position: center top;
+}
+.colloginleft {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_loginMain.png);
+	background-repeat: no-repeat;
+	height: 192px;
+	background-position: left top;
+}
+.colforgotpassword {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_forgotpassword.png);
+	background-repeat: no-repeat;
+	height: 192px;
+	background-position: center top;
+}
+.colforgotusername {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_forgotusername.png);
+	background-repeat: no-repeat;
+	height: 192px;
+	background-position: center top;
+}
+.colpasswordreminder{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_passwordreminder.png);
+	background-repeat: no-repeat;
+	height: 192px;
+	background-position: center top;
+}
+.bkgdcrumbbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_crumbbr.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 38px;
+}
+.bkgdshoot {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_shoot.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+.coldestinations {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_destinations.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 395px;
+}
+.smcoldestinations {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_destinationsSA.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 236px;
+}
+.fontblState {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #52a8bf;
+	font-weight: normal;
+	padding-left: 20px;
+}
+.fontgrState {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #666e24;
+	font-weight: normal;
+	padding-left: 20px;
+}
+.fontbrState {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #c4862f;
+	font-weight: normal;
+	padding-left: 20px;
+}
+.mainfontblksmpad15 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #555555;
+	padding-left: 15px;
+}
+.fontdarkblsmall {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #155d7d;
+	font-weight: normal;
+}
+.coldeals {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_deals.gif);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 210px;
+}
+.colartresults {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artistresults.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 155px;
+}
+.colartfeatureresults {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artistresultslg.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 195px;
+}
+.bannerartsearch {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artresultsbanner.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 196px;
+}
+.DealTitleRed {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 13px;
+	color: #8b0505;
+	font-weight: bold;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+.DealTitleGreen {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 13px;
+	color: #666e24;
+	font-weight: bold;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+.DealTitle {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 13px;
+	color: #155d7d;
+	font-weight: bold;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+.DealTitlebrown {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 13px;
+	color: #c4862f;
+	font-weight: bold;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+.DealTitlebr {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 13px;
+	color: #c4862f;
+	font-weight: bold;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+.bkgddealpic {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_dealpic.gif);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 125px;
+}
+.padtop15 {
+	padding-top: 15px;
+
+}
+.featurecontactpic {
+	border: 10px;
+	padding-left: 10px;
+}
+.padtop12 {
+	padding-top: 12px;
+}
+.colmagvertbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_magvert.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 404px;
+}
+.colmagvertgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_magvertgr.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 404px;
+}
+.colmagvertbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_magvertbr.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 373px;
+}
+.colartvertbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artvert.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 373px;
+}
+.colartvertgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artvertgr.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 373px;
+}
+.colartvertbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artvertbr.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 373px;
+}
+.bkgdfeatfish {
+	background-attachment: scroll;
+	background-color: #000000;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_featurefish.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+
+}
+.stateregstep1 {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/stateRegStep1.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 308px;
+}
+.coljoingo {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/outfitterRegStep1.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 278px;
+}
+.collgboxline {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_largeboxhdrline.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 497px;
+}
+.colblankbox {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_abovecart.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 278px;
+}
+ .colartistbio {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artistbio.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 416px;
+}
+ .coleditorbio {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_editorbio.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 416px;
+}
+.colartistworkdetail {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_artistworkdetail.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 300px;
+}
+.coljoingolg {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/largeboxbkgd.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 350px;
+}
+.coljoinartgolg {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/largesmallerboxbkgd.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 305px;
+}
+.coljoingosm {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/smallboxbkgd.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 219px;
+}
+.coljoingosmaller{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/largesmallerboxbkgd2.png);
+	background-repeat: no-repeat;
+	background-position: right top;
+	height: 305px;
+}
+.outfitterreview {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_ReviewsForm.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 728px;
+}
+.stateregstep2 {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/stateRegStep2.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 516px;
+}
+.bkgdfeatlogo {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_featurelogo.png);
+	background-repeat: no-repeat;
+	background-position: right bottom;
+ height: 200px;
+
+}
+.bkgdcrumbplain {
+	height: 25px;
+
+}
+.colaccomoammenmain {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_accomo_amenmain.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 276px;
+	}
+.medtan_box_top{
+	height:34px;
+	background:url(http://www.global-outfitters.com/images/medium_expandbox_top.png); 
+	background-repeat: no-repeat;
+	padding:0; 
+	margin:0 0 0 10px;
+}
+.medtan_box_mid{
+	width:655px;
+	height:auto;
+	background:url(http://www.global-outfitters.com/images/medium_expandbox_mid.png);
+	background-repeat: repeat-y;
+	padding:0;
+	margin:0 0 0 10px;
+	overflow:hidden;
+	}
+.medtan_box_hdr{
+	width:655px;
+	padding:0 0 10px 15px;
+	float: left;
+	}
+.medtan_box_content{
+	width:610px;
+	padding:0 30px 0 20px;
+	margin:0;
+	float: left;
+	}
+.medtan_box_bottom{
+	width:655px; 
+	height:36px;
+	background:url(http://www.global-outfitters.com/images/medium_expandbox_bottom.png); 
+	background-repeat: no-repeat;
+	padding:0; 
+ margin:0 0 0 10px;
+	clear: both;
+	}
+.colattractmain {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_areaattrationsmain.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 399px;
+}
+.colcontactinfo {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_contactinfo.gif);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 588px;
+}
+.colcontactinfobl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_contactinfobl.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	height: 588px;
+}	
+.colregsteps {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_regsteps.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 588px;
+}
+.bkgdfeaturetop {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_feature_topnav.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 43px;
+}
+.bkgdcontacttape {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/contacttape.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 38px;
+}
+.bkgdacttape {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/acttapetitle.png);
+	background-repeat: no-repeat;
+	background-position: left;
+	height: 50px;
+}
+.bkgdacttaperight {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/acttapetype.png);
+	background-repeat: no-repeat;
+	background-position: left center;
+	height: 48px;
+}
+.bkgdacttapegr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/acttapetitlegr.png);
+	background-repeat: no-repeat;
+	background-position: left;
+	height: 50px;
+}
+.bkgdacttaperightgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/acttapetypegr.png);
+	background-repeat: no-repeat;
+	background-position: left center;
+	height: 48px;
+}
+.bkgdacttapebr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/acttapetitlebr.png);
+	background-repeat: no-repeat;
+	background-position: left;
+	height: 50px;
+}
+.bkgdacttaperightbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/acttapetypebr.png);
+	background-repeat: no-repeat;
+	background-position: left center;
+	height: 48px;
+	}
+.mainfontblue {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #155d7d;
+}
+.mainfontgreen {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #666e24;
+}
+.mainfontbrown {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #c4862f;
+}
+.colareaattractionbl {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/bkgd_areaattrations.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+	height: 260px;
+}
+.colareaattractiongr {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/bkgd_areaattrationsgr.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+	height: 260px;
+}
+.colareaattractionbr {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/bkgd_areaattrationsbr.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+	height: 260px;
+}
+.activitiesbox {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/activitiesbox.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 161px;
+}
+.activitiesboxsmall {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/activitiesboxsmall.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 100px;
+}
+.gotravelclubfeature {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/bkgd_travelclub_feature.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+	height: 260px;
+}
+.bkgdgotravelstep1 {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/bkgd_step1gotravel.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 186px;
+}
+.bkgdgotravelstep2 {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/bkgd_step2gotravel.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 312px;
+}
+.bkgdgotravelstep3 {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/bkgd_step3gotravel.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 312px;
+}
+.bkgdgotravelstep4and5 {
+	background-attachment: scroll;
+	background-image:   url(http://www.global-outfitters.com/images/bkgd_step4_5gotravel.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 298px;
+}
+.colamenitiesbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_amenitiesbl.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 262px;
+}
+.colamenitiesgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_amenitiesgr.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 262px;
+}
+.colamenitiesbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_amenitiesbr.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 262px;
+}
+.colqandabl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_outfitterqa.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 425px;
+}
+.bottompaper2 {
+	background-image: url(http://www.global-outfitters.com/images/bottompage2.jpg);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+}
+.mainfontattraction {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #333333;
+	font-weight: bold;
+}
+.mainfontattractioncap {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #333333;
+	font-weight: bold;
+	text-transform: capitalize;
+}
+.mainfontblkbold {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	font-weight: bold;
+}
+.mainfontboldred {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #d80010;
+	font-weight: bold;
+}
+.mainfontboldredlg {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #d80010;
+	font-weight: bold;
+}
+.artfontwhbold {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+.mainfontblkitalic {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	font-style: italic;
+}
+.colmedia {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_feature_media.png);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	height: 360px;
+	font-style: italic;
+}
+.mediaphoto {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_mediaphoto.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 390px;
+}
+.mediavideo {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_mediavideo.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 390px;
+}
+.mediavirtualtour {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_mediavitualtour.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 390px;
+}
+.joingolinks {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_smalljoinbox.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 150px;
+}
+
+.bkgddividerreg {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/divider_reg.png);
+	background-repeat: no-repeat;
+	background-position: left top;
+	height: 376px;
+}
+.bkgddividerfeaturetop {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_feature_dividerstop.png);
+	background-repeat: no-repeat;
+	background-position: left bottom;
+	height: 377px;
+}
+.bkgddividersmfeat {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/dividersm_feature.gif);
+	background-repeat: no-repeat;
+	background-position: left top;
+	height: 1028px;
+}
+.bkgdregemail {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/reg_emailform.png);
+	background-repeat: no-repeat;
+	background-position: left top;
+	height: 1028px;
+}
+.bkgddividerfeattop {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/dividerlg_feat.gif);
+	background-repeat: no-repeat;
+	background-position: left top;
+	height: 377px;
+}
+.bkgddividerfeatsides {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_feature_dividersides.png);
+	background-repeat: repeat-y;
+	background-position: left top;
+}
+.bkgddivideraboutsidesleft{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_feature_dividerside1.png);
+	background-repeat: repeat-y;
+	background-position: left top;
+}
+.bkgddivideraboutsidesright{
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_feature_dividerside1.png);
+	background-repeat: repeat-y;
+	background-position: right top;
+}
+.mainfontbluelg {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #16506a;
+	font-weight: bold;
+}
+.mainfontbrownlg {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #c4862f;
+	font-weight: bold;
+}
+.mainfontgreenlg {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #666e24;
+	font-weight: bold;
+}
+.mainfontgreenlger {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	color: #666e24;
+	font-weight: bold;
+}
+.fontbluelgash {
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact;
+	font-size: 42px;
+	color: #155d7d;
+	font-weight: normal;
+	letter-spacing:0.2em;
+	padding-left: 20px;
+	padding-top: 5px;
+}
+.hdrfontbluelg{
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact;
+	font-size: 26px;
+	color: #155d7d;
+	font-weight: normal;
+	letter-spacing:0.2em;
+	padding-left: 20px;
+	padding-top: 25px;
+
+}
+.hdrfontbluelgnopad{
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact;
+	font-size: 26px;
+	color: #155d7d;
+	font-weight: normal;	
+}
+.hdrfontgrlg{
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact;
+	font-size: 26px;
+	color: #666e24;
+	font-weight: normal;
+	letter-spacing:0.2em;
+	padding-left: 20px;
+	padding-top: 25px;
+}
+.hdrfontbrlg{
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact;
+	font-size: 26px;
+	color: #c4862f;
+	font-weight: normal;
+	letter-spacing:0.2em;
+	padding-left: 0px;
+	padding-right: 0px;
+}
+.hdrfontwhitelg{
+	font-family: 'Ashwood Condensed WF', 'Asphaltum WF', Impact;
+	font-size: 26px;
+	color: #FFFFFF;
+	font-weight: normal;
+	letter-spacing:0.1em;
+	padding-left: 0px;
+	padding-top: 0px;
+	text-transform: uppercase;
+
+}
+.fontbluelgresults {
+	font-family: 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 15px;
+	color: #155d7d;
+	font-weight: normal;
+	letter-spacing:0.2em;
+	padding-left: 22px;
+	padding-top: 5px;
+}
+.fontgreenlgresults {
+	font-family: 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 15px;
+	color: #666e24;
+	font-weight: normal;
+	letter-spacing:0.2em;
+	padding-left: 22px;
+	padding-top: 5px;
+}
+.fontbrownlgresults {
+	font-family: "Asphaltum WF", Impact, Arial, san-serif;
+	font-size: 15px;
+	color: #c4862f;
+	font-weight: normal;
+	letter-spacing:0.2em;
+	padding-left: 0px;
+	padding-top: 0px;
+}
+.fontbluesmash {
+	font-family: 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #155d7d;
+	font-weight: normal;
+}
+.fontgreensmash {
+	font-family: 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #666e24;
+	font-weight: normal;
+}
+.fontbrownsmash {
+	font-family: 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #c4862f;
+	font-weight: normal;
+}
+.fontwhitesmash {
+	font-family: 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 30px;
+	color: #f6f6f6;
+	font-weight: normal;
+}
+.fontbluesmashact {
+	font-family: 'Asphaltum WF', Impact, Arial, san-serif;
+	font-size: 23px;
+	color: #155d7d;
+	font-weight: normal;
+}
+.mainfontblueact {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #155d7d;
+	padding-right: 8px;
+	text-transform: lowercase;
+	font-weight: bold;
+	font-style: italic;
+}
+.mainfontbrownact {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #c4862f;
+	padding-right: 8px;
+	text-transform: lowercase;
+	font-weight: bold;
+	font-style: italic;
+}
+.mainfontgreenact {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #666e24;
+	padding-right: 8px;
+	text-transform: lowercase;
+	font-weight: bold;
+	font-style: italic;
+}
+.colreviewsbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_reviewsbl.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 216px;
+}
+.colreviewsgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_reviewsgr.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 216px;
+}
+.colreviewsbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_reviewsbr.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 216px;
+}
+.gotravelmaingraphic {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/gotravelmaingraphics.png);
+	background-repeat: no-repeat;
+	background-position: left top;
+	height: 375px;
+}
+.colactspeclsbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_feature_act_specials.png);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	height: 360px;
+}
+.colactspeclsgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_feature_act_specials_gr.png);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	height: 360px;
+}
+.colactspeclsbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_feature_act_specials_br.png);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	height: 360px;
+}
+.colaccommodbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_accomodationsbl.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 261px;
+}
+.colaccommodgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_accomodationsgr.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 261px;
+}
+.colaccommodbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_accomodationsbr.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 261px;
+}
+.colweather {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_weatherbl.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 520px;
+}
+.colweathergr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_weathergr.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 520px;
+}
+.colweatherbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_weatherbr.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 520px;
+}
+.colqandafeaturebl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_qanda.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 925px;
+}
+.testimonialsmain {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_testimonialmain.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 193px;
+}
+.mainfontwh {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFFFFF;
+}
+.coltestimonialsbl {
+	background-image:url(http://www.global-outfitters.com/images/bkgd_testimonialsbl.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+	height: 260px;
+}
+.coltestimonialsbr {
+	background-image:url(http://www.global-outfitters.com/images/bkgd_testimonialsbr.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+	height: 260px;
+}
+.coltestimonialsgr {
+	background-image:url(http://www.global-outfitters.com/images/bkgd_testimonialsgr.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+	height: 260px;
+}
+.colfishbannerbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_fishbanner.jpg);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 333px;
+}
+.tan_sm_box_top{
+	height:18px;
+	width:468px;
+	background:url(http://www.global-outfitters.com/images/tan_sm_top.png);
+	background-repeat: no-repeat;
+	margin:0 0 0 10px;
+}
+.tan_sm_box_mid{
+	width:468px; 
+	height:auto; 
+	background:url(http://www.global-outfitters.com/images/tan_sm_mid.png);
+	background-repeat: repeat-y;
+	padding:0;
+ margin:0 0 0 10px;
+ overflow:hidden;
+}
+.tan_sm_content{
+	width:468px;
+	padding:0;
+	margin:0 10px 0 0px;
+	}
+.tan_sm_box_bottom{
+	width:468px; 
+	height:24px;
+	background:url(http://www.global-outfitters.com/images/tan_sm_bot.png); 
+	background-repeat: no-repeat;
+	padding:0; 
+ margin:0 0 0 10px;
+	}
+.coloutjoinsite {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/outjoin_site.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 717px;
+}
+.coloutjoinreasons {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_outjoin_reasons.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 1320px;
+}
+.coloutjoincheck {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_outjoin_checkmark.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 1320px;
+}
+.colgotcjoinreasons {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gotc_packageleft.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 826px;
+}
+.colgotcjoincheck {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gotc_packageright.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 826px;
+}
+.colgotcfa {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gotc_fieldadvise.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 717px;
+}
+.colgotcfree {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_gotc_free.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 423px;
+}
+.coloutjoinsite {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_outjoin_featsite.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 717px;
+}
+.coloutjoincustomsite {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/outjoin_customsite.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 1212px;
+}
+.coloutjoinfree {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bkgd_outjoin_basiclist.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 424px;
+}
+.brheaderlgcap {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #c4862f;
+	font-weight: bold;
+	line-height: 14px;
+	text-transform: uppercase;
+}
+.mainfontred {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #8b0505;
+	font-weight: bold;
+}
+.mainfontredact {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	color: #8b0505;
+	font-weight: bold;
+}
+.mainfontredonsale {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #8b0505;
+	font-weight: bold;
+}
+
+.fontredactspecialsup {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #8b0505;
+	font-weight: bold;
+	font-style: italic;
+	text-transform: uppercase;
+}
+.thumbnailborder {
+	border: 4px solid #FFFFFF;
+}
+.artborder {
+	border: 4px solid #FFFFFF;
+}
+.artborderlg {
+	border: 20px solid #FFFFFF;
+}
+#overlappopup{ 
+	position: absolute; 
+	z-index: 1000;
+}
+.ctrDropDown{
+ width:178px;
+ font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #555555;
+}
+.ctrDropDownClick{
+ font-size:11px;
+ font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #555555;
+ width:300px;
+
+}
+.plainDropDown{
+    width:145px;
+    font-size:11px;
+}
+.banneradrightbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/ad_banner_right_br.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 269px;
+}
+.memberadstop {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/memberad_top.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 27px;
+}
+.memberadsmid {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/memberad_mid.png);
+	background-repeat: repeat-y;
+	background-position: center top;
+	height: 48px;
+	padding-left:10px
+}
+.memberadsbot {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/memberad_bot.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 39px;
+}
+.banneradleftgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/ad_banner_left_gr.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 327px;
+}
+.banneradleftbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/ad_banner_left_br.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 327px;
+}
+.banneradleftbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/ad_banner_left_bl.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 327px;
+}
+.banneradrightbr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/ad_banner_right_br.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 269px;
+}
+.banneradrightgr {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/ad_banner_right_gr.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 269px;
+}
+.banneradrightbl {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/ad_banner_right_bl.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 269px;
+}
+.banneradbottom {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/ad_banner_bottom.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 126px;
+}
+.bannercallofwild {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/jimcallofthewildright.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 327px;
+}
+.bannergogundog {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/rickgogundogbanner.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 327px;
+}
+.banneroutfitterreviews {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/outfitterreviewbanner.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 327px;
+}
+.banneradcooking {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/bubbacookingbanner.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 327px;
+}
+.bannergetgeared {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/getgearedupbanner.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 255px;
+}
+.bannermeetartist {
+	background-attachment: scroll;
+	background-image: url(http://www.global-outfitters.com/images/meetartistbanner.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	height: 245px;
+}
+.list {
+	padding: 0 0 3px 10px;
+}
+.list li {
+	background: url(http://www.global-outfitters.com/images/orangearrows.png) no-repeat 0% 5px ;
+	padding: 0 0 0px 14px;
+	line-height: 1.455em;
+	font-size: 12px;
+	font: Arial, Helvetica, sans-serif;
+}
+.list li a {
+	color: #666e24;
+
+}
+.sub_list {
+	padding: 0 0 3px 0px;
+}
+.sub_list li {
+	background: url(http://www.global-outfitters.com/images/orangearrows.png) no-repeat 0% 5px ;
+	font-size: 12px;
+	font: Arial, Helvetica, sans-serif;
+}
+.sub_list li a {
+	color: #666e24;
+
+}
+.list-1 {
+	padding: 0 0 3px 5px;
+}
+.list-1 li {
+	padding: 0 0 0px 0px;
+	line-height: 1.455em;
+	font-size: 12px;
+}
+.list-1 li a {
+	color: #666e24;
+}
+ul, ol {
+	list-style: none;
+}
+#classifieds
+{
+ font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #333333;
+	line-height: 15px;
+	width:100%;
+ border-collapse:collapse;
+
+}
+#classifieds td, #classifieds th 
+{
+font-size:1em;
+border:1px solid #093261;    /*98bf21   093261 */
+padding:3px 7px 2px 7px;
+}
+#classifieds th 
+{
+font-size:1.1em;
+text-align:left;
+padding-top:5px;
+padding-bottom:4px;
+background-color:#666e24 ;    /* #808A29  A7C942 */
+color:#ffffff;
+}
+
+#classifieds th.ctr 
+{
+text-align:center;
+}
+
+#classifieds td.ctr 
+{
+text-align:center;
+}
+
+#classifieds td.rht1
+{
+text-align:right;
+background-color:#EAF2D3;
+}
+
+
+#classifieds td.rht2
+{
+text-align:right;
+background-color:#EAF2D3;
+width:90px;
+}
+
+
+#classifieds td.rht
+{
+text-align:right;
+}
+
+#classifieds td.lft
+{
+text-align:left;
+}
+
+#classifieds tr.alt td 
+{
+color:#000000;
+background-color:#EAF2D3;    /* #808A29  EAF2D3 */
+}
+
+#classifieds tr.sub1 td
+{
+padding-top:15px;
+padding-bottom:14px;
+text-align:center;
+}
+
+#classifieds  a {
+   text-decoration: none;
+	color: #666e24;
+}
+#classifieds a:hover {
+	text-decoration: underline;
+	color: #c4862f;
+}
+#classifieds a:visited {
+	text-decoration: none;
+	color: #c4862f;
+}
+.cleaner {
+	clear:both;
+}
+.trigger,.trigger button {
+	display: block;
+	overflow: auto;
+}
+.trigger {
+border: none;
+}
+.close {
+border: none;
+}
+.cnt {
+	display: none;
+	padding: 0px;
+	margin: 0px;
+}
+/* youtube - Gallery style 
+	#ytvideo {
+    float: left;
+}
+.yt_holder {
+background: #000;
+float: left;
+border: 1px solid #ccc;
+margin-bottom:15px;
+height:367px;
+overflow-y:scroll;
+overflow-x: hidden; 
+width:225px
+}
+ .yt_holder  ul {
+	float: left;
+	margin: 0;
+	padding: 0;
+	width: 250px;
+	padding:5px 5px 5px 5px;
+}
+ 
+.yt_holder  ul li {
+		list-style-type: none;
+		display: inline;
+		background: #F0ECE1;
+		float: left;
+		width: 200px;
+		margin: 0 0 5px 0px;
+		height:79px;
+		overflow:hidden
+}
+ .yt_holder  ul li img {
+  width: 100px;
+  float: left;
+  margin: 0 3px 0 0;
+  border: 1px solid #000;
+}
+ .yt_holder  ul li a {
+	font-family: arial;
+	font-size:11px;
+	text-decoration: none;
+	display: block;
+	color: #000;
+	margin: 3px 3px 0 3px;
+	height:73px;
+	overflow:hidden
+}
+.currentvideo {
+	background: #e6e6e6;*/
+	
+/* youtube - Gallery style */
+	#ytvideo {
+margin:0 auto;
+}
+.yt_holder {
+background: #000;
+float: left;
+border: 1px solid #ccc;
+margin-bottom:15px;
+height:125px;
+overflow-y:scroll;
+overflow-x: hidden; 
+width:720px
+}
+ .yt_holder  ul {
+	margin: 0;
+	padding: 0;
+	width: 250px;
+	padding:5px 5px 5px 5px;
+	display: inline;
+}
+ 
+.yt_holder  ul li {
+	   list-style: none;
+		display: inline;
+		background: #F0ECE1;
+		float: left;
+		width: 228px;
+		margin: 5px 0px 0px 5px;
+		height:79px;
+		overflow:hidden
+}
+ .yt_holder  ul li img {
+  width: 100px;
+  float: left;
+  margin: 0 3px 0 0;
+  border: 1px solid #000;
+}
+ .yt_holder  ul li a {
+	font-family: arial;
+	font-size:11px;
+	text-decoration: none;
+	display: block;
+	color: #000;
+	margin: 3px 3px 0 3px;
+	height:73px;
+	overflow:hidden
+}
+.currentvideo {
+	background: #e6e6e6;
+}

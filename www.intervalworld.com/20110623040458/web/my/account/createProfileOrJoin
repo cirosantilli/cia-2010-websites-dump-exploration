@@ -1,0 +1,554 @@
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+	<head>
+		<title>Create Password/Enroll</title>
+		<script language="JavaScript" src="/scripts/iw.js"></script>
+		
+		<meta name="decorator" content="main">
+		<meta name="style" content="page_content">
+		
+		
+		<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+		<link rel="stylesheet" href='/css/iw/web.css'>
+		<link rel="stylesheet"href="/css/my/my_iw_global.css" type="text/css">
+<!--[if IE 6]>
+        <link href="/css/ie6-fixes.css" rel="stylesheet" type="text/css" media="screen" /> 
+<![endif]-->
+<!--[if IE 7]>
+        <link href="/css/ie7-fixes.css" rel="stylesheet" type="text/css" media="screen" /> 
+<![endif]-->
+<!--[if IE 8]>
+        <link href="/css/ie8-fixes.css" rel="stylesheet" type="text/css" media="screen" /> 
+<![endif]-->
+		<script type="text/javascript" src="/scripts/my/jquery.js"></script>
+		<script type="text/javascript" src="/scripts/my/jquery.form.js"></script>
+		<script type="text/javascript" src="/scripts/my/jquery.tools.min.js"></script>
+		<script type="text/javascript"src="/scripts/my/enrollment/createProfileOrJoin.js"></script>
+	
+	</head>
+	<body id="">				
+					
+<!-- 			<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+
+
+
+
+
+
+
+
+
+ 
+<html>
+<head>
+		
+		<meta name="decorator" content="main">
+		<meta name="style" content="page_content">
+		
+		
+		<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+		<link rel="stylesheet" href='/css/iw/web.css'>
+		<link rel="stylesheet" href="/css/my/my_iw_global.css" type="text/css">
+		<link rel="Stylesheet" href="/css/my/jquery-ui.css" />	
+		
+		<script type="text/javascript" src="/scripts/my/jquery.js"></script>
+		<script type="text/javascript" src="/scripts/my/jquery.tools.min.js"></script>
+		<script type="text/javascript" src="/scripts/my/jquery.form.js"></script>
+		<script type="text/javascript" src="/scripts/my/jquery-ui.js"></script>
+		
+
+	</head>
+<body>
+<div id="header"> 
+	<div class="header_logo">
+		<a href="/web/my/home" target="_top">
+			<img src="/images/iw-logo-original.gif" border="0" />
+		</a> 
+	</div> 
+	<div id="messages"></div> 
+    
+    <div id="loginbg"> 
+	 	<div id="loginform">
+	 		<form id="loginForm" action="https://www.intervalworld.com/web/my/home/login" method="POST">
+				<div class="login_cols">
+	            	<label>Login ID</label><br/>
+	            	
+						
+	            		
+			                <input id="loginID" name="j_username" type="text" value="" size="16" maxlength="33" tabindex="1" onChange="this.value = $.trim( this.value )">	
+	            		
+	            	
+				</div>
+				 <div class="login_cols">	
+					<label>Password</label><br/>
+				 	<input id="loginPassword" name="j_password" type="password" size="16" tabindex="2" onchange="this.value = $.trim( this.value )">
+	           	 </div>
+			     <div class="login_cols" style="padding-top:8px;">
+					<input id="buttonlogin" class="button" type="submit" value="Log In" tabindex="4" style="float:none;">
+				 </div>
+				 
+				 <div class="clear_both"></div>
+				 <ul>
+				 	<li style="margin-right:40px;">
+						<input name="_spring_security_remember_me" type="checkbox" tabindex="3" checked="checked"/>
+					    Remember Me
+					</li>
+					<li>
+						<a href="/web/my/account/forgotSignInInfo">Log In Help</a>
+					</li>
+					<li>
+						<a href="/web/my/account/createProfileOrJoin">Sign Up</a>
+					</li>
+				 </ul>
+				 <div class="clear_both"></div> 
+			</form>
+		</div>
+    </div>
+    
+    
+
+	<script type="text/javascript">
+		function repositionLogin() {
+			if($(window).width() < $('body').width()) {
+				$('#loginbg').css({
+					position:	'absolute',
+					right:		3
+				});
+			} else {
+				$('#loginbg').css({
+					position:	'relative',
+					right:		0
+				});
+			}
+		}
+		
+		$.event.add(window, "load", repositionLogin);
+		$.event.add(window, "resize", repositionLogin);
+	</script>
+	
+</div> 
+
+</body>
+</html>
+  -->
+			
+
+<!-- iw-header.dwt -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+<script language="JavaScript" src="https://www.intervalworld.com/scripts/my/jquery.tools.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript" src="https://www.intervalworld.com/scripts/nav.js"></script> 
+
+
+
+ <!-- if not signed-in, show header with login form  -->
+
+
+
+
+
+
+
+ 
+
+
+<div>
+
+
+<script language="JavaScript">
+
+ 
+	registerOnLoadEvent(iwLoginContent_onLoadEvent);
+	function iwLoginContent_onLoadEvent() 
+	{
+		if (document.LoginForm.loginID.value.length > 0 && document.LoginForm.loginID.value == '') {
+			document.LoginForm.loginPassword.focus();
+		} else {
+			document.LoginForm.loginID.focus();
+		}
+	}
+	// -->
+
+    
+</script> 
+</div>
+
+
+
+<!-- New PRE login header-->
+
+
+
+<div id="header">
+    <div class="header_logo" style="background-image:url(https://www.intervalworld.com/images/iw-logo-original.gif); background-repeat: no-repeat;">
+        <a href="http://www.intervalworld.com/web/cs?a=5" target="_top"><img src="/images/spacer.gif" height="48" width="182" border="0" /></a>
+    </div>
+    <div id="messages"></div>
+    <div style="width: 173px; height: 80px; float: left; margin-left: 127px;">
+        <a href="http://www.intervalworld.com/web/cs?a=60&p=iw_improvement"><img src="/images/iw/login_help_banner.jpg" height="80" width="173" border="0" /></a>
+    </div>
+   
+    <div id="loginbg">
+        <div id="loginform">
+            <form id="loginForm" name="loginForm" action="https://www.intervalworld.com/web/my/home/login" method="post">
+                <div class="login_cols">
+                    <span style="margin-bottom: 2px;">
+                    <label>
+                        Login ID
+                    </label>
+                    </span>
+                    <span class="dynatip"></span>
+						<span class="dyna"><img src="/images/help.png" width="16" height="16" title='As of November 20, 2010, all members are required to create a new web profile which includes a new Login ID and new Password. If you have not already created your new Login ID and Password, enter your old Login ID or Membership number and Password, then click Sign In. You will be prompted to create your new web profile with a new Login ID and Password. Please click on the Trouble Logging In link for more information.'/></span>
+                    <br/>
+                      	
+						
+	            		
+			                <input id="loginID" name="j_username" type="text" value="" size="16" maxlength="33" tabindex="1" onChange="this.value = $.trim( this.value )">	
+	            		
+	            	
+             </div>
+                <div class="login_cols" style="margin-top: 5px;">
+                    <label>
+                        Password
+                    </label>
+                    <br/>
+                    <input id="loginPassword"  name="j_password" type="password" size="16" tabindex="2" maxlength="33" onchange="this.value = $.trim( this.value )">
+                </div>
+                <div class="login_cols" style="padding-top:15px;">
+                    <input id="buttonlogin" class="button" type="submit" value="Sign In" tabindex="4">
+                </div>
+                <div class="clear_both"></div>
+                <ul id="bottomlinks">
+                    <li style="margin-right: 40px; ^margin-top: -5px;">
+                        <input name="_spring_security_remember_me" type="checkbox" tabindex="3" checked="checked"/>Remember Me
+                    </li>
+                    <li style="margin-right: 24px; ^margin-top: -5px;">
+						<a href="/web/my/account/forgotSignInInfo">Trouble Logging In?</a>
+					</li>
+					<li style="width: 125px; ^margin-top: -5px;">
+						<a href="/web/my/account/createProfileOrJoin">Create Profile/Join Today</a>
+					</li>
+                </ul>
+                <div class="clear_both"></div>
+            </form>
+        </div>
+    </div>
+	
+	<script type="text/javascript">
+		function repositionLogin() {
+			if($(window).width() < $('body').width()) {
+				$('#loginbg').css({
+					position:	'absolute',
+					right:		3
+				});
+			} else {
+				$('#loginbg').css({
+					position:	'relative',
+					right:		0
+				});
+			}
+		}
+		
+		$.event.add(window, "load", repositionLogin);
+		$.event.add(window, "resize", repositionLogin);
+	</script>
+	
+</div>
+
+
+
+<!-- END: New PRE login header -->
+
+
+
+
+
+
+			
+		
+		
+						
+		<div id="page_content">
+<div id="body">	
+		
+		
+<!-- /* SiteCatalyst code version: H.17.
+Copyright 1997-2008 Omniture, Inc. More info available at http://www.omniture.com */ -->
+
+<!-- ***** Omniture Header Begin ***** -->
+
+<script language="javascript" type="text/javascript">
+
+var s_account="intintervalworld"
+
+var tokenValue="acb5cdc6-aa1f-4a49-be13-02ba5a31c94c"
+
+</script>
+<script language="javascript" type="text/javascript"  src="/scripts/s_code.js"></script>
+<script language="javascript" type="text/javascript"  src="/scripts/putHiddenFieldScript.js"></script>
+
+<script language="javascript" type="text/javascript">
+
+ s.trackingServer="metrics.intervalworld.com"
+
+ s.trackingServerSecure="smetrics.intervalworld.com"
+
+</script>
+
+<script language="javascript" type="text/javascript">
+
+s.pageName="Create Password/Enroll"
+
+</script>
+
+<!-- ***** Omniture Header End ***** -->
+
+		<div id="bodygroup">	
+			<div id="bodygroupline"></div>	
+			<div id="bodymessage"></div>
+			<div id="column1">
+				<div id="column1content">
+					<!-- content for Column 1 (menu/ads) -->
+					<!-- InstanceBeginEditable name="column1content" -->
+				
+					
+
+					
+
+
+					<!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="content1" --><!-- InstanceEndEditable -->
+					<!-- this would be an include menu -->
+				</div>
+			</div>
+			<div id="column2">
+				<div id="column2content">
+					<!-- content for Column 2 (content) -->
+					<!-- InstanceBeginEditable name="column2content" -->
+					
+					
+					
+	
+			<h1>Welcome to Intervalworld.com</h1>
+	
+		<div class="box_rnd_1">
+		
+ 			<h2>Web Profile</h2>
+ 			
+ 			<p>If you're an Interval member, please create a Web Profile for easy access to all your membership benefits.</p>
+ 			<p><a href="/web/my/account/lookupMember" class="button">Create Web Profile</a></p>
+ 			<div class="clear_both"></div>
+		</div>
+		<p>&nbsp;</p>
+		<div class="box_rnd_1">
+ 			<h2>Become A Member</h2>
+ 		
+ 			<p>Get the most out of your vacation ownership - join Interval International today! If you own a vacation week(s) or points at a resort that is affiliated with Interval, you'll need your resort ownership information. If you’ve received a mailer from us, it contains a Solicitation # which is unique to you and when entered will expedite your enrollment process. Welcome to Interval membership!</p>
+ 			<div style="width:529px;">
+ 			
+ 			   <div class="standard_float_left" style="width:400px;">
+ 			      For information regarding the Interval International Exchange Program, see <a href="http://www.intervalworld.com/web/cs?a=60&p=legal">Legal Information</a>.
+ 			  </div>
+ 			  
+ 			    <a href="/web/my/account/chooseCountry" class="button" id="enrollment">Join Today</a>
+ 			
+ 			
+ 			
+ 			</div>
+ 			<div class="clear_both"></div>
+		</div>
+		<!-- overlayed element -->
+<div class="overlay overlay_sz_2" id="overlay_xcludedcountry">
+	<div class="contentWrap" id="content_xcludedcountry"></div>
+</div>
+	
+					
+					
+                    <!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="pagetitle" --><!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="content2" --><!-- InstanceEndEditable -->				</div>
+				<div id="column2contentbottom">
+					<!-- InstanceBeginEditable name="column2contentbottom" --><!-- InstanceEndEditable -->
+				</div>
+			</div>
+			<div id="column3">
+				<div id="column3content">
+					<!-- content for Column 3 (side content) -->
+					<!-- InstanceBeginEditable name="column3content" --><!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="extra" --><!-- InstanceEndEditable -->
+					<!-- InstanceBeginEditable name="content3" --><!-- InstanceEndEditable -->
+				</div>
+				<div id="column3contentbottom">
+					<!-- InstanceBeginEditable name="column3contentbottom" --><!-- InstanceEndEditable -->
+				</div>
+			</div>
+		</div>
+</div>
+		
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+
+
+
+
+
+
+
+
+<div id="footer">
+     
+   
+	
+	
+	<div id="footercontent"> 
+		 
+		 <div id="footermenu"><small><a href="http://www.intervalworld.com/web/cs?a=60&p=about">About Interval</a> | <a href="http://www.intervalworld.com/web/cs?a=60&p=privacy-policy">Privacy Policy</a> | <a href="http://www.intervalworld.com/web/cs?a=60&p=legal">Legal Information</a> | <a href="http://www.intervalworld.com/web/cs?a=60&p=customer-service">Customer Support</a> | <a href="/web/my/account/forgotSignInInfo">Trouble Logging In?</a></small></div>
+		 
+		  
+		 
+		 </td> 
+		 <div> 
+			<div id="footerlinks">
+				<table width="760" border="0" cellspacing="3" cellpadding="0" style="margin-left:10px">
+	
+	<tr>
+		<td>
+		<small>Copyright© 2011 Interval International. All rights reserved.</small>
+		</td>
+	</tr>
+</table>
+</div> 
+		</div> 
+		</div> 
+</div>
+
+
+		
+<!-- ***** Omniture Footer Begin ***** -->
+
+<script language="javascript" type="text/javascript">
+
+s.prop46=s.eVar46=s.getTimeParting('h','-5','2011');
+
+var s_code=s.t();
+if(s_code)document.write(s_code);
+
+</script>
+
+<!-- ***** Omniture Footer End ***** -->
+
+	</body>
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-gb" xml:lang="en-gb">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-language" content="en-gb" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="copyright" content="2002-2006 phpBB Group" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Redbirdfan.net &bull; Index page</title>
+
+<link rel="stylesheet" href="./styles/GlossyIIRed/theme/stylesheet.css" type="text/css" />
+
+<script type="text/javascript">
+// <![CDATA[
+
+
+function popup(url, width, height, name)
+      {
+       if (!name)
+       {
+          name = '_popup';
+       }
+
+       window.open(url.replace(/&amp;/g, '&'), name, 'height=' + height + ',resizable=yes,scrollbars=yes,width=' + width);
+         return false;
+      }
+
+
+function jumpto()
+{
+	var page = prompt('Enter the page number you wish to go to:', '');
+	var perpage = '';
+	var base_url = '';
+
+	if (page !== null && !isNaN(page) && page > 0)
+	{
+		document.location.href = base_url.replace(/&amp;/g, '&') + '&start=' + ((page - 1) * perpage);
+	}
+}
+
+/**
+* Find a member
+*/
+function find_username()
+      {
+       popup(url, 760, 570, '_usersearch');
+         return false;
+      }
+
+/**
+* Mark/unmark checklist
+* id = ID of parent container, name = name prefix, state = state [true/false]
+*/
+function marklist(id, name, state)
+{
+	var parent = document.getElementById(id);
+	if (!parent)
+	{
+		eval('parent = document.' + id);
+	}
+
+	if (!parent)
+	{
+		return;
+	}
+
+	var rb = parent.getElementsByTagName('input');
+	
+	for (var r = 0; r < rb.length; r++)
+	{
+		if (rb[r].name.substr(0, name.length) == name)
+		{
+			rb[r].checked = state;
+		}
+	}
+}
+
+
+
+// ]]>
+</script>
+</head>
+<body class="ltr">
+
+<a name="top"></a>
+
+<div id="wrapheader">
+
+	<div id="logodesc">
+		<table width="100%" cellspacing="0">
+		<tr>
+			<td align="left"><br/><h1>Redbirdfan.net</h1><span class="sub_title">THE place to talk Illinois State Athletics</span></td>
+		</tr>
+		</table>
+	</div>
+
+<table width="100%" cellspacing="0" cellpadding="0"><tr>
+<td class="page_left" width="1px"></td>
+        <td class="page_center">
+	<div id="menubar">
+		<table width="100%" cellspacing="0">
+		<tr>
+			<td class="genmed">
+				
+			</td>
+			<td class="genmed" align="right">
+				<a href="./faq.php">FAQ</a>
+				
+			</td>
+		</tr>
+		</table>
+	</div>
+
+	<div id="datebar">
+		<table width="100%" cellspacing="0">
+		<tr>
+			<td class="gensmall">Last visit was: Fri Jan 07, 2011 11:15 am</td>
+			<td class="gensmall" align="right">It is currently Fri Jan 07, 2011 11:15 am<br /></td>
+		</tr>
+		</table>
+	</div>
+
+</div>
+
+<div id="wrapcentre">
+
+	
+
+	<br style="clear: both;" />
+
+	<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><img src="./styles/GlossyIIRed/theme/images/nav_icon.gif" border="0"/>&nbsp;<a href="./index.php">Board index</a></p>
+			<p class="datetime">All times are UTC </p>
+		</td>
+	</tr>
+	</table>
+
+	<br /><table class="tablebg" cellspacing="1" width="100%">
+<tr>
+	<td class="cat" colspan="5" align="right">&nbsp;</td>
+</tr>
+<tr>
+	<th colspan="2">&nbsp;Forum&nbsp;</th>
+	<th width="50">&nbsp;Topics&nbsp;</th>
+	<th width="50">&nbsp;Posts&nbsp;</th>
+	<th>&nbsp;Last post&nbsp;</th>
+</tr>
+
+		<tr>
+			<td class="row1" width="50" align="center"><img src="./styles/GlossyIIRed/imageset/forum_read.gif" alt="No unread posts" title="No unread posts" /></td>
+			<td class="row1" width="100%">
+				
+				<a class="forumlink" href="./viewforum.php?f=3">Announcements</a>
+				<p class="forumdesc">Forum wide announcements</p>
+				
+			</td>
+			<td class="row2" align="center"><p class="topicdetails">3</p></td>
+			<td class="row2" align="center"><p class="topicdetails">21</p></td>
+			<td class="row2" align="center" nowrap="nowrap">
+				
+					<p class="topicdetails">Fri Nov 19, 2010 2:02 pm</p>
+					<p class="topicdetails"><span style="color: #AA0000;" class="username-coloured">isuquinndog</span>
+						<a href="./viewtopic.php?f=3&amp;p=6821#p6821"><img src="./styles/GlossyIIRed/imageset/icon_topic_latest.gif" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				
+			</td>
+		</tr>
+	
+		<tr>
+			<td class="cat" colspan="2"><h4><a href="./viewforum.php?f=4">Redbird Athletics</a></h4></td>
+			<td class="catdiv" colspan="3">&nbsp;</td>
+		</tr>
+	
+		<tr>
+			<td class="row1" width="50" align="center"><img src="./styles/GlossyIIRed/imageset/forum_read_subforum.gif" alt="No unread posts" title="No unread posts" /></td>
+			<td class="row1" width="100%">
+				
+				<a class="forumlink" href="./viewforum.php?f=6">Men's Basketball</a>
+				<p class="forumdesc">The place to talk Redbird Men's Basketball</p>
+				
+					<p class="forumdesc"><strong>Subforum: </strong> <a href="./viewforum.php?f=12" class="subforum read" title="No unread posts">Recruiting</a></p>
+				
+			</td>
+			<td class="row2" align="center"><p class="topicdetails">400</p></td>
+			<td class="row2" align="center"><p class="topicdetails">7586</p></td>
+			<td class="row2" align="center" nowrap="nowrap">
+				
+					<p class="topicdetails">Fri Jan 07, 2011 7:59 am</p>
+					<p class="topicdetails">45otseoj
+						<a href="./viewtopic.php?f=6&amp;p=11982#p11982"><img src="./styles/GlossyIIRed/imageset/icon_topic_latest.gif" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				
+			</td>
+		</tr>
+	
+		<tr>
+			<td class="row1" width="50" align="center"><img src="./styles/GlossyIIRed/imageset/forum_read.gif" alt="No unread posts" title="No unread posts" /></td>
+			<td class="row1" width="100%">
+				
+				<a class="forumlink" href="./viewforum.php?f=8">Football</a>
+				<p class="forumdesc">The place to talk Redbird Football.</p>
+				
+					<p class="forumdesc"><strong>Moderator:</strong> <span>Football Moderators</span></p>
+				
+			</td>
+			<td class="row2" align="center"><p class="topicdetails">223</p></td>
+			<td class="row2" align="center"><p class="topicdetails">3756</p></td>
+			<td class="row2" align="center" nowrap="nowrap">
+				
+					<p class="topicdetails">Thu Jan 06, 2011 7:44 pm</p>
+					<p class="topicdetails">topiary
+						<a href="./viewtopic.php?f=8&amp;p=11937#p11937"><img src="./styles/GlossyIIRed/imageset/icon_topic_latest.gif" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				
+			</td>
+		</tr>
+	
+		<tr>
+			<td class="row1" width="50" align="center"><img src="./styles/GlossyIIRed/imageset/forum_read.gif" alt="No unread posts" title="No unread posts" /></td>
+			<td class="row1" width="100%">
+				
+				<a class="forumlink" href="./viewforum.php?f=7">Women's Basketball</a>
+				<p class="forumdesc">The place to talk Redbird Women's Basketball</p>
+				
+			</td>
+			<td class="row2" align="center"><p class="topicdetails">24</p></td>
+			<td class="row2" align="center"><p class="topicdetails">108</p></td>
+			<td class="row2" align="center" nowrap="nowrap">
+				
+					<p class="topicdetails">Tue Jan 04, 2011 4:18 pm</p>
+					<p class="topicdetails">topiary
+						<a href="./viewtopic.php?f=7&amp;p=11533#p11533"><img src="./styles/GlossyIIRed/imageset/icon_topic_latest.gif" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				
+			</td>
+		</tr>
+	
+		<tr>
+			<td class="row1" width="50" align="center"><img src="./styles/GlossyIIRed/imageset/forum_read.gif" alt="No unread posts" title="No unread posts" /></td>
+			<td class="row1" width="100%">
+				
+				<a class="forumlink" href="./viewforum.php?f=9">Other Athletic Teams/General ISU Talk</a>
+				<p class="forumdesc">The place to talk about any other Redbird Athletic Team, or anything else ISU related</p>
+				
+			</td>
+			<td class="row2" align="center"><p class="topicdetails">30</p></td>
+			<td class="row2" align="center"><p class="topicdetails">222</p></td>
+			<td class="row2" align="center" nowrap="nowrap">
+				
+					<p class="topicdetails">Tue Jan 04, 2011 6:02 pm</p>
+					<p class="topicdetails">ISU BRMM Man
+						<a href="./viewtopic.php?f=9&amp;p=11547#p11547"><img src="./styles/GlossyIIRed/imageset/icon_topic_latest.gif" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				
+			</td>
+		</tr>
+	
+		<tr>
+			<td class="cat" colspan="2"><h4><a href="./viewforum.php?f=10">Off Topic</a></h4></td>
+			<td class="catdiv" colspan="3">&nbsp;</td>
+		</tr>
+	
+		<tr>
+			<td class="row1" width="50" align="center"><img src="./styles/GlossyIIRed/imageset/forum_read.gif" alt="No unread posts" title="No unread posts" /></td>
+			<td class="row1" width="100%">
+				
+				<a class="forumlink" href="./viewforum.php?f=11">Off Topic Conversations</a>
+				<p class="forumdesc">Non ISU sports related topics within reason</p>
+				
+			</td>
+			<td class="row2" align="center"><p class="topicdetails">34</p></td>
+			<td class="row2" align="center"><p class="topicdetails">114</p></td>
+			<td class="row2" align="center" nowrap="nowrap">
+				
+					<p class="topicdetails">Fri Jan 07, 2011 1:31 am</p>
+					<p class="topicdetails">45otseoj
+						<a href="./viewtopic.php?f=11&amp;p=11967#p11967"><img src="./styles/GlossyIIRed/imageset/icon_topic_latest.gif" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				
+			</td>
+		</tr>
+	
+		<tr>
+			<td class="cat" colspan="2"><h4><a href="./viewforum.php?f=13">Technical</a></h4></td>
+			<td class="catdiv" colspan="3">&nbsp;</td>
+		</tr>
+	
+		<tr>
+			<td class="row1" width="50" align="center"><img src="./styles/GlossyIIRed/imageset/forum_read.gif" alt="No unread posts" title="No unread posts" /></td>
+			<td class="row1" width="100%">
+				
+				<a class="forumlink" href="./viewforum.php?f=14">Site Related Issues</a>
+				<p class="forumdesc">Any site related issues go here.</p>
+				
+			</td>
+			<td class="row2" align="center"><p class="topicdetails">6</p></td>
+			<td class="row2" align="center"><p class="topicdetails">23</p></td>
+			<td class="row2" align="center" nowrap="nowrap">
+				
+					<p class="topicdetails">Thu Jan 06, 2011 12:58 pm</p>
+					<p class="topicdetails">fideliacockb
+						<a href="./viewtopic.php?f=14&amp;p=11870#p11870"><img src="./styles/GlossyIIRed/imageset/icon_topic_latest.gif" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				
+			</td>
+		</tr>
+	
+</table>
+
+<span class="gensmall"> | <a href="">The team</a></span><br />
+
+<br clear="all" />
+
+<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><img src="./styles/GlossyIIRed/theme/images/nav_icon.gif" border="0"/>&nbsp;<a href="./index.php">Board index</a></p>
+			<p class="datetime">All times are UTC </p>
+		</td>
+	</tr>
+	</table>
+	<br clear="all" />
+
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr>
+		<td class="cat" colspan="2"><h4>Who is online</h4></td>
+	</tr>
+	<tr>
+	
+		<td class="row1" rowspan="2" align="center" valign="middle"><img src="./styles/GlossyIIRed/theme/images/whosonline.gif" alt="Who is online" /></td>
+	
+		<td class="row1" width="100%"><span class="genmed">In total there are <strong>2</strong> users online :: 2 registered, 0 hidden and 0 guests (based on users active over the past 5 minutes)<br />Most users ever online was <strong>63</strong> on Tue Dec 21, 2010 2:05 am<br /><br />Registered users: <span style="color: #9E8DA7;" class="username-coloured">Alexa [Bot]</span>, <span style="color: #9E8DA7;" class="username-coloured">Google [Bot]</span></span></td>
+	</tr>
+	
+		<tr>
+			<td class="row1"><b class="gensmall">Legend :: <span style="color:#AA0000">Administrators</span>, <span style="color:#00AA00">Global moderators</span></b></td>
+		</tr>
+	
+	</table>
+
+	<br clear="all" />
+
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr>
+		<td class="cat" colspan="2"><h4>Birthdays</h4></td>
+	</tr>
+	<tr>
+		<td class="row1" align="center" valign="middle"><img src="./styles/GlossyIIRed/theme/images/whosonline.gif" alt="Birthdays" /></td>
+		<td class="row1" width="100%"><p class="genmed">No birthdays today</p></td>
+	</tr>
+	</table>
+
+
+<br clear="all" />
+
+<table class="tablebg" width="100%" cellspacing="1">
+<tr>
+	<td class="cat" colspan="2"><h4>Statistics</h4></td>
+</tr>
+<tr>
+	<td class="row1"><img src="./styles/GlossyIIRed/theme/images/whosonline.gif" alt="Statistics" /></td>
+	<td class="row1" width="100%" valign="middle"><p class="genmed">Total posts <strong>11830</strong> | Total topics <strong>720</strong> | Total members <strong>231</strong> | Our newest member <strong>WuDrWu</strong></p></td>
+</tr>
+</table>
+
+
+
+<br clear="all" />
+
+<table class="legend">
+<tr>
+	<td width="20" align="center"></td>
+	<td><span class="gensmall">New posts</span></td>
+	<td>&nbsp;&nbsp;</td>
+	<td width="20" align="center"><img src="./styles/GlossyIIRed/imageset/forum_read.gif" alt="No unread posts" title="No unread posts" /></td>
+	<td><span class="gensmall">No new posts</span></td>
+	<td>&nbsp;&nbsp;</td>
+	<td width="20" align="center"><img src="./styles/GlossyIIRed/imageset/forum_read_locked.gif" alt="No unread posts [ Locked ]" title="No unread posts [ Locked ]" /></td>
+	<td><span class="gensmall">Forum locked</span></td>
+</tr>
+</table>
+
+
+</div>
+
+<!--
+	We request you retain the full copyright notice below including the link to www.phpbb.com.
+	This not only gives respect to the large amount of time given freely by the developers
+	but also helps build interest, traffic and use of phpBB3. If you (honestly) cannot retain
+	the full copyright we ask you at least leave in place the "Powered by phpBB" line, with
+	"phpBB" linked to www.phpbb.com. If you refuse to include even this then support on our
+	forums may be affected.
+
+	The phpBB Group : 2006
+//-->
+
+<div id="wrapfooter">
+	
+</div>
+<div align="right">
+	<span class="copyright">Powered by <a href="http://www.phpbb.com/">phpBB</a> &copy; 2000, 2002, 2005, 2007 phpBB Group&nbsp;&nbsp;<br/>Design By <a href="http://www.pokerbandits.ca">Poker Bandits</a>&nbsp;&nbsp;
+	</span>
+</div>
+<br/>
+</td>
+<td class="page_right" width="1px"></td>
+</tr>
+<tr><td colspan="3" class="page_foot"></td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<script type="text/javascript" src="/gallery/getalbumpics.php?id=print"></script>
+  <script type="text/javascript" src="ddtabmenu.js"></script>
+<script type="text/javascript">
+
+//Optional, manual description for particular pictures inside album
+//Syntax: albumid.desc[index]="Picture description here"
+//eg: myvacation.desc[2]="This is description for the 3rd picture in the album"
+//eg: myvacation.desc[6]="This is description for the 7th picture in the album"
+
+</script>
+
+<script type="text/javascript" src="ddphpalbum.js">
+
+/***********************************************
+* PHP Photo Album script v2.0- (c) Dynamic Drive DHTML code library (www.dynamicdrive.com)
+* This notice MUST stay intact for legal use
+* Visit Dynamic Drive at http://www.dynamicdrive.com/ for this script and 100s more
+***********************************************/
+
+</script>
+
+<link rel="stylesheet" type="text/css" href="ddphpalbum.css" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>sixor12.com</title>
+<link href="solidblocksmenu.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+<!--
+#theform {
+	background-color: transparent;
+	width: 40em;
+	}
+#theform fieldset {
+	height: auto;
+	width: 11em;
+	border: 0;
+	margin: 0;
+	padding: 1em;
+	float: left;
+	}
+#theform fieldset legend {
+	font-size: 4em;
+	font-family: Georgia, "Times New Roman", Times, serif;
+	color: #FFFFFF;
+	}
+#theform fieldset legend span {
+	display: none;
+	}
+#theform fieldset h3 {
+	height: 4em;
+	font-size: 1em;
+	color: #4BABE6;
+	}
+#theform fieldset div.help {
+	color: #CCCCCC;
+	font-size: 0.7em;
+	font-weight: bold;
+	height: 5em;
+	}
+#theform fieldset label {
+	font-size: 0.7em;
+	display: block;
+	line-height: 1.5em;
+	}
+#theform fieldset input {
+	font-size: 0.8em;
+	height: 1.2em;
+	}
+	
+/* Error Styling */
+#theform fieldset.error,
+#theform fieldset.error legend,
+#theform fieldset.error div.help {
+	color: #FFCC33;
+	}
+#theform fieldset strong.error {
+	color: #fff;
+	background-color: #CC0000;
+	padding: 0.2em;
+	font-size: 0.7em;
+	font-weight: bold;
+	display: block;
+	}
+
+/* Part 4 Styling */
+#theform #pt4 {
+	clear: both;
+	width: 38em;
+	height: 5em;
+	padding: 1em;
+	border-top-width: 10px;
+	border-right-width: 0;
+	border-bottom-width: 10px;
+	border-left-width: 0;
+	border-top-style: solid;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-top-color: #000000;
+	border-right-color: #000000;
+	border-bottom-color: #000000;
+	border-left-color: #000000;
+	margin-top: 25px;
+	}
+#container #bottom #theform #pt5 legend {
+	margin: 0px;
+	padding: 0px;
+}
+#theform #pt4 legend {
+	display: none;
+	}
+#theform #pt4 h3 {
+	display: none;
+	}
+#theform #pt4 #disclaimer {
+	width: 22em;
+	float: left;
+	font-size: 0.7em;
+	}
+#theform #pt4 input {
+	font-size: 1em;
+	width: 18em;
+	color: #666666;
+	background: #f3f3f3;
+	font-weight: bold;
+	border-bottom: 	1px solid #999999;
+	border-right: 1px solid #999999;
+	border-top: 1px solid #CCCCCC;
+	border-left: 1px solid #CCCCCC;
+	float: right;
+	height: 5em;
+	}
+
+#copyright {
+	clear: both;
+	padding: 0.5em;
+	font-size: 0.8em;
+	color: #9F9F00;
+	font-style: italic;
+	}
+#theform #pt5 {
+	clear: both;
+	width: 38em;
+	padding: 1em;
+	border: 0px solid #000000;
+	margin: 0px;
+}
+#container #bottom #theform #pt5 h3 {
+	padding: 0px;
+	margin-top: 10px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	height: 30px;
+}
+-->
+</style>
+
+<!--[if IE]>
+<style type="text/css">
+#theform #pt4 {
+	padding: 2em 1em 1em 1em;
+	}
+</style>
+<![endif]-->
+<style type="text/css">
+/* Remove margins from the 'html' and 'body' tags, and ensure the page takes up full screen height */
+html, body {height:100%; margin:0; padding:0;}
+/* Set the position and dimensions of the background image. */
+#page-background {position:fixed; top:0; left:0; width:100%; height:100%;}
+/* Specify the position and layering for the content that needs to appear in front of the background image. Must have a higher z-index value than the background image. Also add some padding to compensate for removing the margin from the 'html' and 'body' tags. */
+#content {
+	position:relative;
+	z-index:1;
+	padding:0px;
+}
+</style>
+<!-- The above code doesn't work in Internet Explorer 6. To address this, we use a conditional comment to specify an alternative style sheet for IE 6 -->
+<!--[if IE 6]>
+<style type="text/css">
+html {overflow-y:hidden;}
+body {overflow-y:auto;}
+#page-background {position:absolute; z-index:-1;}
+#content {position:static;padding:10px;}
+</style>
+<![endif]-->
+</head>
+<script type="text/javascript">
+//SYNTAX: ddtabmenu.definemenu("tab_menu_id", integer OR "auto")
+ddtabmenu.definemenu("ddtabs1", 0) //initialize Tab Menu #1 with 1st tab selected
+ddtabmenu.definemenu("ddtabs2", 1) //initialize Tab Menu #2 with 2nd tab selected
+ddtabmenu.definemenu("ddtabs3", 1) //initialize Tab Menu #3 with 2nd tab selected
+ddtabmenu.definemenu("ddtabs4", 2) //initialize Tab Menu #4 with 3rd tab selected
+ddtabmenu.definemenu("ddtabs5", -1) //initialize Tab Menu #5 with NO tabs selected (-1)
+
+</script>
+<script type="text/javascript" src="js/jquery-1.2.6.min.js"></script>
+<script type="text/javascript">
+$(document).ready(function(){
+
+	
+	
+	$.getJSON('http://twitter.com/status/user_timeline/sixor12.json?count=10&callback=?', function(data){
+		$.each(data, function(index, item){
+			$('#twitter').append('<div class="tweet"><p>' + item.text.linkify() + '</p><p><strong>' + relative_time(item.created_at) + '</strong></p></div>');
+		});
+	
+	});
+	
+	$.getJSON("http://www.scrnshots.com/users/chriscoyier/screenshots.json?callback=?", function(screenshots){
+		$.each(screenshots, function(index, screenshot){
+			$("#scrnshots").append("<a href='" + screenshot.url + "'><img src='" + screenshot.images.small + "' /></a>");
+		});
+	});
+	
+	function relative_time(time_value) {
+	  var values = time_value.split(" ");
+	  time_value = values[1] + " " + values[2] + ", " + values[5] + " " + values[3];
+	  var parsed_date = Date.parse(time_value);
+	  var relative_to = (arguments.length > 1) ? arguments[1] : new Date();
+	  var delta = parseInt((relative_to.getTime() - parsed_date) / 1000);
+	  delta = delta + (relative_to.getTimezoneOffset() * 60);
+	  
+	  var r = '';
+	  if (delta < 60) {
+		r = 'a minute ago';
+	  } else if(delta < 120) {
+		r = 'couple of minutes ago';
+	  } else if(delta < (45*60)) {
+		r = (parseInt(delta / 60)).toString() + ' minutes ago';
+	  } else if(delta < (90*60)) {
+		r = 'an hour ago';
+	  } else if(delta < (24*60*60)) {
+		r = '' + (parseInt(delta / 3600)).toString() + ' hours ago';
+	  } else if(delta < (48*60*60)) {
+		r = '1 day ago';
+	  } else {
+		r = (parseInt(delta / 86400)).toString() + ' days ago';
+	  }
+	  
+	  return r;
+	}
+	
+	String.prototype.linkify = function() {
+		return this.replace(/[A-Za-z]+:\/\/[A-Za-z0-9-_]+\.[A-Za-z0-9-_:%&\?\/.=]+/, function(m) {
+			return m.link(m);
+		});
+	};
+
+});
+</script>
+<body>
+	
+<div id="content">
+	<div id="container">
+    <div id="title">{SIXOR12.COM.com}</div>
+    <div id="welcome"><div id="twitter"></div>
+      <div id="words">
+        <p>SIXOR12 IS PRODUCT DEVELOPMENT. WHETHER IT'S A PERSON, PLACE OR THING. THE STRENGTH OF YOUR IMAGE IS IN THE DESIGN. WE ARE A FULL SERVICE IDENTITY DESIGN BOUTIQUE BASED IN PLAYA DEL REY. WE PROVIDE CREATIVE DEVELOPMENT OF YOUR IDENTITY FROM LOGO, WEB, DVD AND ADVERTISING DESIGN TO PHOTOGRAPHY AND PROMOTIONAL MATERIALS.</p>
+        <h2>WE BELIEVE IN THE IMPORTANCE 
+          OF DIVERSITY</h2>
+        <p>EACH PROJECT IS CUSTOMIZED TO MEET THE SPECIFIC NEEDS OF YOUR PRODUCT, SERVICE OR EVENT. IN TODAY'S LOGO-CENTRIC WORLD. IT IS NOT ENOUGH TO HAVE A SLICK DESIGN: YOU MUST UNDERSTAND YOUR PRODUCT AND CUSTOMER AND THE BEST WAY TO REACH THEM. OUR GOAL IS TO ARTISTICALLY MERGE THE ELEMENTS OF MODERN, INNOVATIVE DESIGN WITH THE ATTENTION IT COMMANDS.</p>
+        <h2>WE BELIEVE IN THE STRENGTH OF COMMUNITY.</h2>
+        <p>WE FORM COLLABORATIVE TEAMS WITH OUR CLIENTS, AS WELL AS VARIOUS OTHER ARTIST AND VENDORS IN ORDER TO PROVIDE A SPECIALIZED DESIGN SERVICE. THIS ENABLES US TO OFFER BALANCED DESIGN WHILE OPENING OUR CREATIVE MINDS TO THE WORLD AT LARGE. WE WORK WITH YOU TO MAKE YOUR IDEAS REALITY, FROM CONCEPT TO CREATION.</p>
+      </div><br clear="all">
+    </div>
+    <div id="gallery"> <script type="text/javascript">
+
+new phpimagealbum({
+	albumvar: print, //ID of photo album to display (based on getpics.php?id=xxx)
+	dimensions: [6,5],
+	sortby: ["date", "asc"], //["file" or "date", "asc" or "desc"]
+	autodesc: "", //Auto add a description beneath each picture? (use keyword %i for image position, %d for image date)
+	showsourceorder: false, //Show source order of each picture? (helpful during set up stage)
+	onphotoclick:function(thumbref, thumbindex, thumbfilename){
+		thumbnailviewer.loadimage("http://www.sixor12.com/large/" + thumbfilename, "fit2screen")
+	}
+})
+
+  </script>
+    </div><br />
+   
+    <div id="bottom"><form id="theform" action="http://manager2.host-hq.com/scripts/formmail.php" enctype="multipart/form-data" method="get">
+      <input type="hidden" name="accid" value="632">
+  <input type="hidden" name="formname" value="contact"
+	
+<fieldset id="pt1">
+    <legend><span>Step </span>1. <span>: Name details</span></legend>
+		  <h3>Your Name.</h3>
+		  <div class="help">So we know who you are</div>
+	    <label for="Namename">Name </label>
+    <input type="text" id="Namename" tabindex="1" />
+    </fieldset>
+	  <fieldset id="pt2">
+	    <legend><span>Step </span>2. <span>: Phone</span></legend>
+		  <h3>Your Phone.</h3>
+		  <div class="help">So we can call you.</div>
+	    <label for="password1">Phone</label>
+	    <input type="text" id="password1" tabindex="2" />
+	    </fieldset>
+	  <fieldset id="pt3" class="error">
+	    <legend><span>Step </span>3. <span>: Email details</span></legend>
+		  <h3>Enter your email address.</h3>
+		  <div class="help">This helps us contact you through electronic mail.</div>
+		  <strong class="error">An email address is required!</strong>
+	    <label for="email1">Email</label>
+	    <input type="text" id="email1" tabindex="4" />
+	    <label for="email2"></label>
+	    </fieldset>
+	  <fieldset id="pt5">
+	    <legend>Step 4  : A few Words</legend>
+	    <br />
+	    <textarea name="what had happened" cols="70" rows="7"></textarea>
+	    </fieldset>
+      <fieldset id="pt4">
+        <legend>Step 4  : Submit form</legend>
+		  <h3>Terms of Service</h3>
+		  <div id="disclaimer">By clicking the &#8220;Complete Signup&#8221; button,
+		    I am attaching my electronic signature to and agreeing to the Sixor12.com
+		    Terms of Service Agreement; I understand that if I do not agree to these
+		    terms of use and privacy statements, I should refrain from using Sixor12.com.</div>
+	    <input type="submit" id="submitform" tabindex="6" value="Send Form &raquo;" />
+        </fieldset>
+	  <div id="copyright">All content Copyright © 2003-2005, Sixor12.com, Inc. unless otherwise noted. All rights reserved.</div>
+  </form>
+  </div>
+	</div>
+      </div>
+</body>
+</html>

@@ -1,0 +1,638 @@
+/** 
+ * SilverStripe Black Candy Theme
+ * http://www.silverstripe.com
+ *
+ * This typography file is included in the WYSIWYG editor and the front end. It provides
+ * a place to add link styles and font styles you would like in the CMS and the Front End.
+ */
+
+ 
+/* GENERIC STYLES 
+-------------------------------------------- */
+ 
+.typography * {
+	font-family: Verdana, Lucida, Arial, sans-serif; 
+}
+
+/* PARAGRAPHS 
+-------------------------------------------- */
+.typography p { 
+ 	color: #aaa;
+ 	line-height: 18px;
+ 	font-size: 11px;
+	margin: 0 0 18px 0;
+	text-align: justify;
+}
+
+/* QUOTES
+-------------------------------------------- */
+.typography blockquote {
+	margin: 10px;
+	font-size: 1.4em;
+	color: #bbb;
+	font-style: italic;
+}	
+.typography q {
+	display:block;
+	font-size: 0.8em;
+	margin: 1em 1em;
+	padding: 0.5em;
+	border: 1px #ccc solid;
+}
+
+/* LINKS 
+-------------------------------------------- */
+
+.typography a { 
+ 	text-decoration: none; 
+	color: #aa0066;
+}
+	.typography a:hover { 
+ 		text-decoration: underline;
+	}
+
+	/* LINK ICONS - shows type of file
+	------------------------------------ */
+	.typography a[href$=".pdf"],
+	.typography a[href$=".PDF"],
+	.typography a.pdf {
+		padding: 2px;
+		padding-left: 20px;
+		background: url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/icons/page_white_acrobat.png) no-repeat left center;
+	}
+	.typography a[href$=".doc"],
+	.typography a[href$=".DOC"],
+	.typography a.doc {
+		padding: 2px;
+		padding-left: 20px;
+		background: url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/icons/page_word.png) no-repeat left center;
+	}
+	.typography a[href$=".xls"],
+	.typography a[href$=".XLS"],
+	.typography a.xls {
+		padding: 2px;
+		padding-left: 20px;
+		background: url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/icons/page_excel.png) no-repeat left center;
+	}
+	.typography a[href$=".gz"],
+	.typography a[href$=".GZ"],
+	.typography a[href$=".gzip"],
+	.typography a[href$=".GZIP"],
+	.typography a[href$=".zip"],
+	.typography a[href$=".ZIP"],
+	.typography a.archive {
+		padding: 2px;
+		padding-left: 20px;
+		background: url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/icons/page_white_zip.png) no-repeat left center;
+	}
+	.typography a[href$=".exe"],
+	.typography a[href$=".EXE"],
+	.typography a.application {
+		padding: 2px;
+		padding-left: 20px;
+		background: url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/icons/application.png) no-repeat left center;
+	}
+
+/* LIST STYLES 
+-------------------------------------------- */
+.typography ul, 
+.typography ol {
+	margin: 0 0 18px 24px;
+	color: #999;
+}
+	.typography li {
+		margin: 5px 10px;
+		font-size: 11px;
+	}
+		.typography li li {
+			font-size: 10px;
+		}
+		
+/* HEADER STYLES 
+-------------------------------------------- */
+
+.typography h1,
+.typography h2 { 
+	color: #FF0099; 
+	margin: 0 0 18px 0;
+	font-family: Georgia, Verdana, sans-serif;
+}
+
+.typography h1 {
+	font-size: 24px;
+}
+.typography h2 { 
+ 	font-size: 16px; 
+}	
+.typography h3 {
+	color: #888;
+	margin: 0 0 18px 0;
+	font-weight: 300;
+	clear: left;
+	font-size: 18px;
+}
+.typography h4 {
+	font-size: 16px;
+	color: #888;
+	width: 95%;
+	font-weight: 300;
+	line-height: 18px;
+	border-bottom: 1px solid #ccc;
+	margin: 0 0 16px 0;
+}
+.typography h5 {
+	font-size: 14px;
+	color: #222;
+	font-weight: 700;
+	margin: 0 0 12px 0;
+}
+.typography h6 {
+	font-size: 13px;
+	color: #555;
+	line-height: 1.4em;
+	margin: 0 0 12px 0;
+}
+
+/* PRE STYLES 
+-------------------------------------------- */	
+.typography pre {
+	font-family:"Courier New",Courier;
+	display:block;
+	font-size:1.2em;
+	margin:2em 5em;
+	padding:0.5em;
+	border:1px #ccc solid;
+	background:#eee;;
+}
+
+/* TABLE STYLING 
+-------------------------------------------- */
+.typography table {
+	margin: 0 0 18px 0;
+	font-size: 11px;
+	color: #666;
+	border-collapse:collapse;
+}
+	.typography tr {}
+	
+		.typography td {
+			border:1px solid #999;
+			padding:5px;
+		}
+
+/* WYSIWYG EDITOR ALIGNMENT CLASSES 
+-------------------------------------------- */
+.typography .left {
+	text-align: left;
+}
+.typography .center {
+	text-align: center;
+}
+.typography .right {
+	text-align: right;
+}
+
+/* IMAGES 
+-------------------------------------------- */
+.typography img {
+	border: none;
+}
+	.typography div.image.right,
+	.typography div.captionImage.right {
+		float: right;
+		padding-left: 20px !important;
+	}
+	
+	.typography .captionImage {
+		border: 1px solid #aaa;
+		padding: 5px;
+	}
+	
+	.typography div.image.left,
+	.typography div.captionImage.left {
+		float: left;
+	}
+	.typography div.image.leftAlone,
+	.typography div.captionImage.leftAlone {
+		float: left;
+		margin-right: 100%;
+	}
+	.typography div.image.center,
+	.typography div.captionImage.center {
+		float: none;
+		margin-left: auto;
+		margin-right: auto;
+		display: block;
+	}
+	
+	.typography .caption {
+		font-weight: bold;
+		text-align: center;
+		color: #666;
+	}
+
+
+/** 
+ * SilverStripe Black Candy Theme
+ * http://www.silverstripe.com
+ *
+ * Main Layout File
+ */
+ 
+/* Misc Styles and defaults 
+-------------------------------------------- */
+  
+.clear{
+	clear:both;
+}
+
+/* CONTAINER
+----------------------------------------- */
+#BgContainer {
+	width: 100%;  
+	margin: 0 auto; 
+}
+#Container { 
+	width: auto;
+
+}
+#Layout {
+	width: auto;
+	clear: both;
+	overflow: hidden;
+	margin: 0 auto;
+}
+#Content {
+
+	width: 630px;
+	float: left; 	
+	margin: 0;
+	text-align: left;
+	padding: 0 10px 0 10px;
+}
+/* HEADER
+----------------------------------------- */
+
+/* MAIN NAVIGATION - TABS
+----------------------------------------- */
+
+    
+/* BREADCRUMBS
+-------------------------------------------- */
+#Breadcrumbs { 
+ 	color: #B7C0C5;
+	text-align: left;
+	font-size: 0.9em; 
+	margin: 0px 5px 10px 0;
+}
+	#Breadcrumbs p {
+		margin: 0;
+	}
+
+
+/* SIDEBAR
+-------------------------------------- */
+#Sidebar { 
+	clear: none;
+ 	width: 200px; 
+	float: right;  
+	margin: 0px 10px 550px 10px;
+	padding: 0;
+	text-transform: capitalize;
+	background-color: #090a0b;
+	
+	}
+	#Sidebar .sidebarBox {
+	padding: 0;
+	margin: 0;
+
+	}
+	#Sidebar ul {
+		margin: 0;
+		width: 200px; 
+		padding: 5px 0 4px 12px;
+		
+	}
+		#Sidebar li {
+			width: auto; 
+			
+			list-style: none;
+			height: 31px !important;
+
+			
+		}
+
+	#Sidebar h3 { 
+		clear: both; 
+		text-transform: uppercase;
+		background-image: url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/sbtop.jpg);
+		background-position: left top;
+		background-repeat: no-repeat;
+		height: 30px;
+		padding-top: 65px;
+		font-size: 11px; 
+		font-weight: bold;
+		color: #ccc;
+		text-align: center;
+		
+	}
+	
+	#Sidebar .sidebarBottom {
+		background-image: url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/sbbase.jpg);
+		height: 90px !important;
+		display: block;
+		width: 200px;
+		margin: -5px 0 0 0;
+		background-color: #000;
+	}
+	#Sidebar a em {
+		font-style: normal;
+	}
+	#Sidebar p {
+		
+		font-size: 10px;
+	 	clear: both;
+	 	margin: 10px 10px 0 10px;
+	}
+	
+	/* MENU2 */
+    ul#Menu2 li { 
+    clear: both;
+    display: block;
+    	font-size: 0.9em; 
+    	margin: 1px 0 5px 4px;
+        list-style: none;
+        height: 20px;
+    }
+    	ul#Menu2 li a {
+            display: block;
+            width: auto;
+
+            color: #777;
+      	}
+			ul#Menu2 li em {
+				padding-left: 8px;
+				display: block;
+				height: 26px;
+			}
+				ul#Menu2 li li em {
+					padding-left: 0;
+				}
+
+	  	ul#Menu2 li a.current {
+	  		font-weight: 700;
+	  	}
+      	
+      		ul#Menu2 li ul {
+            	margin: 0;
+            	width: 193px;
+            	padding: 4px 0 10px 0;
+      		}
+      			ul#Menu2 li ul li {
+            		width: 160px;
+            		padding: 0;
+            		font-size: 0.8em;
+            		display: block;
+            		margin: 0;
+      			}
+      				ul#Menu2 li ul li ul {
+            			margin-left: 0;
+      				}	
+      
+				ul#Menu2 li li a.current,
+      				ul#Menu2 li li a.section,
+      				ul#Menu2 li li a.section:hover,
+      				ul#Menu2 li li a.current:hover {
+            			color: #aaa;
+      				}
+      				
+      				ul#Menu2 li li ul {
+            				margin: 0 0 0 10px;
+            				padding: 0;
+            				width: 175px;
+      				}
+      				ul#Menu2 li li ul .roundWhite {
+            				margin-bottom: 50px;
+      				}
+      			
+			/* Sub Menu */
+      		ul#Menu2 li a.levelb {
+      		padding: 10px 0 10px 0;
+            	font-size: 11px;
+            	text-indent: 8px;
+            	width: 188px;
+		background: transparent;
+            	margin-left: 10px;
+            	height: 14px;
+      		}
+	  		/*ul#Menu2 li a.levelb:hover,
+      		ul#Menu2 li li a.current,
+      		ul#Menu2 li li a.current:hover,
+      		ul#Menu2 li li a.section,
+      		ul#Menu2 li li a.section:hover {
+            	text-decoration: none;
+            	display: block;
+            	color: #fff;
+      		}
+      		ul#Menu2 li a.levelb:hover span,
+      		ul#Menu2 li li a.current span,
+      		ul#Menu2 li li a.current:hover span,
+      		ul#Menu2 li li a.section span,
+      		ul#Menu2 li li a.section:hover span {
+            	background: transparent;
+            	display: block;
+            	width: 100%;
+            	height: 100%;
+      		} 	*/
+      		ul#Menu2 li a.levelb:hover em,
+      		ul#Menu2 li li a.current em,
+      		ul#Menu2 li li a.current:hover em,
+      		ul#Menu2 li li a.section em,
+      		ul#Menu2 li li a.section:hover em {
+            	background: transparent;
+            	display: block;
+            	clear: both;
+            	width: 100%;
+            	height: 100%;
+      		}
+
+/* COMMENTS
+---------------------------------------- */
+#CommentHolder ul {
+	list-style: none;
+	margin: 20px 0;
+}
+#PageComments li {
+	margin: 5px 0;
+	padding: 1px;
+	width: 88%;
+}
+	#PageComments li.odd {
+		background: #E8F6FF url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/commentBg.png) no-repeat 1% 10%;
+		padding-left: 40px;
+		padding-right: 10px;
+		border-bottom: 2px solid #BCE4FE;
+	}
+	#PageComments li.even {
+		background: #fff url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/commentBgAlt.png) no-repeat 99% 10%;
+		padding-right: 40px;
+		padding-left: 10px;
+	}
+
+		#PageComments li.odd p.info {
+			color: #3AA0C3;
+		}
+
+		.actionLinks li {
+		   display: inline;
+		   border-right: 1px solid;
+		}
+			.actionLinks li a {
+				padding-right: 3px;
+				font-size: 10px;
+			}
+   			.actionLinks li.last {
+      			border-right: none;
+   			}
+
+.commentrss {
+	background: transparent url(http://www.styxworld.com/SilverStripe/themes/blackcandy/images/feed-icon-14x14.png) no-repeat;
+	padding-left: 20px;
+	font-size: 1.1em;
+	line-height: 1.6em;
+}
+#PageCommentsPagination p {
+	text-align: center;
+	font-size: 1.2em;
+}
+#PageComments p {
+	font-size: 1em;
+}
+	#PageComments p.info {
+		color: #999;
+		margin: 0px;
+		padding: 0;
+		line-height: 1em;
+		font-size: 0.9em;
+	}
+
+/* SEARCH RESULTS STYLES
+------------------------------------------------ */
+ul#SearchResults {
+	margin: 10px 0;
+}
+	ul#SearchResults li {
+		list-style: none;
+		margin: 5px 0;
+		font-size: 1em;
+	}
+
+/* SEARCH FORM 
+-----------------------------------------------*/
+html #SearchForm_SearchForm {
+	float: right;
+	width: 240px;
+	margin: 5px;
+}
+html #SearchForm_SearchForm .middleColumn {
+	float: left;
+	width: 164px;
+	margin: 0 5px 0 0;
+	padding: 2px;
+	background-color: #51a9df;
+	
+}
+	html #SearchForm_SearchForm .middleColumn input.text {
+		width: 160px;
+		border: none;
+		color: #666;
+	}
+html #SearchForm_SearchForm #SearchForm_SearchForm_action_results {
+	float: left;
+	margin-top: 2px;
+}
+
+/* MESSAGEBOXS
+--------------------------------------------- */
+.message {
+	margin: 15px;
+	padding: 5px;
+	width: 92%;
+	color: #979908;
+	border: 4px solid #F7F8B4;
+	background: #FFFFEA;
+}
+span.middleColumn .message {
+	margin: 4px 0 0 3px;
+}
+.required {
+	margin: 4px 0 0 3px;
+	padding: 5px;
+	width: 92%;
+	color: #DC1313;
+	border: 4px solid #FF7373;
+	background: #FED0D0;
+}
+
+
+
+p#Remember label {
+	margin: -24px 0 0 20px;
+	text-align: left;
+}
+.entry {
+	border-bottom: 1px solid #eee;
+}
+
+.typography #Content p.authorDate {
+	color: #444;
+	margin-top: -15px;
+	}
+/* UNSUBSCRIBE NEWSLETTER
+------------------------------------------------ */
+#Unsubscribe_MailingListForm_MailingListForm{
+	min-height:100px;
+}
+
+	#Unsubscribe_MailingListForm_MailingListForm p{
+		margin:0 !important;
+		padding:10px;
+	}
+		#Unsubscribe_MailingListForm_MailingListForm p label{
+			display: inline;
+		}
+	#Unsubscribe_MailingListForm_MailingListForm label{
+		margin:0;
+	}
+
+
+/* FOOTER
+----------------------------------------------- */
+
+#Footer { 
+ 	clear: both;  
+	width: 800px; 
+	height: 2em; 
+	text-align: center; 
+}
+	#Footer .footerTop {
+	clear: both;
+		width: 100%;
+	height: auto;
+		display: block;
+		height: 2em;
+	}
+  	#Footer p { 
+		color: #fff;
+		font-size: 1.1em;
+		text-align: center;
+		margin-top: -0.6em;
+	}
+  		#Footer a { 
+	   		color: #888; 
+	   		text-decoration: none;
+		}
+			#Footer a:hover {
+				color: #999;
+				text-decoration: underline;
+			}

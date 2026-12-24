@@ -1,0 +1,613 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<title>新闻中心--中原网--国家一类新闻网站--中原地区最大的新闻门户网站</title>
+<link href="../tplimg/nc_zynews_index_2010_head_foot.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" language="javascript" src="http://www.zynews.com/tplimg/dzMarquee.js"></script>
+<script type="text/javascript" language="javascript" src="http://www.zynews.com/tplimg/swfobject.js"></script>
+<script type="text/javascript" language="javascript" src="../tplimg/nc_tran_img.js"></script>
+<script type='text/javascript' src='http://ad1.zynews.com/www/delivery/spcjs.php?id=2&amp;target=_blank'></script>
+<link href="../tplimg/nc_news_indexv5.css" rel="stylesheet" type="text/css" />
+<!--[if IE 6]> 
+<script type="text/javascript" language="javascript" src="../tplimg/iepng.js"></script>
+<script type="text/javascript">
+ EvPNG.fix('img'); //EvPNG.fix('包含透明PNG图片的标签'); 多个标签之间用英文逗号隔开。
+</script>
+<![endif]-->
+<script type="text/javascript"> 
+ function loadScript(src, callback) { 
+ var script = document.createElement("script");
+ script.charset = 'utf-8';
+ if(script.addEventListener)
+ script.addEventListener("load", callback, false);
+ else if(script.attachEvent)
+ script.attachEvent("onreadystatechange", function() { loadScript.callbackIE(callback); }); 
+ script.src = src;
+ document.getElementsByTagName("head")[0].appendChild(script);
+ }
+ loadScript.callbackIE = function(callback) {
+ var target = window.event.srcElement;
+ if(target.readyState == "loaded" || target.readyState == "interactive" || target.readyState == "complete")
+ callback.call(target);
+ };
+ var url = "http://bbs.zynews.com";
+ function init() {
+ 
+ loadScript( url + "/getuserinfo.aspx", function(){ 
+ stoptry();
+ if(clickLoginButton){
+ tryCount++;
+ } 
+ if(ssoUser.userid != -1) {
+ var loginbar = window.document.getElementById("loginbar");
+ var s = "<font class=\"userpw\">中原网通行证 </font> <font class=font_j>欢迎您！</font> ";
+ s += "<a href=\"" + url + "/userinfo-" + ssoUser.userid + ".aspx\" target=_blank class=font_j2>" + ssoUser.username + "</a>";
+ s += "<A href=\"" + url + "/usercp.aspx\" target=_blank class=font_j>用户中心</A><FONT class=font_j2>|</FONT> ";
+ s += "<A href=\"" + url + "/usercpspacemanageblog.aspx\" target=_blank class=font_j>博客</A><FONT class=font_j2>|</FONT> ";
+ s += "<A href=\"" + url + "/usercpspacegrouplist.aspx\" target=_blank class=font_j>圈子</A><FONT class=font_j2>|</FONT> ";
+ s += "<A href=\"" + url + "/logout.aspx?userkey=" + ssoUser.userkey +"&reurl=website.aspx\" class=font_j>退出</A>"; 
+ loginbar.innerHTML = s;
+ stoptry(); 
+ }else if(clickLoginButton){
+ if(tryCount < 3){
+ intervalID = window.setInterval(init, 1000);
+ }else{
+ window.document.getElementById("loginBtn").disabled = false;
+ tryCount = 0;
+ }
+ }
+ });
+ }
+ var intervalID = null;
+ var tryCount = 0;
+ var clickLoginButton = false
+ function stoptry(){
+ if(intervalID != null){
+ window.clearInterval(intervalID);
+ }
+ }
+ 
+ function login(){
+ clickLoginButton = true
+ var form = document.getElementById('loginform');
+ window.document.getElementById("loginBtn").disabled = true;
+ form.submit();
+ form.reset();
+ intervalID = window.setInterval(init, 1000);
+ } 
+</script>
+</head>
+<body onload="init()">
+<div class="wrap">
+ <!--head begin-->
+ <div class="top_menu">
+ <div class="time">
+ <script>time()</script>
+ </div>
+ <div id="loginbar" class="loginbar">
+ <form name="loginform" id="loginform" action="http://bbs.zynews.com/login.aspx?loginsubmit=true" accept-charset="utf-8" enctype="multipart/form-data" method="post">
+ <font class="userpw">中原网通行证 </font>
+ <input type="hidden" name="referer" value="http://www.zynews.com" />
+ <input type="hidden" name="iframe" value="true" />
+ <font>用户名：</font>
+ <input type="text" id="username" name="username" class="input_jtext" value="" />
+ <font>密码：</font>
+ <input type="password" id="password" name="password" class="input_jtext" value="" />
+ <input type="image" src="http://www.zynews.com/tplimg/aniu.gif" value="登录" onclick="login()" id="loginBtn" class="input_jbtn" />
+ <a href="http://bbs.zynews.com/register.aspx" target="_blank" title="注册" class="zhuce">注册</a>
+ </form>
+ </div>
+ </div>
+ <div class="header">
+ <div class="logo"> <a href=" http://www.zynews.com/" target="_blank"><img width="175" height="96" src="http://www.zynews.com/tplimg/2010_zynews_logo2.gif" /></a> </div>
+ <div class="nav"> <a href="http://www.zynews.com/news/" target="_blank">新 闻</a><a href="../zhuanti" target="_blank">专 题</a><a href="http://bbs.zynews.com" target="_blank">论 坛</a><a href="http://blog.zynews.com" target="_blank">博 客</a><a href="node_754.htm" target="_blank">网 评</a><a href="../" target="_blank">民生通</a><a href="http://mq.zynews.com" target="_blank" id="bg_nav2">民情E站</a><a href="http://house.zynews.com" target="_blank">房 产</a><a href="http://auto.zynews.com" target="_blank">汽 车</a><a href="node_684.htm" target="_blank" id="bg_nav2">独家责任</a><a href="http://zzrb.zynews.com" target="_blank" id="bg_nav">郑州日报</a><a href="node_3398.htm" target="_blank">视 频</a><a href="http://photo.zynews.com" target="_blank">图 片</a><a href="node_665.htm" target="_blank">情 感</a><a href="http://women.zynews.com" target="_blank">丽 人</a><a href="../go/node_4303.htm" target="_blank">时 尚</a><a href="http://health.zynews.com" target="_blank">健&nbsp;&nbsp;康</a><a href="../go/node_4311.htm" target="_blank" id="bg_nav2">旅&nbsp;&nbsp;游</a><a href="http://3c.zynews.com" target="_blank">3 C</a><a href="http://zy.zynews.com" target="_blank">教 育</a><a href="http://finance.zynews.com" target="_blank" id="bg_nav2">中原财经</a><a href="http://zzwb.zynews.com" target="_blank" id="bg_nav">郑州晚报</a><a href="http://ent.zynews.com/" target="_blank">娱 乐</a><a href="../soc" target="_blank">社 会</a><a href="node_4267.htm" target="_blank">文 化</a><a href="node_4266.htm" target="_blank">史 海</a><a href="http://house.zynews.com" target="_blank">家 居</a><a href="http://campus.zynews.com" target="_blank">校&nbsp;&nbsp;园</a><a href="../go/node_4288.htm" target="_blank" id="bg_nav2">百事通</a><a href="../go/node_4309.htm" target="_blank">二 手</a><a href="http://tour.zynews.com/" target="_blank">商 旅</a><a href="../wangmeng" target="_blank" id="bg_nav2">中原网盟</a><a href="http://zzsjb.zynews.com" target="_blank" id="bg_nav">手机报</a> </div>
+ <div class="weather">
+ <!--天气预报-->
+ <script src="http://tool.zynews.com/w.js"></script>
+ <!--天气预报-->
+ </div>
+ </div>
+ <!--head end-->
+ <div class="news_nav"> <em><img src="../tplimg/news_logo.png" width="215" height="53" /></em> <a href="../" target="_blank">首 页</a>|<a href="node_4263.htm" target="_blank">要 闻</a>|<a href="node_3226.htm" target="_blank">快 讯</a>|<a href="node_4275.htm" target="_blank">热 点</a>|<a href="node_3398.htm" target="_blank">视 频</a>|<a href="http://ent.zynews.com/" target="_blank">娱 乐</a><a href="node_4369.htm" target="_blank" id="ml">社 会</a>|<a href="http://photo.zynews.com/" target="_blank">图 片</a>|<a href="node_4277.htm" target="_blank">郑 州</a>|<a href="node_4276.htm" target="_blank">河 南</a>|<a href="node_3399.htm" target="_blank">中 国</a>|<a href="node_4370.htm" target="_blank" >国 际</a></div>
+ <div class="top1_news"> <em><img src="../tplimg/top1_news_logo.gif" width="58" height="56" /></em>
+ <h1>
+ <a href=2011-02/01/content_802517.htm target="_blank"><img src=../images/2011-02/01/xin_100208011000493545715.jpg width="892" height="66" /></a><a href=2011-02/01/content_802517.htm target="_blank">市委书记连维良、市长赵建才向郑州网友拜年了</a>
+ </h1>
+ <div class="clear"></div>
+ </div>
+ <div class="left_news">
+ <div class="top_news">
+ <h1 class="big">
+ <a href=2011-02/01/content_802398.htm target="_blank"><A href="2011-02/01/content_802392.htm" target=_blank>省委省政府举行春节团拜会</A> <A href="2011-02/01/content_802390.htm" target=_blank>卢展工妙语录</A></a>
+ </h1>
+ <h1 class="f_songti"><a href=2011-02/01/content_802418.htm target="_blank">今日起一批新规“上岗” 房屋分割出租将被明令叫停</a></h1> <h1 class="f_songti"><a href=2011-02/01/content_802438.htm target="_blank"><A href="2011-02/01/content_802426.htm" target=_blank>春节：郑州特警全天候武装巡逻</A> <A href="2011-02/01/content_802413.htm" target=_blank>7家医院应诊免挂号费</A></a></h1> <h1 class="f_songti"><a href=2011-02/01/content_802395.htm target="_blank">初三至十八郑州人民公园灯如昼 欢迎市民“闹花灯”</a></h1> <h1 class="f_songti"><a href=2011-02/01/content_802415.htm target="_blank"><A href="2011-02/01/content_802408.htm" target=_blank>宇通去年销售额突破208亿元</A> <A href="2011-02/01/content_802394.htm" target=_blank>优秀员工获赠50克黄金牌</A></a></h1> 
+ </div>
+ <div style="border: medium none;" class="top_news">
+ <h1 class="big">
+ <a href=2011-02/01/content_802383.htm target="_blank">河南高速公路大年三十至初一将免费通行</a> 
+ </h1>
+ <h1 class="f_songti"><a href=2011-02/01/content_802409.htm target="_blank">河南关于加强客车校车和农用车交通安全管理的通告</a></h1> <h1 class="f_songti"><a href=2011-02/01/content_802445.htm target="_blank"><A href="2011-02/01/content_802441.htm" target=_blank>肯德基单项产品涨价0.5至1元</A> <A href="2011-02/01/content_802420.htm" target=_blank>"右丙氧芬"类药被叫停</A></a></h1> <h1 class="f_songti"><a href=2011-01/31/content_802075.htm target="_blank">河南新郑市澄清改名轩辕市之说称改名言论无事实根据</a></h1> <h1 class="f_songti"><a href=2011-01/31/content_801948.htm target="_blank"><A href="2011-01/31/content_801940.htm" target=_blank>春运：10日内郑州火车票吃紧</A> <A href="2011-01/31/content_801895.htm" target=_blank>机场迎来首个出行高潮</A></a></h1> 
+ </div>
+ <div class="news">
+ <div id="news">
+ <ul> <li><a href=2011-01/25/content_799880.htm target="_blank">·重庆希尔顿酒店股东组织数百妇女卖淫2200余次</a></li> <li><a href=2011-01/25/content_799858.htm target="_blank">·北京至汉口票面价840元两张火车票被炒到1400元</a></li> <li><a href=2011-01/25/content_799841.htm target="_blank">·莫斯科机场爆炸已致35人遇难 机场安全存在漏洞</a></li> <li><a href=2011-01/25/content_799713.htm target="_blank">·平顶山一微粉厂内10多吨硫酸泄出 致5人烧伤无人管/图</a></li> <li><a href=2011-01/25/content_799690.htm target="_blank">·为敛财文科按理科收费 河南10所学校负责人被诫勉谈话</a></li> <li><a href=2011-01/25/content_799857.htm target="_blank">·信阳火车站售票电脑半夜"罢工" 旅客滞留无法回家/图</a></li> <li><a href=2011-01/20/content_798579.htm target="_blank">·视频：中石油抚顺石化分公司闪爆事故原因展开调查</a></li> <li><a href=2011-01/20/content_798578.htm target="_blank">·国家春节前向全国8600万困难人员发现金红包104亿</a></li> </ul>
+ </div>
+ </div>
+ <div class="news1">
+ <h1 class="content_ltopnews">
+ <a href=2011-02/01/content_802462.htm target="_blank">·北方多地出现严重旱情 中央规定每亩补助10元</a> 
+ </h1>
+ <ul class="content_lnewslist"> <li><a href=2011-02/01/content_802455.htm target="_blank">·上海公布房产税征收管理细则 新购房须申报认定</a></li> <li><a href=2011-02/01/content_802424.htm target="_blank">·房屋租赁管理办法今起施行 禁止房间分割出租</a></li> <li><a href=2011-02/01/content_802421.htm target="_blank">·解放军三大军区空军换帅 新官均具备参谋长资历</a></li> <li><a href=2011-02/01/content_802419.htm target="_blank">·中国赴埃及撤侨空客A330专机预计2月1日中午抵京</a></li> <li><a href=2011-02/01/content_802459.htm target="_blank">·央视春晚准备就绪 李长春看望慰问演职人员（组图）</a></li> <li><a href=2011-01/31/content_802162.htm target="_blank">·“首套房”利率也要上浮10% </a></li> <li><a href=2011-01/31/content_802160.htm target="_blank">·2010年GDP万亿俱乐部扩容至17个 中西部领跑</a></li> </ul> 
+ </div>
+ </div>
+ <div class="right_news">
+ <div id="ifocus">
+ <div id="ifocus_btn">
+ <ul>
+ <li class="current" onmouseover="clearAuto();play(this,'ifocus_piclist');" onmouseout=" setAuto(0);"></li>
+ <li class="normal" onmouseover="clearAuto();play(this,'ifocus_piclist');" onmouseout=" setAuto(1);"></li>
+ <li class="normal" onmouseover="clearAuto();play(this,'ifocus_piclist');" onmouseout=" setAuto(2);"></li>
+ <li class="normal" onmouseover="clearAuto();play(this,'ifocus_piclist');" onmouseout=" setAuto(3);"></li>
+ </ul>
+ </div>
+ <div id="ifocus_pic">
+ <div id="ifocus_piclist" style="left:0; top:0;">
+ <ul>
+ <li name="f" class=dis></li>
+ <li name="f" class=normal></li>
+ <li name="f" class=normal></li>
+ <li name="f" class=normal></li>
+ </ul>
+ </div>
+ <div id="ifocus_opdiv"></div>
+ <div id="ifocus_tx">
+ <ul>
+ <li class="current"></li>
+ <li class="normal"></li>
+ <li class="normal"></li>
+ <li class="normal"></li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ <table id=pictable style="DISPLAY: none;">
+ <tbody>
+ <tr> <td> <a href=http://photo.zynews.com/news/2011-02-01/content_5398.htm target="_blank"><img src=../images/2011-02/01/xin_090208011015105482725.jpg /></a></td> <td><img src=../images/2011-02/01/xin_090208011015105482725.jpg /></td> <td>盘点春节被遗忘的古老风俗</td> </tr> <tr> <td> <a href=2011-02/01/content_802475.htm target="_blank"><img src=../images/2011-02/01/xin_1602080109098972993418.jpg /></a></td> <td><img src=../images/2011-02/01/xin_1602080109098972993418.jpg /></td> <td>赵本山《同桌的你》台词曝光</td> </tr> <tr> <td> <a href=2011-02/01/content_802429.htm target="_blank"><img src=../images/2011-02/01/xin_1702080108527993107811.jpg /></a></td> <td><img src=../images/2011-02/01/xin_1702080108527993107811.jpg /></td> <td>中国姓氏博物院万姓宗祠周口开门迎客</td> </tr> <tr> <td> <a href=2011-02/01/content_802442.htm target="_blank"><img src=../images/2011-02/01/xin_400208010830861322326.jpg /></a></td> <td><img src=../images/2011-02/01/xin_400208010830861322326.jpg /></td> <td>“飞马钢琴”亮相南京 价值200多万元</td> </tr> 
+ </tbody>
+ </table>
+ <script language=javascript type=text/javascript>
+<!--
+ var picarry = {};
+ var smallpicarry = {};
+ var ttlarry = {};
+
+ var t=document.getElementById("pictable");
+ var len=t.rows.length;
+ 
+ for(var i=0;i<len;i++){
+ try{
+	 picarry[i]=t.rows[i].cells[0].innerHTML; 
+	 smallpicarry[i]=t.rows[i].cells[1].innerHTML;
+	 ttlarry[i]=t.rows[i].cells[2].innerHTML;
+	 }
+	catch(e){ }
+ } 
+var vpic=document.getElementById("ifocus_piclist");
+var vpicli = vpic.getElementsByTagName('li');
+
+var vtx=document.getElementById("ifocus_tx");
+var vtxli = vtx.getElementsByTagName('li');
+
+var vbtn=document.getElementById("ifocus_btn");
+var vbtnli = vbtn.getElementsByTagName('li');
+
+for(var i=0;i<len;i++){
+ try{
+	 vpicli[i].innerHTML=picarry[i];
+	 vtxli[i].innerHTML=ttlarry[i];
+	 vbtnli[i].innerHTML=smallpicarry[i];
+ }
+	catch(e){ }
+ } 
+
+setAuto();
+//-->
+</script>
+ <div class="shipinxinwen">
+ <div class="tab">
+ <div class="tab_left"></div>
+ <h2><a href="node_3398.htm" target="_blank">中原视频</a></h2>
+ </div>
+ <div id="zysp_pic"> <a href=2011-01/12/content_796059.htm target="_blank"><img src=../images/2011-01/12/xin_570108121036625149794.jpg width="150" height="112" /></a> <h1><a href=2011-01/12/content_796059.htm target="_blank">【视频】萝卜招聘</a></h1> </div> <div id="zysp_pic"> <a href=2011-01/12/content_796054.htm target="_blank"><img src=../images/2011-01/12/xin_12010812103364079072.jpg width="150" height="112" /></a> <h1><a href=2011-01/12/content_796054.htm target="_blank">【视频】那英致歉 真诚吗？</a></h1> </div> 
+ <div class="clear"></div>
+ <ul> <li><a href=2011-01/12/content_796086.htm target="_blank">【视频】广州地铁五号线起火</a></li> <li><a href=2011-01/12/content_796072.htm target="_blank">【视频】女大学生被男友偷拍不雅视频后敲诈</a></li> <li><a href=2011-01/12/content_796070.htm target="_blank">【视频】记者充当顾客偷拍按摩女提供色情服务</a></li> <li><a href=2011-01/12/content_796067.htm target="_blank">【视频】暴力劫匪拒捕并开车撞警车</a></li> </ul>
+ </div>
+ <div class="redianzhuanti">
+ <div class="tab">
+ <div class="tab_left"></div>
+ <h2><a target="_blank" href="../zhuanti">热点专题</a></h2>
+ </div>
+	 <h1>
+ <a href=../special/node_4748.htm target="_blank"><img src=../images/2010-12/10/xin_501207101051515222234.jpg border=0 width="200" height="67" /></a> <a href=../special/node_4748.htm target="_blank">中原经济区网络作品征集</a>
+ </h1>
+	 <ul>
+ <li><a href=../special/node_4764.htm target="_blank">郑州委局的2010-市药监局</a></li> <li><a href=http://119.china.com.cn/ztbd/node_521689.htm target="_blank" class="gray_bg">家庭消防安全自查表</a></li> <li><a href=../zhuanti/2011-01/04/content_793162.htm target="_blank">【专栏】党史上的今天</a></li> <li><a href=../special/node_4757.htm target="_blank" class="gray_bg">全面解读郑州市委经济工作会议</a></li> <li><a href=../special/node_4683.htm target="_blank">郑州自来水主管7年11爆</a></li> <li><a href=../special/node_4769.htm target="_blank" class="gray_bg">郑州委局的2010—市房管局</a></li> <li><a href=../special/node_4751.htm target="_blank">现代科学技术知识词典有奖题</a></li> <li><a href=http://zhufu.people.com.cn/ target="_blank" class="gray_bg">辞旧迎新祝福接力短信作品征集</a></li> 
+ <li><a href=../special/node_4742.htm target="_blank">"旭日阳刚 加油"郑州演唱会</a></li>
+	 </ul>
+ </div>
+ </div>
+ <div class="clear"></div>
+ <DIV class=ad>
+ <script type='text/javascript'><!--// <![CDATA[
+ OA_show(75);
+// ]]> --></script>
+ </DIV>
+ <SCRIPT LANGUAGE="JavaScript">
+ <!--
+	var oscrollerup=new zyscroller({_id:'news',_direction:"up",_speed:3000,_visible:4});
+	oscrollerup.qMarquee();
+ //-->
+ </SCRIPT>
+ <div class="main_news">
+ <div class="tab"><span><a href="node_4277.htm" target="_blank">更多</a></span>
+ <div class="tab_left"></div>
+ <h2><a name="zhengzhou" /><a href="node_4277.htm" target="_blank">郑州新闻</a></h2>
+ </div>
+ <div class="content_middle_news">
+ <h1 class="content_middle_topnews">
+ <a href=2011-02/01/content_802437.htm target="_blank">·年会囧照“被上网” 律师：晒图仅为娱乐不违法</a> 
+ </h1>
+ <ul class="content_middle_newslist"> <li><a href=2011-02/01/content_802441.htm target="_blank">·肯德基全国涨价 单项产品涨价0.5元至1元</a></li> <li><a href=2011-02/01/content_802439.htm target="_blank">·春节成权钱交易高发期：拜年为拜权 廉关为敛关</a></li> <li><a href=2011-02/01/content_802429.htm target="_blank">·中国姓氏博物院万姓宗祠周口开门迎客/图</a></li> <li><a href=2011-02/01/content_802422.htm target="_blank">·120凌晨出诊救醉汉被围殴 男护士被打10分钟没还手</a></li> <li><a href=2011-02/01/content_802418.htm target="_blank">·2月1日起一批新规"上岗"：将房屋分割出租 被明令叫停</a></li> <li><a href=2011-02/01/content_802408.htm target="_blank">·郑州宇通客车开表彰大会 一线员工获50克重黄金奖牌</a></li> <li><a href=2011-02/01/content_802395.htm target="_blank">·初三至十八郑州人民公园灯如昼 欢迎市民“闹花灯”</a></li> <li><a href=2011-02/01/content_802394.htm target="_blank">·宇通去年销售收入突破208亿元 售车4万余辆居全国第一</a></li> </ul>
+ <h1 class="content_middle_topnews">
+ <a href=2011-02/01/content_802434.htm target="_blank">·3~5年 郑州市建成区住宅要全部配上“物业”</a> 
+ </h1>
+ <ul class="content_middle_newslist" style="border:none;"> <li><a href=2011-02/01/content_802387.htm target="_blank">·春节假期全国大部地区天气晴朗 郑州7天暖洋洋</a></li> <li><a href=2011-02/01/content_802386.htm target="_blank">·郑州消费者细数家乐福北环店“八宗罪”</a></li> <li><a href=2011-02/01/content_802380.htm target="_blank">·郑州市委市政府发新春贺辞 向尊敬的省会人民拜年！</a></li> <li><a href=2011-01/31/content_801945.htm target="_blank">·爷儿俩合演双簧诈骗 老爸碰瓷妞"说和"还雇秘书送饭</a></li> <li><a href=2011-01/31/content_801943.htm target="_blank">·郑州全年规模以上工业增加值达1600亿元 </a></li> <li><a href=2011-01/31/content_801940.htm target="_blank">·10日内郑州火车票吃紧 汽车站年初一初二将减少车次</a></li> <li><a href=2011-01/31/content_801933.htm target="_blank">·郑州人民医院春节期间照常应诊</a></li> <li><a href=2011-01/31/content_801914.htm target="_blank">·物价部门最新监测显示：肉价略涨 部分菜价大幅上涨</a></li> </ul>
+ </div>
+ <div class="content_middle_news">
+ <h1 class="content_middle_topnews">
+ <a href=2011-02/01/content_802426.htm target="_blank">·即日起至大年初八 郑州特警将进行全天候武装巡逻</a>
+ </h1>
+ <ul class="content_middle_newslist"> <li><a href=2011-01/31/content_801906.htm target="_blank">·专家提醒：过年要防狗防累 多种疾病会出现“井喷”</a></li> <li><a href=2011-01/31/content_801903.htm target="_blank">·郑州市2011年春节期间群众文化活动安排(详情)</a></li> <li><a href=2011-01/31/content_801901.htm target="_blank">·郑州文博广场文艺演出 正月十六前天天看</a></li> <li><a href=2011-01/31/content_801900.htm target="_blank">·郑州：两年内新增百个省级卫生村</a></li> <li><a href=2011-01/31/content_801898.htm target="_blank">·鞭炮价格较去年略涨 春节期间燃放烟花爆竹时间已确定</a></li> <li><a href=2011-01/31/content_801896.htm target="_blank">·郑州华润燃气用户突破100万 全年供应量超5.2亿立方米</a></li> <li><a href=2011-01/31/content_801895.htm target="_blank">·郑州机场迎来首个春运高潮 日进出港航班270班左右 </a></li> <li><a href=2011-01/31/content_801894.htm target="_blank">·郑州公交区域254路恢复原线路（详情）</a></li> </ul>
+ <h1 class="content_middle_topnews">
+ <a href=2011-02/01/content_802413.htm target="_blank">·春节期间看病 郑州7家医院免挂号费并推出优惠活动</a> 
+ </h1>
+ <ul class="content_middle_newslist" style="border:none;"> <li><a href=2011-01/31/content_801891.htm target="_blank">·绿博会郑州总结表彰大会召开 部署今年造林绿化工作</a></li> <li><a href=2011-01/31/content_801888.htm target="_blank">·郑州市举行新春团拜会 跨入4000亿俱乐部</a></li> <li><a href=2011-01/30/content_801701.htm target="_blank">·郑汴物流通道年底前将全线通车</a></li> <li><a href=2011-01/30/content_801669.htm target="_blank">·郑州市动物园：两只国宝大熊猫驾临 百兔入园闹新春</a></li> <li><a href=2011-01/30/content_801667.htm target="_blank">·春运期间郑州机场进出候机楼均需安检</a></li> <li><a href=2011-01/30/content_801666.htm target="_blank">·郑州铁路局调整火车票预售票、订票时间（详情）</a></li> <li><a href=2011-01/30/content_801664.htm target="_blank">·平均每天30万辆外地车来郑州 市区怎么走交巡警支招</a></li> <li><a href=2011-01/30/content_801663.htm target="_blank">·开封到郑州机场2011年年底将通高速</a></li> </ul>
+ </div>
+ </div>
+ <div id="pic_list">
+ <ul>
+ <li><a href=2011-01/31/content_801918.htm target="_blank"><img src=../images/2011-01/31/xin_4101083109348691530317.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=2011-01/31/content_801918.htm target="_blank">3000多盏花灯29日将点亮绿博园 30元可玩一天</a></p> </li> <li><a href=2011-01/26/content_800405.htm target="_blank"><img src=../images/2011-01/26/xin_2701082610048561233412.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=2011-01/26/content_800405.htm target="_blank">单位春晚火爆 演艺界名角挣钱挣到手软</a></p> </li> <li><a href=2011-01/20/content_798500.htm target="_blank"><img src=../images/2011-01/20/xin_4701082009580922764621.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=2011-01/20/content_798500.htm target="_blank">“黄河湿地生物多样性专题展”郑州市科技馆开展</a></p> </li> 
+ </ul>
+ </div>
+ <div class="clear"></div>
+ <div class="tushuotianxia">
+ <div class="tab"><span><a href="http://photo.zynews.com/" target="_blank">更多</a></span>
+ <div class="tab_left"></div>
+ <h2><a href="http://photo.zynews.com/" target="_blank">图片频道</a></h2>
+ </div>
+ <ul> <li> <a href=http://photo.zynews.com/news/2011-02-01/content_5398.htm target="_blank"><img src=../images/2011-02/01/xin_090208011015105482725.jpg width="160" height="108"></a> <p><a href=http://photo.zynews.com/news/2011-02-01/content_5398.htm target="_blank">【完整图集】盘点春节被遗忘的古老风俗</a></p> </li> <li> <a href=2011-02/01/content_802520.htm target="_blank"><img src=../images/2011-02/01/xin_500208011004910299523.jpg width="160" height="108"></a> <p><a href=2011-02/01/content_802520.htm target="_blank">【图文】姚晨离婚摄影师cy被人肉 他是那个能给她一个婚礼的人吗？</a></p> </li> <li> <a href=2011-02/01/content_802497.htm target="_blank"><img src=../images/2011-02/01/xin_0902080109329713084138.jpg width="160" height="108"></a> <p><a href=2011-02/01/content_802497.htm target="_blank">【雾里看花】姚晨离婚 凌潇肃唐一菲结情瞬间曝光!/组图</a></p> </li> <li> <a href=2011-02/01/content_802484.htm target="_blank"><img src=../images/2011-02/01/xin_450208010918485505722.jpg width="160" height="108"></a> <p><a href=2011-02/01/content_802484.htm target="_blank">【图文关注】网游监护工程3月起启动 家长可要求封孩子帐号</a></p> </li> <li> <a href=2011-02/01/content_802481.htm target="_blank"><img src=../images/2011-02/01/xin_4602080109148812721220.jpg width="160" height="108"></a> <p><a href=2011-02/01/content_802481.htm target="_blank">图文：歹徒抢劫杀一家四口女童被锁里屋保命 案情回放</a></p> </li> <div class="clear"></div> </ul>
+ </div>
+ <DIV class=ad>
+ <script type='text/javascript'><!--// <![CDATA[
+ OA_show(76);
+// ]]> --></script>
+ </DIV>
+ <div class="main_news">
+ <div class="tab"><span><a href="node_4276.htm" target="_blank">更多</a></span>
+ <div class="tab_left"></div>
+ <h2><a name="henan" /><a href="node_4276.htm" target="_blank">河南新闻</a></h2>
+ </div>
+ <div class="content_middle_news">
+ <h1 class="content_middle_topnews">
+ <a href=2011-02/01/content_802448.htm target="_blank">·河南省气象台：春节期间最高气温有望飙到16℃</a> 
+ </h1>
+ <ul class="content_middle_newslist"> <li><a href=2011-02/01/content_802420.htm target="_blank">·“右丙氧芬”类药副作用大被国家药监局叫停</a></li> <li><a href=2011-02/01/content_802411.htm target="_blank">·河南省委省政府举行春节团拜会 各界代表近千人参加</a></li> <li><a href=2011-02/01/content_802409.htm target="_blank">·河南关于切实加强客车校车和农用车交通安全管理的通告</a></li> <li><a href=2011-02/01/content_802390.htm target="_blank">·1月30日卢展工妙语录</a></li> <li><a href=2011-02/01/content_802383.htm target="_blank">·河南公路免收两天通行费 腊月三十早8点至正月初二早8点</a></li> <li><a href=2011-01/31/content_802186.htm target="_blank">·河南省2010年扣缴生态补偿金4600多万元</a></li> <li><a href=2011-01/31/content_802183.htm target="_blank">·洛阳至孟州段二广高速公路有车道将封闭数日</a></li> <li><a href=2011-01/31/content_801978.htm target="_blank">·新乡出租车现"潜规则"过年不打表 司机称口头说价就行</a></li> </ul>
+ <h1 class="content_middle_topnews">
+ <a href=2011-02/01/content_802392.htm target="_blank">·河南省委省政府举行春节团拜会 辞旧迎新贺佳节！</a> 
+ </h1>
+ <ul class="content_middle_newslist" style="border:none;"> <li><a href=2011-01/31/content_801971.htm target="_blank">·南阳肺炎男婴被家人遗弃医院 弃婴父母仍不出现</a></li> <li><a href=2011-01/31/content_801969.htm target="_blank">·漯河舞阳县一家五口被困浓烟火海之中 全部脱险</a></li> <li><a href=2011-01/31/content_801957.htm target="_blank">·新乡市中院违法拍卖房产 受害人8年索国家赔偿被拖延</a></li> <li><a href=2011-01/31/content_801931.htm target="_blank">·信阳建出山店水库获总理认可 曾两度上马两度停工/图</a></li> <li><a href=2011-01/31/content_801925.htm target="_blank">·郑州一8岁男孩头上竟长八个旋儿！/图 </a></li> <li><a href=2011-01/31/content_801922.htm target="_blank">·《新娘歌》作者荣获商丘市“好媳妇”称号</a></li> <li><a href=2011-01/31/content_801909.htm target="_blank">·三名男子为偷盗千元钢筋 毁掉造价10万的蓄水池/图</a></li> <li><a href=2011-01/31/content_801907.htm target="_blank">·13岁少年正削苹果脚下打滑 尖刀扎进少年脸7厘米多深</a></li> </ul>
+ </div>
+ <div class="content_middle_news">
+ <h1 class="content_middle_topnews">
+ <a href=2011-01/31/content_801952.htm target="_blank">·白天鹅冬季“光顾”三门峡库区 演绎冰上风情/组图</a> 
+ </h1>
+ <ul class="content_middle_newslist"> <li><a href=2011-01/30/content_801740.htm target="_blank">·2010年河南省新增就业132万人</a></li> <li><a href=2011-01/30/content_801738.htm target="_blank">·2010年河南省农村劳动力转移就业总量全国第一</a></li> <li><a href=2011-01/30/content_801700.htm target="_blank">·河南省高院领导在郑州看望慰问基层法官 </a></li> <li><a href=2011-01/30/content_801707.htm target="_blank">·2010年河南省纪检监察一年处分16032人</a></li> <li><a href=2011-01/30/content_801705.htm target="_blank">·“十一五”收官之年 河南工业实现平稳较快增长</a></li> <li><a href=2011-01/30/content_801704.htm target="_blank">·新乡富豪老板盖高楼免费让职工住 可容纳数百户(图)</a></li> <li><a href=2011-01/29/content_801630.htm target="_blank">·平顶山驶往漯河中巴客车跌入3米深沟起火 18乘客逃生</a></li> <li><a href=2011-01/29/content_801628.htm target="_blank">·河南山东两省交界黄河湿地未列保护区天鹅被人为毒杀</a></li> </ul>
+ <h1 class="content_middle_topnews">
+ <a href=2011-01/31/content_801899.htm target="_blank">·河南省450亿元货源供应春节 同比增三成</a> 
+ </h1>
+ <ul class="content_middle_newslist" style="border:none;"> <li><a href=2011-01/29/content_801626.htm target="_blank">·河南鹿邑县被传拟改名老子县 县长朱良才称无此一说</a></li> <li><a href=2011-01/29/content_801624.htm target="_blank">·河南省企业利润额居全国第四 6家企业进百亿元俱乐部</a></li> <li><a href=2011-01/29/content_801597.htm target="_blank">·解读中原经济区一极两圈三层 郑汴一体化区域核心层</a></li> <li><a href=2011-01/28/content_801321.htm target="_blank">·荥阳86岁老人“被死亡” 高龄补贴断链</a></li> <li><a href=2011-01/28/content_801317.htm target="_blank">·为给30多名农民工讨工钱 包工头爬上33层要跳楼</a></li> <li><a href=2011-01/28/content_801256.htm target="_blank">·安阳一男子当街打警察 用钥匙在民警头上扎出3个洞</a></li> <li><a href=2011-01/28/content_801222.htm target="_blank">·焦作第二人民医院切阑尾致病人死亡 家属遭百人围殴</a></li> <li><a href=2011-01/28/content_801161.htm target="_blank">·宝丰县查获12万瓶高仿真白酒 涉案市场价值1200多万元</a></li> </ul>
+ </div>
+ </div>
+ <div id="pic_list">
+ <ul>
+ <li><a href=2011-01/26/content_800187.htm target="_blank"><img src=../images/2011-01/26/xin_2301082610439822706813.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=2011-01/26/content_800187.htm target="_blank">央视春晚：少林功夫小子“转型”和街舞小子同台(图)</a></p></li> <li><a href=2011-01/20/content_798308.htm target="_blank"><img src=../images/2011-01/20/xin_2501082009574681193020.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=2011-01/20/content_798308.htm target="_blank">北宋三朝名相韩琦家族墓二期考古结束</a></p></li> <li><a href=2011-01/17/content_797179.htm target="_blank"><img src=../images/2011-01/17/xin_4201081709524181852713.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=2011-01/17/content_797179.htm target="_blank">盐业人员执法遭遇多名打手及藏獒袭击</a></p></li> 
+ </ul>
+ </div>
+ <DIV class=ad style="float:left;width:100%;">
+ <script type='text/javascript'><!--// <![CDATA[
+ OA_show(77);
+// ]]> --></script>
+ </DIV>
+ <div class="yule_focus">
+ <script type="text/javascript">
+/*design by koen @ 10nian5yue8ri*/
+/*http://hi.baidu.com/koen_li*/
+function setMyFocus(ID,t){//主函数...
+function $(id) {return document.getElementById(id);}
+function $$(tag,obj){return (typeof obj=='object'?obj:$(obj)).getElementsByTagName(tag);}
+function poptit(n){//文字上下运动函数
+	var ts = $$('li',tit);
+	var H = ts[n].clientHeight;
+	var setway=function(obj,y){obj.style.bottom=y+'px';}
+	var getway=function(obj){return parseInt(obj.style.bottom);}
+	var y1,y2;
+	var up=function(){
+		y1=getway(ts[n]);
+		if (ts[n].movement) clearTimeout(ts[n].movement);//为了兼容变化中的点击
+		if (y1 == 0) return true;
+		y1+=Math.ceil((0 - y1) / 5);
+		setway(ts[n],y1);
+		if(y1<0) ts[n].movement = setTimeout(up, 1);
+	}
+	var down=function(){
+		y2=getway(ts[N]);
+		if (ts[N].movement) clearTimeout(ts[N].movement);
+		if (y2 == -H) return true;
+		y2+=Math.floor((-H - y2) / 5);
+		setway(ts[N],y2);
+		if(y2>-H) ts[N].movement = setTimeout(down, 1);
+	}
+	for(var i=0;i<ts.length;i++){
+		if (!ts[i].style.bottom) ts[i].style.bottom = -H+'px';
+		if(ts[i].name=='up') var N=i;
+	}
+	if(!N&&n==0) {//开始载入...
+		ts[n].name='up';
+		var y1=getway(ts[n]);
+		up();
+		return true;
+	} 
+	if(N==n) return true;//防止快速移出移入的抖动
+	ts[N].name=''//标记淡入的name为空
+	ts[n].name='up';
+	down();
+	up();
+}
+function opa(n){//图片淡入淡出函数
+	var pics = $$('img',pic);
+	var setfade=function(obj,o){
+		if (document.all) obj.style.filter = "alpha(opacity=" + o + ")";
+		else obj.style.opacity = (o / 100);
+	};
+	var getfade=function(obj){
+		return (document.all)?((obj.filters.alpha)?obj.filters.alpha.opacity:false):((obj.style.opacity)?obj.style.opacity*100:false);
+	}
+	var show=function(){
+		if(pics[n].move) clearTimeout(pics[n].move);
+		if (o1 >= 100) return true;
+		o1+=5;
+		setfade(pics[n],o1);
+		pics[n].move=setTimeout(show,1);
+	};
+	var hide=function(){
+		if(pics[N].move) clearTimeout(pics[N].move);
+		if (o2 <= 0) {pics[N].style.display='none';return true;}
+		o2-=5;
+		setfade(pics[N],o2);
+		pics[N].move=setTimeout(hide,1);
+	};
+	for(var i=0;i<pics.length;i++){
+		if(!getfade(pics[i])) {setfade(pics[i],0);pics[i].style.display='none';}
+		if(pics[i].name=='out') var N=i;
+	}
+	if(!N&&n==0) {//开始载入...
+		pics[n].name='out';
+		pics[n].style.display='';
+		var o1=getfade(pics[n]);
+		show();
+		return true;
+	}
+	if(N==n) return true;
+	pics[N].name=''
+	pics[n].name='out';
+	pics[n].style.display='';
+	var o1=getfade(pics[n]);
+	var o2=getfade(pics[N]);
+	hide();
+	show();
+}
+function classNormal() {//数字标签样式清除
+ var focusBtnList = $$('li',btn);
+ for (var i = 0; i < focusBtnList.length; i++) {
+ focusBtnList[i].className = '';
+ }
+}
+function autoFocusChange() {//自动运行
+ if (atuokey) return;
+ var focusBtnList = $$('li',btn);
+ for (var i = 0; i < focusBtnList.length; i++) {
+ if (focusBtnList[i].className == 'current') {
+ var currentNum = i;
+ }
+ }
+	if(currentNum<focusBtnList.length-1){
+		poptit(currentNum+1);
+		opa(currentNum+1);
+ 	classNormal();
+ 	focusBtnList[currentNum+1].className = 'current';
+	}else if(currentNum==focusBtnList.length-1){
+		poptit(0);
+		opa(0);
+ 	classNormal();
+ 	focusBtnList[0].className = 'current';
+	}
+}
+function focusChange() {//交互切换
+ var focusBtnList = $$('li',btn);
+ for (var i = 0; i < focusBtnList.length; i++) {
+		focusBtnList[i].I=i;
+		focusBtnList[i].onclick = function(){
+ 	poptit(this.I);
+			opa(this.I);
+ 	classNormal();
+ 	focusBtnList[this.I].className = 'current';
+		}
+		focusBtnList[i].onmouseover = function(){
+			if(!this.className) this.className = 'hover'
+		}
+		focusBtnList[i].onmouseout = function(){
+			if(this.className=='hover') this.className ='';
+		}
+	}
+}
+function init(){//初始化
+	$(ID).removeChild($$('div',ID)[2]);
+	opa(0);
+	poptit(0);
+ classNormal();
+ $$('li',$$('div',ID)[4])[0].className = 'current';
+	$(ID).onmouseover = function() {
+ atuokey = true;
+		clearInterval(auto);
+ }
+ $(ID).onmouseout = function() {
+ atuokey = false;
+		auto=setInterval(autoFocusChange, T);
+ }
+}
+var ul=$$('ul',ID)[0];
+var li=$$('li',ul);
+var NUM=li.length;
+var s1='<div class="tsBg"></div><div class="btnBg"><ul>';for(var i=0;i<NUM;i++){s1+='<li></li>'};s1+='</ul></div>';
+var s2='<div class="ts"><ul>';
+for(var i=0;i<NUM;i++){var a=$$('a',li[i])[0];var img=$$('img',li[i])[0]; var pictitle =$$('p',li[i])[0]; s2+='<li><a href="'+a.href+'">'+pictitle.innerHTML+'</a></li>'};s2+='</ul></div>';
+var s3='<div class="btn"><ul>';
+for(var i=0;i<NUM;i++){s3+='<li>'+(i+1)+'</li>'};s3+='</ul></div>';
+$(ID).innerHTML=s1+$(ID).innerHTML+s2+s3;
+//生成HTML结束
+var pic=$$('div',ID)[3];
+var tit=$$('div',ID)[4];
+var btn=$$('div',ID)[5];
+var atuokey = '';
+var auto='';
+var T=t*1000;//每帧图片停留的时间，1000=1秒
+	init();
+	focusChange();
+	auto=setInterval(autoFocusChange, T);
+}
+window.onload=function(){
+	setMyFocus('myFocus',3)
+}
+</script>
+<div id="myFocus">
+<div class="loading">请稍候...</div><!--载入画面-->
+<div class="pics">
+	<ul> <li><a href=2011-02/01/content_802558.htm><img src=../images/2011-02/01/xin_4402080110553891771127.jpg width="560" height="373" /></a><p style="display:none;">海清登开年刊封面 知性恬静彰显大气【组图】</p></li> <li><a href=http://ent.zynews.com/focus/2011-01-31/content_6498.htm><img src=../images/2011-01/31/xin_32010831161087479585.jpg width="560" height="373" /></a><p style="display:none;">莫文蔚登《舒适》杂志封面 慵懒性感【组图】</p></li> <li><a href=http://ent.zynews.com/focus/2011-01-30/content_6492.htm><img src=../images/2011-01/31/xin_010108311610624117423.jpg width="560" height="373" /></a><p style="display:none;">阿娇拍平面广告 造型多变化身潮流女神【组图】</p></li> <li><a href=2011-01/26/content_800456.htm><img src=../images/2011-01/26/xin_050108261624531242812.jpg width="560" height="373" /></a><p style="display:none;">年末给力图集：巨胸车模车内全裸艳照曝光【高清组图】</p></li> <li><a href=http://ent.zynews.com/focus/2011-01-24/content_6368.htm><img src=../images/2011-01/24/xin_4001082416250021194018.jpg width="560" height="373" /></a><p style="display:none;">伊能静《男人装》超大尺度写真 化身美艳“吸血鬼”【组图】</p></li> </ul>
+</div>
+</div>
+ </div>
+ <div class="ylxw">
+ <div class="tab"><span><a href="http://ent.zynews.com/" target="_blank">更多</a></span>
+ <div class="tab_left"></div>
+ <h2><a href="http://ent.zynews.com/" target="_blank">娱 乐</a></h2>
+ </div>
+ <div class="content_middle_news2">
+ <h1 class="content_middle_topnews">
+ <a href=2011-02/01/content_802509.htm target="_blank">·2011年兔年春节祝福短信大全【100条精选】</a>
+ </h1>
+ <ul class="content_middle_newslist"> <li><a href=2011-02/01/content_802503.htm target="_blank">·印尼当红男歌星传播性爱录像被判刑三年半(图文)</a></li> <li><a href=2011-02/01/content_802502.htm target="_blank">·赌王家族争产一波三折 女儿超仪再抛“大鳄论”(图文)</a></li> <li><a href=2011-02/01/content_802501.htm target="_blank">·经纪人否认姚晨另结新欢买豪宅 春节回老家过年</a></li> <li><a href=2011-02/01/content_802499.htm target="_blank">·周杰伦轻松亮相央视春晚彩排 林志玲紧张问不停(图文)</a></li> <li><a href=2011-02/01/content_802496.htm target="_blank">·全泰秀为涉嫌酒后袭警公开道歉 称已深刻反省</a></li> </ul>
+ <h1 class="content_middle_topnews">
+ <a href=2011-02/01/content_802446.htm target="_blank">·传姚晨不愿生孩子导致离婚 经纪人称不再回应(图文)</a> 
+ </h1>
+ <ul class="content_middle_newslist" style="border:none;"> <li><a href=2011-02/01/content_802495.htm target="_blank">·《开天辟地》公布角色照 陈建斌版李大钊曝光(组图)</a></li> <li><a href=2011-02/01/content_802494.htm target="_blank">·王菲加盟湖南卫视元宵喜乐会 酬劳成为关注焦点</a></li> <li><a href=2011-02/01/content_802493.htm target="_blank">·白岩松讲述央视工作:自己更适合当乐队成员(图)</a></li> <li><a href=2011-02/01/content_802492.htm target="_blank">·跳水春晚历年水准最高 五奥运冠军群舞引高潮</a></li> <li><a href=2011-02/01/content_802491.htm target="_blank">·大S汪小菲北京过年 徐母也将赴京与女儿团聚(图文)</a></li> </ul>
+ </div>
+ </div>
+ <div class="clear"></div>
+ <div id="pic_list2">
+ <ul>
+ <li style="margin-top:0px;">
+ <a href=2010-08/30/content_751370.htm target="_blank"><img src=../images/2010-08/30/xin_5108073008552032342217.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=2010-08/30/content_751370.htm target="_blank">香港8万人游行讨真相</a></p> 
+ </li>
+ <li>
+ <a href=../soc/2010-08/30/content_751239.htm target="_blank"><img src=../images/2010-08/30/xin_560807300755421218126.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=../soc/2010-08/30/content_751239.htm target="_blank">国家形象宣传片打工子弟小学入镜</a></p> 
+ </li>
+ <li style="margin-top:13px;">
+ <a href=../soc/2010-08/27/content_750423.htm target="_blank"><img src=../images/2010-08/27/xin_32080727075512504461.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=../soc/2010-08/27/content_750423.htm target="_blank">四川“皮卡男”违章停车打晕交警</a></p> 
+ </li>
+ <li>
+ <a href=2010-08/26/content_750145.htm target="_blank"><img src=../images/2010-08/26/xin_0908072610564211582917.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=2010-08/26/content_750145.htm target="_blank">女用站立小便厕位将投用 </a></p> 
+ </li>
+ </ul>
+ </div>
+ <div class="main_news2">
+ <div id="fb">
+ <a href=../soc/2010-08/30/content_751685.htm target="_blank"><img src=../images/2010-08/30/xin_25080730161587571039.jpg width="138" height="96" /></a> <h3><a href=../soc/2010-08/30/content_751685.htm target="_blank">上海飞往香港航班舱内冒烟起飞返航</a></h3> <p>上海飞往香港FM809航班在起飞约45分钟后返航，原因舱内起火冒烟。...<span><a href=../soc/2010-08/30/content_751685.htm target="_blank">[更 多]</a></span></p> 
+ </div>
+ <div class="main_news3">
+ <div class="content_middle_news2" style="margin:0px auto;">
+ <h1 class="content_middle_topnews">
+ <a href=2011-01/31/content_802368.htm target="_blank">·“黑炮”凶猛围城 天价烟花爆竹利益链追踪</a> 
+ </h1>
+ <ul class="content_middle_newslist"> <li><a href=2011-02/01/content_802554.htm target="_blank">·偷车被车主发现 女贼当街脱光衣服与车主撕扯</a></li> <li><a href=2011-02/01/content_802545.htm target="_blank">·荒唐少妇和公公偷情 苦寻出走丈夫回家过年</a></li> <li><a href=2011-02/01/content_802525.htm target="_blank">·“大忽悠”拿亿元招商项目骗走医院财物61万</a></li> <li><a href=2011-02/01/content_802521.htm target="_blank">·河北沧州“夫妻大盗”中高档小区用技术开锁入室盗窃</a></li> <li><a href=2011-02/01/content_802519.htm target="_blank">·歹徒入室抢劫杀私营企业老板一家四口 女童保命</a></li> </ul>
+ <h1 class="content_middle_topnews">
+ <a href=2011-01/30/content_801733.htm target="_blank">·会员制消费圈钱很隐蔽 “退费难”易引发纠纷</a> 
+ </h1>
+ <ul class="content_middle_newslist" style="border:none;"> <li><a href=2011-02/01/content_802516.htm target="_blank">·制毒师傅仅初中文化 工厂谎称生产塑料制冰毒</a></li> <li><a href=2011-02/01/content_802515.htm target="_blank">·太原拆迁命案宣判：17名被告人最高被判死刑</a></li> <li><a href=2011-02/01/content_802514.htm target="_blank">·和平饭店8楼一男子被人用刀捅伤 警方已抓住3个嫌疑</a></li> <li><a href=2011-01/31/content_802367.htm target="_blank">·广西钦州捣毁一大型赌场 场所隐蔽以假山为掩体</a></li> <li><a href=2011-01/31/content_802366.htm target="_blank">·5女生在校遭"狼师"性侵 法院判学校赔偿670万</a></li> </ul>
+ </div>
+ </div>
+ <div id="fb">
+ <a href=../soc/2010-08/30/content_751665.htm target="_blank"><img src=../images/2010-08/30/xin_480807301552343116237.jpg width="138" height="96" /></a> <h3><a href=../soc/2010-08/30/content_751665.htm target="_blank">伊春市长微笑惹怒网友他笑啥？</a></h3> <p>伊春市长在空难伤员专机前微笑合影，被指责。...<span><a href=../soc/2010-08/30/content_751665.htm target="_blank">[更 多]</a></span></p> 
+ </div>
+ <div class="main_news3">
+ <div class="content_middle_news2" style="margin:0px auto;">
+ <h1 class="content_middle_topnews">
+ <a href=2011-01/31/content_802011.htm target="_blank">·河北服毒讨薪农民工身亡 咽气时家属拿到3200元</a> 
+ </h1>
+ <ul class="content_middle_newslist"> <li><a href=2011-01/31/content_802365.htm target="_blank">·六旬轻度偏瘫父亲捐肾救子 手术前吃素减肥20斤</a></li> <li><a href=2011-01/31/content_802364.htm target="_blank">·重庆某公司诈骗百名股民600万 "董事长"判无期</a></li> <li><a href=2011-01/31/content_802299.htm target="_blank">·高价邀明星大奖是奥迪宝马 "企业年会"刮奢侈风</a></li> <li><a href=2011-01/31/content_802294.htm target="_blank">·少年为父筹钱抢劫被抓 看守所内过节劝父母宽心</a></li> <li><a href=2011-01/31/content_802158.htm target="_blank">·老扒手"备年货"疯狂作案 落网时竟叫妻子打胎</a></li> </ul>
+ <h1 class="content_middle_topnews">
+ <a href=2011-01/28/content_801438.htm target="_blank">·河北农民工为3200块钱放弃生命服毒自尽真相</a> 
+ </h1>
+ <ul class="content_middle_newslist" style="border:none;"> <li><a href=2011-01/31/content_802070.htm target="_blank">·妻子和人私奔 痴心保安不死心 盼妻子回来过年</a></li> <li><a href=2011-01/31/content_802064.htm target="_blank">·倒霉车主买二手车 通过年审一年后竟变黑车</a></li> <li><a href=2011-01/31/content_802058.htm target="_blank">·6岁男童吃了水稻头炖猪鼻 体温飙到42℃致肌肉溶解</a></li> <li><a href=2011-01/31/content_802050.htm target="_blank">·松原一男子因讲价发生摩擦卖鞭炮的扎死买鞭炮的</a></li> <li><a href=2011-01/31/content_802041.htm target="_blank">·诈骗犯罪牵出另一案件 “不雅照”揭开色诱骗局</a></li> </ul>
+ </div>
+ </div>
+ </div>
+ <div id="pic_list2">
+ <ul>
+ <li style="margin-top:0px;">
+ <a href=../soc/2010-08/25/content_749353.htm target="_blank"><img src=../images/2010-08/25/xin_500807250805640163067.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=../soc/2010-08/25/content_749353.htm target="_blank">菲律宾人质事件存两大致命失误</a></p> 
+ </li>
+ <li>
+ <a href=../soc/2010-08/24/content_749025.htm target="_blank"><img src=../images/2010-08/24/xin_4308072410215782049416.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=../soc/2010-08/24/content_749025.htm target="_blank">《挟尸要价》捞尸人王守海欲起诉讨名誉</a></p> 
+ </li>
+ <li style="margin-top:13px;">
+ <a href=../soc/2010-08/24/content_748890.htm target="_blank"><img src=../images/2010-08/24/xin_430807240827531260353.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=../soc/2010-08/24/content_748890.htm target="_blank">京藏高速拥堵10天安全成最大问题</a></p> 
+ </li>
+ <li>
+ <a href=../soc/2010-08/25/content_749341.htm target="_blank"><img src=../images/2010-08/25/xin_300807250758203212634.jpg width="150" height="108" onmouseover="this.tmpClass=this.className;this.className+=' hover';" onmouseout="javascript:this.className=this.tmpClass;" /></a> <p><a href=../soc/2010-08/25/content_749341.htm target="_blank">伊春客机失事43人遇难（附名单）</a></p> 
+ </li>
+ </ul>
+ </div>
+ <div class="clear"></div>
+ <div class="news_links">
+ <h2>新闻网站</h2>
+ <ul> <li><a href=http://www.tianjinwe.com/ target="_blank">天津网</a></li> <li><a href=http://henan.sina.com.cn target="_blank">新浪河南</a></li> <li><a href=http://www.cdqss.com target="_blank">成都全搜索网</a></li> <li><a href=http://www.people.com.cn/ target="_blank">人民网</a></li> <li><a href=http://www.xinhuanet.com/ target="_blank">新华网</a></li> <li><a href=http://www.china.com.cn/ target="_blank">中国网</a></li> <li><a href=http://gb.cri.cn/ target="_blank">国际在线</a></li> <li><a href=http://www.chinadaily.com.cn/ target="_blank">中国日报</a></li> <li><a href=http://www.cctv.com/ target="_blank">央视国际</a></li> <li><a href=http://www.cnr.cn/ target="_blank">中国广播网</a></li> <li><a href=http://www.ce.cn/ target="_blank">中国经济网</a></li> <li><a href=http://www.youth.cn/ target="_blank">中国青年网</a></li> <li><a href=http://www.chinanews.com/ target="_blank">中国新闻网</a></li> <li><a href=http://www.gmw.cn/ target="_blank">光明网</a></li> <li><a href=http://www.cnwnews.com/ target="_blank">中网咨讯</a></li> <li><a href=http://www.leaders-re.com/ target="_blank">领导决策参考</a></li> <li><a href=http://www.xinmin.cn/ target="_blank">新民网</a></li> <li><a href=http://www.rednet.cn/ target="_blank">红网</a></li> <li><a href=http://www.yunnan.cn/ target="_blank">云南网</a></li> <li><a href=http://www.fjsen.com/ target="_blank">福建东南新闻网</a></li> <li><a href=http://www.cnhubei.com/ target="_blank">荆楚网</a></li> <li><a href=http://www.hebei.com.cn/ target="_blank">河北长城在线</a></li> <li><a href=http://www.anhuinews.com/ target="_blank">中安在线</a></li> <li><a href=http://www.newssc.net/ target="_blank">四川新闻网</a></li> <li><a href=http://www.chinatibetnews.com/ target="_blank">中国西藏新闻网</a></li> <li><a href=http://www.scol.com.cn/ target="_blank">四川在线</a></li> <li><a href=http://hunan.voc.com.cn/ target="_blank">湖南在线</a></li> <li><a href=http://zgxb.zgjrw.com/ target="_blank">西北网</a></li> <li><a href=http://www.ahradio.com.cn/ target="_blank">中国安徽广播网</a></li> <li><a href=http://www.sjzonline.com/ target="_blank">石家庄在线</a></li> <div class="clear"></div> </ul>
+ </div>
+ <div class="foot">
+ <div class="footer">
+ <div class="infoot">
+ <p class="p_j01"><span class="span_j02"><a target="_blank" title="" href="../static/aboutus.htm">关于我们 </a><font>|</font><a target="_blank" title="" href="../static/sitemap.htm"> 网站地图</a><font> |</font> <a target="_blank" title="" href="../static/service.htm">广告合作</a> <font>| </font><a target="_blank" title="" href="static/bqsm.htm">版权声明</a><font> | </font><a target="_blank" title="" href="../static/contactus.htm">联系我们</a><font> |</font><a target="_blank" title="" href="../static/link.htm"> 友情链接</a></span></p>
+ <p class="p_j02"><span class="span_j04"><a style="border: 0pt none;" target="_blank" href="http://202.111.153.27/infoCategoryListAction.do?act=init"> <img width="37" height="46" border="0" src="http://www.zynews.com/images/bj.gif" /> </a><a href="http://www.hnwljc.com\"><img width="34" height="48" src="http://www.zynews.com/tplimg/cs.gif" /></a> </span> <span class="span_j03">新闻热线：0371-67655076 Email:zywxwzx@163.com 广告合作：0371-67655056/67655509 Email:zynews@163.com 豫ICP备05009317号<br />
+ 中原网 版权所有，未经书面授权禁止使用&nbsp;&nbsp;&nbsp;<span style="font-family: Arial,Helvetica,sans-serif;">Copyright&copy;2008-2009 By www.zynews.com All Rights Reserved </span></span></p>
+ </div>
+ </div>
+ </div>
+</div>
+<script type="text/javascript" src="http://js.tongji.linezing.com/1043685/tongji.js"></script>
+<noscript>
+<a href="http://www.linezing.com"><img src="http://img.tongji.linezing.com/1043685/tongji.gif"/></a>
+</noscript>
+</body>
+</html>

@@ -1,0 +1,628 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=Shift_JIS" />
+<meta name="verify-v1" content="HvxXHeSdpmhHeO0xp3LXaH2I5TR1CBP9RdDTTupTne8=" />
+<meta name="verify-v1" content="xf5anvHMJxIIFwnE/9Si4O5OiCY+LMjhhLmrDn2CcM4=" />
+<title>MJ FX｜外国為替証拠金・外為・FX取引ならMJ</title>
+<meta name="keywords" content="FX,外国為替,外為,MJ" />
+<meta name="description" content="FX・外国為替（外為）取引システムを、安心・安全・お気軽にご利用ください。FX商品情報も充実、株式会社MJ（エムジェイ）の公式サイト。" />
+<meta name="author" content="このサイトの無断転写・転載を固く禁じます。Copyright(C) MJ Co.,Ltd. All Rights Reserved." />
+<link href="common/css/base2.css" rel="stylesheet" type="text/css" media="screen,print" />
+<link href="common/css/top.css" rel="stylesheet" type="text/css" media="screen,print" />
+<link rel="shortcut icon"  href="/favicon.ico" />
+<script type="text/javascript" src="/js/iepngfix.js"></script>
+<script type="text/javascript" src="/js/accordian.pack.js"></script>
+<script type="text/javascript" src="/js/swfobject.js"></script>
+<!-- チャート用javascript-->
+<link rel="stylesheet" href="css/lightbox.css" type="text/css">
+<script type="text/javascript" src="/js/miniajax.js"></script>
+<script type="text/javascript" src="./js/pip_json.js"></script>
+<script type="text/javascript" src="chart/highslide/highslide.js"></script>
+<!-- バナー用javascript-->
+<script type="text/javascript" src="/js/prototype.js"></script>
+<script type="text/javascript" src="/js/jquery-1.4.2.min.js"></script>
+<script type="text/javascript" src="/js/jquery.featureList.js"></script>
+<script type="text/javascript">
+	jQuery.noConflict();
+	jQuery(document).ready(function($){
+		$.featureList(
+			$("#BnrNavi li a"),
+			$("#BnrImage li"), { start_item	:	0 }
+		);
+	});
+</script>
+<!-- ログイン用javascript-->
+<script type="text/javascript" src="/js/md5.js"></script>
+<script type="text/javascript">
+<!--
+function toClear(){
+	document.getElementById("loginId").value="";
+	document.getElementById("password").value="";
+}
+function handleLogin() {
+	sendMD5Value(calculateMD5Value());
+}
+function calculateMD5Value() {
+	var password = document.sb_login.password.value;
+	var len = password.length;
+//	var str ="";
+//	document.sb_login.password.value=str.substring(0, len);
+	password = md5(password);
+	return password;
+}
+function sendMD5Value(hash) {
+	document.sb_login.md5pwd.value = hash;
+	document.sb_login.lastLogon.value = (new Date()).getTime() ; 
+	document.sb_login.submit();
+}
+-->
+</script>
+
+
+<!-- ログイン用javascript-->
+<script type="text/javascript" src="scripts/rotate_banner.js"></script>
+
+<!-- タブ切替用javascript-->
+<script type="text/javascript" src="scripts/prototype.lite.js"></script>
+<script type="text/javascript" src="scripts/moo.fx.js"></script>
+<script type="text/javascript" src="scripts/moo.fx.pack.js"></script>
+<script type="text/javascript">
+function init(){
+	var stretchers = document.getElementsByClassName('box');
+	var toggles = document.getElementsByClassName('tab');
+	var myAccordion = new fx.Accordion(
+		toggles, stretchers, {opacity: false, height: true, duration: 600}
+	);
+	//hash functions
+	var found = false;
+	toggles.each(function(h3, i){
+		var div = Element.find(h3, 'nextSibling');
+			if (window.location.href.indexOf(h3.title) > 0) {
+				myAccordion.showThisHideOpen(div);
+				found = true;
+			}
+		});
+		if (!found) myAccordion.showThisHideOpen(stretchers[0]);
+}
+</script>
+<!-- タブ切替用javascript-->
+</head>
+
+<body onload="new Accordian('acdmanu',3,'header_highlight'); getrate();">
+<div id="highslide-container"></div> 
+<a name="top"></a>
+
+<div id="wrapper">
+
+<!-- ヘッダーIncludeここから -->
+
+<div id="header">
+	<h1 title="FXなら外国為替取引のMJ">
+		<a href="http://www.mj-net.jp/">
+			<img src="/common/imgs/logo2.png" width="160" height="75" alt="充実のFX・外国為替（外為）取引　株式会社MJ" class="iepngfix" />
+		</a>
+	</h1>
+	<h2 id="spotboard_info">店頭外国為替証拠金取引（FX、外為取引）はMJのSpotBoard！</h2>
+	
+	<div id="navi_planex">
+		<h2 id="planex_info"><a href="http://www.planexhd.co.jp/" target="_blank" class="iepngfix"><img src="/common/imgs/planex_bnr2.png" alt="MJは上場企業プラネックスホールディング（6784）の連結子会社です。" /></a></h2>
+		<ul id="subnavi">
+			<li><img src="/common/imgs/list_square.gif" width="10" height="10" alt="" />&nbsp;<a href="http://www.mj-net.jp/index.html">HOME</a></li>
+			<li><img src="/common/imgs/list_square.gif" width="10" height="10" alt="" />&nbsp;<a href="http://www.mj-net.jp/companyinfo/index.html">会社案内</a></li>
+			<li><img src="/common/imgs/list_square.gif" width="10" height="10" alt="" />&nbsp;<a href="http://www.mj-net.jp/companyinfo/recruit.html">人材採用</a></li>
+			<li><img src="/common/imgs/list_square.gif" width="10" height="10" alt="" />&nbsp;<a href="http://www.mj-net.jp/inquiry.html">お問い合わせ</a></li>
+			<li><img src="/common/imgs/list_square.gif" width="10" height="10" alt="" />&nbsp;<a href="http://www.mj-net.jp/sitemap.html">サイトマップ</a></li>
+		</ul>
+	<div id="search">
+		<form method="get" name="search" action="http://www.google.co.jp/search">
+		<input type="hidden" name="ie" value="Shift_JIS" />
+		<input type="hidden" name="oe" value="Shift_JIS" />
+		<input type="hidden" name="as_sitesearch" value="www.mj-net.jp" />
+		<input type="hidden" name="hl" value="ja" />
+		<input name="q" id="searchfield" type="text" onfocus="if(this.value==this.defaultValue)this.value='';" value="サイト内検索" /><a href="javascript:void(0)" onclick="document.search.submit()"><img src="/common/imgs/search2.png" width="30" height="30" alt="FX/外国為替(外為)・検索" id="searchbtn" class="iepngfix" /></a>
+		</form>
+	</div>
+	<div id="tel_search" class="iepngfix">
+		<p class="hidden">月曜～土曜（営業時間内）　0120-259-218</p>
+	</div>
+	</div><!-- navi_planex終了 -->
+
+	<div id="gnavi_wrapper"><ul id="gnavi">
+<li id="gnavi_first"><a href="http://www.mj-net.jp/beginner/index.html"><span class="hidden">初めての方へ</span></a></li>
+<li id="gnavi_guidance"><a href="http://www.mj-net.jp/spotboard/index.html"><span class="hidden">FX(外国為替)商品案内</span></a></li>
+<li id="gnavi_tool"><a href="http://www.mj-net.jp/fxtool/index.html"><span class="hidden">FXツール</span></a></li>
+<li id="gnavi_support"><a href="http://www.mj-net.jp/support/index.html"><span class="hidden">お客様サポート</span></a></li>
+<li id="gnavi_info"><a href="http://www.mj-net.jp/info/index.html"><span class="hidden">FX(外国為替)関連情報</span></a></li>
+<li id="gnavi_seminar"><a href="http://www.mj-net.jp/seminar/index.html"><span class="hidden">セミナー情報</span></a></li>
+<li id="gnavi_qa"><a href="http://www.mj-net.jp/support/qa/index.html"><span class="hidden">よくある質問</span></a></li>
+<li id="gnavi_camp"><a href="http://www.mj-net.jp/campaign/"><span class="hidden">キャンペーン情報</span></a></li>
+</ul>
+</div><!-- //gnavi_wrapper -->
+	<div class="underline">
+		<p id="headlineframe">
+			<iframe src="/market/news/marquee/" frameborder="0" height="15" scrolling="no" width="655" title="MarketNews">MarketNews</iframe>
+		</p>
+	</div>
+</div>
+<!-- ヘッダーIncludeここまで -->
+
+<div id="left-col">
+
+
+<!-- サイドIncludeここから -->
+
+<div id="account"><a href="/spotboard/account.html"><img src="/common/imgs/btn_account.gif" alt="FX(外国為替)口座開設申込" /></a></div>
+<div id="account_corp"><a href="/spotboard/account_corp.html"><img src="/common/imgs/btn_account_corp.gif" alt="FX(外国為替)口座開設申込 法人の方はこちら" /></a></div>
+<div id="btn_spot"><a href="/support/manual.html#siryou_download"><img src="/common/imgs/btn_spot.gif" alt="資料のダウンロード" /></span></a></div>
+
+<div id="NewLoginWindow">
+<iframe src="https://spotboardpro.mj-net.jp/login-window.jsp" width="180" height="192" scrolling="no" border="0" frameborder="0"></iframe> 
+</div>
+
+<div class="lnavi_other">
+<a href="/beginner/"><img src="/common/imgs/beginner_orenjin.jpg" width="180" height="87" alt="FXのこと、教えて！オレンジン" /></a>
+</div>
+
+<div class="lnavi_other">
+<a href="/spotboard/1000currency.html"><img src="/common/imgs/1000tuka.png" width="180" height="50" alt="これから始める、外国為替　1,000通貨単位取引対応" /></a>
+</div>
+
+<div class="lnavi_other">
+<a href="/spotboard/margin.html"><img src="/common/imgs/shoukokin.jpg" width="180" height="50" alt="証拠金シミュレーション" /></a>
+</div>
+
+<div class="lnavi_other">
+<a href="http://www.ryougae.com" target="_blank"><img src="/common/imgs/banner_exchange.jpg" width="180" height="50" alt="両替.com" /></a>
+</div>
+
+<div id="mobile">
+<a href="https://mobile.spotboard.mj-net.jp/"><img src="/common/imgs/mobile_qr.gif" width="180" height="87" alt="SpotBoard携帯用取引はこちら" /></a>
+</div>
+
+<div id="acdmanu" >
+
+<div id="lnavi">
+<div title="FXなら外国為替取引のMJ" id="1-header" class="accordion_headings header_highlight"><a href="javascript:void(0)"><img src="/common/imgs/lnavi_title_01.png" width="180" height="25" alt="FX・外国為替(外為)商品案内" /></a></div>
+  <div id="1-content">
+	<div class="accordion_child">
+<ul class="lnavi_list">
+<li><a href="http://www.mj-net.jp/spotboard/" title="FX商品案内トップ">FX商品案内トップ</a></li>
+<li><a href="http://www.mj-net.jp/spotboard/trade.html" title="取引概要">FX取引概要</a></li>
+
+<li><a href="/spotboard/spread.html" title="スプレッド一覧">スプレッド一覧</a></li>
+<li><a href="/spotboard/swap.html" title="スワップ一覧・カレンダー">スワップ一覧・カレンダー</a></li>   
+<li><a href="/spotboard/merit/index.html" title="取引システムについて">取引システムについて</a></li>
+<li><a href="/spotboard/margin.html" title="証拠金シミュレーション">証拠金シミュレーション</a></li>
+<li><a href="/spotboard/about_deposit.html" title="追証について">追証について</a></li>
+<li><a href="/spotboard/losscut.html" title="ロスカットについて">ロスカットについて</a></li>
+<li><a href="/spotboard/account_info.html" title="口座情報">口座情報</a></li>
+<li><a href="/spotboard/payment/index.html" title="入出金について">入出金について</a></li>
+<li><a href="/spotboard/chart.html" title="リアルタイム・チャート">リアルタイム・チャート</a></li>
+<li><a href="/spotboard/rate.html" title="リアルタイム・レート">リアルタイム・レート</a></li>
+
+<li><a href="/first/words/a.html" title="為替用語集" target="_blank">為替用語集</a></li>
+<li class="lastnavi"><a href="/spotboard/merit/preservation.html" title="信託保全">信託保全</a></li>
+</ul>
+    </div>
+  </div>
+</div>
+
+<div id="lnavi">
+<div title="FXなら外国為替取引のMJ" id="2-header" class="accordion_headings"><a href="javascript:void(0)"><img src="/common/imgs/lnavi_title_05.png" width="180" height="25" alt="FX(外国為替)ツール" /></a></div>
+  <div id="2-content">
+	<div class="accordion_child">
+<ul>
+<li><a href="/fxtool/">FXツールトップ</a></li>
+<li><a href="/fxtool/spotboard_pro/index.html">FX取引ｼｽﾃﾑSpot Board PRO</a></li>
+<li><a href="/fxtool/spotboard/index.html">FX取引ｼｽﾃﾑSpot Board</a></li>
+<li><a href="/fxtool/i-appli/index.html">iアプリ×MJ</a></li>
+<li><a href="/fxtool/ipad/index.html">iPad×MJ</a></li>
+
+<li><a href="/fxtool/iphone/index.html">iPhone×MJ</a></li>
+<li><a href="/fxtool/android/index.html">Android×MJ</a></li>
+<li><a href="/fxtool/moneylook/index.html">MoneyLook×MJ</a></li>
+<li><a href="/fxtool/widget/index.html">Widget×MJ</a></li>
+<li><a href="/fxtool/rugby/index.html">Rugby×MJ</a></li>
+<li><a href="/fxtool/igooglelogin/index.html">iGoogle×MJログイン</a></li>
+<li><a href="/fxtool/igoogle/index.html">iGoogle×MJレート</a></li>
+<li><a href="/fxtool/igooglecalendar/index.html">iGoogle×MJ経済指標ｶﾚﾝﾀﾞｰ</a></li>
+<li><a href="/fxtool/toolbar/index.html">ツールバー×MJ</a></li>
+<li><a href="/fxtool/igooglebuysell/index.html">iGoogle×MJ売買比率</a></li>
+<li class="lastnavi"><a href="/fxtool/blogparts/index.html">ブログパーツ×MJ</a></li>
+
+
+</ul>
+    </div>
+  </div>
+</div>
+
+<div id="lnavi">
+<div title="FXなら外国為替取引のMJ" id="3-header" class="accordion_headings"><a href="javascript:void(0)"><img src="/common/imgs/lnavi_title_02.png" width="180" height="25" alt="FX・外国為替(外為)お客様サポート" /></a></div>
+  <div id="3-content">
+	<div class="accordion_child">
+<ul>
+<li><a href="/support/" title="お客様サポートトップ">お客様サポートトップ</a></li>
+<li><a href="/support/qa/index.html" title="よくあるご質問">よくあるご質問</a></li>
+<li><a href="https://www.mj-net.jp/ssl/support/change_procedure.html" title="各種変更フォーム">各種変更フォーム</a></li>
+<li><a href="/support/manual.html" title="操作方法・マニュアル">操作方法・マニュアル</a></li>   
+<li class="lastnavi"><a href="/support/tax.html" title="税金について">税金について</a></li>
+</ul>
+    </div>
+  </div>
+</div>
+
+<div id="lnavi">
+<div title="FXなら外国為替取引のMJ" id="4-header" class="accordion_headings"><a href="javascript:void(0)"><img src="/common/imgs/lnavi_title_03.png" width="180" height="25" alt="FX・外国為替(外為)関連情報" /></a></div>
+  <div id="4-content">
+	<div class="accordion_child">
+<ul>
+<li><a href="/info/" title="FX関連情報トップ">FX関連情報トップ</a></li>
+<li><a href="/market/news/" title="為替情報配信サービス">為替情報配信サービス</a></li>
+<li><a href="/market/indicators/" onClick="window.open('/market/indicators/','helpwindow','width=600,height=680,menubar=0,location=0,directories=0,toolbar=0,status=0,resizable=1') ; return false ;">経済指標カレンダー</a></li>
+
+
+<li class="lastnavi"><a href="/info/release/asp.html" title="アフィリエイトについて">アフィリエイトについて</a></li>
+</ul>
+    </div>
+  </div>
+</div>
+
+<div id="lnavi">
+<div title="FXなら外国為替取引のMJ" id="5-header" class="accordion_headings"><a href="javascript:void(0)"><img src="/common/imgs/lnavi_title_07.png" width="180" height="25" alt="セミナー情報" /></a></div>
+  <div id="5-content">
+	<div class="accordion_child">
+<ul>
+<li><a href="/seminar/" title="セミナー情報トップ">セミナー情報トップ</a></li>
+</ul>
+    </div>
+  </div>
+</div>
+
+<div id="lnavi">
+<div title="FXなら外国為替取引のMJ" id="6-header" class="accordion_headings"><a href="javascript:void(0)"><img src="/common/imgs/lnavi_title_06.png" width="180" height="25" alt="よくあるご質問" /></a></div>
+  <div id="6-content">
+	<div class="accordion_child">
+<ul>
+<li><a href="/support/qa/index.html" title="よくあるご質問トップ">よくあるご質問トップ</a></li>
+<li><a href="/support/qa/opening.html" title="口座開設について">口座開設について</a></li>
+<li><a href="/support/qa/payment.html" title="入出金について">入出金について</a></li>
+<li><a href="/support/qa/tradeenviron.html" title="取引環境について">取引環境について</a></li>
+<li><a href="/support/qa/spotboard.html" title="SpotBoardについて">SpotBoardについて</a></li>
+<li><a href="/support/qa/fund.html" title="資金管理・信託保全について">資金管理・信託保全について</a></li>
+<li><a href="/support/qa/risk.html" title="取引リスクについて">取引リスクについて</a></li>
+<li><a href="/support/qa/change.html" title="各種変更手続きについて">各種変更手続きについて</a></li>
+<li class="lastnavi"><a href="/support/qa/report.html" title="報告書・税金について">報告書・税金について</a></li>
+</ul>
+    </div>
+  </div>
+</div>
+
+</div><!-- acdmenu -->
+<!-- サイドIncludeここまで -->
+
+<div class="lnavi_other">
+<a href="/sitepolicy.html#softdl"><img src="images/banner_softdl.gif" width="180" height="50" alt="各種ソフトウェアのダウンロード" /></a>
+</div>
+
+<!--
+<div class="lnavi_other">
+<a href="http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2707134&pid=879413156" target="_blank"><img src="images/banner_sbi.gif" width="180" height="50" alt="住信SBIネット銀行" /></a>
+</div>
+-->
+
+<!--
+<div class="lnavi_other">
+<a href="/m/supergt/"><img src="images/banner_gt.png" width="180" height="50" alt="SUPER GT" /></a>
+</div>
+-->
+
+<div class="lnavi_other">
+<a href="/twitternavi/"><img src="images/banner_twitter.png" width="180" height="100" alt="MJ_FX twitter" /></a>
+</div>
+
+
+<!--
+<a href="http://www.fsa.go.jp/" target="_blank"><img src="common/imgs/title_j.gif" width="130" height="45" alt="金融庁" /></a>
+<a href="http://www.ffaj.or.jp/" target="_blank"><img src="common/imgs/aa.gif" width="175" height="29" alt="金融先物取引業協会" /></a>
+<a href="http://www.ffaj.or.jp/regulation/" target="_blank"><img src="common/imgs/caution_mark_anime.gif" width="180" height="50" alt="FX取引の規制が変わります" /></a>
+-->
+
+<div id="ssl">
+
+</div>
+
+</div><!-- left-col終了 -->
+
+<div id="right-col">
+
+<!--<a href="/spotboard/spread.html"><img src="/images/topbanner_lev_100609.png" width="585" height="70" alt ="スプレッド縮小固定" /></a> -->
+
+<div id="TopBnrContent">
+					<ul id="BnrImage">
+						<li id="BnrImage_1st"> 
+							<img src="images/topbanner_merit.png" alt="MJ4つのメリット" /> 
+						</li> 
+						<li id="BnrImage_2nd"> 
+							<a href="/m/index_xmas2010.html"><img src="images/topbanner_xmas2010.png" alt="X'masキャンペーン" /></a> 
+						</li> 
+						<li id="BnrImage_3nd"> 
+							<a href="/m/index_power01.html"><img src="images/topbanner_power01.png" alt="継続取引キャンペーン" /></a> 
+						</li> 
+						<li id="BnrImage_4nd"> 
+							<a href="/m/index_start12.html"><img src="images/topbanner_start12.png" alt="口座開設キャッシュバックキャンペーン" /></a> 
+						</li> 
+						<li id="BnrImage_5th"> 
+							<a href="/m/index_gbpjpy22.html"><img src="images/topbanner_gbpjpy22.jpg" alt="スプレッドキャンペーン" /></a> 
+						</li> 
+						<!--<li id="BnrImage_5th"> 
+							<a href="/m/index_gbpjpy23.html"><img src="images/topbanner_gbpjpy23.png" alt="ポンド取引高キャンペーン" /></a> 
+						</li> -->
+						<li id="BnrImage_6th"> 
+							<a href="/fxtool/index.html"><img src="images/topbanner_fxtool_iphone_sml.png" alt="モバイル×MJ" /></a> 
+						</li>  
+					</ul>
+					<ul id="BnrNavi">
+						<li class="bnr_1st"><a href="javascript:;">MJ4つのメリット</a></li>
+						<li class="bnr_2nd"><a href="javascript:;">X'masキャンペーン</a></li>
+						<li class="bnr_3rd"><a href="javascript:;">継続取引キャンペーン</a></li>
+						<li class="bnr_4th"><a href="javascript:;">口座開設キャンペーン</a></li>
+						<li class="bnr_5th"><a href="javascript:;">スプレッドキャンペーン</a></li></li>
+						<li class="bnr_6th"><a href="javascript:;">モバイル×MJ</a></li></li>
+					</ul>
+</div><!-- //TopBnrContent -->
+
+<!--
+<div id="merit">
+<div id="merit_01"><a href="spotboard/merit/trade_environ.html" title="MJなら、FX(外国為替)取引の手数料無料！">MJなら、FX(外国為替)取引の手数料無料！</a></div>
+<div id="merit_02"><a href="spotboard/spread.html" title="MJなら、ドル円の場合、スプレッド1銭～">MJなら、ドル円の場合、スプレッド1銭～</a></div>
+<div id="merit_03"><a href="spotboard/function/option.html#commission" title="MJなら、最大レバレッジ400倍！">MJなら、最大レバレッジ400倍！</a></div>
+</div><div class="clear" /></div>
+-->
+
+<!-- レート -->
+<div id="toprate_wrap">
+	<div id="rate_bg">	
+		<div class="data">
+			<span id="DATETIME">----/--/-- --:--:--</span>
+		</div>	
+
+<!-- //RateBlock -->
+		<div id="RateBlock">
+			<div class="RateBox">
+				<p class="TitleBar"><img src="spotboard/images/usd_jpy.gif"><a href="chart/image.php?image=USDJPY-hour-220-180.png" class="highslide" onclick="return hs.expand(this)">USD/JPY</a></p>
+				<div class="RateWrapp">
+					<div class="Bid"><span class="Left" id="USDJPY_BID_LEFT">-</span><span class="Big" id="USDJPY_BID_BIG">-</span><span class="Right" id="USDJPY_BID_RIGHT">-</span></div>
+					<div class="Spread" id="USDJPY_SPREAD">-</div>
+					<div class="Ask"><span class="Left" id="USDJPY_ASK_LEFT">-</span><span class="Big" id="USDJPY_ASK_BIG">-</span><span class="Right" id="USDJPY_ASK_RIGHT">-</span></div>
+					<div class="Low" id="USDJPY_BUY_SWAP">-</div>
+					<div class="High" id="USDJPY_SELL_SWAP">-</div>
+				</div>
+			</div><!-- //RateBox -->
+
+			<div class="RateBox">
+				<p class="TitleBar"><img src="spotboard/images/eur_jpy.gif"><a href="chart/image.php?image=EURJPY-hour-220-180.png" class="highslide" onclick="return hs.expand(this)">EUR/JPY</a></p>
+					<div class="RateWrapp">
+					<div class="Bid"><span class="Left" id="EURJPY_BID_LEFT">-</span><span class="Big" id="EURJPY_BID_BIG">-</span><span class="Right" id="EURJPY_BID_RIGHT">-</span></div>
+					<div class="Spread" id="EURJPY_SPREAD">-</div>
+					<div class="Ask"><span class="Left" id="EURJPY_ASK_LEFT">-</span><span class="Big" id="EURJPY_ASK_BIG">-</span><span class="Right" id="EURJPY_ASK_RIGHT">-</span></div>
+					<div class="Low" id="EURJPY_BUY_SWAP">-</div>
+					<div class="High" id="EURJPY_SELL_SWAP">-</div>
+				</div>
+			</div><!-- //RateBox -->
+
+			<div class="RateBox End">
+				<p class="TitleBar"><img src="spotboard/images/gbp_jpy.gif"><a href="chart/image.php?image=GBPJPY-hour-220-180.png" class="highslide" onclick="return hs.expand(this)">GBP/JPY</a></p>
+				<div class="RateWrapp">
+					<div class="Bid"><span class="Left" id="GBPJPY_BID_LEFT">-</span><span class="Big" id="GBPJPY_BID_BIG">-</span><span class="Right" id="GBPJPY_BID_RIGHT">-</span></div>
+					<div class="Spread" id="GBPJPY_SPREAD">-</div>
+					<div class="Ask"><span class="Left" id="GBPJPY_ASK_LEFT">-</span><span class="Big" id="GBPJPY_ASK_BIG">-</span><span class="Right" id="GBPJPY_ASK_RIGHT">-</span></div>
+					<div class="Low" id="GBPJPY_BUY_SWAP">-</div>
+					<div class="High" id="GBPJPY_SELL_SWAP">-</div>
+				</div>
+			</div><!-- //RateBox -->
+
+			<div class="RateBox">
+				<p class="TitleBar"><img src="spotboard/images/aud_jpy.gif"><a href="chart/image.php?image=AUDJPY-hour-220-180.png" class="highslide" onclick="return hs.expand(this)">AUD/JPY</a></p>
+				<div class="RateWrapp">
+					<div class="Bid"><span class="Left" id="AUDJPY_BID_LEFT">-</span><span class="Big" id="AUDJPY_BID_BIG">-</span><span class="Right" id="AUDJPY_BID_RIGHT">-</span></div>
+					<div class="Spread" id="AUDJPY_SPREAD">-</div>
+					<div class="Ask"><span class="Left" id="AUDJPY_ASK_LEFT">-</span><span class="Big" id="AUDJPY_ASK_BIG">-</span><span class="Right" id="AUDJPY_ASK_RIGHT">-</span></div>
+					<div class="Low" id="AUDJPY_BUY_SWAP">-</div>
+					<div class="High" id="AUDJPY_SELL_SWAP">-</div>
+				</div>
+			</div><!-- //RateBox -->
+
+			<div class="RateBox">
+				<p class="TitleBar"><img src="spotboard/images/nzd_jpy.gif"><a href="chart/image.php?image=NZDJPY-hour-220-180.png" class="highslide" onclick="return hs.expand(this)">NZD/JPY</a></p>
+				<div class="RateWrapp">
+					<div class="Bid"><span class="Left" id="NZDJPY_BID_LEFT">-</span><span class="Big" id="NZDJPY_BID_BIG">-</span><span class="Right" id="NZDJPY_BID_RIGHT">-</span></div>
+					<div class="Spread" id="NZDJPY_SPREAD">-</div>
+					<div class="Ask"><span class="Left" id="NZDJPY_ASK_LEFT">-</span><span class="Big" id="NZDJPY_ASK_BIG">-</span><span class="Right" id="NZDJPY_ASK_RIGHT">-</span></div>
+					<div class="Low" id="NZDJPY_BUY_SWAP">-</div>
+					<div class="High" id="NZDJPY_SELL_SWAP">-</div>
+				</div>
+			</div><!-- //RateBox -->
+
+			<div class="RateBox End">
+				<p class="TitleBar"><img src="spotboard/images/eur_usd.gif"><a href="chart/image.php?image=EURUSD-hour-220-180.png" class="highslide" onclick="return hs.expand(this)">EUR/USD</a></p>
+				<div class="RateWrapp">
+					<div class="Bid"><span class="Left" id="EURUSD_BID_LEFT">-</span><span class="Big" id="EURUSD_BID_BIG">-</span><span class="Right" id="EURUSD_BID_RIGHT">-</span></div>
+					<div class="Spread" id="EURUSD_SPREAD">-</div>
+					<div class="Ask"><span class="Left" id="EURUSD_ASK_LEFT">-</span><span class="Big" id="EURUSD_ASK_BIG">-</span><span class="Right" id="EURUSD_ASK_RIGHT">-</span></div>
+					<div class="Low" id="EURUSD_BUY_SWAP">-</div>
+					<div class="High" id="EURUSD_SELL_SWAP">-</div>
+				</div>
+			</div><!-- //RateBox -->
+		</div><!-- //RateBlock -->
+	</div> 
+	<p class="rate_list"><img width="6" height="8" src="../common/imgs/list_triangle.gif">
+	<a target="_parent" href="/spotboard/rate.html">全通貨をみる</a>
+</div><!-- レート終了 -->
+
+<!--<div id="banner">
+<a href="/m/bmw_sauber/"><img src="images/banner_bmw_sauber_l.jpg" width="585" height="87" alt="Official Partner of the BMW Sauber F1 Team" /></a>
+</div>-->
+
+<div id="news">
+<iframe src="/news/cache_cms_minitop.html" width="585" height="338" frameborder="0" scrolling="no"></iframe>
+
+</div><!-- news終了 -->
+
+<div class="TopMarketNews">
+<h3><a href="/market/news/"><img src="images/maintitle_marketnews.png" width="585" height="25" alt ="マーケット情報" /></a></h3>
+<div class="TopMarketNewsWrapp">
+<p class="Lead">MJ会員様に為替情報を無料でご覧いただけます。</p><p class="Link"><img src="common/imgs/list_triangle.gif" height="8" width="6">&nbsp;<a href="/market/news/">一覧はこちら</a></p>
+<!-- 為替情報配信サービスIncludeここから -->
+<dl>
+    <dt>[12/29 16:38]</dt>
+    <dd><a href="/market/news/id/index/20101229119/">ドル／韓国ウォン（KRW）の短期・中期テクニカルポイント       </a></dd>
+    <dt>[12/29 16:35]</dt>
+    <dd><a href="/market/news/id/index/GI20101229109/">ユーロドル、上げ幅拡大　一時1.3158ドルまで</a></dd>
+    <dt>[12/29 16:28]</dt>
+    <dd><a href="/market/news/id/index/GI20101229108/">ポンドドル、上値が重い　1.5385-90ドルで推移</a></dd>
+    <dt>[12/29 16:27]</dt>
+    <dd><a href="/market/news/id/index/20101229118/">円債サマリー（29日）＝反落、下値では押し目買いが入る        </a></dd>
+    <dt>[12/29 16:25]</dt>
+    <dd><a href="/market/news/id/index/GI20101229107/">（ランド円）ピボット・サポート(1)12.273に到達</a></dd>
+</dl>
+
+<!-- 為替情報配信サービスIncludeここまで -->
+</div>
+</div>
+
+<div class="TopMarketNews">
+<h3><img src="images/maintitle_indicators.png" width="585" height="25" alt ="経済指標カレンダー" /></h3>
+<div class="TopMarketNewsWrapp">
+<p class="Lead">本日の経済指標はこちらをご覧ください。</p><p class="Link"><img src="common/imgs/list_triangle.gif" height="8" width="6">&nbsp;<a href="/market/indicators/" onclick="window.open('/market/indicators/','helpwindow','width=600,height=680,menubar=0,location=0,directories=0,toolbar=0,status=0,resizable=1') ; return false ;">一覧はこちら</a></p>
+<!-- 為替情報配信サービスIncludeここから -->
+<iframe src="/market/indicators/indicators_frame/?pageoff=1&type=home" name="topics" marginwidth="0" marginheight="0" class="t11" border="0" framespacing="0" frameborder="NO" height="300" scrolling="AUTO" width="580">この部分はIFRAME対応のブラウザで見てください</iframe>
+<!-- 為替情報配信サービスIncludeここまで -->
+</div>
+</div>
+
+</div><!-- right-col終了 -->
+
+<!-- フッターIncludeここから -->
+
+<div id="footer">
+<div id="pagetop">
+<a href="#top"><img src="/common/imgs/pagetop.gif" width="19" height="19" alt="ページのトップへ" align="top" />&nbsp;ページのトップへ</a>
+</div>
+
+
+<div id="quick_list">
+<ul>
+<li id="quick_1"><a href="/spotboard/payment/quick.html"><img src="common/imgs/quick_img_ufj.gif" width="148" height="37" alt="三菱東京UFJ銀行" /></a></li>
+<li id="quick_2"><a href="/spotboard/payment/quick.html"><img src="common/imgs/quick_img_miz.gif" width="64" height="37" alt="みずほ銀行" /></a></li>
+<li id="quick_3"><a href="/spotboard/payment/quick.html"><img src="common/imgs/quick_img_mitsui.gif" width="103" height="37" alt="三井住友銀行" /></a></li>
+<li id="quick_4"><a href="/spotboard/payment/quick.html"><img src="common/imgs/quick_img_jpn.gif" width="113" height="37" alt="ジャパンネット銀行" /></a></li>
+<li id="quick_5"><a href="/spotboard/payment/quick.html"><img src="common/imgs/quick_img_rakuten.gif" width="50" height="37" alt="楽天銀行" /></a></li>
+<li id="quick_6"><a href="/spotboard/payment/quick.html"><img src="common/imgs/quick_img_sbi.gif" width="86" height="37" alt="住信SBIネット銀行" /></a></li>
+<li id="quick_7"><a href="/spotboard/payment/quick.html"><img src="common/imgs/quick_img_yu.gif" width="125" height="37" alt="ゆうちょ銀行" /></a></li>
+</ul>
+</div>
+
+<div id="attention_top">
+<p class="attention_banner01"><a href="http://www.fsa.go.jp/" target="_blank"><img src="/common/imgs/title_j.gif" width="130" height="45" alt="金融庁" /></a></p>
+<p class="attention_banner02"><a href="http://www.ffaj.or.jp/" target="_blank"><img src="/common/imgs/aa.gif" width="175" height="29" alt="金融先物取引業協会" /></a></p>
+<p class="attention_banner03"><a href="http://www.finmac.or.jp" target="_blank"><img src="/common/imgs/kinsho.gif" width="115" height="56" alt="証券・金融商品あっせん相談センター" /></a></p>
+<p class="attention_banner04"><a href="http://www.ffaj.or.jp/regulation/" target="_blank"><img src="/common/imgs/caution_mark_anime.gif" width="180" height="50" alt="FX取引の規制が変わります" /></a></p>
+
+	<div id="ssl_top">
+	<form action="https://www.login.secomtrust.net/customer/customer/pfw/CertificationPage.do" name="CertificationPageForm" method="post" target="_blank">
+
+ <input type="image" border="0" name="Sticker" src="/common/imgs/B0524910_s_.gif" alt="クリックして証明書の内容をご確認ください。" oncontextmenu="return false;" />
+
+ <input type="hidden" name="Req_ID" value="5257088744" />
+</form>
+	</div>
+
+</div><!-- //attention_top -->
+
+<p id="attention">
+株式会社MJ　金融商品取引業者　登録番号：東海財務局長(金商)第24号　社団法人金融先物取引業協会 会員番号：1532<br />
+●1万通貨単位取引の場合には、取引手数料は無料です。1,000通貨単位取引の場合には、1通貨あたり片道3銭の取引手数料が発生します。
+●初回取引時の最低預け入れ額は5万円です。注文の際に必要となる証拠金は、各通貨ペアとも取引金額に対して、個人口座は最低2％、法人口座は最低1％です。
+●ＦＸ取引は元本や利益が保証されたものではなく、各国の金融政策、為替変動等により、損失を被る可能性があります。また、レバレッジ効果により預託証拠金額以上のお取引が可能なため、相場が予想に反した場合には大きな損失となり、その損失額は預託証拠金の額を上回るおそれがあります。
+●売付価格と買付価格には価格差（スプレッド）があります。天変地変やテロ等の不測の事態、指標発表等により、スプレッドが拡大する場合があります。
+●お客様が注文時に指定したレートと実際に約定するレートとに相違(スリッページ)が生じる場合があり、また、経済指標の発表などの際に、お客様からの注文が殺到することにより、注文が約定しづらくなる、あるいは約定しない場合があります。
+●ポジションの保有によりスワップポイントの受払が発生しますが、通貨ペア対象国の金利動向により受払が逆転、もしくは売り、買い共に支払となる場合があります。
+●お取引に当たっては、当社「取引約款・規程集」並びに「取引マニュアル」をよくお読みいただき、商品内容・リスク等を十分にご理解いただき、お客様の判断にてお取引していただきますようお願いいたします。
+</p>
+<div id="footernavi">
+|　<a href="http://www.mj-net.jp/">外為FXのMJトップページへ</a>　|　<a href="http://www.mj-net.jp/sitepolicy.html">サイトポリシー</a>　|　<a href="http://www.mj-net.jp/privacypolicy.html">プライバシーポリシー</a>　|　<a href="http://www.mj-net.jp/investment.html">投資勧誘方針</a>　|　<a href="http://www.mj-net.jp/risk.html">リスクについて</a>　|
+<p><strong>株式会社ＭＪ</strong>　金融商品取引業者 登録番号：東海財務局長（金商）第24号 / 加入協会：金融先物取引業協会（会員番号1532）</p>
+</div>
+<p id="copyright">このサイト内の無断転写・転載を固く禁じます。Copyright &copy; 2004 - <script type="text/javascript">myDate = new Date();myYear = myDate.getFullYear();document.write(myYear);</script> MJ Co.,Ltd. All Rights Reserved.</p>
+</div><!-- footer終了 -->
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-2900116-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+
+<!-- クリック解析 一時設置 -->
+<script src="http://f1.nakanohito.jp/lit/index.js" type="text/javascript" charset="utf-8"></script>
+<script type="text/javascript">try { var lb = new Vesicomyid.Bivalves("111339"); lb.init(); } catch(err) {} </script>
+
+<!-- フッターIncludeここまで -->
+
+</div><!-- wrapper終了 -->
+
+<!-- Analytics Include start-->
+
+<!-- Analytics Include end-->
+
+<script type="text/javascript">
+	Element.cleanWhitespace('content');
+	init();
+</script>
+
+<script type="text/javascript">
+<!--
+var banner = new RotateBanner({
+	"link_id" : "banner_top_link",
+	"img_id"  : "banner_top_img",
+	"banner" : [
+	{
+		"link"    : "/m/index_swap05.html",
+		"img"     : "images/topbanner_swap05.png",
+		"alt"     : "AUD/JPYスワップキャンペーン",
+		"timeout" : 5
+	},
+	{
+		"link"    : "m/index_rugby.html",
+		"img"     : "images/topbanner_rugby.png",
+		"alt"     : "7万口座突破記念キャンペーン",
+		"timeout" : 5
+	},
+	{
+		"link"    : "/m/index_start06.html",
+		"img"     : "images/banner_kouza.jpg",
+		"alt"     : "口座開設キャンペーン",
+		"timeout" : 5
+	},
+	{
+		"link"    : "m/index_wininvest.html",
+		"img"     : "images/topbanner_seminar_tieup.png",
+		"alt"     : "WJ×MJ 特別タイアップキャンペーン",
+		"timeout" : 5
+	},
+	{
+		"link"    : "/fxtool/index.html",
+		"img"     : "images/topbanner_fxtool_iphone.jpg",
+		"alt"     : "FXツール",
+		"timeout" : 5
+	}
+	]
+});
+//-->
+</script>
+
+</body></html>

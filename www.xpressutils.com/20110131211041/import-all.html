@@ -1,0 +1,784 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+<meta http-equiv="Content-Language" content="en" />
+<meta name="author" content="XpressUtils.com" />
+<meta name="description" content="Helping Identity Management professionals to improve their day-to-day productivity, work better and faster with Xpress - The business process language for Sun IDM. Use utilities like Java2Xpress, Articles / Forum, Import-All, Task-Validator, Xpress-Bugs, Config-Editor and more" />
+<meta name="keywords" content="Import-All - Import multiple files into IDM Lighthouse Ajax Form SortingTable lh console Resource Reconcile SubProcess java rule calling Activesync XpressUtils SPML" />
+
+<title>
+	
+			XpressUtils - Import-All - Import multiple files into IDM</title>
+
+<link rel="stylesheet" type="text/css" href="css/styles.css" />
+<link rel="stylesheet" type="text/css" href="css/round_tables.css" />
+
+<!-- javascript for typing-text -->
+<script type="text/javascript" src="js/typing_text/typing_text.js"></script>
+<script type="text/javascript" src="js/typing_text/typing_text_init.js"></script>
+
+<!-- javascript for ajax calls -->
+<script type="text/javascript" src="js/ajax/ajax_core.js"></script>
+
+<!-- javascript for ajax calls related to comments, polls -->
+<script type="text/javascript" src="js/comments/comments.js"></script>
+<script type="text/javascript" src="js/polls/polls.js"></script>
+
+<!-- stylesheets and javascript for modal messages -->
+<link rel="stylesheet" href="css/modal-message/modal-message.css" type="text/css" />
+<script type="text/javascript" src="js/modal-message/ajax.js"></script>
+<script type="text/javascript" src="js/modal-message/modal-message.js"></script>
+<script type="text/javascript" src="js/modal-message/ajax-dynamic-content.js"></script>
+<script type="text/javascript" src="js/modal-message/modal_message_init.js"></script>
+
+<!-- stylesheets and javascript for lightbox (image viewer) -->
+<script type="text/javascript" src="js/lightbox/prototype.js"></script>
+<script type="text/javascript" src="js/lightbox/scriptaculous.js?load=effects"></script>
+<script type="text/javascript" src="js/lightbox/lightbox.js"></script>
+<link rel="stylesheet" href="css/lightbox/lightbox.css" type="text/css" media="screen" />
+
+<!-- javascript for miscellaneous use -->
+<script type="text/javascript" src="js/misc/misc.js"></script>
+<script type="text/javascript" src="js/misc/round_tables.js"></script>
+
+</head>
+
+
+<body> <table align="center" border="0" cellpadding="0" cellspacing="0">
+
+	<tr style="background-color:#CCCCCC;">
+	<td width="30" style="background-image:url('/images/common/header-left-outer.jpg'); background-repeat:no-repeat;">&nbsp;</td>
+	<td width="12" style="background-image:url('/images/common/header-left-inner.jpg'); background-repeat:no-repeat;">&nbsp;</td>
+	<td width="916" height="127" style="background-image:url('/images/common/header-center.jpg');">
+		<table width="100%" height="127" border="0" cellspacing="0" cellpadding="0">
+			<tr>
+				<td width="100%">
+					<a href="/"><img src="/images/xpressutils-logo.jpg" style="position:relative; left:-2px; top:39px;" alt="XpressUtils - Helping Sun Identity Management Professionals" /></a>
+				</td>
+
+				</tr>
+		</table>
+	</td>
+	<td width="11" style="background-image:url('/images/common/header-right-inner.jpg'); background-repeat:no-repeat;">&nbsp;</td>
+	<td width="30" style="background-image:url('/images/common/header-right-outer.jpg'); background-repeat:no-repeat;">&nbsp;</td>
+</tr>
+<!-- Body -->
+	<tr>
+		<td width="30" style="background-image: url('/images/common/content-left.jpg');">&nbsp;</td>
+		<td colspan="3">
+			<table border="0" width="940" cellpadding="0" cellspacing="0" style="background: #FFFFFF;">
+
+				<!-- Top Menu -->
+				<tr>
+					<td colspan="2">
+						<!-- Top Menu -->
+<div id="top-menu">
+<ul>
+	<li id="current" ><a href="/">Home</a></li>
+	<li  ><a href="/services.html">Services</a></li>
+	<li  ><a href="/help.html">Help</a></li>
+	<li  ><a href="/about-us.html">About us</a></li>
+</ul>
+</div>
+</td>
+				</tr>
+
+				<tr>
+					<!-- Side bar -->
+					<td>
+						<table width="200">
+							<!-- Utilities -->
+<tr>
+	<td class="heading_bar">Utilities</td>
+</tr>
+<tr>
+	<td class="left-box">
+		<ul class="sidemenu">
+			<li >
+				<a href="/java2xpress.html">Java2Xpress</a>
+			</li>
+			<li class="current">
+				<a href="/import-all.html">Import-All</a>
+			</li>
+			<li >
+				<a href="/task-validator.html">Task-Validator</a>
+			</li>
+			<li >
+				<a href="/xpress-bugs.html">Xpress Bugs</a>
+			</li>
+			<li >
+				<a href="/config-editor.html">Config-Editor</a>
+			</li>
+			<li >
+				<a href="/rule-tester.html">Rule-Tester</a>
+			</li>
+			<li >
+				<table width="100%" cellpadding="0" cellspacing="0">
+					<tr>
+						<td>
+							<a href="/handy-tools.html">Handy Tools</a>
+						</td>
+						<td align="right" style="color:red; font-weight:bold;">
+							<label title="RegExp-Test, now with hints on test-failures!">-- Updated!</label>
+						</td>
+					</tr>
+				</table>
+			</li>
+		</ul>
+	</td>
+</tr>
+<!-- Other Interests -->
+<tr>
+	<td class="heading_bar">Tech Talk</td>
+</tr>
+<tr>
+	<td class="left-box">
+		<ul class="sidemenu">
+			<li >
+				<a href="/articles.html">Articles / Forum</a>
+			</li>
+			<li >
+				<a href="/news.html">IDM News</a>
+			</li>
+			<li >
+				<a href="/tutorials.html">Video Tutorials</a>
+			</li>
+			</ul>
+	</td>
+</tr>
+<!-- Tip of the day -->
+<tr>
+	<td class="heading_bar">Tip of the day</td>
+</tr>
+<tr>
+	<td class="left-box">
+		Conditions in the &lt;Disable&gt; tag of a UserForm may be converted to an &#034;Enable&#034; condition by using &lt;not&gt;. This may be found easier to write logic and control the visibility of form elements.<font class="fine_print"><br/><br/></font>
+	</td>
+</tr>
+<!-- Current Poll -->
+	<tr>
+		<td class="heading_bar">
+			
+					Current Poll
+				</td>
+	</tr>
+	<tr>
+		<td class="left-box">
+			Is your organization willing/planning to move to <a href="http://blogs.oracle.com/idtone/2009/06/role_of_identity_management_in_1.html" target="_blank">Identity Management in the cloud</a>?<br/><br/>
+			
+			<table width="100%" cellpadding="0" cellspacing="0">
+			<tr>
+					<td><input type="radio" value="1" name="poll_10" /></td>
+					<td>We have already moved</td>
+				</tr>
+			<tr>
+					<td><input type="radio" value="2" name="poll_10" /></td>
+					<td>Yes, we are planning to</td>
+				</tr>
+			<tr>
+					<td><input type="radio" value="3" name="poll_10" /></td>
+					<td>May be, after a ROI analysis</td>
+				</tr>
+			<tr>
+					<td><input type="radio" value="4" name="poll_10" /></td>
+					<td>Certainly not!</td>
+				</tr>
+			<tr>
+					<td><input type="radio" value="5" name="poll_10" /></td>
+					<td>We are not yet sure</td>
+				</tr>
+			</table>
+
+			
+			<p>
+				Comments:
+				<br/><input type="text" id="pollComment_10" name="pollComment_10" size="25" maxlength="200" />
+			</p>
+			<div id="div_process_pollResponse_response_10">
+				<input type="button" id="cmd_submit_pollResponse" name="cmd_submit_pollResponse" value="Submit" onclick="javascript: processPollResponse_SendRequest('Submit', 10, getRadioValue(document.getElementsByName('poll_10')), document.getElementById('pollComment_10').value, 'TWjd2R37kfNKuahuOt9wymZQuLh88Q==');" />
+			</div>
+		</td>
+	</tr>
+	
+	<tr>
+		<td>
+			<a href="polls.html"><font class="tooltip_box">View previous poll results</font></a>
+		</td>
+	</tr>
+
+<!-- Ads -->
+<tr><td>
+		<hr width="100%" />
+	</td></tr>
+	<tr><td>
+			<script type="text/javascript"><!--
+google_ad_client = "pub-4899471174423374";
+/* 120x600, created 7/19/08 */
+google_ad_slot = "5699932101";
+google_ad_width = 120;
+google_ad_height = 600;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td></tr>
+	<tr><td>
+			<script type="text/javascript"><!--
+google_ad_client = "pub-4899471174423374";
+/* 120x600, created 10/8/08 */
+google_ad_slot = "1633218982";
+google_ad_width = 120;
+google_ad_height = 600;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td></tr>
+	</table>
+					</td>
+
+					
+					<!-- Content -->
+					<td>
+						<table border="0" width="100%" cellpadding="0" cellspacing="0">
+			
+							<tr>
+									<td>
+										<span class="adbriteinline"> <table>
+
+	<tr>
+		<td>
+			<table border="0" cellspacing="2" cellpadding="2" width="100%">
+				<tr>
+					<td valign="top">
+						<h3>Import-All - Import multiple files into IDM</h3>
+						<ul>
+		<li>Are you a developer in Xpress?</li>
+		<li>Do you occassionally need to import IDM exchange files through the web administrative 
+		interface into the waveset repository?</li>
+		<li>Do you find single-file upload monotonous, if there are multiple files to be imported?</li>
+		<li>Ever wished there was a way to upload and import multiple xml files at once into the repository?</li>
+	</ul>
+<table valign="bottom">
+						<tr>
+							<td>
+								If you answer "yes" to any of the above questions, you would certainly find Import-All fun to work with.
+							</td>
+							<td valign="bottom" width="160">
+								<a href="javascript:void(0);" class="no_underline" title="Download Import-All" 
+									onclick="javascript: downloadDialogWithDetails('import-all-download.html', 'Import-All', 0, 0, 0);">
+									<img src="images/misc/download.jpg" alt="Download Import-All" />
+									&nbsp;<b>Download now!</b>
+								</a>
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+	
+	<tr>
+		<td>
+			<hr width="100%" align="left" />
+		</td>
+	</tr>
+
+	<tr>
+		<td>
+			<table width="100%" border="0" cellspacing="2" cellpadding="2">
+				<tr>
+					<td valign="top">
+						Import-All is a plugin to your current IDM deployment that allows selection and import of 
+						multiple IDM exchange files <br/>with only a couple of clicks!
+					</td>
+					<td width="40" class="small_print" align="right">
+						<a href="/help-import-all.html" title="FAQ's">
+							<img src="/images/common/faq.jpg" alt="FAQ's" title="FAQ's" />
+							<br/>FAQ's
+						</a>
+					</td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<table width="100%" border="0" cellspacing="2" cellpadding="2">
+						<tr>
+							<td>
+								<b>Why use Import-All?</b>
+								<ul>
+									<li>You get the ability to import any number of xml files with only a few clicks</li>
+									<li>Import-All uses standard IDM import code available through the public API's provided within the IDM package.</li>
+									<li>An easy interface provides a prompt color-coded feedback after each file-import</li>
+									<li>Import errors (due to xml grammar invalidations) are highlighted in red</li>
+									<li>You can cancel file-import at any time</li>
+									<li>Above all, it's free to download and use!</li>
+									<li>The setup is simple! Check out the <a href="#import_all_instructions">instructions</a> below.</li>
+								</ul>
+							</td>
+							<td align="center">
+								<a href="images/import_all/import_all-large.png" rel="lightbox[import-all]" style="float:right" target="_blank" title="Import-All">
+									<img src="images/import_all/import_all-medium.jpg" alt="Import-All"/>
+								</a>
+								<br/>
+								<a href="images/import_all/import_all-large.png" rel="lightbox[import-all]" target="_blank" title="Import-All">
+									<img src="images/common/zoom.jpg" alt="zoom" /> A larger screenshot
+								</a>
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<br/>
+						If you have any comments or feedback, please use the form <a href="#submit_comment">below</a> or feel free to contact us <a href="/contact-us.html">here</a>.
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+	<tr>
+		<td>
+			<br/>
+			<b>Requirements:</b>
+			<ul>
+				<li>Sun Identity Manager version 5.0 or higher</li>
+				<li>Abobe Flash version 9 or above. (If you do not have it installed yet, click <a href="http://www.adobe.com/go/getflash/">here</a> to download)</li>
+			</ul>
+		</td>
+	</tr>
+	
+	<tr>
+		<td>
+			<table border="0" cellspacing="2" cellpadding="2">
+				<tr>
+					<td valign="top">
+						<a name="import_all_instructions"></a>
+
+						<b>Instructions:</b>
+						<table>
+							<tr>
+								<td>
+									<ul>
+										<li>Click <a href="javascript:void(0);" onclick="javascript:downloadDialogWithDetails('import-all-download.html', 'Import-All', 0, 0, 0);">here</a> to download the zip file. It contains 2 jsp's and 1 flash file.</li>
+										<li>Extract the files into the "configure" directory of your IDM installation directory</li>
+										<li>Modify the file: <font class="source_code">configure/fileimport.jsp</font> to always redirect to the new file: fileimport_multiple.jsp
+											<br/>
+											Add the following lines below the file-description and copyright comments (see image on right):
+											<br/>
+											<p class="source_code">
+											&lt;%<br/>
+											&nbsp;&nbsp;  if (true) {<br/>
+											&nbsp;&nbsp;&nbsp;&nbsp;	response.sendRedirect("fileimport_multiple.jsp");<br/>
+											&nbsp;&nbsp;&nbsp;&nbsp;	return;<br/>
+											&nbsp;&nbsp;  }<br/>
+											%&gt;<br/>
+											</p>
+										</li>
+										<li>You are ready to go!</li>
+									</ul>
+								</td>
+								<td>
+									<a href="images/import_all/fileimport-page-redirection-large.png" target="_blank" style="float: right;" rel="lightbox[import-all]" title="Import-All - Page redirection">
+										<img src="images/import_all/fileimport-page-redirection-medium.gif" alt="Import-All - Page redirection" style="float: right;" />
+									</a>
+								</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+	
+	<tr>
+		<td>
+			<table border="0" width="90%">
+				<tr>
+					<td>
+						<b>Technical yada yada:</b>
+						<br/>
+						There might be some questions making rounds in techie minds, so here's the discussion 
+						on why this tool was developed the way it was:
+						<ul>
+							<li>
+								Why Flash?<br/>
+								Traditionally, the HTML form element 
+								<font class="source_code">&lt;input type="file"&gt;</font> has been able to provide the 
+								functionality of browsing and selecting only one file at a time. All browsers support this
+								behavior, which is the reason why IDM offers it too. We are left with 2 options then:
+								<ol>
+									<li>A Java applet component that allows browsing the filesystem. The limitation is that 
+									Java applets need to be signed in order to do so which involves modifying the web.xml 
+									for the IDM application.. too much intrusive work!</li>
+									<li> A Flex component that allows browsing and selecting multiple files. The setup is simple, 
+									interface is good and it is popular, thus increasing the chances of most of us already having 
+									the flash plugin installed into our browsers.</li>
+								</ol>
+							</li>
+							<li>
+								The one technical hiccup experienced while creating this component was the sharing of session 
+								between the IDM admin pages and the flex component at runtime. 
+								This challenge has been overcome by passing the session token in the URL 
+								(read <a href="http://kb.adobe.com/selfservice/viewContent.do?externalId=1c6b723" target="_blank">here</a> 
+								for more info).
+							</li>
+							<li>
+								<b>Note: </b>The file <font class="source_code">configure/fileimport.jsp</font>
+								is not supplied as part of the download here to avoid any license-agreement and code-infringement issues with Sun Microsystems.
+								All jsp code supplied with this utility is developed completely using the public API's provided in the Sun IDM
+								package.
+							</li>
+						</ul>
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+</table>
+</span>
+									</td>
+								</tr>
+							<tr>
+								<td>
+									<hr width="100%" align="left" />
+									<script type="text/javascript"><!--
+google_ad_client = "pub-4899471174423374";
+/* 728x90, created 4/8/09 */
+google_ad_slot = "7862058067";
+google_ad_width = 728;
+google_ad_height = 90;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td>
+							</tr>
+							<!-- Comments section -->
+								<tr>
+									<td>
+										<table border="0" width="100%" cellpadding="2" cellspacing="2">
+
+	<tr>
+		<td>
+			<hr width="100%" align="left" />
+			<img src="/images/comments/feedback-medium.jpg" alt="Feedback" style="float: right;"/>
+	<h3>Feedback / Comments:</h3>
+	
+	We value comments from XpressUtils users!
+	We strive to make this site better for you each day, so all constructive comments are appreciated. 
+	<br/>
+	Please feel free to <a href="#submit_comment">send us your feedback</a>!
+	<br/>
+</td>
+	</tr>
+
+	<!-- Existing comments -->
+	<tr>
+			<td>&nbsp;</td>
+		</tr>
+
+		<!-- Display Comments -->
+		<tr>
+			<td>
+				<table border="0" width="100%">
+					<tr><td>
+						<div id="div_comments_display"><table border="1" width="100%" cellpadding="0" cellspacing="0" style="border-color: #EEEEEE;">
+<tr>
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Chandrabhushan Singh</b></td>
+				<td class="small_print" align="right">Jan 05,  06:54 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					Thanks,its really a good tutorial of express.</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Hemant</b></td>
+				<td class="small_print" align="right">Dec 23,  08:57 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					use code below to sort list
+
+<script>
+	importPackage(Packages.java.util);
+	importPackage(Package<span id="div_display_full_comment_112" style="display:none">s.java.lang);
+	var list = new ArrayList();
+	list.add("z");
+	list.add("a");
+	list.add("C");
+	list.add("A");
+	list.add("d");
+	list.add("B");
+	list.add("b");
+	Collections.sort(list, java.lang.String.CASE_INSENSITIVE_ORDER);
+	print("1......"+list);
+  </script></span>
+						<a id="a_display_full_comment_112" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_112').style.display='inline'; document.getElementById('a_display_full_comment_112').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	<tr>
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>gaurav</b></td>
+				<td class="small_print" align="right">Dec 03,  05:43 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					This has definately helped me in my project work.</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Carlos Carney</b></td>
+				<td class="small_print" align="right">Nov 26,  07:23 PM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					We offer quality Search Engine Optimization / SEO Services and Internet Marketing Solutions. Our ded<span id="div_display_full_comment_110" style="display:none">icated team of SEO Professionals ensures Top 10 search engine rankings. Our SEO Processes are designed in view of the SEO guidelines, and white hat SEO techniques are strictly followed to ensure that our clients from world over get the best SEO services. Please reply to this email so we can send you</span>
+						<a id="a_display_full_comment_110" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_110').style.display='inline'; document.getElementById('a_display_full_comment_110').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	<tr>
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Praveen</b></td>
+				<td class="small_print" align="right">Nov 24,  02:46 PM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					I am trying to create a role via workflow.  Very similar to what is defined above.  I am having prob<span id="div_display_full_comment_109" style="display:none">lems assigning the RoleAttribute to the Role object.  Specifically, The RoleAttribute object is created, the attribute, value, and Resource are set but I am not able to set the attributeRequirement.  I have tried several ways. The attributeRequirment is a Static inner class of RoleAttribute and defi</span>
+						<a id="a_display_full_comment_109" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_109').style.display='inline'; document.getElementById('a_display_full_comment_109').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>jogidas purnalia</b></td>
+				<td class="small_print" align="right">Nov 19,  12:59 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					no</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	<tr>
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Senthil</b></td>
+				<td class="small_print" align="right">Oct 11,  07:10 PM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					I need to add the AdminRole to a user. I am checking out a User using the account ID and creating th<span id="div_display_full_comment_107" style="display:none">e objectRef for the AdminRole and add to the view. But I am not seeing the AdminRole for the user.
+Here is the code.
+<invoke name='addMemberObjectGroup'>
+                                <ref>currentuser.accounts[Lighthouse].adminRoles</ref>
+                                <ref>addRoleObjRef</ref>
+  </span>
+						<a id="a_display_full_comment_107" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_107').style.display='inline'; document.getElementById('a_display_full_comment_107').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Recon Issue</b></td>
+				<td class="small_print" align="right">Oct 06,  03:49 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					whenever i do full/incremental reconciliation in SUN IdM 8.1, i am getting all the users under the s<span id="div_display_full_comment_106" style="display:none">ituation DELETED. When i checked the trace, the values are properly fetching from Target system. Did anyone face same issue. If so pls suggest me how to solve it.
+
+regards,
+Dinesh
+</span>
+						<a id="a_display_full_comment_106" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_106').style.display='inline'; document.getElementById('a_display_full_comment_106').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	<tr>
+	<td class="row_even" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>jagadishm</b></td>
+				<td class="small_print" align="right">Sep 29,  07:01 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					what is the applicability of this in academics?</td>
+			</tr>
+		</table>
+	</td>
+
+	<td class="row_odd" width="50%">
+		<table width="100%">
+			<tr>
+				<td class="small_print">From: <b>Patricia Elaine</b></td>
+				<td class="small_print" align="right">Sep 29,  05:40 AM</td>
+			</tr>
+			<tr>
+				<td class="small_print" colspan="2"><img src="images/comments/comment-small.gif" alt="Comment" />
+					Video Promotion is what Search Engine Optimization was a few years ago. In fact according to eMarket<span id="div_display_full_comment_104" style="display:none">er it is 52% easier to get a first page ranking through video than via any other optimization strategy?
+We are the leaders in Video Optimizatin and can help you with all aspects of your Video Promotion needs, from production to promotion.
+Please reply to this email and we will be happy to send you m</span>
+						<a id="a_display_full_comment_104" href="javascript:void(0);" onclick="document.getElementById('div_display_full_comment_104').style.display='inline'; document.getElementById('a_display_full_comment_104').style.display='none';">...</a>
+					</td>
+			</tr>
+		</table>
+	</td>
+
+	</tr>
+	</table>
+
+<table width="100%">
+		<tr>
+			<td colspan="2" align="right">
+				<a href="/all-comments.html">View all  comments >></a>
+			</td>
+		</tr>
+	</table>
+</div>
+					</td></tr>
+				</table>
+			</td>
+		</tr>
+	<!-- New Comments -->
+	<tr>
+		<td>
+			<!-- New Comments -->
+	<a name="submit_comment"></a>
+	<h3>Submit a comment:</h3>
+
+	<table border="0">
+	<tr>
+	<td>
+		<form id="formComment" name="formComment" action="submit-comment.html">
+		<table cellpadding="4">
+			<tr>
+				<td>Name:</td>
+				<td><input type="text" id="comment_name" name="comment_name" size="40" maxlength="60" /><img src="images/comments/required.gif" alt="required" /></td>
+			</tr>
+			<tr>
+				<td>E-mail:</td>
+				<td><input type="text" id="comment_email" name="comment_email" size="40" maxlength="60" /><img src="images/comments/required.gif" alt="required" /></td>
+			</tr>
+			<tr>
+				<td>Comments:</td>
+				<td><textarea id="comment_text" name="comment_text" rows="5" cols="35"></textarea><img src="images/comments/required.gif" alt="required" /></td>
+			</tr>
+			<tr>
+				<td>
+					<input type="hidden" id="commentProcessStatus" name="commentProcessStatus" value="0" />
+					<a href="javascript:void(0);" onclick="javascript:submitComment_SendRequest(formComment.comment_name, formComment.comment_email, formComment.comment_text);">
+					<img src="images/comments/submit_button.png" alt="Submit Comments" /></a>
+				</td>
+				<td>
+					<span id="div_submit_comments_response"></span>	
+				</td>
+			</tr>
+		</table>
+		</form>
+	</td>
+
+	<td valign="top" width="300">
+		<table id="table_comments_hint" style="background: #FFFF99">
+			<tr>
+				<td class="small_print">
+					<b>Tip: </b>If you have a question related to programming in Xpress 
+					or some functionality in IDM, please post it as a new article in the 
+					<a href="articles.html">Articles</a> section. 
+					<br/><br/>It's quick, easy and does not require you to sign-up too! 
+				</td>
+			</tr>
+		</table>
+		<script type="text/javascript">
+			<!--
+			roundTable("table_comments_hint", "100%");
+			-->
+		</script>
+	</td>
+	</tr>
+	</table>
+	</td>
+	</tr>
+	
+</table>
+</td>
+								</tr>
+							</table>
+					</td>
+
+				</tr>
+			
+			</table>
+		</td>
+		<td width="30" style="background-image: url('/images/common/content-right.jpg');">&nbsp;</td>
+	</tr>
+
+	<tr>
+	<td style="background-image: url('/images/common/footer-left-outer.jpg'); background-repeat:no-repeat; background-color:#CCCCCC;" height="36">&nbsp;</td>
+	<td style="background-image: url('/images/common/footer-left-inner.jpg'); background-repeat:no-repeat; background-color:#CCCCCC;" height="36">&nbsp;</td>
+	<td style="background-image: url('/images/common/footer-center.jpg'); background-color:#CCCCCC;" height="36" align="center">
+		<a href="/">Home</a> | 
+		<a href="/terms-of-use.html">Terms of use</a> |
+		<a href="/contact-us.html">Contact us</a> |
+		<a href="/help.html">Help</a>
+	</td>
+	<td style="background-image: url('/images/common/footer-right-inner.jpg'); background-repeat:no-repeat; background-color:#CCCCCC;" height="36">&nbsp;</td>
+	<td style="background-image: url('/images/common/footer-right-outer.jpg'); background-repeat:no-repeat; background-color:#CCCCCC;" height="36">&nbsp;</td>
+</tr>
+
+
+<tr>
+	<td colspan="2">&nbsp;</td>
+	<td class="small_print" align="right">Copyright &copy; 2008-2009 XpressUtils.com. All rights reserved.</td>
+	<td colspan="2">&nbsp;</td>
+</tr>
+</table>
+
+</body>
+
+</html>

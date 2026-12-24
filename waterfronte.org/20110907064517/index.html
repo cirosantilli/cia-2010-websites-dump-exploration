@@ -1,0 +1,806 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Strict//EN">
+<html>
+<head>
+<title>Waterfronte HOA</title>
+<meta name="description" content="The web site for Waterfronte HOA">
+<meta name="keywords" content="Waterfronte HOA,Carolina Beach, NC">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="cache-control" content="no-cache">
+<meta name="robots" content="noarchive,nofollow">
+<meta name="googlebot" content="noarchive,nofollow">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+
+
+<style type="text/css" media="screen, tv, projection">
+    /********************************************/
+    /*         HOASPACE TEMPLATE STYLES         */
+    /********************************************/
+    body {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    td {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .horizrule {
+        border-top: 1px solid #5372EE;
+        border: 0px;
+        height: 1px;
+        margin: 2px auto 2px 0;
+        padding:0px;
+        background-color: #5372EE;
+        color: #5372EE;
+        clear: both;
+    }
+
+    .tablehdrfont {
+        font-size: 10pt;
+        color: #FFFFFF;
+        font-family: Arial;
+    }
+
+    .smallhintfont {
+        font-size: 8pt;
+        color: #404040;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .tableborder {
+        background-color: #5372EE;
+    }
+
+    .tablehdrbgcolor {
+        background-color: #5372EE;
+    }
+
+    .tablehdrbgimage {
+        background-image: url();
+    }
+
+    .tablebgcolor {
+        background-color: #EAEBFF;
+        
+    }
+
+    .redmessage {
+        font-size: 10pt;
+        color: #800000;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+        font-weight: bold;
+    }
+
+    .fixedwidthfont {
+        font-family: Courier New, monospace;
+    }
+
+    .defaultfont {
+        font-size: 10pt;
+    }
+
+    .smallfont {
+        font-size: 8pt;
+    }
+
+    .largefont {
+        font-size: 12pt;
+    }
+
+    .centeralign {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .centeralign table
+    {
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .rightalign {
+        text-align: right;
+    }
+
+    .roundtopcorners {
+    /*
+        -moz-border-radius-topleft: 5px;
+        -moz-border-radius-topright: 5px;
+	    -webkit-border-top-left-radius: 5px;
+	    -webkit-border-top-right-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    .roundallcorners {
+    /*
+        -moz-border-radius: 5px;
+	    -webkit-border-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    div.popupoverlay {
+        position: absolute; left: 0px; top: 0px;
+        width: 0px;
+        height: 0px;
+        background: #EAEBFF;
+        z-index: 10001;
+    }
+
+    A { text-decoration: none }
+    A:hover {  color: #508CFE }
+
+    .communityname, .communityname a, .communityname a:hover {
+    	text-decoration: none;
+    }
+    /* End of HOASpace Styles */
+
+
+    /********************************************/
+    /*       ADXMENU VERTICAL MENU STYLES       */
+    /********************************************/
+
+    /* flyout menu styles */
+    .menu {
+    	margin: 0;
+    }
+
+    .menu, .menu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .menu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	word-wrap: break-word;
+    	width: 110px;
+    	display: block;
+    	position: relative;
+    	z-index: 5;
+        line-height: 1.1em;
+    }
+
+    .menu li:hover {
+    	z-index: 10000;
+    	white-space: normal;
+    	color : #508CFE;
+    	width: 110px;
+    }
+
+    .menu ul {
+    	visibility: hidden;
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;
+    	top: 0;
+    }
+
+    .menu li:hover>ul {
+    	visibility: visible;
+    	left: 130px;
+    }
+
+    .menu:after, .menu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+
+    .menu, .menu ul {
+    	min-height: 0;
+    }
+
+    .menu ul {
+    	/* background-image: url(empty.gif); */
+    	padding: 8px 8px 8px 0;
+    	margin: -12px 0 0 0px;
+    }
+
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu, .menu ul li {
+    	color: #2E45C7;
+    	background: none;
+    	padding: 1px 0 1px 0;
+     	word-wrap: break-word;
+        width: 145px;
+        padding-left: 9px;
+
+    }
+
+    .menu {
+    	width: 130px;
+    }
+
+    .menu ul {
+     	width: 145px;
+        background: #EAEBFF;
+        border: 1px;
+        border-style: solid;
+        border-color: #5372EE;
+    }
+
+    .menu a {
+    	text-decoration: none;
+    	color: #2E45C7;
+    	padding: 1px;
+    	display: block;
+    }
+
+    .menu a:hover, .menu li:hover>a {
+    	text-decoration: none;
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu li {
+    	border: 0;
+    }
+    .menu>li + li, .menu ul>li + li {
+    	border-top: 0;
+    }
+
+    .menu li:hover>ul {
+    	top: 5px;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: BASIC styles - - - */
+    .menu, .menu ul {
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .menu .adxmhoverUL {
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu ul a {
+    	zoom: 1;
+    }
+
+    .menu li {
+    	float: left;
+    	width: 110px !important;
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu .adxmhoverUL {
+    	top: 5px;
+    	left: 90%;
+    }
+
+    .menu li.nohighlight {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+      	width: 110px;
+    }
+
+    .menu li.nohighlight:hover {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight a {
+        cursor: default;
+    	text-decoration: none;
+    	background : none;
+        outline: none;
+    }
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: BASIC styles - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .menu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .menu, .menu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    	text-decoration: none;
+    	color : #508CFE;
+    	background : #none;
+    	width: 110px;
+    }
+
+    .menu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {	/* submenu goes to the right */
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .menu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .menu li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .menu li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {		/* li:hover>a selector */
+    	color : #508CFE;
+    	background : #none;
+    	width: 110px;
+    }
+
+    .menu .adxmhoverUL {	/* inset submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+
+
+    /********************************************/
+    /*      ADXMENU HORIZONTAL MENU STYLES      */
+    /********************************************/
+
+    /* - - - ADxMenu: BASIC styles [ MANDATORY ] - - - */
+
+    /* remove all list stylings */
+
+    .hmenu {
+    	margin: 0;
+    	padding: 0;
+    }
+
+    .hmenu, .hmenu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .hmenu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	display: block;
+    	float: left;	/* move all main list items into one row, by floating them */
+    	position: relative;	/* position each LI, thus creating potential IE.win overlap problem */
+    	z-index: 5;		/* thus we need to apply explicit z-index here... */
+    }
+
+    .hmenu li:hover {
+    	z-index: 10000;	/* ...and here. this makes sure active item is always above anything else in the menu */
+    	white-space: normal;/* required to resolve IE7 :hover bug (z-index above is ignored if this is not present)
+    							see http://www.tanfa.co.uk/css/articles/pure-css-popups-bug.asp for other stuff that work */
+    }
+
+    .hmenu li li {
+    	float: none;/* items of the nested menus are kept on separate lines */
+    }
+
+    .hmenu ul {
+    	visibility: hidden;	/* initially hide all submenus. */
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;	/* while hidden, always keep them at the top left corner, */
+    	top: 0;		/* 		to avoid scrollbars as much as possible */
+    }
+
+    .hmenu li:hover>ul {
+    	visibility: visible;	/* display submenu them on hover */
+    	top: 100%;	/* 1st level go below their parent item */
+    }
+
+    .hmenu li li:hover>ul {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* -- float.clear --
+    	force containment of floated LIs inside of UL */
+    .hmenu:after, .hmenu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+    .hmenu, .hmenu ul {	/* IE7 float clear: */
+    	min-height: 0;
+    }
+    /* -- float.clear.END --  */
+
+    /* -- sticky.submenu --
+    	it should not disappear when your mouse moves a bit outside the submenu
+    	YOU SHOULD NOT STYLE the background of the ".hmenu UL" or this feature may not work properly!
+    	if you do it, make sure you 110% know what you do */
+    .hmenu ul {
+    	background-image: url(empty.gif);	/* required for sticky to work in IE6 and IE7 - due to their (different) hover bugs */
+    	padding: 4px 4px 4px 4px;
+    	margin: 0px 0px 0px -4px;
+    	/*background: #f00;*/	/* uncomment this if you want to see the "safe" area.
+    								you can also use to adjust the safe area to your requirement */
+    }
+    .hmenu ul ul {
+    	padding: 8px 4px 8px 4px;
+    	margin: -10px 0px 0px 0px;
+    }
+
+    /* -- sticky.submenu.END -- */
+
+
+    /* - - - ADxMenu: DESIGN styles [ OPTIONAL, design your heart out :) ] - - - */
+
+    .hmenu, .hmenu ul li {
+        color: #2E45C7;
+    	padding: 1px;
+    }
+
+    .hmenu ul {
+    	width: 145px;
+        background: #EAEBFF;
+        border: 1px;
+        padding: 8px 2px;
+        border-style: solid;
+        border-color: #5372EE;
+    }
+
+    .hmenu a {
+    	text-decoration: none;
+    	color: #2E45C7;
+    	padding: 2px 8px;
+    	display: block;
+    	position: relative;
+        border: 0;
+        margin: 0;
+    }
+
+    .hmenu a:hover, .hmenu li:hover>a {
+    	text-decoration: none;
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .hmenu li li {	/* create borders around each item */
+        border: none; /* 1px solid #5372EE; */
+    }
+    .hmenu ul>li + li {	/* and remove the top border on all but first item in the list */
+    	border-top: 0;
+    }
+
+    .hmenu li li:hover>ul {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /* special colouring for "Main menu:", and for "xx submenu" items in ADxMenu
+    	placed here to clarify the terminology I use when referencing submenus in posts */
+    .hmenu>li:first-child>a, .hmenu li + li + li li:first-child>a {
+        	/* color: #567 */
+    }
+
+    /* Fix for IE5/Mac \*//*/
+    .hmenu a {
+    	float: left;
+    }
+    /* End Fix */
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: IE6 BASIC styles [MANDATORY] - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .hmenu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .hmenu, .hmenu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .hmenu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .hmenu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .hmenu .adxmhoverUL {	/* 1st-level submenu go below their parent item */
+    	top: 100%;
+    	left: 0;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .hmenu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .hmenu li li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .hmenu li li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .hmenu a:hover, .hmenu .adxmhoverA {		/* li:hover>a selector */
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+</style>
+
+<script type="text/javascript" src="http://www.waterfronte.hoaspace.com/java/misc.1.js"></script>
+<script type="text/javascript" src="http://www.waterfronte.hoaspace.com/java/ADxMenu.js"></script>
+<script type="text/javascript" src="http://www.waterfronte.hoaspace.com/tiny_mce/tiny_mce.js"></script>
+<script type="text/javascript" src="http://www.waterfronte.hoaspace.com/tiny_mce/tiny_mce_init.js"></script>
+<script type="text/javascript" src="http://www.waterfronte.hoaspace.com/java/popups.js"></script>
+
+<script type="text/javascript">
+
+function ToggleMenuItem(item) {
+   obj = document.getElementById(item);
+   visible = (obj.style.display != "none")
+   key = document.getElementById("img_" + item);
+   if (visible) {
+     obj.style.display = "none";
+     key.innerHTML = "<img src='http://waterfronte.hoaspace.com/images/plus.jpg' width=11 height=11 border=0>";
+   } else {
+     obj.style.display = "block";
+     key.innerHTML = "<img src='http://waterfronte.hoaspace.com/images/minus.jpg' width=11 height=11 border=0>";
+   }
+}
+
+function closeOverlay() {
+   obj = document.getElementById('overlay_popup');
+   obj.style.display = "none";
+}
+
+</script>
+
+</head>
+
+<!-- ^CHATSCRIPT^ -->
+
+<body bgcolor="#FFFFFF"   topmargin="0" leftmargin="0" rightmargin="0" marginwidth="0" marginheight="0" text="#000000" alink="#2E45C7" link="#2E45C7" vlink="#2E45C7" >
+
+
+
+
+
+
+
+<!-- Borderless table to place ad in rightmost cell -->
+<table width="684" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:684px">
+<tr>
+  <td valign=top>
+
+  <!-- Table to create border around page -->
+  <table width="673" bgcolor="#FFFFFF" border=0 cellspacing=1 cellpadding=0 style="table-layout:fixed; width:673">
+  <tr>
+    <td valign=top>
+
+    <!-- Title Image -->
+    <table width="100%" bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0>
+    <tr>
+       <td height=140 background="http://waterfronte.hoaspace.com/images/title_community.jpg" style="background-repeat:no-repeat; padding:0; margin:0;">
+                   <div style="display:table;">
+            <table border=0 height=100% width=350 cellspacing=0 cellpadding=5 style="margin:0px; width:350px; height:100%">
+            <tr>
+              <td width=15 style="width:15px">&nbsp;</td>
+              <td style="height:auto">
+              <div class="centeralign" style="position:relative; top:0px;; text-decoration: none; font-family:Arial; color:#000000; font-size:15pt;">
+              <b> Waterfronte HOA </b>
+              </div>
+              </td>
+            </tr>
+          </table>
+          </div>
+
+       </td>
+    </tr>
+    </table>
+
+    <!-- Main Page with Menu and Content -->
+    <table width="100%" height=500 bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:100%">
+    <tr>
+
+      <!-- Side Navigation Bar -->
+      <td width="130" style="width:130px; ; " height="100%" valign="top" background="http://waterfronte.hoaspace.com/images/sidebar_community.jpg">
+        <table height="100%" width="130" style="width:130px; " border=0 cellspacing=0 cellpadding=0>
+        <tr>
+        <td valign="top" width="130" style="width:130px; ">
+<ul class="adxm menu">
+<li class="nohighlight"><br></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.waterfronte.hoaspace.com/cgi-bin/index.pl" ><b>Home</b></a></span></li>
+<li class="nohighlight"><br></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.waterfronte.hoaspace.com/cgi-bin/register.pl" ><b>Register</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Profile</b></span></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.waterfronte.hoaspace.com/cgi-bin/loginout.pl?action=login" ><b>Login</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Logout</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Contacts</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Utilities</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Amenities</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Documents</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Web Links</b></span></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.waterfronte.hoaspace.com/cgi-bin/faq.pl" ><b>FAQ</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.waterfronte.hoaspace.com/cgi-bin/committees.pl" ><b>Committees</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>News</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Calendar</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Weather</b></span></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.waterfronte.hoaspace.com/cgi-bin/members.pl" ><b>Members</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Surveys</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Photos</b></span></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.waterfronte.hoaspace.com/cgi-bin/board.pl" ><b>Board</b></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.waterfronte.hoaspace.com/cgi-bin/classifieds.pl" ><b>Slip Rentals</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Classifieds</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Pet Registry</b></span></a></span></li>
+<li ><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="http://www.waterfronte.hoaspace.com/cgi-bin/bbs/YaBB.pl" ><b>Discussions</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Problem</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial; font-size: 8pt; color:black"> Visitors: 3619</span></li>
+<li class="nohighlight"><br></li>
+</ul>
+        </td>
+        </tr>
+        </table>
+      </td>
+
+      <!-- Document Body -->
+      <td width="100%" style="width:100%;" bgcolor="#FFFFFF" valign="top">
+        <table width="100%" style="width:100%; padding:0px; margin:0px" bgcolor="#FFFFFF" align=left border=0 cellspacing=0 cellpadding=0>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:0px; margin:0px">
+          <span class="defaultfont">
+          
+          </span>
+          </td>
+        </tr>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:4px;">
+          <span class="defaultfont">
+          
+          
+          <!-- Dynamic Content -->        <span class="largefont" style="float:left; width:75%; margin:0; padding:0"><strong>Home</strong></span>
+        <span class="smallhintfont" style="float:right; margin:0; padding:0; position:relative; top:5;"></span><br>
+        <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px;">
+        <span class="defaultfont"><P><SPAN class="" style="FONT-SIZE: 10pt; COLOR: #000000; FONT-FAMILY: Tahoma,Arial,sanserif"><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">Welcome to the&nbsp;Waterfronte Villas Owners Association&nbsp;web site. This site will provide a single place where&nbsp;property owners and residents can find news and information&nbsp;about the community.</SPAN></SPAN><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff"> 
+<HR align=center color=#0000ff SIZE=1>
+</SPAN><SPAN class="" style="FONT-SIZE: 8pt; FONT-FAMILY: arial,san serif, verdana"><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff"><I><B>Disclaimer:</B></I>The author is not responsible for and may not be held liable for any errors or incorrect information provided on this web site. All comments posted in the discussion forum are personal opinions provided by their original contributors and do not represent the opinions of the author of this site, or of the developers of Waterfronte HOA or the homebuilders unless otherwise stated.<BR></SPAN></SPAN></P>
+<UL>
+<LI><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">The latest community news can always be found posted on the </SPAN><A href="http://www.waterfronte.hoaspace.com/cgi-bin/news.pl" mce_href="http://www.waterfronte.hoaspace.com/cgi-bin/news.pl"><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">News</SPAN></A><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff"> page. </SPAN></LI>
+<LI><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">If you've got something to sell or give away, try posting an ad in the </SPAN><A href="http://www.waterfronte.hoaspace.com/cgi-bin/classifieds.pl" mce_href="http://www.waterfronte.hoaspace.com/cgi-bin/classifieds.pl"><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">Classifieds</SPAN></A><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">. And don't forget to check them out if you're looking to buy something. </SPAN></LI>
+<LI><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">Be sure to check the </SPAN><A href="http://www.waterfronte.hoaspace.com/cgi-bin/calendar.pl" mce_href="http://www.waterfronte.hoaspace.com/cgi-bin/calendar.pl"><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">Community Calendar</SPAN></A><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff"> for upcoming events, or submit a community event and let everyone know about it.</SPAN></LI></UL><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">For questions about&nbsp;Waterfronte, please contact the Homeowners Association at (910) 297-2540</SPAN><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">. If you find incorrect information posted on this site or have any questions about the web site, please e-mail the webmaster at </SPAN><A href="mailto:webmaster@waterfronte.hoaspace.com" mce_href="mailto:webmaster@waterfronte.hoaspace.com"><SPAN class="" style="FONT-FAMILY: ; BACKGROUND-COLOR: #ffffff">webmaster@waterfronte.hoaspace.com</SPAN></A></span>
+        <br>
+          <!-- START OF FOOTER -->
+          </span>
+          </td>
+        </tr>
+        <tr>
+          <td colspan=2><div class="centeralign"></div></td>
+        </tr>
+        </table>
+      </td>
+
+    </tr>
+    </table>  <!-- end of main page menu and content -->
+
+    <!-- Page Footer Area -->
+    <table width="100%" bgcolor="#FFFFFF" border=0>
+    <tr>
+      <td colspan=3>
+      <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px; margin-top:4px;">
+      </td>
+    </tr>
+    <tr>
+      <td width=10% valign=top>
+      
+      </td>
+      <td width=75%>
+      <span class="smallhintfont">
+      <div class="centeralign smallhintfont">An <a href="http://www.hoaspace.com" target="_blank">HOASpace.com</a> Partner.<br>&copy; 2011 Software with Brains, LLC  All Rights Reserved.<br>You are currently not logged in.</div>
+      
+      </span>
+      </td>
+      <td width=15% valign=top>
+      <span class="smallhintfont">
+      <div class="rightalign">
+      &nbsp;<a href="javascript:myVoid()" onClick="ShowPopup('http://www.waterfronte.hoaspace.com/cgi-bin/help.pl?context=index.pl&','Help',610,450);return false"><span><img src="http://waterfronte.hoaspace.com/images/helpicon.png" align="absbottom" border=0>&nbsp;Help</span></a>&nbsp;&nbsp;<br>
+      &nbsp;&nbsp;
+      </div>
+      </span>
+      </td>
+    </tr>
+    </table>
+
+    </td>
+  </tr>
+  </table> <!-- end of border table -->
+
+  </td>
+  <td width="1" valign=top><br><br><br><br><br><br><br><br><br></td>
+</tr>
+</table> <!-- end of borderless table for ad placement -->
+
+
+
+<div id="shdwdiv" style="display:none; filter:alpha(opacity=75); -moz-opacity:0.75; -khtml-opacity:0.75; opacity:0.75;"></div>
+<div id="bgdiv" style="display:none;"></div>
+<img id="imagetag" style="display:none; border-style:none" src="http://waterfronte.hoaspace.com/images/blank.gif">
+<a href="" onClick="javascript:ShowImage('', '', 0, 0); return false;"><img id="closeimg" style="display:none; border-style:none" src="http://waterfronte.hoaspace.com/images/closebtn.png"></a>
+<div id="popuphint" style="display:none;"></div>
+
+</body>
+</html>
+

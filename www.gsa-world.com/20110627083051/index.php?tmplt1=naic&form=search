@@ -1,0 +1,971 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>NAICS Codes</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" href="http://static.govsupplier.com/css/gsa-world.css" type="text/css" />
+<style type="text/css">
+body { text-align:left;font-family: Arial, Helvetica, sans-serif;font-size: 10pt;font-style: normal;color: #000000;background:#fff; }
+a:link, a:visited { color:#000;text-decoration:none; }
+a:hover { color:#f00;text-decoration:underline; }
+a img { border:0; }
+</style>
+<script type="text/javascript" src="http://static.govsupplier.com/javascript/scripts.js" ></script>
+<script type="text/javascript">
+	function altRows(tableid){
+		var table = document.getElementById(tableid);
+		var rows = table.getElementsByTagName('tr');
+		for (var i = 0; i < rows.length;i++){
+			if(rows[i].className != 'alt') continue;
+			if(i%2==0)
+				rows[i].className = 'gridcellalt';
+			else
+				rows[i].className = '';
+		}
+	}
+
+	function chooseCode(code,field){
+		var form = 'search';
+		if(form != ''){
+			window.opener.document.forms[form].naic.value=code;
+			self.close();
+		}
+	}
+	var sorted = '';
+	var uparrow = '&nbsp;<img src="http://static.govsupplier.com/images/sm_up_arrow.gif">';
+	var downarrow = '&nbsp;<img src="http://static.govsupplier.com/images/sm_down_arrow.gif">';
+	var noarrow = '&nbsp;<img src="http://static.govsupplier.com/images/sm_no_arrow.gif">';
+	var sortbycode = 'code';
+	var sortbycat = 'category';
+	var codearrow = noarrow;
+	var catarrow = downarrow;
+	if(sorted == 'category' || sorted == '') { sortbycat = 'categorydesc';catarrow = uparrow;codearrow = noarrow; }
+	if(sorted == 'categorydesc') { catarrow = downarrow;codearrow = noarrow; }
+	if(sorted == 'code') { sortbycode = 'codedesc';codearrow = uparrow;catarrow = noarrow; }
+	if(sorted == 'codedesc') { codearrow = downarrow;catarrow = noarrow; }
+	function tableSort(which){
+		if(which == 'category') window.location.href="?tmplt1=naic&sortby=category&form=search";
+		else if (which == 'categorydesc') window.location.href="?tmplt1=naic&sortby=categorydesc&form=search";
+		else if (which == 'code') window.location.href="?tmplt1=naic&sortby=code&form=search";
+		else if (which == 'codedesc') window.location.href="?tmplt1=naic&sortby=codedesc&form=search";
+		else window.location.href="?tmplt1=naic&sortby=code&form=search";
+	}
+	function getArrows(){
+				document.getElementById('code').innerHTML = 'Code'+codearrow;
+		document.getElementById('cat').innerHTML = 'Description'+catarrow;
+			}
+</script>
+</head>
+<body onload="altRows('naicstable');getArrows()"> 
+<h2 style="text-align:center">NAICS Codes</h2>
+<form name="searchform" action="http://www.gsa-world.com/index.php">
+<input type="hidden" name="tmplt1" value="naic"/>
+<input type="hidden" name="form" value="search"/>
+<div style="padding-bottom:5px">
+<input type="text" name="words" value=""/>&nbsp;<input type="submit" name="submit1" value="Search"/>
+</div>
+</form>
+<table width=430 cellspacing=0 cellpadding=3 border=0 id="naicstable">
+<tr class="table-subheading">
+	<td nowrap width=80><a href="javascript:tableSort(sortbycode)" id="code" style="font-weight:bold"></a></td>
+	<td nowrap><a href="javascript:tableSort(sortbycat)" id="cat" style="font-weight:bold"></a></td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(72,0)">72</a></td>
+<td>Accommodation and Food Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(56,0)">56</a></td>
+<td>Administrative and Support and Waste Management and Remediation Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(561,0)">561</a></td>
+<td>Administrative and Support Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5418,0)">5418</a></td>
+<td>Advertising and Related Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(3364,0)">3364</a></td>
+<td>Aerospace Product and Parts Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33311,0)">33311</a></td>
+<td>Agricultural Implement Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(481,0)">481</a></td>
+<td>Air Transportation</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(71399,0)">71399</a></td>
+<td>All Other Amusement and Recreation Industries</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(112990,0)">112990</a></td>
+<td>All Other Animal Production</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33399,0)">33399</a></td>
+<td>All Other General Purpose Machinery Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333298,0)">333298</a></td>
+<td>All Other Industrial Machinery Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332999,0)">332999</a></td>
+<td>All Other Miscellaneous Fabricated Metal Product Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(453998,0)">453998</a></td>
+<td>All Other Miscellaneous Store Retailers (except Tobacco Stores)</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(336399,0)">336399</a></td>
+<td>All Other Motor Vehicle Parts Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(212399,0)">212399</a></td>
+<td>All Other Nonmetallic Mineral Mining</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(324199,0)">324199</a></td>
+<td>All Other Petroleum and Coal Products Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541990,0)">541990</a></td>
+<td>All Other Professional, Scientific, and Technical Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(326299,0)">326299</a></td>
+<td>All Other Rubber Product Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(238990,0)">238990</a></td>
+<td>All Other Specialty Trade Contractors</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(488999,0)">488999</a></td>
+<td>All Other Support Activities for Transportation</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(561990,0)">561990</a></td>
+<td>All Other Support Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(621,0)">621</a></td>
+<td>Ambulatory Health Care Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334516,0)">334516</a></td>
+<td>Analytical Laboratory Instrument Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5413,0)">5413</a></td>
+<td>Architectural, Engineering, and Related Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(324121,0)">324121</a></td>
+<td>Asphalt Paving Mixture and Block Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333311,0)">333311</a></td>
+<td>Automatic Vending Machine Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42311,0)">42311</a></td>
+<td>Automobile and Other Motor Vehicle Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(811121,0)">811121</a></td>
+<td>Automotive Body, Paint, and Interior Repair and Maintenance</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334412,0)">334412</a></td>
+<td>Bare Printed Circuit Board Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33591,0)">33591</a></td>
+<td>Battery Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332722,0)">332722</a></td>
+<td>Bolt, Nut, Screw, Rivet, and Washer Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(51113,0)">51113</a></td>
+<td>Book Publishers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42332,0)">42332</a></td>
+<td>Brick, Stone, and Related Construction Material Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(423320,0)">423320</a></td>
+<td>Brick, Stone, and Related Construction Material Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(314110,0)">314110</a></td>
+<td>Carpet and Rug Mills</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(325,0)">325</a></td>
+<td>Chemical Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(322221,0)">322221</a></td>
+<td>Coated and Laminated Packaging Paper and Plastics Film Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(8113,0)">8113</a></td>
+<td>Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Main</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5324,0)">5324</a></td>
+<td>Commercial and Industrial Machinery and Equipment Rental and Leasing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(236220,0)">236220</a></td>
+<td>Commercial and Institutional Building Construction</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(23622,0)">23622</a></td>
+<td>Commercial and Institutional Building Construction</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(3333,0)">3333</a></td>
+<td>Commercial and Service Industry Machinery Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(335122,0)">335122</a></td>
+<td>Commercial, Industrial, and Institutional Electric Lighting Fixture Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33592,0)">33592</a></td>
+<td>Communication and Energy Wire and Cable Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(3342,0)">3342</a></td>
+<td>Communications Equipment Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42343,0)">42343</a></td>
+<td>Computer and Computer Peripheral Equipment and Software Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334112,0)">334112</a></td>
+<td>Computer Storage Device Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5415,0)">5415</a></td>
+<td>Computer Systems Design and Related Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(54151,0)">54151</a></td>
+<td>Computer Systems Design and Related Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541512,0)">541512</a></td>
+<td>Computer Systems Design Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334113,0)">334113</a></td>
+<td>Computer Terminal Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(327331,0)">327331</a></td>
+<td>Concrete Block and Brick Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(23,0)">23</a></td>
+<td>Construction</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(44612,0)">44612</a></td>
+<td>Cosmetics, Beauty Supplies, and Perfume Stores</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(492,0)">492</a></td>
+<td>Couriers and Messengers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(212312,0)">212312</a></td>
+<td>Crushed and Broken Limestone Mining and Quarrying</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541511,0)">541511</a></td>
+<td>Custom Computer Programming Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(3322,0)">3322</a></td>
+<td>Cutlery and Handtool Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(518210,0)">518210</a></td>
+<td>Data Processing, Hosting, and Related Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(54186,0)">54186</a></td>
+<td>Direct Mail Advertising</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(611,0)">611</a></td>
+<td>Educational Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(335110,0)">335110</a></td>
+<td>Electric Lamp Bulb and Part Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(423610,0)">423610</a></td>
+<td>Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant  Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(238210,0)">238210</a></td>
+<td>Electrical Contractors</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334111,0)">334111</a></td>
+<td>Electronic Computer Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333921,0)">333921</a></td>
+<td>Elevator and Moving Stairway Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(62423,0)">62423</a></td>
+<td>Emergency and Other Relief Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(54133,0)">54133</a></td>
+<td>Engineering Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541330,0)">541330</a></td>
+<td>Engineering Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(54162,0)">54162</a></td>
+<td>Environmental Consulting Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(56171,0)">56171</a></td>
+<td>Exterminating and Pest Control Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(561710,0)">561710</a></td>
+<td>Exterminating and Pest Control Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332996,0)">332996</a></td>
+<td>Fabricated Pipe and Pipe Fitting Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332312,0)">332312</a></td>
+<td>Fabricated Structural Metal Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(56121,0)">56121</a></td>
+<td>Facilities Support Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(52,0)">52</a></td>
+<td>Finance and Insurance</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(922160,0)">922160</a></td>
+<td>Fire Protection</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(238330,0)">238330</a></td>
+<td>Flooring Contractors</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(311,0)">311</a></td>
+<td>Food Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333294,0)">333294</a></td>
+<td>Food Product Machinery Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(722,0)">722</a></td>
+<td>Food Services and Drinking Places</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(48851,0)">48851</a></td>
+<td>Freight Transportation Arrangement</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(488510,0)">488510</a></td>
+<td>Freight Transportation Arrangement</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(4885,0)">4885</a></td>
+<td>Freight Transportation Arrangement</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(31141,0)">31141</a></td>
+<td>Frozen Food Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(311412,0)">311412</a></td>
+<td>Frozen Specialty Food Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(311421,0)">311421</a></td>
+<td>Fruit and Vegetable Canning</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(45431,0)">45431</a></td>
+<td>Fuel Dealers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(442,0)">442</a></td>
+<td>Furniture and Home Furnishings Stores</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(337,0)">337</a></td>
+<td>Furniture and Related Product Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(4841,0)">4841</a></td>
+<td>General Freight Trucking</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541360,0)">541360</a></td>
+<td>Geophysical Surveying and Mapping Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(23815,0)">23815</a></td>
+<td>Glass and Glazing Contractors</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332510,0)">332510</a></td>
+<td>Hardware Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(423710,0)">423710</a></td>
+<td>Hardware Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(44413,0)">44413</a></td>
+<td>Hardware Stores</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(562211,0)">562211</a></td>
+<td>Hazardous Waste Treatment and Disposal</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(525120,0)">525120</a></td>
+<td>Health and Welfare Funds</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33612,0)">33612</a></td>
+<td>Heavy Duty Truck Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(237310,0)">237310</a></td>
+<td>Highway, Street, and Bridge Construction</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(72111,0)">72111</a></td>
+<td>Hotels (except Casino Hotels) and Motels</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(721110,0)">721110</a></td>
+<td>Hotels (except Casino Hotels) and Motels</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333412,0)">333412</a></td>
+<td>Industrial and Commercial Fan and Blower Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(23621,0)">23621</a></td>
+<td>Industrial Building Construction</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(423830,0)">423830</a></td>
+<td>Industrial Machinery and Equipment Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42383,0)">42383</a></td>
+<td>Industrial Machinery and Equipment Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(212322,0)">212322</a></td>
+<td>Industrial Sand Mining</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42384,0)">42384</a></td>
+<td>Industrial Supplies Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333924,0)">333924</a></td>
+<td>Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332911,0)">332911</a></td>
+<td>Industrial Valve Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(51,0)">51</a></td>
+<td>Information</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(337127,0)">337127</a></td>
+<td>Institutional Furniture Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334513,0)">334513</a></td>
+<td>Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(518,0)">518</a></td>
+<td>Internet Service Providers, Web Search Portals, and Data Processing Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(212210,0)">212210</a></td>
+<td>Iron Ore Mining</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(56172,0)">56172</a></td>
+<td>Janitorial Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541320,0)">541320</a></td>
+<td>Landscape Architectural Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(56173,0)">56173</a></td>
+<td>Landscaping Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333112,0)">333112</a></td>
+<td>Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(316991,0)">316991</a></td>
+<td>Luggage Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33271,0)">33271</a></td>
+<td>Machine Shops</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(3327,0)">3327</a></td>
+<td>Machine Shops; Turned Product; and Screw, Nut, and Bolt Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333512,0)">333512</a></td>
+<td>Machine Tool (Metal Cutting Types) Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(54161,0)">54161</a></td>
+<td>Management Consulting Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5416,0)">5416</a></td>
+<td>Management, Scientific, and Technical Consulting Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33,0)">33</a></td>
+<td>Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(339943,0)">339943</a></td>
+<td>Marking Device Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(3391,0)">3391</a></td>
+<td>Medical Equipment and Supplies Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33911,0)">33911</a></td>
+<td>Medical Equipment and Supplies Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(621511,0)">621511</a></td>
+<td>Medical Laboratories</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(423450,0)">423450</a></td>
+<td>Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42345,0)">42345</a></td>
+<td>Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(423,0)">423</a></td>
+<td>Merchant Wholesalers, Durable Goods</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332420,0)">332420</a></td>
+<td>Metal Tank (Heavy Gauge) Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33242,0)">33242</a></td>
+<td>Metal Tank (Heavy Gauge) Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332321,0)">332321</a></td>
+<td>Metal Window and Door Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(32191,0)">32191</a></td>
+<td>Millwork</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(21,0)">21</a></td>
+<td>Mining</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(72233,0)">72233</a></td>
+<td>Mobile Food Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(488410,0)">488410</a></td>
+<td>Motor Vehicle Towing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(48841,0)">48841</a></td>
+<td>Motor Vehicle Towing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(481212,0)">481212</a></td>
+<td>Nonscheduled Chartered Freight Air Transportation</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(481211,0)">481211</a></td>
+<td>Nonscheduled Chartered Passenger Air Transportation</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42342,0)">42342</a></td>
+<td>Office Equipment Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(337214,0)">337214</a></td>
+<td>Office Furniture (except Wood) Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333314,0)">333314</a></td>
+<td>Optical Instrument and Lens Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(238290,0)">238290</a></td>
+<td>Other Building Equipment Contractors</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(53249,0)">53249</a></td>
+<td>Other Commercial and Industrial Machinery and Equipment Rental and Leasing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(532490,0)">532490</a></td>
+<td>Other Commercial and Industrial Machinery and Equipment Rental and Leasing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333319,0)">333319</a></td>
+<td>Other Commercial and Service Industry Machinery Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42344,0)">42344</a></td>
+<td>Other Commercial Equipment Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33429,0)">33429</a></td>
+<td>Other Communications Equipment Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334119,0)">334119</a></td>
+<td>Other Computer Peripheral Equipment Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541519,0)">541519</a></td>
+<td>Other Computer Related Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(454390,0)">454390</a></td>
+<td>Other Direct Selling Establishments</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(221119,0)">221119</a></td>
+<td>Other Electric Power Generation</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332618,0)">332618</a></td>
+<td>Other Fabricated Wire Product Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(922190,0)">922190</a></td>
+<td>Other Justice, Public Order, and Safety Activities</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(335129,0)">335129</a></td>
+<td>Other Lighting Equipment Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334519,0)">334519</a></td>
+<td>Other Measuring and Controlling Device Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42399,0)">42399</a></td>
+<td>Other Miscellaneous Durable Goods Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(331528,0)">331528</a></td>
+<td>Other Nonferrous Foundries (except Die-Casting)</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(21239,0)">21239</a></td>
+<td>Other Nonmetallic Mineral Mining and Quarrying</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(481219,0)">481219</a></td>
+<td>Other Nonscheduled Air Transportation</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(54169,0)">54169</a></td>
+<td>Other Scientific and Technical Consulting Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(81,0)">81</a></td>
+<td>Other Services (except Public Administration)</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5179,0)">5179</a></td>
+<td>Other Telecommunications</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(3219,0)">3219</a></td>
+<td>Other Wood Product Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(326,0)">326</a></td>
+<td>Plastics and Rubber Products Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(325211,0)">325211</a></td>
+<td>Plastics Material and Resin Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(326191,0)">326191</a></td>
+<td>Plastics Plumbing Fixture Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332313,0)">332313</a></td>
+<td>Plate Work Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(238220,0)">238220</a></td>
+<td>Plumbing, Heating, and Air-Conditioning Contractors</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(212391,0)">212391</a></td>
+<td>Potash, Soda, and Borate Mineral Mining</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332410,0)">332410</a></td>
+<td>Power Boiler and Heat Exchanger Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332721,0)">332721</a></td>
+<td>Precision Turned Product Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(331,0)">331</a></td>
+<td>Primary Metal Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334418,0)">334418</a></td>
+<td>Printed Circuit Assembly (Electronic Assembly) Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(323,0)">323</a></td>
+<td>Printing and Related Support Activities</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541614,0)">541614</a></td>
+<td>Process, Physical Distribution, and Logistics Consulting Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(4234,0)">4234</a></td>
+<td>Professional and Commercial Equipment and Supplies Merchant Wholesalers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541,0)">541</a></td>
+<td>Professional, Scientific, and Technical Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334220,0)">334220</a></td>
+<td>Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(327320,0)">327320</a></td>
+<td>Ready-Mix Concrete Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(562910,0)">562910</a></td>
+<td>Remediation Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(811,0)">811</a></td>
+<td>Repair and Maintenance</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(54171,0)">54171</a></td>
+<td>Research and Development in the Physical, Engineering, and Life Sciences</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(326192,0)">326192</a></td>
+<td>Resilient Floor Covering Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(333997,0)">333997</a></td>
+<td>Scale and Balance (except Laboratory) Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5417,0)">5417</a></td>
+<td>Scientific Research and Development Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(56162,0)">56162</a></td>
+<td>Security Systems Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(561621,0)">561621</a></td>
+<td>Security Systems Services (except Locksmiths)</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334413,0)">334413</a></td>
+<td>Semiconductor and Related Device Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5617,0)">5617</a></td>
+<td>Services to Buildings and Dwellings</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(332322,0)">332322</a></td>
+<td>Sheet Metal Work Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(337215,0)">337215</a></td>
+<td>Showcase, Partition, Shelving, and Locker Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33995,0)">33995</a></td>
+<td>Sign Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(3256,0)">3256</a></td>
+<td>Soap, Cleaning Compound, and Toilet Preparation Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(511210,0)">511210</a></td>
+<td>Software Publishers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5112,0)">5112</a></td>
+<td>Software Publishers</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(48422,0)">48422</a></td>
+<td>Specialized Freight (except Used Goods) Trucking, Local</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(48423,0)">48423</a></td>
+<td>Specialized Freight (except Used Goods) Trucking, Long-Distance</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(4842,0)">4842</a></td>
+<td>Specialized Freight Trucking</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(238120,0)">238120</a></td>
+<td>Structural Steel and Precast Concrete Contractors</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(4884,0)">4884</a></td>
+<td>Support Activities for Road Transportation</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(339112,0)">339112</a></td>
+<td>Surgical and Medical Instrument Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(54137,0)">54137</a></td>
+<td>Surveying and Mapping (except Geophysical) Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(541370,0)">541370</a></td>
+<td>Surveying and Mapping (except Geophysical) Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(335313,0)">335313</a></td>
+<td>Switchgear and Switchboard Apparatus Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(517,0)">517</a></td>
+<td>Telecommunications</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(334210,0)">334210</a></td>
+<td>Telephone Apparatus Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(54138,0)">54138</a></td>
+<td>Testing Laboratories</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(314911,0)">314911</a></td>
+<td>Textile Bag Mills</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(484,0)">484</a></td>
+<td>Truck Transportation</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(33272,0)">33272</a></td>
+<td>Turned Product and Screw, Nut, and Bolt Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(484210,0)">484210</a></td>
+<td>Used Household and Office Goods Moving</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(3334,0)">3334</a></td>
+<td>Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(493,0)">493</a></td>
+<td>Warehousing and Storage</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(4931,0)">4931</a></td>
+<td>Warehousing and Storage</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(562,0)">562</a></td>
+<td>Waste Management and Remediation Services</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(42,0)">42</a></td>
+<td>Wholesale Trade</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(5172,0)">5172</a></td>
+<td>Wireless Telecommunications Carriers (except Satellite)</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(321920,0)">321920</a></td>
+<td>Wood Container and Pallet Manufacturing</td>
+</tr>
+<tr class="alt">
+<td><a href="?tmplt1=naic" onclick="return chooseCode(321911,0)">321911</a></td>
+<td>Wood Window and Door Manufacturing</td>
+</tr>
+</table> 
+</body>
+</html>

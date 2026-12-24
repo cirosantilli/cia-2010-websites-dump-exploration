@@ -1,0 +1,131 @@
+#jceutils_lightbox{
+	position: absolute;
+	top: 40px;
+	left: 0;
+	width: 100%;
+	z-index: 10001;
+	text-align: center;
+	line-height: 0;
+}
+#jceutils_overlay{
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 9999;
+	width: 100%;
+	background-color: #000;
+	-moz-opacity: 0;
+	opacity: 0;
+}
+#jceutils_lightbox a img{ 
+	border: none; 
+}
+#jceutils_outerImageContainer{
+	position: relative;
+	background-color: #fff;
+	width: 250px;
+	height: 250px;
+	margin: 0 auto;
+	border: 1px solid #000000;
+}
+#jceutils_outerIframeContainer{
+	position: relative;
+	background-color: #fff;
+	width: 250px;
+	height: 250px;
+	margin: 0 auto;
+	border: 1px solid #000000;
+}
+
+#jceutils_imageContainer{
+	padding: 10px;
+	margin: 0 auto;
+}
+#jceutils_iframeContainer{
+	padding: 10px;
+	margin: 0 auto;
+}
+#jceutils_iframecontent {
+	border: 0;
+}
+#jceutils_iframeTop {
+	height:20px;
+	font-weight:bold;
+}
+#jceutils_loading{
+	position: absolute;
+	top: 40%;
+	left: 0%;
+	height: 25%;
+	width: 100%;
+	text-align: center;
+	line-height: 0;
+}
+#jceutils_imageDataContainer{
+	background-color: #fff;
+	margin: 0 auto;
+	line-height: 1.4em;
+	border: 1px solid #000000;
+	border-top: 0px;
+}
+#jceutils_imageData{
+	padding-left:10px;
+	height: 40px;
+}
+#jceutils_iframeData{
+	padding-left:10px;
+	height: 30px;
+}
+#jceutils_imageData #jceutils_imageDetails{ 
+	width: 100%; 
+	float: left; 
+	text-align: left; 
+}
+#jceutils_iframeData #jceutils_iframeDetails{ 
+	width: 100%; 
+	float: left; 
+	text-align: left; 
+}
+#jceutils_imageData #jceutils_imageNav{ 
+	width: 100%; 
+	float: left; 
+	text-align: left; 
+	color: #000000;
+}
+#jceutils_imageData #jceutils_caption{ 
+	color: #000000;
+	padding-right: 5px;
+}
+#jceutils_imageData #jceutils_navDisplayPrev #jceutils_numberDisplay #jceutils_navDisplayNext{ 
+	display: block; 
+	clear: left; 
+	padding-left: 5px;
+	padding-right: 5px;
+	padding-bottom: 5px;	
+}
+#jceutils_numberLink { 	
+	font-weight: bold;
+	text-decoration: underline;
+}
+#jceutils_closeButton{ 
+	position: absolute;
+	top: 0px; 
+	right: 0px; 
+}
+.tooltip {
+	z-index: 9999;
+	width: 180px;
+	text-align:left;
+	color: #000000;
+	background-color:#ffffff;
+	border:1px solid black;
+	padding: 4px;
+}
+.tooltip h4 {
+	font-weight: bold;
+	font-size: 11px;
+	margin: 0px;
+}
+.tooltip p {
+	font-size: 11px;
+}

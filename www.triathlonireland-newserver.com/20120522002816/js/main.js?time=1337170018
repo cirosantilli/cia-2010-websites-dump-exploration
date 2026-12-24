@@ -1,0 +1,3209 @@
+function show_reminder(){
+	$(document).ready(function(){
+		var wh = $(window).height();
+		var ph = $('#holder').height();
+
+		$('#reminder_holder').css({'height':ph+'px','visibility':'hidden','display':'block'});
+
+		var ch = $('#reminder').outerHeight();
+
+		$('#reminder_holder').css({'display':'none','visibility':'visible'});
+		
+		$('#reminder_holder').css('height',ph+'px');
+		var tpos = Math.round((wh-ch)/2);
+		if (tpos<0) tpos = 10;
+		$('#reminder').css('top',tpos+'px');
+		
+		$('#reminder_holder').fadeIn();
+	
+	});
+	return false;
+}
+
+function isValidTime(value) {
+	var pattern = new RegExp(/^(([0-1]?[0-9])|([2][0-3])):([0-5]?[0-9]):([0-5]?[0-9])?$/);
+	return pattern.test(value);
+}
+
+function isValidTimeHM(value) {
+	var pattern = new RegExp(/^(([0-1]?[0-9])|([2][0-3])):([0-5]?[0-9])?$/);
+	return pattern.test(value);
+}
+
+function IsNumeric(input){
+   return (input - 0) == input && input.length > 0;
+}
+
+function isValidEmailAddress(emailAddress) {
+	var pattern = new RegExp(/^(("[\w-\s]+")|([\w-]+(?:\.[\w-]+)*)|("[\w-\s]+")([\w-]+(?:\.[\w-]+)*))(@((?:[\w-]+\.)*\w[\w-]{0,66})\.([a-z]{2,6}(?:\.[a-z]{2})?)$)|(@\[?((25[0-5]\.|2[0-4][0-9]\.|1[0-9]{2}\.|[0-9]{1,2}\.))((25[0-5]|2[0-4][0-9]|1[0-9]{2}|[0-9]{1,2})\.){2}(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[0-9]{1,2})\]?$)/i);
+	return pattern.test(emailAddress);
+}
+
+function isValidPassword(password){
+	var pattern = new RegExp(/^.*(?=.{8,})(?=.*[A-Z])(?=.*[@#$%^&+=0-9]).*$/);
+	return pattern.test(password);
+}
+
+function select_relay_team(elem){
+	switch (elem.value){
+		case "0":{
+			$('#mem_relay_team_sel').hide();
+			$('#mem_relay_team').val('');
+			$('#lrace_other_count').val('0');
+			break;
+		}
+		case "1":{
+			$('#mem_relay_team').val('');
+			$('#mem_relay_team_sel').show();
+			$('#lrace_other_count').val('1');
+			break;
+		}
+		default:{
+			break;
+		}
+	}
+	if ($('#entries').length>0){
+		var max_entries = $('#max_entries').val();
+		if (elem.value=="1"){
+			$("#entries option[value='']").attr('selected', 'selected');
+			$("#entries option[value!='']").remove();
+			for (i=2;i<=3;i++){
+				$('#entries').append('<option value="'+i+'">'+i+'</option>');	
+			}
+		}
+		else{
+			$("#entries option[value='']").attr('selected', 'selected');
+			$("#entries option[value!='']").remove();
+			for (i=1;i<=max_entries;i++){
+				$('#entries').append('<option value="'+i+'">'+i+'</option>');	
+			}		
+		}
+	}
+}
+
+function get_club_membership(elem){
+	$('#mem_club_notice').hide();
+	var club = elem.value;	
+	$.post('scripts/get_club_membership.php',{club:club},function(data){
+		$('#mem_club_pay_holder').html(data);
+		if ($('#mem_club_pay').length>0 && $('#mem_club_pay').val()=="0"){
+			$('#mem_club_notice').show();
+		}
+	});
+}
+
+function select_lrace_other(elem){
+	switch (elem.value){
+		case "0":{
+			$('#lrace_other_content').html('');
+			$('#lrace_other_count').val('0');
+			break;
+		}
+		case "1":{
+			var next_count = parseInt($('#lrace_other_count').val())+1;
+			$('#lrace_other_count').val(next_count);
+
+			var content = '';
+			$.post('scripts/get_lrace_entry.php',{count:next_count},function(content){
+				$('#lrace_other_content').append(content);
+			})
+			break;
+		}
+		default:{
+			break;
+		}
+	}
+
+}
+
+function select_mem_country(elem){
+	switch (elem.value){
+		case "":{
+			$('#sel_mem_pcode').val('');
+			$('#sel_mem_pcode').hide();
+			$('#sel_mem_county').hide();
+			break;
+		}
+		case "Ireland":{
+			$('#sel_mem_pcode').val('');
+			$('#sel_mem_pcode').hide();
+			$('#sel_mem_county').show();
+			break;
+		}
+		default:{
+			$('#sel_mem_pcode').val('');
+			$('#sel_mem_pcode').show();
+			$('#sel_mem_county').hide();
+			break;
+		}
+	}
+
+}
+
+function select_mem_country_card(elem){
+	switch (elem.value){
+		case "":{
+			$('#sel_mem_pcode_card').val('');
+			$('#sel_mem_pcode_card').hide();
+			$('#sel_mem_county_card').hide();
+			break;
+		}
+		case "Ireland":{
+			$('#sel_mem_pcode_card').val('');
+			$('#sel_mem_pcode_card').hide();
+			$('#sel_mem_county_card').show();
+			break;
+		}
+		default:{
+			$('#sel_mem_pcode_card').val('');
+			$('#sel_mem_pcode_card').show();
+			$('#sel_mem_county_card').hide();
+			break;
+		}
+	}
+
+}
+
+function select_mem_membership(elem){
+	switch (elem.value){
+		case "S":{
+			$('#mem_proof').val('');
+			$('#btn_upload_s').siblings('em').html('');
+			$('#sel_mem_membership_s').show();
+			$('#sel_mem_membership_j').hide();
+			new AjaxUpload('#btn_upload_s', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_s').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_s').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_s').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+			break;
+		}
+		case "J":{
+			$('#mem_proof').val('');
+			$('#btn_upload_j').siblings('em').html('');
+			$('#sel_mem_membership_s').hide();
+			$('#sel_mem_membership_j').show();
+			new AjaxUpload('#btn_upload_j', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_j').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_j').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_j').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+			break;
+		}
+		default:{
+			$('#mem_proof').val('');
+			$('#sel_mem_membership_s').hide();
+			$('#sel_mem_membership_j').hide();
+			break;
+		}
+	}
+
+}
+
+var activity = 0;
+var is_ajax_upload = 0;
+
+$(document).ready(function(){
+
+	$('a.lrace_info').mouseenter(function(){
+		var id = $(this).attr('id').replace('lracei_','');
+		var top_pos = -4;
+		var scroll = parseInt($('#lrace_list').css('top'));
+		$('#lraceic_'+id).css({'visibility':'hidden','display':'block'});
+		var ct = $('#lraceic_'+id).offset().top-scroll;
+		var ch = $('#lraceic_'+id).outerHeight();
+		var ht = $('#lrace_list_holder').offset().top;
+		var hh = $('#lrace_list_holder').outerHeight();
+		var hs = ht+hh;
+		var cs = ct+ch+scroll;
+		if (cs>hs){
+			top_pos = top_pos - (cs-hs) + top_pos;
+		}
+		$('#lraceic_'+id).css('top',top_pos+'px');
+		$('#lraceic_'+id).css({'display':'none','visibility':'visible'});
+		$('#lraceic_'+id).show();
+
+	});
+	$('a.lrace_info').mouseleave(function(){
+		var id = $(this).attr('id').replace('lracei_','');
+		var top_pos = -4;
+		$('#lraceic_'+id).hide();
+		$('#lraceic_'+id).css('top',top_pos+'px');
+	});
+
+	if ($('#club_terms').length>0){
+		$('#btn_decline').live('click',function(){
+			document.location.href = 'my-membership.html';
+			return false;
+		});
+	}
+
+	$('a.ti_club_renew').live('click',function(){
+		document.location.href="club-renew.html";
+		return false;
+	});
+
+	$('a.ti_renew').live('click',function(){
+		document.location.href="membership-renew.html";
+		return false;
+	});
+
+	$('a.ti_upgrade').live('click',function(){
+		document.location.href="membership-upgrade.html";
+		return false;
+	});
+
+	if ($('#form_race_request').length>0){
+		$('#form_race_request').submit(function(){
+			var error = 0;
+			
+			if ($('#lrace_name').hasClass('err')) $('#lrace_name').removeClass('err');
+			if ($('#lrace_type').hasClass('err')) $('#lrace_type').removeClass('err');
+			if ($('#lrace_date1').hasClass('err')) $('#lrace_date1').removeClass('err');
+			if ($('#lrace_date1_time').hasClass('err')) $('#lrace_date1_time').removeClass('err');
+			if ($('#lrace_date2').hasClass('err')) $('#lrace_date2').removeClass('err');
+			if ($('#lrace_date2_time').hasClass('err')) $('#lrace_date2_time').removeClass('err');
+			if ($('#lrace_date3').hasClass('err')) $('#lrace_date3').removeClass('err');
+			if ($('#lrace_date3_time').hasClass('err')) $('#lrace_date3_time').removeClass('err');
+			if ($('#lrace_town').hasClass('err')) $('#lrace_town').removeClass('err');
+			if ($('#lrace_county').hasClass('err')) $('#lrace_county').removeClass('err');
+			if ($('#lrace_organiser_type').hasClass('err')) $('#lrace_organiser_type').removeClass('err');
+			if ($('#lrace_organisation').length>0){
+				if ($('#lrace_organisation').hasClass('err')) $('#lrace_organisation').removeClass('err');
+			}
+			if ($('#lrace_organiser_personal').hasClass('err')) $('#lrace_organiser_personal').removeClass('err');
+			if ($('#lrace_organiser_phone').hasClass('err')) $('#lrace_organiser_phone').removeClass('err');
+			if ($('#lrace_organiser_email').hasClass('err')) $('#lrace_organiser_email').removeClass('err');
+			if ($('#lrace_organiser_email2').hasClass('err')) $('#lrace_organiser_email2').removeClass('err');
+			
+			if ($('#lrace_name').val()==''){ $('#lrace_name').addClass('err'); error = 1; }
+			if ($('#lrace_type').val()==''){ $('#lrace_type').addClass('err'); error = 1; }
+			if ($('#lrace_date1').val()==''){ $('#lrace_date1').addClass('err'); error = 1; }
+			if (!isValidTimeHM($('#lrace_date1_time').val())){ $('#lrace_date1_time').addClass('err'); error = 1; }
+			if ($('#lrace_date2').val()==''){ $('#lrace_date2').addClass('err'); error = 1; }
+			if (!isValidTimeHM($('#lrace_date2_time').val())){ $('#lrace_date2_time').addClass('err'); error = 1; }
+			if ($('#lrace_date3').val()==''){ $('#lrace_date3').addClass('err'); error = 1; }
+			if (!isValidTimeHM($('#lrace_date3_time').val())){ $('#lrace_date3_time').addClass('err'); error = 1; }
+			if ($('#lrace_town').val()==''){ $('#lrace_town').addClass('err'); error = 1; }
+			if ($('#lrace_county').val()==''){ $('#lrace_county').addClass('err'); error = 1; }
+			if ($('#lrace_organiser_type').val()==''){ $('#lrace_organiser_type').addClass('err'); error = 1; }
+			if ($('#lrace_organisation').length>0){
+				if ($('#lrace_organisation').val()==''){ $('#lrace_organisation').addClass('err'); error = 1; }
+			}
+			if ($('#lrace_organiser_personal').val()==''){ $('#lrace_organiser_personal').addClass('err'); error = 1; }
+			if ($('#lrace_organiser_phone').val()==''){ $('#lrace_organiser_phone').addClass('err'); error = 1; }
+			if (!isValidEmailAddress($('#lrace_organiser_email').val())){ $('#lrace_organiser_email').addClass('err'); error = 1; }
+			if (!isValidEmailAddress($('#lrace_organiser_email2').val())){ $('#lrace_organiser_email2').addClass('err'); error = 1; }
+			
+			if (error == 1){
+				alert('Please fill in the highlighted fields.');
+				return false;			
+			}
+			else{
+				if (!$('#lrace_terms_chk').is(':checked')){
+					alert('You must read and agree with the Terms and Conditions');	
+					$('#lrace_terms_chk').siblings('label').addClass('err');
+					return false;
+				}
+				else{
+					$(this).attr('action','scripts/scr_lrace_request.php');
+					return true;				
+				}
+			}
+		});
+	}
+	
+	if ($('#form_update').length>0){
+		$('#form_update').submit(function(){
+			var error = 0;
+			
+			if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+			if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+			if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+			if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+			if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+			if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+			if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+			if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+			if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+			if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+			if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+			if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+			if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+
+
+			if ($('#mem_pcode_card').length>0){
+				if ($('#mem_pcode_card').hasClass('err')) $('#mem_pcode_card').removeClass('err');
+				if ($('#mem_pcode_card').is(':visible')){
+					if ($('#mem_pcode_card').val()==''){
+						$('#mem_pcode_card').addClass('err');
+						error = 1;
+					}
+				}
+			}
+			if ($('#mem_county_card').length>0){
+				if ($('#mem_county_card').hasClass('err')) $('#mem_county_card').removeClass('err');
+				if ($('#mem_county_card').is(':visible')){
+					if ($('#mem_county_card').val()==''){
+						$('#mem_county_card').addClass('err');
+						error = 1;
+					}
+				}
+			}
+			if ($('#mem_country_card').length>0){
+				if ($('#mem_country_card').hasClass('err')) $('#mem_country_card').removeClass('err');
+				if ($('#mem_country_card').val()==''){
+					$('#mem_country_card').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_address1_card').length>0){
+				if ($('#mem_address1_card').hasClass('err')) $('#mem_address1_card').removeClass('err');
+				if ($('#mem_address1_card').val()==''){
+					$('#mem_address1_card').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_address2_card').length>0){
+				if ($('#mem_address2_card').hasClass('err')) $('#mem_address2_card').removeClass('err');
+				if ($('#mem_address2_card').val()==''){
+					$('#mem_address2_card').addClass('err');
+					error = 1;
+				}
+			}
+
+			if ($('#mem_pcode').is(':visible')){
+				if ($('#mem_pcode').val()==''){
+					$('#mem_pcode').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_county').is(':visible')){
+				if ($('#mem_county').val()==''){
+					$('#mem_county').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_fname').val()==''){
+				$('#mem_fname').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_lname').val()==''){
+				$('#mem_lname').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_country').val()==''){
+				$('#mem_country').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_address1').val()==''){
+				$('#mem_address1').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_address2').val()==''){
+				$('#mem_address2').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_gender').val()==''){
+				$('#mem_gender').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_dob_day').val()==''){
+				$('#mem_dob_day').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_dob_month').val()==''){
+				$('#mem_dob_month').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_dob_year').val()==''){
+				$('#mem_dob_year').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_phone').val()==''){
+				$('#mem_phone').addClass('err');
+				error = 1;
+			}
+			if (!isValidEmailAddress($('#mem_email').val())){
+				$('#mem_email').addClass('err');
+				error = 1;
+			}
+			if (error == 1){
+				alert('Please fill in the highlighted fields.');
+				return false;
+			}
+			else{
+				var is_email = 1;
+				var id = $('#id').val();
+				$.ajax({
+					url: 'scripts/scr_members_email.php', 
+					type: 'post', 
+					async: false,
+					data: 'id='+id+'&email='+$('#mem_email').val(),
+					success: function(data){
+						is_email = data;
+					},
+					error:function(){
+						is_email = -1;
+						return false;
+					}
+				});
+				if (is_email==0){
+					return true
+				}
+				else{
+					if (is_email==-1){
+						alert('Unable to verify e-mail address');				
+					}
+					else{
+						$('#mem_email').addClass('err');
+						alert('The e-mail address is already registered.');
+					}
+					return false;
+				}
+			}			
+		});
+	}
+
+	if ($('#form_password').length>0){
+		$('#form_password').submit(function(){
+			var error = 0;
+
+			if ($('#mem_password').hasClass('err')) $('#mem_password').removeClass('err');
+			if ($('#mem_password_new').hasClass('err')) $('#mem_password_new').removeClass('err');
+			if ($('#mem_password_newc').hasClass('err')) $('#mem_password_newc').removeClass('err');
+
+			if ($('#mem_password').val()==''){
+				$('#mem_password').addClass('err');
+				error = 1;
+			}
+			if (!isValidPassword($('#mem_password_new').val())){
+				$('#mem_password_new').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_password_newc').val()==''){
+				$('#mem_password_newc').addClass('err');
+				error = 1;
+			}
+			if (error == 1){
+				alert('Please fill in the highlighted fields.');
+				return false;
+			}
+			else{
+				if ($('#mem_password_new').val()!=$('#mem_password_newc').val()){
+					$('#mem_password_new').addClass('err');
+					$('#mem_password_newc').addClass('err');
+					alert('Your passwords don\'t match');
+					return false;
+				}
+				else{
+					return true;
+				}
+			}
+		});
+	
+	}
+
+	if ($('#lrace_list').length>0){
+		$('#lrace_list').jScrollPane({scrollbarWidth:10,scrollbarMargin:0,animateTo:true});
+	}
+
+	if ($('#form_apply_race').length>0){
+		if ($('#apply_race_terms_leftc').length>0){
+			$('#apply_race_terms_leftc').jScrollPane({scrollbarWidth:5});
+		}
+		if ($('#apply_race_terms_rightc').length>0){
+			$('#apply_race_terms_rightc').jScrollPane({scrollbarWidth:5});
+		}
+
+		if ($('#apply_races').length>0){
+			$('#apply_races .rc4 input').live('click',function(){
+				if ($(this).is(':checked')){
+					$(this).parent().parent().addClass('rrow_sel');
+				}
+				else{
+					$(this).parent().parent().removeClass('rrow_sel');				
+				}
+			});		
+		}
+	
+		$('#btn_back').live('click',function(){
+			var step = parseInt($('#step').val())-2;
+			$('#step').val(step);
+			$('#form_apply_race').submit();	
+			return false;
+		});
+
+		if ($('#race_elig_q_date').length>0){
+			if ($('#race_elig_q_date').attr('type')!='hidden'){
+				$('#race_elig_q_date').datepicker({
+					showOn: 'button',
+					buttonImage: 'css/images/ico_calendar.gif',
+					buttonImageOnly: true,
+					dateFormat:'dd/mm/yy',
+					showOn:'both',
+					changeMonth: true,
+					changeYear: true,
+					yearRange: "-99:+0"
+				});
+			}
+		}
+		if ($('#race_elig_q_event_date').length>0){
+			if ($('#race_elig_q_event_date').attr('type')!='hidden'){
+				$('#race_elig_q_event_date').datepicker({
+					showOn: 'button',
+					buttonImage: 'css/images/ico_calendar.gif',
+					buttonImageOnly: true,
+					dateFormat:'dd/mm/yy',
+					showOn:'both',
+					changeMonth: true,
+					changeYear: true,
+					yearRange: "-99:+0"
+				});
+			}
+		}
+		if ($('#race_elig_q_yes').length>0){
+			if ($('#race_elig_q_yes').attr('type')!='hidden'){
+				$('#race_elig_q_yes').live('click',function(){
+					if ($(this).is(':checked')){
+						$('#race_elig_extra').show();
+					}
+				});
+			}
+		}
+		if ($('#race_elig_q_no').length>0){
+			if ($('#race_elig_q_no').attr('type')!='hidden'){
+				$('#race_elig_q_no').live('click',function(){
+					if ($(this).is(':checked')){
+						$('#race_elig_extra').hide();
+						$('#race_elig_q_name').val('');
+						$('#race_elig_q_event_name').val('');
+						$('#race_elig_q_event_location').val('');
+						$('#race_elig_q_event_date').val('');
+						$('#race_elig_q_date').val('');
+					}
+				});
+			}
+		}
+		$('#form_apply_race').submit(function(){
+
+			if ($('#step').val()==6) $('#form_apply_race').attr('action','scripts/scr_race_apply.php');
+
+			var step = $('#step').val();
+			var error = 0;
+			switch (step){
+				case "2":{
+					if ($('#race_elig_label').length>0){
+						if ($('#race_elig_label').hasClass('err')) $('#race_elig_label').removeClass('err');
+						if ($('#race_elig_q_label').hasClass('err')) $('#race_elig_q_label').removeClass('err');
+						if (!$('#race_elig_q1').is(':checked') && !$('#race_elig_q2').is(':checked') && !$('#race_elig_q3').is(':checked')){
+							$('#race_elig_label').addClass('err');
+							error = 1;
+						}
+						if (!$('#race_elig_q_yes').is(':checked') && !$('#race_elig_q_no').is(':checked')){
+							$('#race_elig_q_label').addClass('err');
+							error = 1;
+						}
+						if ($('#race_elig_q_yes').is(':checked')){
+							if ($('#race_elig_q_name').hasClass('err')) $('#race_elig_q_name').removeClass('err');
+							if ($('#race_elig_q_event_name').hasClass('err')) $('#race_elig_q_event_name').removeClass('err');
+							if ($('#race_elig_q_event_location').hasClass('err')) $('#race_elig_q_event_location').removeClass('err');
+							if ($('#race_elig_q_event_date').hasClass('err')) $('#race_elig_q_event_date').removeClass('err');
+							if ($('#race_elig_q_date').hasClass('err')) $('#race_elig_q_date').removeClass('err');
+							if ($('#race_elig_q_name').val()==''){
+								$('#race_elig_q_name').addClass('err');
+								error = 1;
+							}
+							if ($('#race_elig_q_event_name').val()==''){
+								$('#race_elig_q_event_name').addClass('err');
+								error = 1;
+							}
+							if ($('#race_elig_q_event_location').val()==''){
+								$('#race_elig_q_event_location').addClass('err');
+								error = 1;
+							}
+							if ($('#race_elig_q_event_date').val()==''){
+								$('#race_elig_q_event_date').addClass('err');
+								error = 1;
+							}
+							if ($('#race_elig_q_date').val()==''){
+								$('#race_elig_q_date').addClass('err');
+								error = 1;
+							}
+						}
+					}
+					break;
+				}
+				case "3":{
+					if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+					if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+					if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+					if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+					if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+					if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+					if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+					if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+					if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+					if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+					if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+					if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+					if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+
+					if ($('#mem_country_card').hasClass('err')) $('#mem_country_card').removeClass('err');
+					if ($('#mem_address1_card').hasClass('err')) $('#mem_address1_card').removeClass('err');
+					if ($('#mem_address2_card').hasClass('err')) $('#mem_address2_card').removeClass('err');
+					if ($('#mem_pcode_card').hasClass('err')) $('#mem_pcode_card').removeClass('err');
+					if ($('#mem_county_card').hasClass('err')) $('#mem_county_card').removeClass('err');
+
+					if ($('#mem_pcode').is(':visible')){
+						if ($('#mem_pcode').val()==''){
+							$('#mem_pcode').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county').is(':visible')){
+						if ($('#mem_county').val()==''){
+							$('#mem_county').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_fname').val()==''){
+						$('#mem_fname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_lname').val()==''){
+						$('#mem_lname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_country').val()==''){
+						$('#mem_country').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1').val()==''){
+						$('#mem_address1').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2').val()==''){
+						$('#mem_address2').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_gender').val()==''){
+						$('#mem_gender').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_day').val()==''){
+						$('#mem_dob_day').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_month').val()==''){
+						$('#mem_dob_month').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_year').val()==''){
+						$('#mem_dob_year').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_phone').val()==''){
+						$('#mem_phone').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_email').val()==''){
+						$('#mem_email').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_pcode_card').is(':visible')){
+						if ($('#mem_pcode_card').val()==''){
+							$('#mem_pcode_card').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county_card').is(':visible')){
+						if ($('#mem_county_card').val()==''){
+							$('#mem_county_card').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_country_card').val()==''){
+						$('#mem_country_card').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1_card').val()==''){
+						$('#mem_address1_card').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2_card').val()==''){
+						$('#mem_address2_card').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_gender_card').val()==''){
+						$('#mem_gender_card').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_phone_card').val()==''){
+						$('#mem_phone_card').addClass('err');
+						error = 1;
+					}
+					break;
+				}
+				case "4":{
+					if ($('#apply_races').length>0){
+						var is_checked = 0;
+						$('#apply_races .rc4 input[type=checkbox]').each(function(){
+							if ($(this).is(':checked')){
+								is_checked = 1;
+							}
+						});
+						if (is_checked==0){
+							error = 2;
+						}
+					}
+					break;
+				}
+				default:{
+					break;
+				}
+			}
+			var is_submit = 0;
+			switch (error){
+				case 1:{
+					alert('Please fill in the highlighted fields!');
+					break;
+				}
+				case 2:{
+					alert('Please select a race!');
+					break;
+				}
+				default:{
+					is_submit = 1;
+					break;
+				}
+			}
+			if (is_submit==1){
+				return true;
+			}
+			else{
+				return false;
+			}
+		});
+		
+	}
+
+
+	if ($('#form_apply_lrace').length>0){ // Local Races
+
+		$('#btn_entry_add').live('click',function(){
+			var next_count = parseInt($('#lrace_other_count').val())+1;
+			var r = 1;
+			var mem_relay_apply = $('#mem_relay_apply').val();
+			var content = '';
+			$.post('scripts/get_lrace_entry.php',{count:next_count,r:r,mem_relay_apply:mem_relay_apply},function(content){
+				if (next_count==2 && mem_relay_apply==1){
+					$('#btn_entry_remove').show();
+					$('#btn_entry_add').hide();
+				}
+				$('#lrace_other_count').val(next_count);
+				$('#lrace_other_icontent').append(content);
+			})
+			return false;
+		});
+
+		$('#btn_entry_remove').live('click',function(){
+			var count = $('#lrace_other_count').val();
+			var mem_relay_apply = $('#mem_relay_apply').val();
+			if (confirm('Are you sure?')){
+				$('#lrace_entry'+count).remove();
+				var entries = $('.lrace_entry_content').size();
+				if (mem_relay_apply==1 && entries==1){
+					$('#btn_entry_remove').hide();
+					$('#btn_entry_add').show();				
+				}
+				$('#lrace_other_count').val(entries);
+				if (entries==0){
+					$('#lrace_other_content').html('');
+					$('#lrace_other_count').val('0');
+					$("#lrace_other option[value='0']").attr('selected', 'selected');
+				}
+			}
+		});
+
+		if ($('#apply_lrace_terms_leftc').length>0){
+			$('#apply_lrace_terms_leftc').jScrollPane({scrollbarWidth:5});
+		}
+		if ($('#apply_lrace_terms_rightc').length>0){
+			$('#apply_lrace_terms_rightc').jScrollPane({scrollbarWidth:5});
+		}
+
+		if ($('#apply_lraces').length>0){
+			$('#apply_lraces .rc4 input').live('click',function(){
+				if ($(this).is(':checked')){
+					$(this).parent().parent().addClass('rrow_sel');
+				}
+				else{
+					$(this).parent().parent().removeClass('rrow_sel');				
+				}
+			});		
+		}
+	
+		$('#btn_back').live('click',function(){
+			var step = parseInt($('#step').val())-2;
+			if ($('#entries').val()==1 && $('#step').val()==6){
+				step = step-1;
+			}
+			if ($('#additional_info').val()==0 && $('#step').val()==9){
+				step = step-1;
+			}
+			$('#step').val(step);
+			$('#form_apply_lrace').submit();
+			return false;
+		});
+
+		$('input.entry_ignore[type=checkbox]').live('click',function(){
+			if ($(this).is(':checked')){
+				var pos = $(this).attr('id').replace('_ignore','').replace('entry','');
+				$('#entry'+pos+'_fname').val('');
+				$('#entry'+pos+'_mname').val('');
+				$('#entry'+pos+'_lname').val('');
+				$('#entry'+pos+'_gender')[0].selectedIndex = 0
+				$('#entry'+pos+'_dob_day')[0].selectedIndex = 0
+				$('#entry'+pos+'_dob_month')[0].selectedIndex = 0
+				$('#entry'+pos+'_dob_year')[0].selectedIndex = 0
+				$('#entry'+pos+'_country')[0].selectedIndex = 0
+				$('#entry'+pos+'_country_origin')[0].selectedIndex = 0
+				$('#entry'+pos+'_email').val('');
+				$('#entry'+pos+'_club')[0].selectedIndex = 0
+				$('#entry'+pos+'_tshirt')[0].selectedIndex = 0
+				$('#entry'+pos+'_comments').val('');
+			}
+		});
+
+		$('#form_apply_lrace').submit(function(){
+
+			if ($('#step').val()==9) $('#form_apply_lrace').attr('action','scripts/scr_lrace_apply.php');
+
+			var step = $('#step').val();
+			var error = 0;
+			switch (step){
+				case "2":{
+					if ($('#is_mem_login').hasClass('err')) $('#is_mem_login').removeClass('err');
+					if ($('#is_mem_login').val()==''){
+						$('#is_mem_login').addClass('err');
+						error = 1;
+					}
+					else{
+						if ($('#is_mem_login').val()=='1'){
+							var lrace = $('#lrace').val();
+							document.location.href='login.html?lrace='+lrace;
+							return false;
+						}
+					}
+					break;
+				}
+				case "3":{
+					if ($('#entries').hasClass('err')) $('#entries').removeClass('err');
+					if ($('#entries').val()==''){
+						$('#entries').addClass('err');
+						error = 1;
+					}					
+					if ($('#mem_relay_apply').val()==1){
+						if ($('#entries').val()>3){
+							$('#entries').addClass('err');
+							error = 1;						
+						}
+						if ($('#mem_relay_team').val()==''){
+							$('#mem_relay_team').addClass('err');
+							error = 1;
+						}					
+					}
+					break;
+				}
+				case "4":{
+					if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+					if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+					if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+					if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+					if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+					if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+					if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+					if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+					if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+					if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+					if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+					if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+					if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+					if ($('#mem_relay_team').hasClass('err')) $('#mem_relay_team').removeClass('err');
+
+					if ($('#mem_tshirt').hasClass('err')) $('#mem_tshirt').removeClass('err');
+					if ($('#mem_country_origin').hasClass('err')) $('#mem_country_origin').removeClass('err');
+					
+					if ($('#mem_email_confirm').length>0){
+						if ($('#mem_email').val()!=''){
+							$('#mem_account').val($('#mem_email').val());
+						}
+						if ($('#mem_email_confirm').hasClass('err')) $('#mem_email_confirm').removeClass('err');
+						if ($('#mem_email_confirm').val()=='' || $('#mem_email').val()!=$('#mem_email_confirm').val()){
+							$('#mem_email_confirm').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_password').length>0){
+						if ($('#mem_password').hasClass('err')) $('#mem_password').removeClass('err');
+						if (!isValidPassword($('#mem_password').val())){
+							$('#mem_password').addClass('err');
+							error = 1;
+						}
+						if ($('#mem_password_confirm').hasClass('err')) $('#mem_password_confirm').removeClass('err');
+						if ($('#mem_password_confirm').val()==''){
+							$('#mem_password_confirm').addClass('err');
+							error = 1;
+						}
+					}
+
+
+					if ($('#mem_pcode').is(':visible')){
+						if ($('#mem_pcode').val()==''){
+							$('#mem_pcode').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county').is(':visible')){
+						if ($('#mem_county').val()==''){
+							$('#mem_county').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_fname').val()==''){
+						$('#mem_fname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_lname').val()==''){
+						$('#mem_lname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_country').val()==''){
+						$('#mem_country').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1').val()==''){
+						$('#mem_address1').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2').val()==''){
+						$('#mem_address2').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_gender').val()==''){
+						$('#mem_gender').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_day').val()==''){
+						$('#mem_dob_day').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_month').val()==''){
+						$('#mem_dob_month').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_year').val()==''){
+						$('#mem_dob_year').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_phone').val()==''){
+						$('#mem_phone').addClass('err');
+						error = 1;
+					}
+					if (!isValidEmailAddress($('#mem_email').val())){
+						$('#mem_email').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_password').length>0 && error == 0){
+						if ($('#mem_password').val()!=$('#mem_password_confirm').val()){
+							$('#mem_password').addClass('err');
+							$('#mem_password_confirm').addClass('err');
+							error = 3;
+						}
+					}
+					if ($('#mem_relay_apply').val()==1){
+						if ($('#mem_relay_team').val()==''){
+							$('#mem_relay_team').addClass('err');
+							error = 1;
+						}					
+					}
+					
+					if ($('#mem_country_origin').val()==''){
+						$('#mem_country_origin').addClass('err');
+						error = 1;
+					}
+					
+					if ($('#entries').val()==1 && error == 0){
+						$('#step').val(parseInt($('#step').val())+1);
+					}					
+					break;
+				}
+				case "5":{
+					var lrace_other = $('#lrace_other').val();
+					var mem_relay_apply = $('#mem_relay_apply').val();
+					var lrace_other_count = $('#lrace_other_count').val();
+					if (lrace_other==1 || mem_relay_apply==1){
+						var error = 0;
+						for (i=1;i<=lrace_other_count;i++){
+
+							var entry_ignore = $('#entry'+i+'_ignore').val();
+
+							if ($('#entry'+i+'_ignore').is(':checkbox') && $('#entry'+i+'_ignore').is(':checked')){
+								entry_ignore = 1;
+							}
+							else{
+								entry_ignore = 0;
+							}
+
+							var entry_fname = 'entry'+i+'_fname';
+							var entry_lname = 'entry'+i+'_lname';
+							var entry_gender = 'entry'+i+'_gender';
+							var entry_dob_day = 'entry'+i+'_dob_day';
+							var entry_dob_month = 'entry'+i+'_dob_month';
+							var entry_dob_year = 'entry'+i+'_dob_year';
+
+							var entry_country = 'entry'+i+'_country';
+							var entry_country_origin = 'entry'+i+'_country_origin';
+							var entry_email = 'entry'+i+'_email';
+							var entry_tshirt = 'entry'+i+'_tshirt';
+
+							if ($('#'+entry_fname).hasClass('err')) $('#'+entry_fname).removeClass('err');							
+							if ($('#'+entry_lname).hasClass('err')) $('#'+entry_lname).removeClass('err');							
+							if ($('#'+entry_gender).hasClass('err')) $('#'+entry_gender).removeClass('err');							
+							if ($('#'+entry_dob_day).hasClass('err')) $('#'+entry_dob_day).removeClass('err');							
+							if ($('#'+entry_dob_month).hasClass('err')) $('#'+entry_dob_month).removeClass('err');							
+							if ($('#'+entry_dob_year).hasClass('err')) $('#'+entry_dob_year).removeClass('err');							
+							if ($('#'+entry_country).hasClass('err')) $('#'+entry_country).removeClass('err');							
+							if ($('#'+entry_country_origin).hasClass('err')) $('#'+entry_country_origin).removeClass('err');							
+							if ($('#'+entry_email).hasClass('err')) $('#'+entry_email).removeClass('err');							
+							if ($('#'+entry_tshirt).hasClass('err')) $('#'+entry_tshirt).removeClass('err');							
+							
+							if (entry_ignore==0){
+								if ($('#'+entry_fname).val()==''){ $('#'+entry_fname).addClass('err'); error = 1; }
+								if ($('#'+entry_lname).val()==''){ $('#'+entry_lname).addClass('err'); error = 1; }
+								if ($('#'+entry_gender).val()==''){ $('#'+entry_gender).addClass('err'); error = 1; }
+	
+								if ($('#'+entry_dob_day).val()==''){ $('#'+entry_dob_day).addClass('err'); error = 1; }
+								if ($('#'+entry_dob_month).val()==''){ $('#'+entry_dob_month).addClass('err'); error = 1; }
+								if ($('#'+entry_dob_year).val()==''){ $('#'+entry_dob_year).addClass('err'); error = 1; }
+	
+								if ($('#'+entry_country).val()==''){ $('#'+entry_country).addClass('err'); error = 1; }
+								if ($('#'+entry_country_origin).val()==''){ $('#'+entry_country_origin).addClass('err'); error = 1; }
+								if (!isValidEmailAddress($('#'+entry_email).val())){ $('#'+entry_email).addClass('err'); error = 1; }
+							}
+						}
+					}
+					break;
+				}
+				case "6":{
+					if ($('#apply_lraces').length>0){
+						var is_checked = 0;
+						$('#apply_lraces .rc4 input[type=checkbox]').each(function(){
+							if ($(this).is(':checked')){
+								is_checked = 1;
+							}
+						});
+						if (is_checked==0){
+							error = 2;
+						}
+					}
+					break;
+				}
+				case "7":{
+					if ($('#additional_info').val()==0 && error == 0){
+						$('#step').val(parseInt($('#step').val())+1);
+					}
+					break;
+				}
+				case "8":{
+					$('input.vtime').each(function(){
+						if ($(this).hasClass('err')) $(this).removeClass('err');
+						if (!isValidTime($(this).val())){
+							$(this).addClass('err');
+							error = 4;
+						}
+					});
+					break;
+				}
+				default:{
+					break;
+				}
+			}
+			var is_submit = 0;
+			switch (error){
+				case 1:{
+					alert('Please fill in the highlighted fields!');
+					break;
+				}
+				case 2:{
+					alert('Please select a race!');
+					break;
+				}
+				case 3:{
+					alert('Your passwords don\'t match');
+					break;
+				}
+				case 4:{
+					alert('Incorrect time format in the highlighted fields!\nThe format is HH:MM:SS.\n');
+					break;
+				}
+				default:{
+					is_submit = 1;
+					break;
+				}
+			}
+			if (is_submit==1){
+				return true;
+			}
+			else{
+				return false;
+			}
+		});
+		
+	}
+
+	if ($('#form_purchase_odl').length>0){ // Purchase ODL
+
+		if ($('#apply_odl').length>0){
+			$('#apply_odl .odlc5 input').live('click',function(){
+				if ($(this).is(':checked')){
+					$(this).parent().parent().addClass('odlrow_sel');
+				}
+				else{
+					$(this).parent().parent().removeClass('odlrow_sel');				
+				}
+			});		
+		}
+	
+		$('#btn_back').live('click',function(){
+			var step = parseInt($('#step').val())-2;
+			if ($('#entries').val()==1 && $('#step').val()==6){
+				step = step-1;
+			}
+			if ($('#additional_info').val()==0 && $('#step').val()==9){
+				step = step-1;
+			}
+			$('#step').val(step);
+			$('#form_purchase_odl').submit();
+			return false;
+		});
+
+		$('input.entry_ignore[type=checkbox]').live('click',function(){
+			if ($(this).is(':checked')){
+				var pos = $(this).attr('id').replace('_ignore','').replace('entry','');
+				$('#entry'+pos+'_fname').val('');
+				$('#entry'+pos+'_mname').val('');
+				$('#entry'+pos+'_lname').val('');
+				$('#entry'+pos+'_gender')[0].selectedIndex = 0
+				$('#entry'+pos+'_dob_day')[0].selectedIndex = 0
+				$('#entry'+pos+'_dob_month')[0].selectedIndex = 0
+				$('#entry'+pos+'_dob_year')[0].selectedIndex = 0
+				$('#entry'+pos+'_country')[0].selectedIndex = 0
+				$('#entry'+pos+'_country_origin')[0].selectedIndex = 0
+				$('#entry'+pos+'_email').val('');
+				$('#entry'+pos+'_club')[0].selectedIndex = 0
+				$('#entry'+pos+'_tshirt')[0].selectedIndex = 0
+				$('#entry'+pos+'_comments').val('');
+			}
+		});
+
+		$('#form_purchase_odl').submit(function(){
+
+			if ($('#step').val()==6) $('#form_purchase_odl').attr('action','scripts/scr_purchase_odl.php');
+
+			var step = $('#step').val();
+			var error = 0;
+			switch (step){
+				case "2":{
+					if ($('#is_mem_login').hasClass('err')) $('#is_mem_login').removeClass('err');
+					if ($('#is_mem_login').val()==''){
+						$('#is_mem_login').addClass('err');
+						error = 1;
+					}
+					else{
+						if ($('#is_mem_login').val()=='1'){
+							document.location.href='login.html?odl=1';
+							return false;
+						}
+					}
+					break;
+				}
+				case "3":{
+					if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+					if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+					if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+					if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+					if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+					if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+					if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+					if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+					if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+					if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+					if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+					if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+					if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+					
+					if ($('#mem_email_confirm').length>0){
+						if ($('#mem_email').val()!=''){
+							$('#mem_account').val($('#mem_email').val());
+						}
+						if ($('#mem_email_confirm').hasClass('err')) $('#mem_email_confirm').removeClass('err');
+						if ($('#mem_email_confirm').val()=='' || $('#mem_email').val()!=$('#mem_email_confirm').val()){
+							$('#mem_email_confirm').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_password').length>0){
+						if ($('#mem_password').hasClass('err')) $('#mem_password').removeClass('err');
+						if (!isValidPassword($('#mem_password').val())){
+							$('#mem_password').addClass('err');
+							error = 1;
+						}
+						if ($('#mem_password_confirm').hasClass('err')) $('#mem_password_confirm').removeClass('err');
+						if ($('#mem_password_confirm').val()==''){
+							$('#mem_password_confirm').addClass('err');
+							error = 1;
+						}
+					}
+
+
+					if ($('#mem_pcode').is(':visible')){
+						if ($('#mem_pcode').val()==''){
+							$('#mem_pcode').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county').is(':visible')){
+						if ($('#mem_county').val()==''){
+							$('#mem_county').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_fname').val()==''){
+						$('#mem_fname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_lname').val()==''){
+						$('#mem_lname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_country').val()==''){
+						$('#mem_country').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1').val()==''){
+						$('#mem_address1').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2').val()==''){
+						$('#mem_address2').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_gender').val()==''){
+						$('#mem_gender').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_day').val()==''){
+						$('#mem_dob_day').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_month').val()==''){
+						$('#mem_dob_month').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_year').val()==''){
+						$('#mem_dob_year').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_phone').val()==''){
+						$('#mem_phone').addClass('err');
+						error = 1;
+					}
+					if (!isValidEmailAddress($('#mem_email').val())){
+						$('#mem_email').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_password').length>0 && error == 0){
+						if ($('#mem_password').val()!=$('#mem_password_confirm').val()){
+							$('#mem_password').addClass('err');
+							$('#mem_password_confirm').addClass('err');
+							error = 3;
+						}
+					}
+					break;
+				}
+				case "4":{
+					if ($('#apply_odl').length>0){
+						var is_checked = 0;
+						$('#apply_odl .odlc5 input[type=checkbox]').each(function(){
+							if ($(this).is(':checked')){
+								is_checked = 1;
+							}
+						});
+						if (is_checked==0){
+							error = 2;
+						}
+					}
+					break;
+				}
+				default:{
+					break;
+				}
+			}
+			var is_submit = 0;
+			switch (error){
+				case 1:{
+					alert('Please fill in the highlighted fields!');
+					break;
+				}
+				case 2:{
+					alert('Please select a race!');
+					break;
+				}
+				case 3:{
+					alert('Your passwords don\'t match');
+					break;
+				}
+				default:{
+					is_submit = 1;
+					break;
+				}
+			}
+			if (is_submit==1){
+				return true;
+			}
+			else{
+				return false;
+			}
+		});
+		
+	}
+	
+	if ($('#form_renew_club').length>0){
+		$('#btn_back').live('click',function(){
+			var cpay = $('#mem_club_pay').val();
+			var step = parseInt($('#step').val())-2;
+			if ($('#step').val() && cpay==0){
+				step = parseInt($('#step').val())-3;
+			}	
+			$('#step').val(step);
+			$('#form_renew_club').submit();	
+			return false;
+		});
+
+		$('#form_renew_club').submit(function(){
+
+			if ($('#step').val()==4) $('#form_renew_club').attr('action','scripts/scr_renew_club.php');
+
+			var step = $('#step').val();
+			var error = 0;
+			switch (step){
+				case "2":{
+					if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+					if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+					if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+					if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+					if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+					if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+					if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+					if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+					if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+					if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+					if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+					if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+					if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+
+					if ($('#mem_club').hasClass('err')) $('#mem_club').removeClass('err');
+					if ($('#mem_club_pay').hasClass('err')) $('#mem_club_pay').removeClass('err');
+					if ($('#mem_club_pay_fee').hasClass('err')) $('#mem_club_pay_fee').removeClass('err');
+
+					if ($('#mem_pcode').is(':visible')){
+						if ($('#mem_pcode').val()==''){
+							$('#mem_pcode').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county').is(':visible')){
+						if ($('#mem_county').val()==''){
+							$('#mem_county').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_fname').val()==''){
+						$('#mem_fname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_lname').val()==''){
+						$('#mem_lname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_country').val()==''){
+						$('#mem_country').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1').val()==''){
+						$('#mem_address1').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2').val()==''){
+						$('#mem_address2').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_gender').val()==''){
+						$('#mem_gender').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_day').val()==''){
+						$('#mem_dob_day').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_month').val()==''){
+						$('#mem_dob_month').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_year').val()==''){
+						$('#mem_dob_year').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_phone').val()==''){
+						$('#mem_phone').addClass('err');
+						error = 1;
+					}
+					if (!isValidEmailAddress($('#mem_email').val())){
+						$('#mem_email').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club').val()==''){
+						$('#mem_club').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club_pay').val()==''){
+						$('#mem_club_pay').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club_pay').length>0 && $('#mem_club_pay').val()=='1' && $('#mem_club_pay_fee').val()==''){
+						$('#mem_club_pay_fee').addClass('err');
+						error = 1;
+					}
+					break;
+				}
+				default:{
+					break;
+				}
+			}
+			var is_submit = 0;
+			switch (error){
+				case 1:{
+					alert('Please fill in the highlighted fields!');
+					break;
+				}
+				default:{
+					is_submit = 1;
+					if (step==2 && $('#mem_club_pay').val()=='0'){
+						$('#step').val('3');
+					}
+					break;
+				}
+			}
+			if (is_submit==1){
+				return true;
+			}
+			else{
+				return false;
+			}
+		});
+	}
+	
+	if ($('#form_register').length>0){
+		$('#mem_club_pay').live('change',function(){
+			var val = $(this).val();
+			if (val!=''){
+				$('#mem_club').addClass('ro');
+				$('#mem_club').attr('disabled',true);
+				$.post('scripts/get_club_fee.php',{club:val},function(data){
+					$('#mem_club_pay_fee').html(data);
+					$('#mem_club_pay_fee_holder').show();
+				});
+			}
+			else{
+				$('#mem_club_pay_fee_holder').hide();
+				$('#mem_club_pay_fee').html('');
+				$('#mem_club').removeClass('ro');
+				$('#mem_club').attr('disabled',false);			
+			}
+		});
+
+		$('#mem_club').change(function(){
+			var val = $(this).val();
+			if (val!=''){
+				$('#mem_club_pay').addClass('ro');
+				$('#mem_club_pay').attr('disabled',true);
+				$('#mem_club_notice').show();
+			}
+			else{
+				$('#mem_club_pay').removeClass('ro');
+				$('#mem_club_pay').attr('disabled',false);			
+				$('#mem_club_notice').hide();
+			}
+		});
+	
+		$('#btn_back').live('click',function(){
+			var step = parseInt($('#step').val())-2;
+			$('#step').val(step);
+			$('#form_register').submit();	
+			return false;
+		});
+		if ($('#sel_mem_membership_j').is(':visible')){
+			new AjaxUpload('#btn_upload_j', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_j').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_j').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_j').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+		}
+		if ($('#sel_mem_membership_s').is(':visible')){
+			new AjaxUpload('#btn_upload_s', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_s').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_s').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_s').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+		}
+
+		$('#form_register').submit(function(){
+			var error = 0;
+			
+			if ($('#step').val()==5) $('#form_register').attr('action','scripts/scr_register.php');
+			
+			if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+			if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+			if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+			if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+			if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+			if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+			if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+			if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+			if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+			if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+			if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+			if ($('#mem_email_confirm').hasClass('err')) $('#mem_email_confirm').removeClass('err');
+			if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+			if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+			if ($('#mem_marketing').hasClass('err')) $('#mem_marketing').removeClass('err');
+			if ($('#mem_club_pay_fee').hasClass('err')) $('#mem_club_pay_fee').removeClass('err');
+
+
+			if ($('#mem_membership').length>0 && $('#step').val()==4){
+				if ($('#mem_membership').hasClass('err')) $('#mem_membership').removeClass('err');
+				if ($('#mem_membership').val()==''){
+					$('#mem_membership').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_pcode_card').length>0 && $('#step').val()==4){
+				if ($('#mem_pcode_card').hasClass('err')) $('#mem_pcode_card').removeClass('err');
+				if ($('#mem_pcode_card').is(':visible')){
+					if ($('#mem_pcode_card').val()==''){
+						$('#mem_pcode_card').addClass('err');
+						error = 1;
+					}
+				}
+			}
+			if ($('#mem_county_card').length>0 && $('#step').val()==4){
+				if ($('#mem_county_card').hasClass('err')) $('#mem_county_card').removeClass('err');
+				if ($('#mem_county_card').is(':visible')){
+					if ($('#mem_county_card').val()==''){
+						$('#mem_county_card').addClass('err');
+						error = 1;
+					}
+				}
+			}
+			if ($('#mem_country_card').length>0 && $('#step').val()==4){
+				if ($('#mem_country_card').hasClass('err')) $('#mem_country_card').removeClass('err');
+				if ($('#mem_country_card').val()==''){
+					$('#mem_country_card').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_address1_card').length>0 && $('#step').val()==4){
+				if ($('#mem_address1_card').hasClass('err')) $('#mem_address1_card').removeClass('err');
+				if ($('#mem_address1_card').val()==''){
+					$('#mem_address1_card').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_address2_card').length>0 && $('#step').val()==4){
+				if ($('#mem_address2_card').hasClass('err')) $('#mem_address2_card').removeClass('err');
+				if ($('#mem_address2_card').val()==''){
+					$('#mem_address2_card').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_password').length>0 && $('#step').val()==4){
+				if ($('#mem_password').hasClass('err')) $('#mem_password').removeClass('err');
+				if (!isValidPassword($('#mem_password').val())){
+					$('#mem_password').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_password_confirm').length>0 && $('#step').val()==4){
+				if ($('#mem_password_confirm').hasClass('err')) $('#mem_password_confirm').removeClass('err');
+				if ($('#mem_password_confirm').val()==''){
+					$('#mem_password_confirm').addClass('err');
+					error = 1;
+				}
+			}
+
+			if ($('#mem_pcode').is(':visible')){
+				if ($('#mem_pcode').val()==''){
+					$('#mem_pcode').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_county').is(':visible')){
+				if ($('#mem_county').val()==''){
+					$('#mem_county').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_fname').val()==''){
+				$('#mem_fname').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_lname').val()==''){
+				$('#mem_lname').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_country').val()==''){
+				$('#mem_country').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_address1').val()==''){
+				$('#mem_address1').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_address2').val()==''){
+				$('#mem_address2').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_gender').val()==''){
+				$('#mem_gender').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_dob_day').val()==''){
+				$('#mem_dob_day').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_dob_month').val()==''){
+				$('#mem_dob_month').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_dob_year').val()==''){
+				$('#mem_dob_year').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_phone').val()==''){
+				$('#mem_phone').addClass('err');
+				error = 1;
+			}
+			if (!isValidEmailAddress($('#mem_email').val())){
+				$('#mem_email').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_email_confirm').val()==''){
+				$('#mem_email_confirm').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_marketing').val()==''){
+				$('#mem_marketing').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_club_pay').val()!='' && $('#mem_club_pay_fee').val()==''){
+				$('#mem_club_pay_fee').addClass('err');
+				error = 1;
+			}
+			if ($('#step').val()==4 && $('#mem_membership').val()=='J' && $('#is_age').val()==1){
+				$('#mem_membership').addClass('err');
+				error = 2;
+			}
+			if (error != 0){
+				if (error == 2){
+					alert('You must be 19yrs old or less on 31st December of the membership year for which you are applying, to be eligible for junior membership.');
+				}
+				else{
+					alert('Please fill in the highlighted fields.');
+				}
+				return false;
+			}
+			else{
+				if ($('#mem_email').val()!=$('#mem_email_confirm').val()){
+					$('#mem_email').addClass('err');
+					$('#mem_email_confirm').addClass('err');
+					alert('Your e-mail addresses don\'t match');
+					return false;
+				}
+				else{
+					if ($('#mem_password').length>0 && $('#step').val()==4){
+						if ($('#mem_password').val()!=$('#mem_password_confirm').val()){
+							$('#mem_password').addClass('err');
+							$('#mem_password_confirm').addClass('err');
+							alert('Your passwords don\'t match');
+							return false;
+						}
+						else{
+							return true;
+						}
+					}
+					else{
+						return true;
+					}
+				}
+			}			
+		});
+	}
+
+	if ($('#form_get_password').length>0){
+		$('#form_get_password').submit(function(){
+			var error = 0;
+			if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+			if ($('#mem_email').val()==''){
+				$('#mem_email').addClass('err');
+				$('#mem_email').addClass('err');
+				error = 1;
+			}
+			if (error == 1){
+				alert('Please fill in the highlighted fields.');
+				return false;
+			}
+			else{
+				return true;
+			}
+		});
+	}
+
+	if ($('#form_login').length>0){
+		$('#form_login').submit(function(){
+			var error = 0;
+			if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+			if ($('#mem_password').hasClass('err')) $('#mem_password').removeClass('err');
+			if ($('#mem_email').val()==''){
+				$('#mem_email').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_password').val()==''){
+				$('#mem_password').addClass('err');
+				error = 1;
+			}
+			if (error == 1){
+				alert('Please fill in the highlighted fields.');
+				return false;
+			}
+			else{
+				return true;
+			}
+		});
+	}
+
+	if ($('#form_contact').length>0){
+		$('#form_contact').submit(function(){
+			var error = 0;
+			if ($('#contact_name').hasClass('err')) $('#contact_name').removeClass('err');
+			if ($('#contact_email').hasClass('err')) $('#contact_email').removeClass('err');
+			if ($('#contact_message').hasClass('err')) $('#contact_message').removeClass('err');
+			if ($('#contact_phone').val()=='' && !isValidEmailAddress($('#contact_email').val())){
+				$('#contact_phone').addClass('err');
+				$('#contact_email').addClass('err');
+				error = 1;
+			}
+			if ($('#contact_name').val()==''){
+				$('#contact_name').addClass('err');
+				error = 1;
+			}
+			if ($('#contact_message').val()==''){
+				$('#contact_message').addClass('err');
+				error = 1;
+			}
+			if (error == 1){
+				alert('Please fill in the highlighted fields.');
+				return false;
+			}
+			else{
+				return true;
+			}
+		});
+	}
+
+	if ($('#form_add_member').length>0){
+		$('#btn_back').live('click',function(){
+			var step = parseInt($('#step').val())-2;
+			$('#step').val(step);
+			$('#form_add_member').submit();	
+			return false;
+		});
+		if ($('#sel_mem_membership_j').is(':visible')){
+			new AjaxUpload('#btn_upload_j', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_j').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_j').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_j').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+		}
+		if ($('#sel_mem_membership_s').is(':visible')){
+			new AjaxUpload('#btn_upload_s', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_s').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_s').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_s').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+		}
+
+		$('#form_add_member').submit(function(){
+			var error = 0;
+			
+			if ($('#step').val()==5) $('#form_add_member').attr('action','scripts/scr_add_member.php');
+			
+			if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+			if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+			if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+			if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+			if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+			if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+			if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+			if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+			if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+			if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+			if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+			if ($('#mem_email_confirm').hasClass('err')) $('#mem_email_confirm').removeClass('err');
+			if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+			if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+
+
+			if ($('#mem_membership').length>0 && $('#step').val()==4){
+				if ($('#mem_membership').hasClass('err')) $('#mem_membership').removeClass('err');
+				if ($('#mem_membership').val()==''){
+					$('#mem_membership').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_pcode_card').length>0 && $('#step').val()==4){
+				if ($('#mem_pcode_card').hasClass('err')) $('#mem_pcode_card').removeClass('err');
+				if ($('#mem_pcode_card').is(':visible')){
+					if ($('#mem_pcode_card').val()==''){
+						$('#mem_pcode_card').addClass('err');
+						error = 1;
+					}
+				}
+			}
+			if ($('#mem_county_card').length>0 && $('#step').val()==4){
+				if ($('#mem_county_card').hasClass('err')) $('#mem_county_card').removeClass('err');
+				if ($('#mem_county_card').is(':visible')){
+					if ($('#mem_county_card').val()==''){
+						$('#mem_county_card').addClass('err');
+						error = 1;
+					}
+				}
+			}
+			if ($('#mem_country_card').length>0 && $('#step').val()==4){
+				if ($('#mem_country_card').hasClass('err')) $('#mem_country_card').removeClass('err');
+				if ($('#mem_country_card').val()==''){
+					$('#mem_country_card').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_address1_card').length>0 && $('#step').val()==4){
+				if ($('#mem_address1_card').hasClass('err')) $('#mem_address1_card').removeClass('err');
+				if ($('#mem_address1_card').val()==''){
+					$('#mem_address1_card').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_address2_card').length>0 && $('#step').val()==4){
+				if ($('#mem_address2_card').hasClass('err')) $('#mem_address2_card').removeClass('err');
+				if ($('#mem_address2_card').val()==''){
+					$('#mem_address2_card').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_password').length>0 && $('#step').val()==4){
+				if ($('#mem_password').hasClass('err')) $('#mem_password').removeClass('err');
+				if (!isValidPassword($('#mem_password').val())){
+					$('#mem_password').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_password_confirm').length>0 && $('#step').val()==4){
+				if ($('#mem_password_confirm').hasClass('err')) $('#mem_password_confirm').removeClass('err');
+				if ($('#mem_password_confirm').val()==''){
+					$('#mem_password_confirm').addClass('err');
+					error = 1;
+				}
+			}
+
+			if ($('#mem_pcode').is(':visible')){
+				if ($('#mem_pcode').val()==''){
+					$('#mem_pcode').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_county').is(':visible')){
+				if ($('#mem_county').val()==''){
+					$('#mem_county').addClass('err');
+					error = 1;
+				}
+			}
+			if ($('#mem_fname').val()==''){
+				$('#mem_fname').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_lname').val()==''){
+				$('#mem_lname').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_country').val()==''){
+				$('#mem_country').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_address1').val()==''){
+				$('#mem_address1').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_address2').val()==''){
+				$('#mem_address2').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_gender').val()==''){
+				$('#mem_gender').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_dob_day').val()==''){
+				$('#mem_dob_day').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_dob_month').val()==''){
+				$('#mem_dob_month').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_dob_year').val()==''){
+				$('#mem_dob_year').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_phone').val()==''){
+				$('#mem_phone').addClass('err');
+				error = 1;
+			}
+			if (!isValidEmailAddress($('#mem_email').val())){
+				$('#mem_email').addClass('err');
+				error = 1;
+			}
+			if ($('#mem_email_confirm').val()==''){
+				$('#mem_email_confirm').addClass('err');
+				error = 1;
+			}
+			if ($('#step').val()==4 && $('#mem_membership').val()=='J' && $('#is_age').val()==1){
+				$('#mem_membership').addClass('err');
+				error = 2;
+			}
+			if (error != 0){
+				if (error == 2){
+					alert('The applicant must be 19yrs old or less on 31st December of the membership year for which you are applying, to be eligible for junior membership.');				
+				}
+				else{
+					alert('Please fill in the highlighted fields.');
+				}
+				return false;
+			}
+			else{
+				if ($('#mem_email').val()!=$('#mem_email_confirm').val()){
+					$('#mem_email').addClass('err');
+					$('#mem_email_confirm').addClass('err');
+					alert('Your e-mail addresses don\'t match');
+					return false;
+				}
+				else{
+					if ($('#mem_password').length>0 && $('#step').val()==4){
+						if ($('#mem_password').val()!=$('#mem_password_confirm').val()){
+							$('#mem_password').addClass('err');
+							$('#mem_password_confirm').addClass('err');
+							alert('Your passwords don\'t match');
+							return false;
+						}
+						else{
+							return true;
+						}
+					}
+					else{
+						return true;
+					}
+				}
+			}			
+		});
+	}
+
+	if ($('#form_race_request').length>0){
+		$('#lrace_date1').datepicker({
+			minDate: '0',
+			showOn: 'button',
+			buttonImage: 'css/images/ico_calendar.gif',
+			buttonImageOnly: true,
+			dateFormat:'dd/mm/yy',
+			showOn:'both',
+			changeMonth: true,
+			changeYear: true,
+			yearRange: "0:+1"
+		});
+		$('#lrace_date1_time').timepicker({
+			timeFormat: 'hh:mm'
+		});		
+		$('#lrace_date2').datepicker({
+			minDate: '0',
+			showOn: 'button',
+			buttonImage: 'css/images/ico_calendar.gif',
+			buttonImageOnly: true,
+			dateFormat:'dd/mm/yy',
+			showOn:'both',
+			changeMonth: true,
+			changeYear: true,
+			yearRange: "0:+1"
+		});
+		$('#lrace_date2_time').timepicker({
+			timeFormat: 'hh:mm'
+		});		
+		$('#lrace_date3').datepicker({
+			minDate: '0',
+			showOn: 'button',
+			buttonImage: 'css/images/ico_calendar.gif',
+			buttonImageOnly: true,
+			dateFormat:'dd/mm/yy',
+			showOn:'both',
+			changeMonth: true,
+			changeYear: true,
+			yearRange: "0:+1"
+		});
+		$('#lrace_date3_time').timepicker({
+			timeFormat: 'hh:mm'
+		});		
+		$('#lrace_date_ropen').datepicker({
+			minDate: '0',
+			showOn: 'button',
+			buttonImage: 'css/images/ico_calendar.gif',
+			buttonImageOnly: true,
+			dateFormat:'dd/mm/yy',
+			showOn:'both',
+			changeMonth: true,
+			changeYear: true,
+			yearRange: "0:+1"
+		});
+		$('#lrace_organiser_type').live('change',function(){
+			var val = $(this).val();
+			switch (val){
+				case 'affiliated_club':{
+					$('#lraceo_other').hide();
+					$('#lraceo_other').children('input').attr({'id':'lrace_organisation_other','name':'lrace_organisation_other'});
+					$('#lraceo_club').children('select').attr({'id':'lrace_organisation','name':'lrace_organisation'});
+					$('#lraceo_club').show();
+					break;
+				}
+				case 'other':{
+					$('#lraceo_club').hide();
+					$('#lraceo_club').children('select').attr({'id':'lrace_organisation_club','name':'lrace_organisation_club'});
+					$('#lraceo_other').children('input').attr({'id':'lrace_organisation','name':'lrace_organisation'});
+					$('#lraceo_other').show();
+					break;
+				}
+				default:{
+					$('#lraceo_other').hide();
+					$('#lraceo_other').children('input').attr({'id':'lrace_organisation_other','name':'lrace_organisation_other'});
+					$('#lraceo_club').hide();
+					$('#lraceo_club').children('select').attr({'id':'lrace_organisation_club','name':'lrace_organisation_club'});
+					break;
+				}
+			}
+		});
+		if ($('#lrace_terms_content').length>0){
+			$('#lrace_terms_content').jScrollPane({scrollbarWidth:5});
+		}
+		
+	}
+	
+	if ($('#form_lrace_update').length>0){
+		$('#lrace_date_ropen').datetimepicker({
+			timeFormat: 'hh:mm',
+			dateFormat: 'dd/mm/yy'
+		});
+		$('#lrace_date_rclose').datetimepicker({
+			timeFormat: 'hh:mm',
+			dateFormat: 'dd/mm/yy'
+		});
+		$('#form_lrace_update').submit(function(){
+			var error = 0;
+			var status = $('#lrace_status').val();
+			if ($('#lrace_participants').hasClass('err')) $('#lrace_participants').removeClass('err');
+			if ($('#lrace_date_ropen').hasClass('err')) $('#lrace_date_ropen').removeClass('err');
+			if ($('#lrace_date_rclose').hasClass('err')) $('#lrace_date_rclose').removeClass('err');
+			if ($('#lrace_fee').hasClass('err')) $('#lrace_fee').removeClass('err');
+			if (status==2){
+				if (!IsNumeric($('#lrace_participants').val()) || $('#lrace_participants').val()<='0'){
+					$('#lrace_participants').addClass('err');
+					error = 1;
+				}
+				if ($('#lrace_date_ropen').val()==''){
+					$('#lrace_date_ropen').addClass('err');
+					error = 1;
+				}
+				if ($('#lrace_date_rclose').val()==''){
+					$('#lrace_date_rclose').addClass('err');
+					error = 1;
+				}
+				if (!IsNumeric($('#lrace_fee').val()) || $('#lrace_fee').val()<='0'){
+					$('#lrace_fee').addClass('err');
+					error = 1;
+				}
+			}
+			if (error == 1){
+				alert('Please fill in the highlighted fields.');
+				return false;
+			}
+			else{
+				if (status==2){
+					if (confirm('Are you sure you want to mark this race as \'Ready for publishing\'?\nYou will not be able to edit this race.')){
+						return true;
+					}
+					else{
+						return false;
+					}
+				}
+				else{
+					return true;
+				}
+			}
+		});
+	}
+
+	if ($('#form_join_club').length>0){ // Join Club
+
+		$('#mem_club_pay').live('change',function(){
+			var val = $(this).val();
+			if (val=='1'){
+				$('#mem_club_notice').hide();
+				$.post('scripts/get_club_fee.php',{club:$('#mem_club').val()},function(data){
+					$('#mem_club_pay_fee').html(data);
+					$('#mem_club_pay_fee_holder').show();
+				});
+			}
+			else{
+				$('#mem_club_notice').show();
+				$('#mem_club_pay_fee_holder').hide();
+				$('#mem_club_pay_fee').html('');
+			}
+		});
+
+		$('#btn_back').live('click',function(){
+			var cpay = $('#mem_club_pay').val();
+			var step = parseInt($('#step').val())-2;
+			if ($('#step').val() && cpay==0){
+				step = parseInt($('#step').val())-3;
+			}	
+			$('#step').val(step);
+			$('#form_join_club').submit();	
+			return false;
+		});
+
+		$('#form_join_club').submit(function(){
+
+			if ($('#step').val()==4) $('#form_join_club').attr('action','scripts/scr_join_club.php');
+
+			var step = $('#step').val();
+			var error = 0;
+			switch (step){
+				case "2":{
+					if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+					if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+					if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+					if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+					if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+					if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+					if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+					if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+					if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+					if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+					if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+					if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+					if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+
+					if ($('#mem_club').hasClass('err')) $('#mem_club').removeClass('err');
+					if ($('#mem_club_pay').hasClass('err')) $('#mem_club_pay').removeClass('err');
+					if ($('#mem_club_pay_fee').hasClass('err')) $('#mem_club_pay_fee').removeClass('err');
+
+					if ($('#mem_pcode').is(':visible')){
+						if ($('#mem_pcode').val()==''){
+							$('#mem_pcode').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county').is(':visible')){
+						if ($('#mem_county').val()==''){
+							$('#mem_county').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_fname').val()==''){
+						$('#mem_fname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_lname').val()==''){
+						$('#mem_lname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_country').val()==''){
+						$('#mem_country').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1').val()==''){
+						$('#mem_address1').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2').val()==''){
+						$('#mem_address2').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_gender').val()==''){
+						$('#mem_gender').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_day').val()==''){
+						$('#mem_dob_day').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_month').val()==''){
+						$('#mem_dob_month').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_year').val()==''){
+						$('#mem_dob_year').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_phone').val()==''){
+						$('#mem_phone').addClass('err');
+						error = 1;
+					}
+					if (!isValidEmailAddress($('#mem_email').val())){
+						$('#mem_email').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club').val()==''){
+						$('#mem_club').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club_pay').val()==''){
+						$('#mem_club_pay').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club_pay').length>0 && $('#mem_club_pay').val()=='1' && $('#mem_club_pay_fee').val()==''){
+						$('#mem_club_pay_fee').addClass('err');
+						error = 1;
+					}
+					break;
+				}
+				default:{
+					break;
+				}
+			}
+			var is_submit = 0;
+			switch (error){
+				case 1:{
+					alert('Please fill in the highlighted fields!');
+					break;
+				}
+				default:{
+					is_submit = 1;
+					if (step==2 && $('#mem_club_pay').val()=='0'){
+						$('#step').val('3');
+					}
+					break;
+				}
+			}
+			if (is_submit==1){
+				return true;
+			}
+			else{
+				return false;
+			}
+		});
+		
+	}
+	
+	if ($('#form_membership_upgrade').length>0){ // Membership Upgrade
+		$('#mem_club_pay').live('change',function(){
+			var val = $(this).val();
+			if (val=='1'){
+				$('#mem_club_notice').hide();
+				$.post('scripts/get_club_fee.php',{club:$('#mem_club').val()},function(data){
+					$('#mem_club_pay_fee').html(data);
+					$('#mem_club_pay_fee_holder').show();
+				});
+			}
+			else{
+				$('#mem_club_notice').show();
+				$('#mem_club_pay_fee_holder').hide();
+				$('#mem_club_pay_fee').html('');
+			}
+		});
+
+		$('#btn_back').live('click',function(){
+			var step = parseInt($('#step').val())-2;
+			$('#step').val(step);
+			$('#form_membership_upgrade').submit();	
+			return false;
+		});
+
+		if ($('#sel_mem_membership_j').is(':visible')){
+			new AjaxUpload('#btn_upload_j', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_j').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_j').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_j').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+		}
+
+		if ($('#sel_mem_membership_s').is(':visible')){
+			new AjaxUpload('#btn_upload_s', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_s').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_s').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_s').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+		}
+
+		$('#form_membership_upgrade').submit(function(){
+
+			if ($('#step').val()==5) $('#form_membership_upgrade').attr('action','scripts/scr_membership_upgrade.php');
+
+			var step = $('#step').val();
+			var error = 0;
+			switch (step){
+				case "2":{
+					if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+					if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+					if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+					if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+					if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+					if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+					if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+					if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+					if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+					if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+					if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+					if ($('#mem_email_confirm').hasClass('err')) $('#mem_email_confirm').removeClass('err');
+					if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+					if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+
+					if ($('#mem_contact').hasClass('err')) $('#mem_contact').removeClass('err');
+					if ($('#mem_marketing').hasClass('err')) $('#mem_marketing').removeClass('err');
+
+					if ($('#mem_club').hasClass('err')) $('#mem_club').removeClass('err');
+					if ($('#mem_club_pay').hasClass('err')) $('#mem_club_pay').removeClass('err');
+					if ($('#mem_club_pay_fee').hasClass('err')) $('#mem_club_pay_fee').removeClass('err');
+
+					if ($('#mem_pcode').is(':visible')){
+						if ($('#mem_pcode').val()==''){
+							$('#mem_pcode').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county').is(':visible')){
+						if ($('#mem_county').val()==''){
+							$('#mem_county').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_fname').val()==''){
+						$('#mem_fname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_lname').val()==''){
+						$('#mem_lname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_country').val()==''){
+						$('#mem_country').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1').val()==''){
+						$('#mem_address1').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2').val()==''){
+						$('#mem_address2').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_gender').val()==''){
+						$('#mem_gender').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_day').val()==''){
+						$('#mem_dob_day').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_month').val()==''){
+						$('#mem_dob_month').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_year').val()==''){
+						$('#mem_dob_year').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_phone').val()==''){
+						$('#mem_phone').addClass('err');
+						error = 1;
+					}
+					if (!isValidEmailAddress($('#mem_email').val())){
+						$('#mem_email').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_email_confirm').val()==''){
+						$('#mem_email_confirm').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_contact').val()==''){
+						$('#mem_contact').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_marketing').val()==''){
+						$('#mem_marketing').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club').val()!='' && $('#mem_club_pay').val()==''){
+						$('#mem_club_pay').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club_pay').length>0 && $('#mem_club_pay').val()=='1' && $('#mem_club_pay_fee').val()==''){
+						$('#mem_club_pay_fee').addClass('err');
+						error = 1;
+					}
+					if (error == 0){
+						if ($('#mem_email').val()!=$('#mem_email_confirm').val()){
+							$('#mem_email').addClass('err');
+							$('#mem_email_confirm').addClass('err');
+							error = 2;
+						}					
+					}
+					break;
+				}
+				case "4":{
+					if ($('#mem_membership').hasClass('err')) $('#mem_membership').removeClass('err');
+					if ($('#mem_membership').val()==''){
+						$('#mem_membership').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_pcode_card').hasClass('err')) $('#mem_pcode_card').removeClass('err');
+					if ($('#mem_pcode_card').is(':visible')){
+						if ($('#mem_pcode_card').val()==''){
+							$('#mem_pcode_card').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county_card').hasClass('err')) $('#mem_county_card').removeClass('err');
+					if ($('#mem_county_card').is(':visible')){
+						if ($('#mem_county_card').val()==''){
+							$('#mem_county_card').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_country_card').hasClass('err')) $('#mem_country_card').removeClass('err');
+					if ($('#mem_country_card').val()==''){
+						$('#mem_country_card').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1_card').hasClass('err')) $('#mem_address1_card').removeClass('err');
+					if ($('#mem_address1_card').val()==''){
+						$('#mem_address1_card').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2_card').hasClass('err')) $('#mem_address2_card').removeClass('err');
+					if ($('#mem_address2_card').val()==''){
+						$('#mem_address2_card').addClass('err');
+						error = 1;
+					}
+/*
+					if (error == 0 && $('#mem_membership').val()=='S' && $('#mem_proof').val()==''){
+						error = 5
+					}
+*/
+					break;
+				}
+				default:{
+					break;
+				}
+			}
+			var is_submit = 0;
+			switch (error){
+				case 1:{
+					alert('Please fill in the highlighted fields!');
+					break;
+				}
+				case 2:{
+					alert('Your e-mail addresses don\'t match');
+					break;
+				}
+				case 5:{
+					alert('Please upload a proof of being student document.');
+					break;
+				}
+				default:{
+					is_submit = 1;
+					break;
+				}
+			}
+			if (is_submit==1){
+				return true;
+			}
+			else{
+				return false;
+			}
+		});
+		
+	}
+
+	if ($('#form_membership_renew').length>0){ // Membership Renewal
+		$('#mem_club_pay').live('change',function(){
+			var val = $(this).val();
+			if (val=='1'){
+				$('#mem_club_notice').hide();
+				$.post('scripts/get_club_fee.php',{club:$('#mem_club').val()},function(data){
+					$('#mem_club_pay_fee').html(data);
+					$('#mem_club_pay_fee_holder').show();
+				});
+			}
+			else{
+				$('#mem_club_notice').show();
+				$('#mem_club_pay_fee_holder').hide();
+				$('#mem_club_pay_fee').html('');
+			}
+		});
+
+		$('#btn_back').live('click',function(){
+			var step = parseInt($('#step').val())-2;
+			$('#step').val(step);
+			$('#form_membership_renew').submit();	
+			return false;
+		});
+
+		if ($('#sel_mem_membership_j').is(':visible')){
+			new AjaxUpload('#btn_upload_j', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_j').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_j').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_j').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+		}
+
+		if ($('#sel_mem_membership_s').is(':visible')){
+			new AjaxUpload('#btn_upload_s', {
+				action: 'scripts/scr_upload.php',
+				name: 'upload_file',
+				data: '',
+				autoSubmit: true,
+				responseType: false,
+				onChange: function(file, extension){
+					if (is_ajax_upload == 1){
+						alert('Uploading in progress');
+						return false;
+					}
+				
+				},
+				onSubmit : function(file ,extension){
+					is_ajax_upload = 1;
+					$('#btn_upload_s').siblings('em').html('Uploading... ');			
+				},
+				onComplete: function(file, response) {
+					is_ajax_upload = 0;
+					var r = response.split('|');
+					if (r[0]==0){
+						$('#btn_upload_s').siblings('em').html('&nbsp;');
+						alert(r[1]);
+					}
+					else{
+						$('#btn_upload_s').siblings('em').html(r[0]);
+						$('#mem_proof').val(r[0]);
+					}
+				}
+			});
+		}
+
+		$('#form_membership_renew').submit(function(){
+
+			if ($('#step').val()==5) $('#form_membership_renew').attr('action','scripts/scr_membership_renew.php');
+
+			var step = $('#step').val();
+			var error = 0;
+			switch (step){
+				case "2":{
+					if ($('#mem_fname').hasClass('err')) $('#mem_fname').removeClass('err');
+					if ($('#mem_lname').hasClass('err')) $('#mem_lname').removeClass('err');
+					if ($('#mem_country').hasClass('err')) $('#mem_country').removeClass('err');
+					if ($('#mem_address1').hasClass('err')) $('#mem_address1').removeClass('err');
+					if ($('#mem_address2').hasClass('err')) $('#mem_address2').removeClass('err');
+					if ($('#mem_gender').hasClass('err')) $('#mem_gender').removeClass('err');
+					if ($('#mem_dob_day').hasClass('err')) $('#mem_dob_day').removeClass('err');
+					if ($('#mem_dob_month').hasClass('err')) $('#mem_dob_month').removeClass('err');
+					if ($('#mem_dob_year').hasClass('err')) $('#mem_dob_year').removeClass('err');
+					if ($('#mem_phone').hasClass('err')) $('#mem_phone').removeClass('err');
+					if ($('#mem_email').hasClass('err')) $('#mem_email').removeClass('err');
+					if ($('#mem_email_confirm').hasClass('err')) $('#mem_email_confirm').removeClass('err');
+					if ($('#mem_pcode').hasClass('err')) $('#mem_pcode').removeClass('err');
+					if ($('#mem_county').hasClass('err')) $('#mem_county').removeClass('err');
+
+					if ($('#mem_contact').hasClass('err')) $('#mem_contact').removeClass('err');
+					if ($('#mem_marketing').hasClass('err')) $('#mem_marketing').removeClass('err');
+
+					if ($('#mem_club').hasClass('err')) $('#mem_club').removeClass('err');
+					if ($('#mem_club_pay').hasClass('err')) $('#mem_club_pay').removeClass('err');
+					if ($('#mem_club_pay_fee').hasClass('err')) $('#mem_club_pay_fee').removeClass('err');
+
+					if ($('#mem_pcode').is(':visible')){
+						if ($('#mem_pcode').val()==''){
+							$('#mem_pcode').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county').is(':visible')){
+						if ($('#mem_county').val()==''){
+							$('#mem_county').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_fname').val()==''){
+						$('#mem_fname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_lname').val()==''){
+						$('#mem_lname').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_country').val()==''){
+						$('#mem_country').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1').val()==''){
+						$('#mem_address1').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2').val()==''){
+						$('#mem_address2').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_gender').val()==''){
+						$('#mem_gender').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_day').val()==''){
+						$('#mem_dob_day').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_month').val()==''){
+						$('#mem_dob_month').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_dob_year').val()==''){
+						$('#mem_dob_year').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_phone').val()==''){
+						$('#mem_phone').addClass('err');
+						error = 1;
+					}
+					if (!isValidEmailAddress($('#mem_email').val())){
+						$('#mem_email').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_email_confirm').val()==''){
+						$('#mem_email_confirm').addClass('err');
+						error = 1;
+					}
+
+					if ($('#mem_contact').val()==''){
+						$('#mem_contact').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_marketing').val()==''){
+						$('#mem_marketing').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club').val()!='' && $('#mem_club_pay').val()==''){
+						$('#mem_club_pay').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_club_pay').length>0 && $('#mem_club_pay').val()=='1' && $('#mem_club_pay_fee').val()==''){
+						$('#mem_club_pay_fee').addClass('err');
+						error = 1;
+					}
+
+					if (error == 0){
+						if ($('#mem_email').val()!=$('#mem_email_confirm').val()){
+							$('#mem_email').addClass('err');
+							$('#mem_email_confirm').addClass('err');
+							error = 2;
+						}					
+					}
+					
+					break;
+				}
+				case "4":{
+					if ($('#mem_password').hasClass('err')) $('#mem_password').removeClass('err');
+					if ($('#mem_password').val()=='' || !isValidPassword($('#mem_password').val())){
+						$('#mem_password').addClass('err');
+						error = 1;
+					}
+
+					if ($('#mem_password_confirm').hasClass('err')) $('#mem_password_confirm').removeClass('err');
+					if ($('#mem_password_confirm').val()==''){
+						$('#mem_password_confirm').addClass('err');
+						error = 1;
+					}
+
+					if ($('#mem_membership').hasClass('err')) $('#mem_membership').removeClass('err');
+					if ($('#mem_membership').val()==''){
+						$('#mem_membership').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_pcode_card').hasClass('err')) $('#mem_pcode_card').removeClass('err');
+					if ($('#mem_pcode_card').is(':visible')){
+						if ($('#mem_pcode_card').val()==''){
+							$('#mem_pcode_card').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_county_card').hasClass('err')) $('#mem_county_card').removeClass('err');
+					if ($('#mem_county_card').is(':visible')){
+						if ($('#mem_county_card').val()==''){
+							$('#mem_county_card').addClass('err');
+							error = 1;
+						}
+					}
+					if ($('#mem_country_card').hasClass('err')) $('#mem_country_card').removeClass('err');
+					if ($('#mem_country_card').val()==''){
+						$('#mem_country_card').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address1_card').hasClass('err')) $('#mem_address1_card').removeClass('err');
+					if ($('#mem_address1_card').val()==''){
+						$('#mem_address1_card').addClass('err');
+						error = 1;
+					}
+					if ($('#mem_address2_card').hasClass('err')) $('#mem_address2_card').removeClass('err');
+					if ($('#mem_address2_card').val()==''){
+						$('#mem_address2_card').addClass('err');
+						error = 1;
+					}
+					if (error == 0){
+						if ($('#mem_password').val()!=$('#mem_password_confirm').val()){
+							$('#mem_password').addClass('err');
+							$('#mem_password_confirm').addClass('err');
+							error = 3;
+						}
+					}
+/*
+					if (error == 0 && $('#mem_membership').val()=='J' && $('#mem_proof').val()==''){
+						error = 4
+					}
+*/
+
+/*
+					if (error == 0 && $('#mem_membership').val()=='S' && $('#mem_proof').val()==''){
+						error = 5
+					}
+*/
+					
+					break;
+				}
+				default:{
+					break;
+				}
+			}
+			var is_submit = 0;
+			switch (error){
+				case 1:{
+					alert('Please fill in the highlighted fields!');
+					break;
+				}
+				case 2:{
+					alert('Your e-mail addresses don\'t match');
+					break;
+				}
+				case 3:{
+					alert('Your passwords don\'t match');
+					break;
+				}
+				case 4:{
+					alert('Please upload a proof of birth document.');
+					break;
+				}
+				case 5:{
+					alert('Please upload a proof of being student document.');
+					break;
+				}
+				default:{
+					is_submit = 1;
+					break;
+				}
+			}
+			if (is_submit==1){
+				return true;
+			}
+			else{
+				return false;
+			}
+		});
+		
+	}
+
+	$('.rres_download').live('click',function(){
+		var id = $(this).attr('id').replace('rres_','');
+		document.location.href = 'scripts/scr_rres_download.php?id='+id;
+		return false;
+	});
+
+	$('.rres_nsdownload').live('click',function(){
+		var id = $(this).attr('id').replace('rres_','');
+		return false;
+	});
+
+	$('.cmv_new').live('click',function(){
+		var id = $(this).attr('id').replace('cmv_','');
+		var elem = $(this);
+		$.post('scripts/scr_clubm_view.php',{id:id},function(){
+			elem.hide().remove();
+		});
+		return false;
+	});
+	
+	$('#reminder_close').live('click',function(){
+		$.post('scripts/scr_set_reminder.php',function(){
+			$('#reminder_holder').fadeOut();		
+		});
+		return false;
+	});
+
+	$('#reminder_renew').live('click',function(){
+		$.post('scripts/scr_set_reminder.php',function(){
+			document.location.href='membership-renew.html';
+		});
+		return false;
+	});
+	
+	if ($('#documents_upload').length>0){
+		new AjaxUpload('#documents_upload', {
+			action: 'scripts/scr_documents_upload.php',
+			name: 'upload_file',
+			data: '',
+			autoSubmit: true,
+			responseType: false,
+			onChange: function(file, extension){
+				if (is_ajax_upload == 1){
+					alert('Uploading in progress');
+					return false;
+				}
+			
+			},
+			onSubmit : function(file ,extension){
+				is_ajax_upload = 1;
+				$('#documents_upload').html('Uploading... ');			
+			},
+			onComplete: function(file, response) {
+				is_ajax_upload = 0;
+				var r = response.split('|');
+				if (r[0]==0){
+					$('#documents_upload').html('Upload document');
+					alert(r[1]);
+				}
+				else{
+					window.location.reload();
+				}
+			}
+		});	
+		
+		$('.documents_delete').live('click',function(){
+			var id = $(this).attr('id').replace('doc_','');
+			if (confirm('Are you sure?')){
+				$.post('scripts/scr_documents_delete.php',{id:id},function(){
+					window.location.reload();	
+				});
+			}
+			return false;
+		});
+		
+	}
+
+	$('.odls_download').live('click',function(){
+		var id = $(this).attr('id').replace('odl_','');
+		document.location.href='scripts/get_odl.php?id='+id;
+		return false;
+	});
+	
+	$('#smembers').live('change',function(){
+		var id = $(this).val();
+		$.post('scripts/get_member_info.php',{id:id},function(data){
+			var info = data.split('|');
+			mem_id = decodeURIComponent(info[0]);
+			mem_fname = decodeURIComponent(info[1]);
+			mem_mname = decodeURIComponent(info[2]);
+			mem_lname = decodeURIComponent(info[3]);
+			mem_country = decodeURIComponent(info[4]);
+			mem_address1 = decodeURIComponent(info[5]);
+			mem_address2 = decodeURIComponent(info[6]);
+			mem_address3 = decodeURIComponent(info[7]);
+			mem_county = decodeURIComponent(info[8]);
+			mem_gender = decodeURIComponent(info[9]);
+			mem_dob_day = decodeURIComponent(info[10]);
+			mem_dob_month = decodeURIComponent(info[11]);
+			mem_dob_year = decodeURIComponent(info[12]);
+			mem_phone = decodeURIComponent(info[13]);
+			mem_phone_other = decodeURIComponent(info[14]);
+			mem_email = decodeURIComponent(info[15]);
+			mem_club = decodeURIComponent(info[16]);
+			
+			$('#mem_id').val(mem_id);
+			$('#mem_fname').val(mem_fname);
+			$('#mem_mname').val(mem_mname);
+			$('#mem_lname').val(mem_lname);
+			$('#mem_country').val(mem_country);
+			$('#mem_address1').val(mem_address1);
+			$('#mem_address2').val(mem_address2);
+			$('#mem_address3').val(mem_address3);
+			$('#mem_county').val(mem_county);
+			$('#mem_gender').val(mem_gender);
+			$('#mem_gender_sel').val(mem_gender);
+			$('#mem_dob_day').val(mem_dob_day);
+			$('#mem_dob_day_sel').val(mem_dob_day);
+			$('#mem_dob_month').val(mem_dob_month);
+			$('#mem_dob_month_sel').val(mem_dob_month);
+			$('#mem_dob_year').val(mem_dob_year);
+			$('#mem_dob_year_sel').val(mem_dob_year);
+			$('#mem_phone').val(mem_phone);
+			$('#mem_phone_other').val(mem_phone_other);
+			$('#mem_email').val(mem_email);
+			$('#mem_club').val(mem_club);
+		});	
+		return false;
+	});
+	
+});

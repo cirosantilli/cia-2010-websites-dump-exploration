@@ -1,0 +1,1261 @@
+@charset "shift_jis";
+/*====全体制御==================*/
+body {
+	background:#52B6EB url(../img/bg.gif) repeat;
+	margin:0;
+	padding:0;
+}
+body,table,td,th,p {
+	color:#000;
+	font-size:12px;
+	line-height:140%;
+}
+.main_02 a:link {
+	color:#333;
+	text-decoration:underline;
+}
+.main_02 a:visited {
+	color:#666;
+	text-decoration:underline;
+}
+.main_02 a:hover {
+	color:#EB8603;
+	text-decoration:none;
+}
+#container {
+	text-align:center;
+}
+/*-- ▼IE5.X非対応 --*/
+#container {
+		voice-family: "\"}\"";
+		voice-family: inherit;
+	text-align:left;
+}
+/*-- ▲IE5.X非対応 --*/
+#container table {
+	margin:0 auto 0 auto;
+}
+#shadow_left {
+	background:#52B6EB url(../img/shadow_left.gif) repeat-y;
+}
+#shadow_right {
+	background:#52B6EB url(../img/shadow_right.gif) repeat-y;
+}
+#navi_bar {
+	background:#888888;
+	text-align:right;
+	padding-right:10px;
+}
+#navi_bar img {
+	margin:0 6px;
+}
+#navi_bar img.partition {
+	margin:0 6px 4px 6px;
+}
+#container table#contents {
+	margin:0
+}
+.em {
+	font-weight:bold;
+}
+.em_02 {
+	font-weight:bold;
+	color:#FF754D;
+}
+.em_03 {
+	font-size:10px;
+}
+
+#h2_sub {
+	font-size:12px;
+	color:#000;
+	font-weight:normal;
+	line-height:180%;
+}
+/*-- 左部ナビボタン --*/
+#navi_btn {
+	background:#F4F3EF;
+	width:150px;
+}
+#navi_btn ul,li {
+	list-style-type:none;
+	margin:0;
+	padding:0;
+	line-height:100%;
+}
+#navi_btn ul {
+	margin-top:1px;
+	background:#fff;
+}
+#navi_btn li img {
+	margin-bottom:2px;
+}
+/*-- ▼IE 用 --*/
+*:first-child+html #navi_btn li img {
+	margin-bottom:-1px;
+}
+* html #navi_btn li img {
+	margin-bottom:-1px;
+}
+/*-- ▲IE 用 --*/
+/*-- ▼FF,NC 用 --*/
+:root #navi_btn li img {
+	margin-bottom:0px;
+}
+/*-- ▲FF,NC 用 --*/
+#list_end {
+	margin-bottom:-2px;
+}
+#navi_btn ol,li {
+	list-style-type:none;
+	margin:0;
+	padding:0;
+	line-height:100%;
+}
+#navi_btn ol {
+	background:#F4F3EF;
+	padding-bottom:5px;
+}
+/*-- ▼FF,NC 用 --*/
+:root #navi_btn ol li.line {
+	margin:-10px 0 0 0;
+	padding:0;
+}
+/*-- ▲FF,NC 用 --*/
+/*-- ▼IE 用 --*/
+*:first-child+html #navi_btn ol li.line {
+	margin:-10px 0 0 0;
+	padding:0;
+}
+* html #navi_btn ol li.line {
+	margin:-10px 0 0 0;
+	padding:0;
+}
+/*-- ▲IE 用 --*/
+.ban {
+	width:150px;
+	text-align:center;
+	margin:7px 0 0 0;
+}
+/*-- 右部バナースペース --*/
+#ban_space_right {
+	background:#fff;
+	width:170px;
+}
+#ban_space_right ul,li {
+	list-style-type:none;
+	margin:0;
+	padding:0;
+	line-height:100%;
+}
+#ban_space_right ul {
+	margin-top:1px;
+}
+#ban_space_right li img {
+	margin-bottom:2px;
+}
+/*-- ▼IE 用 --*/
+*:first-child+html #ban_space_right li img {
+	margin-bottom:-1px;
+}
+
+* html #ban_space_right li img {
+	margin-bottom:-1px;
+}
+/*-- ▲IE 用 --*/
+/*-- ▼FF,NC 用 --*/
+:root #ban_space_right li img {
+	margin-bottom:0px;
+}
+/*-- ▲FF,NC 用 --*/
+/*-- フッタ --*/
+#footer {
+	background:#fff;
+}
+.line_foot {
+	background-color:#999;
+}
+#footer address {
+	background:#000;
+	color:#fff;
+	font-style:normal;
+	text-align:center;
+	padding:2px 0;
+	font-size:11px;
+	border-top:1px solid #666;
+	border-bottom:1px solid #666;
+}
+.ban-space {
+	padding:10px 0;
+	text-align:center;
+}
+.ban-space img {
+	margin:0 5px;
+}
+.ban-space#s img {
+	margin:0 2px;
+}
+/*-- コンテンツ --*/
+.main_02 {
+	background:#fff;
+}
+.main_02 h1 {
+	margin-top:15px;
+	margin-left:15px;
+}
+.main_02 h2 {
+	color:#FF754D;
+	font-size:14px;
+	background:#fff url(../img/ico_ball.gif) no-repeat;
+	padding:5px 0 0 31px;
+	margin:13px 0 -10px 15px;
+	height:30px;
+	line-height:100%;
+}
+.main_02 h3 {
+	font-size:12px;
+	padding-left:15px;
+	margin:15px 0 -15px 0;
+}
+.main_02 p {
+	margin:15px 15px 0 15px;
+}
+
+/* add 20070629 by honda */
+.main_02 p.shuttle {
+	margin:15px 15px 1px 0;
+}
+ 
+.main_02 p span.tracking {
+	letter-spacing: -0.05em;
+}
+
+.main_02 p.nomgn {
+	margin-top: 2px;
+	}
+
+.main_02 table.shuttle {
+	border-top: #CCCCCC solid 1px;
+	border-right: #CCCCCC solid 1px;
+	border-left: #CCCCCC solid 1px;
+}
+
+.main_02 table.shuttle td {
+	padding: 3px 4px 3px 4px;
+	border-bottom: #CCCCCC solid 1px;
+}
+
+.main_02 table.shuttle td a:link {
+	color: #FF8700;
+}
+
+.main_02 table.shuttle td.nobrd {
+	padding-bottom: 0;
+	border-bottom: none;
+}
+
+.main_02 p.shuttle span.caution ,
+.main_02 table.shuttle td span.caution {
+	color: #777777;
+	font-size: 10px;
+	line-height: 1.2;
+	}
+
+.main_02 p.shuttle span.caution02 ,
+.main_02 table.shuttle td span.caution02 {
+	font-size: 10px;
+	line-height: 1.2;
+	}
+/* end add */
+
+/* add 20070629 by honda */
+.main_02 p.shuttle span.caution03 ,
+.main_02 p.txt span.caution03 ,
+.main_02 table.shuttle td span.caution03 {
+	color: #777777;
+	font-size: 10px;
+	line-height: 1.2;
+	letter-spacing: 0.05em;
+	}
+/* end add */
+
+.main_02 ol {
+	margin:0;
+}
+.main_02 ol li {
+	line-height:150%;
+	margin-left:15px;
+	list-style-type:none;
+}
+/*-- ▼FF,NC 用 --*/
+:root .main_02 ol li {
+	margin-left:-25px;
+}
+/*-- ▲FF,NC 用 --*/
+#bar_bottom {
+	margin:25px 15px 0 15px;
+}
+.main_02 p#totop {
+	text-align:right;
+	font-size:11px;
+	margin:3px 15px 25px 0;
+	background:#fff url(../img/arrow_orange.gif) no-repeat 491px 5px;
+}
+.main_02 p#totop a:link {
+	color:#000;
+	text-decoration:none;
+}
+.main_02 p#totop a:visited {
+	color:#000;
+	text-decoration:none;
+}
+.main_02 p#totop a:hover {
+	color:#EB8603;
+	text-decoration:none;
+}
+#sub_menu {
+	margin:-5px 0 20px 15px;
+	padding:0;
+}
+#sub_menu li {
+	display:inline;
+	margin:0 8px 0 0;
+	padding:0;
+}
+.content-box {
+	margin:15px 0 0 0;
+}
+/*-- 大会概要 --*/
+#pix p {
+	text-align:center;
+	margin:5px 0 0 0;
+	width:160px;
+	font-size:11px;
+}
+#pix {
+	margin-left:10px;
+	margin-right:15px;
+	width:160px;
+	/*float:right;*/
+	float:left;
+}
+/*-- ▼IE 用 --*/
+*:first-child+html #pix {
+	margin-bottom:-1px;
+}
+* html #pix {
+	margin-right:8px;
+}
+/*-- ▲IE 用 --*/
+#pix img {
+	margin-top:15px;
+	border:1px solid #999;
+}
+.main_02 h3#large {
+	font-size:14px;
+	margin-bottom:13px;
+}
+
+.main_02 dl {
+	margin:0 30px 0 25px;
+}
+.main_02 dl dt {
+	color:#FF754D;
+	font-weight:bold;
+	font-size:13px;
+	margin:13px 0 3px 0;
+	padding-bottom:2px;
+	border-bottom:1px solid #E0E0E0;
+}
+.main_02 dl dd {
+	margin:7px 0 0 8px;
+}
+
+/*-- プライバシーポリシー --*/
+#privacy dl {
+	margin:0 30px 0 20px;
+}
+#privacy dt {
+	color:#666;
+	font-size:12px;
+}
+#privacy h3 {
+	color:#555;
+	font-size:12px;
+	margin-left:15px;
+	margin-bottom:-10px;
+	padding:0;
+}
+/*-- プライバシーポリシー --*/
+#access .photo img {
+	margin:-5px 4px 5px 0;
+}
+#access .photo img#end {
+	margin-right:0;
+}
+/*-- 会場アクセス --*/
+#access h3 {
+	padding:0;
+	margin:20px 0 4px 25px;
+}
+#access #nishi {
+	margin-top:30px;
+}
+.access {
+	margin:10px 0 25px 30px;
+	padding:25px 10px 15px 20px;
+	border:1px solid #8F8F8F;
+	width:480px;
+	background:#FFFDF0;
+}
+.access p.txt {
+	float:right;
+	margin:0 35px 0 0;
+	padding:0;
+	width:220px;
+}
+.clear {
+	clear:both;
+	padding:0;
+	margin:0;
+	line-height:100%;
+}
+#parking_lot {
+	margin:10px 0 0 118px;
+}
+#shuttlebus {
+	margin:10px 0 0 100px;
+}
+a#shuttlebus:link {
+	color:#ff6600;
+}
+a#shuttlebus:visited {
+	color:#ff6600;
+}
+a#shuttlebus:hover {
+	color:#333;
+}
+
+/*-- 速報 --*/
+
+
+#newsflash p{
+	padding-left:25px;
+}
+
+/*-- ▼IE 用 --*/
+*:first-child+html #access p.txt {
+	margin:0 15px 0 0;
+}
+* html #access p.txt {
+	margin:0 15px 0 0;
+}
+/*-- ▲IE 用 --*/
+.to_map {
+	margin:8px 0 0 75px;
+}
+#pop_map {
+	background:#FFFDF0;
+	background-image:none;
+}
+#pop_map .map {
+	text-align:center;
+	margin:10px;
+}
+#pop_map .close {
+	text-align:right;
+	margin:10px 10px 0 10px;
+}
+#pop_map p {
+	margin:8px 0 0 20px;
+	text-align:left;
+}
+.j-v h1 {
+	font-size:14px;
+	color:#444;
+	margin:10px 0 0 20px;
+	border-bottom:1px solid #444;
+	padding:2px;
+	width:390px;
+}
+.j-v ol {
+	margin:0 0 10px 20px;
+	padding:0;
+}
+.j-v ol li {
+	margin:0 0 0 25px;
+	padding:0px 0 0 0;
+	list-style-type:decimal;
+	line-height:150%;
+}
+#bus-fee {
+	margin:5px 0 0px 20px;
+	_margin:5px 0 10px 20px;
+}
+#bus-fee td {
+	padding:2px 10px 1px 0;
+}
+#train {
+	float:left;
+	display:inline;
+	width:77px;
+	_width:79px;
+}
+#bus {
+	float:left;
+	display:inline;
+	width:280px;
+	_width:282px;
+}
+.time-table {
+	background:#ccc;
+	margin:5px 0 10px 20px;
+	border:1px solid #555;
+}
+.time-table td {
+	background:#fff;
+	padding:3px 3px 0 3px;
+	text-align:center;
+	font-size:11px;
+	line-height:100%;
+}
+.time-table th {
+	background:#ccc;
+	padding:2px;
+	font-weight:normal;
+	text-align:center;
+}
+.time-table th.line {
+	background:#ebebeb;
+	padding:0;
+	padding-top:2px;
+}
+#bus .line {
+	padding:0;
+	padding-top:2px;
+	width:80px;
+}
+#bus_iwaki {
+	margin-bottom:0px;
+}
+#bus_iwaki .line {
+	padding:0;
+	padding-top:2px;
+	width:70px;
+}
+.j-v #kaiso {
+	font-size:10px;
+	color:#555;
+	margin-top:0;
+}
+
+/*-- 出場全48代表＆地方大会結果 --*/
+#teamlist p,ul {
+	margin:15px 0 0 30px;
+	padding:0;
+}
+#teamlist li {
+	line-height:150%;
+	padding-left:10px;
+	margin:0 0 5px 0;
+}
+#result-index {
+	margin:-5px 0 15px 15px;
+	padding:0;
+}
+#result-index li {
+	display:inline;
+	margin:0 6px 0 0;
+	padding:0;
+}
+#area_result p {
+	margin:10px 0 15px 50px;
+}
+#container .result-table {
+	margin:10px 0 15px 48px;
+	width:500px;
+}
+#container .result-table caption {
+	margin:5px 0 5px 0;
+	padding:0;
+	text-align:left;
+	font-weight:bold;
+	font-size:13px;
+	color:#444;
+}
+
+#container .result-table td,th {
+	padding:5px 6px;
+}
+
+/* add 20070613 by honda */
+#container .result-table td.spacer {
+	padding:0 6px;
+}
+/* end add */
+
+/* add 20070703 by honda */
+#container #t_list-table td span.ruby {
+	font-size: 9px;
+	line-height: 9px;
+	color: #999999;
+}
+/* end add */
+
+#container .result-table th {
+	font-weight:bold;
+	font-size:12px;
+	color:#B2311D;
+}
+#container .result-table th#adjust_02 {
+	color:#555;
+}
+#container .result-table caption#adjust_01 {
+	font-weight:normal;
+	font-size:12px;
+	text-align:left;
+}
+/*-- ▼FF,NC 用 --*/
+:root #container .result-table caption {
+	margin:5px 0 -10px 0;
+	padding:0;
+}
+
+:root #container .result-table th {
+	padding-top:15px;
+}
+/*-- ▲FF,NC 用 --*/
+
+#container #pk td,th {
+	padding:0 6px;
+}
+#container #pk {
+	margin-bottom:0;
+}
+#container .league-table {
+	background:#ccc;
+}
+#container .league-table th {
+	font-weight:normal;
+	font-size:11px;
+	color:#222;
+	text-align:center;
+	background:#EEFDEC;
+}
+#container .league-table td {
+	font-size:11px;
+	color:#444;
+	text-align:center;
+	background:#fff;
+}
+#container .league-table td.blank {
+	padding:0;
+}
+#container .result-table td.em_03 {
+	color:#555;
+	padding:0 0 0 8px;
+}
+#container #t_list-table {
+	margin:15px 0 0 32px;
+	background:#999;
+}
+#t_list-table caption {
+	margin:10px 0 0 32px;
+	_margin:0;
+	padding:0;
+	text-align:left;
+	_padding-bottom:2px;
+}
+#t_list-table td,th {
+	text-align:center;
+	font-size:11px;
+	padding:5px 6px;
+}
+#t_list-table th {
+	background:#FF754D;
+	color:#fff;
+	text-align:center;
+	padding:6px 5px;
+}
+#t_list-table td.light {
+	background:#FFFFFF;
+}
+#t_list-table th.light {
+	background:#FFFFFF;
+	color:#333;
+}
+#t_list-table td.light_left {
+	background:#FFFFFF;
+	text-align:left;
+}
+#t_list-table td.dark {
+	background:#FFFAE6;
+}
+#t_list-table th.dark {
+	background:#FFFAE6;
+	color:#333;
+}
+#t_list-table td.dark_left {
+	background:#FFFAE6;
+	text-align:left;
+}
+/*-- 試合結果予選ラウンド --*/
+#league_r p {
+	margin:15px 0 5px 45px;
+	padding:0;
+}
+/*--------------- 決勝大会1次ラウンド ------------------*/
+#container .round-table {
+	margin:10px auto 0 auto;
+	_margin /**/:15px 0 0 15px;
+	background:#999;
+}
+#container .round-table td,th {
+	text-align:center;
+	line-height:130%;
+}
+#container .round-table th {
+	background:#FF754D;
+	text-align:center;
+	color:#fff;
+	padding:5px 3px;
+}
+#container .round-table th.no {
+	background:#EEF8FC;
+	color:#333;
+	padding:10px 3px;
+	width:20px;
+	font-weight:normal;
+}
+#container .round-table td {
+	background:#FFFFFF;
+	font-size:11px;
+	padding:4px 0px;
+	font-weight:bold;
+	color:#B2311D;
+}
+#container .round-table td .area {
+	font-size:10px;
+	font-weight:normal;
+	color:#666;
+}
+#container #first-round h3 {
+	padding:5px 0 0 2px;
+	margin:10px 0 5px 15px;
+	border-bottom:1px dotted #444;
+	width:578px;
+	color:#444;
+}
+#container #first-round h2#adjust_01 {
+	margin-top:25px;
+}
+#container #first-round ul {
+	margin:15px 0 -5px 15px;
+	padding:0;
+}
+#container #first-round ul li {
+	padding:0;
+	display:inline;
+}
+#container #first-round p.notice {
+	margin-left: 30px; 
+}
+#container .match-table {
+	margin:10px auto 0 auto;
+	_margin /**/:15px 0 0 15px;
+	background:#999;
+}
+#container .match-table td,th {
+	text-align:center;
+	line-height:130%;
+}
+#container .match-table th {
+	background:#FF754D;
+	text-align:center;
+	color:#fff;
+	padding:5px 4px;
+	font-weight:bold;
+}
+#container .match-table th.no {
+	background:#FFFAE6;
+	color:#333;
+	padding:5px 2px;
+	font-weight:normal;
+	width:50px;
+}
+#container .match-table td {
+	background:#FFFFFF;
+	font-size:10px;
+	padding:2px 2px;
+	color:#000;
+}
+#container .match-table td.lunch {
+	padding:0px 0px;
+}
+/*-- 試合結果トーナメント表 --*/
+#pix_tounament {
+	margin:10px 15px;
+}
+/*-- 観戦のご案内 --*/
+#viewing h3 {
+	margin:18px 0 8px 21px;
+	padding:0 0 0 2px;
+	color:#444;
+	border-bottom:1px solid #555;
+	width:555px;
+}
+#viewing #left {
+	float:left;
+	display:inline;
+	width:120px;
+	margin-bottom:20px;
+	_margin-bottom:0px;
+}
+#viewing #right {
+	float:left;
+	display:inline;
+	width:120px;
+	margin-bottom:20px;
+	_margin-bottom:0px;
+}
+#viewing .open-table {
+	margin:5px 0 0 26px;
+}
+#viewing .open-table td {
+	padding:2px 1px;
+}
+#viewing P {
+	padding:0;
+	margin:5px 0 3px 27px;
+	width:550px;
+	line-height:150%;
+}
+#viewing ul {
+	padding:0;
+	margin:0 0 20px 27px;;
+}
+#viewing ul li {
+	padding:2px;
+	line-height:150%;
+}
+#viewing p#totop {
+	width:595px;
+}
+#viewing #tour_desk {
+	width:340px;
+}
+#viewing #tour_desk td {
+	padding:1px 2px;
+}
+#container #outline_t_desk {
+	padding:15px 10px;
+	margin:10px 0 0 27px;
+	border:1px solid #ccc;
+	width:350px;
+	background:#FFFDF0;
+}
+/*-- 予選リーグ一覧 --*/
+#league p {
+	margin:25px 0 5px 45px;
+	padding:0;
+}
+/*-- 都道府県大会スケジュール --*/
+#container #schedule-table {
+	margin:15px auto 0 auto;
+	_margin /**/:15px 0 0 20px;
+	background:#999;
+}
+#schedule-table caption {
+	text-align:left;
+	padding-bottom:2px;
+}
+/*-- ▼FF,NC 用 --*/
+:root #schedule-table caption {
+	margin:15px 0 -13px 21px;
+	padding:0;
+}
+/*-- ▲FF,NC 用 --*/
+#schedule-table td,th {
+	text-align:center;
+	font-size:11px;
+	padding:2px 3px;
+}
+#schedule-table th {
+	background:#FF754D;
+	color:#fff;
+	padding:6px 5px;
+	text-align:center;
+}
+#schedule-table td.light {
+	background:#FFFFFF;
+}
+#schedule-table th.light {
+	background:#FFFFFF;
+	color:#333;
+	padding:2px;
+}
+#schedule-table td.light_end {
+	background:#FFFFFF;
+	text-align:left;
+}
+#schedule-table td.dark {
+	background:#FFFAE6;
+}
+#schedule-table th.dark {
+	background:#FFFAE6;
+	color:#333;
+	padding:2px;
+}
+#schedule-table td.dark_end {
+	background:#FFFAE6;
+	text-align:left;
+}
+/*-- 都道府県サッカー協会 --*/
+#association h3 {
+	margin-bottom:10px;
+	margin-left:5px;
+}
+#association table {
+	margin:0 0 10px 30px;
+}
+#association table caption {
+	text-align:left;
+	font-weight:bold;
+	color:#FF754D;
+	margin-bottom:3px;
+}
+/*-- ▼IE 用 --*/
+*:first-child+html #association table caption {
+	margin:0 15px 0 0;
+	padding-bottom:3px;
+}
+* html #association table caption {
+	margin:0 15px 0 0;
+	padding-bottom:3px;
+}
+/*-- ▲IE 用 --*/
+/*-- ▼FF,NC 用 --*/
+:root #association table caption {
+	margin-left:25px;
+}
+/*-- ▲FF,NC 用 --*/
+
+/* update 20080325 by honda */
+#association table th {
+	padding: 4px; /* add 20080325 */
+	text-align:left;
+	font-weight:normal;
+	width:135px;
+	line-height:100%;
+}
+/* end update 20080325 by honda */
+
+.association-table td,th {
+	padding:4px;
+	line-height:100%;
+}
+/*-- スポンサー・主催 --*/
+#sponsor h2 {
+	margin-bottom:-15px;
+}
+#sponsor ul {
+	margin:20px 0 30px 45px;
+	padding:0;
+}
+#sponsor ul#end {
+	margin:20px 0 0 45px;
+	padding:0;
+}
+#sponsor ul li {
+	list-style-type:none;
+	margin:0 0 7px 0;
+}
+#sponsor .ban_link {
+	vertical-align:middle;
+}
+#sponsor p.line {
+	background:#fff url(../img/1x1_grey.gif) repeat-x 0 0;
+	width:518px;
+	margin:0 auto 0 auto;
+}
+/*-- 過去の大会成績 --*/
+#past ul {
+	margin:0 0 12px 15px;
+	padding:0;
+}
+#past ul li {
+	display:inline;
+	margin: 0;
+}
+#container .past-table {
+	margin:20px auto 20px auto;
+	_margin /**/:20px 0 20px 17px;
+	background:#999;
+}
+/*-- ▼FF,NC 用 --*/
+:root #container .past-table {
+	margin-bottom:20px;
+}
+/*-- ▲FF,NC 用 --*/
+.past-table td,th {
+	text-align:left;
+	padding:2px 4px;
+	line-height:130%;
+}
+.past-table th {
+	background:#FF754D;
+	text-align:center;
+	color:#fff;
+	padding:8px 3px;
+	font-weight:normal;
+}
+.past-table th.no {
+	background:#FFFAE6;
+	color:#333;
+	padding:10px 3px;
+	width:40px;
+}
+.past-table td {
+	background:#fff;
+	font-size:10px;
+	padding:2px 2px 2px 6px;
+}
+#past .inner_link {
+	text-align:right;
+	margin:-15px 17px -13px 0;
+}
+/*-- サイトマップ --*/
+#sitemap div#map_left {
+	float:left;
+	width:45%;
+	margin:-5px 0 0 0;
+}
+#sitemap div#map_right {
+	float:right;
+	width:45%;
+	padding:0;
+	margin:-5px 30px 0 0;
+}
+#sitemap dl {
+	margin:0;
+	padding:0;
+}
+#sitemap dt {
+	margin:10px 0 5px 0;
+	padding:0;
+}
+#sitemap dd {
+	margin:0 0 2px 5px;
+	padding:0;
+}
+#sitemap div#map_left dl {
+	margin-left:30px;
+}
+#sitemap div#map_right dl {
+	margin-right:30px;
+}
+/*-- ▼IE 用 --*/
+*:first-child+html #sitemap div#map_right dl {
+	margin-left:30px;
+	margin-right:0;
+}
+* html #sitemap div#map_right dl {
+	margin-left:30px;
+	margin-right:0;
+}
+/*-- ▲IE 用 --*/
+/*-- Tシャツ販売 --*/
+#pix_tshirt {
+	margin-left:10px;
+	margin-right:15px;
+	width:360px;
+	float:right;
+}
+/*-- ▼IE 用 --*/
+*:first-child+html #pix_tshirt {
+	margin-right:8px;
+}
+* html #pix_tshirt {
+	margin-right:8px;
+}
+/*-- ▲IE 用 --*/
+#pix img {
+	margin-top:15px;
+}
+#t_shirt #pdf-table {
+	margin-top:0px;
+}
+#t_shirt p.head {
+	background:#fff url(../img/arrow_red_round.gif) no-repeat 0 1px;
+	padding-left:16px;
+	margin-left:0;
+	margin-top:2px;
+}
+#t_shirt p.pdf {
+	background:#fff url(../outline/img/pdficon_small.gif) no-repeat 0 0;
+	padding-left:23px;
+	margin-left:15px;
+	margin-top:3px;
+}
+#t_shirt p.txt_t-shirt_01 {
+	padding:2px 0 0 15px;
+	margin:0;
+}
+#t_shirt .size-table {
+	margin:2px 0 0 13px;
+	background:#ccc;
+}
+#container #t_shirt .size-table th {
+	text-align:center;
+	background:#DEF4E5;
+	font-weight:normal
+}
+#container #t_shirt .size-table td {
+	text-align:center;
+	background:#fff;
+}
+#container #t_shirt .size-table_02 {
+	margin:2px 0 5px 13px;
+}
+#container #t_shirt .size-table_02 td {
+	text-align:right;
+}
+
+
+/*20080715追加*/
+
+#approach_left {
+	width:160px;
+}
+#approach_left p {
+	text-align:center;
+	margin:5px 0 0 0;
+	width:160px;
+	font-size:11px;
+}
+#approach_left img {
+	border:1px solid #999;
+}
+
+#approach_right{
+	width:420px;
+}
+#approach_right h2{
+	margin-top:0;
+}
+.main_02 h3#large02 {
+	font-size:14px;
+	margin-bottom:13px;
+}
+
+/* Mac IE5 \*//*/
+.main_02 li{
+	margin:0 0 0 15px;
+	padding:0;
+}
+/* */ 
+
+
+
+
+
+/*20080718追加*/
+#container .round-table02 {
+	margin:10px auto 0 auto;
+	_margin /**/:15px 0 0 15px;
+	background:#999;
+}
+#container .round-table02 td,th {
+	text-align:center;
+	line-height:130%;
+}
+#container .round-table02 th {
+	text-align:center;
+	color:#fff;
+	padding:5px 3px;
+	background:#FFFFFF;
+}
+#container .round-table02 th.no {
+	background:#FFFFFF;
+	color:#333;
+	padding:10px 3px;
+	width:20px;
+	font-weight:normal;
+}
+#container .round-table02 td {
+	font-size:11px;
+	padding:4px 0px;
+	font-weight:bold;
+	color:#B2311D;
+	background:#FFFFFF;
+}
+#container .round-table02 td .area {
+	font-size:10px;
+	font-weight:normal;
+	color:#666;
+}
+#container .round-table02 th.group_a {
+	background:#b70525;
+}
+#container .round-table02 td.group_a {
+	background:#f1dcc9;
+}
+#container .round-table02 th.group_b {
+	background:#017338;
+}
+#container .round-table02 td.group_b {
+	background:#cce6d9;
+}
+#container .round-table02 th.group_c {
+	background:#024796;
+}
+#container .round-table02 td.group_c {
+	background:#c5d5e5;
+}
+#container .round-table02 th.group_d {
+	background:#8f1260;
+}
+#container .round-table02 td.group_d {
+	background:#e0dae4;
+}
+#container .round-table02 th.group_e {
+	background:#d16189;
+}
+#container .round-table02 td.group_e {
+	background:#f6eaee;
+}
+#container .round-table02 th.group_f {
+	background:#008dd3;
+}
+#container .round-table02 td.group_f {
+	background:#e0f3f9;
+}
+#container .round-table02 th.group_g {
+	background:#8ec22f;
+}
+#container .round-table02 td.group_g {
+	background:#ecf3e1;
+}
+#container .round-table02 th.group_h {
+	background:#e09f37;
+}
+#container .round-table02 td.group_h{
+	background:#f5f0db;
+}
+
+/*20090806追加*/
+
+#btn5 a span {
+display:none;
+}
+#btn5 a {
+display:block;
+width:150px;
+height:23px;
+background-image:url(../img/btn_photo_off.gif);
+background-repeat:no-repeat;
+}
+#btn5 a:hover {
+background-image:url(../img/btn_photo_on.gif);
+background-repeat:no-repeat;
+} 

@@ -1,0 +1,96 @@
+<html>
+<head>
+<title>Money Storm Pro.com</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">
+<!--
+body {
+	background-color: #000000;
+}
+body,td,th {
+	color: #FFFFFF;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+}
+a:link {
+	color: #CCCCCC;
+	text-decoration: none;
+}
+a:visited {
+	color: #CCCCCC;
+	text-decoration: none;
+}
+a:hover {
+	color: #6699FF;
+	text-decoration: underline;
+}
+a:active {
+	color: #CCCCCC;
+	text-decoration: none;
+}
+a {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+}
+-->
+</style></head>
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<script>
+//Encrypted Password script- By Rob Heslop
+//Script featured on Dynamic Drive 
+//Visit http://www.dynamicdrive.com 
+
+function submitentry(){
+password = document.password1.password2.value.toLowerCase()
+username = document.password1.username2.value.toLowerCase()
+passcode = 1
+usercode = 1
+for(i = 0; i < password.length; i++) {
+passcode *= password.charCodeAt(i);
+}
+for(x = 0; x < username.length; x++) {
+usercode *= username.charCodeAt(x);
+}
+//CHANGE THE NUMBERS BELOW TO REFLECT YOUR USERNAME/PASSWORD
+if(usercode==16236794340&&passcode==7682250240)
+//CHANGE THE NUMBERS ABOVE TO REFLECT YOUR USERNAME/PASSWORD
+{
+window.location=password+".htm"}
+else{
+alert("password/username combination wrong")}
+}
+</script>
+<form name="password1">
+  <table width="1000" height="20" border="0" align="center" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="43%" height="20" align="left" valign="bottom">&nbsp;</td>
+    <td width="27%" align="right" valign="bottom"><strong>| Username&nbsp;&nbsp;</strong>
+      <input type="text" name="username2" size="12" style="border-left:thin;border-right:thin;border-top:thin;border-bottom:thin; background-color:#555555"></td>
+    <td width="19%" height="20" align="right" valign="bottom"><strong>| Password&nbsp;&nbsp;</strong>
+      <input type="password" name="password2" size="12" style="border-left:thin;border-right:thin;border-top:thin;border-bottom:thin; background-color:#555555"></td>
+    <td width="11%" height="20" valign="bottom"><input name="button" type="button" onClick="submitentry()" value="Enter"></td>
+  </tr>
+</table>
+
+  <table width="1000" height="604" border="0" align="center" cellpadding="0" cellspacing="0" id="Table_01">
+    <tr>
+      <td colspan="2"><img src="images/images_01.jpg" width="1000" height="306" alt=""></td>
+    </tr>
+    <tr>
+      <td colspan="2"><img src="images/images_02.jpg" width="1000" height="210" alt=""></td>
+    </tr>
+    <tr>
+      <td><img src="images/images_03.jpg" width="623" height="35" alt=""></td>
+      <td rowspan="2"><img src="images/images_04.jpg" width="377" height="88" alt=""></td>
+    </tr>
+    <tr>
+      <td height="53" valign="top" background="images/images_05.jpg"><div align="right"><a href="index.html">Members Login</a> | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms &amp; Conditions</a> | <a href="contact.html">Contact Us</a></div></td>
+    </tr>
+  </table>
+  <br>
+<div align="center"></div>
+</form>
+</body>
+</html>

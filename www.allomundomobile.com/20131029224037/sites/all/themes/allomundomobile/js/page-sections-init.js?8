@@ -1,0 +1,23 @@
+Drupal.behaviors.allomundo_add_sections = function() {
+  //group everything between h2's
+	var container = $(".node .content .folding-container");
+  $('> *:not(h2)', container).hide();
+
+	container.addClass("folding-sections");
+	$("h2", container).each(function(i, o) {
+		$(o).click(function() {
+			window.toggle_flag = true;
+			$(this).nextAll().each(function(j, ob) {
+				if(window.toggle_flag) {
+					if ($(ob).get(0).tagName == "H2") {
+						window.toggle_flag = false;
+					} else {
+						$(ob).toggle();
+					}
+				}
+			});
+		});
+	});
+
+  $("h2:first", container).trigger('click');
+}

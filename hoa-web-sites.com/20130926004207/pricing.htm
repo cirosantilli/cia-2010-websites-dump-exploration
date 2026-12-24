@@ -1,0 +1,196 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+  <meta http-equiv="content-type" content="text/html; charset=windows-1250">
+
+  <title>HOA Websites, Community Websites, and Homeowner Association Web Sites</title>
+  <meta name="description" content="HOA websites and community websites by HOASpace.com, the solution of choice for homeowners associations across the country. We provide neighborhood, community, and homeowners association web sites.">
+
+  <link href="/templates/styles.css" rel="stylesheet" type="text/css">
+
+  <script language="JavaScript" src="/java/orderpage.js"></script>
+
+  <script src="https://www.rechargebilling.com/recharge.js/v1"></script>
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+  <script type="text/javascript">
+  Recharge.setKey('^RECHARGE_PUBLIC_KEY^');
+
+	function ResponseHandler(status, response) {
+	    if (response.error) {
+	         // Show the errors on the form
+			$('.payment-errors').text(response.error.message);
+			$('.submit-button').prop('disabled', false);
+	    } else {
+	        var form$ = $("#payment-form");
+	        // token contains id, last4, and card type
+	        var token = response['id'];
+	        // insert the token into the form so it gets submitted to the server
+	        form$.append("<input type='hidden' name='paymethod' value='" + token + "'/>");
+	        // and submit
+	        form$.get(0).submit();
+	    }
+	}
+
+	$(function() {
+	  $('#payment-form').submit(function(event) {
+	    // Disable the submit button to prevent repeated clicks
+	    $('.submit-button').prop('disabled', true);
+
+	    Recharge.createToken({
+	      cardNumber: $('#card-number').val(),
+	      cvv2: $('#cvv2').val(),
+	      expDate: $('#expiration-date').val()
+	    }, ResponseHandler);
+
+	    // Prevent the form from submitting with the default action
+	    return false;
+	  });
+	});
+  </script>
+
+  </head>
+
+  <body style="width:100%; height:100%; background-attachment:fixed;; background-image:url('/images/bg_hoaspace.jpg'); background-size:100%; background-repeat:no-repeat; background-color:#404040">
+
+   <div id=menubar class="menubar roundedbottomcorners centeralign">
+     <div class="centeralign" style="display:inline;"><a href="/index.htm" class="menulink">Home</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/features.htm" class="menulink">Features</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/pricing.htm" class="menulink">Pricing</a></div>
+     <div class="centeralign" style="display:inline;"><a href="http://hoademo.net" class="menulink" target="_blank">Demo</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/testimonials.htm" class="menulink">Testimonials</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/support.htm" class="menulink">Support</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/contact.htm" class="menulink">Contact</a></div>
+     <div class="centeralign" style="display:inline; padding-right:0 !important"><a href="/order.htm" class="menulink">Sign Up</a></div>
+   </div>
+
+   <div style="width:1000px; margin:10px auto 0 auto;"><img class="headerimage" src="/images/hoaspace_header2.png"></div>
+
+   <div style="width:1000px; margin:0 auto; position: relative;">
+   <a href="https://hoaspace.com/freetrial"><img src="/images/freetrial.png" name=freetrialbtn id=freetrialbtn border=0 style="position: absolute; top: -95px; left: 860px;" title="Click here for a FREE 30 day trial web site!" alt="Click here for a FREE 30 day trial web site!" onmouseover="document.freetrialbtn.src='/images/freetrialhover.png'" onmouseout="document.freetrialbtn.src='/images/freetrial.png'"></a>
+   </div>
+
+   <div id=page class="pagearea pagefont roundedtopcorners roundedbottomcorners boxshadow">
+       <div id=body class="bodyarea bodyfont">
+
+       <!-- START OF PAGE BODY CONTENT -->
+        <script language="JavaScript">
+        function ToggleDescription(item) {
+           obj = document.getElementById(item);
+           key = document.getElementById("link_" + item);
+           obj.style.display = 'inline';
+           key.innerHTML = '';
+        }
+        </script>
+
+        <div style="text-align:center; margin:20px auto 20px auto;">
+        <span class="largefont" style="font-family:Georgia; color:navy;"><b>HOASpace is not only feature-rich, it's affordable too!</b></span><br>
+        <div color="navy" style="margin: 10px auto 0 auto; color:navy; font-size:11pt"><b>NO setup fees! &nbsp;&nbsp; No long-term contracts!</b></div>
+<!-- 
+        <div class="defaultfont" style="text-align:justify; width:650px; margin:15px auto 0 auto; margin-right:auto;">
+        For a community of 100 homeowners, the cost of an Extended plan is about 25&cent;/month per resident.
+        Compare this to the mailing costs for the typical monthly newsletter and the savings is clear!
+        Additionally, our web sites can be updated as frequently as needed, provide interactive discussion forums*, and
+        anytime access to community documents and information!  Newsletters simply can't compare!
+        </div>
+-->
+        </div>
+
+        <table class="planbox">
+            <tr>
+                <td class="planboxtitle">
+                <div class="centeralign" style="font-size:18pt; color:white;"><b>Economy</b></div>
+                </td>
+                <td class="planboxbody">
+                <font face="Arial,sanserif" size=1 style="font-size: 8pt;font-family: verdana,arial,helvetica,sans-serif;">
+                Our <b>Economy Plan</b> includes some of our most popular features as described on the
+                <a href="featurechart.htm"><u>Plan&nbsp;Comparison</u></a> page, along with 100 MB of disk storage for documents, photos, and other
+                information stored on your web site. <span id="link_economy"><a href="javascript:ToggleDescription('economy')">[more...]</a></span>
+                <span id="economy" style="display:none"><br>The Economy Plan is great for smaller communities
+                looking for a single place to post community documents as well as current news and
+                information. No POP email accounts are included in this plan, however, it does offer up to 50 mail forwarders.</span>
+                </td>
+                <td class="planboxtitle centeralign" style="width:100px;">
+                <div style="font-size:16pt; color:white;"><b>$15<br><span style="font-size:8pt">per month</span></b></div>
+                <form action="http://www.hoaspace.com/order.htm">
+                <input type="submit" name="orderbtn" value="Sign Up" style="margin-top:5px; font-size:10pt; font-weight:bold; font-family:Trebuchet MS; width:70px; height:24px;">
+                <input type="hidden" name="plantype" value="e">
+                </form>
+                </td>
+            </tr>
+        </table>
+
+        <table class="planbox">
+            <tr>
+                <td class="planboxtitle">
+                <div class="centeralign" style="font-size:18pt; color:white;"><b>Extended</b></div>
+                </td>
+                <td class="planboxbody">
+                <font face="Arial,sanserif" size=1 style="font-size: 8pt;font-family: verdana,arial,helvetica,sans-serif;">
+                Our <b>Extended Plan</b> includes <i>most</i> of our most popular features as described on the
+                <a href="featurechart.htm"><u>Plan&nbsp;Comparison</u></a> page, along with 300 MB of disk storage for documents, photos,
+                messages, and other information stored on your web site. <span id="link_extended"><a href="javascript:ToggleDescription('extended')">[more...]</a></span>
+                <span id="extended" style="display:none"><br>The Extended Plan is well-suited for larger communities or residents that would like to have more
+                interactive features on their web site such as a discussion board, classified ads, a community event calendar,
+                a pet registry, and surveys. 5 POP email accounts are included in this plan, and it also offers up to 50 mail forwarders.</span>
+                </td>
+                <td class="planboxtitle centeralign" style="width:100px;">
+                <div style="font-size:16pt; color:white;"><b>$25<br><span style="font-size:8pt">per month</span></b></div>
+                <form action="http://www.hoaspace.com/order.htm">
+                <input type="submit" name="orderbtn" value="Sign Up" style="margin-top:5px; font-size:10pt; font-weight:bold; font-family:Trebuchet MS; width:70px; height:24px;">
+                <input type="hidden" name="plantype" value="x">
+                </form>
+                </td>
+            </tr>
+        </table>
+
+        <table class="planbox">
+            <tr>
+                <td class="planboxtitle">
+                <div class="centeralign" style="font-size:18pt; color:white;"><b>Mega</b></div>
+                </td>
+                <td class="planboxbody">
+                <font face="Arial,sanserif" size=1 style="font-size: 8pt;font-family: verdana,arial,helvetica,sans-serif;">
+                Our <b>Mega Plan</b> includes <i>all</i> of our most popular features as described on the
+                <a href="featurechart.htm"><u>Plan&nbsp;Comparison</u></a> page, along with 750 MB of storage for
+                documents, photos, messages, and other information stored on your web site.
+                <span id="link_mega"><a href="javascript:ToggleDescription('mega')">[more...]</a></span>
+                <span id="mega" style="display:none"><br>
+                This plan includes our custom feedback form designer, amenity reservations, a member finder, and an action item management system.
+                While most typical communities will find the <i>Extended Plan</i>
+                adequate, the <i>Mega Plan</i> is designed to meet the needs of larger communities that have
+                many documents or photos that need to be stored on the web site.
+                10 POP email accounts are included in this plan.
+                </span>
+                </td>
+                <td class="planboxtitle centeralign" style="width:100px;">
+                <div style="font-size:16pt; color:white;"><b>$39<br><span style="font-size:8pt">per month</span></b></div>
+                <form action="http://www.hoaspace.com/order.htm">
+                <input type="submit" name="orderbtn" value="Sign Up" style="margin-top:5px; font-size:10pt; font-weight:bold; font-family:Trebuchet MS; width:70px; height:24px;">
+                <input type="hidden" name="plantype" value="m">
+                </form>
+                </td>
+            </tr>
+        </table>
+
+        <div style="font-size:8pt; color:dimgray; text-align:right; float:right; margin-right:100px;">
+        *Included features vary per plan.<br>
+        <br>
+        </div>
+       <!-- END OF PAGE BODY CONTENT -->
+       </div>
+
+       <hr class="horizrule">
+       <div id=footer class="footerarea footerfont">
+         <div class="footerlinkrow">
+         <a href="/privacy.htm" class="footerlink">Privacy Policy</a>
+         <a href="/about.htm" class="footerlink">About HOASpace.com</a>
+         <a href="/sitemap.htm" class="footerlink">Site Map</a>
+         </div>
+       </div>
+       <div class="copyright">&copy; Copyright 2013 Software with Brains, LLC</div>
+  </div>
+
+  <div id="popuphint" style="display:none;"></div>
+
+  </body>
+</html>

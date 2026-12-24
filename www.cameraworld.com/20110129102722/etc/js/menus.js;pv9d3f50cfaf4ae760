@@ -1,0 +1,58 @@
+jQuery.noConflict();
+(function($) {$(document).ready(function() {
+	var ie6 = false;
+	var menuOn = true;
+	var mainMenu = {
+		sensitivity:50, interval:150, over:function() {
+			$("#headerNav ul ul").css("display", "none");
+
+			$(this).find("a.tab").addClass("tabOver");
+
+			$(this).addClass("alignment");
+
+			if (menuOn) {
+				$(this).find("ul").css({visibility:"visible", display:"none"}).slideDown(200, function() {
+					menuOn = false;
+
+					if (ie6)
+						$("#headerNav iframe").css({height:$(this).height() + "px", display:"block"});
+				})
+			} else {
+				$(this).find("ul").css({visibility:"visible", display:"block"});
+
+				if (ie6)
+					$("#headerNav iframe").css({height:$(this).height() + "px", display:"block"});
+			}
+		}, timeout:50, out:function() {
+			menuOn = false;
+
+			$("#headerNav li ul").css("display", "none");
+
+			$(this).find("a.tab").removeClass("tabOver");
+
+			$(this).removeClass("alignment");
+
+			if (ie6)
+				$(this).find("iframe").css("visibility", "hidden");
+
+		}
+	};
+
+	if ($.browser.msie && parseInt($.browser.version, 10) < 7) {
+			ie6 = true;
+
+			$("#headerNav ul li.mainTab").append("<iframe src=\"javascript:'';\" width=\"200\" frameborder=\"0\" scrolling=\"no\"></iframe>");
+	}
+
+	$("#headerNav ul ul").css("display", "none");
+
+	$("#headerNav ul li.mainTab").hoverIntent(mainMenu);
+
+	$("#headerNav").hover(function(){}, function() {
+		$("#headerNav li ul").fadeOut(100, function() {
+			menuOn = true;
+
+			$(this).removeClass("alignment");
+		})
+	});
+});})(jQuery);

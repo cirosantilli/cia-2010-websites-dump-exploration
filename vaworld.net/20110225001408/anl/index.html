@@ -1,0 +1,34 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Lista Multimediale</title>
+<script type="text/javascript" src="jquery.idTabs.min.js"></script>
+<link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="usual1" class="usual"> 
+  <ul> 
+    <li><a class="selected" href="#tab1">Anime</a></li> 
+    <li><a href="#tab2">Manga</a></li> 
+    <li><a href="#tab3">Comics</a></li> 
+    <li><a href="#tab4">Movie</a></li> 
+  </ul> 
+  <div id="tab1"><iframe height="224" width="790" frameBorder="0" src="http://vaworld.net/anl/anime.html" mce_src="http://vaworld.net/anl/anime.html"></iframe></div> 
+  <div id="tab2"<iframe height="224" width="790" frameBorder="0" src="http://vaworld.net/anl/manga.html" mce_src="http://vaworld.net/anl/manga.html"></iframe></div> 
+  <div id="tab3"><iframe height="224" width="790" frameBorder="0" src="http://vaworld.net/anl/comics.html" mce_src="http://vaworld.net/anl/comics.html"></iframe></div> 
+  <div id="tab4"><iframe height="224" width="790" frameBorder="0" src="http://vaworld.net/anl/amovie.html" mce_src="http://vaworld.net/anl/amovie.html"></iframe></div> 
+</div> 
+ 
+<script type="text/javascript"> 
+  $("#usual1 ul").idTabs(); 
+</script>
+ 
+<script type="text/javascript"> 
+  var settings = { start:1, change:false }; 
+  $("#adv1 ul").idTabs(settings,true); 
+</script>
+</body>
+</html>

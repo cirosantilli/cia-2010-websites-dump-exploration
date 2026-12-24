@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <title>Slim's Key Shop</title>
+        <link rel="stylesheet" type="text/css" href="css/slims.css" />
+		<script type="text/javascript" src="js/jquery.min.js"></script>
+	  <script type="text/javascript">
+	  	  
+  
+  function hide() {
+ 
+  var aboutstatus=$("#about").css("display");
+  if (aboutstatus == 'none') {
+ 	 $("#requestform").fadeOut("slow", function() {
+ 	 $("#about").fadeIn("slow")
+ 	 });
+ 	 
+ }
+ else {
+ 	 $("#about").fadeOut("slow", function() {
+ 	 $("#requestform").fadeIn("slow")
+ 	 });
+ 	 
+ }
+ 	 $("#requestbutton").toggle();
+ 	 $("#closebutton").toggle();
+} 
+  
+$(document).ready(function(){
+
+$("#slimsrequestform").submit(function(){
+
+var str = $(this).serialize();
+
+   $.ajax({
+   type: "POST",
+   url: "request.php",
+   data: str,
+   success: function(msg){
+    
+$("#note").ajaxComplete(function(event, request, settings){
+
+if(msg == 'OK') // Message Sent? Show the 'Thank You' message and hide the form
+{
+result = '<div class="notification_ok">Your request has been sent. Someone should be contacting you shortly. <br />Thank you!</div>';
+$("#fields").hide();
+}
+else
+{
+result = msg;
+}
+
+$(this).html(result);
+
+});
+
+}
+
+ });
+
+return false;
+
+});
+
+});		
+		
+	  </script>
+    </head>
+    <body>
+        <div id="header"><div id="hcontent">
+        	<img class="serving" src="images/1922.png" height="95px" alt="Serving THe Valley Since 1922" />
+		<img  class="logo" src="images/sks.png" alt="Slims Key Shop Logo" />
+		<img  class="call" src="images/call.png" height="95px" alt="Call for service" />
+	</div>
+	</div>  <!-- end header -->
+        
+
+	<div id="content">
+	<div id="about">
+	<h1>Slim's Is Ready To Serve You.</h1>
+	<p>Slim's Key Shop is a family owned business that has been serving the 
+	Inland Valley since 1922.  Our mobile services are available <strong>24 hours a day, 
+	7 days a week</strong>. We service the cities of Ontario, Rancho Cucamonga, Claremont, Montclair, 
+	Upland, Fontana, Rialto, San Bernardino, Riverside, Pomona, Chino, Chino Hills, Glendora, West Covina and surrounding areas.</p>
+	<p>Our most highly trained and experienced staff provide a 
+	wide range of locksmith services for your automotive, commercial and 
+	residential needs. From lockouts to high security equipment installations
+	Slim's provides you with the utmost in fast, reliable, and professional 
+	service along with extremely competitive prices.
+ 
+	We sell and install all top of the line products and services which 
+	gives you ultimate peace of mind.  Whether you need extra keys cut or 	
+	cypher locks installed Slim's is there to meet all your locksmith needs.</p>
+ 
+	<p>Slim's accepts Visa, Mastercard, Discover, and American Express credit cards.
+	We will provide quotes over the phone, at (909) 466-9793, (909) 983-2609, 
+	or (909) 297-9669 by fax (909) 989-7580, by email at 
+	<a href="mailto:requests@slimskeyshop.com"> requests@slimskeyshop.com</a>,
+	or by filling out the <a href="javascript:void 0;" onclick="hidden()">request form</a>.</p>
+	</div> <!-- end about -->
+	<div id="requestform">
+	<fieldset class="info_fieldset"><legend>Slim's Request Form</legend>
+
+	<div id="note"></div>
+	<div id="fields">
+	
+	<form id="slimsrequestform" action="javascript:alert('success!');">
+		<label>Name</label><input class="textbox" type="text" name="name" size="40" value="" /><br />
+		
+		<label>E-Mail</label><input class="textbox" type="text" name="email" size="40" value="" /><br />
+		
+		<label>Phone</label><input class="textbox" type="text" name="phone" size="40" value="" /><br />
+		
+		<label>Emergency</label><input id="emergency" class="textbox" type="checkbox" name="emergency"  /><br />
+		
+		<label>Work Requested</label><textarea class="textbox" name="work" rows="5" cols="40"></textarea><br clear="left" />
+		
+		<label>&nbsp;</label><input class="button" type="submit" name="submit" value="Send Request" />
+	</form>
+	</div> <!-- end fields -->
+	</fieldset>
+	</div> <!-- end requestform -->
+	<div id="requestsidebar">
+	<a href="javascript:void 0;" id="requestbutton" onclick="hide()" 
+	onmouseover="document.roll.src='./images/requestroll.jpg'" 
+	onmouseout="document.roll.src='./images/request.jpg'">
+	<img src="./images/request.jpg" name="roll" width="210px" alt="request service" /></a>
+	<a href="javascript:void 0;" id="closebutton" onclick="hide()" 
+	onmouseover="document.closerequest.src='./images/closeroll.jpg'" 
+	onmouseout="document.closerequest.src='./images/close.jpg'">
+	<img src="./images/close.jpg" name="closerequest" width="210px" alt="close request service" /></a>
+	<br clear="right" />
+	<div id="licence">
+	State of California<br />
+	Licenced<br />
+	Bonded<br />
+	&amp;<br />
+	Insured<br />
+	</div></div>
+	<br clear="all"/>
+	<div id="types">
+	<div class="tos">
+	<div class="toshead">Automotive</div>
+	<div class="imgbg">
+	    <img src="images/automotive.jpg" height="100px" width="180px" alt="car" />
+	</div>
+	<br clear="all"/>
+	<ul>
+	    <li>Vehicle Lockouts</li>
+	    <li>Ignition Replace</li>
+	    <li>Transponder Keys</li>
+	    <li>Motorcycle Keys</li>
+	</ul>
+    </div>  <!-- end tos -->
+    <div class="tos">
+	<div class="toshead">Residential</div>
+	<div class="imgbg">
+	<img src="images/residential.jpg" height="100px" width="180px" alt="house" />
+	</div>
+	<br clear="all"/>
+	<ul>
+	    <li>New Locks</li>
+	    <li>Rekey</li>
+	    <li>High Security</li>
+	    <li>Duplicate Keys</li>
+	    <li>Marshal Eviction</li>
+	</ul>
+    </div>  <!-- end tos -->
+    <div class="tos">
+	<div class="toshead">Commercial</div>
+	<div class="imgbg">
+	<img src="images/commercial.jpg" height="100px" width="180px" alt="commercial building" />
+	</div>
+	<br clear="all"/>
+	<ul>
+	    <li>Master Key</li>
+	    <li>Rekey</li>
+	    <li>Cabinet Locks</li>
+	    <li>Panic Bars</li>
+	    <li>Access Control</li>
+	</ul>
+    </div>  <!-- end tos -->
+	</div> <!-- end types -->
+	</div>  <!-- end content -->       
+    	
+	<br clear="both"/>
+	<div id="footer">
+		We Accept <br /><img src="./images/credit-cards.png" alt="credit cards we accept" /><br />
+		Slim's Key Shop &copy;2010
+
+	</div> <!-- end footer -->
+
+    </body>
+</html>

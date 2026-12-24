@@ -1,0 +1,16 @@
+(function($) {
+  $(document).ready(function() {
+    //scroll operator's page to the cards.
+    if ($('.operator-block-cards .content-description a').length > 0) {
+      $('.operator-block-cards .content-description .view-content a').each(function() {
+        $(this).not('.processed').addClass('processed').click(function(e) {
+          e.preventDefault();
+          var id = e.currentTarget.hash.substring(1);
+          var offset = Math.round($('a[name='+ id +']').offset().top);
+          $('html').animate({scrollTop: offset}, 1000);
+        });
+      });
+    }
+  });
+})(jQuery);
+

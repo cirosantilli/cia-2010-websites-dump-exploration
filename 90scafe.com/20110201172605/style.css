@@ -1,0 +1,229 @@
+/*  
+Theme Name: WordPress theme 592
+Theme URL: http://wordpress.org/
+Description: A theme from Template-Help.com Collection
+Version: 2.3
+Author: Template_Help.com 
+Author URL: http://www.Template-Help.com/ 
+*/
+/* CSS Document */
+*{margin:0; padding:0;}
+ul{list-style:none;}
+body{  font-family:arial; font-size:11px; line-height:18px; color:#575859; background:#000000;}
+img { border:0;}
+
+/**********************************************/
+input, textarea{font-family:Tahoma; font-size:11px; color:#000000; vertical-align:middle; font-weight:normal; background:#FFFFFF; text-align:left;}
+.searching {width:149px; height:auto; color:#000000; background-color:#FFFFFF; height:18px; margin-right:6px; border: solid 1px #404040;}
+/**********************************************/
+
+.min_width {width:expression(((document.documentElement.clientWidth || document.body.clientWidth) < 766)? "766px" : "100%"); min-width:766px;}
+.main {width:100%; margin:auto;}
+
+a {color:#575859; text-decoration:underline;}
+a:hover{text-decoration:none;}
+
+ 
+h1 { font-size:4.16em; color:#996633; text-transform:uppercase; font-weight:bold; line-height:1.01em; width:auto;}
+h1 a  {color:#996633; text-decoration:none;}
+h2{ font-size:1.01em;}
+h3 { color:#000000; font-weight:bold; font-size:1.09em; line-height:1.5em;}
+h3 a {color:#000000; font-size:1.01em; line-height:1.01em; text-decoration:none;}
+h3 a:hover {text-decoration:underline;}
+
+
+/*******global********/
+ul { margin:0;}
+.float{float:left; margin:0 20px 0 0;}
+.col{float:left;}
+.side_bar { float:left;}
+.column_center{float:left;}
+.clear{clear:both;}
+.w100 { width:100%;}
+.h100 { height:100%;}
+.in5 { padding-bottom:5px;}
+.in10 { padding-bottom:10px;}
+.in15 { padding-bottom:15px;}
+.in20 { padding-bottom:20px;}
+/*******global********/
+
+.content .indent { padding:25px 0 0 15px;}
+
+
+
+/*******************box*********************************/
+.left_top{ background:url(images/left_top.gif) left top no-repeat;}
+.right_top{ background:url(images/right_top.gif) right top no-repeat;}
+.left_bot{ background:url(images/left_bot.gif) left bottom no-repeat;}
+.right_bot{ background:url(images/right_bot.gif) right bottom no-repeat; width:100%;}
+
+.side_left{ background:url(images/side.gif) left top repeat-y #FFFFFF;}
+.side_right{ background:url(images/side.gif) right top repeat-y;}
+.side_top{ background:url(images/side.gif) left top repeat-x;}
+.side_bot{ background:url(images/side.gif) left bottom repeat-x;}
+/***************************end**************************/
+
+/*******************box_2*********************************/
+.left_top_2{ background:#282d30;}
+.right_top_2{ background:#282d30;}
+.left_bot_2{ background:#282d30;}
+.right_bot_2{ background:#282d30; width:100%; min-height:40px; height:auto !important; height:40px;}
+
+.side_left_2{ background:url(images/side_left_2.gif) left top repeat-y #11D4FC;}
+.side_right_2{ background:url(images/side_right_2.gif) right top repeat-y;}
+.side_top_2{ background:url(images/side_top_2.gif) left top repeat-x;}
+.side_bot_2{ background:url(images/side_bot_2.gif) left bottom repeat-x;}
+/***************************end**************************/
+
+
+/*******************header*********************************/
+#header {width:100%;}
+#header .indent { padding:0 0 0 0;}
+.logo { background:#000000; padding:40px 50px 0 70px; float:left;}
+#header span  { font-size:0.9em; line-height:1.45em; font-weight:bold; text-transform:uppercase; color:#999999; text-decoration:none;}
+.block_search { float:right; padding:70px 32px 0 0;}
+
+}
+	#menu{
+		margin:0 auto;
+		width: 100%;
+	}
+		#menu ul{
+			list-style:none;
+		}
+			#menu li{
+				list-style:none;
+				display:block;
+				float:left;
+				line-height:51px;
+				border:solid #636363;
+				border-width:0 2px 0 2px;				
+				background:url(images/menu_005_bg.jpg) repeat-x;
+				height:51px;
+				margin:0 2px 0 0;								
+			}
+				#menu li a{
+					display:block;
+					float:left;
+					color:#fff;
+					text-transform:uppercase;
+					font-size:11px;
+					font-weight:bold;
+					text-decoration:none;
+					padding:0 26.3px;
+					height:51px;					
+				}
+					#menu li a:hover{
+						color:#fff;
+						background:url(images/menu_005_h.jpg) repeat-x;
+					}
+				#menu li a.current{
+					display:block;
+					float:left;
+					background:url(images/menu_005_h.jpg) repeat-x;					
+					color:#fff;
+					text-transform:uppercase;
+					font-size:11px;
+					font-weight:bold;
+					text-decoration:none;
+					padding:0 31.5px;	
+				}
+					#menu li a:hover.current{
+						color:#fff;
+					}
+/*******************end header*********************************/
+
+
+/*******************side_bar*********************************/
+.side_bar { width:30%;}
+.side_bar .inside{ padding:0 3px 0 15px;}
+.side_bar .inside_box{ padding:18px 20px 20px 18px;}
+
+/*---------------------------------------------------*/
+.widget_style { margin:0 0 0 0; padding:0 0 15px 0;}
+.widget_style h2 { background:#282d30; font-size:1.09em; line-height:1.01em; color:#996633; font-weight:bold; padding:2px 0 12px 22px;}
+.widget_style h2 a {color:#FFFFFF; text-decoration:none;}
+.widget_style h2 a:hover {text-decoration:none;}
+
+.widget_style ul { margin:0 0 0 0;}
+.widget_style li { width:80%; background:#282d30; padding:0 0 0 26px; font-size:1.01em; line-height:2.09em; color:#FFFFFF; font-weight:bold;}
+.widget_style li a { font-size:1.01em; line-height:2.09em; color:#FFFFFF; text-decoration:none; background:#282d30; padding:0 0 0 17px;}
+.widget_style li a:hover { text-decoration:none; color:#FFFFFF;}
+
+/*---------------------------------------------------*/
+
+#categories.widget_style ul {margin:0 0 0 0;}
+#categories.widget_style li { width:80%; background:#282d30; padding:0 0 0 26px; font-size:1.01em; line-height:1.09em; color:#FFFFFF; font-weight:bold;}
+#categories.widget_style li a { font-size:1.01em; line-height:2.09em; color:#999999; text-decoration:none; background:#282d30; padding:0 0 0 17px;}
+#categories.widget_style li a:hover { text-decoration:underline; color:#FFFFFF;}
+
+/*---------------------------------------------------*/
+
+#archives.widget_style ul { margin:0 0 0 0;}
+#archives.widget_style li { width:80%; background:#282d30; padding:0 0 0 26px; font-size:1.01em; line-height:2.09em; color:#FFFFFF; font-weight:bold;}
+#archives.widget_style li a { font-size:1.01em; line-height:2.09em; color:#FFFFFF; text-decoration:none; background:#282d30; padding:0 0 0 17px;}
+#archives.widget_style li a:hover { text-decoration:none; color:#FFFFFF;}
+
+/*---------------------------------------------------*/
+
+#links_with_style ul {margin:0 0 0 0; background:none;}
+#links_with_style ul ul h2{ margin:0 0 0 0; background:none;}
+#links_with_style ul li { padding:0; background:none; width:auto;}
+#links_with_style ul li h2 { background:#282d30; font-size:12px; line-height:14px; list-style:none; color:#FFFFFF; font-weight:bold; padding:0 0 12px 22px; margin:0 0 0 0;}
+#links_with_style ul li ul { margin:0 0 0 0;}
+#links_with_style ul li ul li { width:80%; background:#282d30; padding:0 0 0 26px; font-size:1.01em; color:#FFFFFF; font-weight:bold;}
+#links_with_style ul li ul li a{padding:0 0 0 17px;}
+
+/*---------------------------------------------------*/
+
+#calendar_wrap {vertical-align:top; width:auto; margin:auto;padding:13px 0px 0px 0;}
+#calendar_wrap caption { color:#FFFFFF; font-weight:bold; font-size:1.01em;}
+#calendar_wrap td {width:25px; text-align:right; color:#FFFFFF; font-size:1.11em;}
+#calendar_wrap td a {color:#FFFFFF;}
+#calendar_wrap th { color:#FFFFFF;}
+#calendar_wrap a {font-weight:bold;}
+
+/*---------------------------------------------------*/
+
+#statusbar {text-align:justify; color:#FFFFFF;}
+#statusbar p {padding:0px 20px 20px 0;}
+#statusbar a {font-weight:bold; color:#FFFFFF;}
+/*******************end side_bar*********************************/
+
+
+/*******************column_center*********************************/
+.column_center { width:69%;}
+.indent_center { padding:0 0 0 20px;}
+.text_box { font-size:1.01em; line-height:1.30em; padding:20px 30px 20px 25px;}
+
+.title { background:url(images/sep.gif) left bottom repeat-x; margin:0 20px; padding:23px 22px 20px 10px;}
+.title span { color:#000000;  font-size:1.01em; line-height:3.18em;}
+.title .date { font-size:1.01em; line-height:1.09em; color:#000000; font-weight:bold;}
+
+.comments { background:url(images/sep.gif) 0 0 repeat-x; margin:0 20px; text-align:right; color:#000000; font-size:1.01em; font-weight:bold; text-transform:uppercase; line-height:1.9em; padding:10px 10px 30px 20px;}
+.comments a {text-decoration:underline; color:#000000; font-size:1.01em; line-height:1.9em;}
+.comments a:hover{text-decoration:none;}
+/*******************end column_center*********************************/
+
+
+
+/*************************************/
+#recent-posts  {vertical-align:top;}
+#calendar {vertical-align:top;}
+#google-search  {vertical-align:top;}
+#gsearch {text-align:left;}
+#pages  {vertical-align:top;}
+#text-1 {vertical-align:top;}
+#delicious {vertical-align:top;}
+#delicious-box {text-align:left;}
+
+/*************************************/
+.textwidget {padding:13px 0px 0px 0px;}
+
+.widget_style.search{background:none; margin:0; padding:0;}
+.oddcomment{color:#FF0000;}
+
+/*******************footer*********************************/
+#footer {font-size:1.01em; line-height:1.01em; color:#686868; padding:30px 20px; }
+#footer a{ color:#686868;}
+/*******************end footer*********************************/

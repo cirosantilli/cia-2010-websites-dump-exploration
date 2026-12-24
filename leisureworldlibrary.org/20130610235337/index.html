@@ -1,0 +1,413 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+      
+      
+      
+      
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+
+<html>
+
+
+<head>
+
+<title>Welcome to Golden Rain Foundation</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<link REL="shortcut icon" HREF="/images/destiny.ico" TYPE="image/x-icon">
+<link rel="stylesheet" type="text/css" href="/common/destinyAllViews_en.ac26219463d87b7446d7dd0297e16086.css" />
+
+
+<script language="JavaScript">
+<!--
+    window.name = "Destiny";
+
+    // @todo Focus?
+// -->
+    
+    var isIE = /*@cc_on!@*/false;
+    var isChrome = navigator.userAgent.toLowerCase().indexOf('chrome') > -1;
+    
+    // IE9 does not support console, so we need to create a dummy function.
+    if (!window.console) window.console = {};
+    if (!window.console.log) window.console.log = function () { };
+    
+    var communityLinkFwdUrl = '';    
+    var communityUserID = '';
+    var COMMUNITY_LINK_COOKIE_NAME = 'community_link_';
+    function communityBookmarkPopup(fwdURL, returnToURL, userID){
+
+    	console.log("communityBookmarkPopup() userID: " + userID);
+    	// Make sure 'do not show...' checkbox is unchecked
+        var cb = document.getElementById('community_link_checkbox');
+    	cb.checked = false;
+    	
+        //setCookie('community_link_do_not_show_popup_' + communityUserID, '0', 365);
+        communityUserID = userID;        
+        var cookie = getCookie(COMMUNITY_LINK_COOKIE_NAME + communityUserID);
+        console.log(COMMUNITY_LINK_COOKIE_NAME + userID + ' value : ' + cookie);
+        
+        // If we find a cookie with value '1', open up a new window
+        if(cookie != 'undefined' && cookie != null && cookie != '' && cookie == '1')
+        {
+        	console.log('fwd cuz ' + COMMUNITY_LINK_COOKIE_NAME + ': ' + cookie);
+            window.open(fwdURL, 'Community', '', false);
+        }
+        // Else, show the popup with div name 'community_link_overlay'
+        else
+        {
+            var el = document.getElementById("community_link_overlay");
+            console.log("before trying to show community_link_overlay. el: " + el);
+            el.style.visibility = "visible";
+            el.style.display = "block";
+            var windowWidth = 800;
+            
+            // Most browsers support innerWidth.
+            if(window.innerWidth != undefined)
+            {
+            	windowWidth = window.innerWidth;
+            }
+            // IE9 is failing on innerWidth, so use clientWidth
+            else if(document.documentElement != undefined)
+        	{
+            	windowWidth = document.documentElement.clientWidth;
+        	}
+            el.style.left = windowWidth/2 - el.offsetWidth/2 + "px";            
+            console.log("innerWidth: " + window.innerWidth + " div width: " + el.offsetWidth +  " el.style.left: " + el.style.left);        
+            communityLinkFwdUrl = fwdURL;
+            
+            // Set the url for the bookmark
+            var linkEl = document.getElementById("communityBookmarkID");
+            linkEl.href = "javascript:addToFavorites('Learning Community Bookmark' , '"  + returnToURL +  "')";
+
+            var linkTextEl = document.getElementById("communityLinkTextID");
+            console.log('old bookmark link: ' + linkTextEl.innerHTML);
+            linkTextEl.innerHTML = encodeURI(window.location.hostname + returnToURL);
+            console.log('new bookmark link: ' + linkTextEl.innerHTML);
+            
+            
+        }
+        return false;
+    }
+
+    function hideOverlay()
+    {
+        var el = document.getElementById("community_link_overlay");
+        el.style.visibility = "hidden";
+        el.style.display = "none";
+    }
+
+    function setCookie(c_name,value,exdays)
+    {
+        console.log('entering setCookie()');
+        var exdate=new Date();
+        exdate.setDate(exdate.getDate() + exdays);
+        var c_value=escape(value) + ((exdays==null) ? "" : "; expires="+exdate.toUTCString());
+        
+        document.cookie=c_name + "=" + c_value + ";domain=" + window.location.hostname + ";path=/";        	
+        console.log('cookie value: ' + document.cookie);
+        
+        var cookie = getCookie(c_name);
+        console.log(c_name + ' value : ' + cookie);
+        
+    }
+
+    function handleOKButton()
+    {
+        console.log('handleOKButton()');
+        var cb = document.getElementById('community_link_checkbox');
+        console.log('cb value: ' + cb.checked);
+
+        var url = communityLinkFwdUrl;
+        
+        if(cb.checked == true)
+        {
+            console.log('before getCookie()');
+            
+            // Set cookie
+            var cookie = getCookie(COMMUNITY_LINK_COOKIE_NAME + communityUserID); 
+            console.log('cookie ' + COMMUNITY_LINK_COOKIE_NAME + communityUserID + ': ' + cookie);
+            setCookie(COMMUNITY_LINK_COOKIE_NAME + communityUserID, '1', 365);
+            
+            // Send this parameter to do cookie saving from the server/java. Because javascript save is not working for IE9.
+            url = url + "?hidePopup=1";
+        }
+        
+        hideOverlay();
+        
+        window.open(url , "Community", '', false);
+        return true;
+    }
+
+    function getCookie(c_name)
+    {
+        var i,x,y,ARRcookies=document.cookie.split(";");
+        for (i=0;i<ARRcookies.length;i++)
+        {
+          x=ARRcookies[i].substr(0,ARRcookies[i].indexOf("="));
+          y=ARRcookies[i].substr(ARRcookies[i].indexOf("=")+1);
+          x=x.replace(/^\s+|\s+$/g,"");
+          if (x==c_name)
+            {
+                console.log('found ' + c_name);
+                return unescape(y);
+            }
+          }
+    }
+    
+    
+    
+    function addToFavorites(pagename, urladdress) {
+       var startingURL = window.document.URL;
+       for(x = 1; x < startingURL.length - 1; x++) {
+          if(startingURL.charAt(x) == '/' && startingURL.charAt(x - 1) != '/' && startingURL.charAt(x + 1) != '/' ) {
+             startingURL = startingURL.substring(0, x);
+             break;
+          }
+       }
+       if(startingURL.charAt(startingURL.length - 1) == '/') {
+           startingURL = startingURL.substring(0, startingURL.length - 1);
+       }
+       startingURL = startingURL + urladdress;
+       
+       if(window.sidebar) {
+          window.sidebar.addPanel(pagename, startingURL, "");
+       } else if (window.external) {
+          window.external.AddFavorite(startingURL, pagename)
+       } else {
+          alert("Sorry! Your browser doesn't support this function.");
+       }
+    }
+    
+    
+</script>
+
+
+
+</head>
+
+<body>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+
+
+<tr class="basicUpperBar">
+    <td class="tdAlignRight" valign="top">
+        <table width="100%" id="BreadCrumbs" border="0" cellspacing="2" cellpadding="0">
+        <tr>
+            <td class="SmallFixedInverse">
+            &nbsp;
+            </td>
+        </tr>
+        </table>
+    </td>
+</tr>
+
+
+<tr>
+    <td colspan="2">
+        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+        <tr>
+            <td>
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script language="JavaScript" type="Text/Javascript">
+<!--
+function addToFavorites(pagename, urladdress) {
+   var startingURL = window.document.URL;
+   for(x = 1; x < startingURL.length - 1; x++) {
+      if(startingURL.charAt(x) == '/' && startingURL.charAt(x - 1) != '/' && startingURL.charAt(x + 1) != '/' ) {
+         startingURL = startingURL.substring(0, x);
+         break;
+      }
+   }
+   if(startingURL.charAt(startingURL.length - 1) == '/') {
+       startingURL = startingURL.substring(0, startingURL.length - 1);
+   }
+   startingURL = startingURL + urladdress;
+   
+   if(window.sidebar) {
+      window.sidebar.addPanel(pagename, startingURL, "");
+   } else if (window.external) {
+      window.external.AddFavorite(startingURL, pagename)
+   } else {
+      alert("Sorry! Your browser doesn't support this function.");
+   }
+}
+// --></script>
+
+
+
+
+
+<table border="0" cellspacing="0" cellpadding="3"  id="siteList" width="100%">
+<tr>
+    <td width="120" align="center">
+        
+
+        <img border="0" src="/images/en/icons/general/logo.gif" width="120" height="54" alt="List All Members" title="List All Members"/>
+
+                       
+        
+    </td>
+    <td class="MainHeader" align="center">Welcome to Golden Rain Foundation</td>
+    
+           <td valign="top" class="PageHeader tdAlignRight" nowrap>
+        
+                   <B>District Users ...</B>
+                   <a href="/district/servlet/presentdistrictloginform.do;jsessionid=7953503D38A234F28EC1C24EE01CA9F1" id="Login"><img src="/images/en/buttons/small/login.gif" border="0" align="absbottom" alt="Login" title="Login"></a>
+                   &nbsp;
+            
+               
+        
+           </td>
+    </tr>
+    
+    <tr>
+    <td align="center" colspan="3">
+    
+    <table id="masterTable" cellpadding="3" cellspacing="0" align="center" width="85%">
+    <tr valign="top">
+    
+    
+    
+    <td width="100%">
+    
+    <TABLE border="1" id="leftSiteTypeTable_0" cellpadding="2" cellspacing="0" style="border-collapse: collapse" bordercolor="#006666" width="100%">
+<tr>
+<td width="100%" align="center" class="ColRowBold" bgcolor="#006666">
+<FONT color="#FFFFFF">
+Other Collections
+</FONT>
+</td>
+</tr>
+<tr>
+<td width="100%" align="center">
+<table id="leftTableSites_0" cellPadding="2" cellspacing="0">
+
+                        <tr>
+                            <td valign="bottom" class="tdAlignLeft">
+                            <ul><li>
+                                <span class="ColRow">
+                            
+                                <a href="/common/welcome.jsp;jsessionid=7953503D38A234F28EC1C24EE01CA9F1?site=302">LW Library</a>
+                                <a href="javascript:addToFavorites('Destiny - LW Library', '/common/welcome.jsp?site=302')"><img src="/images/en/icons/general/bookmark.gif" border="0" width="16" height="16" alt="Bookmark this Site" title="Bookmark this Site"></a>
+                            
+                                </span>
+                            
+                            </li></ul>
+                            </td>
+                        </tr>
+                    
+                    </table>
+                </td>
+            </tr>
+            </table>
+            <br>
+        
+    </td>
+    
+    
+    
+    
+    
+    
+    
+    </tr>
+    </table>
+    
+    </td>
+    </tr>
+    <tr>
+        <td align="center" colspan="3"> 
+        
+        </td>
+    </tr>
+
+
+</table>
+
+            </td>
+        </tr>
+        </table>
+    </td>
+</tr>
+<tr>
+    <td colspan="2">
+        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+        <tr>
+            <td><br></td>
+        </tr>
+        <tr class="mainFooter">
+            <td colSpan="3" align="center" height="18">
+                <span class="PageFooter">&copy;2002-2013</span>
+                <!-- onclick req for safari 2.0 -->
+                <a href="/backoffice/servlet/presentaboutform.do;jsessionid=7953503D38A234F28EC1C24EE01CA9F1" target="_aboutBox" onclick="window.open('/backoffice/servlet/presentaboutform.do', '_aboutBox', 'status=1, toolbar=1, scrollbars=1')"><span class="PageFooter">Follett Software Company</span></a>
+                &nbsp;&nbsp;<span class="PageFooter">6/10/2013 4:53 PM PDT</span> 
+            </td>
+          </tr>
+        </table>
+    </td>
+</tr>
+
+</table>
+
+</body>
+</html>
+
+

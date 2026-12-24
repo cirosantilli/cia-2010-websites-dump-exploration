@@ -1,0 +1,1237 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Strict//EN">
+<html>
+<head>
+<title>Bay Oaks Community Association</title>
+<meta name="description" content="The web site for Bay Oaks Community Association">
+<meta name="keywords" content="Bay Oaks Community Association,">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="cache-control" content="no-cache">
+<meta name="robots" content="noarchive,nofollow">
+<meta name="googlebot" content="noarchive,nofollow">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+
+
+<style type="text/css" media="screen, tv, projection">
+    /********************************************/
+    /*         HOASPACE TEMPLATE STYLES         */
+    /********************************************/
+    body {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial;
+    }
+
+    td {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial;
+    }
+
+    .horizrule {
+        border-top: 1px solid #2f7723;
+        border: 0px;
+        height: 1px;
+        margin: 2px auto 2px 0;
+        padding:0px;
+        background-color: #2f7723;
+        color: #2f7723;
+        clear: both;
+    }
+
+    .tablehdrfont {
+        font-size: 10pt;
+        color: #FFFFFF;
+        font-family: Arial;
+    }
+
+    .smallhintfont {
+        font-size: 8pt;
+        color: #404040;
+        font-family: Arial;
+    }
+
+    .tableborder {
+        background-color: #2f7723;
+    }
+
+    .tablehdrbgcolor {
+        background-color: #2f7723;
+    }
+
+    .tablehdrbgimage {
+        background-image: url();
+    }
+
+    .tablebgcolor {
+        background-color: #EBEBFF;
+        
+    }
+
+    .redmessage {
+        font-size: 10pt;
+        color: #800000;
+        font-family: Arial;
+        font-weight: bold;
+    }
+
+    .fixedwidthfont {
+        font-family: Courier New, monospace;
+    }
+
+    .defaultfont {
+        font-size: 10pt;
+    }
+
+    .smallfont {
+        font-size: 8pt;
+    }
+
+    .largefont {
+        font-size: 12pt;
+    }
+
+    .centeralign {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .centeralign table
+    {
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .rightalign {
+        text-align: right;
+    }
+
+    .roundtopcorners {
+    /*
+        -moz-border-radius-topleft: 5px;
+        -moz-border-radius-topright: 5px;
+	    -webkit-border-top-left-radius: 5px;
+	    -webkit-border-top-right-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    .roundallcorners {
+    /*
+        -moz-border-radius: 5px;
+	    -webkit-border-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    div.popupoverlay {
+        position: absolute; left: 0px; top: 0px;
+        width: 0px;
+        height: 0px;
+        background: #EBEBFF;
+        z-index: 10001;
+    }
+
+    A { text-decoration: none }
+    A:hover {  color: #508CFE }
+
+    .communityname, .communityname a, .communityname a:hover {
+    	text-decoration: none;
+    }
+    /* End of HOASpace Styles */
+
+
+    /********************************************/
+    /*       ADXMENU VERTICAL MENU STYLES       */
+    /********************************************/
+
+    /* flyout menu styles */
+    .menu {
+    	margin: 0;
+    }
+
+    .menu, .menu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .menu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	word-wrap: break-word;
+    	width: 140px;
+    	display: block;
+    	position: relative;
+    	z-index: 5;
+        line-height: 1.1em;
+    }
+
+    .menu li:hover {
+    	z-index: 10000;
+    	white-space: normal;
+    	color : #FFFFFF;
+    	width: 140px;
+    }
+
+    .menu ul {
+    	visibility: hidden;
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;
+    	top: 0;
+    }
+
+    .menu li:hover>ul {
+    	visibility: visible;
+    	left: 160px;
+    }
+
+    .menu:after, .menu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+
+    .menu, .menu ul {
+    	min-height: 0;
+    }
+
+    .menu ul {
+    	/* background-image: url(empty.gif); */
+    	padding: 8px 8px 8px 0;
+    	margin: -12px 0 0 0px;
+    }
+
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu, .menu ul li {
+    	color: #2f7723;
+    	background: none;
+    	padding: 1px 0 1px 0;
+     	word-wrap: break-word;
+        width: 175px;
+        padding-left: 9px;
+
+    }
+
+    .menu {
+    	width: 160px;
+    }
+
+    .menu ul {
+     	width: 175px;
+        background: #EBEBFF;
+        border: 1px;
+        border-style: solid;
+        border-color: #2f7723;
+    }
+
+    .menu a {
+    	text-decoration: none;
+    	color: #2f7723;
+    	padding: 1px;
+    	display: block;
+    }
+
+    .menu a:hover, .menu li:hover>a {
+    	text-decoration: none;
+    	color : #FFFFFF;
+    	background : #CCCCCC;
+    }
+
+    .menu li {
+    	border: 0;
+    }
+    .menu>li + li, .menu ul>li + li {
+    	border-top: 0;
+    }
+
+    .menu li:hover>ul {
+    	top: 5px;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: BASIC styles - - - */
+    .menu, .menu ul {
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .menu .adxmhoverUL {
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu ul a {
+    	zoom: 1;
+    }
+
+    .menu li {
+    	float: left;
+    	width: 140px !important;
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {
+    	color : #FFFFFF;
+    	background : #CCCCCC;
+    }
+
+    .menu .adxmhoverUL {
+    	top: 5px;
+    	left: 90%;
+    }
+
+    .menu li.nohighlight {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+      	width: 140px;
+    }
+
+    .menu li.nohighlight:hover {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight a {
+        cursor: default;
+    	text-decoration: none;
+    	background : none;
+        outline: none;
+    }
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: BASIC styles - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .menu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .menu, .menu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    	text-decoration: none;
+    	color : #FFFFFF;
+    	background : #CCCCCC;
+    	width: 140px;
+    }
+
+    .menu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {	/* submenu goes to the right */
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .menu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .menu li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .menu li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {		/* li:hover>a selector */
+    	color : #FFFFFF;
+    	background : #CCCCCC;
+    	width: 140px;
+    }
+
+    .menu .adxmhoverUL {	/* inset submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+
+
+    /********************************************/
+    /*      ADXMENU HORIZONTAL MENU STYLES      */
+    /********************************************/
+
+    /* - - - ADxMenu: BASIC styles [ MANDATORY ] - - - */
+
+    /* remove all list stylings */
+
+    .hmenu {
+    	margin: 0;
+    	padding: 0;
+    }
+
+    .hmenu, .hmenu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .hmenu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	display: block;
+    	float: left;	/* move all main list items into one row, by floating them */
+    	position: relative;	/* position each LI, thus creating potential IE.win overlap problem */
+    	z-index: 5;		/* thus we need to apply explicit z-index here... */
+    }
+
+    .hmenu li:hover {
+    	z-index: 10000;	/* ...and here. this makes sure active item is always above anything else in the menu */
+    	white-space: normal;/* required to resolve IE7 :hover bug (z-index above is ignored if this is not present)
+    							see http://www.tanfa.co.uk/css/articles/pure-css-popups-bug.asp for other stuff that work */
+    }
+
+    .hmenu li li {
+    	float: none;/* items of the nested menus are kept on separate lines */
+    }
+
+    .hmenu ul {
+    	visibility: hidden;	/* initially hide all submenus. */
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;	/* while hidden, always keep them at the top left corner, */
+    	top: 0;		/* 		to avoid scrollbars as much as possible */
+    }
+
+    .hmenu li:hover>ul {
+    	visibility: visible;	/* display submenu them on hover */
+    	top: 100%;	/* 1st level go below their parent item */
+    }
+
+    .hmenu li li:hover>ul {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* -- float.clear --
+    	force containment of floated LIs inside of UL */
+    .hmenu:after, .hmenu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+    .hmenu, .hmenu ul {	/* IE7 float clear: */
+    	min-height: 0;
+    }
+    /* -- float.clear.END --  */
+
+    /* -- sticky.submenu --
+    	it should not disappear when your mouse moves a bit outside the submenu
+    	YOU SHOULD NOT STYLE the background of the ".hmenu UL" or this feature may not work properly!
+    	if you do it, make sure you 110% know what you do */
+    .hmenu ul {
+    	background-image: url(empty.gif);	/* required for sticky to work in IE6 and IE7 - due to their (different) hover bugs */
+    	padding: 4px 4px 4px 4px;
+    	margin: 0px 0px 0px -4px;
+    	/*background: #f00;*/	/* uncomment this if you want to see the "safe" area.
+    								you can also use to adjust the safe area to your requirement */
+    }
+    .hmenu ul ul {
+    	padding: 8px 4px 8px 4px;
+    	margin: -10px 0px 0px 0px;
+    }
+
+    /* -- sticky.submenu.END -- */
+
+
+    /* - - - ADxMenu: DESIGN styles [ OPTIONAL, design your heart out :) ] - - - */
+
+    .hmenu, .hmenu ul li {
+        color: #2f7723;
+    	padding: 1px;
+    }
+
+    .hmenu ul {
+    	width: 175px;
+        background: #EBEBFF;
+        border: 1px;
+        padding: 8px 2px;
+        border-style: solid;
+        border-color: #2f7723;
+    }
+
+    .hmenu a {
+    	text-decoration: none;
+    	color: #2f7723;
+    	padding: 2px 8px;
+    	display: block;
+    	position: relative;
+        border: 0;
+        margin: 0;
+    }
+
+    .hmenu a:hover, .hmenu li:hover>a {
+    	text-decoration: none;
+    	color : #FFFFFF;
+    	background : #CCCCCC;
+    }
+
+    .hmenu li li {	/* create borders around each item */
+        border: none; /* 1px solid #2f7723; */
+    }
+    .hmenu ul>li + li {	/* and remove the top border on all but first item in the list */
+    	border-top: 0;
+    }
+
+    .hmenu li li:hover>ul {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /* special colouring for "Main menu:", and for "xx submenu" items in ADxMenu
+    	placed here to clarify the terminology I use when referencing submenus in posts */
+    .hmenu>li:first-child>a, .hmenu li + li + li li:first-child>a {
+        	/* color: #567 */
+    }
+
+    /* Fix for IE5/Mac \*//*/
+    .hmenu a {
+    	float: left;
+    }
+    /* End Fix */
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: IE6 BASIC styles [MANDATORY] - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .hmenu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .hmenu, .hmenu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .hmenu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .hmenu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .hmenu .adxmhoverUL {	/* 1st-level submenu go below their parent item */
+    	top: 100%;
+    	left: 0;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .hmenu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .hmenu li li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .hmenu li li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .hmenu a:hover, .hmenu .adxmhoverA {		/* li:hover>a selector */
+    	color : #FFFFFF;
+    	background : #CCCCCC;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+</style>
+
+<script type="text/javascript" src="http://www.bayoaks.info/java/misc.1.js"></script>
+<script type="text/javascript" src="http://www.bayoaks.info/java/ADxMenu.js"></script>
+<script type="text/javascript" src="http://www.bayoaks.info/tiny_mce/tiny_mce.js"></script>
+<script type="text/javascript" src="http://www.bayoaks.info/tiny_mce/tiny_mce_init.js"></script>
+<script type="text/javascript" src="http://www.bayoaks.info/java/popups.js"></script>
+
+<script type="text/javascript">
+
+function ToggleMenuItem(item) {
+   obj = document.getElementById(item);
+   visible = (obj.style.display != "none")
+   key = document.getElementById("img_" + item);
+   if (visible) {
+     obj.style.display = "none";
+     key.innerHTML = "<img src='http://bayoaks.hoaspace.com/images/plus.jpg' width=11 height=11 border=0>";
+   } else {
+     obj.style.display = "block";
+     key.innerHTML = "<img src='http://bayoaks.hoaspace.com/images/minus.jpg' width=11 height=11 border=0>";
+   }
+}
+
+function closeOverlay() {
+   obj = document.getElementById('overlay_popup');
+   obj.style.display = "none";
+}
+
+</script>
+
+</head>
+
+<!-- ^CHATSCRIPT^ -->
+
+<body bgcolor="2f7723"   topmargin="0" leftmargin="0" rightmargin="0" marginwidth="0" marginheight="0" text="#000000" alink="#2f7723" link="#2f7723" vlink="#2f7723" >
+
+
+
+
+
+
+
+<!-- Borderless table to place ad in rightmost cell -->
+<table width="1195" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:1195px">
+<tr>
+  <td valign=top>
+
+  <!-- Table to create border around page -->
+  <table width="1184" bgcolor="#000000" border=0 cellspacing=1 cellpadding=0 style="table-layout:fixed; width:1184">
+  <tr>
+    <td valign=top>
+
+    <!-- Title Image -->
+    <table width="100%" bgcolor="#ead7b5" border=0 cellspacing=0 cellpadding=0>
+    <tr>
+       <td height=246 background="http://bayoaks.hoaspace.com/images/title_bogolf.jpg" style="background-repeat:no-repeat; padding:0; margin:0;">
+       &nbsp;
+       </td>
+    </tr>
+    </table>
+
+    <!-- Main Page with Menu and Content -->
+    <table width="100%" height=500 bgcolor="#ead7b5" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:100%">
+    <tr>
+
+      <!-- Side Navigation Bar -->
+      <td width="160" style="width:160px; " height="100%" valign="top" bgcolor="#ead7b5" background="http://bayoaks.hoaspace.com/images/sidebar_bogolf.jpg">
+        <table height="100%" width="160" style="width:160px; " border=0 cellspacing=0 cellpadding=0>
+        <tr>
+        <td valign="top" width="160" style="width:160px; ">
+<ul class="adxm menu">
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/index.pl" ><b>Home</b></a></span></li>
+<li class="nohighlight"><br></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/loginout.pl?action=login" ><b>Login</b></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/register.pl" ><b>Register</b></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/editprofile.pl" ><b>Update My Profile</b></a></span></li>
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.facebook.com/home.php#!/pages/Bay-Oaks-Community-Assn/123319184408198" target=_blank><b>Bay Oaks on Facebook</b></a></span></li>
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaksonline.com/all-bayoaks-listings.asp" target=_blank><b>BO Homes for Sale     (Dan McCarver)</b></a></span></li>
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+                    <li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"><a href="#"><b>Bay Oaks Contacts&nbsp;&nbsp;<img src="http://bayoaks.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/board.pl" ><b>Board of DIrectors</b></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/committees.pl" ><b>Committees</b></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/blockcaptains.pl" ><b>Block Captains</b></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/contacts.pl" ><b>Assn. Manager</b></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>BAY OAKS NEWS</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Amenities: Pool & Parks</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Current Projects</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>BOCA Clubs</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Calendar</b></span></a></span></li>
+                    <li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"><a href="#"><b>Documents&nbsp;&nbsp;<img src="http://bayoaks.hoaspace.com/images/submenuarrow.gif" border=0></b></a></span>
+                    <ul>  <!-- start of submenu -->
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/documents.pl?category=Newsletters" ><b>Newsletters</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Meeting Minutes/Agendas</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Financials</b></span></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/documents.pl?category=Architectural Guidelines" ><b>Architectural Guidelines</b></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/documents.pl?category=Governing Documents" ><b>Governing Documents</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Bids, Proposals & Reports</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Articles</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Crime Report</b></span></a></span></li>
+</ul></li>  <!-- end of submenu -->
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Web Additions</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Report a Problem</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Make a Suggestion</b></span></a></span></li>
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Member Classifieds</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Pet Registry</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Photos</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Recipes</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Surveys</b></span></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/weather.pl" ><b>Weather</b></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/weblinks.pl" ><b>Web Links</b></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>FAQ</b></span></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="http://www.bayoaks.info/cgi-bin/map.pl" ><b>Map</b></a></span></li>
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>SERVICE ADS</b></span></a></span></li>
+<li class="nohighlight"><hr class="horizrule" style="width:90%; text-align:left;"></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Site Search</b></span></a></span></li>
+<li ><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> <a href="mailto:webmaster@bayoaks.info" ><b>Contact  Webmaster</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Arial Narrow; font-size: 9pt; color:black"> Visitors: 24769</span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><br></li>
+</ul>
+        </td>
+        </tr>
+        </table>
+      </td>
+
+      <!-- Document Body -->
+      <td width="100%" style="width:100%;" bgcolor="#ead7b5" valign="top">
+        <table width="100%" style="width:100%; padding:0px; margin:0px" bgcolor="#ead7b5" align=left border=0 cellspacing=0 cellpadding=0>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:0px; margin:0px">
+          <span class="defaultfont">
+          <div align="left"></div>
+          </span>
+          </td>
+        </tr>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:4px;">
+          <span class="defaultfont">
+          
+          
+          <!-- Dynamic Content -->        <span class="largefont" style="float:left; width:75%; margin:0; padding:0"><strong>Home</strong></span>
+        <span class="smallhintfont" style="float:right; margin:0; padding:0; position:relative; top:5;"></span><br>
+        <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px;">
+<div class="centeralign"><img src="http://bayoaks.hoaspace.com/custom/new_logo.gif" ></div>        <span class="defaultfont"><CENTER sizset="0" sizcache="13"><SPAN style="text-align:center; margin-left:auto; margin-right:auto; FONT-FAMILY: trebuchet ms,geneva" sizset="0" sizcache="13" mce_style="font-family: trebuchet ms,geneva;" _mce_style="text-align:center; margin-left:auto; margin-right:auto; font-family: trebuchet ms,geneva;"><STRONG><SPAN style="FONT-SIZE: 10pt" mce_style="font-size: 10pt;" _mce_style="font-size: 10pt;"><SPAN style="FONT-SIZE: 12pt" mce_style="font-size: 12pt;" _mce_style="font-size: 12pt;"><SPAN style="COLOR: #001c8e" mce_style="color: #001c8e;" _mce_style="color: #001c8e;"><SPAN style="FONT-SIZE: 14pt" mce_style="font-size: 14pt;" _mce_style="font-size: 14pt;"><SPAN style="COLOR: #000000" mce_style="color: #000000;" _mce_style="color: #000000;">Welcome to the web site for the&nbsp;</SPAN>&nbsp;</SPAN></SPAN></SPAN></SPAN></STRONG></SPAN></CENTER>
+<CENTER sizset="0" sizcache="13"><SPAN style="text-align:center; margin-left:auto; margin-right:auto; FONT-FAMILY: trebuchet ms,geneva" sizset="0" sizcache="13" mce_style="font-family: trebuchet ms,geneva;" _mce_style="text-align:center; margin-left:auto; margin-right:auto; font-family: trebuchet ms,geneva;"><SPAN style="FONT-SIZE: 10pt" mce_style="font-size: 10pt;" _mce_style="font-size: 10pt;"><SPAN style="FONT-SIZE: 12pt" mce_style="font-size: 12pt;" _mce_style="font-size: 12pt;"><SPAN style="COLOR: #001c8e" mce_style="color: #001c8e;" _mce_style="color: #001c8e;"><SPAN style="FONT-SIZE: 14pt" mce_style="font-size: 14pt;" _mce_style="font-size: 14pt;"><STRONG><SPAN style="FONT-FAMILY: verdana,geneva" mce_style="font-family: verdana,geneva;" _mce_style="font-family: verdana,geneva;"><SPAN style="COLOR: #467c4d" mce_style="color: #467c4d;" _mce_style="color: #467c4d;"><SPAN style="FONT-SIZE: 24pt" mce_style="font-size: 24pt;" _mce_style="font-size: 24pt;">Bay Oaks Community Association</SPAN></SPAN></SPAN><BR></STRONG><EM><SPAN style="COLOR: #000000" mce_style="color: #000000;" _mce_style="color: #000000;">Clear Lake City's Premier Neighborhood<?xml:namespace prefix = fb /><fb:like-box'><fb:like-box< A></SPAN></EM></SPAN></SPAN></SPAN></SPAN> 
+<HR style="BORDER-BOTTOM: #808080 2px dotted; BORDER-LEFT: #808080 2px dotted; BORDER-TOP: #808080 2px dotted; BORDER-RIGHT: #808080 2px dotted" mce_style="border: 2px dotted #808080" _mce_style="border: #808080 2px dotted;">
+</CENTER>
+<CENTER sizset="0" sizcache="13">
+<TABLE style="WIDTH: 100%; HEIGHT: 40px" class=mceItemTable border=0 height=40 _mce_style="width: 100%; height: 40px;">
+<TBODY>
+<TR>
+<TD style="WIDTH: 250px" lang="" vAlign=center scope="" _mce_style="width: 250px;">
+<P style="TEXT-ALIGN: center" mce_style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="FONT-SIZE: 8pt" mce_style="font-size: 8pt;" _mce_style="font-size: 8pt;"><SPAN style="text-align:center; margin-left:auto; margin-right:auto; FONT-FAMILY: georgia,palatino; FONT-SIZE: 8pt" mce_style="text-align:center; margin-left:auto; margin-right:auto;font-family: georgia,palatino;FONT-SIZE: 8pt" _mce_style="text-align:center; margin-left:auto; margin-right:auto; font-family: georgia,palatino; font-size: 8pt;"><STRONG><SPAN style="FONT-SIZE: 10pt" mce_style="font-size: 10pt;" _mce_style="font-size: 10pt;">Today is July 14, 2011</SPAN><BR></STRONG></SPAN><BR><SPAN style="FONT-SIZE: 10pt" mce_style="font-size: 10pt;" _mce_style="font-size: 10pt;">    <form action="http://www.bayoaks.info/cgi-bin/loginout.pl?action=checklogin" method="post" style="margin:0px;" onsubmit="javascript:prepare_passwords();">
+    <table width=300 class="tablehdrbgcolor" cellspacing=1 cellpadding=1 style="margin:0px;">
+    <tr>
+        <td class="tablebgcolor">
+            <table width="100%" border=0 class="tablebgcolor" cellspacing=0 cellpadding=0>
+            <tr>
+            	<td>
+                <span style="font-size:7pt">
+
+                User ID:
+                <input type="text" size="7" name="userid" maxlength="20">
+                Password:
+                <input type="password" size="7" name="password" id="password" maxlength="20">
+                &nbsp;<input type=submit name=login value=Login style=width:50px;height:20px;font-size:8pt;>
+
+                </span>
+                </td>
+            </tr>
+            </table>
+            <input type="hidden" name="savelogin" value="">
+            <input type="hidden" name="password2" id="password2" value="">
+        	
+        </td>
+    </tr>
+    </table>
+    </form>
+</SPAN><BR><SPAN style="FONT-FAMILY: verdana,geneva; FONT-SIZE: 8pt" mce_style="font-family: verdana,geneva; font-size: 8pt;" _mce_style="font-family: verdana,geneva; font-size: 8pt;"><SPAN style="FONT-SIZE: 10pt" mce_style="font-size: 10pt;" _mce_style="font-size: 10pt;">Not a member yet?&nbsp;</SPAN><A href="http://bayoaks.info/cgi-bin/register.pl" mce_href="http://bayoaks.info/cgi-bin/register.pl" _mce_href="http://bayoaks.info/cgi-bin/register.pl"><SPAN style="FONT-SIZE: 10pt" mce_style="font-size: 10pt;" _mce_style="font-size: 10pt;">Register Here!</SPAN></A></SPAN></SPAN></P></TD>
+<TD lang="" vAlign=top scope="">
+<P style="TEXT-ALIGN: right" mce_style="TEXT-ALIGN: right" _mce_style="text-align: right;"><SPAN style="FONT-SIZE: 8pt" mce_style="font-size: 8pt;" _mce_style="font-size: 8pt;"><img src="http://www.hoaspace.com/cgi-bin/weather/hw3.cgi?config=png&forecast=hourly&alt=hwicc&pands=77059&country=us&validate=6029960131&hwvbg=EBEBFF&hwvtc=black&hwvdisplay=Houston, TX" style="border:1px solid #2f7723"></SPAN></P></TD></TR></TBODY></TABLE>
+<HR style="BORDER-BOTTOM: #808080 2px dotted; BORDER-LEFT: #808080 2px dotted; BORDER-TOP: #808080 2px dotted; BORDER-RIGHT: #808080 2px dotted" mce_style="border: 2px dotted #808080" _mce_style="border: #808080 2px dotted;">
+</CENTER></SPAN>
+<DIV mce_style="background-color: #EBEBFF">
+<TABLE style="text-align:center; margin-left:auto; margin-right:auto; WIDTH: 100%" class=mceItemTable border=0 cellSpacing=4 cellPadding=4 _mce_style="text-align:center; margin-left:auto; margin-right:auto; width: 100%;">
+<TBODY>
+<TR lang="" vAlign=top background>
+<TD>
+<P style="TEXT-ALIGN: center" mce_style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="FONT-FAMILY: courier new; FONT-SIZE: 8pt" mce_style="FONT-FAMILY: courier new; FONT-SIZE: 8pt" _mce_style="font-family: courier new; font-size: 8pt;"><B>    <table width=500 class="tablehdrbgcolor roundtopcorners" border=0 cellpadding=1 cellspacing=0>
+    <tr class="tablehdrbgcolor">
+        <td class="tablehdrbgcolor">
+
+        <table width=100% cellpadding=2 cellspacing=0 class="tablebgcolor">
+        <tr class="tablehdrbgcolor tablehdrbgimage">
+            <td colspan=2><span class="tablehdrfont"><div class="centeralign"><b>What's New</b></div></span></td>
+        </tr>
+        <tr class="tablehdrbgcolor tablehdrbgimage" valign=top>
+            <td>
+            <span class="tablehdrfont smallfont">
+            <div class="centeralign">Item</div>
+            </span>
+            </td>
+            <td nowrap width=70>
+            <span class="tablehdrfont smallfont">
+            <div class="centeralign">Added</div>
+            </span>
+            </td>
+        </tr>
+                <tr class="tablebgcolor" valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/documents.pl?action=view&docid=1309901403&dir=documents&filetype=pdf&showframe=" target="_blank">2010-05 Minutes of Homeowner Association Meeting</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(9 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor" valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/documents.pl?action=view&docid=1309901366&dir=documents&filetype=pdf&showframe=" target="_blank">2010-04 Minutes of Homeowner Association Meeting</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(9 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor" valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/documents.pl?action=view&docid=1309901099&dir=documents&filetype=doc&showframe=" target="_blank">2010-08 Minutes of August Board Meeting</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(9 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor" valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/documents.pl?action=view&docid=1309899906&dir=documents&filetype=doc&showframe=" target="_blank">2010-09 Minutes of September Board Meeting</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(9 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor" valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/documents.pl?action=view&docid=1309899713&dir=documents&filetype=doc&showframe=" target="_blank">2010-10 Minutes of October Board Meeting</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(9 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor" valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/documents.pl?action=view&docid=1309899632&dir=documents&filetype=doc&showframe=" target="_blank">2010-11 Minutes of November Board Meeting</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(9 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor" valign=top>
+                    <td style="vertical-align:top; line-height:1.2;">
+                    <span class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/documents.pl?action=view&docid=1309899530&dir=documents&filetype=doc&showframe=" target="_blank">2010-12 Minutes of December Board Meeting</a>
+                    </span>
+                    </td>
+                    <td nowrap width=70>
+                    <span class="smallfont">
+                    <div class="rightalign">(9 days ago)</div>
+                    </span>
+                    </td>
+                </tr>
+        </table>
+        </td>
+    </tr>
+    </table>
+</B></SPAN></P>
+<P style="TEXT-ALIGN: center" mce_style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="FONT-FAMILY: courier new; FONT-SIZE: 8pt" mce_style="FONT-FAMILY: courier new; FONT-SIZE: 8pt" _mce_style="font-family: courier new; font-size: 8pt;"><B>    <table class="tablehdrbgcolor roundtopcorners" border=0 cellpadding=1 cellspacing=0 style="width:500px">
+    <tr class="tablehdrbgcolor">
+        <td class="tablehdrbgcolor">
+
+        <table cellpadding=2 cellspacing=0 class="tablebgcolor" style="width:100%">
+        <tr class="tablehdrbgcolor tablehdrbgimage">
+            <td colspan=2><span class="tablehdrfont"><div class="centeralign"><b>Recent News</b></div></span></td>
+        </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    6/30/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1309490499&return=index.pl" alt="Our annual Independence Day parade will be on Monday, July 4th at 10 a.m. Come see a fire engine! We will start gathering at the community pool on Greenwood Oaks around&hellip;" title="Our annual Independence Day parade will be on Monday, July 4th at 10 a.m. Come see a fire engine! We will start gathering at the community pool on Greenwood Oaks around&hellip;">JULY 4 PARADE REMINDER AND POND WORK</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    6/22/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1308761386&return=index.pl" alt="The HOBO volunteer event this Saturday, June 25, has been cancelled. We are working on a plan for the July HOBO and will let you know once those plans are finalized.&hellip;" title="The HOBO volunteer event this Saturday, June 25, has been cancelled. We are working on a plan for the July HOBO and will let you know once those plans are finalized.&hellip;">HOBO Cancelled and Two Security Alerts</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    6/19/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1308511644&return=index.pl" alt="BAY OAKS JUNE WEB NEWS: PART 2 Happy Father's Day to all fathers and grandfathers! This continues to be a busy month for the BOCA Board and committees. We have switched&hellip;" title="BAY OAKS JUNE WEB NEWS: PART 2 Happy Father's Day to all fathers and grandfathers! This continues to be a busy month for the BOCA Board and committees. We have switched&hellip;">BOCA June Web News Part  2</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    6/13/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1307979443&return=index.pl" alt="On June 7th reported as 8:50 pm on Crown Ridge a female resident was attacked. The assailant used a taser during the attack and stole a purse. Please make sure everyone&hellip;" title="On June 7th reported as 8:50 pm on Crown Ridge a female resident was attacked. The assailant used a taser during the attack and stole a purse. Please make sure everyone&hellip;">Attack in Bay Oaks and Crime Alert</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    6/10/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1307723014&return=index.pl" alt="Although it is relatively quiet in the Gulf right now, we are actually 10 days into hurricane season, and the BOCA Security &amp; Safety Committee would like to provide new information&hellip;" title="Although it is relatively quiet in the Gulf right now, we are actually 10 days into hurricane season, and the BOCA Security &amp; Safety Committee would like to provide new information&hellip;">IT'S HURRICANE SEASON</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    6/7/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1307508873&return=index.pl" alt="BAY OAKS JUNE WEB NEWS: PART 1 Your Board has been busy working on the following issues and projects. The Bay Oaks Boulevard entry pond, which looks most unattractive right now,&hellip;" title="BAY OAKS JUNE WEB NEWS: PART 1 Your Board has been busy working on the following issues and projects. The Bay Oaks Boulevard entry pond, which looks most unattractive right now,&hellip;">BOCA JUNE WEB NEWS  Part 1</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    6/7/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1307452951&return=index.pl" alt=" VACATION ALERTS With summer here and more families going on summer vacations, it's important to remind ourselves to make a Vacation Alert with our law enforcement agencies as part of&hellip;" title=" VACATION ALERTS With summer here and more families going on summer vacations, it's important to remind ourselves to make a Vacation Alert with our law enforcement agencies as part of&hellip;">VACATION  ALERTS</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    5/31/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1306859906&return=index.pl" alt="Coyote Update After consulting with multiple experts on coyote behavior including Texas Wildlife Commission, The Wildlife Rehab and Education Center, A All Animal Control, and Armand Bayou, Bay Oaks Community Association&hellip;" title="Coyote Update After consulting with multiple experts on coyote behavior including Texas Wildlife Commission, The Wildlife Rehab and Education Center, A All Animal Control, and Armand Bayou, Bay Oaks Community Association&hellip;">Coyote Update</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    5/18/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1305772441&return=index.pl" alt="SECOND HOBO PLANNED ON 5/28 Our first HOBO (Helping Out Bay Oaks) event last month was a success and here we are planning the next one. Please come join us on&hellip;" title="SECOND HOBO PLANNED ON 5/28 Our first HOBO (Helping Out Bay Oaks) event last month was a success and here we are planning the next one. Please come join us on&hellip;">Second HOBO Event  Planned for May 28</a>
+                    </div>
+                    </td>
+                </tr>
+                <tr class="tablebgcolor">
+                    <td style="width:65px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    5/9/2011
+                    </div>
+                    </td>
+                    <td style="width:430px; vertical-align:top; line-height:1.2; padding-bottom:5px;">
+                    <div class="smallfont">
+                    <a href="http://www.bayoaks.info/cgi-bin/news.pl?action=displaystory&storyid=1304976981&return=index.pl" alt="The Bay Oaks Mens' Golf Association is offering a $1000 reward for information leading to the successful prosecution of the person or persons involved in the vandalism of the Number 8&hellip;" title="The Bay Oaks Mens' Golf Association is offering a $1000 reward for information leading to the successful prosecution of the person or persons involved in the vandalism of the Number 8&hellip;">Bay Oaks Men's Golf Association $1000 REWARD</a>
+                    </div>
+                    </td>
+                </tr>
+        </table>
+        </td>
+    </tr>
+    </table>
+</B></SPAN></P></TD>
+<TD>
+<P style="TEXT-ALIGN: center" mce_style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="FONT-FAMILY: courier new; FONT-SIZE: 8pt" mce_style="FONT-FAMILY: courier new; FONT-SIZE: 8pt" _mce_style="font-family: courier new; font-size: 8pt;"><B>    <table class="tablehdrbgcolor roundtopcorners" width=400 border=0 cellpadding=1 cellspacing=0 style="display:table">
+        <tr class="tablehdrbgcolor">
+            <td class="tablehdrbgcolor">
+
+            <table width=100% cellpadding=2 cellspacing=0 class="tablebgcolor">
+            <tr class="tablehdrbgcolor tablehdrbgimage">
+                <td><span class="tablehdrfont"><div class="centeralign"><b>Upcoming Events</b></div></span></td>
+            </tr>
+            <tr class="tablebgcolor">
+                <td class="tablebgcolor">
+                <span class="smallfont">
+                    <div style="line-height:1.2">
+                    Saturday, July 16, 2011<br>
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1281016701&category=&month=7&year=2011&day=16" title=" -                               ">
+                    <span style="color:#">
+                    
+                    Trash & Heavy Trash
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Wednesday, July 20, 2011<br>
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1281016558&category=&month=7&year=2011&day=20" title=" -                               ">
+                    <span style="color:#">
+                    
+                    Trash Pick-up Day
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Saturday, July 23, 2011<br>
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1281016701&category=&month=7&year=2011&day=23" title=" -                               ">
+                    <span style="color:#">
+                    
+                    Trash & Heavy Trash
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Wednesday, July 27, 2011<br>
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1255277267&category=&month=7&year=2011&day=27" title=" - NEWSPAPERS Newspapers, magazines, catalogs, telephone books, printer and copier paper, cereal boxes, and mail is acceptable-no wax lined, paper please. ALUMINUM CANS Aluminum food and beverage cans. It is not necessary&hellip;">
+                    <span style="color:#">
+                    
+                    Recyling
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1281016558&category=&month=7&year=2011&day=27" title=" -                               ">
+                    <span style="color:#">
+                    
+                    Trash Pick-up Day
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Saturday, July 30, 2011<br>
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1281016701&category=&month=7&year=2011&day=30" title=" -                               ">
+                    <span style="color:#">
+                    
+                    Trash & Heavy Trash
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Wednesday, August 3, 2011<br>
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1281016558&category=&month=8&year=2011&day=3" title=" -                               ">
+                    <span style="color:#">
+                    
+                    Trash Pick-up Day
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Saturday, August 6, 2011<br>
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1281016701&category=&month=8&year=2011&day=6" title=" -                               ">
+                    <span style="color:#">
+                    
+                    Trash & Heavy Trash
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    <br>Wednesday, August 10, 2011<br>
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1255277410&category=&month=8&year=2011&day=10" title=" - NEWSPAPERS Newspapers, magazines, catalogs, telephone books, printer and copier paper, cereal boxes, and mail is acceptable-no wax lined, paper please. ALUMINUM CANS Aluminum food and beverage cans. It is not necessary&hellip;">
+                    <span style="color:#">
+                    
+                    Recyling
+                    
+                    </span>
+                    </a>
+                    </div>
+                    <div style="line-height:1.2">
+                    
+                    &nbsp;
+                    <a href="http://www.bayoaks.info/cgi-bin/calendar.pl?action=viewevent&eventid=1281016558&category=&month=8&year=2011&day=10" title=" -                               ">
+                    <span style="color:#">
+                    
+                    Trash Pick-up Day
+                    
+                    </span>
+                    </a>
+                    </div>
+            </td>
+        </tr>
+        </table>
+        </td>
+    </tr>
+    </table>
+</B></SPAN></P></TD></TR>
+<TR lang="" vAlign=top background>
+<TD></TD>
+<TD>
+<P style="TEXT-ALIGN: center" mce_style="TEXT-ALIGN: center" _mce_style="text-align:center; margin-left:auto; margin-right:auto;"><SPAN style="FONT-FAMILY: courier new; FONT-SIZE: 8pt" mce_style="FONT-FAMILY: courier new; FONT-SIZE: 8pt" _mce_style="font-family: courier new; font-size: 8pt;"><B></B></SPAN>&nbsp;</P></TD></TR></TBODY></TABLE></DIV>
+<DIV mce_style="background-color: #EBEBFF">
+<HR style="BORDER-BOTTOM: #808080 2px dotted; BORDER-LEFT: #808080 2px dotted; BORDER-TOP: #808080 2px dotted; BORDER-RIGHT: #808080 2px dotted" mce_style="border: 2px dotted #808080" _mce_style="border: #808080 2px dotted;">
+<IMG alt="bo home1" src="http://www.bayoaks.info/custom/bo_home01.jpg" width=500 height=259 mce_src="http://www.bayoaks.info/custom/bo_home01.jpg" _mce_src="http://www.bayoaks.info/custom/bo_home01.jpg" <mce:script><fb:like-box" _mce_href='http://connect.facebook.net/en_US/all.js#xfbml=1"></script><fb:like-box'></SCRIPT><fb:like-box< A>
+<DIV></DIV></fb:like-box<></DIV></fb:like-box'></fb:like-box"></fb:like-box<></span>
+        <br>
+          <!-- START OF FOOTER -->
+          </span>
+          </td>
+        </tr>
+        <tr>
+          <td colspan=2><div class="centeralign"></div></td>
+        </tr>
+        </table>
+      </td>
+
+    </tr>
+    </table>  <!-- end of main page menu and content -->
+
+    <!-- Page Footer Area -->
+    <table width="100%" bgcolor="#ead7b5" border=0>
+    <tr>
+      <td colspan=3>
+      <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px; margin-top:4px;">
+      </td>
+    </tr>
+    <tr>
+      <td width=10% valign=top>
+      
+      </td>
+      <td width=75%>
+      <span class="smallhintfont">
+      <div align="center">An <a href="http://www.hoaspace.com/" target="_blank">HOASpace.com</a> Partner.<br />© Copyright 2005 Software with Brains, LLC  All Rights Reserved.<br />You are currently not logged in.</div>
+      
+      </span>
+      </td>
+      <td width=15% valign=top>
+      <span class="smallhintfont">
+      <div class="rightalign">
+      &nbsp;<a href="javascript:myVoid()" onClick="ShowPopup('http://www.bayoaks.info/cgi-bin/help.pl?context=index.pl&','Help',610,450);return false"><span><img src="http://bayoaks.hoaspace.com/images/helpicon.png" align="absbottom" border=0>&nbsp;Help</span></a>&nbsp;&nbsp;<br>
+      &nbsp;&nbsp;
+      </div>
+      </span>
+      </td>
+    </tr>
+    </table>
+
+    </td>
+  </tr>
+  </table> <!-- end of border table -->
+
+  </td>
+  <td width="1" valign=top><br><br><br><br><br><br><br><br><br></td>
+</tr>
+</table> <!-- end of borderless table for ad placement -->
+
+
+
+<div id="shdwdiv" style="display:none; filter:alpha(opacity=75); -moz-opacity:0.75; -khtml-opacity:0.75; opacity:0.75;"></div>
+<div id="bgdiv" style="display:none;"></div>
+<img id="imagetag" style="display:none; border-style:none" src="http://bayoaks.hoaspace.com/images/blank.gif">
+<a href="" onClick="javascript:ShowImage('', '', 0, 0); return false;"><img id="closeimg" style="display:none; border-style:none" src="http://bayoaks.hoaspace.com/images/closebtn.png"></a>
+<div id="popuphint" style="display:none;"></div>
+
+</body>
+</html>
+

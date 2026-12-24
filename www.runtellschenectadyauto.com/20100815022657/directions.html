@@ -1,0 +1,121 @@
+
+<html>
+<head>
+<title>Run & Tell Auto Sales :: Schenectady, New York</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+</head>
+
+<body>
+<table width="711" height="87" border="0" align="center" cellspacing="0">
+  <tr>
+    <td width="703"><img src="pictures/finishedlogo%20copy.jpg" width="700" height="154"></td>
+  </tr>
+</table>
+<table width="93%" height="584" border="0" align="center" cellspacing="0">
+  <tr>
+<td width="19%" height="296" align="center" valign="top"> 
+  
+    
+<table cellpadding="0" cellspacing="0" bgcolor=blue>
+<tr><td height=6>
+</td></tr><tr><td>
+	<a href="homepage.html"><img border="0" src="pictures/home.jpg" width="123" height="29" onMouseOver="this.src='pictures/home2.jpg';" onMouseOut="this.src='pictures/home.jpg';" onClick=""></a>
+</td></tr><tr><td>
+      <a href="inventory.html"><img border="0" src="pictures/inventory.jpg" width="123" height="29" onMouseOver="this.src='pictures/inventory2.jpg';" onMouseOut="this.src='pictures/inventory.jpg';"  onClick=""></a>
+</td></tr><tr><td> 
+     <a href="directions.html"><img border="0" src="pictures/directions2.jpg" width="123" height="34" onMouseOver="this.src='pictures/directions2.jpg';" onMouseOut="this.src='pictures/directions2.jpg';"  onClick=""></a>
+</td></tr></table>
+
+
+</td>
+<td width="81%" align="center" valign="top">
+
+
+<h2><font color="#990000">
+FIND RUN&TELL HERE</font></h2>
+      <p><BR></p>
+
+<script src="http://maps.google.com/maps?file=api&v=2&key=ABQIAAAAUhOVwb6KbEKe2CVWuFX3ShRisesh0KNE6ZlIijaOdRkheRgD3hRbII7T3ZlOOkZ5JBvC2SDK_a6qbA" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+function showMap()
+{
+	if (GBrowserIsCompatible()) 
+	{
+		var directions = document.getElementById( 'directions' );
+		directions.style.width='0';
+		directions.style.height='0';
+		directions.innerHTML = '<div id=map></div>';
+		var map1 = document.getElementById('map');
+		map1.style.width='500px';
+		map1.style.height='370px';
+		var map = new GMap2(document.getElementById("map")); 
+		map.addControl(new GLargeMapControl());
+		map.addControl(new GMapTypeControl());		
+		map.enableDoubleClickZoom();
+		map.setCenter(new GLatLng(42.797271,-73.923378), 19);
+		map.setMapType(G_SATELLITE_MAP); 
+		map.addOverlay(new GMarker(new GLatLng(42.797271,-73.923378)));
+
+	}
+}
+function showDirections()
+{
+	
+	var message = 'We are conveniently located at: </br> 1304 State Street </br> Schenectady, NY 12304 </br>';
+	var message = message + 'For Complete Driving Directions <a href="http://maps.google.com/maps?f=d&q=1304+State+St+Schenectady+NY+12303"> Click Here </a>';
+	var directions = document.getElementById( 'directions' );
+	directions.innerHTML = message;
+	directions.style.width='100%';
+	directions.style.height='100%';		
+
+}
+ //]]>
+</script>
+<center>
+<table><tr><td>
+<center><table><tr><td><A href=# onclick="showDirections();">CLICK HERE</A> for driving directions</td></tr><tr><td><A href=# onclick="showMap();">CLICK HERE</A> for map</td></tr></table></center>
+</td></tr><tr><td>
+<div id=directions>
+We are conveniently located at: </br> 1304 State Street </br> Schenectady, NY 12304 </br>
+For Complete Driving Directions <a href="http://maps.google.com/maps?f=d&q=1304+State+St+Schenectady+NY+12303"> Click Here </a>
+</div>
+</td></tr></table></center>
+
+
+
+
+</td>
+  </tr>
+  <tr>
+
+
+    <td height="287" align="center" valign="top" colspan=2>
+
+
+<center><table width=100%><tr><td>
+<p><img src="pictures/guy.jpg" width="96" height="207"></p>
+      <p>&nbsp;</p>
+</td><td>
+
+<center>
+
+<pre><font color="#660000">1304 State Street Schenectady, N.Y. 12304</font></pre>
+      <blockquote> 
+        <pre><font color="#660000">Phone: (518) 374-1408 or (518) 701-3002 </font></pre>
+        <pre><font color="#660000">Email: Kara8474@aol.com</font></pre>
+        <p>&nbsp;</p>
+        <p><img src="pictures/tag1.jpg" width="95" height="39"></p>
+      </blockquote>
+</center>
+
+
+</td></tr></table>
+</center>
+
+
+</td>
+      </tr>
+</table>
+</body>
+</html>

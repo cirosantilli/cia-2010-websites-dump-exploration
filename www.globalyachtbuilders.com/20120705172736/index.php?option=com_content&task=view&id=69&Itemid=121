@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Global Yacht Builders 宏海遊艇股份有限公司 - News</title>
+<meta name="title" content="News" />
+<meta name="author" content="宏海遊艇股份有限公司" />
+<meta name="description" content="globalyachtbuilders" />
+<meta name="keywords" content="globalyacht,hunt52,hunt68,hunt44,yacht,sportyacht" />
+<meta name="Generator" content="Joomla! - Copyright (C) 2005 - 2007 Open Source Matters. All rights reserved." />
+<meta name="robots" content="index, follow" />
+<!-- +++++++++++++++ frontbox head begin+++++++++++++++  -->
+<link  href="http://www.globalyachtbuilders.com/mambots/content/fboxbot/frontbox/fbox.css"  rel="stylesheet" type="text/css"  /><script type="text/javascript" src="http://www.globalyachtbuilders.com/mambots/content/fboxbot/frontbox/fbox_conf.js"></script><script type="text/javascript" src="http://www.globalyachtbuilders.com/mambots/content/fboxbot/frontbox/fbox_engine-min.js"></script>
+<!-- +++++++++++++++ frontbox head end+++++++++++++++++  -->
+	<link rel="shortcut icon" href="http://www.globalyachtbuilders.com/images/favicon.ico" />
+	<script language="JavaScript" type="text/javascript">
+<!--function MM_reloadPage(init) {  //reloads the window if Nav4 resized  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }} else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();} MM_reloadPage(true);//-->
+
+function toggleBox(szDivID, iState) // 1 visible, 0 hidden
+{
+  if(document.layers)  // NN4
+  {
+    document.layers[szDivID].visibility = iState ? "show" : "hide";
+  }
+  else if(document.getElementById) // gecko(NN6) + IE5+
+  {
+    var obj = document.getElementById(szDivID);
+    obj.style.visibility = iState ? "visible" : "hidden";
+  }
+  else if(document.all) //IE 4
+  {
+    document.all[szDivID].style.visibility = iState ? "visible" : "hidden";
+  }
+}
+
+
+/*
+
+Better(?) Image fader (C)2004 Patrick H. Lauke aka redux
+
+Inspired by Richard Rutter / Clagnut http://www.clagnut.com/blog/1299/ 
+
+Original concept and code adapted from Couloir http://www.couloir.org/ 
+
+preInit "Scheduler" idea by Cameron Adams aka The Man in Blue
+http://www.themaninblue.com/writing/perspective/2004/09/29/ 
+
+*/
+
+/* general variables */
+
+var fadeTargetId = 'photo'; /* change this to the ID of the fadeable object */
+var	fadeTarget;
+var preInitTimer;
+preInit();
+
+/* functions */
+
+function preInit() {
+	/* an inspired kludge that - in most cases - manages to initially hide the image
+	   before even onload is triggered (at which point it's normally too late, and a nasty flash
+	   occurs with non-cached images) */
+	if ((document.getElementById)&&(fadeTarget=document.getElementById(fadeTargetId))) {
+		fadeTarget.style.visibility = "hidden";
+		if (typeof preInitTimer != 'undefined') clearTimeout(preInitTimer); /* thanks to Steve Clay http://mrclay.org/ for this small Opera fix */
+	} else {
+		preInitTimer = setTimeout("preInit()",2);
+	}
+}
+
+function fadeInit() {
+	if (document.getElementById) {
+		/* get a handle on the fadeable object, to make code later more manageable */
+		preInit(); /* shouldn't be necessary, but IE can sometimes get ahead of itself and trigger fadeInit first */
+		/* set the initial opacity in a (hopefully) cross browser way
+		   notice that because of the way the image is in front, and not obfuscated
+		   by another object we need to "fade out", i don't need a fallback mechanism
+		   to show/hide the covering object...the image is just there, full stop */
+		if (fadeTarget.style.MozOpacity!=null) {  
+			/* Mozilla's pre-CSS3 proprietary rule */
+			fadeTarget.style.MozOpacity = 0;
+		} else if (fadeTarget.style.opacity!=null) {
+			/* CSS3 compatible */
+			fadeTarget.style.opacity = 0;
+		} else if (fadeTarget.style.filter!=null) {
+			/* IE's proprietary filter */
+			fadeTarget.style.filter = "alpha(opacity=0)";
+		}
+		/* make the object visible again */
+		fadeTarget.style.visibility = 'visible';
+		window.setTimeout("fadeIn(0)", 500);
+	}
+}
+
+function fadeIn(opacity) {
+	if (fadeTarget) {
+		if (opacity <= 100) {
+			if (fadeTarget.style.MozOpacity!=null) {
+				/* Mozilla's pre-CSS3 proprietary rule */
+				fadeTarget.style.MozOpacity = (opacity/100)-.001;
+				/* the .001 fixes a glitch in the opacity calculation which normally results in a flash when reaching 1 */
+			} else if (fadeTarget.style.opacity!=null) {
+				/* CSS3 compatible */
+				fadeTarget.style.opacity = (opacity/100)-.001;
+			} else if (fadeTarget.style.filter!=null) {
+				/* IE's proprietary filter */
+				fadeTarget.style.filter = "alpha(opacity="+opacity+")";
+				/* worth noting: IE's opacity needs values in a range of 0-100, not 0.0 - 1.0 */ 
+			}
+			opacity += 10;
+			window.setTimeout("fadeIn("+opacity+")", 30);
+		}
+	}
+}
+
+/* initialise fader by hiding image object first */
+addEvent (window,'load',fadeInit)
+
+
+
+/* 3rd party helper functions */
+
+/* addEvent handler for IE and other browsers */
+function addEvent(elm, evType, fn, useCapture) 
+// addEvent and removeEvent
+// cross-browser event handling for IE5+,  NS6 and Mozilla
+// By Scott Andrew
+{
+ if (elm.addEventListener){
+   elm.addEventListener(evType, fn, useCapture);
+   return true;
+ } else if (elm.attachEvent){
+   var r = elm.attachEvent("on"+evType, fn);
+   return r;
+ }
+} 
+</script>
+		<link rel="stylesheet" type="text/css" href="http://www.globalyachtbuilders.com/templates/ol_lipe/css/template_css.css" />
+        <style type="text/css">
+<!--
+.style1 {font-family: Arial, Helvetica, sans-serif}
+.style2 {color: #000000}
+.a00 {
+	width: 945px;
+	text-align: left;
+	padding-left: 3px;
+}
+.a01 {
+	width: 213px;
+	padding-left: 12px;
+	padding-top: 5px;
+}
+-->
+        </style>
+</head>
+<body class="page_bg" bgcolor="#ffffff" leftmargin="0" marginheight="0" marginwidth="0" topmargin="0">
+<br />
+<table class="kuqe" width="950" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="eeeeee">
+			<tr>
+				<td valign="top" class="greybg">
+					<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="white">
+					
+						<tr>
+						  <td bgcolor="94b4ca"><div align="right">
+						    <table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+                              <tr>
+                                <td width="950" background="./templates/ol_lipe2/images/top.png">
+                                  <div align="left">
+                                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                                      
+                                      <tr>
+                                        <td width="265">&nbsp;</td>
+                                        <td width="515"><!-- Begin menu -->
+<div id="jaframeid" style="position:absolute;top:1px;left:1px;height:0px;width:0px;overflow:hidden">
+					
+					<a href="http://www.joomlart.com"><h1>Transmenu powered by JoomlArt.com - Mambo Joomla Professional Templates Club</h1> </a>
+						
+					</div>
+			<link rel="stylesheet" type="text/css" href="http://www.globalyachtbuilders.com/modules/ja_transmenu/transmenuh.css">
+			<script language="javascript" src="http://www.globalyachtbuilders.com/modules/ja_transmenu/transmenu.js"></script>
+		<div id="wrap"><div id="menu"><table cellpadding=0 cellspacing=0 border=0><tr><td><a href="http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=1&Itemid=14" class="mainlevel-trans" id="menu14">Yachts</a></td><td><a href="http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=14&Itemid=30" class="mainlevel-trans" id="menu30">Company</a></td><td><a href="http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=69&Itemid=121" class="mainlevel_active-trans" id="menu121">News/Events</a></td><td><a href="http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=17&Itemid=33" class="mainlevel-trans" id="menu33">Dealers</a></td><td><a href="http://www.globalyachtbuilders.com/index.php?option=com_contact&Itemid=63" class="mainlevel-trans" id="menu63">Contact</a></td></tr></table></div></div>
+			<script language="javascript">
+			if (TransMenu.isSupported()) {
+				TransMenu.updateImgPath('http://www.globalyachtbuilders.com/modules/ja_transmenu/');
+				var ms = new TransMenuSet(TransMenu.direction.down, 0, 0, TransMenu.reference.bottomLeft);
+				TransMenu.subpad_x = 1;
+				TransMenu.subpad_y = 0;
+
+			var tmenu14 = ms.addMenu(document.getElementById("menu14"));
+tmenu14.addItem("Key Features", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=7&Itemid=17", 0, 0);
+tmenu14.addItem("GLOBAL / HUNT 68 FB", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=11&Itemid=70", 0, 0);
+var tmenu70 = tmenu14.addMenu(tmenu14.items[1]);
+tmenu70.addItem("Gallery", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=11&Itemid=27", 0, 0);
+tmenu70.addItem("Deck Plan", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=12&Itemid=28", 0, 0);
+tmenu70.addItem("Download", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=13&Itemid=29", 0, 0);
+tmenu14.addItem("GLOBAL / HUNT 68 EX", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=9&Itemid=69", 0, 0);
+var tmenu69 = tmenu14.addMenu(tmenu14.items[2]);
+tmenu69.addItem("Gallery", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=9&Itemid=25", 0, 0);
+tmenu69.addItem("Deck Plan", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=8&Itemid=23", 0, 0);
+tmenu69.addItem("Download", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=10&Itemid=26", 0, 0);
+tmenu14.addItem("GLOBAL / HUNT 72", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=44&Itemid=95", 0, 0);
+tmenu14.addItem("HUNT 52", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=40&Itemid=82", 0, 0);
+var tmenu82 = tmenu14.addMenu(tmenu14.items[4]);
+tmenu82.addItem("Gallery", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=36&Itemid=83", 0, 0);
+tmenu82.addItem("Deck Plan", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=37&Itemid=84", 0, 0);
+tmenu14.addItem("HUNT 44", "http://www.globalyachtbuilders.com/download/hunt44-introduction.pdf", 0, 0);
+
+				document.getElementById("menu30").onmouseover = function() {
+					ms.hideCurrent();
+				}
+				var tmenu121 = ms.addMenu(document.getElementById("menu121"));
+tmenu121.addItem("News", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=69&Itemid=122", 0, 0);
+tmenu121.addItem("Events", "http://www.globalyachtbuilders.com/index.php?option=com_content&task=view&id=16&Itemid=123", 0, 0);
+
+				document.getElementById("menu33").onmouseover = function() {
+					ms.hideCurrent();
+				}
+				
+				document.getElementById("menu63").onmouseover = function() {
+					ms.hideCurrent();
+				}
+				
+				TransMenu.renderAll();
+			}
+			init1=function(){TransMenu.initialize();}
+			if (window.attachEvent) {
+				window.attachEvent("onload", init1);
+			}else{
+				TransMenu.initialize();			
+			}
+			</script>
+		<!-- End menu -->
+
+
+</td>
+                                        <td width="170"><table width="26%" border="0" align="left" cellpadding="0" cellspacing="0">
+                                          <tr>
+                                            <td width="6%">&nbsp;</td>
+                                            <td width="21%"><div align="center"><a href="./index.php" target="_self" class="style2">Home</a></div></td>
+                                            <td width="6%">&nbsp;</td>
+                                            <td width="6%"><div align="center"></div></td>
+                                            <td width="26%"><div align="center"><a href="./index.php?option=com_content&amp;task=view&amp;id=27&amp;Itemid=65" target="_self" class="style2">Sitemap</a></div></td>
+                                            <td width="5%">&nbsp;</td>
+                                            <td width="6%"><div align="center"></div></td>
+                                            <td width="24%"><div align="center" class="style1"></div></td>
+                                          </tr>
+                                        </table></td>
+                                      </tr>
+                                    </table>
+                                  </div></td>
+                              </tr>
+                            </table>
+						  </div></td>
+						</tr>
+						<tr>
+						  <td bgcolor="#FFFFFF"><div align="center"><img src="./templates/ol_lipe1/images/bg2.png" width="950" height="96" /></div></td>
+					  </tr>
+				  </table>
+					
+                    <table width="950" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+<tr>
+							<td valign="top" class="leftvije"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+									<tr>
+										<td width="100%" height="" valign="top">
+											<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+												<tr>
+													<td valign="top" class="mainpage"><div class="a00">	
+
+		<table class="contentpaneopen">
+		
+		<tr>
+			<td valign="top" colspan="2">
+				<div align="center">
+<iframe src="http://www.youtube.com/embed/GT7LrtmBHMM?rel=0&amp;hd=1" type="text/html" title="YouTube video player" class="youtube-player" frameborder="0" height="390" width="640"></iframe>
+</div>
+<div align="center">
+<table style="width: 888px; height: 198px; background-color: #f1f1f2; border: 0px solid" border="0">
+	<tbody>
+		<tr>
+			<td rowspan="3">&nbsp;<br />
+			</td>
+			<td><img src="images/stories/news004.jpg" alt="news004.jpg" title="news004.jpg" style="float: left; margin: 5px; width: 180px; height: 128px" class="jce_tooltip" height="128" width="180" /></td>
+			<td>GYB had completed the first Hunt52 with IPS system and finished sea trial. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br />
+			</td>
+			<td><img src="images/stories/5206bs.jpg" alt="5206bs.jpg" style="float: left; margin: 5px; width: 180px; height: 128px" title="5206bs.jpg" height="128" width="180" /></td>
+			<td>&nbsp;Hunt52&nbsp;with<br />
+			&nbsp;IPS900&nbsp; system progress.&nbsp; <br />
+			</td>
+			<td><img src="images/stories/scal_hunt44.png" alt="scal_hunt44.png" style="float: left; margin: 5px; width: 180px; height: 127px" title="scal_hunt44.png" height="127" width="180" /></td>
+			<td>New Hunt 44 coming soon !</td>
+			<td rowspan="3">&nbsp;</td>
+		</tr>
+		<tr>
+			<td colspan="2">&nbsp;<a href="index.php?option=com_content&amp;task=view&amp;id=71&amp;Itemid=1" target="_self"><img src="images/stories/news_36.png" alt="news_36.png" title="news_36.png" style="float: left; margin: 5px; width: 260px; height: 26px; border: 0px none #ffffff" class="jce_tooltip" height="26" width="260" /></a> </td>
+			<td colspan="2"><a href="index.php?option=com_content&amp;task=view&amp;id=52&amp;Itemid=1" target="_self"><img src="images/stories/news_36.png" alt="news_36.png" style="float: left; margin: 5px; width: 260px; height: 26px; border: 0px solid #ffffff" title="news_36.png" height="26" width="260" /></a></td>
+			<td colspan="2"><a href="index.php?option=com_content&amp;task=view&amp;id=55&amp;Itemid=124" target="_self"><img src="images/stories/news_36.png" alt="news_36.png" style="float: left; margin: 5px; width: 260px; height: 26px; border: 0px solid #ffffff" title="news_36.png" height="26" width="260" /></a></td>
+		</tr>
+		<tr>
+			<td colspan="6">&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+<div align="center">
+<br />
+</div>
+<div align="center">
+<table style="background-color: #f1f1f2; border-width: 0px" border="0" height="211" width="888">
+	<tbody>
+		<tr>
+			<td rowspan="3">&nbsp;</td>
+			<td><img src="images/stories/Scale_200971483457875.jpg" alt="Scale_200971483457875.jpg" style="float: left; margin: 5px; width: 180px; height: 128px" title="Scale_200971483457875.jpg" height="128" width="180" /></td>
+			<td>Welcome&nbsp;to Global Yacht&nbsp;Builders new Web Site and the christen new Hunt 52. <br />
+			</td>
+			<td><img src="images/stories/news007.png" alt="news007.png" style="float: left; margin: 5px; width: 180px; height: 128px" title="news007.png" height="128" width="180" /></td>
+			<td>Global&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br />
+			arrow68 <br />
+			Aft Deck&nbsp;&nbsp;&nbsp;
+			</td>
+			<td><img src="images/stories/Scale_20097148317578.jpg" alt="Scale_20097148317578.jpg" style="float: left; margin: 5px; width: 180px; height: 128px" title="Scale_20097148317578.jpg" height="128" width="180" /></td>
+			<td>New Hunt 52&nbsp;boat is available for market now.</td>
+			<td rowspan="3">&nbsp;</td>
+		</tr>
+		<tr>
+			<td colspan="2"><a href="index.php?option=com_content&amp;task=view&amp;id=19&amp;Itemid=1" target="_self"><img src="images/stories/news_36.png" alt="news_36.png" style="float: left; margin: 5px; width: 260px; height: 26px; border: 0px solid #ffffff" title="news_36.png" height="26" width="260" /></a></td>
+			<td colspan="2"><a href="index.php?option=com_content&amp;task=view&amp;id=32&amp;Itemid=1" target="_self"><img src="images/stories/news_36.png" alt="news_36.png" style="float: left; margin: 5px; width: 260px; height: 26px; border: 0px solid #ffffff" title="news_36.png" height="26" width="260" /></a></td>
+			<td colspan="2"><a href="index.php?option=com_content&amp;task=view&amp;id=21&amp;Itemid=1" target="_self"><img src="images/stories/news_36.png" alt="news_36.png" style="float: left; margin: 5px; width: 260px; height: 26px; border: 0px solid #ffffff" title="news_36.png" height="26" width="260" /></a></td>
+		</tr>
+		<tr>
+			<td colspan="6">&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+<div align="center">
+<br />
+</div>
+<div align="center">
+<table style="background-color: #f1f1f2; border-width: 0px" border="0" height="219" width="888">
+	<tbody>
+		<tr>
+			<td rowspan="3">&nbsp;</td>
+			<td><img src="images/stories/news005.png" alt="news005.png" style="float: left; margin: 5px; width: 180px; height: 128px" title="news005.png" height="128" width="180" /></td>
+			<td>&nbsp;Globalarrow68.&nbsp; &nbsp;&nbsp; <br />
+			</td>
+			<td><img src="images/stories/Scale_2009713173252482.jpg" alt="Scale_2009713173252482.jpg" style="float: left; margin: 5px; width: 180px; height: 121px" title="Scale_2009713173252482.jpg" height="121" width="180" /></td>
+			<td>GLOBALarrow&nbsp; 68001 sea-trial&nbsp; in USA. <br />
+			</td>
+			<td>&nbsp;<img src="images/stories/news006.png" alt="news006.png" style="float: left; margin: 5px; width: 180px; height: 120px" title="news006.png" height="120" width="180" /></td>
+			<td>GLOBALarrow 68 Saloon.<br />
+			</td>
+			<td rowspan="3">&nbsp; 
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2"><a href="index.php?option=com_content&amp;task=view&amp;id=30&amp;Itemid=1" target="_self"><img src="images/stories/news_36.png" alt="news_36.png" style="float: left; margin: 5px; width: 260px; height: 26px; border: 0px solid #ffffff" title="news_36.png" height="26" width="260" /></a></td>
+			<td colspan="2"><a href="index.php?option=com_content&amp;task=view&amp;id=22&amp;Itemid=1" target="_self"><img src="images/stories/news_36.png" alt="news_36.png" style="float: left; margin: 5px; width: 260px; height: 26px; border: 0px solid #ffffff" title="news_36.png" height="26" width="260" /></a></td>
+			<td colspan="2"><a href="index.php?option=com_content&amp;task=view&amp;id=31&amp;Itemid=1" target="_self"><img src="images/stories/news_36.png" alt="news_36.png" style="float: left; margin: 5px; width: 260px; height: 26px; border: 0px solid #ffffff" title="news_36.png" height="26" width="260" /></a></td>
+		</tr>
+		<tr>
+			<td colspan="6">&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+
+			</td>
+		</tr>
+		
+		</table>
+
+		<span class="article_seperator">&nbsp;</span>
+
+		</div></td>
+												</tr>
+									  </table>										</td>
+								  </tr>
+		                    </table></td>
+						</tr>
+				  </table>
+				  <table width="100%" border="0" cellspacing="0" cellpadding="0">
+		<tr height="20">
+							<td bgcolor="94b4ca" width="60%" valign="middle" height="20">
+								<div id="copyright" align="right">
+									<p align="center" class="smalldark">
+									Copyright &copy; 2012 Global Yacht Builders 宏海遊艇股份有限公司. All rights reserved <a href="http://www.creatidea.com.tw">Creatidea Co. Ltd.</a></p>
+							  </div>
+		  </td>
+		  </tr>
+		</table>
+				</td>
+			</tr>
+</table>
+<p>&nbsp;</p>
+</body>
+</html><!-- 1341509241 -->

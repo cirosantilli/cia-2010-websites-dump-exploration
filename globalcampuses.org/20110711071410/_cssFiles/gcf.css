@@ -1,0 +1,194 @@
+@charset "utf-8";
+body  {
+	font: 12pt "Trebuchet MS", Arial, Helvetica, sans-serif;
+	margin: 0; /* it's good practice to zero the margin and padding of the body element to account for differing browser defaults */
+	padding: 0;
+	text-align: center; /* this centers the container in IE 5* browsers. The text is then set to the left aligned default in the #container selector */
+	color: #333333;
+	background: #cc9933 url(../bkgrnd.gif);
+}
+
+#nav {
+	padding-top: 0px;
+}
+
+#nav ul.vertical {
+	list-style-type: none;
+	position: absolute;
+	width: 175px;
+	font-size: 18px;
+	font-weight: bold;
+	text-align: left;
+	vertical-align: bottom;
+	-moz-padding-start:0;
+	-webkit-padding-start:0;
+	padding-start:0;
+}
+
+#nav ul.menu> li{
+	list-style-type: none;
+	display: block;
+	vertical-align: top;
+	width:100%;
+	padding-right: 1em;
+	padding-left: 1em;
+	padding-top: 0.25em;
+	padding-bottom: 0.25em;
+}
+
+#nav ul.menu.sub {
+	display: none;
+	position: absolute;
+	width: 175px;
+	-webkit-padding-start: 0;
+	z-index: 100;
+	left: 175px;
+}
+
+#nav ul.menu>li:hover>ul.menu.sub {
+	display: block;
+	-moz-padding-start:0;
+	-webkit-padding-start:0;
+	padding-start:0;
+	z-index: 101;
+}
+
+#nav ul.menu.sub> li{
+	display: block;
+	list-style: none;
+	position: relative;
+	top: -1em;
+	background: rgb(198, 140, 49); /* The Fallback */
+	background: rgba(198, 140, 49, 0.80);
+	padding-right: 0.5em;
+	padding-left: 0.5em;
+}
+
+a:hover {
+	color: #812909;
+}
+
+#nav a:hover {
+	color: #812909;
+}
+
+#nav a {
+	color: #812909;
+}
+
+.twoColElsLtHdr #container {
+	width: 900px;
+	margin: 0px auto; /* the auto margins (in conjunction with a width) center the page */
+	border: 1px solid #000000;
+	text-align: left;
+	background: #c68c31 url(../globe-qtr-50.gif) no-repeat right bottom;
+} 
+
+.twoColElsLtHdr #header {
+	padding: 0 0 0px;
+	margin-right: auto;
+	margin-left: auto;
+	background: url(../GCF_wavy_tagline.gif) no-repeat left bottom;
+	height: 180px;
+	width: 900px;
+} 
+
+.twoColElsLtHdr #mainContent {
+	margin: -45px 1.5em 0 13em;
+} 
+.twoColElsLtHdr #header h1 {
+	margin: 0; /* zeroing the margin of the last element in the #header div will avoid margin collapse - an unexplainable space between divs. If the div has a border around it, this is not necessary as that also avoids the margin collapse */
+	padding: 10px 0 0px;
+	border-bottom-style: none;
+}
+
+.twoColElsLtHdr #container #mainContent h2 {
+	color: #812909;
+	text-align: left;
+}
+.highlight {
+	color: #812909;
+	font-weight: bold;
+}
+
+.twoColElsLtHdr #sidebar1 {
+	float: left;
+	width: 175px; /* the background color will be displayed for the length of the content in the column, but no further */
+	padding: 15px 0; /* top and bottom padding create visual space within this div */
+	margin-top: -50px;
+	z-index: 1;
+}
+
+.twoColElsLtHdr #sidebar1 h3, .twoColElsLtHdr #sidebar1 p {
+	margin-left: 10px; /* the left and right margin should be given to every element that will be placed in the side columns */
+	margin-right: 10px;
+}
+
+.twoColElsLtHdr #footer {
+	padding: 0 10px;
+	background: url(../swirl.gif) no-repeat 330px center;
+} 
+.twoColElsLtHdr #footer p {
+	margin: 0; /* zeroing the margins of the first element in the footer will avoid the possibility of margin collapse - a space between divs */
+	padding: 10px 0; /* padding on this element will create space, just as the the margin would have, without the margin collapse issue */
+	text-align: center;
+	font-size: 9px;
+}
+
+.footerLarge {
+	font-size: medium;
+}
+
+.fltrt { 
+	float: right;
+	margin-left: 8px;
+}
+
+.fltlft { 
+	float: left;
+	margin-right: 8px;
+}
+
+.clearfloat { 
+	clear:both;
+    height:0;
+    font-size: 1px;
+    line-height: 0px;
+}
+
+.QuoteBlock-Center {
+	font-style: italic;
+	margin-right: 130px;
+	margin-left: 100px;
+	padding: 0px;
+	margin-bottom: 30px;
+	color: #812909;
+}
+
+#homefeature {
+	float: left;
+	width: 380px;
+	border: 1px solid #333333;
+	padding-right: 10px;
+	padding-bottom: 10px;
+	padding-left: 10px;
+}
+
+#donorfeature {
+	float: right;
+	width: 300px;
+	border: 1px solid #333333;
+	padding-right: 10px;
+	padding-bottom: 10px;
+	padding-left: 10px;
+	margin-left: 10px;
+	margin-bottom: 4em;
+}
+
+.fbrt {
+	float: right;
+	height: 450px;
+	width: 225px;
+	margin-bottom: 40px;
+	text-align: center;
+}

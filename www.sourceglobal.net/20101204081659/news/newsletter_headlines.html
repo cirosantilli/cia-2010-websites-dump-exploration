@@ -1,0 +1,139 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>Source Global</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link href="../includes/style.css" rel="stylesheet" type="text/css">
+<script language="javascript" type="text/javascript">var linkPath="../";</script>
+<script language="javascript" src="../includes/sg.js" type="text/javascript"></script>
+<script language="javascript" src="../includes/menu.js" type="text/javascript"></script>
+<script language="JavaScript" type="text/javascript">
+	function fnValidate(){
+		if(document.thisForm.txtName.value == ""){
+			alert("Please enter the name");
+			document.thisForm.txtName.focus();
+			return false;
+		}
+		if(document.thisForm.txtCompany.value == ""){
+			alert("Please enter the company name");
+			document.thisForm.txtCompany.focus();
+			return false;
+		}
+	 	if(document.thisForm.txtEmail.value == ""){
+			alert("Please enter the email address");
+			document.thisForm.txtEmail.focus();
+			return false;
+		}
+		var exp=/^\w+((-\w+)|(\.\w+))*\@[A-Za-z0-9]+((\.|-)[A-Za-z0-9]+)*\.[A-Za-z0-9]+$/;
+		if(document.thisForm.txtEmail.value.length>0)
+		{
+			if (!exp.test(document.thisForm.txtEmail.value)){document.thisForm.txtEmail.focus();
+				alert("Enter valid email address");return false;}
+			else
+				return true;
+		}
+ 	}
+</script>
+</head>
+
+<body  leftmargin="0" topmargin="0">
+<table cellpadding="0" cellspacing="0" border="0" width="780" align="center" bgcolor="#FFFFFF" >
+<!-- top -->
+<tr><td colspan="3"><script language="javascript">fnTop();</script></td></tr>
+<!-- caption -->
+<tR><td colspan="3"><script language="javascript">Caption();</script></td></tR> 
+<tR><td colspan="3"><img src="../lessons_inforesources/images/spacer.gif" height="1" alt=""></td></tR>
+<tr>
+	<td valign="top" height="100%" bgcolor='#286298' width="169"><script language="javascript">fnLeft();</script></td>
+	<td width="15"><img src="../images/spacer.gif" alt="" width="1" height="1"></td>
+	<tD width="596" valign="top" onMouseOver="hideall();shideall();"><table cellpadding="0" cellspacing="0" border="0"  width="98%">
+      <tr>
+        <td><img src="../images/title_newsletter_headlines.gif" border="0" alt="" width="250" height="30" /></td>
+      </tr>
+      
+      <tr>
+        <td align="center">&nbsp;</td>
+      </tr>
+      <tr>
+        <td align="center">&nbsp;</td>
+      </tr>
+      <tr>
+        <td align="center">
+		<!--BEGIN: Constant Contact Bubble Opt-in Email List Form -->
+ 		<div align="center">		
+		<table width="300" border="0" cellpadding="0" cellspacing="1" bgcolor="#286298" align="left">
+		<tr>
+		<td height="25" align="center" bgcolor="#286298"><b class="tdwhite">Join Our Email List</b></td>
+		</tr>			
+		<div align="center">
+		<tr>		
+			<td height="70" bgcolor="#FFFFFF" style="padding-left:50px" >				
+				<form name="ccoptin" action="http://ui.constantcontact.com/d.jsp" target="_blank" method="post">
+					<b class="bluetxt">Please Enter Your Email Address </b>
+					<input name="ea" type="text" class="txtbox" value="" size="14">
+					<input type="submit" name="go" value="Join" class="button" >		
+					<input type="hidden" name="m" value="1100511463831">		
+					<input type="hidden" name="p" value="oi">
+				</form>				
+			</td>
+		</tr>
+		</div>		
+		</table>
+		</div> 		
+		<!-- END: Constant Contact Bubble Opt-in Email List Form -->	
+	 </td>
+      </tr>
+	  <tr><td height="39"></td></tr>
+	  <tr><td>Please tell us a little about yourself, your personal data will not be shared, sold or distributed to anyone.</td></tr>
+	<form name="thisForm" method="post" action="sendmail.asp" onSubmit="return fnValidate();">
+ 	<tr><td style="padding-left:25px;"><br>
+		<table cellpadding="2" cellspacing="1" border="0">
+		<tr>
+			<td width="30%"><b>Name</b></td>
+      			<td><input type="text" name="txtName" class="txtbox"></td>
+		</tr>
+		<tr>
+			<td><b>Company</b></td>
+      			<td><input type="text" name="txtCompany" class="txtbox"></td>
+		</tr>
+		<tr>
+			<td><b>E-mail</b></td>
+      			<td><input type="text" name="txtEmail" class="txtbox"></td>
+		</tr>
+		<tr>
+			<td><b>Telephone</b></td>
+      			<td><input type="text" name="txtPhone" class="txtbox"></td>
+		</tr>
+		</table><br>
+	</td></tr>
+	<tr><td>Please select any services you are interested in having us contact you with more information about.</td></tr>
+	<tr><td colspan="2" style="padding-left:25px;">
+		<br><input type="checkbox" CHECKED name="chkService" value="Business Complexity Rationalization">&nbsp;&nbsp;Business Complexity Rationalization
+		<br><input type="checkbox" name="chkService" value="Supply Chain Performance Optimization">&nbsp;&nbsp;Supply Chain Performance Optimization
+		<br><input type="checkbox" name="chkService" value="Global Sourcing">&nbsp;&nbsp;Global Sourcing
+	</td></tr>
+	<tr><td colspan="2" style="padding-left:25px;">
+		<br><input type="submit" value="Proceed to Download" class="button">
+		&nbsp;&nbsp;<input type="reset" value="Clear Form" class="button">
+	</td></tr>
+	</form>
+     <!--  <tr>
+        <td valign="top"> <b class="bluetxt"><br>You may now download our:
+            </b>
+          <ul type="disc" >
+            <li><a href="../download/SUMPURA - business complexity rationalization.pdf" target="_blank">Complexity paper</a> </li>
+            <li><a href="../download/SOURCE GLOBAL - Global Sourcing overview.pdf" target="_blank">Global sourcing paper</a> </li>
+            <li><a href="../download/SUMPURA - Supply Chain Optimization.pdf" target="_blank">Supply chain optimization paper </a> </li>
+          </ul>
+          (To save the file to your computer, right click this  link and click &quot;Save Target As...&quot;) </td>
+      </tr>	
+      <tr><td height="59"></td></tr> -->
+    </table>
+    <br>	</td>
+</tr>
+<tR><td colspan="3"><img src="../lessons_inforesources/images/spacer.gif" height="1" alt=""></td></tR>
+<!-- bottom -->
+<tr><td colspan="3"><script language="javascript">fnBottom();</script></td></tr>
+</table>
+</body>
+</html>

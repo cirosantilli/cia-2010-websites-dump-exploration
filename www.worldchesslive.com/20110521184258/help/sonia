@@ -1,0 +1,326 @@
+
+
+<head>
+<style type="text/css">
+		.main_button{
+			display: inline;
+			white-space: nowrap;
+		}
+		.main_button button{
+			padding: 2px 10px;
+			width: auto;
+			overflow: visible;
+			background-color:#e5e5e5;
+			border:1px solid #999;
+			border-top:1px solid #ccc;
+			border-left:1px solid #ccc;
+		}
+		
+		.main_button .text{
+			font-size: 160%;
+			font-weight: bold;
+		}
+		
+		.main_button a{
+			text-decoration: none;
+		}
+	</style>
+
+</head>
+
+
+		<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html> <head>
+<meta NAME="description" CONTENT="The World Chess Live, where beginners to grandmasters play online. Serious chess. Serious fun!">
+<meta NAME="Keywords" CONTENT="chess, WCL, WCN, World Chess Live, Chess Live, USCF, World Chess Network, World Chess Network, ICC, free chess, free online chess, online chess, International Chess Club, international chessclub, download, master, Internet, blitz, ajedrez, schach, play chess, free, java, tournament, chess games, games, software, net, Fischer, Kasparov, club, chessclub, chess master, Grandmaster, chessmaster, Blitzin, computer, fun, learn, GM, bughouse, Anand, Polgar, Kramnik, Karpov, Leko, Svidler, Bobby, FIDE, USCF, online, correspondence chess, strategy, chess training, chess club, kriegspiel, Linares, international, simultaneous exhibition, simul, checkmate, game, play, Blitzen, BlitzIn, Dasher, chess rules, chess set, instant chess">
+<meta NAME="Robots" CONTENT="All">
+<meta name="robots" content="index,follow">
+<meta name="revisit-after" content="1days">
+
+<TITLE>Sonia interface for World Chess Live</TITLE>
+
+
+
+<STYLE TYPE="text/css"> 
+<!--
+
+/* Main heading on page */
+.pg_title, h1 {
+color: #0168B3;
+font-size: large;
+font-weight: bold;
+font-family: Arial, Helvetica, Verdana, sans-serif;}
+
+/* Sub-headings */
+.sub_title, h2 {
+color: #0168B3;
+font-size: medium;
+font-weight: bold;
+font-family: Arial, Helvetica, Verdana, sans-serif;}
+h3{
+color: #0168B3;
+font-size: small;
+font-weight: bold;
+font-family: Arial, Helvetica, Verdana, sans-serif;}
+
+/* For the News Title links */
+tt,pre {
+font-size: small; 
+font-weight: normal;
+font-family: "Courier New", Courier, Monaco, monospaced;}
+
+td { /* text on main page */
+color: #000000;
+font-size: small;
+font-weight: normal;
+font-family: Arial, Helvetica, Verdana, sans-serif;}
+
+td.smaller { /* text in events listing */
+color: #000000;
+font-size: '9pt';
+font-weight: normal;
+font-family: Arial, Helvetica, Verdana, sans-serif;}
+
+/* ### used?? */
+.title {
+color: #ffffff;
+font-size: large;
+font-weight: bold;
+font-family: Arial, Helvetica, Verdana, sans-serif;}
+a.title:link, a.title:active, a.title:visited, a.title.hover {
+font-size: large;
+color: #FFFFFF;
+text-decoration: none;
+font-family: Arial, Helvetica, Verdana, sans-serif;}
+body.content {
+font-size: large;
+color: #999999;
+background-color: #5BA0D5;
+margin:0;
+padding:0;
+font-weight: normal;
+font-family: Arial, Helvetica, Verdana, sans-serif;}
+-->
+</STYLE>
+
+
+<link rel="stylesheet" href="/common/style1.css" type="text/css" media="screen">
+</head>
+
+
+<body bgcolor="#FFFFFF">
+<!-- marginwidth="0" marginheight="0" leftmargin="0" topmargin="0"-->
+
+<map name="menumap">
+<!-- HOME -->     <area alt="HOME"                     target="_top" shape="rect" coords="86,5,185,25" href="/">
+<!-- SIGN UP --> <area alt="SIGN UP"                  target="_top" shape="rect" coords="185,5,284,25" href="/register/">
+<!-- HELP -->     <area alt="HELP"                     target="_top" shape="rect" coords="284,5,383,25" href="/helpcenter/">
+<!-- ACTIVITES --> <area alt="MEMBERS &amp; ACTIVITIES" target="_top" shape="rect" coords="383,5,482,25" href="/activities/">
+<!-- NEWS -->     <area alt="CHESS.FM"                 target="_top" shape="rect" coords="482,5,581,25" href="/chessfm/">
+<!-- RESOURCES <area alt="RESOURCES"                target="_top" shape="rect" coords="581,5,680,25" href="/resources/"> -->
+<!-- STORE -->    <area alt="STORE"                    target="_top" shape="rect" coords="680,5,780,25" href="/store/">
+</map>
+<div align="center">
+
+<table width="100%" border=0 cellpadding="0" cellspacing="0" align="center">
+
+<!-- MENU HEADER IN A ROW -->
+<tr>
+	<td valign="top" bgcolor="#D0DDF0">
+		<IMG SRC="/images/wcl_nav.jpg" USEMAP="#menumap" HEIGHT="108" WIDTH="781" BORDER="0" ALT="menu">
+	</td>
+</tr>
+<tr>
+	<td>
+		<table width="100%" border="0" cellpadding="0" cellspacing="0">
+			<tr>
+   				<td colspan=3>
+   					<img src="/images/spacer.gif" alt="" width="30" height="15" border=0>
+				</td>
+</tr>
+
+<!-- END OF HEADER SECTION -->
+<!-- START OF left SECTION -->
+<tr>
+<td width="130" valign="top">
+<center>
+<!-- don't show for WCL -->
+
+<table width="130" border="0" style="table-layout: fixed;">
+  <tr>
+    <td>
+<table class='navbg' width='100%' border='0' cellpadding='0'><tr class='navheadinglink' onMouseOver="this.className='navheadinglinkover'" onMouseOut="this.className='navheadinglink'" onclick="location.href='https://www.worldchesslive.com/register/register.html'"><td><center><b class='navheading'>JOIN WCL</b></center></td></tr><tr height='10'><td>&nbsp;<a href="https://www.worldchesslive.com/register/register.html" class='nav'>Sign Up</a></td></tr><tr height='10'><td>&nbsp;<a href="/helpcenter/dasher.html" class='nav'>Guided Tour (Dasher)</a></td></tr><tr height='10'><td>&nbsp;<a href="/trywcl/pricing.html" class='nav'>Pricing Plans</a></td></tr><tr height='10'><td> </td></tr><tr class='navheadinglink' onMouseOver="this.className='navheadinglinkover'" onMouseOut="this.className='navheadinglink'" onclick="location.href='/#software'"><td><center><b class='navheading'>ENTER WCL</b></center></td></tr><tr height='10'><td>&nbsp;<a href="/#software" class='nav'>Software Overview</a></td></tr><tr height='10'><td>&nbsp;<a href="/dasher/" class='nav'>Dasher for Windows</a></td></tr><tr height='10'><td>&nbsp;<a href="/help/sonia" class='nav'>Sonia for Mac & Linux</a></td></tr><tr height='10'><td>&nbsp;<a href="/sonia/" class='nav'>Run in Browser (Sonia)</a></td></tr><tr height='10'><td>&nbsp;<a href="/helpcenter/#Help-Videos" class='nav'>Video Tutorials</a></td></tr><tr height='10'><td> </td></tr><tr class='navheadinglink' onMouseOver="this.className='navheadinglinkover'" onMouseOut="this.className='navheadinglink'" onclick="location.href='http://www.worldchesslive.com/account'"><td><center><b class='navheading'>MEMBERS ONLY</b></center></td></tr><tr height='10'><td>&nbsp;<a href="http://www.worldchesslive.com/account" class='nav'>My Account</a></td></tr><tr height='10'><td>&nbsp;<a href="http://www.worldchesslive.com/renew" class='nav'>Renew</a></td></tr><tr height='10'><td> </td></tr><tr class='navheadinglink' onMouseOver="this.className='navheadinglinkover'" onMouseOut="this.className='navheadinglink'" onclick="location.href='/activities/'"><td><center><b class='navheading'>ACTIVITIES</b></center></td></tr><tr height='10'><td>&nbsp;<a href="/activities/events.html" class='nav'>Weekly Schedule</a></td></tr><tr height='10'><td>&nbsp;<a href="/activities/CAM.html" class='nav'>Crowns and More</a></td></tr><tr height='10'><td>&nbsp;<a href="/activities/newsletters.html" class='nav'>Newsletters</a></td></tr><tr height='10'><td>&nbsp;<a href="/chessfm/index.html#report2" class='nav'>Chess.FM Reporting</a></td></tr><tr height='10'><td>&nbsp;<a href="/uscf/#WCL-Videos" class='nav'>WCL Videos</a></td></tr><tr height='10'><td> </td></tr><tr class='navheadinglink' onMouseOver="this.className='navheadinglinkover'" onMouseOut="this.className='navheadinglink'" onclick="location.href='/uscf/'"><td><center><b class='navheading'>USCF MEMBERS</b></center></td></tr><tr height='10'><td>&nbsp;<a href="/uscf/" class='nav'>Member Information</a></td></tr><tr height='10'><td>&nbsp;<a href="/uscf/QuickRated11/" class='nav'>2011 USCF quick rated</a></td></tr><tr height='10'><td>&nbsp;<a href="/uscf/QRPrzsWCL.htm" class='nav'>2011 Quick Rating Standings</a></td></tr><tr height='10'><td>&nbsp;<a href="/uscf/GrandPrix10/QRPrzsWCL.htm" class='nav'>Grand Prix 2010</a></td></tr><tr height='10'><td>&nbsp;<a href="/uscf/GrandPrix09/Standings.html" class='nav'>Grand Prix 2009</a></td></tr><tr height='10'><td>&nbsp;<a href="/uscf/GrandPrix08/Standings.html" class='nav'>Grand Prix 2008</a></td></tr></table>    </td>
+  </tr>
+</table>
+</center>
+
+<hr class="nav">
+<!-- Left Panel -->
+</td>
+   <td background="/images/pg_dev.gif" width="1" height="100%"
+      ><img src="/images/spacer.gif" alt="" width="1" height="100%" border=0
+   ></td>
+
+<!-- END OF left SECTION -->
+		<td height="100%" width=625 align="center" valign="top">
+			<table width="100%" border="0" cellpadding="6" cellspacing="0">
+		<tr>
+		<td valign="top">
+
+<!-- END OF begin SECTION: start content -->
+<h1>Sonia interface for World Chess Live</h1>
+<hr class="main">
+
+<div style="text-align: justify;">
+
+	<table style="float:right; margin: 0px 12px">
+		<tr><td><a href="http://www.worldchesslive.com/helpcenter/General/images/sonia.png"><img src="http://www.worldchesslive.com/helpcenter/General/images/sonia_thumbnail.png" alt="Sonia screenshot" style="border:0px;"/></a></td>
+	  </tr>
+		<tr><td align="center" style="font-size: smaller">Sonia screenshot. Click to enlarge</td></tr>
+	</table>
+	
+    <p>Sonia is a World Chess Live interface offered for members who are not
+    able to run our full-featured Microsoft Windows interface, Dasher, either
+    because they require <a href="http://www.worldchesslive.com/sonia/dl/sonia-1.0.1-macosx.dmg">Mac OS X</a>
+    or <a href="http://www.worldchesslive.com/sonia/dl/sonia-1.0.1-unix.tar.gz">Linux</a>
+    software or because they are running from a school, office, or public
+    computer that does not allow software downloads.&nbsp; Sonia puts
+	ease-of-use ahead of advanced functionality and is therefore ideally suited
+	for a more casual or beginning player. Even if you have been a member for awhile, however, you may find that Sonia fulfills most, or even all
+    of your
+	WCL needs, in a convenient and friendly manner. Sonia will also run under <a href="http://www.worldchesslive.com/sonia/dl/sonia-1.0.1-windows.exe">Windows</a>
+    for those who prefer it to Dasher or who want to be able to use the same
+    interface everywhere.</p>
+	
+	<p>Sonia comes in two flavors&mdash;applet and standalone. The applet flavor
+	allows you to play chess right from within your browser, without the hassle
+	of installing software on your computer. Because it stores all your settings
+	on our server, you can use the applet from any computer without having to
+	reconfigure Sonia every time. Applets have some limitations, however,
+	such as being unable to access your hard disk or your system clipboard, so
+	some functionality may be limited, or unavailable altogether.</p>
+	
+	<p>The standalone version is like any other application&mdash;you download,
+	install and run it. The advantages in this option are faster start-up times
+	(the applet version may take a while to start), reliability (the standalone
+	version does not shut down if your browser crashes) and better integration
+	with your desktop environment.</p>
+	
+	<p>If this is your first time using Sonia, we recommend watching the
+	Sonia tutorial below first. The tutorial is a movie/screencast of Sonia's
+	author, Alexander Maryanovsky, using Sonia on a Mac while explaining every feature in
+	detail. Below you will find buttons to watch the Sonia tutorial, download
+	the standalone version or run the applet.</p>
+	
+	<div style="clear: both; padding-top: 20px">
+		<table style="margin: 0px auto; border: 4px green dashed;"><tr><td><div style="padding: 20px;">
+			<table style="text-align: center; font-size: 150%;">
+				<tr><td align="center" colspan="3">
+					<script type="text/javascript">
+						//<![CDATA[
+							function showSoniaTutorial(){
+								document.getElementById("tutorialButton").innerHTML = 
+									'<object classid="clsid:02BF25D5-8C17-4B23-BC80-D3488ABDDC6B"' +
+									'	codebase="http://www.apple.com/qtactivex/qtplugin.cab"' +
+									'	width="512" height="400">' +
+		 							'	<param name="src" value="/bits/video/SoniaTutorial.mov"/>' +
+		 							'	<embed' +
+		 							'		src="/bits/video/SoniaTutorial.mov"' +
+		 							'		width="512" height="400"' +
+									'		type="video/quicktime"' +
+									'		pluginspage="http://www.apple.com/quicktime/download/"/>' +
+		 							'</object>';
+		 					}
+		 				//]]>
+					</script>
+					<div class="main_button" id="tutorialButton">
+						<a href="/bits/video/SoniaTutorial.mov">
+							<button class="main_button" onClick="showSoniaTutorial(); return false;">
+								<span class="text">Watch Sonia Tutorial</span>
+							</button>
+						</a>
+					</div>
+				</td></tr>
+				<tr><td colspan="3">then</td></tr>
+				<tr><td colspan="3">download Sonia for</td></tr>
+				<tr>
+					<td>
+						<div class="main_button">
+                            <a href="http://www.worldchesslive.com/sonia/dl/sonia-1.0.1-macosx.dmg">
+								<button class="main_button" onClick="window.location='http://www.worldchesslive.com/sonia/dl/sonia-1.0.1-macosx.dmg'"><span class="text">Mac OS X</span>
+								</button></a>
+						</div>
+						<div class="main_button">
+								<a href="http://www.worldchesslive.com/sonia/dl/sonia-1.0.1-unix.tar.gz">
+								<button class="main_button" onClick="window.location='http://www.worldchesslive.com/sonia/dl/sonia-1.0.1-unix.tar.gz'">
+									<span class="text">Linux</span>
+							</button>
+                            </a>
+						</div>
+						<div class="main_button">
+							<a href="http://www.worldchesslive.com/sonia/dl/sonia-1.0.1-windows.exe">
+								<button onClick="window.location='http://www.worldchesslive.com/sonia/dl/sonia-1.0.1-windows.exe'"><span class="text">Windows</span>
+								</button></a>
+						</div>
+					</td>
+				</tr>
+				<tr><td colspan="3">or</td></tr>
+				<tr><td colspan="3">
+					<div class="main_button">
+						<a href="http://www.worldchesslive.com/sonia">
+							<button class="main_button" onClick="window.location='http://www.worldchesslive.com/sonia'">
+								<span class="text">Launch Sonia Applet</span>
+							</button>
+						</a>
+					</div>
+				</td></tr>
+				<tr><td colspan="3">in your browser</td></tr>
+			</table>
+		</div></td></tr></table>
+	</div>
+	
+</div>
+
+   </table>
+   </td>
+   <td background="/images/pg_dev.gif" width="1" height="100%"
+      ><img src="/images/spacer.gif" alt="" width="1" height="100%" border=0
+   ></td>
+   <td>&nbsp;</td>
+
+	<!-- START OF footer SECTION: end content -->
+	<tr>
+		<td colspan="5"><img src="/images/spacer.gif" alt="" width="30" height="15"></td>
+	</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- start footer -->
+<table width="100%" cellpadding="0" cellspacing="0">
+<tr>
+	<td colspan="2" bgcolor="#F0EECA"><img src="/images/index_27.gif" alt="" width="100%" height="7"></td>
+</tr>
+<tr>
+  <td width="54" rowspan="2" valign="middle" bgcolor="#F0EECA">
+    <p align="center"><font size="2" color="#000000"><img src="/images/main/corporatelogo_chessball.gif" alt="logo" width="37" height="36" alt="ICC logo" HSPACE="1" VSPACE="1" BORDER="0"></font></p></td>
+  <td align="center" valign="top" bgcolor="#F0EECA"><font size="2" color="#000000"><A HREF="/trywcl/about.html">About Us</a> | <a href="/trywcl/contact.html">Contact Us</a> | <a href="/trywcl/privacy.html">Privacy Policy</a> | <a href="/trywcl/agreement.html">Terms
+    of Service</a></font></td>
+  </tr>
+<tr>
+  <td align="left" valign="middle" bgcolor="#F0EECA"><font size="1">&copy; Copyright 2007-2010 <A href="http://www.worldchesslive.com/trywcl/about.html">Internet&nbsp;Chess&nbsp;Club, Inc.</A> All Rights Reserved.<BR>
+<A href="http://www.worldchesslive.com/">World Chess Live</A>, World Chess Network, and Chess Live are trademarks of Internet&nbsp;Chess&nbsp;Club, Inc.</font></td>
+  </tr>
+<tr>
+	<td colspan="2" bgcolor="#F0EECA"><img src="/images/index_27.gif" alt="" width="100%" height="1"></td>
+</tr>
+</table>
+
+</DIV>
+
+
+</body>
+</html>
+
+

@@ -1,0 +1,200 @@
+var $jq= jQuery.noConflict();
+var backupPage= 1;
+var defCommentsPerPage= 10;
+$jq(document).ready(function($) {
+	/* Comment Sort */
+	if($jq('#comment-sorter').length>0) {
+		$jq('#comment-sorter').change(function(event) {
+			//alert('Comment sorter');
+			CS_commentSorter(false);
+			event.preventDefault();
+			return false;
+		});
+	}
+	
+	/* Comment Page-Sort */
+	if($jq('#comment-page-sorter').length>0) {
+		$jq('#comment-page-sorter').change(function(event) {
+			CS_commentPageSorter(this);
+			event.preventDefault();
+			return false;
+		});
+	}
+	
+	/* Functionality to change comment page being viewed by page-numbered nav bar */
+	if($jq('#div#comment-list').length>0) {
+		$jq('div#comment-list').on('click', 'a.page-numbers', function(event) {
+			CS_commentPageClicker(this);
+			event.preventDefault();
+		});
+	}
+	
+	/* Scroll comments list into view */
+});
+
+function CS_commentSorter(click) {
+	//alert('within sort');
+	var postNumber= $jq('body.single').attr('id');
+	postNumber= postNumber.split('-');
+	postNumber= postNumber[postNumber.length - 1];
+	
+	var sortBy= $jq('#comment-sorter').val();
+	var pageNumber= parseInt($jq('.page-numbers').not('#jump-next').last().text());
+	if($jq('#comment-page-sorter').length>0) {
+		var commentsPerPage= $jq('#comment-page-sorter').val();
+		if(commentsPerPage=='default') commentsPerPage= defCommentsPerPage;
+	} else var commentsPerPage= defCommentsPerPage;
+	$jq('#comment-sort-wait').removeClass('hide');
+	if(pageNumber=='') {
+		pageNumber= backupPage;
+		if(pageNumber=='') {
+			pageNumber= 1;
+		}
+	} else {
+		backupPage= pageNumber;
+	}
+		
+	var myTheme= 'reply_comment';
+
+	var queryString= 'thepost=' + postNumber + '&howsort=' + sortBy + '&pageper=' + commentsPerPage + '&theme=' + myTheme;
+	$jq.post(ccsVars.ccsFile, queryString, function(data) {
+		$jq('#replacement-box').html(data);
+		$jq('#comment-sort-wait').addClass('hide');
+	});
+	CS_commentPageNavBar(1, pageNumber); // Update page navigation bar
+}
+
+function CS_commentPageSorter(element) {
+	if($jq('#comment-page-sorter').length>0) {
+		var commentsPerPage= $jq('#comment-page-sorter').val();
+		if(commentsPerPage=='default') commentsPerPage= defCommentsPerPage;
+	} else var commentsPerPage= defCommentsPerPage;
+	$jq('.comment-page').addClass('old-comment-page').removeClass('comment-page').attr("id", "");
+	$jq('#replacement-box').append('<div class="comment-page" id="comment-page-1"></div>');
+	var pageNumber= 1;
+	$jq('.comment').not('.most-helpful').each(function(index) {
+		if((index%commentsPerPage==0)&&(index!=0)) {
+			pageNumber++;
+			$jq('#replacement-box').append('<div class="comment-page hide" id="comment-page-' + pageNumber + '"></div>');
+		}
+		var mover= $jq(this).detach();
+		mover.appendTo('#comment-page-' + pageNumber);
+	});
+	$jq('.old-comment-page').remove();
+	CS_commentPageNavBar(1, pageNumber); // Update page navigation bar
+	var comJump= document.getElementById('comments');
+	comJump.scrollIntoView(true);
+}
+
+function CS_commentPageClicker(element) {
+	var currentPageId= parseInt($jq('span.page-numbers').html());
+	if($jq(element).hasClass('jump')) {
+		var grabId= $jq(element).attr("id");
+		if(grabId=='jump-next') {
+			newPageId= (currentPageId + 1);
+		} else {
+			newPageId= (currentPageId - 1);
+		}
+	} else {
+		temp= $jq(element).html();
+		if($jq.isNumeric(temp)) {
+			newPageId= temp;
+		} else {
+			temp= temp.split('-');
+			newPageId= parseInt(temp[0]);
+		}
+	}
+	$jq('#comment-page-' + currentPageId).addClass('hide');
+	$jq('#comment-page-' + newPageId).removeClass('hide');
+	temp= $jq('.page-numbers').not('.jump').last().html();
+	if($jq.isNumeric(temp)) {
+		totalPages= temp;
+	} else {
+		temp= temp.split('-');
+		totalPages= parseInt(temp[1]);
+	}
+	//alert('Moving from page ' + currentPageId + ' to page ' + newPageId + ' with totalPages= ' + totalPages);
+	CS_commentPageNavBar(newPageId, totalPages); // Update page navigation bar
+}
+	
+/* Populates page-navigation bar for comments section */
+function CS_commentPageNavBar(newPageId, totalCommentPages) {
+	var current= parseInt(newPageId);
+	var navBlock= 10;
+	var currentNavBlock= Math.ceil(current/navBlock);
+	if($jq('#comment-page-sorter').length>0) {
+		var commentsPerPage= $jq('#comment-page-sorter').val();
+		if(commentsPerPage=='default') commentsPerPage= defCommentsPerPage;
+	} else var commentsPerPage= defCommentsPerPage;
+	if($jq('#total-comments').length>0) {
+		var totComments= parseInt($jq('#total-comments').html());
+	} else {
+		var totComments= parseInt($jq('#review-count span').html());
+	}
+	//alert('1-' + current + '--2-' + navBlock + '--3-' + currentNavBlock + '--4-' + commentsPerPage + '--5-' + totComments);
+	var newPageNavStrip= '';
+	if(totalCommentPages>1) {
+		var urltemp= document.URL;
+		var urlA= urltemp.split('?');
+		if(urlA[1]!=null) var getValues= urlA[1];
+		else var getValues= '';
+		var urlB= urlA[0].split('page/');
+		var url= urlB[0];
+		var maxPages= Math.ceil(totComments/commentsPerPage);
+		var maxNavBlocks= Math.ceil(totalCommentPages/navBlock);
+		var printPages= 0;
+		var pageNumber= 0;
+		if(current!=1) newPageNavStrip+= '<a class="jump page-numbers" id="jump-prev" href="' + url + 'page/' + (current - 1) + '/' + getValues + '"></a>';
+		for(var i=1;i<=maxNavBlocks;i++) {
+			if(i==currentNavBlock) {
+				if(i==maxNavBlocks) {
+					printPages= maxPages - navBlock*(i - 1);
+				} else {
+					printPages= navBlock;
+				} 
+				for(var j=1;j<=printPages;j++) {
+					pageNumber= (navBlock*(i - 1) + j);
+					if(pageNumber==current) {
+						newPageNavStrip+= '<span class="page-numbers">' + current + '</span>';
+					} else {
+						newPageNavStrip+= '<a href="' + url;
+						if(!((j==1)&&(i==1))) newPageNavStrip+= 'page/' + pageNumber + '/';
+						newPageNavStrip+= getValues + '" class="page-numbers">' + pageNumber + '</a>';
+					}
+				}
+			} else {
+				newPageNavStrip+= '<a href="' + url;
+				firstPage= (navBlock*(i - 1) + 1);
+				if(i!=1) newPageNavStrip+= 'page/' + firstPage + '/';
+				newPageNavStrip+= getValues + '" class="page-numbers">' + firstPage;
+				lastPage= navBlock*i;
+				if(firstPage<maxPages) {
+					if(lastPage<=maxPages) {
+						newPageNavStrip+= '-' + (lastPage);
+					} else {
+						newPageNavStrip+= '-' + (maxPages);
+					}
+				}
+				newPageNavStrip+= '</a>';
+			}
+		}
+		if(current!=maxPages) newPageNavStrip+= '<a class="jump page-numbers" id="jump-next" href="' + url + 'page/' + (current + 1) + '/' + getValues + '"></a>';
+		$jq('div.page-nav-strip').html(newPageNavStrip);
+	} else {
+		newPageNavStrip+= '<span class="page-numbers bold current hide" id="cpage-1">1</span> ';
+		$jq('div.page-nav-strip').html(newPageNavStrip);
+	}
+	if($jq('p#article-range').length>0) {
+		if(commentsPerPage==1) {
+			$jq('p#article-range').html('Comment ' + current + ' of ' + totComments);
+		} else {
+			var lowCommentId= commentsPerPage*(current - 1) + 1;
+			var highCommentId= commentsPerPage*current;
+			if(highCommentId>totComments) highCommentId= totComments;
+			$jq('p#article-range').html('<span class="bold">' + lowCommentId + '-' + highCommentId + '</span> of ' + totComments + ' Comments');
+		}
+	}
+	/* Scroll comments box into view after change */
+	var comJump= document.getElementById('comment-list');
+	comJump.scrollIntoView(true);
+}

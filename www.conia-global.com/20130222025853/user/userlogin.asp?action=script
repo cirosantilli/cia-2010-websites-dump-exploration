@@ -1,0 +1,7 @@
+function CheckForm(){
+				if (document.myform.username.value==''){alert('请输入用户名!');document.myform.username.focus();return false;}
+				if (document.myform.password.value==''){alert('请输入登录密码!');document.myform.password.focus();return false; }
+				 
+				 return true;}
+				 function toQzoneLogin(){location.href="http://conia-global.com/api/qq/redirect_to_login.asp";}
+			document.write('<form name="myform" id="myform" method="POST" action="http://conia-global.com/user/checkuserlogin.asp">用户名 <input type="text" tabindex="1" maxlength="30" name="username" id="username" size="8" class="textbox"/>&nbsp;密码 <input tabindex="2" style="FONT-FAMILY: verdana;" type="password" maxlength="30" name="password" size="8" id="password" class="textbox"/>&nbsp;');document.write('&nbsp;<input align="absmiddle" type="image" src="http://conia-global.com/images/login.gif" onclick="return(CheckForm())"  class="lgbtn"/>&nbsp;<a href="http://conia-global.com/index.asp?do=reg" target="_self">注册</a>&nbsp;');document.write('</form>');

@@ -1,0 +1,201 @@
+html, body{ 
+ margin: 0px; 
+ padding: 0px; 
+ text-align:center;
+ font-size:12px;
+ font-family:Arial; 
+} 
+ 
+#pagewidth{ 
+ width:792px; 
+ text-align:left;  
+margin-left:auto; 
+ margin-right:auto;  
+} 
+ 
+#header{
+ position:relative;
+ width:100%;
+} 
+ 
+#maincol{background-color: #E6C986;  
+ float: right; 
+ display:inline; 
+ position: relative; 
+ 
+ }
+ 
+#footer{
+ clear:both;
+ margin-top:15px;
+ } 
+
+ 
+.clearfix:after {
+ content: "."; 
+ display: block; 
+height: 0; 
+ clear: both; 
+ visibility: hidden;
+ }
+ 
+.clearfix{display: inline-block;}
+
+/* Hides from IE-mac \*/
+* html .clearfix{height: 1%;}
+.clearfix{display: block;}
+/* End hide from IE-mac */  
+
+
+ 
+ /*printer styles*/ 
+ @media print{ 
+
+/*hide the right column when printing*/ 
+#rightcol{display:none;} 
+#twocols, #maincol{width:100%; float:none;}
+
+#main{ border:thick #cecece dashed; border-collapse:collapse; border-top:#666666}
+}
+
+.losttext{ position:relative; bottom:0px; padding-top:10px; text-align:right; padding-right:24px}
+
+a:link{color:#035eb1; font-size:13px; font-weight:normal; text-decoration:none; text-align:left; font-family:Tahoma}
+a:visited{color:#035eb1; font-size:13px; font-weight:normal; text-decoration:none; text-align:left; font-family:Tahoma}
+a:hover{color:#2ca800; font-size:13px; font-weight:normal; text-decoration:none; text-align:left; font-family:Tahoma}
+
+/* navigation*/
+a.navigation:link{color:#000000; text-align:center; font-family:Arial; font-size:22px; text-decoration:none}
+a.navigation:visited{color:#000000; text-align:center; font-family:Arial; font-size:22px; text-decoration:none}
+a.navigation:hover{color:#2ca800; text-align:center; font-family:Arial; font-size:22px; text-decoration:none}
+
+/* right menu*/
+a.learn:link{color:#035eb1; font-size:11px; font-weight:normal; text-decoration:none; text-align:left; font-family:Tahoma}
+a.learn:visited{color:#035eb1; font-size:11px; font-weight:normal; text-decoration:none; text-align:left; font-family:Tahoma}
+a.learn:hover{color:#2ca800; font-size:11px; font-weight:normal; text-decoration:none; text-align:left; font-family:Tahoma}
+
+a.thickbox:link{color:#035eb1; font-size:11px; font-weight:normal; text-decoration:none; text-align:left; font-family:Tahoma}
+a.thickbox:visited{color:#035eb1; font-size:11px; font-weight:normal; text-decoration:none; text-align:left; font-family:Tahoma}
+a.thickbox:hover{color:#035eb1; font-size:11px; font-weight:normal; text-decoration:none; text-align:left; font-family:Tahoma}
+
+a.demo:link{color:#035eb1; font-size:11px; font-weight:bold; text-decoration:none; text-align:left; padding-left:10px; font-family:Tahoma}
+a.demo:visited{color:#035eb1; font-size:11px; font-weight:bold; text-decoration:none; text-align:left; padding-left:10px; font-family:Tahoma}
+a.demo:hover{color:#2ca800; font-size:11px; font-weight:bold; text-decoration:none; text-align:left; padding-left:10px; font-family:Tahoma}
+
+.rightext{color:#FFFFFF; font-size:12px; font-family:Arial, Helvetica, sans-serif; font-weight:bold; padding-left:10px; padding-top:10px; padding-right:10px; text-align:left}
+.textr{
+font-family:Tahoma;
+font-size:11px;
+padding:10px; text-align:left;
+}
+
+/* footer teks */
+.footerlink{color:#FFFFFF; font-size:10px; font-weight:bold; text-decoration:none; text-align:right; padding-top:7px}
+a.footerlink:link{color:#FFFFFF; font-size:10px; font-weight:bold; text-decoration:none; text-align:right}
+a.footerlink:visited{color:#FFFFFF; font-size:10px; font-weight:bold; text-decoration:none; text-align:right}
+a.footerlink:hover{color:#2ca800; font-size:10px; font-weight:bold; text-decoration:none; text-align:right}
+.addressfooter{color:#FFFFFF; font-size:10px; font-weight:normal; text-decoration:none; text-align:right}
+
+/* cust login */
+#custlogin{
+font-family:Arial;
+font-size:11px;
+color:#FFFFFF
+}
+.txtboxlogin{
+font-family:Arial;
+font-size:10px;
+color:#000000;
+}
+.txtboxlogin1{
+font-family:Arial;
+font-size:10px;
+color:#ffffff;
+}
+a.lost:link{color:#000000; font-size:10px; font-weight:normal; text-decoration:none; text-align:right}
+a.lost:visited{color:#000000; font-size:10px; font-weight:normal; text-decoration:none; text-align:right}
+a.lost:hover{color:#2ca800; font-size:10px; font-weight:normal; text-decoration:none; text-align:right}
+
+/* domain whois */
+#domain_whois {
+	color:#00ffff;
+}
+#domain_whois h1 {
+	color:#c4dae7;
+	font-size:14px;padding-left:35px; padding-top:50px;
+	margin:0px;
+}
+#domain_sld {
+	color:#333333;
+	width:100px;
+	font-size:11px;
+}
+#select_tld {
+    width:50px;
+	color:#333333;
+	font-size:11px;
+border-top-width : 1px;
+border-right-width : 1px;
+border-bottom-width : 1px;
+border-left-width : 1px;
+border-style:solid;
+}
+#foo {
+	color:#AAAAAA;
+	font-size:11px;
+}
+.button_do {
+	color:#333333;
+	font-size:11px;
+
+}
+.domain_available {
+	color:#85ff85;
+}
+.domain_unavailable {
+	color:#ff8686;
+}
+.domainhead {
+	font-family: Arial;
+	font-size: 20px;
+	font-weight: bold;
+	color: #66ff00;
+	padding-top:12px;
+	padding-left:0px;
+}
+.textbluedomain {
+	font-family: Arial;
+	font-size: 12px;
+	font-weight: bold;
+	color: #306692;
+	padding-top:12px;
+	padding-left:17px;
+}
+.textdomain{
+font-family:Arial;
+font-size:12px;
+color:#FFFFFF;
+}
+
+.tabfeature a {background-color:#000000; font-size:16px; font-weight:bold; text-align:center}
+.tabfeature a:hover {background-color:#ffea00; font-size:16px; font-weight:bold; text-align:center}
+
+input, textarea, select {
+
+border-top-width : 1px;
+border-right-width : 1px;
+border-bottom-width : 1px;
+border-left-width : 1px;
+border-style:solid;
+}
+
+.copy{text-align:center; font-size:10px; font-family:Arial; color:#124181;}
+
+/* right bar */
+.rightlayout{position:relative; float:right; width:222px; padding-top:4px}
+.rightsite{background:url(../images/site.gif) top no-repeat; display:block; position:relative; float:none}
+.rightimage{margin-top:14px; padding-bottom:10px; text-align:center}
+
+.box{width:781px; margin-left:6px; padding-top:7px}
+
+.boxcontent{background:url(../images/body_content.gif) repeat-y top scroll; width:781px; background-color:#FFFFFF}

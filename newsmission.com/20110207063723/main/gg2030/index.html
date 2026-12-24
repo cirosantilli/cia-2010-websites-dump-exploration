@@ -1,0 +1,526 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<meta http-equiv=Content-Type content="text/html;charset=utf-8">
+<meta http-equiv=Cache-Control content=No-Cache>
+<meta http-equiv=Pragma	content=No-Cache>
+<link href="http://newsmission.com/site/0/css/nm.css" rel="stylesheet" type="text/css">
+<html>
+<head>
+<SCRIPT language="javascript" src='/js/prototype.js'></SCRIPT>
+<SCRIPT language="javascript" src='/js/effects.js'></SCRIPT>
+<SCRIPT language="javascript" src='/js/controls.js'></SCRIPT>
+<SCRIPT language="javascript" src='/js/sajax.js'></SCRIPT>
+<title>환영합니다. 뉴스미션 입니다.</title>
+<script>
+var param={};
+function partialFace(id,cl,cb){
+	param.id=id;param.cl=cl;param.cb=cb;
+	sajax.update('F'+id,'/site/partial.php',param);
+	self.focus();
+}
+function sf(){
+	sajax.request('/user/touch.php',{'ref':document.referrer});
+	for(face in tabfaces){switchontab(face);}
+	}
+</script>
+<style>
+</style>
+</head>
+<body onload="sf();" style="margin:0px; padding:0 ">
+	<div style='height:27px'><span id='hp' style="behavior:url(#default#homepage);display:none;"></span>
+<table width=970 height="27" border=0  align="center" cellpadding=0 cellspacing=0> 
+<form id='srchfrm' name=srchfrm method='get' action='/main/search/'>
+ <tr> 
+  <td width=400 valign="baseline" background="/site/0/img/topbg.gif"><img src="/site/0/img/logo2.gif" width="259"></td> 
+  <td background="/site/0/img/topbg2.gif">
+ <table border=0 cellpadding=0  cellspacing=0 width=100%> 
+    <tr> 
+     <td><img src="/site/0/img/top1.gif" width="66" height="27"></td>
+     <td width="95" align="right"><a href="/main/user/userreport/"><img src="/site/0/img/snb/btn_writereport.gif" width="60" height="27"></a></td>
+     <td width="74" align="right"><script><!--
+if(!$("hp").isHomePage("http://newsmission.com/")){document.write('<a href="#ok" onClick=$("hp").setHomepage("http://newsmission.com/")><img src="/site/0/img/snb/btn_favorite.gif" width="59" height="27" ></a>');}//-->
+</script></td>
+     <td width="264" align="right">
+  <table width="94%" border=0 cellpadding=0  cellspacing=0>
+    <tr>
+      <td width="54" align="right"><img src="/site/0/img/snb/title_search.gif" width="58" height="27"></td>
+      <td align="center" style="padding-top:2"><input name="as" type="text" value="" class="box" style="width:130px"> <input name="srchOn" type="hidden" value="t"></td>
+      <td width="45" align="left"><a href="#ok" onClick="$('srchfrm').submit();"><img src="/site/0/img/snb/btn_search_1.gif" width="45" height="19" ></a></td>
+      <td width="4"></td>
+    </tr>
+  </table></td> 
+    </tr> 
+   </table></td> 
+  <td align="center" background="/site/0/img/topbg2.gif" width=70 style="padding-top:2"><span style="padding:2 4 0 0"><a href="/main/news/total/"><img src="/site/0/img/snb/btn_total.gif" width="57" height="19" ></a></span></td> 
+  <td width="1" bgcolor="D9D9D9"></td> 
+ </tr> 
+</form>
+</table></div> 
+<script>
+function getDateFormat(date , type) { 
+   var rtstr = ""; 
+   var j = 0; 
+   for(var i = 0; i < type.length; i++) {
+      if(type.substring(i,i+1) == 'x'){
+         rtstr += date.substring(j,j+1);
+      }
+      else {
+         j--;
+         rtstr += type.substring(i,i+1);
+      }
+      j++;
+   }
+   document.write(rtstr);
+}//단어 필터링
+</script> 
+
+<table width="970" height="55" border="0"  align="center" cellpadding="0" cellspacing="0"> 
+<tr> 
+<td width=259 valign="top"><a href="/main/"><img src="/site/1/img/logomain.gif" ></a></td> 
+<td width=361 valign="bottom" style="padding-left:20;padding-bottom:10">
+최종편집 : <script>getDateFormat('20110107092359' , 'xxxx년 xx월 xx일<금> xx:xx ');</script>
+<br>
+</td>
+<td align="right">
+<div align=center style="width:350;height:40;">
+<SCRIPT LANGUAGE="JavaScript"> 
+ var flashIMG = "http://www.newsmission.com/site/1/banner/love_happiness1.swf"; 
+ var ALT_Text = ""; 
+ var clickURL = "http://www.love-n-happiness.co.kr"; 
+ var flashW =350; 
+ var flashH =40; 
+</script> 
+<SCRIPT LANGUAGE="javaScript" src="/js/flash.js">  </script>
+</td> 
+</tr> 
+</table>
+<!-- AceCounter(Pro)Version 5.159 START -->
+<!-- This script is for AceCounter Professional members only. -->
+<!-- Do not modify this script code for any purpose. -->
+<!-- Copyright (C)2001-2005 AmazingSoft.com All Rights Reserved. -->
+<script language='javascript'>
+var U_rl='http://'+'gtp1.acecounter.com';var U_pt='8080';var PCHKIMG=new Image();var PL_bn=navigator.appName;var PL_CODE='AB1A31502820582';
+if(document.URL.substring(0,7)=='http://'){if(PL_bn.indexOf("Netscape")> -1 || PL_bn=="Mozilla"){setTimeout("PCHKIMG.src=U_rl+':8088/?cookie';",1);}else{PCHKIMG.src=U_rl+':8088/?cookie';};};
+var PL_dim='',PL_bn='',PL_tz=20 , PL_ja='Unknown' ,PL_bn='Unknown' ,PL_bv='' ,PL_sc='Unknown' ,PL_sv=10 ,PL_ref='',PL_arg='', PL_av='', PL_ck='n', PL_je='n',PL_ul='Unknown',PL_ua='Unknown',PL_UA='Unknown',PL_url='',PL_os='Unknown',PL_version='Unknown',PL_ad_key='';PL_tz=Math.floor((new Date()).getTimezoneOffset()/60)+29;if(PL_tz > 24)PL_tz=PL_tz - 24;PL_je=(navigator.javaEnabled()==true)?'1':'0';PL_ck=(navigator.cookieEnabled==true)?'1':'0';PL_bn=navigator.appName;if(PL_bn.substring(0,9)=='Microsoft')PL_bn='MSIE';PL_bz=navigator.appName;PL_pf=navigator.platform;PL_av=navigator.appVersion;PL_bv=parseFloat(PL_av);if(PL_bn=='MSIE'){PL_cpu=navigator.cpuClass;}else{PL_cpu=navigator.oscpu;};if((PL_bn=='MSIE')&&(parseInt(PL_bv)==2))PL_bv=3.01;PL_ref=document.referrer;var PL_pre_url='';var PL_frm=false; if( typeof top.frames.length=='number' && top.frames.length > 0 ){PL_frm = true;}; if(PL_frm){eval("try{PL_pre_url = top.document.URL;}catch(_e){PL_pre_url='';};");if( PL_pre_url.indexOf('#') > 0 ) PL_pre_url=PL_pre_url.substring(0,PL_pre_url.indexOf('#'));if( PL_ref.indexOf('#') > 0 ) PL_ref=PL_ref.substring(0,PL_ref.indexOf('#'));if( PL_pre_url.charAt(PL_pre_url.length-1)=='/') PL_pre_url = PL_pre_url.substring(0,PL_pre_url.length-1);if( PL_ref.charAt(PL_ref.length-1)=='/') PL_ref = PL_ref.substring(0,PL_ref.length-1); if( PL_ref == PL_pre_url || PL_ref == '' ){eval("try{PL_ref=top.document.referrer;}catch(_e){PL_ref='';}");if( document.cookie.indexOf('ACE_CK=') > -1 ){ PL_ref = PL_pre_url;}else{ if(PL_pre_url.indexOf('?')>0) PL_ad_key = PL_pre_url.substring(PL_pre_url.indexOf('?')+1,PL_pre_url.length);if( PL_pre_url.indexOf('OVRAW=') > 0 ){PL_ad_key = 'src=overture';};};document.cookie='ACE_CK='+document.URL+';';}; }else{if( PL_ref.indexOf('#') > 0 ) PL_ref=PL_ref.substring(0,PL_ref.indexOf('#'));if(document.URL.indexOf('?')>0) PL_ad_key = document.URL.substring(document.URL.indexOf('?')+1,document.URL.length);}; if(document.URL.substring(0,8)=='https://'){U_rl='https://sslp1.acecounter.com/sslp1';}; PL_url=document.URL; if(PL_url.indexOf('#')>0)PL_url=PL_url.substring(0,PL_url.indexOf('#'));if(PL_url.charAt(PL_url.length)=='/')PL_url=PL_url.substring(0,PL_url.length-1);if(PL_url.indexOf('://')>0)PL_url=PL_url.substring(PL_url.indexOf('://')+3,PL_url.length);if(PL_ref.charAt(PL_ref.length)=='/')PL_ref=PL_ref.substring(0,PL_ref.length-1);if(PL_ref.indexOf('://')>0)PL_ref=PL_ref.substring(PL_ref.indexOf('://')+3,PL_ref.length);if((PL_ref=='undefined')||(PL_ref==''))PL_ref='bookmark';PL_cd=(PL_bn=='MSIE')?screen.colorDepth:screen.pixelDepth;PL_UA=navigator.userAgent;PL_ua=navigator.userAgent.toLowerCase();if (navigator.language){PL_ul=navigator.language.toLowerCase();}else if (navigator.userLanguage){PL_ul=navigator.userLanguage.toLowerCase();};PL_start=PL_UA.indexOf('(')+1;PL_end=PL_UA.indexOf(')');PL_str=PL_UA.substring(PL_start, PL_end);PL_info=PL_str.split(';');PL_Component='UNKNOWN';if (PL_ua.indexOf('msie')!=-1){PL_Component=navigator.appName;PL_str=PL_info[1].substring(5, PL_info[1].length);PL_version=parseFloat(PL_str);}else if ((PL_start=PL_ua.indexOf('netscape6'))> 0){PL_Component='Netscape';PL_version=PL_ua.substring(PL_start+10, PL_ua.length);if ((PL_start=PL_version.indexOf('b'))> 0){PL_str=PL_version.substring(0,PL_version.indexOf('b'));PL_version=PL_str;};}else if ((PL_start=PL_ua.indexOf('netscape/7'))> 0){PL_Component='Netscape';PL_version=PL_ua.substring(PL_start+9, PL_ua.length);if ((PL_start=PL_version.indexOf('b'))> 0){PL_str=PL_version.substring(0,PL_version.indexOf('b'));PL_version=PL_str;};}else {if (PL_ua.indexOf('gecko')> 0){PL_Component=navigator.vendor;}else if (PL_ua.indexOf('nav')> 0){PL_Component='Netscape Navigator';}else {PL_Component=navigator.appName;};PL_av=PL_UA;};if (parseInt(PL_version)==parseFloat(PL_version)){PL_version=PL_version+'.0';};PL_bz=PL_Component;if(PL_pf.indexOf('undefined')>=0 || PL_pf== ''){PL_os='UNKNOWN';}else{PL_os=PL_pf;};if(PL_os.indexOf('Win32')>=0){if(PL_av.indexOf('98')>=0){PL_os='Windows 98';}else if(PL_av.indexOf('95')>=0){PL_os='Windows 95';}else if(PL_av.indexOf('Me')>=0){PL_os='Windows Me';}else if(PL_av.indexOf('NT')>=0){PL_os='Windows NT';}else{PL_os='Windows';};if(PL_av.indexOf('NT 5.0')>=0){PL_os='Windows 2000';};if(PL_av.indexOf('NT 5.1')>=0){PL_os='Windows XP';if(PL_av.indexOf('SV1')> 0){PL_os='Windows XP SP2';};};if(PL_av.indexOf('NT 5.2')>=0){PL_os='Windows Server 2003';};};PL_pf_substr=PL_pf.substring(0,4);if(PL_pf_substr=='Wind'){if(PL_pf_substr=='Win1'){PL_os='Windows 3.1';}else if(PL_pf_substr=='Mac6'){PL_os='Mac';}else if(PL_pf_substr=='MacO'){PL_os='Mac';}else if(PL_pf_substr=='MacP'){PL_os='Mac';}else if( PL_pf_substr=='Linu'){PL_os='Linux';}else if( PL_pf_substr=='WebT'){PL_os='WebTV';}else if( PL_pf_substr=='OSF1'){PL_os='Compaq Open VMS';}else if( PL_pf_substr=='HP-U'){PL_os='HP Unix';}else if( PL_pf_substr=='OS/2'){PL_os='OS/2';}else if(PL_pf_substr=='AIX4'){PL_os='AIX';}else if(PL_pf_substr=='Free'){PL_os='FreeBSD';}else if(PL_pf_substr=='SunO'){PL_os='SunO';}else if(PL_pf_substr=='Drea'){PL_os='Drea';}else if(PL_pf_substr=='Plan'){PL_os='Plan';}else{PL_os='UNKNOWN';};};if(PL_cpu=='x86'){PL_cpu='Intel x86';}else if(PL_cpu=='PPC'){PL_cpu='Power PC';}else if(PL_cpu=='68k'){PL_cpu='Motorola 680x';}else if(PL_cpu=='Alpha'){PL_cpu='Compaq Alpa';}else if(PL_cpu=='Arm'){PL_cpu='ARM';}else{PL_cpu='UNKNOWN';};if(PL_dim=='' || PL_dim=='undefined'){PL_dim='0*0';};
+</script>
+<script language='javascript1.1' id='_PL_hdc'> PL_sv=11;</script>
+<script language='javascript1.1'>
+if(typeof _PL_hdki == 'undefined'){
+var _PL_hdki=new Image();if(window.screen){PL_sv=12;PL_dim=window.screen.width+'*'+window.screen.height;};if(PL_bn=='MSIE'){if(PL_bv>=4)PL_sv=12;if(PL_bv >=5)PL_sv=13;};if(PL_bn.indexOf('Netscape')> -1 ||PL_bn=='Mozilla'||PL_bn=='Opera'){if(PL_bv>=3)PL_sv=11;if(PL_bv>=4){PL_sv=12;};if(PL_bv>=4.06)PL_sv=13;if(PL_dim=='undefined')PL_dim='UNKNOWN';};if(document.URL.substring(0,8)=='https://'){PL_arg=U_rl+'?uid='+PL_CODE;}else{PL_arg=U_rl+':'+U_pt+'/?uid='+PL_CODE;};PL_arg+='&cpu='+PL_cpu+'&bz='+PL_bz+'&bv='+PL_version+'&os='+PL_os;PL_arg+='&dim='+PL_dim+'&cd='+PL_cd+'&je='+PL_je+'&ck='+PL_ck+'&ref='+escape(PL_ref)+'&url='+escape(PL_url);PL_arg+='&jv='+PL_sv+'&tz='+PL_tz+'&ul='+PL_ul+'&ad_key='+escape(PL_ad_key)+'&';if(PL_bn.indexOf('Netscape')> -1 ||PL_bn=='Mozilla'){setTimeout('_PL_hdki.src=PL_arg;',1);}else{_PL_hdki.src=PL_arg;};
+}
+</script>
+<script language='javascript'>
+if(PL_sv==10){if((PL_ref=='undefined')||(PL_ref==''))PL_ref='bookmark';PL_arg='<img src="'+U_rl+':'+U_pt+'/?uid='+PL_CODE;PL_arg+='&cpu='+PL_cpu+'&bz='+PL_bz+'&bv=4.0&os='+PL_os;PL_arg+='&dim=640*480&cd=8&je=0&ck=0&ref='+escape(PL_ref)+'&url='+escape(PL_url);PL_arg+='&jv=10&tz='+PL_tz+'&ul='+PL_ul+'&ad_key='+escape(PL_ad_key);PL_arg+='&" border=0>';document.write(PL_arg);};
+</script>
+<!-- AceCounter(Pro)Version 5.159 END --> 
+<div name="snb_div" id="snb_div">
+<table width="970" border="0" align="center" cellpadding="0" cellspacing="0"> 
+ <tr> 
+  <td width="134"><a onmouseover="NMsnb.open(56 );" href="/main/"><img src="/site/0/img/snb/SNB_2030_03.gif" width="134" height="34"></a></td> 
+  <td width="135"><a onmouseover="NMsnb.open(368);" href="/main/mission/"><img src="/site/0/img/snb/SNB_2030_04.gif" width="135" height="34"></a></td> 
+  <td width="136"><a onmouseover="NMsnb.open(349);" href="/main/opinion/"><img src="/site/0/img/snb/SNB_2030_05.gif" width="136" height="34"></a></td> 
+  <td width="136"><a onmouseover="NMsnb.open(818);" href="/main/gg2030/"><img src="/site/0/img/snb/SNB_2030_06.gif" width="136" height="34"></a></td> 
+  <td width="135"><a onmouseover="NMsnb.open(313);" href="/main/user/"><img src="/site/0/img/snb/SNB_2030_07.gif" width="135" height="34"></a></td> 
+<td width="12" background="/site/0/img/snb/SNB_barbg04.gif"><img src="/site/0/img/snb/SNB_news_08.gif" width="12" height="34"></td> 
+<td background="/site/0/img/snb/SNB_barbg04.gif"><a href="/main/our/help.php"><img src="/site/0/img/snb/SNB_news_10_1.gif" width="73" height="34"></a><img src="/site/0/img/snb/5.gif" width="45" height="34"></a><a href='/main/user/profile.php'><img src="/site/0/img/snb/btn_memberedit_1.gif"></a><a href='/user/do_login.php?act=out'><img src="/site/0/img/snb/btn_logout_1.gif"></a></td> 
+<td width="5" background="/site/0/img/snb/SNB_barbg04.gif"><img src="/site/0/img/snb/SNB_news_13.gif" width="5" height="34"></td> 
+ </tr> 
+</table> 
+<table width="970" border="0"  align="center" cellpadding="0" cellspacing="0"> 
+ <tr> 
+  <td width="5"><img src="/site/0/img/snb/SNB_2030_15.gif" width="5" height="36"></td> 
+  <td height="36" align="center" background="/site/0/img/snb/SNB_2030_16.gif" style="padding:0 0 4 0"><table border="0" cellpadding="0"  cellspacing="0"> 
+    <tr> 
+     <td style="padding:3 10 0 10"><a href="/main/gg2030/total/"><img src="/site/0/img/snb/SNB_20301_off.gif" ></a></td> 
+     <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br4.gif"></td> 
+     <td style="padding:3 10 0 10"><a href="/main/gg2030/univ/"><img src="/site/0/img/snb/SNB_20302_off.gif"></a></td> 
+     <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br4.gif"></td> 
+     <td style="padding:3 10 0 10"><a href="/main/gg2030/culture/"><img src="/site/0/img/snb/SNB_20303_off.gif" ></a></td> 
+     <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br4.gif"></td> 
+     <td style="padding:3 10 0 10"><a href="/main/gg2030/column/"><img src="/site/0/img/snb/SNB_20304_off.gif" ></a></td> 
+     <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br4.gif"></td> 
+     <td style="padding:3 10 0 10"><a href="/main/gg2030/interview/"><img src="/site/0/img/snb/SNB_20305_off.gif" ></a></td> 
+     <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br4.gif"></td> 
+     <td style="padding:3 10 0 10"><a href="/main/gg2030/photo/"><img src="/site/0/img/snb/SNB_20306_off.gif" ></a></td> 
+     <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br4.gif"></td> 
+     <td style="padding:3 10 0 10"><a href="/main/gg2030/hr/"><img src="/site/0/img/snb/SNB_20307_off.gif"  ></a></td> 
+     <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br4.gif"></td> 
+     <td style="padding:3 10 0 10"><a href="/main/gg2030/beauty/"><img src="/site/0/img/snb/SNB_20308_off.gif"></a></td> 
+     <td style="padding:3 0 0 0" > <img src="/site/0/img/snb/br4.gif"></td> 
+     <td style="padding:3 10 0 10"><a href="/main/gg2030/campervan/"><img src="/site/0/img/snb/SNB_20309_off.gif"  ></a></td> 
+    </tr> 
+   </table></td> 
+  <td width="5"><img src="/site/0/img/snb/SNB_2030_18.gif" width="5" height="36"></td> 
+ </tr> 
+</table>
+</div> 
+<table width="970" border="0"  align="center" cellpadding="0" cellspacing="0" style="margin-top:12"> 
+ <tr valign="top"> 
+  <td width="120"> 
+   <div><a href="/main/gg2030/"><img src="/site/0/img/2030_03.gif" width="120" height="43"></a></div> 
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td width="1" bgcolor="E2E2E2"></td> 
+  <td align="center" valign="top" bgcolor="F5F5F5" style="padding:10 5 10 5"><table width="100%" border="0" cellspacing="0"> 
+ <tr> 
+  <td height="20" style="padding:7 0 6 10"><a href="/main/gg2030/total/"><strong>전체기사</strong></a></td> 
+ </tr> 
+</table> 
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td height="1" bgcolor="E2E2E2"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0"> 
+ <tr> 
+  <td height="20" style="padding:7 0 6 10"><a href="/main/gg2030/univ/"><strong>대학가소식</strong></a></td> 
+ </tr> 
+</table> 
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td height="1" bgcolor="E2E2E2"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0"> 
+ <tr> 
+  <td height="20" class="s" style="padding:7 0 6 10"><a href="/main/gg2030/culture/"><strong>사회·문화</strong></a></td> 
+ </tr> 
+</table> 
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td height="1" bgcolor="E2E2E2"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0"> 
+ <tr> 
+  <td height="20" class="s" style="padding:7 0 6 10"><a href="/main/gg2030/column/"><strong>에세이·칼럼</strong></a></td> 
+ </tr> 
+</table> 
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td height="1" bgcolor="E2E2E2"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0"> 
+ <tr> 
+  <td height="20" class="s" style="padding:7 0 6 10"><a href="/main/gg2030/interview/"><strong>인터뷰</strong></a></td> 
+ </tr> 
+</table> 
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td height="1" bgcolor="E2E2E2"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0"> 
+ <tr> 
+  <td height="20" style="padding:7 0 6 10"><a href="/main/gg2030/photo/"><strong>포토&amp;포토</strong></a></td> 
+ </tr> 
+</table> 
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td height="1" bgcolor="E2E2E2"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0"> 
+ <tr> 
+  <td height="20" style="padding:7 0 6 10"><a href="/main/gg2030/hr/"><strong>명예기자방</strong></a></td> 
+ </tr> 
+</table> 
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td height="1" bgcolor="E2E2E2"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0"> 
+ <tr> 
+  <td height="20" style="padding:7 0 6 10"><a href="/main/gg2030/beauty/"><strong>뷰티&amp;패션</strong></a></td> 
+ </tr> 
+</table> 
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td height="1" bgcolor="E2E2E2"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0"> 
+ <tr> 
+  <td height="20" style="padding:7 0 6 10"><a href="/main/gg2030/campervan/"><strong>캠퍼밴</strong></a></td> 
+ </tr> 
+</table></td> 
+  <td width="1" bgcolor="E2E2E2"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td><img src="/site/0/img/sec_46.gif" width="120" height="5"></td> 
+ </tr> 
+</table> 
+<SCRIPT LANGUAGE="JavaScript"> 
+ var flashIMG = "/site/1/banner/gg2030_hr_121x152.swf";
+ var ALT_Text = ""; 
+ var clickURL = "/main/"; 
+ var flashW =121; 
+ var flashH =152; 
+ </script> 
+<SCRIPT LANGUAGE="javaScript" src="/js/flash.js">  </script> 
+<br>
+<iframe src="http://ad.linkprice.com/stlink.php?m=express&a=A100213298&width=120&height=60&target=_blank" width="120" height="60" frameborder="0" scrolling="no" marginwidth="0" marginheight="0"></iframe>
+<br><br>
+
+<a href='http://www.ticketone.co.kr/' target='_blank'><img src='/site/1/banner/ticketONE(120_430).jpg' border='0'></a>
+<br>
+<br> 
+    </td> 
+  <td style="padding:0 0 0 15"><table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+    <tr> 
+     <td><img src="/site/0/img/2030_05.gif" width="835" height="120"></td> 
+    </tr> 
+   </table> 
+   <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top:10"> 
+    <tr valign="top"> 
+     <td style="padding:0 15 0 0"> 
+      <table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td height="20"><img src="/site/0/img/2030_10.gif" width="89" height="20"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top:5"> 
+ <tr> 
+  <td width="17"><img src="/site/0/img/sec_06.gif" width="17" height="16"></td> 
+  <td background="/site/0/img/sec_07.gif"><img src="/site/0/img/sec_07.gif" width="1" height="16"></td> 
+  <td width="17"><img src="/site/0/img/sec_09.gif" width="17" height="16"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td width="2" bgcolor="EFEFEF"></td> 
+  <td valign="top" style="padding:7 15 7 17"> <table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+    <tr> 
+     <td width="197" valign="top"> <a  target='_top' href='http://newsmission.com/news/2010/12/23/2816.38525.html' ><img src='http://newsmission.com/res/0/0/8C/i35986F3122.jpg' width=182 height=144></a></td> 
+     <td><p style="margin:3 0 15 0"> <a  target='_top' href='http://newsmission.com/news/2010/12/23/2816.38525.html'  class="p16 b2 a_gr lh23" > 블로그와 트위터도 스펙이 되는 세상</a>  </p> 
+<span class="des2">
+
+대학생들에게 더 이상 블로그와 트위터가 자신만의 웹 공간이라는 의미가 사라졌다. 블로그와 트위터가 하나의 스펙이 된 것이다. 최근 기업들이 각종 공모전, 마케터, 홍보단, 그리고 기자단 등을 모집하면서 블로그를 이용하게 됐다. 이미 지원 자격에 블로그나 트위터를 잘 활용할 수 있고, 현재 사용 중인 자를 조건으로 내세우고 ...</span></td> 
+    </tr> 
+   </table></td> 
+  <td width="2" bgcolor="EFEFEF"></td> 
+ </tr> 
+</table> 
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+ <tr> 
+  <td width="17"><img src="/site/0/img/sec_27.gif" width="17" height="16"></td> 
+  <td background="/site/0/img/sec_28.gif"><img src="/site/0/img/sec_28.gif" width="1" height="16"></td> 
+  <td width="17"><img src="/site/0/img/sec_29.gif" width="17" height="16"></td> 
+ </tr> 
+</table> 
+ 
+<div id='F1486'><script>partialFace(1486,60,'F');</script></div> 
+<table width="540" border="0" align="center" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+							<tr> 
+								<td><a href="/main/gg2030/interview/"><img src="/site/0/img/2030_16.gif" width="540" height="34" border="0"></a></td> 
+							</tr> 
+						</table> 
+						<table width="540" border="0" align="center" cellpadding="0"  cellspacing="0"> 
+							<tr> 
+								<td width="1" bgcolor="E2E2E2"></td> 
+								<td width="5" bgcolor="F5F5F5"></td> 
+								<td valign="top" style="padding:10 10 10 12"> <table width="100%" border="0" align="center" cellpadding="0"  cellspacing="0" > 
+										<tr> 
+											<td width="135" valign="top"><a  target='_top' href='http://newsmission.com/news/2010/12/11/2862.38305.html' ><img src='http://newsmission.com/res/0/0/8B/i35633F3123.jpg' width=120 height=83></a></td> 
+											<td><p style="margin:0 0 10 0"><a  target='_top' href='http://newsmission.com/news/2010/12/11/2862.38305.html'  style="p15 b2 a_gr;font-weight:bold;" > 평범한 대학생 김원기씨, 그가 부르면 홍정욱 의원도 온...</a> </p> 
+												<span class="des2">국회의원 홍정욱, 구글러 김태원, 이름만 들어도 알 만한 사람들을 한 곳에서 만날 수 있는 강연을 주최하고, 바쁜 대학생들을 400명 이상 토요일 아침에 모여들게 하는 사람이 있다. 그는 전문 강사도 아니고, 유명인도 아니다. 그는 다...</span></td> 
+										</tr> 
+									</table></td> 
+								<td width="5" bgcolor="F5F5F5"></td> 
+								<td width="1" bgcolor="E2E2E2"></td> 
+							</tr> 
+						</table> 
+						<table width="540" border="0" align="center" cellpadding="0"  cellspacing="0"> 
+							<tr> 
+								<td><img src="/site/0/img/2030_23.gif" width="540" height="9"></td> 
+							</tr> 
+						</table> 
+<div style="margin-top:10"> <img src="/site/0/img/2030_26.gif" width="92" height="17"></div> 
+<div style="background:#E1E1E1; height:1px; margin-top:7"><div></div></div> 
+<iframe src='/ui/scrollH.php?F_id=4018&p=0&s=0&cl=1' border=0 frameborder=0 width=570 height=140 scrolling=no></iframe> 
+<table width="520" border="0" align="center" cellpadding="0"  cellspacing="0" style="margin-top:30"> 
+<tr> 
+<td width="260" valign="top"> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td><a href="#"><img src="/site/0/img/tt4.gif" width="78" height="18" hspace="8" ></a></td> 
+  <td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> <span class="p11 s"><a href="/main/culture/music/"><font color="666666">더보기</font></a></span></td>  </tr> 
+</table> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" background="/site/0/img/h_198.gif" style="margin-top:5"> 
+ <tr> 
+  <td width="9" height="9"><img src="/site/0/img/h_197.gif" width="9" height="9"></td> 
+  <td><img src="/site/0/img/snb/no.gif" width="12" height="8"></td> 
+  <td width="9" height="9"><img src="/site/0/img/h_200.gif" width="9" height="9"></td> 
+ </tr> 
+</table> 
+<iframe src='/ui/scrollV.php?F_id=2387&p=100&s=1&cl=600' border=0 frameborder=0 width=260 height=120 scrolling=no></iframe><table width="100%"  cellspacing="0" cellpadding="0" background="/site/0/img/h_219.gif"> 
+ <tr>
+  <td width="9" height="9"><img src="/site/0/img/h_218.gif" width="9" height="9"></td> 
+  <td><img src="/site/0/img/snb/no.gif" width="12" height="8"></td> 
+  <td width="9" height="9"><img src="/site/0/img/h_220.gif" width="9" height="9"></td> 
+ </tr> 
+</table> 
+</td> 
+<td width="260" valign="top" style="padding:0 0 0 18"> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+										<tr> 
+											<td><img src="/site/0/img/2030_33.gif" width="71" height="17"></td> 
+											<td align="right" valign="bottom"><img src="/site/0/img/arrow.gif" width="3" height="5" align="absmiddle"> <span class="p11 s"><a href="/main/gg2030/beauty/"><font color="666666">더보기</font></a></span></td> 
+										</tr> 
+									</table> 
+									<table width="100%" border="0"  cellpadding="0" cellspacing="0" bgcolor="E1E1E1" style="margin-top:7"> 
+										<tr> 
+											<td height="1"></td> 
+										</tr> 
+									</table> 
+									<table width="100%" border="0" cellpadding="0"  cellspacing="0" style="margin-top:10"> 
+										<tr> 
+											<td class="listdot"></td> 
+											<td class="list"> <a  target='_top' href='http://newsmission.com/news/2009/09/17/1415.31599.html'  class="" > 셔츠부터 신발까지…가을엔 역시 체크</a>  </td> 
+										</tr> 
+										<tr> 
+											<td class="listdot"></td> 
+											<td class="list"> <a  target='_top' href='http://newsmission.com/news/2009/08/26/1415.31141.html'  class="" > 가을패션, '엣지있게 세련되게…'</a>  </td> 
+										</tr> 
+										<tr> 
+											<td class="listdot"></td> 
+											<td class="list"> <a  target='_top' href='http://newsmission.com/news/2009/08/11/1415.30842.html'  class="" > '살빼는 샌들' 날씬한 다리</a>  </td> 
+										</tr> 
+										<tr> 
+											<td class="listdot"></td> 
+											<td class="list"> <a  target='_top' href='http://newsmission.com/news/2007/12/05/6511.21178.html'  class="" > 멋쟁이가 되는 쇼핑 Tip 몇 가지....</a>  </td> 
+										</tr> 
+										<tr> 
+											<td class="listdot"></td> 
+											<td class="list"> <a  target='_top' href='http://newsmission.com/news/2007/10/08/6511.20240.html'  class="" > 스카프 예쁘게 매는 노하우</a>  </td> 
+										</tr> 
+										<tr> 
+											<td class="listdot"></td> 
+											<td class="list"> <a  target='_top' href='http://newsmission.com/news/2007/10/26/6511.20556.html'  class="" > 아름다운 목(Neck) 관리법</a>  </td> 
+										</tr> 
+										<tr> 
+											<td class="listdot"></td> 
+											<td class="list"> <a  target='_top' href='http://newsmission.com/news/2007/10/18/6511.20418.html'  class="" > 뱃살 퇴치 노하우!!</a>  </td> 
+										</tr> 
+									</table> 
+</td> 
+</tr> 
+</table> 
+       </td> 
+     <td width="260"> 
+     <div id='F835'><script>partialFace(835,600,'F');</script></div> 
+<div id='F836'><script>partialFace(836,600,'F');</script></div> 
+<table width="100%" border="0" cellpadding="0"  cellspacing="0" background="/site/0/img/h_27.gif" style="margin-top:10"> 
+ <tr> 
+  <td width="5" height="4"><img src="/site/0/img/h_26.gif" width="5" height="4"></td> 
+  <td><img src="/site/0/img/snb/no.gif" width="12" height="4"></td> 
+  <td width="5" height="4"><img src="/site/0/img/h_29.gif" width="5" height="4"></td> 
+ </tr> 
+</table> 
+<table width="260" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td width="1" bgcolor="E3E3E3"></td> 
+  <td height="31" valign="top" bgcolor="eaf4f4" style="padding:6 0 0 11"><img src="/site/0/img/neo_tt9.gif"> </td> 
+  <td width="1" bgcolor="E3E3E3"></td> 
+ </tr> 
+</table> 
+<table width="260" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td><img src="/site/0/img/sec_12.gif" width="260" height="8"></td> 
+ </tr> 
+</table> 
+<table width="260" border="0" cellpadding="0"  cellspacing="0"> 
+ <tr> 
+  <td width="7" background="/site/0/img/h_42.gif"></td> 
+  <td style="padding:0 0 0 5"><table width="100%" border="0" cellpadding="0"  cellspacing="0"> 
+     <tr> 
+     <td class="listdot"></td> 
+     <td class="list"> <a  target='_top' href='http://newsmission.com/news/2009/11/23/2812.32797.html'  class="" > 해외유학생 문란해서 싫다?</a> </td> 
+    </tr> 
+    <tr> 
+     <td class="listdot"></td> 
+     <td class="list"> <a  target='_top' href='http://newsmission.com/news/2009/08/21/2812.30988.html'  class="" > 군대는 청춘에게 탈모를 부른다?</a> </td> 
+    </tr> 
+    <tr> 
+     <td class="listdot"></td> 
+     <td class="list"> <a  target='_top' href='http://newsmission.com/news/2009/11/17/2812.32670.html'  class="" > 도시락이 주머니 사정에 미치는 영향</a> </td> 
+    </tr> 
+    <tr> 
+     <td class="listdot"></td> 
+     <td class="list"> <a  target='_top' href='http://newsmission.com/news/2009/12/08/2812.33074.html'  class="" > 서울 속 ‘작은 외국들’을 만나다 ①...</a> </td> 
+    </tr> 
+    <tr> 
+     <td class="listdot"></td> 
+     <td class="list"> <a  target='_top' href='http://newsmission.com/news/2009/10/21/2816.32169.html'  class="" > 대학생들을 위한 유카드, 사랑받지 못...</a> </td> 
+    </tr> 
+   </table></td> 
+  <td width="7" background="/site/0/img/h_44.gif"></td> 
+ </tr> 
+</table> 
+<div><img src="/site/0/img/sec_35.gif" width="260"></div> 
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top:10"> 
+ <tr> 
+  <td><img src="/site/0/img/sec_39.gif" width="260" height="5"></td> 
+ </tr> 
+</table> 
+<div style="widht:260px;padding:15 0 15 15; border-left:1px solid #ddd;">
+   <div id='F837'><script>partialFace(837,600,'F');</script></div> 
+
+   <div id='F1481'><script>partialFace(1481,6,'F');</script></div> 
+<div style='height:10px'><div></div></div>
+    
+</div>
+<div>
+<img src="/site/0/img/sec_53.gif" width="260" height="5">
+</div> 
+    </td> 
+    </tr> 
+   </table></td> 
+ </tr> 
+</table> 
+<table width="970" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10"> 
+ <tr> 
+  <td height="27" align="center" bgcolor="EFEFEF" style="padding-top:1">
+  	<a href="/main/user/board.php">자유게시판</a> 
+   <font color="B0B0B0">/</font><a href="/main/user/rblog/">우수블로그추천</a>
+   <font color="B0B0B0">/</font><a href="/main/user/photo/board.php">포토에세이</a>
+   <font color="B0B0B0">/</font><a href="/main/user/ucc/board.php">UCC마당</a> 
+   <font color="B0B0B0">/</font><a href="/main/user/tour/board.php">독자여행기</a>
+   <font color="B0B0B0">/</font><a href="/main/user/dish/board.php">즐거운 요리</a> <font color="B0B0B0">/</font> 
+   <a href="/main/poll/">라이브폴</a> <font color="B0B0B0">/</font> 
+   <a href="/main/user/userreport/">기사제보</a></td> 
+ </tr> 
+</table> 
+<table width="970" height="63" border="0" align="center" cellpadding="0" cellspacing="0" style="margin-top:10"> 
+ <tr> 
+  <td width="170"><a href="http://www.newsmission.com"><img src="/site/0/img/logo_s2.gif" width="148" hspace="10" border="0"></a></td> 
+  <td width="2" bgcolor="E7E7E7"></td> 
+  <td valign="bottom" style="padding:0 0 0 20">
+   <table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+    <tr><td  class="p11 s"><a href="/main/our/ceo.php"><font color='blue'>회사소개</font></a> &nbsp;|&nbsp;         
+    	 <a href="/main/our/ad.php">광고 및 제휴문의</a> &nbsp;|&nbsp; 
+         <a href="/main/user/privacy.php"><font color='blue'>개인정보취급방침</font></a> &nbsp;|&nbsp; 
+    	 이메일주소 무단수집 거부 &nbsp;|&nbsp; <a href="/main/user/sitemap.php">sitemap </a></td> 
+     <td width="50" align="right"><a href="http://newsmission.com/main/user/rss/"><img src="/site/0/img/btn_rss.gif" width="41" height="12" border="0"></a></td> </tr></table>
+      <div style='height=10px'></div>
+   <table width="100%" border="0" cellspacing="0" cellpadding="0"> 
+    <tr> 
+     <td class="p11">
+등록번호(등록일) : 서울아00078(2005.10.05)&nbsp;|&nbsp;<font color='blue'>발행인 : 윤규한</font>&nbsp;|&nbsp; <font color="666666">Copyrightⓒ<span class="b2">뉴스미션</span> all
+       rights reserved.</font></td> 
+     
+    </tr> 
+   </table> 
+   <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top:10"> 
+      서울시 영등포구 여의도동 12번지 CCMM 빌딩 11층 TEL: 02-761-7022 / FAX: 02-761-7071
+      발행일 : 2005-03-02 </font></td> 
+    </tr> 
+   </table></td> 
+ </tr> 
+</table><iframe id='actionframe' name='actionframe' width=600 height=30 frameborder=0 style='display:none'></iframe>
+</body>
+</html>

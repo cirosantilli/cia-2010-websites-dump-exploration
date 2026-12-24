@@ -1,0 +1,109 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+<title>Global Village BBS Gateway</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta name="author" content="Global Village Webmaster">
+<meta name="author-email" content="bbswww@globalonline.org">
+
+<link rel="stylesheet" href="pagestyle.css">
+
+<!-- ImageReady Preload Script  -->
+<script language="JavaScript">
+<!--
+
+function newImage(arg) {
+	if (document.images) {
+		rslt = new Image();
+		rslt.src = arg;
+		return rslt;
+	}
+}
+
+function changeImages() {
+	if (document.images && (preloadFlag == true)) {
+		for (var i=0; i<changeImages.arguments.length; i+=2) {
+			document[changeImages.arguments[i]].src = changeImages.arguments[i+1];
+		}
+	}
+}
+
+var preloadFlag = false;
+function preloadImages() {
+	if (document.images) {
+		index_05_over = newImage("images/index_05-over.gif");
+		index_06_over = newImage("images/index_06-over.gif");
+		index_07_over = newImage("images/index_07-over.gif");
+		index_08_over = newImage("images/index_08-over.gif");
+		preloadFlag = true;
+	}
+}
+
+// -->
+</script>
+<!-- End Preload Script -->
+</head>
+
+	<body onload="preloadImages();">
+		<!-- ImageReady Slices  -->
+		<table width=100% border=0 cellpadding=0 cellspacing=0>
+			<tr>
+                <td rowspan=2 background="images/index_01.gif" align="right">
+                        <img src="images/index_01.gif" width="20" height="115" border="0"></td>
+                <td colspan=4 background="images/index_01.gif"><a href="index.html"><img src="images/index_02.gif" width=360 height=70 alt="Global Village BBS" border="0"></a></td>
+                <td rowspan=2 width="223" background="images/index_01.gif">
+                        <img src="images/index_03.gif" width=223 height=115 alt="Global Village BBS Logo"></td>
+                <td rowspan=2 background="images/index_04.gif" aligh="left"><img src="images/index_04.gif" width="17" height="115" border="0"></td>
+        </tr>
+        <tr>
+                <td width="90" background="images/index_09.gif">
+                        <a href="about.html"
+                                onmouseover="changeImages('index_05', 'images/index_05-over.gif'); return true;"
+                                onmouseout="changeImages('index_05', 'images/index_05.gif'); return true;">
+                                <img name="index_05" src="images/index_05.gif" width=90 height=45 border=0 alt="[ about ]"></a></td>
+                <td width="90" background="images/index_09.gif">
+                        <a href="gateway.html"
+                                onmouseover="changeImages('index_06', 'images/index_06-over.gif'); return true;"
+                                onmouseout="changeImages('index_06', 'images/index_06.gif'); return true;">
+                                <img name="index_06" src="images/index_06.gif" width=90 height=45 border=0 alt="[ gateway ]"></a></td>
+                <td width="90" background="images/index_09.gif">
+                        <a href="help.html"
+                                onmouseover="changeImages('index_07', 'images/index_07-over.gif'); return true;"
+                                onmouseout="changeImages('index_07', 'images/index_07.gif'); return true;">
+                                <img name="index_07" src="images/index_07.gif" width=90 height=45 border=0 alt="[ help ]"></a></td>
+                <td width="90" background="images/index_09.gif"
+>                       <a href="links.html"
+                                onmouseover="changeImages('index_08', 'images/index_08-over.gif'); return true;"
+                                onmouseout="changeImages('index_08', 'images/index_08.gif'); return true;">
+                                <img name="index_08" src="images/index_08.gif" width=90 height=45 border=0 alt="[ links ]"></a></td>
+			</tr>
+		</table>
+		<!-- End ImageReady Slices --><!-- sub menu -->
+		<div align="center">
+			<table border="0" cellpadding="0" cellspacing="0" width="583">
+				<tr>
+					<td align="right">
+						<p class="navbar">&nbsp;<a href="gateway_java.html">Java-Applet</a>&nbsp; &nbsp;<a href="gateway_profile.html">Web Profile</a>&nbsp; &nbsp;<a href="gateway_wholist.html">Web Wholist</a>&nbsp; &nbsp;[gateway]</p>
+					</td>
+				</tr>
+			</table>
+		</div>
+		<!-- content begin -->
+		<p class="header">SSH/telnet access</p>
+		<p class="block">To log in to Global Village you need a telnet program. If you are on a UNIX shell you can simply type 'ssh globalonline.org' or <a href="telnet://globalonline.org">'telnet globalonline.org'</a> and you will be on your way. If you are using a Windows PC or a Macintosh, look for a ssh or a telnet program. All versions of Windows have a telnet program (albeit a bad one) by default.</p>
+		<p class="block">If you search for a ssh/telnet-application for windows, which is able to display colors, try <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html" target="_blank">PuTTY</a></p>
+		<p class="block">If you have a Java-enabled WWW browser, you can use <a href="gateway_java.html">our Java-Login</a>.</p>
+		<p></p>
+		<p class="header">Client access</p>
+		<p class="block">The CLient is a program that greatly reduces slow BBS-response (network lag) for the user. It also reduces system load on the BBS side. 		<br>You can download one of the following CLients from these links :<br>		- <a href="CLient/unix/CLientPro2.0d1.src.tar.gz">Unix Sources</a><br>		- <a href="CLient/unix/CLientPro2.0d.Linux-ELF-libc6.gz">Linux binary (gzipped)</a><br>		- <a href="CLient/windows/winCLient111.exe">Windows binary installer (16 bits and 32 bits)</a> <i>(Thanks to <a href="http://www.martinfay.com/winCLient.htm">MyLittlePonyTail</a>)</i><br>		
+		<p></p>
+		<p class="header">Web - Gateway</p>
+		<p class="block">You can look at our <a href="gateway_wholist.html">Wholist</a> or <a href="gateway_profile.html">a users profile</a> directly from your browser, without the need to log in.</p>
+		<p class="block">Some users submitted a photo of them, which is included to their WebProfile. If you want to submit a picture as well, please <a href="gateway_profile_upload.html">click here</a>.</p>
+		<p></p>		
+		<!-- footer -->
+                <hr align="center">
+                <p class="note">Last Updated Wednesday, 30-Nov-2005 08:55:20 CET</p>
+	</body>
+
+</html>

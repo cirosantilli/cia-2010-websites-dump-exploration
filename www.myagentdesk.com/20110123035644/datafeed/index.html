@@ -1,0 +1,169 @@
+<html>
+<head>
+<style>
+body {font-family:arial}
+</style>
+</head>
+<body>
+<h2>RSS Data Feeds</h2>
+MyAgentDesk.com publishes content for use by external system as a collection of <i>RSS 2.0 data feeds</i>.  Last updated 9/5/2008.
+<p>
+The following datafeeds are available:
+<ul>
+<li> <a href="#listings">MAD Listings</a>
+<li> <a href="#openhouses">MAD Open House</a>
+<li> <a href="#incentives">MAD Incentives</a>
+</ul>
+<a name="listings">
+<h2>MAD Listings</h2>
+MyAgentDesk listings are published at <a href="http://www.myagentdesk.com/servlet/datafeed?content=listings">http://www.myagentdesk.com/servlet/datafeed?content=listings</a><p>
+<!--
+The following optional parameters may also be specified.<p>
+<b>id</b> - Comma separated list of property Ids (all other parameters are ignored)<br>
+<b>zip</b> - Comma separated list of zip codes (all other parameters are ignored)<br>
+<b>state</b> - Comma separated list of two character abbreviations (all other parameters are ignored if more than one is specified).<br>
+<b>county</b> - Comma separated list of county names (one and only one state must also be specified)<br>
+<b>city</b> - Comma separated list of city names (one and only one state must also be specified).<br>
+<p>
+-->
+<table border=1 cellpadding=10 cellspacing=0>
+<tr><th>Element</th><th>Parent Element</th><th>Description</th><th>Data Type</th><th>Example</th></tr>
+<tr><td>rss</td><td></td><td>RSS Feed</td><td align=center>container</td><td>No value</td></tr>
+<tr><td>channel</td><td>rss</td><td>RSS Channel</td><td align=center>container</td><td>No value</td></tr>
+<tr><td>title</td><td>channel</td><td>Channel title</td><td align=center>Text (255)</td><td>Channel title e.g. "MyAgentDesk.com Listings"</td></tr>
+<tr><td>link</td><td>channel</td><td>Link to channel description</td><td align=center>Text (255)</td><td>URL to this document</td></tr>
+<tr><td>description</td><td>channel</td><td>Channel description</td><td align=center>Text (1024)</td><td>Description of the channel</td></tr>
+<tr><td>pubDate</td><td>channel</td><td>Publish time of the information</td><td align=center>Timestamp</td><td>e.g. Sun, 19 May 2002 15:21:36 GMT</td></tr>
+<tr><td>ttl</td><td>channel</td><td>Time to live in minutes</td><td align=center>Integer</td><td>e.g. 60</td></tr>
+<tr><td>mad:region</td><td>channel</td><td>Region specified in the request</td><td align=center>Text (255)<br>(optional)</td><td>e.g. "Atlanta, GA"</td></tr>
+<tr><td>item</td><td>channel</td><td>Link for this item</td><td align=center>Text (255)</td><td>e.g. "http://www.myagentdesk.com/servlet/listing/GARS1234"</td></tr>
+<tr><td>link</td><td>item</td><td>Link for this item</td><td align=center>Text (255)</td><td>e.g. "http://www.myagentdesk.com/servlet/listing/GARS1234"</td></tr>
+<tr><td>mad:propId</td><td>item</td><td>Unique property ID</td><td align=center>Text (20)</td><td>e.g. "GARS12345"</td></tr>
+<tr><td>title</td><td>item</td><td>Property Title</td><td align=center>Text (2000))</td><td>e.g. "Stately 4 bedroom lake home"</td></tr>
+<tr><td>mad:propType</td><td>item</td><td>Property Type</td><td align=center>Text (20)</td><td>e.g. home, condo, townhome, commercial or land</td></tr>
+<tr><td>mad:propCondition</td><td>item</td><td>Property Condition</td><td align=center>Text</td><td>i.e. construction, new, resale</td></tr>
+<tr><td>mad:agentName</td><td>item</td><td>Agent name</td><td align=center>Text (255)</td><td>e.g. "Johnny Appleseed"</td></tr>
+<tr><td>mad:agentEmail</td><td>item</td><td>Agent email address</td><td align=center>Text (255)</td><td>e.g. "johnny@myagentdesk.com"</td></tr>
+<tr><td>mad:agentPhone</td><td>item</td><td>Agent telephone number</td><td align=center>Text (15)</td><td>e.g. "(555) 123-4567"</td></tr>
+<tr><td>mad:agentCompany</td><td>item</td><td>Agent's Realty company name</td><td align=center>Text (50)</td><td>e.g. "Prudential Georgia Realty"</td></tr>
+<tr><td>description</td><td>item</td><td>Property Description</td><td align=center>Text (5000))</td><td>e.g. "This is a great piece of property..."</td></tr>
+<tr><td>mad:propAddress1</td><td>item</td><td>Property address (first line)</td><td align=center>Text (255)</td><td>e.g. "123 N. Main St."</td></tr>
+<tr><td>mad:propAddress2</td><td>item</td><td>Property address (second line)</td><td align=center>Text (255)<br>(optional)</td><td>e.g. "Apartment 2B"</td></tr>
+<tr><td>mad:propCity</td><td>item</td><td>City in which the property is located</td><td align=center>Text (255)</td><td>e.g. "Atlanta"</td></tr>
+<tr><td>mad:propState</td><td>item</td><td>State in which the property is located</td><td align=center>Text (2)</td><td>e.g. "GA"</td></tr>
+<tr><td>mad:propZip</td><td>item</td><td>Zip in which the property is located</td><td align=center>Text (5)</td><td>e.g. "30315"</td></tr>
+<tr><td>mad:propLat</td><td>item</td><td>Latitude of the property</td><td align=center>Decimal<br>(optional)</td><td>e.g. "34.0827"</td></tr>
+<tr><td>mad:propLon</td><td>item</td><td>Longitude of the property</td><td align=center>Decimal<br>(optional)</td><td>e.g. "-84.2337"</td></tr>
+<tr><td>mad:propPrice</td><td>item</td><td>Asking price of the property</td><td align=center>Decimal</td><td>e.g. "250000.00"</td></tr>
+<tr><td>mad:propBedrooms</td><td>item</td><td>Number of bedrooms</td><td align=center>Integer<br>(optional)</td><td>e.g. "5"</td></tr>
+<tr><td>mad:propBaths</td><td>item</td><td>Number of bathrooms</td><td align=center>Decimal<br>(optional)</td><td>e.g. "3.5"</td></tr>
+<tr><td>mad:propCars</td><td>item</td><td>Number of cars (garage size)</td><td align=center>Integer<br>(optional)</td><td>e.g. "3"</td></tr>
+<tr><td>mad:propSize</td><td>item</td><td>Square footage</td><td align=center>Decimal<br>(optional)</td><td>e.g. "3500.0"</td></tr>
+<tr><td>mad:propFoundation</td><td>item</td><td>Foundation type</td><td align=center>Text (20)<br>(optional)</td><td>e.g. basement, slab or crawl space</td></tr>
+<tr><td>mad:propYearBuilt</td><td>item</td><td>Year built</td><td align=center>Integer<br>(optional)</td><td>e.g. "1999"</td></tr>
+<tr><td>mad:propAcres</td><td>item</td><td>Acreage of property</td><td align=center>Decimal<br>(optional)</td><td>e.g. "0.76"</td></tr>
+<tr><td>mad:propURL</td><td>item</td><td>Alternate URL for this listing</td><td align=center>Text (512)<br>(optional)</td><td>e.g. "http://mywebsite.com/listing1.html"</td></tr>
+<tr><td>mad:propTourURL</td><td>item</td><td>URL for this listing's virtual tour</td><td align=center>Text (512)<br>(optional)</td><td>e.g. "http://mywebsite.com/tour.html"</td></tr>
+<tr><td>mad:propMLS</td><td>item</td><td>MLS number for property</td><td align=center>Text (50)<br>(optional)</td><td>e.g. "24852492"</td></tr>
+<tr><td>pubDate</td><td>item</td><td>Last publish time of this listing</td><td align=center>Timestamp</td><td>e.g. Sun, 19 May 2002 15:21:36 GMT</td></tr>
+<tr><td>mad:propCommunity</td><td>item</td><td>Community in which this listing is located</td><td align=center>Text (100)</td><td>e.g. "Windward" (may be more than one per item)</td></tr>
+<tr><td>mad:propSchool</td><td>item</td><td>School this listing would attend</td><td align=center>Text (100)</td><td>e.g. "Windward Elementary" (may be more than one per item)</td></tr>
+<tr><td>mad:propFeature</td><td>item</td><td>Feature of this listing</td><td align=center>Text (50)</td><td>e.g. "Swimming Pool" (may be more than one per item)</td></tr>
+<tr><td>mad:propImage</td><td>item</td><td>Images of this property</td><td align=center>container</td><td>No value. (may be more than one per item)</td></tr>
+<tr><td>mad:imageURL</td><td>mad:propImage</td><td>URL to the image of this property</td><td align=center>Text (255)</td><td>e.g. "http://www.myagentdesk.com/servlet/image?id=2314"</td></tr>
+<tr><td>mad:imageCaption</td><td>mad:propImage</td><td>Caption for this image</td><td align=center>Text (100)</td><td>e.g. "Family Room"</td></tr>
+<tr><td>guid</td><td>item</td><td>Unique property ID (Same as mad:propId)</td><td align=center>Text (20)</td><td>e.g. "GARS12345"</td></tr>
+</table>
+<a name="openhouses">
+<h2>MAD Open Houses</h2>
+MyAgentDesk open houses published at <a href="http://www.myagentdesk.com/servlet/datafeed?content=openhouses">http://www.myagentdesk.com/servlet/datafeed?content=openhouses</a><p>
+<!--
+The following optional parameters may also be specified.<p>
+<b>id</b> - Comma separated list of property Ids (all other parameters are ignored)<br>
+<b>zip</b> - Comma separated list of zip codes (all other parameters are ignored)<br>
+<b>state</b> - Comma separated list of two character abbreviations (all other parameters are ignored if more than one is specified).<br>
+<b>county</b> - Comma separated list of county names (one and only one state must also be specified)<br>
+<b>city</b> - Comma separated list of city names (one and only one state must also be specified).<br>
+<p>
+-->
+<table border=1 cellpadding=10 cellspacing=0>
+<tr><th>Element</th><th>Parent Element</th><th>Description</th><th>Data Type</th><th>Example</th></tr>
+<tr><td>rss</td><td></td><td>RSS Feed</td><td align=center>container</td><td>No value</td></tr>
+<tr><td>channel</td><td>rss</td><td>RSS Channel</td><td align=center>container</td><td>No value</td></tr>
+<tr><td>title</td><td>channel</td><td>Channel title</td><td align=center>Text (255)</td><td>Channel title e.g. "MyAgentDesk.com Open Houses"</td></tr>
+<tr><td>link</td><td>channel</td><td>Link to channel description</td><td align=center>Text (255)</td><td>URL to this document</td></tr>
+<tr><td>description</td><td>channel</td><td>Channel description</td><td align=center>Text (1024)</td><td>Description of the channel</td></tr>
+<tr><td>pubDate</td><td>channel</td><td>Publish time of the information</td><td align=center>Timestamp</td><td>e.g. Sun, 19 May 2002 15:21:36 GMT</td></tr>
+<tr><td>ttl</td><td>channel</td><td>Time to live in minutes</td><td align=center>Integer</td><td>e.g. 60</td></tr>
+<tr><td>mad:region</td><td>channel</td><td>Region specified in the request</td><td align=center>Text (255)<br>(optional)</td><td>e.g. "Atlanta, GA"</td></tr>
+<tr><td>item</td><td>channel</td><td>Link for this item</td><td align=center>Text (255)</td><td>e.g. "http://www.myagentdesk.com/servlet/listing/GARS1234"</td></tr>
+<tr><td>link</td><td>item</td><td>Link for this open house</td><td align=center>Text (255)</td><td>e.g. "http://www.myagentdesk.com/servlet/listing/GARS1234"</td></tr>
+<tr><td>mad:propId</td><td>item</td><td>Unique property ID</td><td align=center>Text (20)</td><td>e.g. "GARS12345"</td></tr>
+<tr><td>mad:agentName</td><td>item</td><td>Agent name</td><td align=center>Text (255)</td><td>e.g. "Johnny Appleseed"</td></tr>
+<tr><td>mad:agentEmail</td><td>item</td><td>Agent email address</td><td align=center>Text (255)</td><td>e.g. "johnny@myagentdesk.com"</td></tr>
+<tr><td>mad:agentPhone</td><td>item</td><td>Agent telephone number</td><td align=center>Text (15)</td><td>e.g. "(555) 123-4567"</td></tr>
+<tr><td>mad:agentCompany</td><td>item</td><td>Agent's Realty company name</td><td align=center>Text (50)</td><td>e.g. "Prudential Georgia Realty"</td></tr>
+<tr><td>title</td><td>item</td><td>Open House Headline</td><td align=center>Text (500)</td><td>e.g. "Free Food!!!!"</td></tr>
+<tr><td>description</td><td>item</td><td>Open House Description</td><td align=center>Text (5000)</td><td>e.g. "Come join us and view this beautiful..."</td></tr>
+<tr><td>mad:propAddress1</td><td>item</td><td>Property address (first line)</td><td align=center>Text (255)</td><td>e.g. "123 N. Main St."</td></tr>
+<tr><td>mad:propAddress2</td><td>item</td><td>Property address (second line)</td><td align=center>Text (255)<br>(optional)</td><td>e.g. "Apartment 2B"</td></tr>
+<tr><td>mad:propCity</td><td>item</td><td>City in which the property is located</td><td align=center>Text (255)</td><td>e.g. "Atlanta"</td></tr>
+<tr><td>mad:propState</td><td>item</td><td>State in which the property is located</td><td align=center>Text (2)</td><td>e.g. "GA"</td></tr>
+<tr><td>mad:propZip</td><td>item</td><td>Zip in which the property is located</td><td align=center>Text (5)</td><td>e.g. "30315"</td></tr>
+<tr><td>mad:propPrice</td><td>item</td><td>Asking price of the property</td><td align=center>Decimal</td><td>e.g. "250000.00"</td></tr>
+<tr><td>mad:propBedrooms</td><td>item</td><td>Number of bedrooms</td><td align=center>Integer<br>(optional)</td><td>e.g. "5"</td></tr>
+<tr><td>mad:propBaths</td><td>item</td><td>Number of bathrooms</td><td align=center>Decimal<br>(optional)</td><td>e.g. "3.5"</td></tr>
+<tr><td>mad:propMLS</td><td>item</td><td>MLS number for property</td><td align=center>Text (50)<br>(optional)</td><td>e.g. "24852492"</td></tr>
+<tr><td>pubDate</td><td>item</td><td>Last publish time of this listing</td><td align=center>Timestamp</td><td>e.g. Sun, 19 May 2002 15:21:36 GMT</td></tr>
+<tr><td>mad:propMLS</td><td>item</td><td>MLS number for property</td><td align=center>Text (50)<br>(optional)</td><td>e.g. "24852492"</td></tr>
+<tr><td>mad:eventDate</td><td>item</td><td>Open House date</td><td align=center>Date</td><td>e.g. "MM/DD/YYYY"</td></tr>
+<tr><td>mad:eventStartTime</td><td>item</td><td>Open House start time</td><td align=center>24 hour Time</td><td>e.g. "10:00"</td></tr>
+<tr><td>mad:eventEndTime</td><td>item</td><td>Open House end time</td><td align=center>24 hour Time</td><td>e.g. "17:00"</td></tr>
+<tr><td>guid</td><td>item</td><td>Unique ID for this open house</td><td align=center>Text (20)</td><td>e.g. "MAD-PROMO-12345"</td></tr>
+</table>
+<a name="incentives">
+<h2>MAD Incentives</h2>
+MyAgentDesk buyer incentives published at <a href="http://www.myagentdesk.com/servlet/datafeed?content=incentives">http://www.myagentdesk.com/servlet/datafeed?content=incentives</a><p>
+<!--
+The following optional parameters may also be specified.<p>
+<b>id</b> - Comma separated list of property Ids (all other parameters are ignored)<br>
+<b>zip</b> - Comma separated list of zip codes (all other parameters are ignored)<br>
+<b>state</b> - Comma separated list of two character abbreviations (all other parameters are ignored if more than one is specified).<br>
+<b>county</b> - Comma separated list of county names (one and only one state must also be specified)<br>
+<b>city</b> - Comma separated list of city names (one and only one state must also be specified).<br>
+<p>
+-->
+<table border=1 cellpadding=10 cellspacing=0>
+<tr><th>Element</th><th>Parent Element</th><th>Description</th><th>Data Type</th><th>Example</th></tr>
+<tr><td>rss</td><td></td><td>RSS Feed</td><td align=center>container</td><td>No value</td></tr>
+<tr><td>channel</td><td>rss</td><td>RSS Channel</td><td align=center>container</td><td>No value</td></tr>
+<tr><td>title</td><td>channel</td><td>Channel title</td><td align=center>Text (255)</td><td>Channel title e.g. "MyAgentDesk.com Incentives"</td></tr>
+<tr><td>link</td><td>channel</td><td>Link to channel description</td><td align=center>Text (255)</td><td>URL to this document</td></tr>
+<tr><td>description</td><td>channel</td><td>Channel description</td><td align=center>Text (1024)</td><td>Description of the channel</td></tr>
+<tr><td>pubDate</td><td>channel</td><td>Publish time of the information</td><td align=center>Timestamp</td><td>e.g. Sun, 19 May 2002 15:21:36 GMT</td></tr>
+<tr><td>ttl</td><td>channel</td><td>Time to live in minutes</td><td align=center>Integer</td><td>e.g. 60</td></tr>
+<tr><td>mad:region</td><td>channel</td><td>Region specified in the request</td><td align=center>Text (255)<br>(optional)</td><td>e.g. "Atlanta, GA"</td></tr>
+<tr><td>item</td><td>channel</td><td>Link for this item</td><td align=center>Text (255)</td><td>e.g. "http://www.myagentdesk.com/servlet/listing/GARS1234"</td></tr>
+<tr><td>link</td><td>item</td><td>Link for this open house</td><td align=center>Text (255)</td><td>e.g. "http://www.myagentdesk.com/servlet/listing/GARS1234"</td></tr>
+<tr><td>mad:propId</td><td>item</td><td>Unique property ID</td><td align=center>Text (20)</td><td>e.g. "GARS12345"</td></tr>
+<tr><td>mad:agentName</td><td>item</td><td>Agent name</td><td align=center>Text (255)</td><td>e.g. "Johnny Appleseed"</td></tr>
+<tr><td>mad:agentEmail</td><td>item</td><td>Agent email address</td><td align=center>Text (255)</td><td>e.g. "johnny@myagentdesk.com"</td></tr>
+<tr><td>mad:agentPhone</td><td>item</td><td>Agent telephone number</td><td align=center>Text (15)</td><td>e.g. "(555) 123-4567"</td></tr>
+<tr><td>mad:agentCompany</td><td>item</td><td>Agent's Realty company name</td><td align=center>Text (50)</td><td>e.g. "Prudential Georgia Realty"</td></tr>
+<tr><td>title</td><td>item</td><td>Incentive Headline</td><td align=center>Text (500)</td><td>e.g. "Closing costs paid by seller!"</td></tr>
+<tr><td>description</td><td>item</td><td>Incentive Description</td><td align=center>Text (5000)</td><td>e.g. "Buy this home between now and ...."</td></tr>
+<tr><td>mad:propAddress1</td><td>item</td><td>Property address (first line)</td><td align=center>Text (255)</td><td>e.g. "123 N. Main St."</td></tr>
+<tr><td>mad:propAddress2</td><td>item</td><td>Property address (second line)</td><td align=center>Text (255)<br>(optional)</td><td>e.g. "Apartment 2B"</td></tr>
+<tr><td>mad:propCity</td><td>item</td><td>City in which the property is located</td><td align=center>Text (255)</td><td>e.g. "Atlanta"</td></tr>
+<tr><td>mad:propState</td><td>item</td><td>State in which the property is located</td><td align=center>Text (2)</td><td>e.g. "GA"</td></tr>
+<tr><td>mad:propZip</td><td>item</td><td>Zip in which the property is located</td><td align=center>Text (5)</td><td>e.g. "30315"</td></tr>
+<tr><td>mad:propPrice</td><td>item</td><td>Asking price of the property</td><td align=center>Decimal</td><td>e.g. "250000.00"</td></tr>
+<tr><td>mad:propBedrooms</td><td>item</td><td>Number of bedrooms</td><td align=center>Integer<br>(optional)</td><td>e.g. "5"</td></tr>
+<tr><td>mad:propBaths</td><td>item</td><td>Number of bathrooms</td><td align=center>Decimal<br>(optional)</td><td>e.g. "3.5"</td></tr>
+<tr><td>mad:propMLS</td><td>item</td><td>MLS number for property</td><td align=center>Text (50)<br>(optional)</td><td>e.g. "24852492"</td></tr>
+<tr><td>pubDate</td><td>item</td><td>Last publish time of this listing</td><td align=center>Timestamp</td><td>e.g. Sun, 19 May 2002 15:21:36 GMT</td></tr>
+<tr><td>mad:propMLS</td><td>item</td><td>MLS number for property</td><td align=center>Text (50)<br>(optional)</td><td>e.g. "24852492"</td></tr>
+<tr><td>guid</td><td>item</td><td>Unique ID for this incentive</td><td align=center>Text (20)</td><td>e.g. "MAD-PROMO-12345"</td></tr>
+</table>
+</body>
+</html>

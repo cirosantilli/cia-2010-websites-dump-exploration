@@ -1,0 +1,304 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3c.org/TR/1999/REC-html401-19991224/loose.dtd">
+<HTML><HEAD><TITLE>Pips World School</TITLE>
+<META content="text/html; charset=windows-1252" http-equiv=Content-Type><LINK 
+rel="shortcut icon" type=image/x-icon href="images/favicon.ico"><LINK 
+rel=stylesheet type=text/css href="nav.css" 
+media=screen><LINK rel=stylesheet type=text/css 
+href="style_common.css" media=screen><LINK 
+rel=stylesheet type=text/css 
+href="style_gold.css" media=screen>
+
+
+
+<SCRIPT type=text/javascript 
+src="prototype.js"></SCRIPT>
+
+<SCRIPT type=text/javascript 
+src="scriptaculous.js"></SCRIPT>
+
+<SCRIPT type=text/javascript 
+src="lightbox.js"></SCRIPT>
+<LINK rel=stylesheet type=text/css 
+href="lightbox.css" media=screen>
+</HEAD>
+<BODY><!-- ****** Google Analytics Code ****** -->
+<SCRIPT type=text/javascript>
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</SCRIPT>
+
+<SCRIPT type=text/javascript>
+var pageTracker = _gat._getTracker("UA-2481176-2");
+pageTracker._trackPageview();
+</SCRIPT>
+<!-- *********************************** --><!-- HEADER DIV BEGINS -->
+<DIV style="WIDTH: 1015px"><!-- *** ALL JS CODES THAT ARE TO BE INCLUDED IN THE BODY TAG -->
+<DIV id=dhtmltooltip></DIV>
+<p>
+  <SCRIPT type=text/javascript>
+
+/***********************************************
+* Cool DHTML tooltip script- © Dynamic Drive DHTML code library (www.dynamicdrive.com)
+* This notice MUST stay intact for legal use
+* Visit Dynamic Drive at http://www.dynamicdrive.com/ for fullsource code
+***********************************************/
+
+var offsetxpoint=-60 //Customize x offset of tooltip
+var offsetypoint=20 //Customize y offset of tooltip
+var ie=document.all
+var ns6=document.getElementById && !document.all
+var enabletip=false
+if (ie||ns6)
+var tipobj=document.all? document.all["dhtmltooltip"] : document.getElementById? document.getElementById("dhtmltooltip") : ""
+
+function ietruebody(){
+return (document.compatMode && document.compatMode!="BackCompat")? document.documentElement : document.body
+}
+
+function ddrivetip(thetext, thecolor, thewidth){
+if (ns6||ie){
+if (typeof thewidth!="undefined") tipobj.style.width=thewidth+"px"
+if (typeof thecolor!="undefined" && thecolor!="") tipobj.style.backgroundColor=thecolor
+tipobj.innerHTML=thetext
+enabletip=true
+return false
+}
+}
+
+function positiontip(e){
+if (enabletip){
+var curX=(ns6)?e.pageX : event.clientX+ietruebody().scrollLeft;
+var curY=(ns6)?e.pageY : event.clientY+ietruebody().scrollTop;
+//Find out how close the mouse is to the corner of the window
+var rightedge=ie&&!window.opera? ietruebody().clientWidth-event.clientX-offsetxpoint : window.innerWidth-e.clientX-offsetxpoint-20
+var bottomedge=ie&&!window.opera? ietruebody().clientHeight-event.clientY-offsetypoint : window.innerHeight-e.clientY-offsetypoint-20
+
+var leftedge=(offsetxpoint<0)? offsetxpoint*(-1) : -1000
+
+//if the horizontal distance isn't enough to accomodate the width of the context menu
+if (rightedge<tipobj.offsetWidth)
+//move the horizontal position of the menu to the left by it's width
+tipobj.style.left=ie? ietruebody().scrollLeft+event.clientX-tipobj.offsetWidth+"px" : window.pageXOffset+e.clientX-tipobj.offsetWidth+"px"
+else if (curX<leftedge)
+tipobj.style.left="5px"
+else
+//position the horizontal position of the menu where the mouse is positioned
+tipobj.style.left=curX+offsetxpoint+"px"
+
+//same concept with the vertical position
+if (bottomedge<tipobj.offsetHeight)
+tipobj.style.top=ie? ietruebody().scrollTop+event.clientY-tipobj.offsetHeight-offsetypoint+"px" : window.pageYOffset+e.clientY-tipobj.offsetHeight-offsetypoint+"px"
+else
+tipobj.style.top=curY+offsetypoint+"px"
+tipobj.style.visibility="visible"
+}
+}
+
+function hideddrivetip(){
+if (ns6||ie){
+enabletip=false
+tipobj.style.visibility="hidden"
+tipobj.style.left="-1000px"
+tipobj.style.backgroundColor=''
+tipobj.style.width=''
+}
+}
+
+document.onmousemove=positiontip
+
+</SCRIPT>
+
+  <table width="980" height="625" border="0" align="left" cellpadding="0" cellspacing="0" id="Table_01">
+    <tr>
+      <td width="980" colspan="5"><img src="images/contact_01.jpg" width="980" height="24" alt="" /></td>
+    </tr>
+    <tr>
+      <td bgcolor="#333333"><DIV id=navcontainer>
+      <!--	<script type="text/javascript">js_init();</script> -->
+      <DIV id=navbar>
+        <SCRIPT type=text/javascript>
+						<!--//--><![CDATA[//><!--
+							navHover = function() {
+								var lis = document.getElementById("navbar").getElementsByTagName("LI");
+								for (var i=0; i<lis.length; i++) {
+									lis[i].onmouseover=function() {
+										this.className+=" sfhover";
+									}
+									lis[i].onmouseout=function() {
+										this.className=this.className.replace(new RegExp(" sfhover\\b"), "");
+									}
+								}
+							}
+							if (window.attachEvent) window.attachEvent("onload", navHover);
+						//--><!]]>
+					</SCRIPT>
+        <UL id=mainlevel>
+          <LI style="BACKGROUND: #a92c3c" class=mainlevel><A class=mainlevel 
+  href="index.html">home</A>
+              <UL>
+                <LI style="BACKGROUND: #a92c3c" class=sublevel><A class=sublevel 
+    href="contact.html">Contacts</A></LI>
+              </UL>
+          </LI>
+          <LI style="BACKGROUND: #cbbd0a" class=mainlevel><A class=mainlevel 
+  href="about.html">about pips</A>
+              <UL>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="board.html">Board</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="vision.html">Vision & Values</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="facts.html">Speed Facts</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="mentor.html">Mentor</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="director.html">Director-Principal</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="affiliation.html">Affiliation</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="team.html">Pips Structure</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="stressfree.html">Stress Free Culture</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="almanac.html">Almanac</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="strategicplan.html">Strategic Plan</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="technology.html">Technology</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="codes.html">Codes & Policies</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="handbooks.html">Handbooks</A></LI>
+                <LI style="BACKGROUND: #cbbd0a" class=sublevel><A class=sublevel 
+    href="recruitments.html">Recruitments</A></LI>
+              </UL>
+          </LI>
+          <LI style="BACKGROUND: #cc613d" class=mainlevel><A class=mainlevel 
+  href="admissions.html">admissions</A>
+              <UL>
+                <LI style="BACKGROUND: #cc613d" class=sublevel><A class=sublevel 
+    href="policies.html">Policies</A></LI>
+                <LI style="BACKGROUND: #cc613d" class=sublevel><A class=sublevel 
+    href="procedure.html">Procedure</A></LI>
+                <LI style="BACKGROUND: #cc613d" class=sublevel><A class=sublevel 
+    href="fees.html">Fees</A></LI>
+                <LI style="BACKGROUND: #cc613d" class=sublevel><A class=sublevel 
+    href="faq.html">FAQ's</A></LI>
+                <LI style="BACKGROUND: #cc613d" class=sublevel><A class=sublevel 
+    href="visitpips.html">Visit Pips</A></LI>
+                <LI style="BACKGROUND: #cc613d" class=sublevel><A class=sublevel 
+    href="apply.html">Apply Online</A></LI>
+                <LI style="BACKGROUND: #cc613d" class=sublevel><A class=sublevel 
+    href="download.html">Download Forms</A></LI>
+              </UL>
+          </LI>
+          <LI style="BACKGROUND: #86ccdd" class=mainlevel><A class=mainlevel 
+  href="academics.html">academics</A>
+              <UL>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="overview.html">Overview</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="methodology.html">Methodology</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="curriculum.html">Curriculum</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="library.html">Library</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="faculty.html">Faculty</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="facilities.html">Facilities</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="sciences.html">Deptt. of Sciences</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="maths.html">Deptt. of Maths</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="humanities.html">Deptt. of Humanities</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="wlanguages.html">World Languages</A></LI>
+                <LI style="BACKGROUND: #86ccdd" class=sublevel><A class=sublevel 
+    href="electives.html">Electives</A></LI>
+              </UL>
+          </LI>
+          <LI style="BACKGROUND: #f2b934" class=mainlevel><A class=mainlevel 
+  href="afaracademics.html">afar academics</A>
+              <UL>
+                <LI style="BACKGROUND: #f2b934" class=sublevel><A class=sublevel 
+    href="afaroverview.html">Overview</A></LI>
+                <LI style="BACKGROUND: #f2b934" class=sublevel><A class=sublevel 
+    href="sports.html">Sports</A></LI>
+                <LI style="BACKGROUND: #f2b934" class=sublevel><A class=sublevel 
+    href="music.html">Extra Curricular</A></LI>
+                <LI style="BACKGROUND: #f2b934" class=sublevel><A class=sublevel 
+    href="clubs.html">Clubs</A></LI>
+                <LI style="BACKGROUND: #f2b934" class=sublevel><A class=sublevel 
+    href="expeditions.html">Expeditions</A></LI>
+                <LI style="BACKGROUND: #f2b934" class=sublevel><A class=sublevel 
+    href="softskills.html">Softskills</A></LI>
+                <LI style="BACKGROUND: #f2b934" class=sublevel><A class=sublevel 
+    href="guidance.html">Guidance Cell</A></LI>
+              </UL>
+          </LI>
+          <LI style="BACKGROUND: #878fc7" class=mainlevel><A class=mainlevel 
+  href="schoollife.html">school life</A>
+              <UL>
+                <LI style="BACKGROUND: #878fc7" class=sublevel><A class=sublevel 
+    href="life.html">Life at PIPS</A></LI>
+                <LI style="BACKGROUND: #878fc7" class=sublevel><A class=sublevel 
+    href="residences.html">Residences</A></LI>
+                <LI style="BACKGROUND: #878fc7" class=sublevel><A class=sublevel 
+    href="dayinschool.html">Day in School</A></LI>
+                <LI style="BACKGROUND: #878fc7" class=sublevel><A class=sublevel 
+    href="uniform.html">Uniform</A></LI>
+                <LI style="BACKGROUND: #878fc7" class=sublevel><A class=sublevel 
+    href="cuisines.html">Cuisines</A></LI>
+                <LI style="BACKGROUND: #878fc7" class=sublevel><A class=sublevel 
+    href="pastoral.html">Pastoral Services</A></LI>
+                <LI style="BACKGROUND: #878fc7" class=sublevel><A class=sublevel 
+    href="healthoffice.html">Health Office</A></LI>
+                <LI style="BACKGROUND: #878fc7" class=sublevel><A class=sublevel 
+    href="religious.html">Religious Life</A></LI>
+              </UL>
+          </LI>
+          <LI style="BACKGROUND: #f37781" class=mainlevel><A class=mainlevel 
+  href="community.html">community</A>
+              <UL>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="studentsection.html">Student's Section</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="childrights.html">Child Rights</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="duties.html">Student Duties</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="facultysection.html">Faculty's Section</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="parentsection.html">Parent's Section</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="eveningprayers.html">Evening Prayers</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="socialservices.html">Social Services</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="lost.html">Lost & Found</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="notice.html">Notice Board</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="press.html">Press</A></LI>
+                <LI style="BACKGROUND: #f37781" class=sublevel><A class=sublevel 
+    href="blog.html">Blog</A></LI>
+              </UL>
+          </LI>
+        </UL>
+      </DIV>
+      <!-- /header -->
+    </DIV></td>
+    </tr>
+    <tr>
+      <td><img src="images/contact_03.jpg" width="980" height="573" border="0" usemap="#Map" /></td>
+    </tr>
+  </table>
+</div>
+
+
+<map name="Map" id="Map">
+  <area shape="rect" coords="771,462,957,540" href="mailto:chuck@pipsworldschool.com" /><area shape="rect" coords="769,380,959,454" href="mailto:mentor@pipsworldschool.com" /><area shape="rect" coords="264,493,492,512" href="mailto:chuck@pipsworldschool.com" />
+</map></body>
+</html>

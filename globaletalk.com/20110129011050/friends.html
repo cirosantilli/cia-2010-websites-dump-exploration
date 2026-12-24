@@ -1,0 +1,345 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head id="Head1" runat="server">
+
+    <title>E-Talk</title>
+        
+            <link href="css/style.css" rel="stylesheet" type="text/css" />
+<script src="Scripts/AC_RunActiveContent.js" type="text/javascript"></script>
+
+<script language="javascript" type="text/javascript">
+<!--
+function ShowTooltip()
+            {
+                                
+                                    
+       	var str=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].value;
+                                    
+       	rate= str.split(',');                                  
+                                                                    
+      	var result1 = rate[0] * Math.pow(10, 4)
+                                    var result2 = Math.round(result1)
+                                    var result_uk = result2 / Math.pow(10, 4)
+                                    var result_uk = result_uk.toFixed(4)
+                                    
+                                    var result3 = rate[1] * Math.pow(10, 4)
+                                    var result4 = Math.round(result3)
+                                    var result_euro = result4 / Math.pow(10, 4)
+                                    var result_euro= result_euro.toFixed(4)
+                                    
+                                    
+                                    var result4 = rate[2] * Math.pow(10, 4)
+                                    var result5 = Math.round(result3)
+                                    var result_other = result4 / Math.pow(10, 4)
+                                    var result_other = result_other.toFixed(4)
+                                   
+                                    if (document.form1.drp_calling.options[document.form1.drp_calling.selectedIndex].value ==1){
+                                    
+                                           document.getElementById("TABLE_RATES").style.border=1;
+                                       
+                                        document.getElementById("td_country").style.color = "white";
+                                        document.getElementById("td_country").style.font.bold;
+                                        document.getElementById("td_country").innerHTML="Zone Name";
+                                        
+                                        document.getElementById("td_permin").style.color = "white";
+                                        document.getElementById("td_permin").style.font.bold;
+                                        document.getElementById("td_permin").innerHTML="Rate Per Minute";
+                                        
+                                        document.getElementById("td_country_value").style.color = "white";
+                                        document.getElementById("td_country_value").style.font.bold;
+                                        document.getElementById("td_country_value").innerHTML=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].text;
+                                        
+                                        
+                                        document.getElementById("td_permin_value").style.color = "white";
+                                        document.getElementById("td_permin_value").style.font.bold;
+                                        document.getElementById("td_permin_value").innerHTML=result_uk;
+                                    
+                                    }else if(document.form1.drp_calling.options[document.form1.drp_calling.selectedIndex].value ==2){
+                                        document.getElementById("td_country").style.color = "white";
+                                        document.getElementById("td_country").style.font.bold;
+                                        document.getElementById("td_country").innerHTML="Zone Name";
+                                        
+                                        document.getElementById("td_permin").style.color = "white";
+                                        document.getElementById("td_permin").style.font.bold;
+                                        document.getElementById("td_permin").innerHTML="Rate Per Minute";
+                                        
+                                        document.getElementById("td_country_value").style.color = "white";
+                                        document.getElementById("td_country_value").style.font.bold;
+                                        document.getElementById("td_country_value").innerHTML=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].text;
+                                        
+                                        
+                                        document.getElementById("td_permin_value").style.color = "white";
+                                        document.getElementById("td_permin_value").style.font.bold;
+                                        document.getElementById("td_permin_value").innerHTML=result_euro;
+                                    
+                                    }else if(document.form1.drp_calling.options[document.form1.drp_calling.selectedIndex].value ==3){
+                                    
+                                        document.getElementById("td_country").style.color = "white";
+                                        document.getElementById("td_country").style.font.bold;
+                                        document.getElementById("td_country").innerHTML="Zone Name";
+                                        
+                                        document.getElementById("td_permin").style.color = "white";
+                                        document.getElementById("td_permin").style.font.bold;
+                                        document.getElementById("td_permin").innerHTML="Rate Per Minute";
+                                        
+                                        document.getElementById("td_country_value").style.color = "white";
+                                        document.getElementById("td_country_value").style.font.bold;
+                                        document.getElementById("td_country_value").innerHTML=document.form1.drp_dest.options[document.form1.drp_dest.selectedIndex].text;
+                                        
+                                        
+                                        document.getElementById("td_permin_value").style.color = "white";
+                                        document.getElementById("td_permin_value").style.font.bold;
+                                        document.getElementById("td_permin_value").innerHTML=result_other;  
+                                    
+                                    
+                                    
+                                    }
+                            
+                    }
+
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+//-->
+</script>
+<style type="text/css">
+<!--
+.style53 {	font-size: 14px;
+	font-weight: bold;
+	color: #678DCE;
+}
+.style55 {font-size: 10px}
+    .style56
+    {
+        height: 12px;
+    }
+    .style57
+    {
+        text-align: justify;
+    }
+    .style58
+    {
+        text-align: center;
+    }
+-->
+</style>
+</head>
+<body>
+<form id="Form1" name="form1" runat=server>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td><div align="center">
+      <table  border="0" align="center" cellpadding="0" cellspacing="0" >
+        <tr>
+          <td style="width:780px;  bottom left repeat-x">
+            <div style="line-height:0px; font-size:0px; margin:0px">
+              <div align="center">              </div>
+            </div></td>
+        </tr>
+        <tr>
+          <td style="width:780px;  bottom left repeat-x"><table width="766" border="0" cellpadding="2" cellspacing="2" bgcolor="#D4D0C8">
+            <tr>
+              <td bgcolor="#000000" style="width: 756px"><script type="text/javascript">
+AC_FL_RunContent( 'codebase','http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,29,0','width','766','height','160','src','swf/headerfv7subpages','quality','high','pluginspage','http://www.macromedia.com/go/getflashplayer','movie','swf/headerfv7subpages' ); //end AC code
+</script><noscript><object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,29,0" width="766" height="160">
+                <param name="movie" value="swf/headerfv7subpages.swf" />
+                <param name="quality" value="high" />
+                <embed src="swf/headerfv7subpages.swf" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="766" height="160"></embed>
+              </object></noscript></td>
+            </tr>
+            <tr>
+              <td width="756" style="width: 756px"><p align="center">
+                  <table border="0" width="697">
+                      <tr>
+                        <td align="left" style="width: 693px"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                          <tr>
+                            <td><img src="images/talk.png" alt="Friends and Family" width="228" height="70" /></td>
+                            <td align="right">&nbsp;</td>
+                          </tr>
+                        </table></td>
+                      </tr>
+                      <tr>
+                        <td style="width: 693px"><div align="left"></div>
+                          <strong>
+                          <hr align="left" width="100%" size="1" />
+                          </strong></td>
+                      </tr>
+                      <tr>
+                          <td style="width: 693px">
+                            <div align="justify"><strong>What is eTalk Friends&amp;Family?</strong><br />
+                              <br />
+                              <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tr>
+                                  <td height="293" align="left"><div align="justify">
+                                      <div class="style57">
+                                          eTalk Friends&amp;Family is an unlimited calling package for staying in touch with your Friends&amp;Family from your home country without having to worry about the cost of calls. You can stay connected to your registered Friends&amp;Family connections 24 hours a day without having to worry about cost. That is a massive 720 hours of Talk Time!!! <br />
+                                    <br>
+                                      &nbsp;
+                                      </div>
+                                      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                                        <tr>
+                                          <td align="center"><img src="images/sl_n.jpg" width="78" height="50" /></td>
+                                          <td width="1%" align="center">&nbsp;</td>
+                                          <td align="center"><img src="images/ghana_n.jpg" width="75" height="47" /></td>
+                                          <td width="1%" align="center">&nbsp;</td>
+                                          <td align="center"><img src="images/india_n.jpg" width="75" height="47" /></td>
+                                          <td rowspan="16" align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center"><span class="style53"><img src="images/pound.jpg" width="7" height="8" /><span class="style55">10 Per Month</span></span></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center"><span class="style53"><img src="images/pound.jpg" width="7" height="8" /><span class="style55">15 Per Month</span></span></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center"><span class="style53"><img src="images/pound.jpg" width="7" height="8" /><span class="style55">10 Per Month</span></span></td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center" class="fl">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center" class="fl">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center" class="fl">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center" class="fl"><a href="#" onclick="MM_openBrWindow('howdoes.html#SriLanka','','')">How does it work? </a></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center" class="fl"><a href="#" onclick="MM_openBrWindow('howdoes.html#Ghana','','')">How does it work? </a></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center" class="fl"><a href="#" onclick="MM_openBrWindow('howdoes.html#India','','')">How does it work? </a></td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center" class="fl">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center" class="fl">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center" class="fl">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center" class="fl"><a href="uk_lk_tg/notice.aspx">I like to Register</a></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center" class="fl"><a href="uk_gh_tg/notice.aspx">I like to Register</a></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center" class="fl"><a href="uk_ind_aircel/notice.aspx">I like to Register</a></td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center" class="style56"></td>
+                                          <td align="center" class="style56"></td>
+                                          <td align="center" class="style56"></td>
+                                          <td align="center" class="style56"></td>
+                                          <td align="center" class="style56"></td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center"><img src="images/phill.jpg" width="78" height="50" /></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center"><span class="style53"><img src="images/pound.jpg" width="7" height="8" /><span class="style55">15 Per Month</span></span></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center" class="fl"><a href="#" onclick="MM_openBrWindow('howdoes.html#Philipphines','','')">How does it work? </a></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td align="center" class="fl"><a href="uk_phil_sun/notice.aspx">I like to Register</a></td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                          <td align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td colspan="6" align="center" class="fl"><a href="#"></a></td>
+                                        </tr>
+                                        <tr>
+                                          <td colspan="6" align="center">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                          <td colspan="6" align="center">&nbsp;</td>
+                                        </tr>
+                                      </table>
+                                      <div class="style58">
+                                      <br>
+                                          To register you can call free on 0800-008-6450 or on 0207-993-0190, or click on &ldquo;I like to register&rdquo; links above to register online</div>
+                                  </div>
+                                    <p align="justify">&nbsp;</p>                                  </td>
+                                </tr>
+                              </table>
+                              <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tr>
+                                  <td><p>&nbsp;</p>                                  </td>
+                                </tr>
+                              </table>
+                            </div>
+                            <p align="justify">&nbsp;</p>                          </td>
+                      </tr>
+                  </table>
+              </p></td>
+            </tr>
+          </table>
+              <span style="font-size: 7pt"><span style="color: #cccccc">Copyright © 2007-2008 Global
+                  Traffic Ltd . All Rights Reserved</span><span style="color: #4d4a5e">. </span></span>
+              <br />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="width:780px; height:100%"><div align="center">
+              <p align="center"><br />
+&nbsp;</p>
+              <!-- End ImageReady Slices -->
+          </div></td>
+        </tr>
+      </table>
+    </div></td>
+  </tr>
+  <tr>
+    <td style="height: 4px">&nbsp;</td>
+  </tr>
+</table>
+                         
+</form>
+</body>
+</html>

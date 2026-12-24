@@ -1,0 +1,272 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+  <meta http-equiv="content-type" content="text/html; charset=windows-1250">
+
+  <title>HOA Websites, Community Websites, and Homeowner Association Web Sites</title>
+  <meta name="description" content="HOA websites and community websites by HOASpace.com, the solution of choice for homeowners associations across the country. We provide neighborhood, community, and homeowners association web sites.">
+
+  <link href="/templates/styles.css" rel="stylesheet" type="text/css">
+
+  <script language="JavaScript" src="/java/orderpage.js"></script>
+
+  <script src="https://www.rechargebilling.com/recharge.js/v1"></script>
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+  <script type="text/javascript">
+  Recharge.setKey('^RECHARGE_PUBLIC_KEY^');
+
+	function ResponseHandler(status, response) {
+	    if (response.error) {
+	         // Show the errors on the form
+			$('.payment-errors').text(response.error.message);
+			$('.submit-button').prop('disabled', false);
+	    } else {
+	        var form$ = $("#payment-form");
+	        // token contains id, last4, and card type
+	        var token = response['id'];
+	        // insert the token into the form so it gets submitted to the server
+	        form$.append("<input type='hidden' name='paymethod' value='" + token + "'/>");
+	        // and submit
+	        form$.get(0).submit();
+	    }
+	}
+
+	$(function() {
+	  $('#payment-form').submit(function(event) {
+	    // Disable the submit button to prevent repeated clicks
+	    $('.submit-button').prop('disabled', true);
+
+	    Recharge.createToken({
+	      cardNumber: $('#card-number').val(),
+	      cvv2: $('#cvv2').val(),
+	      expDate: $('#expiration-date').val()
+	    }, ResponseHandler);
+
+	    // Prevent the form from submitting with the default action
+	    return false;
+	  });
+	});
+  </script>
+
+  </head>
+
+  <body style="width:100%; height:100%; background-attachment:fixed;; background-image:url('/images/bg_hoaspace.jpg'); background-size:100%; background-repeat:no-repeat; background-color:#404040">
+
+   <div id=menubar class="menubar roundedbottomcorners centeralign">
+     <div class="centeralign" style="display:inline;"><a href="/index.htm" class="menulink">Home</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/features.htm" class="menulink">Features</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/pricing.htm" class="menulink">Pricing</a></div>
+     <div class="centeralign" style="display:inline;"><a href="http://hoademo.net" class="menulink" target="_blank">Demo</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/testimonials.htm" class="menulink">Testimonials</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/support.htm" class="menulink">Support</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/contact.htm" class="menulink">Contact</a></div>
+     <div class="centeralign" style="display:inline; padding-right:0 !important"><a href="/order.htm" class="menulink">Sign Up</a></div>
+   </div>
+
+   <div style="width:1000px; margin:10px auto 0 auto;"><img class="headerimage" src="/images/hoaspace_header2.png"></div>
+
+   <div style="width:1000px; margin:0 auto; position: relative;">
+   <a href="https://hoaspace.com/freetrial"><img src="/images/freetrial.png" name=freetrialbtn id=freetrialbtn border=0 style="position: absolute; top: -95px; left: 860px;" title="Click here for a FREE 30 day trial web site!" alt="Click here for a FREE 30 day trial web site!" onmouseover="document.freetrialbtn.src='/images/freetrialhover.png'" onmouseout="document.freetrialbtn.src='/images/freetrial.png'"></a>
+   </div>
+
+   <div id=page class="pagearea pagefont roundedtopcorners roundedbottomcorners boxshadow">
+       <div id=body class="bodyarea bodyfont">
+
+       <!-- START OF PAGE BODY CONTENT -->
+        <div style="position:relative">
+        <div style="position:absolute; top:-30px; left:0px;">
+        <a href="download/hoaspace_brochure.pdf" target="_blank" title="Download a printable brochure"><br>
+        <img src="images/brochure.png" name=brochureimg id=brochureimg border=0 onmouseover="document.brochureimg.src='images/brochure_on.png'" onmouseout="document.brochureimg.src='images/brochure.png'"><br>
+        <div class="smallfont" style="line-height: 1em; position:relative; top:-5px;">Brochure</div><br></a>
+        </div>
+        </div>
+
+        <div style="margin:10px auto; width: 700px; font-family: Georgia; color: navy; font-size: 12pt; text-align:center">
+        <b>Check out the features available with HOASpace.com</b><br>
+        </div>
+
+        <div style="margin:20px auto 0px auto; width:600px;">
+	    HOASpace offers the most sought-after features for a community web site, all in an easy-to-navigate
+	    user interface.  Anyone can set up and maintain an HOASpace web site -- you don't need to be a professional
+        webmaster or computer guru.  If you can operate a web browser, fill in fields and click the Save button,
+        you're all set.
+        </div>
+
+        <div class="centeralign largefont" style="margin:-10px auto 0 auto; width:600px;">
+        <a href="featurechart.htm" alt="Compare plan features" title="Compare plan features">
+        <b><span style="font-family:georgia,times new roman,serif;">Compare Plans <img src="images/compare.gif" style="border:none; position:relative; left:5px; top:5px"></span></b>
+        </a>
+        </div>
+
+        <!-- <div style="overflow-y:scroll; height:550px; width:600px; margin:10px auto 0 auto; border: 4px solid #818ca4; padding-left:10px;"> -->
+
+        <div style="margin: 25px auto 20px auto; width: 580px;">
+
+        <span style="font-family: Georgia; color: navy; font-size: 12pt;"><b>Customizable Content</b></span>
+        <hr class="horizrule" style="width:40%; margin-left:0;">
+        <img src="images/feature_customize.png" style="float:right; margin:-30px 100px 0 0; border: none;">
+        <ul style="margin:0 auto 20px auto; line-height:1.3em;">
+        <li>Customizable home page content including images and photos</li>
+        <li>Electronic downloadable documents with optional group restrictions</li>
+        <li>Customize menu option titles and which options appear</li>
+        <li>Community amenities (swimming pool, clubhouse, etc.) with photos</li>
+        <li>Board member listing with contact information and photos</li>
+        <li>Committee and Club member listings</li>
+        <li>Block Captain listing with email links</li>
+        <li>Customizable "About Us" page for community information</li>
+        <li>Web links to other community-related web pages, organized by category</li>
+        <li>Frequently Asked Questions (FAQs), organized by category</li>
+        <li>Services listing for local vendor advertisements</li>
+        <li>Local utility companies (cable, phone, etc.) contact information</li>
+        <li>Customizable context-sensitive help for all site features</li>
+        <li>Modify the instructions at the top of each feature to fit your community</li>
+        <li>Display a slideshow of your favorite photo gallery on the home page</li>
+        <li>Add custom text to common e-mail notifications sent from the site</li>
+        <li>Optionally enable the Google Translate&trade; service to transalate pages</li>
+        </ul>
+
+        <span style="font-family: Georgia; color: navy; font-size: 12pt;"><b>News and Events</b></span>
+        <hr class="horizrule" style="width:40%; margin-left:0;">
+        <img src="images/feature_news.png" style="float:right; margin:-30px 100px 0 0; border: none;">
+        <ul style="margin-top:0">
+        <li>Categorized community news bulletins with file attachments</li>
+        <li>Members can optionally be allowed to submit new news stories</li>
+        <li>Community calendar with detailed information for each event</li>
+        <li>Event calendar supports recurring events (daily, weekly, biweekly, etc.)</li>
+        <li>Local U.S. weather with current conditions and seven-day forecast</li>
+        <li>Photo galleries with slideshows</li>
+        <li>"What's New" feature quickly shows recent additions to the site</li>
+        <li>Vertical scrolling "Announcements" box for your home page</li>
+        <li>Horizontal scrolling marquee for important alerts on your home page</li>
+        <li>Display recent articles from RSS news feeds.</li>
+        <li>Optional popup alert window when visitors enter site</li>
+        <li>"Upcoming Events" box shows upcoming calendar events on home page</li>
+        <li>"Recent News" box shows most recent news stories on home page</li>
+        <li>"What's New" box shows most recent site additions on home page</li>
+        <li>"Recent Discussions" box shows most recently active discussion topics</li>
+        <li>Web site search feature quickly locates content by keyword(s)</li>
+        </ul>
+
+        <span style="font-family: Georgia; color: navy; font-size: 12pt;"><b>Resident Interaction</b></span>
+        <hr class="horizrule" style="width:40%; margin-left:0;">
+        <img src="images/feature_interact.png" style="float:right; margin:-30px 100px 0 0; border: none;">
+        <ul style="margin:0 auto 20px auto; line-height:1.3em;">
+        <li>Multi-category, multi-topic discussion board with file attachments</li>
+        <li>Members can alert the webmaster of inappropriate discussion board content</li>
+        <li>Polls and surveys</li>
+        <li>Residents can register to attend calendar events</li>
+        <li>Reservation system for community amenities</li>
+        <li>Customizable fill-in forms with text fields, pulldown lists, and checkboxes</li>
+        <li>Classified ads with photos and featured ads on home page</li>
+        <li>Suggestion/Problem report form</li>
+        <li>Pet registry with photos and featured pet</li>
+        <li>Recipe book with photos</li>
+        <li>Collect dues and fees online using credit cards or e-checks<span style="font-size:6pt; position: relative; top:-3px"> 1</span></li>
+        <li>Inbox and outbox for private messages between residents</li>
+        </ul>
+
+        <span style="font-family: Georgia; color: navy; font-size: 12pt;"><b>Member Profiles</b></span>
+        <hr class="horizrule" style="width:40%; margin-left:0;">
+        <img src="images/feature_members.png" style="float:right; margin:-30px 100px 0 0; border: none;">
+        <ul style="margin:0 auto 20px auto; line-height:1.3em;">
+        <li>Member photo may be uploaded to profile.
+        <li>Allows both primary and alternate address/contact information per profile</li>
+        <li>Up to 10 custom profile entry fields can be defined</li>
+        <li>Members can opt in/out of notifications for discussion, news, or calendar posts</li>
+        <li>Email confirmation sent to resident during registration or email update</li>
+        <li>Optionally notify administrator of new registrations and/or profile changes</li>
+        <li>Control whether name/address/phone are required fields</li>
+        <li>Assign members to various groups to control access to site features</li>
+        <li>Restrict a member from posting on the discussion boards</li>
+        <li>Personal visual theme for site can be chosen by each member</li>
+        <li>Menu text font style can be selected by each member</li>
+        <li>Members can hide personal profile information from other members</li>
+        <li>Supports entry of apartment, unit, or lot number</li>
+        <li>Export member listing to spreadsheet or delimited text file</li>
+        <li>Optionally create member profiles by importing from from text file</li>
+        </ul>
+
+        <span style="font-family: Georgia; color: navy; font-size: 12pt;"><b>Administration</b></span>
+        <hr class="horizrule" style="width:40%; margin-left:0;">
+        <img src="images/feature_admin.png"  style="float:right; margin:-30px 100px 0 0; border: none;">
+        <ul style="margin:0 auto 20px auto; line-height:1.3em;">
+        <li>Inuitive site administration</li>
+        <li>Customizable navigation menu with menu editor</li>
+        <li>Menus support two levels of submenus for each menu entry</li>
+        <li>Public and member-only menu items</li>
+        <li>File manager allows uploading of custom images, photos, or web pages</li>
+        <li>Automatic compression of uploaded photos and images</li>
+        <li>Several pre-designed visual themes are available, or create new ones</li>
+        <li>Custom web pages (built-in editor works like a mini word-processor)</li>
+        <li>Broadcast email messages to all residents or just certain groups</li>
+        <li>Send broadcast text messages to subscribing members' cell phones</li>
+        <li>Search for members feature</li>
+        <li>Member groups allow restricing specific content to certain members</li>
+        <li>Use member groups to assign administrative privileges to specific groups</li>
+        <li>Allow residents to optionally contact all members of a committee or club</li>
+        <li>Association action item management tool with ability to attach documents to items</li>
+        <li>Detailed web site usage statistics</li>
+        <li>Member activity logging</li>
+        <li>Sponsor ads with text or graphical banners linking to sponsor's web site</li>
+        <li>Create and download backups of site content</li>
+        <li>Select page to be displayed immediately upon member login and/or registration</li>
+        <li>Print formatted member listing with important address/contact information</li>
+        </ul>
+
+        <span style="font-family: Georgia; color: navy; font-size: 12pt;"><b>Security</b></span>
+        <hr class="horizrule" style="width:40%; margin-left:0;">
+        <img src="images/feature_security.png" style="float:right; margin:-30px 100px 0 0; border: none;">
+        <ul style="margin:0 auto 20px auto; line-height:1.3em;">
+        <li>Resident registration of user name and password with optional CAPTCHA</li>
+        <li>Resident login and logout screens with encryption</li>
+        <li>Select which menu options are public and which are private (members-only)</li>
+        <li>Optionally require approval of new user registrations by the administrator</li>
+        <li>Disable any registered member's profile to prevent access to the site</li>
+        <li>Ban specific IP addresses or IP address blocks from accessing the site</li>
+        <li>Optionally limit the number of failed logins before a temporary lockout</li>
+        </ul>
+
+        <span style="font-family: Georgia; color: navy; font-size: 12pt;"><b>Hosting</b></span>
+        <hr class="horizrule" style="width:40%; margin-left:0;">
+        <img src="images/feature_hosting.png" style="float:right; margin:-30px 100px 0 0; border: none;">
+        <ul style="margin:0 auto 20px auto; line-height:1.3em;">
+        <li>Hosted on dedicated server at <a href="http://www.singlehop.com/why_singlehop/data_center_details.php" target="_blank">SingleHop data center</a>.</li>
+        <li>Server protected by firewall and monitored 24/7/365.
+        <li>Ample server disk space for document and photo storage (varies per plan)</li>
+        <li>Your registered domain name pointed to your HOASpace web site<span style="font-size:6pt; position: relative; top:-3px"> 2</span></li>
+        <li>POP e-mail accounts with webmail access (varies per plan)</li>
+        <li>Mail forwarding with multiple recipient distribution per forwarder</li>
+        <li>SpamAssassin&trade; spam control applied to all incoming email</li>
+        </ul>
+        </font>
+
+        <div class="centeralign smallfont" style="margin-bottom:15px">(Included features vary per plan.)</div>
+
+
+        <ol style="font-size:8pt; color:gray; line-height:1.4em;">
+        <li>Requires a <i>PayPal</i>&trade; business account for credit card payments or <i>Green By Phone</i> account for e-check payments.</li>
+        <li>Domain name registration not included.  We will park your registered domain on your HOASpace
+        site at no additional charge or we will provide you with a free subdomain address for your site.</li>
+        </ol>
+        </font>
+
+        </div>
+        <!-- </div> -->
+       <!-- END OF PAGE BODY CONTENT -->
+       </div>
+
+       <hr class="horizrule">
+       <div id=footer class="footerarea footerfont">
+         <div class="footerlinkrow">
+         <a href="/privacy.htm" class="footerlink">Privacy Policy</a>
+         <a href="/about.htm" class="footerlink">About HOASpace.com</a>
+         <a href="/sitemap.htm" class="footerlink">Site Map</a>
+         </div>
+       </div>
+       <div class="copyright">&copy; Copyright 2013 Software with Brains, LLC</div>
+  </div>
+
+  <div id="popuphint" style="display:none;"></div>
+
+  </body>
+</html>

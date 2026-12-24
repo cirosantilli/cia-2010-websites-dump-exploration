@@ -1,0 +1,1427 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="description" content="SMF Benutzer Hilfe: &#220;bersicht" />
+	<meta name="robots" content="index" />
+	<meta name="keywords" content="trading card, sammelkarten, magic, shop, auktion, auction, fantasy, rollenspiel, roleplay, forum, diablo, diablo 3, diablo 2, gathering" />
+	<meta name="keywords" lang="en" content="trading card, magic, shop, auction, fantasy, roleplay, forum, diablo, diablo 3, diablo 2, gathering" />
+	<script language="JavaScript" type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/script.js?fin11"></script>
+	<script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+		var smf_theme_url = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage";
+		var smf_images_url = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images";
+		var smf_scripturl = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php";
+		var smf_iso_case_folding = false;
+		var smf_charset = "UTF-8";
+
+var persistclose=0 //set to 0 or 1. 1 means once the bar is manually closed, it will remain closed for browser session
+var startX = 50 //set x offset of bar in pixels
+var startY = 10 //set y offset of bar in pixels
+var verticalpos="frombottom" //enter "fromtop" or "frombottom"
+
+function iecompattest(){
+return (document.compatMode && document.compatMode!="BackCompat")? document.documentElement : document.body
+}
+
+function get_cookie(Name) {
+var search = Name + "="
+var returnvalue = "";
+if (document.cookie.length > 0) {
+offset = document.cookie.indexOf(search)
+if (offset != -1) {
+offset += search.length
+end = document.cookie.indexOf(";", offset);
+if (end == -1) end = document.cookie.length;
+returnvalue=unescape(document.cookie.substring(offset, end))
+}
+}
+return returnvalue;
+}
+
+function closebar(){
+if (persistclose)
+document.cookie="remainclosed=1"
+document.getElementById("topbar_02").style.visibility="hidden"
+}
+
+function staticbar(){
+    barheight=document.getElementById("topbar_02").offsetHeight
+    barwidth=document.getElementById("topbar_02").offsetWidth
+    var ns = (navigator.appName.indexOf("Netscape") != -1) || window.opera;
+    var d = document;
+    function ml(id){
+       var el=d.getElementById(id);
+       if (!persistclose || persistclose && get_cookie("remainclosed")=="")
+       el.style.visibility="visible"
+       if(d.layers)el.style=el;
+       el.sP=function(x,y){this.style.left=x+"px";this.style.top=y+"px";};
+       el.x = iecompattest().clientWidth - barwidth - startX;
+       if (verticalpos=="fromtop")
+       el.y = startY;
+       else{
+       el.y = ns ? pageYOffset + innerHeight : iecompattest().scrollTop + iecompattest().clientHeight;
+       el.y -= startY;
+       }
+       return el;
+    }
+    window.stayTopLeft=function(){
+       if (verticalpos=="fromtop"){
+       var pY = ns ? pageYOffset : iecompattest().scrollTop;
+       ftlObj.y += (pY + startY - ftlObj.y)/8;
+       }
+       else{
+       var pY = ns ? pageYOffset + innerHeight - barheight: iecompattest().scrollTop + iecompattest().clientHeight - barheight;
+       ftlObj.y += (pY - startY - ftlObj.y)/8;
+       }
+       ftlObj.sP(ftlObj.x, ftlObj.y);
+       setTimeout("stayTopLeft()", 10);
+    }
+    ftlObj = ml("topbar_02");
+    stayTopLeft();
+}
+
+if (window.addEventListener)
+window.addEventListener("load", staticbar, false)
+else if (window.attachEvent)
+window.attachEvent("onload", staticbar)
+else if (document.getElementById)
+window.onload=staticbar
+</script>
+  <script language="JavaScript" type="text/javascript"><!-- // -->
+		var smf_sitepreview_serviceurl = "http://images.websnapr.com/?size=S&url=";
+		var smf_sitepreview_bubble = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/bg3.png";
+		<!-- // Sitepreview v1.3 coded by Marook (http://www.marook-online.de) // -->
+  // ]]></script>
+	<script language="JavaScript" type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/sitepreview.js"></script>
+	<title>SMF Benutzer Hilfe: &#220;bersicht</title>
+	<link rel="stylesheet" type="text/css" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/style.css?fin11" />
+	<link rel="stylesheet" type="text/css" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/print.css?fin11" media="print" />
+	<link rel="stylesheet" type="text/css" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/regbar.css" />
+
+	   <!--[if IE]>
+   <style type="text/css">
+   /* IE hack to emulate the :hover & :focus pseudo-classes
+      Add the selectors below that required the extra attributes */
+   .windowbg_hover, .windowbg2_hover, .windowbg_hover3, .mail_hover { behavior: url("http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/pseudo-hover.htc"); }
+   </style>
+   <![endif]--><style type="text/css"> #topbar
+{
+   font-size:100%;
+   color: #000000;
+   position:absolute;
+   border: 4px solid green;
+   padding: 2px;
+   background-color:#ECFFBF;
+   width: 600px;
+   visibility: hidden;
+   z-index: 1000;
+}
+
+#topbar a:hover
+{ 
+	color: #FFFFFF;
+	background-color:#FF6600;
+}
+
+
+#topbar a:link
+{
+font-family: Arial,Verdana,Sans-serif,serif;
+font-size: 11px;
+font-weight: bold;
+text-decoration: none;
+color: #FF0000;
+}
+
+#topbar a:hover
+{
+color: #ffffff;
+text-decoration: underline;
+}</style>
+	<link rel="help" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help" target="_blank" />
+	<link rel="search" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=search" />
+	<link rel="contents" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php" /><script language="JavaScript" type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/Highslide/highslide.js"></script>
+	<script language="JavaScript" type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/Highslide/highslide.german.js"></script>
+	<link rel="stylesheet" type="text/css" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/Highslide/highslide.css" media="screen" />
+	<script type="text/javascript">
+    hs.graphicsDir = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/Highslide/";
+    hs.outlineType = "rounded-white";
+    hs.captionEval = "this.thumb.alt";
+    hs.transitions = ["expand", "crossfade"];
+    hs.align = "center";
+    hs.creditsText = "";
+    hs.creditsHref = "";
+    hs.creditsTitle = "";
+    if (hs.addSlideshow) hs.addSlideshow({
+        interval: 5000,
+        repeat: false,
+        useControls: true,
+		fixedControls: false,
+        overlayOptions: {
+        	opacity: 1,
+        	position: "top right",
+        	hideOnMouseOut: false
+		}
+    });
+  </script>
+	<link rel="alternate" type="application/rss+xml" title=" - RSS" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?type=rss;action=.xml" />
+	<script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+	function EzToogle(myEzItem,ezBlockID,myImage)
+	{
+		var ezCollapseState = 0;	
+	
+		if (document.getElementById && document.getElementById(myEzItem)!= null) {
+			if (document.getElementById(myEzItem).style.display == "none")
+			{ 
+				document.getElementById(myEzItem).style.display = "";
+				ezCollapseState = 0;
+			}
+			else
+			{ 
+				document.getElementById(myEzItem).style.display = "none";
+				ezCollapseState = 1;
+			}	
+		} else if (document.layers && document.layers[myEzItem]!= null) {
+			if (document.layers[myEzItem].display == "none")
+			{ 
+				document.layers[myEzItem].display = "";
+				ezCollapseState = 0;
+			}
+			else
+			{ 
+				document.layers[myEzItem].display = "none";
+				ezCollapseState = 1;
+			}	
+		} else if (document.all) {
+			if (document.all[myEzItem].style.display == "none")
+			{ 
+				document.all[myEzItem].style.display = ""; 
+				ezCollapseState = 0;
+			}
+			else
+			{ 
+				document.all[myEzItem].style.display = "none"; 
+				ezCollapseState = 1;	
+			}
+		}
+		
+		EzPortalSaveBlockState(ezBlockID,ezCollapseState);
+		if (myImage.src == "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/collapse.gif") 
+			myImage.src = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/expand.gif";
+		else 
+			myImage.src = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/collapse.gif";
+	
+	}
+	function EzPortalSaveBlockState(ezBlock,ezState)
+	{
+		var tempImage = new Image();
+		tempImage.src = smf_scripturl + (smf_scripturl.indexOf("?") == -1 ? "?" : "&") + "action=ezportal;sa=blockstate;blockid=" + ezBlock + ";state=" + ezState + ";sesc=" + "633ce3775b553f8c401a22283368f604" +  ";" + (new Date().getTime());
+			
+	}
+	// ]]></script>
+				<link rel="icon" href="http://www.dark-mysterious-worlds.com/Grafiken/DMW/URLs/Favoriten_Icon.gif" type="image/gif" />
+			  <script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+						var tpcurrent_leftbar = false
+						function tpshrinkHeaderLeftbar(mode)
+						{
+								document.cookie = "tpupshrink=" + (mode ? 1 : 0);
+								document.getElementById("tpupshrinkLeftbar").src = (mode ? "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPselect_left2.gif" : "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPselect_left.gif");
+
+								document.getElementById("tpleftbarHeader").style.display = mode ? "none" : "";
+
+								tpcurrent_leftbar = mode;
+						}
+				// ]]></script>
+			  <script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+						var tpcurrent_rightbar = false
+						function tpshrinkHeaderRightbar(mode)
+						{
+								document.cookie = "tpupshrink=" + (mode ? 1 : 0);
+								document.getElementById("tpupshrinkRightbar").src = (mode ? "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPselect_right2.gif" : "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPselect_right.gif");
+
+								document.getElementById("tprightbarHeader").style.display = mode ? "none" : "";
+
+								tpcurrent_rightbar = mode;
+						}
+				// ]]></script>
+	<link rel="stylesheet" type="text/css" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/tp-style.css?fin11" />
+	<link rel="stylesheet" type="text/css" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/tp-style.css?fin11" />
+	<script type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/tp-files/tp-plugins/javascript/mootools.js"></script>
+	<script type="text/javascript">
+	//the map object
+	var map = null;
+
+	//set page event handlers for onload and unload
+	if (window.attachEvent) {
+		window.attachEvent("onload", Page_Load);
+		window.attachEvent("onunload", Page_Unload); 
+	} else {
+		window.addEventListener("DOMContentLoaded", Page_Load, false);
+		window.addEventListener("unload", Page_Unload, false);
+	}
+
+	//load map    
+	function Page_Load() {
+		//add your map loading code here
+		
+	}  
+
+	//Clean up all objects
+	function Page_Unload() {
+		if (map!=null) {
+			map.Dispose();
+			map = null;
+		}
+	}
+	</script>
+       <script language=JavaScript>
+<!--
+//Disable right click script III- By Renigade (renigade@mediaone.net)
+//For full source code, visit http://www.dynamicdrive.com
+var message="";
+///////////////////////////////////
+function clickIE() {if (document.all) {(message);return false;}}
+function clickNS(e) {if 
+(document.layers||(document.getElementById&&!document.all)) {
+if (e.which==2||e.which==3) {(message);return false;}}}
+if (document.layers) 
+{document.captureEvents(Event.MOUSEDOWN);document.onmousedown=clickNS;}
+else{document.onmouseup=clickNS;document.oncontextmenu=clickIE;}
+
+document.oncontextmenu=new Function("return false")
+// --> 
+</script>
+		<link rel="stylesheet" type="text/css" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/help.css" />
+
+	<script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+		var current_header = false;
+
+		function shrinkHeader(mode)
+		{
+			document.cookie = "upshrink=" + (mode ? 1 : 0);
+			document.getElementById("upshrink").src = smf_images_url + (mode ? "/upshrink2.gif" : "/upshrink.gif");
+
+			document.getElementById("upshrinkHeader").style.display = mode ? "none" : "";
+			document.getElementById("upshrinkHeader2").style.display = mode ? "none" : "";
+
+			current_header = mode;
+		}
+	// ]]></script>
+		<script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+			var current_header_pmi = false;
+
+			function shrinkHeaderPMI(mode)
+			{
+				document.cookie = "upshrinkPMI=" + (mode ? 1 : 0);
+				document.getElementById("upshrink_pmi").src = smf_images_url + (mode ? "/expand.gif" : "/collapse.gif");
+
+				document.getElementById("upshrinkHeaderPMI").style.display = mode ? "none" : "";
+
+				current_header_pmi = mode;
+			}
+		// ]]>
+		</script>
+		<script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+			var current_header_pi = false;
+
+			function shrinkHeaderPI(mode)
+			{
+				document.cookie = "upshrinkPI=" + (mode ? 1 : 0);
+				document.getElementById("upshrink_pi").src = smf_images_url + (mode ? "/expand.gif" : "/collapse.gif");
+				document.getElementById("upshrinkHeaderPI").style.display = mode ? "none" : "";
+				current_header_pi = mode;
+			}
+		// ]]>
+		</script>
+		<script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+			var current_header_ic = false;
+
+
+			function shrinkHeaderIC(mode)
+			{
+				document.cookie = "upshrinkIC=" + (mode ? 1 : 0);
+				document.getElementById("upshrink_ic").src = smf_images_url + (mode ? "/expand.gif" : "/collapse.gif");
+				document.getElementById("upshrinkHeaderIC").style.display = mode ? "none" : "";
+				current_header_ic = mode;
+			}
+		// ]]></script>
+
+
+		<script language="javascript" type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/preloader.js"></script>
+
+
+<script language="JavaScript" type="text/javascript">
+function capsLock(e,div){
+keyCode = e.keyCode?e.keyCode:e.which;
+shiftKey = e.shiftKey?e.shiftKey:((keyCode == 16)?true:false);
+if(((keyCode >= 65 && keyCode <= 90) && !shiftKey)||((keyCode >= 97 && keyCode <= 122) && shiftKey))
+document.getElementById(div).style.visibility = 'visible';
+else
+document.getElementById(div).style.visibility = 'hidden';
+}
+</script>
+
+
+
+
+
+
+</head>
+
+
+
+		<body onload="PreloadFlag = true;"><script language="JavaScript" type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/cursor.js"></script><table width="100%" border="0" cellspacing="0" cellpadding="0"><tr><td width="100%"><div id="infobar"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=register"><p>Es scheint als ob Sie noch nicht Registriert sind in diesem Forum. Bitte hier klicken um zu registrieren, oder Name und Passwort eingeben.</p></a></div></td></tr></table>
+		<!-- Added Header -->
+		<a name="top"></a>
+		<div align="center">
+		<table width="95%" border="0" cellpadding="0" cellspacing="0">
+		<tr>
+		<td width="100%" align="left" valign="top">
+		<table width="100%" border="0" cellpadding="0" cellspacing="0">
+		<tr>
+  	<td></td>
+		<div class="title-text" style="padding:0 0 18px 0;"></div>
+		</td>
+		</tr>
+		<tr>
+		<td width="100%" height="18" align="left" valign="middle" background="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/forum_body_04.jpg">
+			<ul class="main-navigation">
+					<li class="mainNav-home"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=2#oben_2"></a></li>
+					<li class="mainNav-dmw_impressum"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=3#oben_2"></a></li>
+					<li class="mainNav-dmw_agb"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=5#oben_2"></a></li>
+					<li class="mainNav-help"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help#oben_2">Hilfe</a></li>
+					<li class="mainNav-login"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=login">Einloggen</a></li>
+					<li class="mainNav-register"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=register">Registrieren</a></li></ul>
+	</td>
+	</tr>
+	<tr>
+	</tr>
+	</table>
+	</td>
+	</tr>
+	</table>
+	<!-- END header -->
+
+
+	<!-- BEGIN content sections -->
+	<table width="100%" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+	<td width="100%" bgcolor="#000000" align="center" valign="top" class="content-bg">
+	<!-- End added header -->
+
+
+	<table width="95%" bgcolor="#1e1e1e" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+	<td width="90%" align="left" valign="top">
+		<div class="tborder" >
+		<table width="100%" cellpadding="0" cellspacing="0" border="0" >
+			<tr>
+				<td class="titlebg2" height="32" align="right">
+					<span class="smalltext">03.Februar.2011, 00:15:04 </span>
+					<a href="#" onclick="shrinkHeader(!current_header); return false;"><img id="upshrink" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/upshrink.gif" alt="*" title="Ein- oder Ausklappen der Kopfzeile" align="bottom" style="margin: 0 1ex;" /></a>
+				</td>
+			</tr>
+			<tr id="upshrinkHeader">
+				<td valign="top" colspan="2">
+					<table width="100%" class="bordercolor" cellpadding="8" cellspacing="1" border="0" style="margin-top: 1px;">
+						<tr>
+							<td colspan="2" width="100%" valign="top" class="windowbg2"><span class="middletext">Willkommen <b>Gast</b>. Bitte <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=login">einloggen</a> oder <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=register">registrieren</a>.<br />Haben Sie Ihre <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=activate">Aktivierungs E-Mail</a> &#252;bersehen?				</span>
+								<script language="JavaScript" type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/sha1.js"></script>
+
+								<form action="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=login2" method="post" accept-charset="UTF-8" class="middletext" style="margin: 3px 1ex 1px 0;" onsubmit="hashLoginPassword(this, '633ce3775b553f8c401a22283368f604');">
+									<input type="text" name="user" class="input1" value="Username" onBlur="if(this.value=='') this.value='Username';" onFocus="if(this.value=='Username') this.value='';" /> <input type="password" name="passwrd" class="input1" value="password" onBlur="if(this.value=='') this.value='password';" onFocus="if(this.value=='password') this.value='';" onkeypress="capsLock(event,'quick_login')" />
+									<select name="cookielength" class="input1">
+										<option value="60">1 Stunde</option>
+										<option value="1440">1 Tag</option>
+										<option value="10080">1 Woche</option>
+										<option value="43200">1 Monat</option>
+										<option value="-1" selected="selected">Immer</option>
+									</select>
+									<input class="button" type="submit" value="Einloggen" /><br />
+									<span class="middletext">Einloggen mit Benutzername, Passwort und Sitzungsl&#228;nge</span>
+									<input type="hidden" name="hash_passwrd" value="" />
+					<div class="error" style="visibility:hidden" id="quick_login">Umschalttaste ist aktiviert.</div>
+								</form>
+							</td>
+
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+		<table id="upshrinkHeader2" width="100%" cellpadding="4" cellspacing="0" border="0">
+			<tr>
+				<td class="titlebg2" align="right" nowrap="nowrap" valign="top">
+				<form action="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=search2" method="post" accept-charset="UTF-8" style="margin: 0;">
+						<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=search;advanced"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/filter.gif" align="middle" style="margin: 0 1ex;" alt="" /></a>
+						<input class="input1" type="text" name="search" value="Suche im gesammten Forum" style="width: 190px;" onClick="if(this.value == 'Suche im gesammten Forum'){this.focus();this.select();}" />&nbsp;
+						<input class="button" type="submit" name="submit" value="Suche" style="width: 11ex;" />
+					</form>
+				</td>
+			</tr>
+		</table>
+	</div>
+	<a name="oben_2">
+	<div id="bodyarea" style="padding: 1ex 0px 2ex 0px;"><table style="margin: 0 auto;"  width="100%">
+		<tr><td width="70%" valign="top"><div style="float: right; margin-top: -1.4em;"><a href="javascript:void(0);" onclick="tpshrinkHeaderLeftbar(!tpcurrent_leftbar); return false;"><img id="tpupshrinkLeftbar" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPselect_left.gif" alt="*" title="Linke Leiste ein- oder ausklappen" border="0" /></a><img id="tpupshrinkTempLeftbar" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/blank.gif" alt="" /> <a href="javascript:void(0);" onclick="tpshrinkHeaderRightbar(!tpcurrent_rightbar); return false;"><img id="tpupshrinkRightbar" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPselect_right.gif" alt="*" title="Rechte Leiste ein- oder ausklappen" border="0" /></a><img id="tpupshrinkTempRightbar" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/blank.gif" alt="" /> </div>
+	<table cellpadding="4" cellspacing="0" width="100%">
+		<tr>
+			<td width="171" style="padding: 4px; padding-top: 4px;padding-right: 1ex;" valign="top">
+				<div id="tpleftbarHeader" style="padding-top: 5px; width: 171px;">
+					<div class="tp_leftpanel">
+	<div style="margin-bottom: 4px;" class="tp_leftblock_noframe">
+		<div class="" style="padding:0px; " id="block29"><div style="overflow: auto;"><script src="http://static.wowhead.com/widgets/power.js"></script></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_leftblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_leftblock_title"><a href="javascript: void(0); return false" onclick="toggle('74'); return false"><img id="blockcollapse74" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><span class="header">Statistiken</span>
+		</h3>
+		<div class="windowbg tp_leftblock_body" style="padding:4px; " id="block74"><div style="overflow: auto;">
+
+<div class="smalltext" style="font-family: verdana, arial, sans-serif;">
+                 <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/members.gif" style="margin: 0;" align="bottom" alt="" />
+                 <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=mlist"><b>Mitglieder</b></a>
+                 <br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />Mitglieder insgesamt: 153
+                 <br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />Letzte: <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=190"><b>karaaa</b></a><br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />New This Month: 0<br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />New This Week: 0<br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />New Today: 0
+                  <hr /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/info.gif" style="margin: 0;" align="bottom" alt="" />
+                 <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=stats"><b>Statistiken</b></a>
+                 <br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />Beitr&#228;ge insgesamt: 1302
+				  <br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />Themen insgesamt: 576
+				  <br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />Heute online: 3
+				  <br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />Am meisten online: 62<br />
+					  (12.April.2009, 01:21:37 )
+				  <hr /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/online.gif" style="margin: 0;" align="bottom" alt="" />
+                 <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=who#oben_2"><b>Online Status</b></a><br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />Mitglieder: 0<br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />G&auml;ste: 4<br /><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" alt="" border="0" style="margin:0 2px 0 0;" />Gesamt: 4
+			<div style="width: 100%; "></div><hr>Kein User im Chat</div><div class="smalltext" style="font-family: verdana, arial, sans-serif;">
+
+            
+			<hr />
+			<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/arcade.gif"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade"><b> Spielende Mitglieder</b></a><br /> <div style="width: 100%; "><br />Keiner im Spielebereich</div>
+</div>
+</div></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_leftblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_leftblock_title"><span class="header">Top Angebote Marktplatz</span>
+		</h3>
+		<div class="windowbg tp_leftblock_body" style="padding:4px; " id="block66"><div style="overflow: auto;"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=classifieds;sa=view;id=165">10 Seitiger roter Würfel (100 Stück)</a><br /><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=classifieds;sa=view;id=165"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/classifieds/thumb_28_17_07_09_10_06_03.gif" /></a><br /><span class="smalltext">Aktueller Preis: 50.00 EUR<br />Datum: 07/17/2009 11:05<br />Gebote bisher: 0<br />Anzahl Kommentare: (<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=classifieds;sa=view;id=165">0</a>)<br /></span></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_leftblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_leftblock_title"><a href="javascript: void(0); return false" onclick="toggle('22'); return false"><img id="blockcollapse22" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><span class="header">Neue Beiträge</span>
+		</h3>
+		<div class="windowbg tp_leftblock_body" style="padding:4px; " id="block22"><div style="overflow: auto;">
+	<div style="width: 100%;>
+		<div class="smalltext"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php/topic,992.msg2024/topicseen.html#new">Wilkommen karaaa</a> <b>(0)</b></div>
+		<div class="smalltext">von <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=1">Darkshadow</a></b></div>
+		<div class="smalltext">[31.Mai.2010, 15:36:47 ]
+		</div><hr />
+		<div class="smalltext"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php/topic,991.msg2023/topicseen.html#new">Wilkommen kkk</a> <b>(0)</b></div>
+		<div class="smalltext">von <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=1">Darkshadow</a></b></div>
+		<div class="smalltext">[14.Dezember.2009, 20:05:34 ]
+		</div><hr />
+		<div class="smalltext"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php/topic,990.msg2022/topicseen.html#new">Wilkommen phantomas</a> <b>(0)</b></div>
+		<div class="smalltext">von <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=1">Darkshadow</a></b></div>
+		<div class="smalltext">[22.November.2009, 15:56:29 ]
+		</div>
+		</div></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_leftblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_leftblock_title"><a href="javascript: void(0); return false" onclick="toggle('21'); return false"><img id="blockcollapse21" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><span class="header">Top Poster</span>
+		</h3>
+		<div class="windowbg tp_leftblock_body" style="padding:4px; " id="block21"><div style="overflow: auto;">
+	<table cellpadding="0" cellspacing="8">
+		<tr>
+			<td><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=1"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/avatars/Avatars/Fantasy_0010.jpg" alt="" border="0" width="50px" height="50px" title="Darkshadow" /></a>
+			</td>
+			<td><h5 style="margin: 4px;"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=1">Darkshadow</a></h5><h5 style="margin: 4px;">1119</h5></td>
+		</tr>
+		<tr>
+			<td><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=82"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/avatars/Sonstige_1/Sonstige_25.jpg" alt="" border="0" width="50px" height="50px" title="Marc" /></a>
+			</td>
+			<td><h5 style="margin: 4px;"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=82">Marc</a></h5><h5 style="margin: 4px;">241</h5></td>
+		</tr>
+		<tr>
+			<td><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=29"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/avatars/Girlies/Girlies_01.jpg" alt="" border="0" width="50px" height="50px" title="zaubermaus" /></a>
+			</td>
+			<td><h5 style="margin: 4px;"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=29">zaubermaus</a></h5><h5 style="margin: 4px;">165</h5></td>
+		</tr>
+	</table></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_leftblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_leftblock_title"><a href="javascript: void(0); return false" onclick="toggle('33'); return false"><img id="blockcollapse33" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><span class="header">Game Champs</span>
+		</h3>
+		<div class="windowbg tp_leftblock_body" style="padding:4px; " id="block33"><div style="overflow: auto;"><table width="100%">
+         <tr>
+            <td align="center">
+               <br />
+               <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/arcade_block.gif" border= "0" alt="Arcade" /></a>
+               <br />
+            </td>
+         </tr>
+      </table><div align="center"><font color="#00FF00">Best bewertete Spiele</font><br />
+   <table cellpadding="2" cellspacing="5">
+   <tr>
+      <td>
+      <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade;sa=play;game=212">
+      <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Games/Level_006_Batman/01.gif" border="0" alt="Batman" width="30" height="30" title="Play Batman"/></a>
+      </td>
+      <td>
+      <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade;sa=play;game=128">
+      <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Games/Level_001_Donkey_Kong/Kong.gif" border="0" alt="Donkey Kong" width="30" height="30" title="Play Donkey Kong"/></a>
+      </td>
+      <td>
+      <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade;sa=play;game=94">
+      <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Games/Level_004_Burgers_and_Bombs/burgersnbombs1.gif" border="0" alt="Hamburger und Bomben" width="30" height="30" title="Play Hamburger und Bomben"/></a>
+      </td>
+      <td>
+      <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade;sa=play;game=229">
+      <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Games/Neuling_012_Sonic/01.gif" border="0" alt="Sonic" width="30" height="30" title="Play Sonic"/></a>
+      </td></tr><tr>
+      <td>
+      <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade;sa=play;game=133">
+      <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Games/Level_002_Top_Banana/topbanana.gif" border="0" alt="Top Banana" width="30" height="30" title="Play Top Banana"/></a>
+      </td>
+      <td>
+      <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade;sa=play;game=210">
+      <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Games/Level_001_Smurfs/01.gif" border="0" alt="Die schlümpfe" width="30" height="30" title="Play Die schlümpfe"/></a>
+      </td>
+      <td>
+      <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade;sa=play;game=114">
+      <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Games/Level_004_Jewels/jewels.gif" border="0" alt="Jewels" width="30" height="30" title="Play Jewels"/></a>
+      </td>
+      <td>
+      <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade;sa=play;game=93">
+      <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Games/Level_003_Roulette/roulette.gif" border="0" alt="Roulette" width="30" height="30" title="Play Roulette"/></a>
+      </td>
+   </tr>
+   </table></div>
+<script type="text/javascript">
+
+/***********************************************
+* Cross browser Marquee II- © Dynamic Drive (www.dynamicdrive.com)
+* This notice MUST stay intact for legal use
+* Visit http://www.dynamicdrive.com/ for this script and 100s more.
+***********************************************/
+
+var delayb4scrollx=2000 //Specify initial delay before marquee starts to scroll on page (2000=2 seconds)
+var marqueespeedx=1 //Specify marquee scroll speed (larger is faster 1-10)
+var pauseitx=1 //Pause marquee onMousever (0=no. 1=yes)?
+
+////NO NEED TO EDIT BELOW THIS LINE////////////
+
+var copyspeedx=marqueespeedx
+var pausespeedx=(pauseitx==0)? copyspeedx: 0
+var actualheightx=''
+
+function scrollmarqueex(){
+if (parseInt(cross_marqueex.style.top)>(actualheightx*(-1)+8))
+cross_marqueex.style.top=parseInt(cross_marqueex.style.top)-copyspeedx+"px"
+else
+cross_marqueex.style.top=parseInt(marqueeheightx)+8+"px"
+}
+
+function initializemarqueex(){
+cross_marqueex=document.getElementById("vmarqueex")
+cross_marqueex.style.top=0
+marqueeheightx=document.getElementById("marqueecontainerx").offsetHeight
+actualheightx=cross_marqueex.offsetHeight
+if (window.opera || navigator.userAgent.indexOf("Netscape/7")!=-1){ //if Opera or Netscape 7x, add scrollbars to scroll and exit
+cross_marqueex.style.height=marqueeheightx+"px"
+cross_marqueex.style.overflow="scroll"
+return
+}
+setTimeout('lefttime=setInterval("scrollmarqueex()",30)', delayb4scrollx)
+}
+
+if (window.addEventListener)
+window.addEventListener("load", initializemarqueex, false)
+else if (window.attachEvent)
+window.attachEvent("onload", initializemarqueex)
+else if (document.getElementById)
+window.onload=initializemarqueex
+
+</script>
+<br />
+      <div id="marqueecontainerx" style="position: relative; width: 95%; height:200px; overflow: hidden; border: 0px; padding: 2px; padding-left: 4px;" onmouseover="copyspeedx=pausespeedx" onmouseout="copyspeedx=marqueespeedx">
+         <div id="vmarqueex" style="position: absolute; width: 98%;">
+            <div align="center">
+               <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade;sa=play;game=291"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Games/Level_007_AventuraMagica/01.gif" border="0" alt="Aventura Magica" width="60" height="60"/></a>
+               <br />Latest High Score by <br />
+               <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=181">Princess 17</a>
+               <br/>with  5680 on <br />Aventura Magica
+               <br />------------------<br />The Top Players<br /><br />1 - <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=181">Princess 17</a><br />Number Of Wins : 8
+                       <br /><br />2 - <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=29">zaubermaus</a><br />Number Of Wins : 2
+                       <br /><br />3 - <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=28">Q</a><br />Number Of Wins : 2
+                       <br /><br />4 - <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=165">Poison</a><br />Number Of Wins : 1
+                       <br /><br />5 - <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=161">Toni</a><br />Number Of Wins : 1
+                       <br /><br />6 - <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=82">Marc</a><br />Number Of Wins : 1
+                       <br /><br />7 - <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=180">Torpedo110</a><br />Number Of Wins : 1
+                       <br /><br />8 - <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=166">Beholder</a><br />Number Of Wins : 1
+                       <br /><br /></div>
+         </div>
+      </div></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_leftblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_leftblock_title"><a href="javascript: void(0); return false" onclick="toggle('15'); return false"><img id="blockcollapse15" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><span class="header">Zufälliges Galeribild</span>
+		</h3>
+		<div class="windowbg tp_leftblock_body" style="padding:4px; " id="block15"><div style="overflow: auto;">
+<table cellspacing="0" cellpadding="5" border="0" align="center" width="90%">
+	<tr>
+		<td class="smalltext" align="center">
+			Offizieller Screenshot 010<br />
+			<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=gallery;sa=view;id=15"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/gallery/0/thumb_28_17_03_09_3_21_09_2.jpeg" /></a><br />
+Posted by <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=28">Q</a> on 17 Mar 2009<br />
+<br />in<br /><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=gallery;cat=9">Sonstige Screenshots</a><br /><br />
+Viewed 114 times<br />
+1024w X 768h<br />
+63680 bytes<br />
+		</td>
+	</tr>
+</table>
+</div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_leftblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_leftblock_title"><a href="javascript: void(0); return false" onclick="toggle('54'); return false"><img id="blockcollapse54" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><span class="header">Zufälliges Thema</span>
+		</h3>
+		<div class="windowbg tp_leftblock_body" style="padding:4px; " id="block54"><div style="overflow: auto;">
+	  <div>
+	   <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php/topic,433.0.html"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/post/xx.gif" align="middle" alt="xx" border="0" /></a> <b>Pracht</b>
+	   <div class="smaller">15.Mrz.2009, 12:46:00  von <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=82">Marc</a></div>
+	    <div class="post" style="padding: 2ex 0;"><span style="color: goldenrod;">Pracht / Splendor<br />Eth Lum <br /><br />Benötigtes Charakterlevel: 37 &nbsp;...</span></div>
+	    <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php/topic,433.0.html">0 Kommentare</a> | <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=post;topic=433.0;num_replies=0">Kommentar schreiben</a><hr />
+	</div></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_leftblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_leftblock_title"><a href="javascript: void(0); return false" onclick="toggle('46'); return false"><img id="blockcollapse46" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><span class="header">Neueste Mitglieder</span>
+		</h3>
+		<div class="windowbg tp_leftblock_body" style="padding:4px; " id="block46"><div style="overflow: auto;"><div align="center"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/avatars/noavatar.gif" width="65" height="65" alt="" class="avatar reflect" border="0" /><BR><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=190" title="Profil anzeigen von karaaa">karaaa</a></div><hr><div align="center"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/avatars/noavatar.gif" width="65" height="65" alt="" class="avatar reflect" border="0" /><BR><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=188" title="Profil anzeigen von phantomas">phantomas</a></div><hr><div align="center"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/avatars/Fantasy_1/Fantasy_26.jpg" alt="" class="avatar reflect" border="0" /><BR><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=187" title="Profil anzeigen von HellSlayer">HellSlayer</a></div></div>
+		</div>
+	</div></div>
+			<script language="Javascript" type="text/javascript"><!--
+				function toggle( targetId )
+				{
+					var state = 0;
+					var blockname = "block" + targetId;
+					var blockimage = "blockcollapse" + targetId;
+
+					if ( document.getElementById ) {
+						target = document.getElementById( blockname );
+						if ( target.style.display == "none" ) {
+							target.style.display = "";
+							state = 1;
+						}
+						else {
+							target.style.display = "none";
+							state = 0;
+						}
+
+						document.getElementById( blockimage ).src = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal" + (state ? "/TPcollapse.gif" : "/TPexpand.gif");
+						var tempImage = new Image();
+						tempImage.src = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=tpmod;upshrink=" + targetId + ";state=" + state + ";" + (new Date().getTime());
+
+					}
+				}
+			--></script>		
+				</div>
+			</td>		
+			<td width="100%" align="left" valign="top" style="padding-top: 10px; padding-bottom: 10px;">
+	<table cellpadding="0" cellspacing="0" border="0" style="margin-left: 10px;">
+		<tr>
+			<td class="mirrortab_first">&nbsp;</td>
+			<td class="mirrortab_active_first">&nbsp;</td>
+			<td valign="top" class="mirrortab_active_back">
+				<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help">SMF</a>
+			</td>
+			<td class="mirrortab_active_last">&nbsp;</td>
+			<td valign="top" class="mirrortab_back">
+				<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=tpmod;sa=help">TinyPortal</a>
+			</td>
+			<td class="mirrortab_last">&nbsp;</td>
+	     </tr>
+	</table>
+	<div class="tborder">
+		<div id="helpmenu" class="titlebg" style="padding: 4px;"><span class="error" style="font-weight: bold;">&#220;bersicht</span> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=registering">Registrieren</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=loginout">Ein-/Ausloggen</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=profile">Profil</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post">Schreiben</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=pm">Private Mitteilungen</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=searching">Suchen</a>
+		</div>
+		<div style="padding: 2ex;" id="helpmain" class="windowbg2">
+
+	<p>Herzlich Willkommen im <a href="http://www.simplemachines.org/">Simple Machines Forum</a> (SMF)! Sie haben sich die <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#board">Foren&#252;bersicht</a> angesehen oder einen Hinweis erhalten, dass Sie sich registrieren m&#252;ssen bevor Sie das Forum benutzen k&#246;nnen? Dann fragen Sie sich jetzt sicher, was Sie als n&#228;chstes tun m&#252;ssen?</p>
+	<p>Manche Foren erlauben den G&#228;sten zu lesen und zu schreiben, in anderen Foren k&#246;nnen G&#228;ste nur lesen und wieder andere Foren sind nur f&#252;r Mitglieder zug&#228;nglich. Wir empfehlen Ihnen, sich in jedem Forum - welches Sie h&#228;ufiger benutzen werden - zu <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=registering">registrieren</a>, da viele Funktionen nur registrierten Mitgliedern zur Verf&#252;gung stehen. Da SMF ein sehr flexibles System ist, ist es sehr unwahrschienlich, dass mehrere Foren identische Funktionen aufweisen. Wir beginnen mit der Vorstellung der vier Hauptbereiche, welche in jedem Forum vorhanden sein sollten:</p>
+	<ol>
+		<li><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#main">Das Hauptmen&#252;</a></li>
+		<li><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#board">Die Foren&#252;bersicht</a></li>
+		<li><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message">Die Themen&#252;bersicht</a></li>
+		<li><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#topic">Das Thema</a></li>
+	</ol>
+	<h2 id="main">Das Hauptmen&#252;</h2>
+	<p>Wenn Sie als Gast oder ausgeloggtes Mitglied das Forum besuchen, sollte das Hauptmen&#252; normalerweise f&#252;nf oder sechs Buttons (bzw. Text Links) enthalten:</p>
+	<ul>
+		<li><strong>&#220;bersicht</strong> f&#252;hrt Sie zur <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#board">Foren&#252;bersicht</a>.</li>
+		<li><strong>Hilfe</strong> f&#252;hrt Sie zu diesem Handbuch.</li>
+		<li><strong>Suchen</strong> erlaubt es Ihnen, das Forum nach Suchbegriffen zu <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=searching">durchsuchen</a>.</li>
+		<li><strong>Kalender</strong> f&#252;hrt Sie zum <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#calendar">Kalender</a> des Forums (wenn dieser aktiviert ist).</li>
+		<li><strong>Einloggen</strong> erlaubt es Ihnen, sich <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=loginout">anzumelden</a>, wenn Sie sich schon registriert haben.</li>
+		<li><strong>Registrieren</strong> erlaubt es Ihnen, sich zu <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=registering">registrieren</a>.</li>
+	</ul>
+	<p>Sobald Sie sich registriert und eingeloggt haben, sollte das Hauptmen&#252; etwas anders aussehen:</p>
+	<ul>
+		<li><strong>&#220;bersicht</strong> (siehe oben).</li>
+		<li><strong>Hilfe</strong> (siehe oben).</li>
+		<li><strong>Suchen</strong> (siehe oben).</li>
+		<li><strong>Profil</strong> erlaubt es Ihnen, die Einstellungen Ihres <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=profile">Profils</a> zu ver&#228;ndern.</li>
+		<li><strong>Kalender</strong> (siehe oben).</li>
+		<li><strong>Ausloggen</strong> erlaubt es Ihnen, sich aus dem Forum <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=loginout#logout">abzumelden</a>.</li>
+	</ul>
+	<p>Administratoren sehen ausserdem einen zus&#228;tzlichen <strong>Administrator</strong> Button.</p>
+	<h2 id="board">Die Foren&#252;bersicht</h2>
+	<p>W&#228;hrend die Foren&#252;bersicht mit jeder Menge Informationen und Links gef&#252;llt ist, sollte ihr Hauptteil (jedenfalls im SMF Standard-Theme) folgendermassen aussehen:</p>
+	<div style="border: solid 1px;">
+		<div style="padding: 2px 30px;">
+			<table width="100%" cellpadding="3" cellspacing="0">
+				<tr>
+					<td valign="bottom"><span class="nav"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#board" class="nav">Forum Name</a></b></span></td>
+				</tr>
+			</table><script language="JavaScript1.2" type="text/javascript">
+//<![CDATA[
+			var collapseExpand = false;
+			function collapseExpandCategory()
+			{
+					document.getElementById("collapseArrow").src = smf_images_url + "/" + (collapseExpand ? "collapse.gif" : "expand.gif");
+					document.getElementById("collapseArrow").alt = collapseExpand ? "-" : "+";
+					document.getElementById("collapseCategory").style.display = collapseExpand ? "" : "none";
+					collapseExpand = !collapseExpand;
+			}
+			function markBoardRead()
+			{
+					document.getElementById("board-new-or-not").src = smf_images_url + "/" + "off.gif";
+					document.getElementById("board-new-or-not").alt = "Keine neuen Beitr&#228;ge";
+			}
+//]]>
+</script>
+			<div class="tborder">
+				<table border="0" width="100%" cellspacing="1" cellpadding="5">
+					<tr>
+						<td colspan="4" class="catbg" height="18"><a href="javascript:collapseExpandCategory();"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/collapse.gif" alt="-" border="0" id="collapseArrow" name="collapseArrow" /></a>&nbsp; <a href="javascript:collapseExpandCategory();" class="board">Kategorie Name</a></td>
+					</tr>
+					<tr id="collapseCategory" class="windowbg2">
+						<td class="windowbg" width="6%" align="center" valign="top"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/on.gif" id="board-new-or-not" alt="Neue Beitr&#228;ge" name="board-new-or-not" /></td>
+						<td align="left" class="windowbg"><b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message" class="board">Board Name</a></b><br />
+						Board Beschreibung</td>
+						<td class="windowbg" valign="middle" align="center" style="width: 12ex;"><span class="smalltext">Anzahl der Themen und Beitr&#228;ge in diesem Board</span></td>
+						<td class="smalltext" valign="middle" width="22%" class="windowbg">Datum, Uhrzeit, Betreff und Autor des letzten Beitrags</td>
+					</tr>
+				</table>
+			</div>
+		<table border="0" width="100%" cellspacing="0" cellpadding="5">
+			<tr>
+				<td align="left" class="smalltext">
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/new_some.gif" alt="" align="middle" /> Neue Beitr&#228;ge
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/new_none.gif" alt="" align="middle" style="margin-left: 4ex;" /> Keine neuen Beitr&#228;ge
+				</td>
+				<td align="right">
+					<table cellpadding="0" cellspacing="0" border="0" style="position: relative; top: -5px;">
+						<tr>
+							
+		<td class="maintab_first">&nbsp;</td>
+		<td class="maintab_back"><a href="javascript:markBoardRead();" >Alle gelesen</a></td>
+		<td class="maintab_last">&nbsp;</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+		</div>
+	</div><br />
+		<ul>
+		<li>Der <strong>Forum Name</strong> ist ein Link, der Sie zur&#252;ck zum Anfang der Foren&#252;bersicht f&#252;hrt.</li>
+		<li>Wenn die <strong>Kategorie</strong> zusammenklappbar ist (durch ein kleines Pfeil-Symbol angezeigt), wird die Kategorie zusammen- oder aufgeklappt, wenn Sie darauf klicken.</li>
+		<li>Der <strong>Board Name</strong> f&#252;hrt Sie zur <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message">Themen&#252;bersicht</a> des Boards.</li>
+		<li>Die <strong>Board Beschreibung</strong> beschreibt den Inhalt des Boards und kann zus&#228;tzlich noch Links zu Unterforen und die Namen von Moderatoren dieses Boards enthalten.</li>
+		<li>Die <strong>Neue Beitr&#228;ge</strong> und <strong>Keine neuen Beitr&#228;ge</strong> Symbole in der linken Spalte zeigen registrierten Mitgliedern ob in den Boards neue Beitr&#228;ge seit ihrem letzten Besuch geschrieben wurden.</li>
+		<li>Der <strong>Alle gelesen</strong> Button erlaubt es registrierten Mitgliedern, alle Beitr&#228;ge des gesamten Forums als gelesen zu markieren.</li>
+	</ul>
+	<h2 id="message">Die Themen&#252;bersicht</h2>
+	<p>Wie die Board&#252;bersicht ist auch die Themen&#252;bersicht recht simpel, wenn man sie auf ihre wichtigsten Komponenten reduziert:</p>
+	<div style="border: solid 1px;">
+		<div style="padding: 2px 30px;">
+			<script language="JavaScript1.2" type="text/javascript">
+//<![CDATA[
+			var currentSort = false;
+			function sortLastPost()
+			{
+					document.getElementById("sort-arrow").src = smf_images_url + "/" + (currentSort ? "sort_down.gif" : "sort_up.gif");
+					document.getElementById("sort-arrow").alt = "";
+					currentSort = !currentSort;
+			}
+			function markMessageRead()
+			{
+					document.getElementById("message-new-or-not").style.display = "none";
+			}
+//]]>
+</script>
+			<table width="100%" cellpadding="3" cellspacing="0">
+				<tr>
+					<td><span class="nav"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#board" class="nav">Forum Name</a></b><br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/linktree_side.gif" alt="|-" border="0" /> <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#board" class="nav">Kategorie Name</a></b><br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/linktree_main.gif" alt="| " border="0" /> <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/linktree_side.gif" alt="|-" border="0" /> <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message" class="nav">Board Name</a></b></span></td>
+				</tr>
+			</table>
+			<table width="100%" cellpadding="0" cellspacing="0" border="0">
+				<tr>
+					<td class="middletext">Seiten: [<b>1</b>]</td>
+					<td align="right" style="padding-right: 1ex;">
+						<table cellpadding="0" cellspacing="0">
+							<tr>
+								
+		<td class="mirrortab_first">&nbsp;</td>
+		<td class="mirrortab_back"><a href="javascript:markMessageRead();" >Alle gelesen</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message" onclick="return confirm('Sind Sie sicher, dass Sie Benachrichtigungen f&#252;r dieses Board erhalten m&#246;chten?');">Benachrichtigen</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#newtopic" >Neues Thema</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#newpoll" >Neue Umfrage</a></td>
+		<td class="mirrortab_last">&nbsp;</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+			<table border="0" width="100%" cellspacing="1" cellpadding="4" class="bordercolor">
+				<tr class="titlebg">
+					<td width="9%" colspan="2"></td>
+					<td><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message">Betreff</a></td>
+					<td width="14%"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message">Begonnen von</a></td>
+					<td width="4%" align="center"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message">Antworten</a></td>
+					<td width="4%" align="center"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message">Aufrufe</a></td>
+					<td width="22%"><a href="javascript:sortLastPost();">Letzter Beitrag &nbsp; <img id="sort-arrow" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/sort_down.gif" alt="" border="0" name="sort-arrow" /></a></td>
+				</tr>
+				<tr>
+					<td class="windowbg2" valign="middle" align="center" width="5%"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/topic/my_normal_poll.gif" alt="" /></td>
+					<td class="windowbg2" valign="middle" align="center" width="4%"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/post/xx.gif" alt="" align="middle" /></td>
+					<td class="windowbg" valign="middle"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#topic" class="board">Themen Betreff</a> <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#topic"><img id="message-new-or-not" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/german/new.gif" border="0" alt="Neu" name="message-new-or-not" /></a></td>
+					<td class="windowbg2" valign="middle" width="14%"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=profile" class="board">Themen Starter</a></td>
+					<td class="windowbg" valign="middle" width="4%" align="center">0</td>
+					<td class="windowbg" valign="middle" width="4%" align="center">0</td>
+					<td class="windowbg2" valign="middle" width="22%"><span class="smalltext">Datum, Zeit und Autor des letzten Beitrags</span></td>
+				</tr>
+			</table>
+			<table width="100%" cellpadding="0" cellspacing="0" border="0">
+				<tr>
+					<td class="middletext">Seiten: [<b>1</b>]</td>
+					<td align="right" style="padding-right: 1ex;">
+						<table cellpadding="0" cellspacing="0">
+							<tr>
+								
+		<td class="maintab_first">&nbsp;</td>
+		<td class="maintab_back"><a href="javascript:markMessageRead();" >Alle gelesen</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message" onclick="return confirm('Sind Sie sicher, dass Sie Benachrichtigungen f&#252;r dieses Board erhalten m&#246;chten?');">Benachrichtigen</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#newtopic" >Neues Thema</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#newpoll" >Neue Umfrage</a></td>
+		<td class="maintab_last">&nbsp;</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+			<table cellpadding="0" cellspacing="0" width="100%">
+				<tr>
+					<td class="smalltext" align="left" style="padding-top: 1ex;"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/topic/my_normal_post.gif" alt="" align="middle" />&nbsp; Themen auf die Sie geantwortet haben<br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/topic/normal_post.gif" alt="" align="middle" />&nbsp; Normales Thema<br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/topic/hot_post.gif" alt="" align="middle" />&nbsp; Hei&#223;es Thema (mehr als 15 Antworten)<br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/topic/veryhot_post.gif" alt="" align="middle" />&nbsp; Sehr hei&#223;es Thema (mehr als 25 Antworten)</td>
+					<td class="smalltext" align="left" valign="top" style="padding-top: 1ex;"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/topic/normal_post_locked.gif" alt="" align="middle" />&nbsp; Thema geschlossen<br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/topic/normal_post_sticky.gif" alt="" align="middle" />&nbsp; Fixiertes Thema<br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/topic/normal_poll.gif" alt="" align="middle" />&nbsp; Umfrage</td>
+					<td class="smalltext" align="right" valign="middle">
+						<form action="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index" method="get" accept-charset="UTF-8">
+							<label for="jumpto">Gehe zu</label>: <select name="jumpto" id="jumpto" onchange="if (this.options[this.selectedIndex].value) window.location.href='http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index' + this.options[this.selectedIndex].value;">
+								<option value="">
+									Bitte w&#228;hlen Sie ein Ziel:
+								</option>
+								<option value="">
+									-----------------------------
+								</option>
+								<option value="#board">
+									Kategorie Name
+								</option>
+								<option value="">
+									-----------------------------
+								</option>
+								<option value="#message">
+									=&gt; Board Name
+								</option>
+								<option value="#message">
+									=&gt; Anderes Board
+								</option>
+							</select>&nbsp; <input type="button" onclick="if (this.form.jumpto.options[this.form.jumpto.selectedIndex].value) window.location.href = 'http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index' + this.form.jumpto.options[this.form.jumpto.selectedIndex].value;" value="Los" />
+						</form>
+					</td>
+				</tr>
+			</table><br />
+		</div>
+	</div><br />
+	<ul>
+		<li>Einige Foren zeigen die <strong>Navigation</strong> oben in einem platzsparenden horizontal Modus.</li>
+		<li>Die <strong>Seitennummern</strong> f&#252;hren zu weiteren Seiten des Boards, daneben k&#246;nnten sich noch <strong>nach oben</strong> und <strong>nach unten</strong> Buttons befinden, welche Sie zum Anfang oder Ende der jeweiligen Seite f&#252;hren.</li>
+		<li>Der <strong>Alle gelesen</strong> Button erlaubt es registrierten Mitgliedern, alle Beitr&#228;ge als gelesen zu markieren.</li>
+		<li>Der <strong>Benachrichtigen</strong> Button erlaubt es registrierten Mitgliedern E-Mail Benachrichtigungen bei neuen Antworten auf Themen in diesem Boards zu erhalten.</li>
+		<li>Die <strong>Neues Thema</strong> und <strong>Neue Umfrage</strong> Buttons sind zum Starten von neuen Themen und Umfragen da, dies wird in dem Bereich <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post">Schreiben</a> dieser Hilfe erkl&#228;rt.</li>
+		<li>Die <strong>Betreff</strong>, <strong>Begonnen von</strong>, <strong>Antworten</strong>, <strong>Aufrufe</strong> und <strong>Letzter Beitrag</strong> Links erlauben es Ihnen, die Spalten nach diesen Werten zu sortieren (Letzter Beitrag kann zus&#228;tzlich in aufsteigender oder absteigender Reihenfolge sortiert werden, wie von den kleinen Pfeilen angezeigt).</li>
+		<li>Die <strong>Themensymbole</strong> in der linken Spalte sind in der Legende darunter erkl&#228;rt.</li>
+		<li>Die <strong>Beitragssymbole</strong> in der n&#228;chsten Spalte werden genutzt um die Stimmung oder den Grund des Themas zu beschreiben.</li>
+		<li>Der <strong>Themen Betreff</strong> f&#252;hrt Sie zum Anfang des <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#topic">Themas</a>, daneben befinden sich eventuell extra Links zu weiteren Seiten des Themas und ein <strong>neu</strong> Buttons, welcher registrierte Mitglieder zum ersten von ihnen ungelesenen Beitrag im Thema f&#252;hrt.</li>
+		<li>In der Anzeige der letzten Beitr&#228;ge eines <strong>Themas</strong> sind die Namen der Autoren zu ihren <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=profile">Profilen</a> verlinkt.</li>
+		<li>Das <strong>Gehe zu</strong> Men&#252; gibt Ihnen eine schnelle M&#246;glichkeit durch das Forum zu navigieren.</li>
+	</ul>
+	<h2 id="topic">Das Thema</h2>
+	<p>Hier finden Sie die eigentlichen Beitr&#228;ge:</p>
+	<div style="border: solid 1px;">
+		<div style="padding: 2px 30px;">
+			<table width="100%" cellpadding="3" cellspacing="0">
+				<tr>
+					<td valign="bottom"><span class="nav"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#board" class="nav">Forum Name</a></b><br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/linktree_side.gif" alt="|-" border="0" /> <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#board" class="nav">Kategorie Name</a></b><br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/linktree_main.gif" alt="| " border="0" /> <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/linktree_side.gif" alt="|-" border="0" /> <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message" class="nav">Board Name</a></b><br />
+					<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/linktree_main.gif" alt="| " border="0" /> <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/linktree_main.gif" alt="| " border="0" /> <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/linktree_side.gif" alt="|-" border="0" /> <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#topic" class="nav">Themen Betreff</a></b></span></td>
+				</tr>
+			</table>
+			<table width="100%" cellpadding="0" cellspacing="0" border="0">
+				<tr>
+					<td class="middletext" valign="bottom" style="padding-bottom: 4px;"><b>Seiten:</b> [<b>1</b>]</td>
+					<td align="right" style="padding-right: 1ex;">
+						<table cellpadding="0" cellspacing="0">
+							<tr>
+								
+		<td class="mirrortab_first">&nbsp;</td>
+		<td class="mirrortab_back"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#reply" >Antworten</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message" onclick="return confirm('Sind Sie sicher, dass Sie Benachrichtigungen f&#252;r dieses Board erhalten m&#246;chten?');">Benachrichtigen</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#topic" >Als ungelesen markieren</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#topic" >Thema senden</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#topic" >Drucken</a></td>
+		<td class="mirrortab_last">&nbsp;</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+			<table width="100%" cellpadding="3" cellspacing="0" border="0" class="tborder" style="border-bottom: 0;">
+				<tr class="catbg3">
+					<td valign="middle" align="left" width="2%" style="padding-left: 6px;"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/topic/normal_post.gif" alt="" align="middle" /></td>
+					<td width="13%">Autor</td>
+					<td valign="middle" align="left" width="85%" style="padding-left: 6px;">Thema: Themen Betreff &nbsp;(x mal gelesen)</td>
+				</tr>
+			</table>
+			<table cellpadding="0" cellspacing="0" border="0" width="100%" class="bordercolor">
+				<tr>
+					<td style="padding: 1px;">
+						<table cellpadding="3" cellspacing="0" border="0" width="100%">
+							<tr>
+								<td class="windowbg">
+									<table width="100%" cellpadding="5" cellspacing="0" style="table-layout: fixed;">
+										<tr>
+											<td valign="top" width="15%" rowspan="2" style="overflow: hidden;"><b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=profile" class="board" title="Das Profil des Autors ansehen">Autor</a></b><br />
+											<span class="smalltext">Benutzergruppe<br />
+											Beitragsgruppe<br />
+											<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/star.gif" alt="*" border="0" /><br />
+											Beitr&#228;ge<br />
+											<br />
+											<br />
+											<br />
+											<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=profile" title="Profil ansehen"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/icons/profile_sm.gif" border="0" alt="Profil ansehen" /></a> <a href="mailto:author@some.address" title="E-mail"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/email_sm.gif" border="0" alt="E-mail" /></a> <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=pm" title="Private Mitteilung (Offline)"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/im_off.gif" border="0" alt="Private Mitteilung (Offline)" /></a></span></td>
+											<td valign="top" width="85%" height="100%">
+												<table width="100%" border="0">
+													<tr>
+														<td width="20" align="left" valign="middle"><a href="index.php?topic=2.msg2#msg2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/post/xx.gif" alt="" border="0" /></a></td>
+														<td align="left" valign="middle">
+															<b><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#topic" class="board">Themen Betreff</a></b>
+															<div class="smalltext">
+																&laquo; Datum und Uhrzeit des Beitrags &raquo;
+															</div>
+														</td>
+														<td align="right" valign="bottom" height="20" style="font-size: smaller;"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#quote"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/buttons/quote.gif" alt="Mit Zitat antworten" align="middle" /><b>Zitat</b></a></td>
+													</tr>
+												</table>
+												<hr width="100%" size="1" class="hrcolor" />
+												<div style="overflow: auto; width: 100%;">
+													Hier befindet sich der Text des Beitrags, was schliesslich das ist, weswegen wir alle hier sind!&nbsp;<img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Smileys/default/smiley.gif" border="0" alt="Smiley" />
+												</div>
+											</td>
+										</tr>
+										<tr>
+											<td valign="bottom" class="smalltext">
+												<table width="100%" border="0" style="table-layout: fixed;">
+													<tr>
+														<td align="right" valign="bottom" class="smalltext"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#topic" class="board" style="font-size: x-small;">Moderator informieren</a>&nbsp;&nbsp; <img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/ip.gif" alt="" border="0" />&nbsp; gespeichert</td>
+													</tr>
+												</table>
+											</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table><a name="lastPost" id="lastPost"></a>
+			<table width="100%" cellpadding="0" cellspacing="0" border="0">
+				<tr>
+					<td class="middletext"><b>Seiten:</b> [<b>1</b>]</td>
+					<td align="right" style="padding-right: 1ex;">
+						<table cellpadding="0" cellspacing="0">
+							<tr>
+								
+		<td class="maintab_first">&nbsp;</td>
+		<td class="maintab_back"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#reply" >Antworten</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index#message" onclick="return confirm('Sind Sie sicher, dass Sie Benachrichtigungen f&#252;r dieses Board erhalten m&#246;chten?');">Benachrichtigen</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#topic" >Als ungelesen markieren</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#topic" >Thema senden</a> &nbsp;|&nbsp; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#topic" >Drucken</a></td>
+		<td class="maintab_last">&nbsp;</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+			<div style="padding-top: 4px; padding-bottom: 4px;"></div>
+			<div align="right" style="float: right; margin-bottom: 1ex;">
+				<form action="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index" method="get" accept-charset="UTF-8">
+					<label for="jump2">Gehe zu</label>: <select name="jump2" id="jump2" onchange="if (this.options[this.selectedIndex].value) window.location.href='http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index' + this.options[this.selectedIndex].value;">
+						<option value="">
+							Bitte w&#228;hlen Sie ein Ziel:
+						</option>
+						<option value="">
+							-----------------------------
+						</option>
+						<option value="#board">
+							Kategorie Name
+						</option>
+						<option value="">
+							-----------------------------
+						</option>
+						<option value="#message">
+							=&gt; Board Name
+						</option>
+						<option value="#message">
+							=&gt; Anderes Board
+						</option>
+					</select>&nbsp; <input type="button" onclick="if (this.form.jump2.options[this.form.jump2.selectedIndex].value) window.location.href = 'http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=index' + this.form.jump2.options[this.form.jump2.selectedIndex].value;" value="Los" />
+				</form>
+			</div><br />
+			<br clear="all" />
+		</div>
+	</div><br />
+	<ul>
+		<li>Einige Foren zeigen die <strong>Navigation</strong> oben im einem platzsparenden horizontalen Modus.</li>
+		<li>Einige Foren k&#246;nnten zus&#228;tzlich Links zu <strong>vorheriges</strong> und <strong>n&#228;chstes</strong> Thema aktiviert haben.</li>
+		<li>Die <strong>Seitennummern</strong> f&#252;hren zu weiteren Seiten des Boards, daneben k&#246;nnten sich noch <strong>nach oben</strong> und <strong>nach unten</strong> Buttons befinden, welche Sie zum Anfang oder Ende der jeweiligen Seite f&#252;hren.</li>
+		<li>Der <strong>Antworten</strong> Button erlaubt es Ihnen, eine neue Antwort zu diesem Thema zu <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#reply">schreiben</a>.</li>
+		<li>Der <strong>Benachrichtigen</strong> Button erlaubt es registrierten Mitgliedern, E-mail Benachrichtigungen bei neuen Antworten zu diesem Thema zu erhalten.</li>
+		<li>Der <strong>Als ungelesen markieren</strong> Button erlaubt registrierten Mitgliedern das Thema als 'ungelesen' zu markieren. Dies bedeutet, dass das Thema als neu markiert wird und 'sp&#228;ter behandelt werden kann'. Bitte beachten Sie, dass dieser Button in der unteren Buttonleiste zu 'Umfrage hinzuf&#252;gen' wechselt, wenn der Benutzer die Berechtigung besitzt, Umfragen zu Themen hinzuzuf&#252;gen.</li>
+		<li>Der <strong>Thema senden</strong> Button erlaubt es registrierten Mitgliedern einen Link zu diesem Thema als E-mail zu versenden.</li>
+		<li>Der <strong>Drucken</strong> Button erstellt eine vereinfachte, druckerfreundliche Version der Seite.</li>
+		<li>Der <strong>Name des Autors</strong> f&#252;hrt Sie zum <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=profile">Profil</a></li>
+		<li>Die <strong>Details zum Autor</strong> in der linken Spalte k&#246;nnten durch zus&#228;tzliche Informationen erweitert sein.</li>
+		<li>Der <strong>Themen Betreff</strong> f&#252;hrt Sie zur&#252;ck zum Anfang des Themas.</li>
+		<li>Der <strong>Zitat</strong> Button erlaubt es Ihnen, eine Antwort mit <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#quote">Zitat</a> zu erstellen.</li>
+		<li>Des weiteren gibt es f&#252;r registrierte Mitglieder bei eigenen Beitr&#228;gen meist <strong>&#196;ndern</strong> und <strong>L&#246;schen</strong> Optionen, um ihre eigenen Beitr&#228;ge zu <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post#modify">&#228;ndern</a>.</li>
+		<li><strong>Moderator informieren</strong> erlaubt es Ihnen, beleidigende oder falsch platzierte Beitr&#228;ge an die Mitarbeiter des Forums zu melden.</li>
+		<li><strong>Gespeichert</strong> weist darauf hin, dass die IP des Autors gespeichert wurde. Die tats&#228;chliche IP wird nur Administratoren angezeigt.</li>
+		<li>Das <strong>Gehe zu</strong> Menu bietet eine einfache und schnelle Methode, um durch das Forum zu navigieren.</li>
+	</ul>
+		</div>
+		<div id="helpmenu2" class="titlebg" style="padding: 4px;"><span class="error" style="font-weight: bold;">&#220;bersicht</span> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=registering">Registrieren</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=loginout">Ein-/Ausloggen</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=profile">Profil</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=post">Schreiben</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=pm">Private Mitteilungen</a> &bull; <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help;page=searching">Suchen</a>
+		</div>
+	</div>
+			</td>
+			<td width="170" style="padding: 4px; padding-top: 4px;padding-left: 1ex;" valign="top">
+				<div id="tprightbarHeader" style="padding-top: 5px; width: 170px;">
+					<div class="tp_rightpanel">
+	<div style="margin-bottom: 4px;" class="tborder tp_rightblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_rightblock_title"><a href="javascript: void(0); return false" onclick="toggle('61'); return false"><img id="blockcollapse61" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a>Sitemap
+		</h3>
+		<div class="windowbg tp_rightblock_body" style="padding:4px; " id="block61"><div style="overflow: auto;">
+	<div class="tborder">
+		<ul class="tpsitemap"><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=sinfo#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Dark Mysterious Worlds</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=2#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Home</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=dmw_news#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Neuigkeiten</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=forum#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Foren</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=classifieds#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Marktplatz</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=store#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Shop</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=gallery;cat=1#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Galerie</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Games</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=downloads#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Downloads</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=felblog#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Blogging</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=chat#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Chat</a></li><li><a class="windowbg" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=shop#oben_2"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPdivider.gif" border="0" alt="" /> Fun Shop</a></li></ul></div></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_rightblock_frame">
+		<div class="windowbg tp_rightblock_body" style="padding:4px; " id="block36"><div style="overflow: auto;">      <form>
+      <p align="center">
+      <input value="Zurück" onclick="history.back()" name="button_01" type="button">
+      <input value="Vorwärts" onclick="history.forward()" name="button_02" type="button"></p>
+      </form>
+
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+      <p align="center">
+			<input type="hidden" name="cmd" value="_xclick">
+			<input type="hidden" name="business" value="rgrill@dark-mysterious-worlds.com">
+			<input type="hidden" name="item_name" value="Spende an Dark Mysterious Worlds">
+			<input type="hidden" name="no_shipping" value="1">
+			<input type="hidden" name="no_note" value="1">
+			<input type="hidden" name="currency_code" value="EUR">
+            <!--      <input type="hidden" name="amount" value="1.00" /> //-->
+			<input type="hidden" name="tax" value="0">
+			<input type="hidden" name="bn" value="PP-DonationsBF">
+      <input type="image" src="https://www.paypal.com/de_DE/DE/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="Jetzt &#252;ber Paypal Spenden - Jeder Betrag hilft! ">
+      <img alt="" border="0" src="https://www.paypal.com/de_DE/i/scr/pixel.gif" width="1" height="1">
+      </p>
+</form></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_rightblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_rightblock_title"><span class="header">Top Angebote Marktplatz</span>
+		</h3>
+		<div class="windowbg tp_rightblock_body" style="padding:4px; " id="block64"><div style="overflow: auto;"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=classifieds;sa=view;id=170">Hochwertiger Marken Lederwürfelbecher</a><br /><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=classifieds;sa=view;id=170"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/classifieds/thumb_28_17_07_09_11_04_56.gif" /></a><br /><span class="smalltext">Aktueller Preis: 5.90 EUR<br />Datum: 07/17/2009 11:41<br />Gebote bisher: 0<br />Anzahl Kommentare: (<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=classifieds;sa=view;id=170">0</a>)<br /></span></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_rightblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_rightblock_title"><a href="javascript: void(0); return false" onclick="toggle('43'); return false"><img id="blockcollapse43" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><a class="subject"  href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=login">User Menü</a>
+		</h3>
+		<div class="windowbg tp_rightblock_body" style="padding:4px; " id="block43"><div style="overflow: auto;">
+	<div class="tp_userblock">
+		<div>Willkommen <b>Gast</b>. Bitte <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=login">einloggen</a> oder <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=register">registrieren</a>.<br />Haben Sie Ihre <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=activate">Aktivierungs E-Mail</a> &#252;bersehen?</div>
+		<div class="smalltext">03.Februar.2011, 00:15:04 </div>
+		<form style="margin-top: 5px;" action="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=login2" method="post" >
+			<input type="text" name="user" size="10" /> <input type="password" name="passwrd" size="10" /><br />
+			<select name="cookielength">
+				<option value="60">1 Stunde</option>
+				<option value="1440">1 Tag</option>
+				<option value="10080">1 Woche</option>
+				<option value="302400">1 Monat</option>
+				<option value="-1" selected="selected">Immer</option>
+			</select>
+			<input type="submit" value="Einloggen" />
+		</form>
+		<span class="smalltext">Einloggen mit Benutzername, Passwort und Sitzungsl&#228;nge</span>
+		<br />
+	</div></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_rightblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_rightblock_title"><span class="header">Zufälliges Produkt Shop</span>
+		</h3>
+		<div class="windowbg tp_rightblock_body" style="padding:4px; " id="block65"><div style="overflow: auto;"><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=store;sa=view;id=24">1 Jahr Goldmitgliedschaft</a><br /><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=store;sa=view;id=24"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/store/thumb_28_15_06_09_9_35_33.png" /></a><br /><span class="smalltext">Preis: 25.00 EUR<br />Artikel ist auf Lager<br />Datum: 15.Juni.2009, 22:32:35 <br />Bewertung: (Keine)<br />Kommentare (<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=store;sa=view;id=24">0</a>)<br /></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_rightblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_rightblock_title"><a href="javascript: void(0); return false" onclick="toggle('45'); return false"><img id="blockcollapse45" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><span class="header">Zuletzt online (5)</span>
+		</h3>
+		<div class="windowbg tp_rightblock_body" style="padding:4px; " id="block45"><div style="overflow: auto;"><table>
+		<tr>
+			<td><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=88">Baal</a></td>
+			<td>00:15</td>
+		</tr>
+		<tr>
+			<td><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=28">Q</a></td>
+			<td>20:49</td>
+		</tr>
+		<tr>
+			<td><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=29">zaubermaus</a></td>
+			<td>19:22</td>
+		</tr>
+		<tr>
+			<td><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=66">NeBuKaDnEzAr</a></td>
+			<td>00:13</td>
+		</tr>
+		<tr>
+			<td><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile;u=190">karaaa</a></td>
+			<td>15:39</td>
+		</tr></table></div>
+		</div>
+	</div>
+	<div style="margin-bottom: 4px;" class="tborder tp_rightblock_frame">
+		<h3 style="margin: 0; font-size: 1em; padding: 5px;" class="catbg3 tp_rightblock_title"><a href="javascript: void(0); return false" onclick="toggle('56'); return false"><img id="blockcollapse56" style="margin: 0;" align="right" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal/TPcollapse.gif" border="0" alt="" title="Block schliessen oder &ouml;ffnen" /></a><span class="header">Deine Computerzeit</span>
+		</h3>
+		<div class="windowbg tp_rightblock_body" style="padding:4px; " id="block56"><div style="overflow: auto;"><p align="center"><font color="#ff0000" face="Arial" size="1">Deine Computerzeit</font></p><p align="center"><applet code="BillsClock2" codebase="http://www.dark-mysterious-worlds.com/Scripts/Clocks/BillsClock_v2_01/" width="150" height="150">
+	<param name="ARCHIVE" value="billsclock2.jar">
+	<param name="BGCOLOR" value="#282828">
+	<param name="BGIMAGE" value="clock150.jpg">
+	<param name="CENTERX" value="75">
+	<param name="CENTERY" value="75">
+	<param name="HOURCOLOR" value="#000000">
+	<param name="MINUTECOLOR" value="#ABA198">
+	<param name="SWEEPCOLOR" value="#8D7F73">
+	<param name="HOURLENGTH" value="30">
+	<param name="HOURTHICK" value="7">
+	<param name="MINUTELENGTH" value="50">
+	<param name="MINUTETHICK" value="7">
+	<param name="SHOWSWEEP" value="1">
+	<param name="SWEEPLENGTH" value="50">
+	<param name="FONTSIZE" value="12">
+	<param name="USE_SNTP" value="0">
+	<param name="SNTP_PORT" value="1200">
+	<param name="SHOW_DATE" value="1">
+	<param name="SHOW_AMPM" value="1">
+	<param name="SNTP_SAMPLES" value="3">
+	<param name="BGCOLOR" value="#383838">
+	<param name="FGCOLOR" value="#000000">
+	<param name="SYNC_MESSAGE" value="Synchronizing...">
+	<param name="VERBOSE" value="0">
+</applet></p></div>
+		</div>
+	</div></div>
+			<script language="Javascript" type="text/javascript"><!--
+				function toggle( targetId )
+				{
+					var state = 0;
+					var blockname = "block" + targetId;
+					var blockimage = "blockcollapse" + targetId;
+
+					if ( document.getElementById ) {
+						target = document.getElementById( blockname );
+						if ( target.style.display == "none" ) {
+							target.style.display = "";
+							state = 1;
+						}
+						else {
+							target.style.display = "none";
+							state = 0;
+						}
+
+						document.getElementById( blockimage ).src = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/tinyportal" + (state ? "/TPcollapse.gif" : "/TPexpand.gif");
+						var tempImage = new Image();
+						tempImage.src = "http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=tpmod;upshrink=" + targetId + ";state=" + state + ";" + (new Date().getTime());
+
+					}
+				}
+			--></script>		
+				</div>
+			</td>
+		</tr>
+	</table>
+	<div class="smalltext" style="text-align: center; padding: 3px;">TinyPortal v1.0 beta 4 &copy; <a href="http://www.tinyportal.net" target="_blank">Bloc</a> </div></td>
+	</tr>
+	</table><div align="center"><span class="smalltext">Copyright by <a href="http://www.dark-mysterious-worlds.com">Dark Mysterious Worlds</a></span></div>
+	</div>
+        <!-- Integrate Lightbox Mod: Start -->
+        <!-- MooTools Includes -->
+        <script type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/mootools1.11.js"></script>
+		
+        <!-- Lightbox Includes -->
+        <script type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/slimbox.js"></script>
+        <link rel="stylesheet" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/slimbox.css" type="text/css" media="screen" />
+        <!-- Integrate Lightbox Mod: End -->
+
+	<div id="footerarea" style="text-align: center; padding-bottom: 1ex;">
+		<script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+			function smfFooterHighlight(element, value)
+			{
+				element.src = smf_images_url + "/" + (value ? "h_" : "") + element.id + ".gif";
+			}
+		// ]]></script>
+
+
+
+
+
+
+<hr style="text-align: center" mce_style="text-align: center;">
+<div align="center">
+  <center>
+<table class="mceItemTable" style="width: 864; height: 111px; text-align: center; border-collapse:collapse" height="111" border="0" cellpadding="0">
+  <tr>
+    <td width="858">
+    <span style="font-size: small; color:#c8b77a; font-family:Arial" mce_style="font-size: small;">
+    <p align="center">
+    <a mce_href="http://www.dark-mysterious-worlds.com/Deutsch/index.php?action=ezportal;sa=page;p=2" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=sinfo#oben_2">
+    <img style="border-width: 0px" alt="Das neue Fantasy Tradingcard Rollenspiel" src="http://www.dark-mysterious-worlds.com/Grafiken/DMW/Logos/DMW_Logo_klein.jpg" mce_style="border-width: 0px;" mce_src="../../Grafiken/DMW/Logos/DMW_Logo_klein.jpg" width="212" height="35"></a></span></td>
+  </tr>
+  <tr>
+    <td width="858">&nbsp;</td>
+  </tr>
+  <tr>
+    <td style="text-align: center" mce_style="TEXT-ALIGN: center" width="858">
+    <font face="Arial" size="2">
+    <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=sinfo#oben_2">Dark Mysterious Worlds</a> <span style="color: #000000" mce_style="color: #000000;"><span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;</span></font><span style="color: #ff9900" mce_style="color: #ff9900;"><font face="Arial" size="2"><a mce_href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=1" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=home#oben_2">News</a>
+    <span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a mce_href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=forum" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=forum#oben_2">Forum</a>&nbsp;<span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<span style="color: #888888" mce_style="color: #888888;"><a mce_href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=classifieds" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=classifieds#oben_2">Marktplatz</a></span>&nbsp;<span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>
+    <a mce_href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=store" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=store#oben_2">Shop</a>
+    <span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=gallery;cat=1#oben_2" mce_href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=gallery">Galerie</a>
+    <span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>
+    <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=felblog#oben_2">Blogging</a>&nbsp;<span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>
+    <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=23#oben_2">Gesch&#228;ftspartner</a>&nbsp;<span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a mce_href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=contact" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=contact#oben_2">Kontakt</a>&nbsp;<span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a mce_href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=3#oben" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=3#oben_2">Impressum</a>
+    <span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a mce_href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=5#oben" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=ezportal;sa=page;p=5#oben_2">AGB</a>
+    <span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>
+    <a mce_href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=help#oben_2">Hilfe</a></font></span></td>
+  </tr>
+  <tr>
+    <td style="text-align: center" mce_style="TEXT-ALIGN: center" width="858">
+    <font face="Arial" size="2">
+    <span style="color: #000000" mce_style="color: #000000;">
+    <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=profile#oben_2">Profil</a>&nbsp;<span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=pm#oben_2">Nachrichten</a>
+    <span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=calendar#oben_2">Kalender</a>
+    <span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=mlist#oben_2">Mitglieder</a>
+    <span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=search#oben_2">Suchen</a>&nbsp;<span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=invite#oben_2">Einladen</a>
+    <span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a target="_blank" href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/chat/index.php">Chat</a>&nbsp;<span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=arcade#oben_2">Games</a>&nbsp;<span style="color: #ffffff" mce_style="color: #ffffff;">&#953;</span>&nbsp;<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=shop#oben_2">Fun 
+    Shop</a><span style="color: #ffffff" mce_style="color: #ffffff;"> &#953;</span>&nbsp;<a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=downloads#oben_2">Downloads</a></span></font></td>
+  </tr>
+</table>
+  </center>
+</div>
+
+
+
+
+
+
+
+
+
+		<table cellspacing="0" cellpadding="3" border="0" align="center" width="100%">
+			<tr>
+				<td width="28%" valign="middle" align="left">
+
+				</td>
+				<td valign="middle" align="center" style="white-space: nowrap;">
+					<span class="smalltext">Copyright by Dark Mysterious Worlds</span><br />
+	
+				
+			
+							
+		<span class="smalltext" style="display: inline; visibility: visible; font-family: Verdana, Arial, sans-serif;"><a href="http://www.simplemachines.org/" title="Simple Machines Forum" target="_blank">Powered by SMF 1.1.10</a> |
+<a href="http://www.simplemachines.org/about/copyright.php" title="Free Forum Software" target="_blank">SMF &#169 2009, Simple Machines LLC</a>
+		</span>
+					<span class="smalltext" style="display: inline; visibility: visible; font-family: Verdana, Arial, sans-serif;"><br /><a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php/topic,283.0.html">SMF Customization</a> by <a href="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/index.php?action=pm;sa=send;u=1">Darkshadow</a></span>
+				
+		
+				</td>
+				<td width="28%" valign="middle" align="right">
+					<a href="http://www.mysql.com/" target="_blank" style="font-size:10px;">MySQL</a>&nbsp;|&nbsp;<a href="http://www.php.net/" target="_blank" style="font-size:10px;">PHP</a>&nbsp;|&nbsp;<a href="http://validator.w3.org/check/referer" target="_blank" style="font-size:10px;">XHTML</a>&nbsp;|&nbsp;<p><a href="http://jigsaw.w3.org/css-validator/check/referer"><img style="border:0;width:88px;height:31px"src="http://jigsaw.w3.org/css-validator/images/vcss"alt="CSS ist valide!" /></a></p>
+				</td>
+			</tr>
+		</table>
+		<span class="smalltext">Seite erstellt in 0.443 Sekunden mit 49 Zugriffen.</span>
+		<script language="JavaScript" type="text/javascript"><!-- // --><![CDATA[
+			window.addEventListener("load", smf_codeFix, false);
+			function smf_codeFix()
+			{
+				var codeFix = document.getElementsByTagName ? document.getElementsByTagName("div") : document.all.tags("div");
+
+				for (var i = 0; i < codeFix.length; i++)
+				{
+					if (codeFix[i].className == "code" && (codeFix[i].scrollWidth > codeFix[i].clientWidth || codeFix[i].clientWidth == 0))
+						codeFix[i].style.overflow = "scroll";
+				}
+			}
+		// ]]></script>
+	</div>
+<!-- Added footer -->
+</td>
+</tr>
+</table>
+<table bgcolor="#1E1E1E" width="95%" border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td width="855" height="25" align="left" valign="middle" id="copyright-text">
+</td>
+<td rowspan="2" width="45" height="50" align="right" valign="top">
+<a href="#top"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/header_09.jpg" width="45" height="47" alt="Back To Top" title="Back To Top" /></a></td>
+</tr>
+<tr>
+<td width="855" height="20" align="left" valign="middle" id="legal-text">
+</td>
+</tr>
+</table>
+<!-- END Legal -->
+</td>
+</tr>
+</table>
+<!-- END content sections -->
+<!-- BEGIN footer -->
+<table width="95%" border="0" cellpadding="0" cellspacing="0">
+<tr>
+  	<td width="95%" height="35"><img src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/Aa_New_Damage/images/forum_body_05.jpg" width="100%" height="35" alt="0" /></td>
+</tr>
+</table>
+<!-- END footer -->
+
+	</div>
+	<div id="ajax_in_progress" style="display: none;">Lade...</div>
+	<script language="JavaScript" type="text/javascript" src="http://www.dark-mysterious-worlds.com/Deutsch/German_Forum/Themes/default/reflection.js?fin11"></script>
+

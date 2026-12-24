@@ -1,0 +1,406 @@
+<html><!-- InstanceBegin template="/Templates/sub1.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Your Local News</title>
+<!-- InstanceEndEditable -->
+<link rel="icon" type="image/vnd.microsoft.icon" href="favicon.ico">
+<link rel="icon" type="image/gif" href="favicon.gif">
+<link rel="icon" type="image/png" href="favicon.png">
+  <script src="http://172.16.2.50/phpRegion/cba.js" language="Javascript" type="text/javascript"></script>
+  <script type="text/javascript">
+  <!--
+	function loadLocationData(){
+		cbaUpdateElement("locationID","http://172.16.2.50/phpRegion/location.php?format='city, state'");
+	}
+  //-->
+  </script>
+
+
+<style type="text/css">
+body {
+background-color:#003366;
+padding:20 0 0 0; margin: 0px;
+}
+#locationID{
+	font-family: Arial, Helvetica, sans-serif;
+	color:#000000;
+	font-size:12px;
+	}
+
+.bigtable{
+width: 800px; padding:0px; margin:0 0 20 0; border:solid 1px #FFFFFF;
+}
+.topmenubarbg {
+	font-family: Arial, Helvetica, sans-serif;
+	color:#000000;
+	font-weight:bold;
+	font-size:12px;
+	height:32px;
+	border-top:#FFFFFF solid 0px;
+	border-bottom:#FFFFFF solid 2px;
+}
+.topmenubarbg a:link {
+	color: #000000;
+	text-decoration:none;
+}
+.topmenubarbg a:visited {
+	color: #000000;
+	text-decoration:none;
+}
+.topmenubarbg a:hover {
+	color: #ffffff;
+	text-decoration:none;
+}
+.topmenubarbg a:active {
+	color: #ffc324;
+	text-decoration:none;
+}
+.bottomcredit {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #000000;
+}
+.disclaimers{
+font-family: Arial, Helvetica, sans-serif; font-size: 12px; color:#000000; text-align:left;
+}
+
+.disclaimers a:link {
+	color: #000000;
+}
+.disclaimers a:link {
+ color: 000000;
+}
+.disclaimers a:visited {
+ color: 000000;
+}
+.disclaimers a:active {
+ color: 000000;
+}
+.disclaimers a:hover {
+ color: 000000;
+}
+.maincontentspot {
+width:640;
+padding:20px;
+font-size:12px;
+font-family:Arial, Helvetica, sans-serif;
+}
+.maincontentspot a:link {
+ color: cc3300;
+}
+.maincontentspot a:visited {
+ color: cc3300;
+}
+.maincontentspot a:active {
+ color: 0066cc;
+}
+.maincontentspot a:hover {
+ color: 0066cc;
+}
+.maincontentspot b {
+ color: 003366;
+ font-size:13px;
+}
+.maincontentspot2 {
+padding:8px;
+font-size:12px;
+font-family:Arial, Helvetica, sans-serif;
+}
+.maincontentspot2 a:link {
+ color: cc3300;
+}
+.maincontentspot2 a:visited {
+ color: cc3300;
+}
+.maincontentspot2 a:active {
+ color: 0066cc;
+}
+.maincontentspot2 a:hover {
+ color: 0066cc;
+}
+.style3 {
+	font-size: 24px;
+	color: #003366;
+	font-weight: bold;
+	letter-spacing: -1;
+}
+.style4 {
+	font-size: 16px;
+	font-weight: bold;
+	color: #003366;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.style11 {
+	color: #000000;
+	font-weight: bold;
+	font-size: 16px;
+	text-decoration: none;
+}
+
+.style11 a:link {
+ color: 000000;
+ text-decoration: none;
+}
+
+.style11 a:visited {
+ color: 000000;
+ text-decoration: none;
+}
+
+.style11 a:active {
+ color: 000000;
+ text-decoration: none;
+}
+
+.style11 a:hover {
+ color: 0066cc;
+ text-decoration: none;
+}
+
+.style14 {
+color: #666666; 
+font-size: 11px;
+}
+
+.thumb {
+margin-right: 8px;
+}
+
+.style15 {font-family: 
+Arial, Helvetica, sans-serif; 
+font-size: 12px; 
+color: #333333;  
+}
+
+.style16 {font-family: 
+Arial, Helvetica, sans-serif; 
+font-size: 12px; 
+color: #333333; 
+font-weight:bold;
+}
+.style16 a:link {
+ color: 0066cc;
+ text-decoration: none;
+}
+.style16 a:visited {
+ color: 0066cc;
+ text-decoration: none;
+}
+.style16 a:active {
+ color: 0066cc;
+ text-decoration: none;
+}
+.style16 a:hover {
+ color: cc3300;
+ text-decoration: none;
+ 
+}
+
+.rss-box {
+	 margin: ;
+	 width: 100%;
+	 background-color: white;
+	 border: 0;
+	 
+}
+.rss-items {
+	margin-top:0px;
+	padding:0em; 0em;
+	margin-left:0px;
+	color:#333;
+}
+p.rss-title {padding:0.5em;}
+.rss-title {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12pt;
+	background-color: white;
+	color: black;
+	font-weight:bold;
+	text-align: left;
+}
+
+.rss-item  {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  list-style:none;
+  padding-bottom:1.5em;
+}
+
+.rss-item a {
+	font-family: Arial, Helvetica, sans-serif;
+	color:#003366;
+	font-size: 10pt;
+	font-weight:bold;
+	}
+	
+.rss-item a:visited {
+	color: ;
+}
+
+.rss-date {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 9pt;
+	color: 000000;
+	}
+
+}
+</style>
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable -->
+</head>
+<body>
+<center>
+</center>
+<center>
+<table class="bigtable" cellspacing="0" cellpadding="0">
+<tr>
+  <td height="112" colspan="2" bgcolor="0F243A" valign="middle" style="background-repeat:no-repeat; color:#CCCCCC; font-family:Arial, Helvetica, sans-serif; font-size:10px; padding:0 3 3 0"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="45%" valign="middle"><a href="index.html"><img src="homepage/logo2.gif" width="240" height="88" border="0"></a></td>
+      <td width="55%" valign="middle">      <div align="right">
+      
+      <div style='width: 435px; height: 90px; background-image: url( http://vortex.accuweather.com/adcbin/netweather_v2/backgrounds/hurricane_435x90_bg.jpg ); background-repeat: no-repeat; background-color: #0F243A;' ><div style='height: 75px;' ><script src='http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=dark2&logo=1&zipcode=10001&lang=eng&size=10&theme=hurricane&metric=0&target=_self'></script></div><div style='text-align: center; font-family: arial, helvetica, verdana, sans-serif; font-size: 10px; line-height: 15px; color: #FDEA11;' ><div style='float: left; padding-left: 5px;' ><a style='font-family: arial, helvetica, verdana, sans-serif; font-size: 10px; color: #FFFFFF' href='http://www.accuweather.com/index-forecast.asp?partner=accuweather&traveler=0&zipcode=16601' >Weather Forecast</a> | <a style='font-family: arial, helvetica, verdana, sans-serif; font-size: 10px; color: #FFFFFF' href='http://www.accuweather.com/maps-satellite.asp' >Weather Maps</a> | <a style='font-family: arial, helvetica, verdana, sans-serif; font-size: 10px; color: #FFFFFF' href='http://www.accuweather.com/index-radar.asp?partner=accuweather&traveler=0&zipcode=16601' >Weather Radar</a></div><div style='float: right;' ><img style='padding-right: 5px;' src='http://vortex.accuweather.com/adc2004/common/images/misc/netweather_v2/adcwhite.png' /></div><div style='clear: both;' /></div></div></div>
+      
+      </div></td>
+    </tr>
+  </table></td>
+</tr>
+<tr>
+  <td height="30" colspan="2" align="center" bgcolor="#FFCC00" background="homepage/nav2.gif" class="topmenubarbg">
+<a href="home.html">HOME</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a href="index.html">NEWS</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a href="weather.html">WEATHER</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a href="sports.html">SPORTS</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a href="entertainment.html">ENTERTAINMENT</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a href="business.html">BUSINESS</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a href="health.html">HEALTH</a></td>
+</tr>
+<tr>
+<td width="591" bgcolor="#FFFFFF" class="maincontentspot" valign="top"><!-- InstanceBeginEditable name="MainBody" --><span class="style3">Foreclosure, Bankruptcy, Unemployment &amp; Homelessness: Surviving a Broken Economy</span><br>
+  
+      <span class="style14">By Nancy Fulton</span>
+      <p>Everyone living and working in today's economy knows there is something wrong.  Unemployment is rising, foreclosures are skyrocketing, and a staggering percentage of people are not making their credit card payments.  Perhaps more frightening, states like California and Michigan appear to be on the verge of bankruptcy because tax revenues are falling even faster than they can cut services.  Impossible as it is to believe, Hoovervilles are being built in parking lots across this country because the number of homeless men, women and children is skyrocketing. </p>
+      <p>Most of us have the distinct impression we're on the Titanic and the water is rising.  We aren't sure what iceberg we hit, or exactly how our national ship has been damaged, but most of us know we are in serious trouble. </p>
+      <p>Trillions in bank bailouts haven't saved us.  Trillion dollar stimulus packages designed to deliver relief directly to small businesses and families seem to be going nowhere fast. No matter how much whistling in the dark we and our leaders want to do, every state and national statistic indicates that this economy is sinking fast. It is not unpatriotic or unwise to admit the United State is in the grip of a serious, and worsening, economic crisis. Even the recent dramatic rises and falls of the stock market indicate serious trouble lies dead ahead.</p>
+      <p class="style4">It Really Is All About the Money</p>
+      <p>Ask what crashed the economy, and financial analysts will tell you about Credit Default Swaps. Politicians will talk about the Mortgage Crisis.  Political pundits will blame multiple wars and government over spending. Those are symptoms.  Not the problem. </p>
+      <p>Money is the problem. </p>
+      <p>Right about now you are starting to expect a pitch for gold, aren't you?  Well, you won't be getting one, because gold won't fix the problem. This isn't the 17th century.</p>
+      <p>People have silly notions about money.  Some think money is a &quot;thing&quot; with value of its own.  They believe this because that is how human minds work.  Everything else is a real thing, why isn't money? </p>
+      <p>Money is not a thing, it is an agreement. Our currency is trillions of tiny agreements made every single day. Your life depends on those little slips of paper.</p>
+      <p>Your boss pays you dollars for making widgets, you take those dollars to the grocer to pay him for the service of buying and storing food.  He gives those dollars to a farmer for the service of growing food. Dollar bills allow us to exchange things based on their relative value.  A house costs more than a candy bar because more people are willing to give more dollars for it.</p>
+      <p>Our complex economy, which supports 400B people, exists because a working currency exists. Without a working currency, food doesn't make it into the cities because farmers in the country don't grow enough of it. Hospital's don't treat patients because they can't get anyone to manufacture medicine or medical supplies.  We use money to coordinate trillions of exchanges every day.  Without a working currency, our society breaks down.</p>
+      <p class="style4">How did Money Get Broken?</p>
+      <p>After 9/11, in order to prevent a very deep and very dangerous nationwide recession, the federal government dramatically reduced interest rates.  It also executed multiple stimulus packages that dropped billions into the economy over night.  It also dramatically loosened up banking and investment regulations and oversight. </p>
+      <p>The result is that the amount of circulating money has dramatically increased over the last decade. Since 2000, the amount of money, in all forms, has increase by more than 1/3 and it is on its way to 1/2. </p>
+      <p>This money was not evenly distributed across the economy.  Poor and middle class workers did not see their wages jump.  The amount of credit they had access to did, however, increase.  So most people used credit to handle price increases. They augmented their income with credit to buy houses, food, health care and everything else they could not afford to pay based on their cash income. They treated credit like cash.</p>
+      <p>All this new money inflated home prices, stocks and bonds just like everything else.  New investments were designed.  Investment Banks took credit agreements, which is to say agreements by people to pay mortgages, home loans and credit cards, and they let investors buy share of the anticipated profits.  These investment vehicles were &quot;insured&quot; by to the tune of more than 69 trillion dollars, which is about six times the US gross domestic product. </p>
+      <p>When it people started to default on those agreements, the investments went bad, the credit dried up, and all of a sudden people had way less to spend.  Banks started failing. Surviving banks contracted credit even more. They pulled it from businesses as well as from home owners and consumers. </p>
+      <p>Now there is far less money circulating and the result is that the entire economy is shrinking. We as a nation are producing less because the currency we use to handle trillions of exchanges every day is broken.</p>
+      <p>Most efforts to save the economy are directed at trying to replace the credit and the currency that's gone so the prices don't continue to fall driving everyone out of business, out of jobs, out of homes, out of medical care and out of food.</p>
+      <p class="style4">So What Should You Do? </p>
+      <p>First, recognize this is very serious business.  This kind of thing can damage economies for decades.  It has destroyed economies.  It can cause great civil and political unrest because people honestly do not understand what has gone wrong or  how to fix it. They become fearful and they become angry.  Fortunately we live in an information age, so over the next year or two people should begin to understand what happened and they will be able to adjust their behavior, and their government's behavior, accordingly.  People figured out how to survive the Great Depression, though it harmed them a lot. We will figure out how to survive this economic crisis as well, just not without some scars.</p>
+      <p>Second, realize that prices are falling. Find a way to cut your expenses dramatically. Call your cable company and get a lower rate. Switch to a new VOIP phone service. Learn the value of second hand stores. If you have to move to a less expensive place in order to live within your means, do it.  You may be paying a premium to live where you lived last year.  Homes and rental units cost less this year.   Barter for services when you can. Take up part time jobs around town that pay in cash. Start living in the new economy which is much more cash dependent than the one we used to live in.</p>
+      <p>Third, take a hard look at your credit cards and other consumer debt.  If you are a small business owner, examine your corporate credit. Decide whether or not you will be forced to declare bankruptcy if things don't get better.  If you can only hold on for another three or four months without getting some miraculously great job or business contract, you should probably start working on credit counseling and bankruptcy now.  You can keep working to make miracles happen, but you do not want to lose your home or end up on the street because you chose to pay credit cards instead of your mortgage or rent.  This isn't a good time to be homeless.</p>
+      <p>This is also not a time to panic. It is a time to pay attention.  Previous generations survived World War II, the Great Depression, Korea, Vietnam and the vicious Stagflation of the 70s. Most of us have gone through relatively little in the way of economic and political turbulence, but we will be actively participating in this massive financial shock. </p>
+<!-- InstanceEndEditable --><br>
+  <br>
+  <hr>
+  <br>
+  <span class="style3">Top Story<br>
+  <span class="style11"><a href="home.html" class="style6">Celebs use Resveratrol to look younger for longer!</a></span></span><br>
+  <span id="locationID"></span><script type="text/javascript">
+var d=new Date()
+var monthname=new Array("Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec")
+var weekday=new Array("Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday")
+
+document.write(weekday[d.getDay()] + " ")
+document.write(monthname[d.getMonth()] + " ")
+document.write(d.getDate() + ". ")
+document.write(d.getFullYear())
+</script>
+  </span><br>
+  <br>
+People have been obsessed with aging and the woes that come with it for years. Wanting to look and feel younger is not a new phenomenon nor simply the latest trend. It has been a top concern for our aging population for as far back as people can remember. In recent years the market has been flooded with all sorts of products claiming to help fight the signs of aging. So, researchers decided to check out the one product that seemed to be making the biggest buzz... Resveratrol! <a href="home.html">read more...</a></td>
+<td width="220" bgcolor="#edf2f8" background="homepage/side_bg.gif" valign="top"><div align="center">
+
+<div align="center" width="210px" style="font-size:12px"><!-- InstanceBeginEditable name="side1" --><!-- InstanceEndEditable --><br>
+  <img src="homepage/spacer.gif" width="210" height="21"><br>
+</div>
+
+<table width="180" border="0" cellspacing="0" cellpadding="2" style="border:#999999 solid 1px; background-color:#edf2f8;">
+  <tr>
+    <td><table width="180" border="0" cellspacing="0" cellpadding="4">
+      <tr>
+        <td colspan="2" bgcolor="#CCCCCC" class="style4">Most Popular Stories</td>
+      </tr>
+      <tr>
+        <td width="13"><span class="style16">1</span></td>
+        <td width="151" class="style16"><a href="home.html">Celebs use resveratrol</a></td>
+      </tr>
+      <tr>
+        <td bgcolor="dde4ee"><span class="style16">2</span></td>
+        <td bgcolor="dde4ee"><span class="style16"><a href="lower_electric_bill.html">Save on electricity</a></span></td>
+      </tr>
+      <tr>
+        <td><span class="style16">3</span></td>
+        <td><span class="style16"><a href="live_longer.html">Drink to live longer</a></span></td>
+      </tr>
+      <tr>
+        <td bgcolor="dde4ee"><span class="style16">4</span></td>
+        <td bgcolor="dde4ee"><span class="style16"><a href="surviving_economy.html">Survive the economy</a></span></td>
+      </tr>
+      <tr>
+        <td><span class="style16">5</span></td>
+        <td><span class="style16"><a href="update_wardrobe.html">Update your wardrobe</a></span></td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+<br>
+<table width="184" border="0" align="center" cellpadding="4" cellspacing="0" bgcolor="d1dee3">
+  <tr align="left" valign="top">
+    <td width="184"><p class="maincontentspot2"><a href="http://x.azjmp.com/2ZT2K"><strong>Anti-Aging Pill Available</strong></a><br>
+      Shed years off your skin with a breakthrough in medicine!</p>
+        <p class="maincontentspot2"><a href="http://x.azjmp.com/2ZT2K"><strong>Resveratrol Approved</strong></a><br>
+          According to Harvard Scientists, Resveratrol is the biggest breakthrough since anti-biotics&hellip;.</p>
+      <p class="maincontentspot2"><a href="http://x.azjmp.com/2ZT2K"><strong>Resveratrol</strong></a><br>
+        New studies show lower heart disease and blood pressure by taking a safe over the counter pill.</p>
+      <p class="maincontentspot2"><a href="http://x.azjmp.com/2ZT2K"><strong>Live 25% Longer</strong></a><br>
+        New Pill available that will slow the aging process!</p></td>
+  </tr>
+</table>
+<p><br>
+<br>
+      <br>
+</p>
+</div>
+  <div align="center"><br>
+    <!-- InstanceBeginEditable name="side2" --><!-- InstanceEndEditable --><br>
+      <br>
+  </div>
+  <p><br>
+  </p></td>
+</tr>
+</table>
+<br>
+</center>
+<center>
+<font class="bottomcredit">
+Copyright © 2008-2009 YOURLOCALNEWS.IFO - All Rights Reserved.
+</font>
+</center>
+<center>
+<table width="800" border="0" cellpadding="0" cellspacing="0"><tr><td align="center" class="disclaimers">
+<center>
+  <p><a href="home.html">HOME</a> | <a href="new.html">NEWS</a> | <a href="weather.html">WEATHER</a> | <a href="sports.html">SPORTS</a> | <a href="entertainment.html">ENTERTAINMENT</a> | <a href="business.html">BUSINESS</a> | <a href="mailto:contact@yourlocalnews.info">CONTACT</a></p>
+  </center>
+<p></p>
+</td></tr></table>
+<table width="800" border="0" cellspacing="0" cellpadding="8">
+  <tr>
+    <td><!-- InstanceBeginEditable name="terms" --><!-- InstanceEndEditable --></td>
+  </tr>
+</table>
+<br>
+<div align="left"></div>
+<br>
+</center>
+<br />
+<p></p>
+<br />
+</body>
+<!-- InstanceEnd --></html>

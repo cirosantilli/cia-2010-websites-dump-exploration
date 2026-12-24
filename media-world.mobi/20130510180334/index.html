@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<title>Media World Mobile</title>
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="format-detection" content="telephone=no">
+<link type="image/x-icon" rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/*------------------------------*/
+
+body {
+  margin: 0;
+  height: 100%;
+  font-size: 100%;
+}
+div.main {
+  background-image: -webkit-gradient(linear, 0% 0%, 0% 100%, color-stop(0, rgb(154,0,0)), color-stop(1.0, rgb(219,0,0)));
+  background-image: -moz-linear-gradient(top, rgb(154,0,0) 0%, rgb(219,0,0) 100%);
+  background-image: -o-linear-gradient(top, rgb(154,0,0) 0%, rgb(219,0,0) 100%);
+  background-image: linear-gradient(top, rgb(154,0,0) 0%, rgb(219,0,0) 100%);
+  padding-bottom: 3%;
+}
+header {
+  position: relative;
+  padding-bottom: 10%;
+}
+header img.logo {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 20%;
+}
+header h1 {
+  text-align: center;
+  background-image: url("img/header-bg.png");
+  background-repeat: repeat-x;
+  background-origin: left top;
+  background-size: auto 100%;
+  padding: 2% 0;
+}
+header h1 img {
+  width: 50%;
+}
+section {
+  position: relative;
+  width: 95%;
+  margin: 0 auto;
+}
+section h2 img {
+  width: 100%;
+}
+section img.cart {
+  position: absolute;
+  left: -5%;
+  bottom: 0;
+  width: 20%;
+}
+h1,
+h2 {
+  margin: 0;
+}
+footer {
+  background-color: #fff;
+  font-size: .8em;
+  color: #666;
+  text-align: center;
+  font-family: sans-serif;
+  padding-top: 5px;
+}
+footer a {
+  color: #000;  
+}
+
+@media all and (orientation: landscape) {
+  header h1 {
+    background-image: url("img/header-bg.png");
+    background-repeat: repeat-x;
+    background-origin: left top;
+    background-size: auto 100%;
+    padding: 3% 0;
+  }
+  header img.logo {
+    width: 13%;
+    top: 5%;
+  }
+  header h1 img {
+    width: 50%;
+  }
+  #main {
+    text-align: center;
+  }
+  section  {
+    display: inline-block;
+    width: 45%;
+  }
+  section {
+    margin: 0 2%;
+  }
+  footer {
+    font-size: .6em;
+  }
+}
+</style>
+</head>
+<body>
+  <div class="main">
+    <header>
+      <div class="container">
+        <!--img class="logo" src="img/logo_20.png"-->
+        <h1><img src="img/title.png" alt="Media World"></h1>
+      </div>
+    </header>
+    <section class="first">
+      <h2><a href="http://m.mediaworld.it"><img class="wide" src="img/punti_vendita.png" alt="Punti vendita"></a></h2>
+    </section>
+    <section class="second">      
+      <h2><img class="cart" src="img/carrello.png"><a href="/webapp/wcs/stores/servlet/StoreCatalogDisplay?storeId=20000&amp;catalogId=20000&amp;langId=-1&amp;siteId=mobile" title="Compra on-line"><img class="wide" src="img/compra_online.png" alt="Compra on-line"></a></h2>
+    </section>
+  </div>
+  <footer>
+    <p>&copy; 2011 MEDIAMARKET S.p.A. con Socio Unico - P.I. 02630120166</p>
+    <p><a href="http://www.mediaworld.it/?stay">Versione classica</a></p>
+  </footer> 
+</body>
+</html>

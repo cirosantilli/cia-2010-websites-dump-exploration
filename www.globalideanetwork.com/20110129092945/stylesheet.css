@@ -1,0 +1,1589 @@
+/* MenuBegin:catylist_menu */
+ul.catylist_menu ,ul.catylist_menu li,ul.catylist_menu ul { margin: 0; border: 0; padding: 0; list-style: none; width: 170px; }
+ul.catylist_menu li { position: relative; display: block !important; display: inline;/*For IE*/ float: left;/*IE 7*/ }
+
+/* 1st Level */
+ul.catylist_menu a { color: #000; text-decoration: none; border-bottom: 1px dotted #aeaeae; text-align: left; padding: 0px 11px; font: normal 12px/22px Verdana, Geneva, sans-serif; display: block; height: auto !important; height: 1%; /*For IE*/ }
+ul.catylist_menu a:hover,
+ul.catylist_menu li:hover a,
+ul.catylist_menu a:hover,
+ul.catylist_menu li.over a { color: #cc0000; text-decoration: underline; }
+ul.catylist_menu a.last { border-bottom: 0; }
+
+/* 2nd Level */
+ul.catylist_menu li:hover li a,
+ul.catylist_menu li.over li a { color: #000; background: #fff; }
+ul.catylist_menu li:hover li a:hover,
+ul.catylist_menu li:hover li:hover a,
+ul.catylist_menu li.over li a:hover,
+ul.catylist_menu li.over li.over a { color: #cc0000; text-decoration: underline; color: #cc0000; background: #000; }
+
+/* 3rd Level */
+ul.catylist_menu li:hover li:hover li a,
+ul.catylist_menu li.over li.over li a { color: #000; background: #fff; }
+ul.catylist_menu li:hover li:hover li a:hover,
+ul.catylist_menu li:hover li:hover li:hover a,
+ul.catylist_menu li.over li.over li a:hover,
+ul.catylist_menu li.over li.over li.over a { color: #cc0000; text-decoration: underline; color: #cc0000; background: #000; }
+
+/* 4th Level */
+ul.catylist_menu li:hover li:hover li:hover li a,
+ul.catylist_menu li.over li.over li.over li a { color: #000; background: #fff; }
+ul.catylist_menu li:hover li:hover li:hover li a:hover,
+ul.catylist_menu li.over li.over li.over li a:hover { color: #cc0000; text-decoration: underline; color: #cc0000; background: #000; }
+
+ul.catylist_menu ul,
+ul.catylist_menu ul ul,
+ul.catylist_menu ul ul ul { display: none; position: absolute; top: 0; left: 170px; }
+
+/* Do Not Move - Must Come Before display:block for Gecko */
+ul.catylist_menu li:hover ul ul,ul.catylist_menu li:hover ul ul ul,ul.catylist_menu li.over ul ul,ul.catylist_menu li.over ul ul ul { display: none; }
+ul.catylist_menu li:hover ul,ul.catylist_menu ul li:hover ul,ul.catylist_menu ul ul li:hover ul,ul.catylist_menu li.over ul,ul.catylist_menu ul li.over ul,ul.catylist_menu ul ul li.over ul { display: block; }
+ul.catylist_menu .nav:after /*IE 7*/ { clear: both; display: block; font: 1px/0px serif; content: ; height: 0; visibility: hidden; }
+/* MenuEnd:catylist_menu */
+
+
+
+
+
+
+
+
+
+A {
+	 color: #1703AC;
+	 text-decoration: none;
+	}
+	A:hover {
+	 text-decoration: none;
+	}
+	BODY, TH, TD, {
+	 color: #000000;
+	 font-family: Arial, Helvetica, sans-serif;
+	 font-size: 10pt;
+	}
+	H1 {
+	 color: #5A471B;
+	 font-size: 16pt;
+	 font-weight: bold;
+	}
+	H2 {
+	 color: #5A471B;
+	 font-size: 14pt;
+	 font-weight: bold;
+	}
+	.top {
+	 BORDER-RIGHT: #5B481C 1px solid;
+	 BORDER-TOP: #5B481C 1px solid;
+	 BORDER-LEFT: #5B481C 1px solid;
+	}
+	.header {
+	 BORDER-RIGHT: #5B481C 1px solid;
+	 BORDER-LEFT: #5B481C 1px solid;
+	}
+	.main {
+	 BORDER-RIGHT: #5B481C 1px solid;
+	 BORDER-bottom: #5B481C 1px solid;
+	 BORDER-LEFT: #5B481C 1px solid;
+	}
+	
+	.m0outer {
+	}
+	.m0table0 {
+		text-align: center;
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 7px;
+		background-image: url(graphics/violence/harborhouse_bottom.png);
+		text-decoration: none;
+	}
+	.m0iout {
+		color: #ffffff;
+		text-align: center;
+		font-size: 7pt;
+		font-weight: normal;
+		background-image: url(graphics/violence/harborhouse_bottom.png);
+		background-repeat: repeat-x;
+		height: 28px;
+		text-decoration: none;
+		vertical-align: middle;
+	}
+	div.m0iout {
+		line-height: 2.7em;
+	}
+	.m0iover {
+		color: #fff;
+		text-align: center;
+		font-size: 7pt;
+		font-weight: normal;
+		background-color: #F4A01A;
+		text-decoration: underline;
+		height: 28px;
+	}
+	.m0idown {
+	 color: #ffffff;
+	 background-color: #363F99;
+	 background-image: url(graphics/violence/harborhouse_bottom.png);
+	 background-repeat: repeat-x;
+	 text-align: center;
+	 font-size: 7pt;
+	 font-weight: normal;
+	 height: 28px;
+	 text-decoration: none;
+	}
+	div.m0idown {
+		line-height: 2.7em;
+	}
+	.m1iout {
+	 background-color: #5F4721;
+	 color: #fff;
+	 padding-left: 5px;
+	 font-size: 7pt;
+	 font-weight: normal;
+	 height: 20px;
+	}
+	div.m1iout {
+	 line-height: 2em;
+	}
+	.m1idown {
+	 background-color: #5F4721;
+	 padding-left: 5px;
+	 color: #fff; 
+	 font-size: 7pt;
+	 font-weight: normal;
+	 height: 20px;
+	 text-decoration: none;
+	}
+	div.m1idown {
+	 line-height: 2em;
+	}
+	.m1iover {
+	 background-color: #F4A01A;
+	 padding-left: 5px;
+	 color: #fff;
+	 text-decoration: underline;
+	 font-size: 7pt;
+	 font-weight: normal;
+	 height: 20px;
+	}
+	.m1table {
+	 background-color: #FFF8D8;
+	 font-family: Verdana, Arial, Helvetica, sans-serif;
+	 font-size: 7pt;
+	 font-weight: normal;
+	 text-decoration: none;
+	}
+	.m2iout {
+	 background-color: #ffffff;
+	 color: 993300;
+	 padding-left: 5px;
+	 border-color: #cccccc;
+	 border-collapse: collapse;
+	}
+	.m2idown {
+	 background-color: #993300;
+	 padding-left: 5px;
+	 color: #fffffff;
+	}
+	.m2iover {
+	 background-color: #993300;
+	 padding-left: 5px;
+	 color: ffffff;
+	}
+	.m2table {
+	 background-color: #FFFFFF;
+	 border-collapse: collapse;
+	 border: 1px;
+	 border-color: #CC0000;
+	}
+	.nav {
+	 background-color: #5F4721;
+	
+	}
+	.navigation {
+	 width: 177px;
+	 vertical-align: top;
+	}
+	.maincontent {
+	 width: 100%;
+	 PADDING-RIGHT: 0px;
+	 PADDING-TOP: 0px;
+	 PADDING-LEFT: 0px;
+	 PADDING-BOTTOM: 0px;
+	 vertical-align: top;
+	 font-family: Verdana, Arial, sans-serif;
+	 font-size: 12px;
+	 line-height: 14pt;
+	}
+	.maincontentHome {
+	 width: 100%;
+	 vertical-align: top;
+	 font-family: Verdana, Arial, sans-serif;
+	 font-size: 12px;
+	 line-height: 11pt;
+	}
+	.maincontentSmall {
+	 vertical-align: top;
+	 font-family: Verdana, Arial, sans-serif;
+	 font-size: 10px;
+	 line-height: 8pt;
+	}
+	.rightside {
+		width: 162px;
+		vertical-align: top;
+		PADDING-RIGHT: 0px;
+		PADDING-TOP: 1px;
+		background-color: #fff;
+		text-align: right;
+	}
+#homeboxPurple {
+ border: 1px solid #d4d4d4;
+ background-color: #FFFFFF;
+
+}
+#homeboxPurple h2 {
+ background-color: #660066;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #fff;
+ font-size: 12px;
+}
+#homeboxPurple p {
+ background-color: #fff;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #000;
+ font-size: 12px;
+}
+
+#homeboxBrown {
+ border: 1px solid #d4d4d4;
+ background-color: #FFFFFF;
+
+}
+#homeboxBrown h2 {
+ background-color: #684F27;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #fff;
+ font-size: 12px;
+}
+#homeboxBrown p {
+ background-color: #fff;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #000;
+ font-size: 12px;
+}
+
+#homeboxBlue {
+ border: 1px solid #d4d4d4;
+ background-color: #FFFFFF;
+
+}
+#homeboxBlue h2 {
+ background-color: #0000ff;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #fff;
+ font-size: 12px;
+}
+#homeboxBlue p {
+ background-color: #fff;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #000;
+ font-size: 12px;
+}
+
+#homeboxGreen {
+ border: 1px solid #d4d4d4;
+ background-color: #FFFFFF;
+
+}
+#homeboxGreen h2 {
+ background-color: #336600;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #fff;
+ font-size: 12px;
+}
+#homeboxGreen p {
+ background-color: #fff;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #000;
+ font-size: 12px;
+}
+
+#homeboxGray {
+ border: 1px solid #d4d4d4;
+ background-color: #FFFFFF;
+
+}
+#homeboxGray h2 {
+ background-color: #999999;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #fff;
+ font-size: 12px;
+}
+#homeboxGray p {
+ background-color: #fff;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #000;
+ font-size: 12px;
+}
+
+#homeboxOrange {
+ border: 1px solid #d4d4d4;
+ background-color: #FFFFFF;
+
+}
+#homeboxOrange h2 {
+ background-color: #FF9933;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #fff;
+ font-size: 12px;
+}
+#homeboxOrange p {
+ background-color: #fff;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #000;
+ font-size: 12px;
+}
+
+#homeboxRed {
+ border: 1px solid #d4d4d4;
+ background-color: #FFFFFF;
+
+}
+#homeboxRed h2 {
+ background-color: #990000;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #fff;
+ font-size: 12px;
+}
+#homeboxRed p {
+ background-color: #fff;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #000;
+ font-size: 12px;
+}
+
+#homeboxTan {
+ border: 1px solid #d4d4d4;
+ background-color: #FFFFFF;
+
+}
+#homeboxTan h2 {
+ background-color: #8D826B;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #fff;
+ font-size: 12px;
+}
+#homeboxTan p {
+ background-color: #fff;
+ margin: 0;
+ padding: 4px;
+ font-family: Arial, Helvetica, sans-serif;
+ color: #000;
+ font-size: 12px;
+}
+
+	.boxBrownLeft {
+	 BORDER-bottom: #5B481C 0px solid;
+	 BORDER-LEFT: #5B481C 1px solid;
+	}
+	.boxBrownBottom {
+	 BORDER-bottom: #5B481C 1px solid;
+	 BORDER-LEFT: #5B481C 1px solid;
+	 PADDING-RIGHT: 4px;
+	 PADDING-TOP: 4px;
+	 PADDING-LEFT: 4px;
+	 PADDING-BOTTOM: 4px;
+	 vertical-align: top;
+	 font-family: Verdana, Arial, sans-serif;
+	 font-size: 10px;
+	 color: #333333;
+	}
+	
+	.beautyHeader {
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		font-weight: normal;
+		color: #330000;
+		padding-top: 0px;
+		padding-right: 0px;
+		padding-bottom: 0px;
+		padding-left: 3px;
+		line-height: 6px;
+		background-color: #fff;
+		text-align: left;
+		width: 620px;
+		background-repeat: repeat-x;
+		margin-left: 3px;
+		padding-right: 0px;
+		background-image: url(graphics/beauty/newsone_beauty_header_bg.gif);
+		margin-top: 0px;
+	}
+	
+	/* set the image to use and establish the lower-right position */ 
+	.cssbox, .cssbox_body, .cssbox_head, .cssbox_head h2 { 
+	background: transparent url(clientuploads/demobox_brown.png) no-repeat bottom right; } 
+	.cssbox {
+		width: 263px !important; /* intended total box width - padding-right(next) */
+		width: 283px; /* IE Win = width - padding */
+		padding-right: 15px; /* the gap on the right edge of the image (not content padding) */
+		margin: 5px auto; /* use to position the box */
+	} /* set the top-right image */ 
+	.cssbox_head {
+		background-position: top right;
+		margin-right: -15px; /* pull the right image over on top of border */
+		padding-right: 20px; /* right-image-gap + right-inside padding */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 12px;
+	} /* set the top-left image */ 
+	.cssbox_head h2 {
+		background-position: top left;
+		margin: 0;
+		color:#FFFFFF; /* reset main site styles*/
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		border: 0; /* ditto */
+		padding: 12px 0 5px 20px; /* padding-left = image gap + interior padding ... no padding-right */
+		height: auto !important;
+		height: 1%; /* IE Holly Hack */
+		font-weight: bold;
+	} /* set the lower-left corner image */ 
+	.cssbox_body {
+		background-position: bottom left;
+		margin-right: 25px; /* interior-padding right */
+		padding: 1px 0 7px 20px; /* mirror .cssbox_head right/left */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+	} 
+	
+	
+	/* this is the green color */ 
+	.cssbox_336600, .cssbox_body_336600, .cssbox_head_336600, .cssbox_head_336600 h2 { 
+	background: transparent url(clientuploads/demobox_336600.png) no-repeat bottom right; } 
+	.cssbox_336600 {
+		width: 263px !important; /* intended total box width - padding-right(next) */
+		width: 283px; /* IE Win = width - padding */
+		padding-right: 15px; /* the gap on the right edge of the image (not content padding) */
+		margin: 5px auto; /* use to position the box */
+	} /* set the top-right image */ 
+	
+	.cssbox_head_336600 {
+		background-position: top right;
+		margin-right: -15px; /* pull the right image over on top of border */
+		padding-right: 20px; /* right-image-gap + right-inside padding */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 12px;
+	} /* set the top-left image */ 
+	.cssbox_head_336600 h2 {
+		background-position: top left;
+		margin: 0;
+		color:#FFFFFF; /* reset main site styles*/
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		border: 0; /* ditto */
+		padding: 12px 0 5px 20px; /* padding-left = image gap + interior padding ... no padding-right */
+		height: auto !important;
+		height: 1%; /* IE Holly Hack */
+		font-weight: bold;
+	} /* set the lower-left corner image */ 
+	.cssbox_body_336600 {
+		background-position: bottom left;
+		margin-right: 25px; /* interior-padding right */
+		padding: 1px 0 7px 20px; /* mirror .cssbox_head right/left */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+	} 
+	
+		/* this is the gray color */ 
+	.cssbox_666666, .cssbox_body_666666, .cssbox_head_666666, .cssbox_head_666666 h2 { 
+	background: transparent url(clientuploads/demobox_666666.png) no-repeat bottom right; } 
+	.cssbox_666666 {
+		width: 263px !important; /* intended total box width - padding-right(next) */
+		width: 283px; /* IE Win = width - padding */
+		padding-right: 15px; /* the gap on the right edge of the image (not content padding) */
+		margin: 5px auto; /* use to position the box */
+	} /* set the top-right image */ 
+	
+	.cssbox_head_666666 {
+		background-position: top right;
+		margin-right: -15px; /* pull the right image over on top of border */
+		padding-right: 20px; /* right-image-gap + right-inside padding */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 12px;
+	} /* set the top-left image */ 
+	.cssbox_head_666666 h2 {
+		background-position: top left;
+		margin: 0;
+		color:#FFFFFF; /* reset main site styles*/
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		border: 0; /* ditto */
+		padding: 12px 0 5px 20px; /* padding-left = image gap + interior padding ... no padding-right */
+		height: auto !important;
+		height: 1%; /* IE Holly Hack */
+		font-weight: bold;
+	} /* set the lower-left corner image */ 
+	.cssbox_body_666666 {
+		background-position: bottom left;
+		margin-right: 25px; /* interior-padding right */
+		padding: 1px 0 7px 20px; /* mirror .cssbox_head right/left */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+	} 
+	
+		/* this is the light brown color */ 
+	.cssbox_999966, .cssbox_body_999966, .cssbox_head_999966, .cssbox_head_999966 h2 { 
+	background: transparent url(clientuploads/demobox_999966.png) no-repeat bottom right; } 
+	.cssbox_999966 {
+		width: 263px !important; /* intended total box width - padding-right(next) */
+		width: 283px; /* IE Win = width - padding */
+		padding-right: 15px; /* the gap on the right edge of the image (not content padding) */
+		margin: 5px auto; /* use to position the box */
+	} /* set the top-right image */ 
+	
+	.cssbox_head_999966 {
+		background-position: top right;
+		margin-right: -15px; /* pull the right image over on top of border */
+		padding-right: 20px; /* right-image-gap + right-inside padding */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 12px;
+	} /* set the top-left image */ 
+	.cssbox_head_999966 h2 {
+		background-position: top left;
+		margin: 0;
+		color:#FFFFFF; /* reset main site styles*/
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		border: 0; /* ditto */
+		padding: 12px 0 5px 20px; /* padding-left = image gap + interior padding ... no padding-right */
+		height: auto !important;
+		height: 1%; /* IE Holly Hack */
+		font-weight: bold;
+	} /* set the lower-left corner image */ 
+	.cssbox_body_999966 {
+		background-position: bottom left;
+		margin-right: 25px; /* interior-padding right */
+		padding: 1px 0 7px 20px; /* mirror .cssbox_head right/left */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+	} 	
+	
+			/* this is the light blue color */ 
+	.cssbox_blue, .cssbox_body_blue, .cssbox_head_blue, .cssbox_head_blue h2 { 
+	background: transparent url(clientuploads/demobox_blue.png) no-repeat bottom right; } 
+	.cssbox_blue {
+		width: 263px !important; /* intended total box width - padding-right(next) */
+		width: 283px; /* IE Win = width - padding */
+		padding-right: 15px; /* the gap on the right edge of the image (not content padding) */
+		margin: 5px auto; /* use to position the box */
+	} /* set the top-right image */ 
+	
+	.cssbox_head_blue {
+		background-position: top right;
+		margin-right: -15px; /* pull the right image over on top of border */
+		padding-right: 20px; /* right-image-gap + right-inside padding */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 12px;
+	} /* set the top-left image */ 
+	.cssbox_head_blue h2 {
+		background-position: top left;
+		margin: 0;
+		color:#FFFFFF; /* reset main site styles*/
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		border: 0; /* ditto */
+		padding: 12px 0 5px 20px; /* padding-left = image gap + interior padding ... no padding-right */
+		height: auto !important;
+		height: 1%; /* IE Holly Hack */
+		font-weight: bold;
+	} /* set the lower-left corner image */ 
+	.cssbox_body_blue {
+		background-position: bottom left;
+		margin-right: 25px; /* interior-padding right */
+		padding: 1px 0 7px 20px; /* mirror .cssbox_head right/left */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+	} 	
+	
+				/* this is the light red color */ 
+	.cssbox_red, .cssbox_body_red, .cssbox_head_red, .cssbox_head_red h2 { 
+	background: transparent url(clientuploads/demobox_red.png) no-repeat bottom right; } 
+	.cssbox_red {
+		width: 263px !important; /* intended total box width - padding-right(next) */
+		width: 283px; /* IE Win = width - padding */
+		padding-right: 15px; /* the gap on the right edge of the image (not content padding) */
+		margin: 5px auto; /* use to position the box */
+	} /* set the top-right image */ 
+	
+	.cssbox_head_red {
+		background-position: top right;
+		margin-right: -15px; /* pull the right image over on top of border */
+		padding-right: 20px; /* right-image-gap + right-inside padding */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 12px;
+	} /* set the top-left image */ 
+	.cssbox_head_red h2 {
+		background-position: top left;
+		margin: 0;
+		color:#FFFFFF; /* reset main site styles*/
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		border: 0; /* ditto */
+		padding: 12px 0 5px 20px; /* padding-left = image gap + interior padding ... no padding-right */
+		height: auto !important;
+		height: 1%; /* IE Holly Hack */
+		font-weight: bold;
+	} /* set the lower-left corner image */ 
+	.cssbox_body_red {
+		background-position: bottom left;
+		margin-right: 25px; /* interior-padding right */
+		padding: 1px 0 7px 20px; /* mirror .cssbox_head right/left */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+	} 	
+	
+					/* this is the light orange color */ 
+	.cssbox_orange, .cssbox_body_orange, .cssbox_head_orange, .cssbox_head_orange h2 { 
+	background: transparent url(clientuploads/demobox_orange.png) no-repeat bottom right; } 
+	.cssbox_orange {
+		width: 263px !important; /* intended total box width - padding-right(next) */
+		width: 283px; /* IE Win = width - padding */
+		padding-right: 15px; /* the gap on the right edge of the image (not content padding) */
+		margin: 5px auto; /* use to position the box */
+	} /* set the top-right image */ 
+	
+	.cssbox_head_orange {
+		background-position: top right;
+		margin-right: -15px; /* pull the right image over on top of border */
+		padding-right: 20px; /* right-image-gap + right-inside padding */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 12px;
+	} /* set the top-left image */ 
+	.cssbox_head_orange h2 {
+		background-position: top left;
+		margin: 0;
+		color:#FFFFFF; /* reset main site styles*/
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		border: 0; /* ditto */
+		padding: 12px 0 5px 20px; /* padding-left = image gap + interior padding ... no padding-right */
+		height: auto !important;
+		height: 1%; /* IE Holly Hack */
+		font-weight: bold;
+	} /* set the lower-left corner image */ 
+	.cssbox_body_orange {
+		background-position: bottom left;
+		margin-right: 25px; /* interior-padding right */
+		padding: 1px 0 7px 20px; /* mirror .cssbox_head right/left */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+	} 	
+	
+/* this is the light purple color */ 
+	.cssbox_purple, .cssbox_body_purple, .cssbox_head_purple, .cssbox_head_purple h2 { 
+	background: transparent url(clientuploads/demobox_purple.png) no-repeat bottom right; } 
+	.cssbox_purple {
+		width: 263px !important; /* intended total box width - padding-right(next) */
+		width: 283px; /* IE Win = width - padding */
+		padding-right: 15px; /* the gap on the right edge of the image (not content padding) */
+		margin: 5px auto; /* use to position the box */
+	} /* set the top-right image */ 
+	
+	.cssbox_head_purple {
+		background-position: top right;
+		margin-right: -15px; /* pull the right image over on top of border */
+		padding-right: 20px; /* right-image-gap + right-inside padding */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 12px;
+	} /* set the top-left image */ 
+	.cssbox_head_purple h2 {
+		background-position: top left;
+		margin: 0;
+		color:#FFFFFF; /* reset main site styles*/
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		border: 0; /* ditto */
+		padding: 12px 0 5px 20px; /* padding-left = image gap + interior padding ... no padding-right */
+		height: auto !important;
+		height: 1%; /* IE Holly Hack */
+		font-weight: bold;
+	} /* set the lower-left corner image */ 
+	.cssbox_body_purple {
+		background-position: bottom left;
+		margin-right: 25px; /* interior-padding right */
+		padding: 1px 0 7px 20px; /* mirror .cssbox_head right/left */
+		font-family: Verdana, Arial, Helvetica, sans-serif;
+		font-size: 10px;
+	} 
+	
+	.blogArchiveMonth {
+	 padding-left: 10px;
+	}
+	.blogArchiveYear {
+	 font-weight: bold;
+	}
+	.blogCommentsLink {
+	 font-size: 8pt;
+	 color: #1703AC;
+	}
+	.blogDate {
+	 padding-top: 5px;
+	 font-size: 8pt;
+	 font-weight: bold;
+	}
+	.blogDividerBottom {
+	}
+	.blogDividerComments {
+	 height: 1px;
+	 background-color: #cccccc;
+	}
+	.blogDividerTop {
+	 height: 1px;
+	 background-color: #cccccc;
+	}
+	.blogEntry {
+	 padding-top: 5px;
+	}
+	.blogEntryFooter {
+	 padding-bottom: 10px;
+	}
+	.blogFooter {
+	 height: 1px;
+	 background-color: #cccccc;
+	}
+	.blogPosted {
+	 padding-bottom: 5px;
+	 padding-top: 5px;
+	 color: #5A471B;
+	 font-size: 8pt;
+	}
+	.blogTitle {
+	 color: #5A471B;
+	 font-weight: bold;
+	 padding-top: 10px;
+	}
+	.bodyMain {
+	 padding-bottom: 5px;
+	 padding-left: 5px;
+	 padding-right: 8px;
+	 padding-top: 5px;
+	}
+	.breadcrumbBold {
+	 font-size: 8pt;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.breadcrumbBold:hover {
+	 text-decoration: underline;
+	}
+	.breadcrumbLight {
+	 font-size: 8pt;
+	 text-decoration: none;
+	}
+	.calendarBody {
+	 background: #c1d8e1;
+	}
+	.calendarDayOff {
+	 color: #668793;
+	 font-size: 8pt;
+	 font-weight: normal;
+	 line-height: 140%;
+	 text-decoration: none;
+	}
+	.calendarDayOn {
+	 color: #668793;
+	 font-size: 8pt;
+	 font-weight: bold;
+	 line-height: 140%;
+	 text-decoration: underline;
+	}
+	.calendarDayOn:hover {
+	 background-color: #668793;
+	 color: #ffffff;
+	 text-decoration: none;
+	}
+	.calendarMonth {
+	 color: #668793;
+	 font-size: 8pt;
+	 font-weight: bold;
+	 text-decoration: none;
+	 text-transform: capitalize;
+	}
+	.calendarMonth:hover {
+	 text-decoration: underline;
+	}
+	.calendarMonthGlance {
+	 font-size: 8pt;
+	 text-decoration: none;
+	}
+	.calendarMonthGlance:hover {
+	 text-decoration: underline;
+	}
+	.calendarpopDay {
+	 color: #000000;
+	 font-size: 10pt;
+	 font-weight: normal;
+	 text-decoration: none;
+	}
+	.calendarpopEmptyDay {
+	 background-color: #e7e7e7;
+	}
+	.calendarpopEvent {
+	 font-size: 10pt;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.calendarpopEvent:hover {
+	 text-decoration: underline;
+	}
+	.calendarpopEventOff {
+	 background-color: #ffffff;
+	}
+	.calendarpopEventOn {
+	 background-color: #c1d8e1;
+	}
+	.calendarpopEventTime {
+	 color: #668793;
+	 font-size: 8pt;
+	}
+	.calendarpopHeader {
+	 color: #000000;
+	 font-size: 11pt;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.calendarpopLink {
+	 font-size: 8pt;
+	 font-weight: normal;
+	 text-decoration: none;
+	}
+	.calendarpopLink:hover {
+	 text-decoration: underline;
+	}
+	.calendarpopNormal {
+	 color: #000000;
+	 font-size: 10pt;
+	 font-weight: normal;
+	}
+	.calendarpopScroll {
+	 font-size: 10pt;
+	 text-decoration: none;
+	}
+	.calendarpopScroll:hover {
+	 text-decoration: underline;
+	}
+	.calendarpopToday {
+	 font-weight: bold;
+	}
+	.calendarpopWeek {
+	 color: #000000;
+	 font-size: 10pt;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.calendarScroll {
+	 font-size: 7pt;
+	 text-decoration: none;
+	}
+	.calendarScroll:hover {
+	 text-decoration: underline;
+	}
+	.calendarToday {
+	 font-weight: bold;
+	}
+	.calendarWeek {
+	 color: #668793;
+	 font-size: 8pt;
+	 font-weight: bold;
+	}
+	.copyright {
+	 font-size: 8pt;
+	 padding-left: 10px;
+	}
+	.datebox {
+	 font-size: 8pt;
+	 padding-left: 10px;
+	}
+	.directoryFieldLabel {
+	 font-weight: bold;
+	}
+	.directoryHeading {
+	 color: #668793;
+	 font-size: 11pt;
+	 font-weight: bold;
+	 padding-bottom: 10px;
+	}
+	.directoryListHeadline {
+	 font-weight: bold;
+	}
+	.enewsBoxEdit {
+	}
+	.enewsBoxSubmit {
+	 text-align: center;
+	}
+	.enewsBoxText {
+	 color: #ffffff;
+	 font-size: 8pt;
+	 padding-bottom: 1px;
+	 padding-left: 15px;
+	 padding-top: 3px;
+	}
+	.eventBigLink {
+	 font-size: 8pt;
+	 font-weight: normal;
+	}
+	.eventBigLink:hover {
+	}
+	.eventDateHeader {
+	 background-color: #e3e3e3;
+	 font-size: 8pt;
+	}
+	.eventDetail {
+	 padding-left: 10px;
+	}
+	.eventHeadline {
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.eventHeadline:hover {
+	 text-decoration: underline;
+	}
+	.eventHeadlineTD {
+	 padding-left: 10px;
+	}
+	.eventMoreLink {
+	 font-size: 8pt;
+	 padding-left: 10px;
+	}
+	.eventMoreLink:hover {
+	}
+	.eventNormalText {
+	}
+	.eventSmallText {
+	}
+	.FAQA {
+	}
+	.FAQAnswer {
+	}
+	.FAQLink {
+	}
+	.FAQLink:hover {
+	}
+	.FAQList {
+	}
+	.FAQMoreLink {
+	}
+	.FAQMoreLink:hover {
+	}
+	.FAQQ {
+	 color: #668793;
+	 font-weight: bold;
+	}
+	.FAQQHome {
+	}
+	.FAQQuest {
+	 color: #668793;
+	 font-weight: bold;
+	}
+	.FAQQuestHome {
+	}
+	.FAQTopLink {
+	}
+	.formBody {
+	}
+	.formHeading {
+	}
+	.formSmallText {
+	}
+	.formText {
+	}
+	.formTextRequired {
+	}
+	.headerHeadline {
+	 font-size: 14pt;
+	 font-weight: bold;
+	 color: #5A471B;
+	 padding-top: 0;
+	 padding-bottom: 0;
+	 text-align: right;
+	}
+	.headerTagline {
+	 font-size: 14pt;
+	 color: 828282;
+	 font-weight: bold;
+	 font-style: italic;
+	 padding-bottom: 5px;
+	 padding-top: 5px;
+	 text-align: right;
+	}
+	.homePhoto {
+	 margin-bottom: 10px;
+	 margin-right: 20px;
+	}
+	.image {
+	 margin: 10px;
+	}
+	.imageCaption {
+	 color: #668793;
+	 font-family: Arial, Helvetica, Sans-Serif;
+	 font-size: 8pt;
+	 padding-bottom: 5px;
+	 padding-top: 2px;
+	 text-align: center;
+	}
+	.jobHeading1 {
+	 color: #668793;
+	 font-size: 12pt;
+	 font-weight: bold;
+	}
+	.jobHeading2 {
+	 color: #668793;
+	 font-weight: bold;
+	}
+	.jobLink {
+	}
+	.jobSmallText {
+	}
+	.jobSmallTextBold {
+	}
+	.jobText {
+	}
+	.mapBoxEdit {
+	}
+	.mapBoxText {
+	}
+	.mapHeader {
+	}
+	.mapSmallText {
+	}
+	.menuPipe {
+	 color: #5A471B;
+	 font-size: 8pt;
+	 text-decoration: none;
+	}
+	.menuPipeLink {
+	 color: #5A471B;
+	 font-size: 8pt;
+	}
+	.menuPipeLink:hover {
+	}
+	.menuPipeTop {
+	 color: #668793;
+	 text-decoration: none;
+	}
+	.menuPipeTopLink {
+	 font-size: 8pt;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.menuPipeTopLink:hover {
+	 text-decoration: underline;
+	}
+	.menuTD1 {
+	 border-left: 1px solid #dde8ed;
+	 background-color: #9ab8c4;
+	}
+	.menuTD1selected {
+	 border-left: 1px solid #dde8ed;
+	 background-color: #668793;
+	}
+	.menuHeader {
+	 background-color: #c5d7de;
+	}
+	.menuFooter {
+	}
+	.menuSeperator {
+	 background-color: #7697a3;
+	}
+	.menuTD2 {
+	 background-color: #dbdbdb;
+	 padding-bottom: 2px;
+	 padding-top: 2px;
+	 padding-left: 10px;
+	}
+	.menuTDBullet1 {
+	 padding-left: 5px;
+	 vertical-align: top;
+	}
+	.menuTDBullet1selected {
+	 padding-left: 5px;
+	 vertical-align: top;
+	}
+	.menuText1 {
+	 color: #ffffff;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.menuText1:hover {
+	 text-decoration: underline;
+	}
+	.menuText1selected {
+	 color: #ffffff;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.menuText1selected:hover {
+	 text-decoration: underline;
+	}
+	.menuText2 {
+	 color: #668793;
+	 font-size: 8pt;
+	 text-decoration: none;
+	}
+	.menuText2:hover {
+	 text-decoration: underline;
+	}
+	.menuText1Format {
+	 padding-left: 5px;
+	 padding-top: 4px;
+	 padding-bottom: 4px;
+	 padding-right: 2px;
+	}
+	.menuText1selectedFormat {
+	 padding-left: 5px;
+	 padding-top: 4px;
+	 padding-bottom: 4px;
+	 padding-right: 2px;
+	}
+	.menuText2Format {
+	}
+	.menuText2selectedFormat {
+	}
+	.moreLink {
+	}
+	.moreoverCopyright {
+	 font-size: 8pt;
+	 font-style: italic;
+	 text-decoration: none;
+	}
+	.moreoverDate {
+	 color: #666666;
+	 font-size: 7pt;
+	 padding-left: 5px;
+	}
+	.moreoverDateHome {
+	 color: #666666;
+	 font-size: 7pt;
+	 padding-left: 5px;
+	}
+	.moreoverHeadline {
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.moreoverHeadline:hover {
+	 text-decoration: underline;
+	}
+	.moreoverHeadlineHome {
+	 font-size: 8pt;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.moreoverHeadlineHome:hover {
+	 text-decoration: underline;
+	}
+	.moreoverMoreLink {
+	 font-size: 8pt;
+	 font-weight: normal;
+	}
+	.moreoverMoreLink:hover {
+	}
+	.moreoverMoreLinkHome {
+	 font-size: 8pt;
+	}
+	.moreoverMoreLinkHome:hover {
+	}
+	.moreoverSource {
+	 color: #666666;
+	 font-size: 8pt;
+	}
+	.moreoverSource:hover {
+	}
+	.moreoverSourceHome {
+	 color: #666666;
+	 font-size: 8pt;
+	}
+	.moreoverSourceHome:hover {
+	}
+	.moreoverTitleHome {
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.moreoverTitleHome:hover {
+	 text-decoration: underline;
+	}
+	.newsBody {
+	}
+	.newsBullet {
+	 font-weight: bold;
+	 padding-left: 10px;
+	}
+	.newsHeadline {
+	 color: #5F4721;
+	 font-size: 10pt;
+	 font-weight: bold;
+	 text-align: left;
+	 text-decoration: none;
+	 padding-right: 2;
+	}
+	.newsListBlurb {
+	 font-weight: normal;
+	 padding-left: 10px;
+	}
+	.newsListHeadline {
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.newsListHeadline:a {
+	 text-decoration: underline;
+	  color: #5F4721;
+	}
+	.newsListHeadline:hover {
+	 text-decoration: underline;
+	}
+	.newsListHeadlineTD {
+	 padding-left: 10px;
+	}
+	.newsListPublishline {
+	 font-size: 8pt;
+	 font-weight: bold;
+	 padding-left: 10px;
+	}
+	.newsListMoreLink {
+	 font-size: 8pt;
+	 padding-left: 10px;
+	}
+	.newsListMoreLink:hover {
+	}
+	.newsPrevNext {
+	 line-height: 14pt;
+	}
+	.newsPublished {
+	 color: #666666;
+	 font-size: 8pt;
+	}
+	.newsSubHeadline {
+	 color: #5A471B;
+	 font-size: 8pt;
+	 text-align: left;
+	 text-decoration: none;
+	}
+	.photoAlbumBody {
+	}
+	.photoAlbumDescription {
+	 padding-bottom: 10px;
+	}
+	.photoAlbumTitle {
+	}
+	.photoGalleryBG {
+	 background: #ffffff;
+	}
+	.photoGalleryBGTop {
+	 background: #000000;
+	}
+	.photoGalleryBody {
+	 background-color: #668793;
+	}
+	.photoGalleryCaption {
+	 padding-top: 5px;
+	 text-align: center;
+	}
+	.photoGalleryDescription {
+	 font-size: 8pt;
+	 text-align: center;
+	}
+	.photoGalleryNumbers {
+	 background-color: #333333;
+	 font-size: 8pt;
+	}
+	.photoGalleryTitle {
+	 font-size: 8pt;
+	}
+	.photoPagnationTD {
+	 text-align: center;
+	 font-size: 8pt;
+	}
+	.photoRemote {
+	 padding-bottom: 5px;
+	 padding-left: 10px;
+	 padding-right: 10px;
+	 padding-top: 5px;
+	 font-size: 8pt;
+	 font-weight: bold;
+	}
+	.photoRemoteTD {
+	 padding-bottom: 10px;
+	 padding-top: 10px;
+	 text-align: center;
+	}
+	.pollChoices {
+	 padding-left: 15px;
+	}
+	.pollHeading {
+	 color: #668793;
+	 font-size: 12pt;
+	 font-weight: bold;
+	 text-align: left;
+	}
+	.pollHomeChoices {
+	 font-size: 8pt;
+	}
+	.pollHomeQuestion {
+	 font-size: 8pt;
+	}
+	.pollLink {
+	 color: #668793;
+	 font-size: 8pt;
+	 font-weight: normal;
+	 padding-left: 10px;
+	}
+	.pollQuestion {
+	 color: #668793;
+	 font-size: 12pt;
+	 font-weight: bold;
+	 padding-bottom: 10px;
+	 padding-left: 10px;
+	 padding-top: 10px;
+	}
+	.pollResultChoices {
+	 font-size: 8pt;
+	 font-weight: bold;
+	 padding-left: 10px;
+	}
+	.pollResultHeading {
+	 color: #668793;
+	 font-size: 8pt;
+	 font-weight: bold;
+	 text-align: left;
+	}
+	.pollResultHomeChoices {
+	 font-size: 8pt;
+	 font-weight: bold;
+	}
+	.pollResultHomeHeading {
+	 color: #668793;
+	 font-weight: bold;
+	 text-align: left;
+	}
+	.pollResultHomeLink {
+	 font-size: 8pt;
+	 font-weight: bold;
+	}
+	.pollResultHomeQuestion {
+	 color: #668793;
+	 font-size: 8pt;
+	 font-weight: bold;
+	 text-align: left;
+	}
+	.pollResultLink {
+	 font-size: 8pt;
+	 font-weight: bold;
+	}
+	.pollResultQuestion {
+	 color: #668793;
+	 font-size: 12pt;
+	 font-weight: bold;
+	 padding-left: 10px;
+	}
+	.pollVote {
+	 padding-bottom: 10px;
+	
+	 padding-top: 10px;
+	 text-align: center;
+	}
+	.prevnextLink {
+	}
+	.searchBox {
+	 vertical-align: middle;
+	}
+	.searchBoxInput {
+	 font-size: 8pt;
+	 vertical-align: middle;
+	}
+	.searchBoxList {
+	}
+	.searchBoxTable {
+	}
+	.searchBoxText {
+	 font-size: 8pt;
+	}
+	.searchHeading {
+	 font-size: 8pt;
+	 font-weight: bold;
+	 color: #587885;
+	 padding-right: 5px;
+	}
+	.searchHeadline {
+	}
+	.searchTopMatches {
+	}
+	.searchModule {
+	}
+	.searchModuleMore {
+	}
+	.searchModuleResults {
+	}
+	.sectionHeader {
+	 color: 668793;
+	 font-size: 16pt;
+	 padding-left: 20px;
+	 padding-bottom: 20px;
+	}
+	.sectionLink {
+	 font-size: 8pt;
+	 font-weight: bold;
+	}
+	.sectionLink:hover {
+	}
+	.sendpageBody {
+	 background-color: #ffffff;
+	}
+	.sendpageFormText {
+	 color: #5A471B;
+	 font-weight: normal;
+	}
+	.sendpageFormTextRequired {
+	 color: #5A471B;
+	 font-weight: bold;
+	}
+	.sendpageHeader {
+	 color: #5A471B;
+	 font-weight: bold;
+	 padding-top: 10px;
+	}
+	.shoppingAlert {
+	 font-size: 8pt;
+	}
+	.shoppingBody {
+	 font-size: 8pt;
+	}
+	.shoppingCartEvenRow {
+	 background-color: #ffffff;
+	}
+	.shoppingCartOddRow {
+	 background-color: #ebebeb;
+	}
+	.shoppingCartTableHeader {
+	 background-color: #668793;
+	 color: #ffffff;
+	 font-size: 8pt;
+	 font-weight: bold;
+	}
+	.shoppingForm {
+	 font-size: 8pt;
+	}
+	.shoppingFormQuantity {
+	 background-color: #9db3d0;
+	 font-size: 8pt;
+	}
+	.shoppingFormRequired {
+	 font-size: 8pt;
+	 font-weight: bold;
+	}
+	.shoppingHeading {
+	}
+	.shoppingInStock {
+	}
+	.shoppingItemHeading {
+	}
+	.shoppingOutOfStock {
+	 color: #dd0000;
+	}
+	.shoppingLowStock {
+	}
+	.stockBox {
+	}
+	.stockHeader {
+	}
+	.stockLinks {
+	 font-size: 8pt;
+	}
+	.stockLinks:hover {
+	}
+	.stockSmallText {
+	 font-size: 8pt;
+	 text-decoration: none;
+	}
+	.stockText {
+	 font-size: 8pt;
+	 text-decoration: none;
+	}
+	.WXForecastLink {
+	 text-align: center;
+	}
+	.WXForecastLink:hover {
+	}
+	.heading2 {
+	}
+	.heading3 {
+	}
+	.normaltext {
+	}
+	.WXSmalltext {
+	 font-size: 7pt;
+	 font-weight: normal;
+	 text-decoration: none;
+	}
+	.WXSmalltextHigh {
+	 color: #ff3333;
+	 font-size: 7pt;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.WXSmalltextLow {
+	 color: #3366cc;
+	 font-size: 7pt;
+	 font-weight: bold;
+	 text-decoration: none;
+	}
+	.newsCopyright {
+	 font-family: verdana,arial,helvetica;
+	 text-align: center;
+	 width: 100%;
+	 font-size: 1;
+	 font-style: italic;
+	}
+	test {
+	 padding-left: 4;
+	 padding-right: 4;
+	 line-height: 12;
+	 font-size: 9;
+	}
+#freedom_calendar { position: absolute; left: 100px; top: 100px; width: 175px; z-index: 100; visibility: hidden; clip:rect(0px 175px 145px 0px); height:145px; }
+
+
+
+/* IPC 03/04/09 */
+.curvy {border:1px solid #555;padding:15px;background:#ccc;width:240px;float:left;margin:0 10px 22px 0;min-height:220px;height:auto !important;height:220px;}
+.curvy_spacer {clear:both;margin-top:10px;}
+.curvy p {text-align:left;}
+.curvy_cataylist {font-size: 11px;float:left;clear:both;margin-bottom:15px;}
+#content .curvy h1 {color:#5A471B;font-size:14pt;font-weight:bold;margin-top:20px;color: #CC0000;}
+.slim {font-size:0;}

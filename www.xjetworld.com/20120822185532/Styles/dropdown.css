@@ -1,0 +1,421 @@
+/* 
+R.Stover 2008
+
+Notes:
+
+Cell Height = 21px  (after 1st, which is 22)
+To add a menu item:
+1_ Add new item to container list (copy/paste last on list, id# +1,  hieght +21px)
+2_ Add +13px to the menu "envelope" height
+3_ In design mode of template :  Copy last item on list.  
+4_ Change last item on list to ID+1 by adjusting the CSS-P element inspector popup.
+5_ Edit> Paste Special...  :Text w/ structure + full formatting.
+6_ Edit the new item as normal in design mode.
+
+To move items around on list:  The text and hyperlinks must be manually moved between the alotted menu objects. Editing the text on the objects does not affect this CSS sheet.
+
+ */
+
+
+
+
+td img {
+/* Another Mozilla/Netscape bug with making sure our images display correctly */
+	display: block;
+}
+
+#FWTableContainer1683697603 {
+/* The master div to make sure that our popup menus get aligned correctly.  Be careful when playing with this one. */
+	position:relative;
+	margin:0px;
+	width:826px;
+	height:725px;
+	text-align:left;
+}
+
+
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!Begin: XJet Dropdown!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+#MMMenuContainer0629104903_0 {
+	/* This ID is related to the master menu div for menu MMMenuContainer0629104903_0 and contains the important positioning information for the menu as a whole */
+	position:absolute;
+	left:76px;
+	top:70px;
+	z-index:300;
+}
+
+#MMMenu0629104903_0 {
+	/* This class defines things about menu MMMenu0629104903_0's div. */
+	position:absolute;
+	left:0px;
+	top:2px;
+	background-color:#51525a;
+	border-left:1px solid #51525a;
+	width:214px;
+	/* Adjusts menu "envelope" height */
+	height:86px;
+	visibility: hidden;
+}
+
+.MMMIFVStyleMMMenu0629104903_0 {
+/* This class determines the general characteristics of the menu items in menu MMMenu0629104903_0 */
+	border-top:1px solid #737f8d;
+	border-left:1px solid #737f8d;
+	border-bottom:1px solid #51525a;
+	border-right:1px solid #51525a;
+	width:214px;
+	height:22px;
+	voice-family: "\"}\"";
+	voice-family:inherit;
+	width:206px;
+	height:14px;
+}
+
+.MMMIVStyleMMMenu0629104903_0 {
+/* This class determines the general characteristics of the menu items in menu MMMenu0629104903_0 */
+	border-top:0px;
+	border-left:1px solid #737f8d;
+	border-bottom:1px solid #51525a;
+	border-right:1px solid #51525a;
+	width:214px;
+	height:21px;
+	voice-family: "\"}\"";
+	voice-family:inherit;
+	width:206px;
+	height:14px;
+}
+
+#MMMenu0629104903_0_Item_0 {
+/* Unique ID for item 0 of menu MMMenu0629104903_0 so we can set its position */
+	left:0px;
+	top:0px;
+}
+
+#MMMenu0629104903_0_Item_1 {
+/* Unique ID for item 1 of menu MMMenu0629104903_0 so we can set its position */
+	left:0px;
+	top:22px;
+}
+
+#MMMenu0629104903_0_Item_2 {
+/* Unique ID for item 2 of menu MMMenu0629104903_0 so we can set its position */
+	left:0px;
+	top:43px;
+}
+
+#MMMenu0629104903_0_Item_3 {
+/* Unique ID for item 3 of menu MMMenu0629104903_0 so we can set its position */
+	left:0px;
+	top:64px;
+}
+
+
+
+#MMMenuContainer0629104903_0 img {
+/* needed for Mozilla/Camino/Netscape */
+	border:0px;
+}
+
+#MMMenuContainer0629104903_0 a {
+	/* Controls the general apperance for menu MMMenuContainer0629104903_0's items, including color and font */
+	text-decoration:none;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#ffffff;
+	text-align:left;
+	vertical-align:middle;
+	padding:3px;
+	padding-left:16px;
+	background-color:#737f8d;
+	font-weight:normal;
+	font-style:normal;
+	display:block;
+	position:absolute;
+	z-index: 17;
+}
+
+#MMMenuContainer0629104903_0 a:hover {
+/* Controls the mouse over effects for menu MMMenuContainer0629104903_0 */
+	color:#ffffff;
+	background-color:#51525a;
+}
+
+
+
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!Begin: Vision Dropdown!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+#MMMenuContainer0629110659_1 {
+	/* This ID is related to the master menu div for menu MMMenuContainer0629110659_1 and contains the important positioning information for the menu as a whole */
+	position:absolute;
+	left:181px;
+	top:72px;
+	z-index:300;
+}
+
+#MMMenu0629110659_1 {
+	/* This class defines things about menu MMMenu0629110659_1's div. */
+	position:absolute;
+	left:0px;
+	top:0px;
+	background-color:#51525a;
+	border-left:1px solid #51525a;
+	width:164px;
+	height:85px;
+	visibility: hidden;
+}
+
+.MMMIFVStyleMMMenu0629110659_1 {
+/* This class determines the general characteristics of the menu items in menu MMMenu0629110659_1 */
+	border-top:1px solid #737f8d;
+	border-left:1px solid #737f8d;
+	border-bottom:1px solid #51525a;
+	border-right:1px solid #51525a;
+	width:164px;
+	height:22px;
+	voice-family: "\"}\"";
+	voice-family:inherit;
+	width:156px;
+	height:14px;
+}
+
+.MMMIVStyleMMMenu0629110659_1 {
+/* This class determines the general characteristics of the menu items in menu MMMenu0629110659_1 */
+	border-top:0px;
+	border-left:1px solid #737f8d;
+	border-bottom:1px solid #51525a;
+	border-right:1px solid #51525a;
+	width:164px;
+	height:21px;
+	voice-family: "\"}\"";
+	voice-family:inherit;
+	width:156px;
+	height:14px;
+}
+
+#MMMenu0629110659_1_Item_0 {
+/* Unique ID for item 0 of menu MMMenu0629110659_1 so we can set its position */
+	left:0px;
+	top:0px;
+}
+
+#MMMenu0629110659_1_Item_1 {
+/* Unique ID for item 1 of menu MMMenu0629110659_1 so we can set its position */
+	left:0px;
+	top:22px;
+}
+
+#MMMenu0629110659_1_Item_2 {
+/* Unique ID for item 2 of menu MMMenu0629110659_1 so we can set its position */
+	left:0px;
+	top:43px;
+}
+
+#MMMenu0629110659_1_Item_3 {
+/* Unique ID for item 2 of menu MMMenu0629110659_1 so we can set its position */
+	left:0px;
+	top:64px;
+}
+
+#MMMenuContainer0629110659_1 img {
+/* needed for Mozilla/Camino/Netscape */
+	border:0px;
+}
+
+#MMMenuContainer0629110659_1 a {
+	/* Controls the general apperance for menu MMMenuContainer0629110659_1's items, including color and font */
+	text-decoration:none;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#ffffff;
+	text-align:left;
+	vertical-align:middle;
+	padding:3px;
+	padding-left:16px;
+	background-color:#737f8d;
+	font-weight:normal;
+	font-style:normal;
+	display:block;
+	position:absolute;
+	z-index: 301;
+}
+
+#MMMenuContainer0629110659_1 a:hover {
+/* Controls the mouse over effects for menu MMMenuContainer0629110659_1 */
+	color:#ffffff;
+	background-color:#51525a;
+}
+
+
+
+
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!Begin: Media Dropdown!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+#MMMenuContainer0629111216_2 {
+	/* This ID is related to the master menu div for menu MMMenuContainer0629111216_2 and contains the important positioning information for the menu as a whole */
+	position:absolute;
+	left:286px;
+	top:70px;
+	z-index:302;
+}
+
+#MMMenu0629111216_2 {
+	/* This class defines things about menu MMMenu0629111216_2's div. */
+	position:absolute;
+	left:0px;
+	top:2px;
+	background-color:#51525a;
+	border-left:1px solid #51525a;
+	width:140px;
+	height:43px;
+	visibility: hidden;
+}
+
+.MMMIFVStyleMMMenu0629111216_2 {
+/* This class determines the general characteristics of the menu items in menu MMMenu0629111216_2 */
+	border-top:1px solid #737f8d;
+	border-left:1px solid #737f8d;
+	border-bottom:1px solid #51525a;
+	border-right:1px solid #51525a;
+	width:136px;
+	height:22px;
+	voice-family: "\"}\"";
+	voice-family:inherit;
+	width:128px;
+	height:14px;
+}
+
+.MMMIVStyleMMMenu0629111216_2 {
+/* This class determines the general characteristics of the menu items in menu MMMenu0629111216_2 */
+	border-top:0px;
+	border-left:1px solid #737f8d;
+	border-bottom:1px solid #51525a;
+	border-right:1px solid #51525a;
+	width:136px;
+	height:21px;
+	voice-family: "\"}\"";
+	voice-family:inherit;
+	width:128px;
+	height:14px;
+}
+
+#MMMenu0629111216_2_Item_0 {
+/* Unique ID for item 0 of menu MMMenu0629111216_2 so we can set its position */
+	left:0px;
+	top:0px;
+}
+
+#MMMenu0629111216_2_Item_1 {
+/* Unique ID for item 1 of menu MMMenu0629111216_2 so we can set its position */
+	left:0px;
+	top:22px;
+}
+
+#MMMenu0629111216_2_Item_2 {
+/* Unique ID for item 2 of menu MMMenu0629111216_2 so we can set its position */
+	left:0px;
+	top:43px;
+}
+
+
+
+
+#MMMenuContainer0629111216_2 img {
+/* needed for Mozilla/Camino/Netscape */
+	border:0px;
+}
+
+#MMMenuContainer0629111216_2 a {
+	/* Controls the general apperance for menu MMMenuContainer0629111216_2's items, including color and font */
+	text-decoration:none;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#ffffff;
+	text-align:left;
+	vertical-align:middle;
+	padding:3px;
+	padding-left:16px;
+	background-color:#737f8d;
+	font-weight:normal;
+	font-style:normal;
+	display:block;
+	position:absolute;
+}
+
+#MMMenuContainer0629111216_2 a:hover {
+/* Controls the mouse over effects for menu MMMenuContainer0629111216_2 */
+	color:#ffffff;
+	background-color:#51525a;
+}
+
+
+
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!Begin: Contact Dropdown!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+#MMMenuContainer0629111657_3 {
+	/* This ID is related to the master menu div for menu MMMenuContainer0629111657_3 and contains the important positioning information for the menu as a whole */
+	position:absolute;
+	left:391px;
+	top:72px;
+	z-index:303;
+}
+
+#MMMenu0629111657_3 {
+	/* This class defines things about menu MMMenu0629111657_3's div. */
+	position:absolute;
+	left:0px;
+	top:0px;
+	background-color:#51525a;
+	border-left:1px solid #51525a;
+	width:101px;
+	height:22px;
+	visibility: hidden;
+}
+
+.MMMIFVStyleMMMenu0629111657_3 {
+/* This class determines the general characteristics of the menu items in menu MMMenu0629111657_3 */
+	border-top:1px solid #737f8d;
+	border-left:1px solid #737f8d;
+	border-bottom:1px solid #51525a;
+	border-right:1px solid #51525a;
+	width:101px;
+	height:22px;
+	voice-family: "\"}\"";
+	voice-family:inherit;
+	width:93px;
+	height:14px;
+}
+
+#MMMenu0629111657_3_Item_0 {
+/* Unique ID for item 0 of menu MMMenu0629111657_3 so we can set its position */
+	left:0px;
+	top:0px;
+}
+
+#MMMenuContainer0629111657_3 img {
+/* needed for Mozilla/Camino/Netscape */
+	border:0px;
+}
+
+#MMMenuContainer0629111657_3 a {
+	/* Controls the general apperance for menu MMMenuContainer0629111657_3's items, including color and font */
+	text-decoration:none;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#ffffff;
+	text-align:left;
+	vertical-align:middle;
+	padding:3px;
+	padding-left:16px;
+	background-color:#737f8d;
+	font-weight:normal;
+	font-style:normal;
+	display:block;
+	position:absolute;
+}
+
+#MMMenuContainer0629111657_3 a:hover {
+/* Controls the mouse over effects for menu MMMenuContainer0629111657_3 */
+	color:#ffffff;
+	background-color:#51525a;
+}

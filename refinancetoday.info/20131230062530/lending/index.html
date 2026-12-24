@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title></title>
+<script type="text/javascript" language="javascript">
+var userInfo = {
+        urlParams: {
+            jsEnabled: "Y",
+            resolution: "",
+            cookieEnabled: "N"
+        },
+        redirectUrl: "index.loan" + (window.location.search == '' ? '?' : (window.location.search + '&')),
+    
+        sniffNRedirect: function() {
+            userInfo.urlParams.resolution = screen.width+"x"+screen.height;
+            userInfo.urlParams.cookieEnabled = userInfo.getCookieEnabled();
+
+            var urlStr = new Array();
+            for (var i in userInfo.urlParams) {
+                urlStr.push(i + "=" + escape(userInfo.urlParams[i]));
+            }
+            
+            window.location.replace(userInfo.redirectUrl + urlStr.join("&"));
+        },
+
+      getCookieEnabled: function() {
+        var testCookieStr = "lmb-cinfo=lmb";
+        document.cookie = testCookieStr;
+        if (document.cookie.search(testCookieStr, "g") != -1) {
+          var expDate = new Date();
+          expDate.setDate(expDate.getDate() - 1);
+          testCookieStr += "; expires="+expDate.toGMTString();
+          document.cookie = testCookieStr;
+          return "Y";
+        }
+        return "N";
+      }
+};
+
+window.onload = userInfo.sniffNRedirect;
+        </script>
+        <noscript>
+      <meta http-equiv="refresh" content="0;url=index.html?jsEnabled=N" />
+        </noscript>
+  </head>
+  <body>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+if (document.getElementById('map')){window.onunload = function (){ GUnload(); }}
+var add_base='http://www.ganeshhimaltrading.com/wp-content/plugins/store-locator';
+var add_upload_base='http://www.ganeshhimaltrading.com/wp-content/uploads/sl-uploads';
+var sl_map_home_icon='http://www.ganeshhimaltrading.com/wp-content/plugins/store-locator/icons/arrow.png';
+var sl_map_end_icon='http://www.ganeshhimaltrading.com/wp-content/plugins/store-locator/icons/red_flag1.png';
+var sl_google_map_country='United States';
+var sl_google_map_domain='maps.google.com';
+var sl_zoom_level=4;
+var sl_map_type=G_NORMAL_MAP;
+var sl_website_label='Website';
+var sl_load_locations_default='1';
+var sl_distance_unit='miles';
+var sl_map_overview_control='0';
+var sl_map_home_icon_width=21;
+var sl_map_home_icon_height=34;
+var sl_map_end_icon_width=35;
+var sl_map_end_icon_height=35;

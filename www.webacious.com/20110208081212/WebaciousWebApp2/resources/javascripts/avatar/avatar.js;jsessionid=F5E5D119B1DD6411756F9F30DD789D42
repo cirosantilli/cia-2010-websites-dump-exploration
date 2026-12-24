@@ -1,0 +1,199 @@
+/*
+ * Created by Kenneth of webacious.com
+ */
+
+var avLeft; // The current left coordinate of the avatar
+var avTop; // The current top coordinate of the avatar
+var avWidth; // The width of the avatar
+var avHeight; // The height of the avatar
+
+var windowWidth; // The width of the window in which the avatar can move
+var windowHeight; // The height of the window in which the avatar can move
+var scrollBarThickness = 32; // A rough default value - stops the avatar from disappearing under any scroll bars
+
+var t; // The timing between the avatar redraws. Set in the calling code.
+
+var poiXs; // The array of X coordinates of all the pois in order
+var poiYs; // The array of Y coordinates of all the pois in order
+var poiX; // The current poi's X coordinate NB poi = point of interest
+var poiY; // The current poi's Y coordinate NB poi = point of interest
+var dx; // The distance between two points' X coordinates
+var dy; // The distance between two points' Y coordinates
+
+var messages; // The various messages that are displayed at each poi
+
+var trip = 1; // The first "trip" of the avatar - from its starting position to poiXs[0], poiYs[0]
+var xMove = 0; // The number of pixels the avatar moves in the X direction on each step of each trip to a poi - the initial default value
+var yMove = 0; // The number of pixels the avatar moves in the Y direction on each step of each trip to a poi - the initial default value
+var stepsPerTrip = 20; // The varible name says it all - the initial default value
+var maximumStepSize = 10; // The varible name says it all - the initial default value
+var finalPoiReached = 0; // 0 = poi not reached; 1 = poi reached
+
+var dummy = 0; // A dummy varible - no really!
+var tripDummy = 0; // A dummy varible - no really!
+
+function animateAvatar() {
+    if (dummy == 0) { // This only needs to be done once
+        initialiseAvatar();
+        dummy = 1;
+    }
+    
+    dx = avLeft - poiX; // Get the distance between the avatar's current left X coordinate and the current poi's X coordinate
+    if (Math.abs(dx) < xMove) { // If the distance is smaller than the distance the avatar moves in each step then assume it is there
+        dx = 0;
+    }
+    
+    dy = avTop - poiY; // Get the distance between the avatar's current left Y coordinate and the current poi's Y coordinate
+    if (Math.abs(dy) < yMove) { // If the distance is smaller than the distance the avatar moves in each step then assume it is there
+        dy = 0;
+    }
+    
+    if (tripDummy == 0) { // This only needs to be done once
+        if (Math.abs(dx) <= 50) { // Set the maximumStepSize based on the length of the trip
+            maximumStepSize = 5;
+        } else if (Math.abs(dx) > 50 && Math.abs(dx) <= 200) {
+            maximumStepSize = 10;
+        } else if (Math.abs(dx) > 200) {
+            maximumStepSize = 15;
+        }
+        stepsPerTrip = Math.max(Math.abs(dx), Math.abs(dy)) / maximumStepSize; // Calculate how many steps are needed to get to the next poi
+        xMove = Math.abs(dx) / stepsPerTrip; // Calculate how many X pixels the avatar moves in each step
+        yMove = Math.abs(dy) / stepsPerTrip; // Calculate how many Y pixels the avatar moves in each step
+        tripDummy = 1;
+    }    
+    
+    //    document.write("dx = " + dx);
+    //    document.write("dy = " + dy);
+    //    document.write("xMove = " + xMove);
+    //    document.write("yMove = " + yMove);
+    
+    if (dx == 0 && dy == 0) { // The avatar has reached the current poi
+        displayMessage(messages[trip - 1]);
+        trip++; // Go on with the next trip
+        if (trip > poiXs.length) { // Check whether there are any more trips to take
+            finalPoiReached = 1; // Reached the final poi
+            hideAvatar();
+            clearInterval(t); // Stop the avatar animation all together
+        } else { // Set the next poi coordinates
+            poiX = poiXs[trip - 1]; 
+            poiY = poiYs[trip - 1];
+            if (poiX < 0) { // Check that the poi X is not out of the window
+                poiX = 0;
+            } else if (poiX > (windowWidth - avWidth - scrollBarThickness)) {
+                poiX = windowWidth - avWidth;
+            }
+            if (poiY < 0) { // Check that the poi Y is not out of the window
+                poiY = 0;
+            } else if (poiY > (windowHeight - avHeight - scrollBarThickness)) {
+                poiY = windowHeight - avHeight;
+            }
+            xMove = 0;
+            yMove = 0;
+            
+            dx = avLeft - poiX; // Get the new X distance, etc
+            if (Math.abs(dx) < xMove) {
+                dx = 0;
+            }
+    
+            dy = avTop - poiY; // Get the new Y distance, etc
+            if (Math.abs(dy) < yMove) {
+                dy = 0;
+            }
+            
+            if (Math.abs(dx) <= 50) { // Set the maximumStepSize based on the length of the trip
+                maximumStepSize = 5;
+            } else if (Math.abs(dx) > 50 && Math.abs(dx) <= 200) {
+                maximumStepSize = 10;
+            } else if (Math.abs(dx) > 200) {
+                maximumStepSize = 15;
+            }
+            stepsPerTrip = Math.max(Math.abs(dx), Math.abs(dy)) / maximumStepSize; // Calculate how many steps are needed to get to the next poi
+            xMove = Math.abs(dx) / stepsPerTrip; // Calculate how many X pixels the avatar moves in each step
+            yMove = Math.abs(dy) / stepsPerTrip; // Calculate how many Y pixels the avatar moves in each step
+        }
+    }
+    
+    stepTowardsPoi(); // Make the next step on this trip to the next poi    
+}
+
+function stepTowardsPoi() {
+    if (dx < 0) { // poi is to the right of the avatar
+        avLeft = avLeft + xMove;
+        document.images['avatar1'].style.left = avLeft + "px"; // Set the avatar's new left coordinate using its CSS value
+    } else if (dx > 0) { // poi is to the left of the avatar
+        avLeft = avLeft - xMove;
+        document.images['avatar1'].style.left = avLeft + "px"; // Set the avatar's new left coordinate using its CSS value
+    } else if (dx == 0) { // poi is above or below the avatar
+        avLeft = poiX;
+        document.images['avatar1'].style.left = avLeft + "px"; // Set the avatar's new left coordinate using its CSS value
+    }    
+    if (dy < 0) { // poi is above the avatar
+        avTop = avTop + yMove;
+        document.images['avatar1'].style.top = avTop + "px"; // Set the avatar's new top coordinate using its CSS value
+    } else if (dy > 0) { // poi is below the avatar
+        avTop = avTop - yMove;
+        document.images['avatar1'].style.top = avTop + "px"; // Set the avatar's new top coordinate using its CSS value
+    } else if (dy == 0) { // poi is to the left or right of the avatar
+        avTop = poiY;
+        document.images['avatar1'].style.top = avTop + "px"; // Set the avatar's new top coordinate using its CSS value
+    }
+}
+
+function viewAvatar() {
+    document.images['avatar1'].style.left = 10 + "px"; // Set the avatar's default left coordinate using its CSS value
+    document.images['avatar1'].style.top = 10 + "px"; // Set the avatar's default top coordinate using its CSS value
+    document.images['avatar1'].style.position = "absolute";
+    document.images['avatar1'].style.visibility = "visible";
+    trip = 1;
+    dummy = 0;
+    tripDummy = 0;
+}
+
+function hideAvatar() {
+    document.images['avatar1'].style.visibility = "hidden";
+    trip = 1;
+    dummy = 0;
+    tripDummy = 0;
+}
+
+function initialiseAvatar() {
+    avLeft = parseInt(document.images['avatar1'].style.left); // Get the current left coordinate of the avatar
+    avTop = parseInt(document.images['avatar1'].style.top); // Get the current top coordinate of the avatar
+    avWidth = parseInt(document.images['avatar1'].width); // The width of the avatar
+    avHeight = parseInt(document.images['avatar1'].height); // The height of the avatar
+    windowWidth = (document.documentElement.clientWidth||document.body.clientWidth||document.body.scrollWidth); // This needs to be done here so that any changes by the user to the browser window dimensions are noticed
+    windowHeight = (document.documentElement.clientHeight||document.body.clientHeight||document.body.scrollHeight);
+    poiXs = new Array(45, windowWidth - avWidth - scrollBarThickness - 70, windowWidth - avWidth - scrollBarThickness - 40, windowWidth / 2); // The array of X coordinates of all the pois in order
+    poiYs = new Array(110, 15, 180, 50);  // The array of Y coordinates of all the pois in order
+    poiX = poiXs[0]; // The current poi's X coordinate NB poi = point of interest
+    poiY = poiYs[0]; // The current poi's Y coordinate NB poi = point of interest
+    if (poiX < 0) { // Check that the poi X is not out of the window
+        poiX = 0;
+    } else if (poiX > (windowWidth - avWidth - scrollBarThickness)) {
+        poiX = windowWidth - avWidth;
+    }
+    if (poiY < 0) { // Check that the poi Y is not out of the window
+        poiY = 0;
+    } else if (poiY > (windowHeight - avHeight - scrollBarThickness)) {
+        poiY = windowHeight - avHeight;
+    }
+    messages = new Array("Welcome to Webacious - your source for everything web.\nThis short page tour highlights the features of this page.\n(To stop the tour, click on 'Stop Page Tour'.)",
+    "Here are the menus from where you can navigate\nto most pages within the website.",
+    "Here is where interesting information\nrelevant to the current page is displayed.",
+    "We hope we can be of service to you.\nPlease do not hesitate to contact us for any further information.\nThe team at Webacious.");
+}
+
+function displayMessage(message) {
+    window.alert(message);
+}
+
+
+/*
+ * Useage example is below * 
+ */
+////<p>
+////<img src="resources/javascripts/avatar/home_32x32.gif" id="avatar1" style="position: absolute; top: 10px; left: 10px; visibility: hidden;"></img>
+////<a href="javascript:viewAvatar(); var t=setInterval('animateAvatar()', 80)">Start Animation</a> | <a href="javascript:clearInterval(t);">Stop Animation</a>
+////</p>
+
+

@@ -1,0 +1,85 @@
+<html>
+
+<!-- index.jsp -->
+
+<head>
+  <title> sgruff.net | top</title>
+  <link rel="stylesheet" type="text/css" href="cdlstyle.jsp" />
+</head>
+                                                
+<body>
+
+<div id="docbody">
+
+<script language="JavaScript">
+
+window.onresize=centreMe;
+centreMe();
+
+function centreMe()
+{
+ // alert("centreing");
+  var q = document.getElementById("docbody");
+
+  var w = document.body.clientWidth;
+  var x;
+
+  x = (w - 800) / 2;
+  q.width = 800;
+ // alert("centred");
+
+  q.style.left = Math.round(x) + "px";
+}
+</script>
+
+<div id="banner"> [insert snappy logo here] <!-- SGRUFF BANNER -->&nbsp;</div>
+
+<div id="mainnav"> 
+<!--  <a href="index.jsp">top</a> -->
+<!-- | <a href="articles.jsp">articles</a> -->
+<!-- | <a href="courses.jsp">courses</a> -->
+<!-- | <a href="faq.jsp">faq</a> -->
+<!--| <a href="gallery.jsp">gallery</a>-->
+<!-- | <a href="contact.jsp">contact</a> -->
+
+</div>
+<div id="main">
+  <!-- main page -->
+
+<embed height="400" width="800" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" quality="high" src="gallery.swf" />
+<table id="maintable">
+  <tr class="spacer"><td><!-- spacer -->&nbsp; </td></tr>
+  <tr>
+    <td colspan=2>
+<!--      <h1>intro</h1>
+      <p>
+        This site serves as a contact point for Christian Lund --> <!-- (see <a href="faq.jsp#about-me">about me</a>)--> <!--,
+        a part time freelance mountain leader and photographer.  
+      </p>
+      <p>The site is currently undergoing extensive renovation, and it may be that quite a lot of
+         links fail to work.  Please ignore such issues!  However, if the site doesn't display correctly,
+         then please get in touch.
+       </p> -->
+    </td>
+  </tr>
+  <tr class="spacer"><td><!-- spacer --> &nbsp; </td></tr>
+</table>
+
+<script>
+
+  var mrtable = document.getElementById("maintable");
+  var docbody = document.getElementById("docbody");
+  mrtable.width = docbody.width;
+
+</script>
+
+<div id="footer">
+  (C) Copyright C Lund 2006-2010 All rights reserved.
+</div>
+
+</div>
+
+</body>
+
+</html>
+

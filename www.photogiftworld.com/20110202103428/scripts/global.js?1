@@ -1,0 +1,124 @@
+﻿function ecom$(o)
+{
+    if (o.substring)
+    {
+        return document.getElementById(o);
+    }
+    else
+    {
+        return o;
+    }
+}
+
+function ecom_getAbsPos(el)
+{
+    var SL = 0, ST = 0;
+    var is_div = /^div$/i.test(el.tagName);
+    if (is_div && el.scrollLeft)
+    {
+	    SL = el.scrollLeft;
+    }
+    if (is_div && el.scrollTop)
+    {
+	    ST = el.scrollTop;
+    }
+    var r = { x: el.offsetLeft - SL, y: el.offsetTop - ST };
+    if (el.offsetParent)
+    {
+	    var tmp = ecom_getAbsPos(el.offsetParent);
+	    r.x += tmp.x;
+	    r.y += tmp.y;
+    }
+    return r;
+}
+
+function ecom_getErrMsg(e)
+{
+    if (e.message)
+    {
+        return e.message;
+    }
+    else if (e.substring)
+    {
+        return e;
+    }
+    else
+    {
+        return "An unknown error has occurred.";
+    }
+}
+    
+function ecom_showErr(e, obj)
+{
+    var msg = ecom_getErrMsg(e);
+    if (obj)
+    {
+        obj.innerHTML = msg;
+    }
+    else
+    {
+        alert(msg);
+    }
+}
+
+function ecom_clearList(list)
+{
+    list.options.length = 0;
+}
+
+function ecom_addListItem(list, text, value, select)
+{
+    var opt = document.createElement("option");
+    opt.text = text;
+    opt.value = value;
+    list.options[list.options.length] = opt;
+    if (select)
+    {
+        list.selectedIndex = list.options.length - 1;
+    }
+}
+
+function ecom_setList(list, value)
+{
+    for (var i = 0; i < list.options.length; i++)
+    {
+        if (list.options[i].value == value)
+        {
+            list.selectedIndex = i;
+            return true;
+        }
+    }
+    return false;
+}
+
+function ecom_formatDate(d)
+{
+    return (d.getMonth() + 1) + '/' + d.getDate() + '/' + d.getFullYear();
+}
+
+function ecom_ajaxErr()
+{
+    alert("An unexpected error occurred while trying to connect to the server.");
+}
+
+function ecom_newGuid()
+{
+    return (ecom_S4() + ecom_S4() + "-" + ecom_S4() + "-" + ecom_S4() + "-" + ecom_S4() + "-" + ecom_S4() + ecom_S4() + ecom_S4()).toUpperCase();
+}
+
+function ecom_S4()
+{
+    return (((1 + Math.random()) * 0x10000) | 0).toString(16).substring(1);
+}
+
+function ecom_getJsonDate(d)
+{
+    if (d.substring)
+    {
+        return new Date(parseInt(d.replace('/Date(', '').replace(')/', ''), 10));
+    }
+    else
+    {
+        return d;
+    }
+}

@@ -1,0 +1,410 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+  <meta http-equiv="content-type" content="text/html; charset=windows-1250">
+
+  <title>HOA Websites, Community Websites, and Homeowner Association Web Sites</title>
+  <meta name="description" content="HOA websites and community websites by HOASpace.com, the solution of choice for homeowners associations across the country. We provide neighborhood, community, and homeowners association web sites.">
+
+  <link href="/templates/styles.css" rel="stylesheet" type="text/css">
+
+  <script language="JavaScript" src="/java/orderpage.js"></script>
+
+  <script src="https://www.rechargebilling.com/recharge.js/v1"></script>
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+  <script type="text/javascript">
+  Recharge.setKey('^RECHARGE_PUBLIC_KEY^');
+
+	function ResponseHandler(status, response) {
+	    if (response.error) {
+	         // Show the errors on the form
+			$('.payment-errors').text(response.error.message);
+			$('.submit-button').prop('disabled', false);
+	    } else {
+	        var form$ = $("#payment-form");
+	        // token contains id, last4, and card type
+	        var token = response['id'];
+	        // insert the token into the form so it gets submitted to the server
+	        form$.append("<input type='hidden' name='paymethod' value='" + token + "'/>");
+	        // and submit
+	        form$.get(0).submit();
+	    }
+	}
+
+	$(function() {
+	  $('#payment-form').submit(function(event) {
+	    // Disable the submit button to prevent repeated clicks
+	    $('.submit-button').prop('disabled', true);
+
+	    Recharge.createToken({
+	      cardNumber: $('#card-number').val(),
+	      cvv2: $('#cvv2').val(),
+	      expDate: $('#expiration-date').val()
+	    }, ResponseHandler);
+
+	    // Prevent the form from submitting with the default action
+	    return false;
+	  });
+	});
+  </script>
+
+  </head>
+
+  <body style="width:100%; height:100%; background-attachment:fixed;; background-image:url('/images/bg_hoaspace.jpg'); background-size:100%; background-repeat:no-repeat; background-color:#404040">
+
+   <div id=menubar class="menubar roundedbottomcorners centeralign">
+     <div class="centeralign" style="display:inline;"><a href="/index.htm" class="menulink">Home</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/features.htm" class="menulink">Features</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/pricing.htm" class="menulink">Pricing</a></div>
+     <div class="centeralign" style="display:inline;"><a href="http://hoademo.net" class="menulink" target="_blank">Demo</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/testimonials.htm" class="menulink">Testimonials</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/support.htm" class="menulink">Support</a></div>
+     <div class="centeralign" style="display:inline;"><a href="/contact.htm" class="menulink">Contact</a></div>
+     <div class="centeralign" style="display:inline; padding-right:0 !important"><a href="/order.htm" class="menulink">Sign Up</a></div>
+   </div>
+
+   <div style="width:1000px; margin:10px auto 0 auto;"><img class="headerimage" src="/images/hoaspace_header2.png"></div>
+
+   <div style="width:1000px; margin:0 auto; position: relative;">
+   <a href="https://hoaspace.com/freetrial"><img src="/images/freetrial.png" name=freetrialbtn id=freetrialbtn border=0 style="position: absolute; top: -95px; left: 860px;" title="Click here for a FREE 30 day trial web site!" alt="Click here for a FREE 30 day trial web site!" onmouseover="document.freetrialbtn.src='/images/freetrialhover.png'" onmouseout="document.freetrialbtn.src='/images/freetrial.png'"></a>
+   </div>
+
+   <div id=page class="pagearea pagefont roundedtopcorners roundedbottomcorners boxshadow">
+       <div id=body class="bodyarea bodyfont">
+
+       <!-- START OF PAGE BODY CONTENT -->
+      <script language="JavaScript">
+        function ToggleFAQ(item) {
+           obj = document.getElementById(item);
+           visible = (obj.style.display != "none")
+           key = document.getElementById("img_" + item);
+           if (visible) {
+             obj.style.display = "none";
+             key.innerHTML = "<img src='http://www.hoaspace.com/images/plus.jpg' width=11 height=11 border=0>";
+           } else {
+             obj.style.display = "block";
+             key.innerHTML = "<img src='http://www.hoaspace.com/images/minus.jpg' width=11 height=11 border=0>";
+           }
+        }
+      </script>
+
+    	<table width=85% border=0 cellspacing=1 cellpadding=5 style="margin: 0 auto;">
+    	<tr valign=top>
+    	    <td colspan=2>
+
+            <div class="largefont centeralign" style="font-family:Georgia, Times New Roman ,Serif; color:navy; margin-top:5px;"><b>Got questions? &nbsp; We have answers!</b></div>
+            <br>
+            <div class="centeralign defaultfont">We have additional questions and solutions available in our <a href="support.htm">Support Knowledgebase</a>.</div>
+            <br>
+
+        	<font size=2 color="#000000" face="Arial,sanserif">
+            <a href="javascript:ToggleFAQ('1');">
+            <div class="question">
+            <span id="img_1"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            What is HOASpace.com?
+            </div>
+            </a>
+            <table id="1" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+            	HOASpace.com is a provider of web sites for residents of communities and homeowners associations. By
+            	having a community web site for your neighborhood, you can quickly create a sense of community with
+            	your friends and neighbors.  The discussion board feature is often one of the most used features of
+            	any HOA web site, as it allows residents of the community to discuss various topics online according
+            	to their schedule.  There's no longer a need to schedule a physical meeting to answer a few questions
+            	or gain resident feedback on a topic.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('2');">
+            <div class="question">
+            <span id="img_2"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            How will a community web site benefit our residents?
+            </div>
+            </a>
+            <table id="2" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+            	HOASpace web sites offer your residents not only an online multi-topic discussion forum, but they
+            	will also have instant access to important contact names and addresses, such as the developer, homebuilders,
+            	and board members.  You can post copies of electronic home warranty repair/request forms, or links to
+            	homebuilder and developer web sites.  Classifieds offer a cost-effective way for residents to advertise
+            	goods and services to their neighbors without having to pay for expensive ads in local newspapers that only
+            	run for one or two weeks.  Additionally, residents can easily learn about the newest developments and issues
+            	by viewing the News page, which shows a list of news stories regarding their community.  A calendar of events
+            	allows community members to quickly see upcoming events during the current or future months.  Once the
+            	residents of your community begin using their web site for discussions, news, and information, they'll soon
+                wonder how they ever lived without one.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('3');">
+            <div class="question">
+            <span id="img_3"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            How much does a community site cost?
+            </div>
+            </a>
+            <table id="3" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                Probably much less than you might think.  Even a small community can easily implement an HOASpace.com web site
+                without having to raise HOA dues or implement surcharges on residents.  For more information on our
+                service pricing, please see our <a href="pricing.htm">Pricing</a> page.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('4');">
+            <div class="question">
+            <span id="img_4"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            Is there a demonstration site I can see?
+            </div>
+            </a>
+            <table id="4" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                Yes.  Our "Sample Community" web site can be viewed by <a href="http://hoademo.net" target="_blank">clicking here</a>.
+                You can even view the administration pages after you log in.  While you won't be able to add, change or delete any
+                information on the Sample Community web site, it will allow you to see just how simple the user-interface is to
+                navigate and configure.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('5');">
+            <div class="question">
+            <span id="img_5"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            Will our web site be viewable by the public and non-residents?
+            </div>
+            </a>
+            <table id="5" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                It's up to you.  By default, HOASpace.com web sites require members to be registered and logged in to view
+                most of the web site's pages. While registration is an open process available to anyone, it does require the
+                new member to use a valid email address to confirm their account.  Whenever a new resident registers, the
+                site administrator is sent an email notification allowing for human verification of the resident's name,
+                address, and other information.  The administrator has the ability to delete any account at any time.
+                If desired, you can also configure the resident registration process so that only the administrator can
+                approve and activate new accounts.  With administrator-only approval enabled, only registrations manually
+                approved by the site administrator will ever be able to visit private pages on your web site.
+                The administrator can configure specifically which pages (if any) are visible to non-members using the
+                Menu Editor feature.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('6');">
+            <div class="question">
+            <span id="img_6"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            Is it difficult to maintain the web site?
+            </div>
+            </a>
+            <table id="6" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                Not at all. If you can use your web browser, enter information into fields or make selections and click
+                a Save button, you've got all the talent you need to configure and maintain one of our HOASpace web sites.
+                Once you sign up, you will need to do some initial setup such as entering contact information,
+                uploading important community documents, and perhaps entering some news articles.  However, once this initial
+                setup is complete, maintainance of the site will be fairly minimal.  In fact, there is no "required" maintenance
+                on a regular basis to keep the site running normally.  Of course, the purpose of a community web site is to
+                make current information available to the residents, so you will probably want to update the site as needed with
+                new community news, calendar events, or photos, as well as updating documents, contact information, or web links
+                as they change. This process is easy and intuitive -- Just fill-in-the-blanks and click the Save button to add a
+                new document, news item, or calendar event.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('7');">
+            <div class="question">
+            <span id="img_7"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            How many homeowners does the site allow?
+            </div>
+            </a>
+            <table id="7" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                We have no restriction on the number of homeowners that can participate on your community's web site.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('8');">
+            <div class="question">
+            <span id="img_8"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            Can we customize the web site's appearance?
+            </div>
+            </a>
+            <table id="8" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                The site administrator can select one of the provided themes for the web site. Additionally,
+                if you want to customize your own themes, you can use our Theme Manager (also under the Admin page).
+                Once there, you can edit an existing theme, or create a new one.  As part of the new theme,
+                you'll be able to upload images for the header graphic (across the top of
+                the site pages) and the background for the left-side navigation menu.  You
+                can also customize some of the colors used for the various parts of each
+                page as well as the font colors and other visual parameters.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('9');">
+            <div class="question">
+            <span id="img_9"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            Can we modify or remove some of the menu entries?
+            </div>
+            </a>
+            <table id="9" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                Yes.  Our Admin page allows the site administrator to add new menu entries, or remove or modify
+                existing ones.  You can create a new web page, upload it to the web site and set up a menu option to
+                point to it, or you can link to an external site on the internet via a menu entry.  You can even
+                create menus entries with submenus using the menu editor.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('10');">
+            <div class="question">
+            <span id="img_10"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            Do we get to choose a domain name for our site?
+            </div>
+            </a>
+            <table id="10" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                Yes. If you have already registered a domain, we will supply hosting for the site and once your
+                account is set up, we can give you the information you need to point your domain name at the
+                web server hosting your account.  If you do not already have a domain name, you can register one
+                yourself using any of the domain name registrars on the internet.  Or, if you do not want to use
+                a domain name, we can create a subdomain for you free of charge (for example, <i>yourcommunityname.hoaspace.com</i>).
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('11');">
+            <div class="question">
+            <span id="img_11"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            Can you bill me each month so I can pay by check?
+            </div>
+            </a>
+            <table id="11" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                You can pay each month by e-check by setting up an automatically recurring draft via our secure online order system.
+                Alternatively, you can also make auto-recurring payments by credit or debit card.  If you do not want auto-recurring
+                payments, you can also make one-time e-check payments on a quarterly, semiannual, or annual basis.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('12');">
+            <div class="question">
+            <span id="img_12"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            If I convert my trial account to a paid account, will I lose the information I've entered already?
+            </div>
+            </a>
+            <table id="12" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                No.  Any information you have entered on your site will remain intact, provided you upgrade your trial account
+                before the trial expiration date listed at the top of each page of your trial web site and you keep the
+                same subdomain address.  We will simply increase your disk storage space and visitor traffic allowance
+                to match whichever plan you are upgrading to.  The conversion process will appear transparent to you, except that you'll
+                no longer see the trial expiration notice at the top of each page.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('14');">
+            <div class="question">
+            <span id="img_14"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            What do I need to do to set up my HOASpace.com web site?
+            </div>
+            </a>
+            <table id="14" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                We have prepared a help page to assist you in setting up and customizing your HOASpace.com web site.
+                It's very easy, but there are a few things you should do when setting up your account and this web
+                page will help you with the setup process.  The help page contains information about configuring your
+                domain name (if you have chosen to host under a domain name), as well as using the Administration page
+                of your site to perform some initial setup tasks.  <a href="sitesetup.htm">Click Here</a> to visit the
+                help page now.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+            <a href="javascript:ToggleFAQ('15');">
+            <div class="question">
+            <span id="img_15"><img src="http://www.hoaspace.com/images/plus.jpg" width=11 height=11 border=0>&nbsp;</span>
+            Will you run advertisements on our community web site?
+            </div>
+            </a>
+            <table id="15" class="answertable" style="display:none">
+            <tr>
+                <td>
+                <div class="answer">
+                No.  We do not display an advertisements on our customer's sites.  However, you do have the option of
+                creating ad content for your site if you would like to allow local vendors to advertise to your community.
+                You even have the option of selling this ad space if you'd like to generate additional revenue for your HOA.
+                It's entirely up to you.
+                </div>
+                </td>
+            </tr>
+            </table>
+
+
+            </td>
+    	</tr>
+    	</table>
+       <!-- END OF PAGE BODY CONTENT -->
+       </div>
+
+       <hr class="horizrule">
+       <div id=footer class="footerarea footerfont">
+         <div class="footerlinkrow">
+         <a href="/privacy.htm" class="footerlink">Privacy Policy</a>
+         <a href="/about.htm" class="footerlink">About HOASpace.com</a>
+         <a href="/sitemap.htm" class="footerlink">Site Map</a>
+         </div>
+       </div>
+       <div class="copyright">&copy; Copyright 2013 Software with Brains, LLC</div>
+  </div>
+
+  <div id="popuphint" style="display:none;"></div>
+
+  </body>
+</html>

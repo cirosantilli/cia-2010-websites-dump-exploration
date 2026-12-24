@@ -1,0 +1,209 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<title>Obituary Listings - Death Notices</title>
+<meta name="description" content="Search and find obituaries and death notices using a wide range of criteria.">
+<meta name="keywords" content="death notice,memorial,in memory of,funeral,RIP,R.I.P,deceased,dead,passed away,life,end">
+<link rel="shortcut icon" href="http://www.peacefulremembrance.com/images/remembrance.ico">
+<meta name="page-topic" content="obituary listing">
+<meta name="revisit-after" content="7 days">
+<meta name="aesop" content="information">
+<meta name="resource-type" content="document">
+<meta name="clientbase" content="global">
+<meta name="distribution" content="world wide web">
+<meta name="location" content="w.w.w.">
+<meta name="rating" content="general">
+<meta name="audience" content="all">
+<meta name="expires" content="never">
+<meta name="page-type" content="document">
+<meta http-equiv="content-Type" content="text/html; charset=iso-8859-1">
+<meta http-equiv="content-language" content="en-us">
+<link href="styles/standard.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="scripts/calendarDateInput.js"></script>
+<script type="text/javascript" src="scripts/obitsearch.js"></script>
+</head>
+<body leftmargin="0" topmargin="0">
+<div id="headerlayer" style="position:fixed; width:100%; height:110; z-index:2; left: 0; top: 0;">    
+<table width="100%" border="0" cellspacing="1" cellpadding="0" background="images/logo.jpg">
+<tr><td height="66" width="180"></td><td align="right">
+
+<table><tr><td><a href="subscribers.html"><img src="/images/feed-icon.gif" border="0"></a></td><td valign="middle"><a href="subscribers.html">Subscribe In A Reader</a></td></tr></table>
+
+
+</td></tr>
+<tr><td height="1" width="180"></td><td class="Trim-1"></td></tr>
+<tr><td height="43" width="180"></td>
+<td valign="top" align="right"> | <a href="obituaries.html" class="Menuon">Search Obituaries</a> | <a href="services32" class="Menu">Search Services</a> | <a href="aboutus.html" class="Menu">About Us</a> | <a href="contactus32" class="Menu">Contact Us</a> | <a href="homepage.html" class="Menu">Home</a> | </td>
+</tr>
+</table>
+</div>
+<div id="backgroundimage" style="position:absolute; width:100%; z-index:-1; left: 0; top: 0;"><img width="100%" src="images/background.jpg" alt="Rest In Peace"></div>
+<table border="0" cellpadding="0" cellspacing="0" width="100%" height="100%">
+<tr><td colspan="2" height="110"></td></tr>
+<tr><td width="20%"></td><td valign="top">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="2%" align="right"><img src="images/peace.gif"></td>
+    <td width="98%" align="left"><h1>Find Obituary</h1></td>
+  </tr>
+</table>
+
+				        
+<form name="form1" method="get" action="obitview132">
+<input type=hidden name="min" value="1">
+<input type=hidden name="order" value="entry">
+<input type=hidden name="direction" value="up">
+    <table width="500" border="0" cellspacing="3" cellpadding="0">
+      <tr align="left" class="Trim-1">
+        <td>Please fill out as many fields as possible</td>
+      </tr>
+      
+        <tr>
+          <td></td><td colspan="2" align="left" valign="bottom" bgcolor="#993300"><u><b>Name:</b></u></td>
+        </tr>
+          
+      <tr>
+        <td width="199" align="right">First Name:</td>
+        <td width="292" ><input name="FNAME" type="text" id="FNAME" size="44" maxlength="100">
+        </td>
+      </tr>
+      <tr>
+        <td align="right">Last Name:</td>
+        <td><input name="LNAME" type="text" id="LNAME" size="44" maxlength="100"></td>
+      </tr>
+
+
+		<tr>
+          <td></td><td colspan="2" align="left" valign="bottom" bgcolor="#993300"><u><b>Date Of Death:</b></u></td>
+        </tr>
+
+      <tr>
+        <td align="right">From:</td>
+        <td>
+      <script>
+	  var ending = new Date();
+	  var daysToAdd = 90 * 86400000;
+      var starting = new Date(parseInt(ending.getTime())-daysToAdd);
+	  DateInput('startdate', true, 'YYYY-MM-DD', starting.getYear()+'-'+(starting.getMonth()+1)+'-'+starting.getDate())
+      
+      </script>
+        </td>
+      </tr>
+      
+      <tr>
+        <td align="right">To:</td>
+        <td>
+      <script>
+	  DateInput('enddate', true, 'YYYY-MM-DD', ending.getYear()+'-'+(ending.getMonth()+1)+'-'+ending.getDate())
+      </script>
+		</td>
+      </tr>
+      
+      
+      <tr>
+          <td></td><td align="left" valign="bottom" bgcolor="#993300"><table width="100%"><tr><td><u><b>Location:</b></u></td><td align="right"><b>Add Places Once Lived: </b></td></tr></table></td><td><input type="checkbox" name="checkloc" id="checkloc" checked></td>
+      </tr>
+      
+      
+      <tr>
+        <td align="right">City:</td>
+        <td ><input name="DEATH_CITY" type="text" id="DEATH_CITY" size="44" maxlength="100">
+        </td>
+      </tr>
+      <tr>
+        <td align="right">County:</td>
+        <td ><input name="DEATH_CNTY" type="text" id="DEATH_CNTY" size="44" maxlength="100">
+        </td>
+      </tr>
+      <tr>
+        <td align="right">State:</td>
+        <td>
+        
+        <select name="DEATH_ST" id="DEATH_ST">
+        	<option value="" SELECTED>All</option>
+	        <option value="AL">ALABAMA</option>
+            <option value="AK">ALASKA</option>
+            <option value="AZ">ARIZONA</option>
+            <option value="AR">ARKANSAS</option>
+            <option value="CA">CALIFORNIA</option>
+            <option value="CO">COLORADO</option>
+            <option value="CT">CONNECTICUT</option>
+            <option value="DE">DELAWARE</option>
+            <option value="FL">FLORIDA</option>
+            <option value="GA">GEORGIA</option>
+            <option value="HI">HAWAII</option>
+            <option value="ID">IDAHO</option>
+            <option value="IL">ILLINOIS</option>
+            <option value="IN">INDIANA</option>
+            <option value="IA">IOWA</option>
+            <option value="KS">KANSAS</option>
+            <option value="KY">KENTUCKY</option>
+            <option value="LA">LOUISIANA</option>
+            <option value="ME">MAINE</option>
+            <option value="MD">MARYLAND</option>
+            <option value="MA">MASSACHUSETTS</option>
+            <option value="MI">MICHIGAN</option>
+            <option value="MN">MINNESOTA</option>
+            <option value="MS">MISSISSIPPI</option>
+            <option value="MO">MISSOURI</option>
+            <option value="MT">MONTANA</option>
+            <option value="NE">NEBRASKA</option>
+            <option value="NV">NEVADA</option>
+            <option value="NH">NEW HAMPSHIRE</option>
+            <option value="NJ">NEW JERSEY</option>
+            <option value="NM">NEW MEXICO</option>
+            <option value="NY">NEW YORK</option>
+            <option value="NC">NORTH CAROLINA</option>
+            <option value="ND">NORTH DAKOTA</option>
+            <option value="OH">OHIO</option>
+            <option value="OK">OKLAHOMA</option>
+            <option value="OR">OREGON</option>
+            <option value="PA">PENNSYLVANIA</option>
+            <option value="RI">RHODE ISLAND</option>
+            <option value="SC">SOUTH CAROLINA</option>
+            <option value="SD">SOUTH DAKOTA</option>
+            <option value="TN">TENNESSEE</option>
+            <option value="TX">TEXAS</option>
+            <option value="UT">UTAH</option>
+            <option value="VT">VERMONT</option>
+            <option value="VA">VIRGINIA</option>
+            <option value="WA">WASHINGTON</option>
+            <option value="WV">WEST VIRGINIA</option>
+            <option value="WI">WISCONSIN</option>
+            <option value="WY">WYOMING</option>
+        </select>
+        
+        </td>
+      </tr>
+      <tr>
+        <td align="right">Zip:</td>
+        <td><input name="DEATH_ZIP" type="text" id="DEATH_ZIP" size="15" maxlength="55"></td>
+      </tr>
+      <tr>
+        <td align="right">&nbsp;</td>
+        <td>
+            <table border="1"><tr><td><input type="submit" name="search1" id="search1" onmouseover="moverx(this);" onmouseout="moutx(this);" class="button1" value="Search Obituaries"></td></tr></table>
+        </td>
+      </tr>
+    </table>
+</form>
+
+<br><br><br>
+</td>
+</tr></table>
+</td></tr></table>
+<div id="footerlayer" style="position:fixed; width:100%; height:40; z-index:2; left: 0; bottom: 0;">    
+<table border="0" width="100%" height="40" align="center" valign="top" bgcolor="#110600">
+<tr><td>
+<center>
+<hr size="1" noshade>
+<table width="98%" border="0" cellspacing="1" cellpadding="0"><tr>
+<td width="78%" align="left"><a href="adlogin32" class="a-small">Peaceful Remembrance</a></td>
+<td width="22%" align="right"><a href="memberlogin32" class="a-small">Members Login</a></td>
+</tr></table>
+</center>
+</td></tr>
+</table>
+</div>
+</body>
+</html>

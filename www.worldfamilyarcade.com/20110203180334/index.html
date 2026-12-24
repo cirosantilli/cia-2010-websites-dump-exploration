@@ -1,0 +1,6596 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+	<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml">
+	<head>
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+		<title>World Family Arcade</title>
+		<link rel="shortcut icon" href='http://www.worldfamilyarcade.com/favicon.ico' />
+		<link rel="image_src" href='http://www.worldfamilyarcade.com/public/style_images/MensClub/meta_image.png' />
+		<script type='text/javascript'>
+		//<[!CDATA[
+			jsDebug = 0; /* Must come before JS includes */
+			USE_RTE = 0;
+			DISABLE_AJAX = parseInt(0); /* Disables ajax requests where text is sent to the DB; helpful for charset issues */
+			inACP   = false;
+		//]]>
+		</script>
+		
+		
+
+	
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: ipb_help*/
+/************************************************************************/
+/* IP.Board 3 CSS - By Rikki Tissier - (c)2008 Invision Power Services 	*/
+/************************************************************************/
+/* ipb_help.css													*/
+/************************************************************************/
+/*
+	[ color ]
+	[ font ]
+	[ borders ]
+	[ padding ]
+	[ margin ]
+	[ sizing ]
+	[ other ]
+*/
+
+/************************************************************************/
+/*  HELP & PORTAL STYLES */
+	
+#help_topics {
+	border: 1px solid #d5dde5;
+}
+
+#help_topics li {
+	background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/help.png);
+	background-repeat: no-repeat;
+	background-position: 9px 12px;
+	padding: 10px 32px;
+	margin-bottom: 2px;
+}
+
+	#help_topics li h3 {
+		padding: 2px 0 0 0;
+	}
+
+.help_doc {
+	padding: 10px;
+	border: 1px solid #d5dde5;
+}
+	#help_topics .help_doc ul,
+	#help_topics .help_doc ol {
+		padding: 8px 0;
+	}
+
+	#help_topics .help_doc li {
+		background: none;
+		padding: 2px;
+	}
+	</style>
+	
+
+	<style type="text/css" >
+		/* Inline CSS */
+		
+/* CSS: links*/
+/**
+ * IP.Links v3.2.0 by the IPS Community Developers
+ * Styling
+ *
+ * ID: $Id: comments.php 3 2009-12-17 01:00:27Z brandond $
+ * Last Updated: $Date: 2009-12-16 20:00:27 -0500 (Wed, 16 Dec 2009) $
+ *
+ * @author			$Author: brandond $
+ * @link				http://community.invisionpower.com/
+ * @version			$Revision: 3 $
+ */
+
+.linkdata {
+	border-bottom: 1px solid #d5dde5;
+	padding: 8px;
+	margin: 5px 10px 10px 6px;
+}
+
+.linkdata a {
+	text-decoration: none;
+}
+
+.linkdata img {
+	float: left;
+	padding-right: 8px;
+}
+
+.linkdata .desc {
+	margin-top: 4px;
+}
+
+.link_image {
+	background-color: #e1dede;
+	border-top: solid 1px #adaaaa;
+	border-bottom: solid 1px #adaaaa;
+	margin-top: 5px;
+	padding: 8px;
+	overflow: auto;
+}
+
+.link_image img {
+	float: right;
+}
+
+.link_details_wrap {
+	margin-top: 5px;
+	padding: 8px;
+}
+
+.link_details {
+	width: 100%;
+	font-size: 0.85em;
+}
+
+.link_details_row {
+	float: left;
+}
+
+.link_details .linkrow1,
+.link_details .linkrow2 {
+	padding: 8px;
+}
+
+.link_details .linkrow1 {
+	width: 20%;
+	font-weight: bold;
+	background-color: #e1dede;
+	text-align: right;
+	border-top: solid 1px #adaaaa;
+}
+
+.link_details .linkrow2 {
+	width: 80%;
+	background-color: #adaaaa;
+	border-top: solid 1px #adaaaa;
+}
+
+.link_details .noborder {
+	border: 0px;
+}
+
+.link_details .linkrow1 .comment_options a {
+	font-size: 1.1em;
+}
+
+/* Reputation for 3.2 */
+#theComments .rep_bar {
+	margin-left: 5px;
+}
+
+.deleteReasonWrap {
+	background-color: #d5dde5;
+	padding: 3px 8px 5px 8px;
+}
+
+.deleteReasonWrap textarea {
+	width: 100%;
+	height: 50px;
+}
+
+.linkThumb {
+	border-style: solid;
+	border-width: 1px;
+}
+
+.row1 .linkThumb {
+	border-color: #F1F2F2;
+}
+
+.row2 .linkThumb {
+	border-color: #D5D6D6;
+}
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: calendar_select*/
+.calendar_date_select {
+  color:white;
+  border:#777 1px solid;
+  display:block;
+  width:195px;
+  z-index: 1000;
+}
+/* this is a fun ie6 hack to get drop downs to stay behind the popup window.  This should always be just underneath .calendar_date_select */
+iframe.ie6_blocker {
+  position: absolute;
+  z-index: 999;
+}
+
+.calendar_date_select thead th {
+  font-weight:bold;
+  background-color: #000;
+  border-top:1px solid #777;
+  border-bottom:2px solid #333;
+  color: white !important;
+}
+
+.calendar_date_select .cds_buttons {
+  text-align:center;
+  padding:5px 0px;
+  background-color: #555;
+}
+
+.calendar_date_select .cds_footer {
+  background-color: black;
+  padding:3px;
+  font-size:12px;
+  text-align:center;
+}
+
+.calendar_date_select table {
+  margin: 0px;
+  padding: 0px;
+}
+
+
+.calendar_date_select .cds_header {
+  background-color: #ccc;
+  border-bottom: 2px solid #aaa;
+  text-align:center;
+}
+
+.calendar_date_select .cds_header span {
+  font-size:15px;
+  color: black;
+  font-weight: bold;
+}
+
+.calendar_date_select select { font-size:11px;}
+
+.calendar_date_select .cds_header a:hover {
+  color: white;
+}
+.calendar_date_select .cds_header a {
+  width:22px;
+  height:20px;
+  text-decoration: none;
+  font-size:14px;
+  color:black !important;
+}
+
+.calendar_date_select .cds_header a.prev {
+  float:left;
+}
+.calendar_date_select .cds_header a.next {
+  float:right;
+}
+.calendar_date_select .cds_header a.close {
+  float:right;
+  display:none;
+}
+
+.calendar_date_select .cds_header select.month {
+  width:90px;
+}
+
+.calendar_date_select .cds_header select.year {
+  width:61px;
+}
+
+.calendar_date_select .cds_buttons a {
+  color: white;
+  font-size: 9px;
+}
+.calendar_date_select td {
+  font-size:12px;
+  width: 24px;
+  height: 21px;
+  text-align:center;
+  vertical-align: middle;
+  background-color: #666666;
+}
+.calendar_date_select td.weekend {
+  background-color: #606060;
+}
+
+.calendar_date_select td div {
+  color: #fff;
+}
+.calendar_date_select td div.other {
+  color: #888;
+}
+.calendar_date_select td.selected div {
+  color:black;
+}
+
+.calendar_date_select tbody td {
+  border-bottom: 1px solid #555;
+}
+.calendar_date_select td.selected {
+  background-color:white;
+}
+
+.calendar_date_select td:hover {
+  background-color:#ccc;
+}
+
+.calendar_date_select td.today {
+  border: 1px dashed #999;
+}
+
+.calendar_date_select td.disabled div {
+  color: #454545;
+}
+
+
+.fieldWithErrors .calendar_date_select {
+  border: 2px solid red;
+}
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: ipb_common*/
+/************************************************************************/
+/* IP.Board 3 CSS - By Rikki Tissier - (c)2008 Invision Power Services 	*/
+/************************************************************************/
+/* ipb_common.css														*/
+/************************************************************************/
+
+	
+/************************************************************************/
+/* LIGHTBOX STYLES */
+
+#lightbox{	position: absolute;	left: 0; width: 100%; z-index: 16000 !important; text-align: center; line-height: 0;}
+#lightbox img{ width: auto; height: auto;}
+#lightbox a img{ border: none; }
+#outerImageContainer{ position: relative; background-color: #fff; width: 250px; height: 250px; margin: 0 auto; }
+#imageContainer{ padding: 10px; }
+#loading{ position: absolute; top: 40%; left: 0%; height: 25%; width: 100%; text-align: center; line-height: 0; }
+#hoverNav{ position: absolute; top: 0; left: 0; height: 100%; width: 100%; z-index: 10; }
+#imageContainer>#hoverNav{ left: 0;}
+#hoverNav a{ outline: none;}
+#prevLink, #nextLink{ width: 49%; height: 100%; background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/spacer.gif); /* Trick IE into showing hover */ display: block; }
+#prevLink { left: 0; float: left;}
+#nextLink { right: 0; float: right;}
+#prevLink:hover, #prevLink:visited:hover { background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/lightbox/prevlabel.gif) left 15% no-repeat; }
+#nextLink:hover, #nextLink:visited:hover { background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/lightbox/nextlabel.gif) right 15% no-repeat; }
+#imageDataContainer{ font: 10px Verdana, Helvetica, sans-serif; background-color: #fff; margin: 0 auto; line-height: 1.4em; overflow: auto; width: 100%	; }
+#imageData{	padding:0 10px; color: #666; }
+#imageData #imageDetails{ width: 70%; float: left; text-align: left; }	
+#imageData #caption{ font-weight: bold;	}
+#imageData #numberDisplay{ display: block; clear: left; padding-bottom: 1.0em;	}			
+#imageData #bottomNavClose{ width: 66px; float: right;  padding-bottom: 0.7em; outline: none;}
+#overlay{ position: fixed; top: 0; left: 0; z-index: 15000 !important; width: 100%; height: 500px; background-color: #000; }
+
+/************************************************************************/
+/*  BBCODE STYLES */
+/* 	NOTE: These selectors style bbcodes throughout IPB. It is recommended that you DO NOT change these 
+	styles if you are creating a skin since it may interfere with user expectation
+	of what certain BBCodes look like (quote boxes are an exception to this). */
+
+strong.bbc				{	font-weight: bold !important; }
+em.bbc 					{	font-style: italic !important; }
+span.bbc_underline 		{ 	text-decoration: underline !important; }
+acronym.bbc 			{ 	border-bottom: 1px dotted #000; }
+span.bbc_center, div.bbc_center	{	text-align: center; display: block; }
+span.bbc_left, div.bbc_left		{	text-align: left; display: block; }
+span.bbc_right , div.bbc_right	{	text-align: right; display: block; }
+div.bbc_indent 			{	margin-left: 50px; }
+del.bbc 				{	text-decoration: line-through !important; }
+ul.bbc 					{	list-style: disc outside; margin-left: 30px; }
+	ul.bbc ul.bbc 			{	list-style-type: circle; }
+		ul.bbc ul.bbc ul.bbc 	{	list-style-type: square; }
+ul.bbcol.decimal 				{ margin-left: 30px; list-style-type: decimal; }
+	ul.bbcol.lower-alpha		{ margin-left: 30px; list-style-type: lower-alpha; }
+	ul.bbcol.upper-alpha		{ margin-left: 30px; list-style-type: upper-alpha; }
+	ul.bbcol.lower-roman		{ margin-left: 30px; list-style-type: lower-roman; }
+	ul.bbcol.upper-roman		{ margin-left: 30px; list-style-type: upper-roman; }
+hr.bbc 					{ 	display: block; border-top: 2px solid #777; }
+div.bbc_spoiler 		{	 }
+div.bbc_spoiler span.spoiler_title	{ 	font-weight: bold; }
+div.bbc_spoiler_wrapper	{ 	border: 1px inset #777; padding: 4px; }
+div.bbc_spoiler_content	{ 	 }
+input.bbc_spoiler_show	{ 	width: 45px; font-size: .7em; margin: 0px; padding: 0px; }
+pre.prettyprint 		{ padding: 5px; background: #f8f8f8; border: 1px solid #c9c9c9; overflow: auto; margin-left: 10px; font-size: 11px; line-height: 140%; }
+.bbc_member, .bbc_url, .bbc_email	{	color: inherit; }
+
+/* Quote boxes */
+p.citation {
+	background: #d3e9dc url(http://www.worldfamilyarcade.com/public/style_images/MensClub/citation_bg.png) no-repeat right;
+	color: #2b3730;
+	font-size: 0.9em;
+	font-weight: bold;
+	border-width: 1px 1px 0 3px;
+	border-style: solid;
+	border-color: #6fa987;
+	padding: 5px 8px;
+}
+
+	div.blockquote {
+		background: #f3f9f6;
+		font-size: 0.9em;
+		border-width: 1px 1px 1px 3px;
+		border-style: solid;
+		border-color: #6fa987;
+		margin: 0px;
+		margin-top: 0px;
+	}
+
+		div.blockquote p.citation {
+			background-color: #e5d2e9;
+			color: #413544;
+			border-color: #ae7eb9;
+		}
+		
+		div.blockquote div.blockquote {
+			background: #f9f5fa;
+			font-size: 1em;
+			border-color: #ae7eb9;
+			margin: -0px 15px 0px 15px;
+		}
+
+			div.blockquote div.blockquote p.citation {
+				background-color: #e9e7d1;
+				color: #474534;
+				border-color: #b2ab72;
+			}
+
+			div.blockquote div.blockquote div.blockquote {
+				background: #f9f8f3;
+				border-color: #b2ab72;
+			}
+			
+			div.blockquote p.citation {
+				margin: 6px 15px 0 15px;
+				font-size: 1em;
+			}
+
+div.quote {
+	padding: 12px;
+} 
+
+div.quote p.blockquote {
+	margin-left: -12px;
+}
+
+cite {
+	display: block;
+	font-weight: bold;
+}
+
+	blockquote cite {
+		font-size: 1em;
+	}
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: ipb_editor*/
+/***************************************************************/
+/* IP.Board 3 Editor CSS                                       */
+/* ___________________________________________________________ */
+/* By Rikki Tissier                                            */
+/* (c)2008 Invision Power Services                             */
+/***************************************************************/
+/* ipb_editor.css - Styles for the editor (colors in main css) */
+/***************************************************************/
+
+#ipboard_body .input_rte {
+	width: 100%;
+	height: 250px;
+}
+
+	#ipboard_body .ips_editor.lite_edition .input_rte {
+		height: 60px;
+	}
+	
+	#ipboard_body .ips_editor .input_rte.unloaded_editor {
+		font-family: arial, verdana, tahoma, sans-serif;
+		font-style: italic;
+		font-size: 11px;
+		color: #b4b4b4;
+		padding: 5px 0px;
+		text-indent: 5px;
+	}
+	
+#ipboard_body .ips_editor {
+	/*background-color: #d5dde5;*/
+	border: 2px solid #d5dde5;
+	margin: 8px;
+	margin-right: 0px;
+	/*padding: 6px;*/
+	position: relative;
+	line-height: 100% !important;
+}
+
+	#ipboard_body .ips_editor.with_sidebar .controls,
+	#ipboard_body .ips_editor.with_sidebar .editor{
+		margin-right: 200px;
+	}
+	
+	#ipboard_body .ips_editor .controls {
+		position: relative;
+	}
+	
+	/* Sidebar go bye-bye-bye (like Keith) */
+	#ipboard_body .ips_editor.with_sidebar .sidebar {
+		position: absolute;
+		top: 0px;
+		right: 1px;
+		width: 195px;
+		bottom: 1px;
+		margin: 0;
+		border-width: 1px;
+		border-style: solid;
+		border-color: #f6f8fa #d5dde5 #d5dde5 #f6f8fa;
+	}
+		
+		#ipboard_body .ips_editor.with_sidebar .sidebar h4 {
+			background-color: #e4ebf2;
+			height: 25px;
+			color: #1d3652;
+			font-size: 10px;
+			font-weight: bold;
+		}
+		
+			#ipboard_body .ips_editor.with_sidebar .sidebar h4 span {
+				padding: 6px 0 0 6px;
+				display: block;
+			}
+			
+			#ipboard_body .ips_editor.with_sidebar .sidebar h4 img {
+				float: right;
+				margin: 6px 6px 0 0;
+				cursor: pointer;
+			}
+		
+		#ipboard_body .ips_editor.with_sidebar .sidebar .emoticon_holder {
+			width: 100%;
+			height: 93%;
+			overflow: auto;
+			position: absolute;
+			bottom: 25px;
+			top: 25px;
+		}
+		
+		#ipboard_body .ips_editor.with_sidebar .sidebar .emoticon_holder  td {
+			padding: 5px 0;
+		}
+		
+		#ipboard_body .show_all_emoticons {
+			bottom: 0px;
+			position: absolute;
+			width: 100%;
+			text-align: center;
+			background: #e4ebf2;
+			height: 25px;
+		}
+		
+			#ipboard_body .ips_editor.with_sidebar .sidebar .emoticon_holder.no_bar {
+				bottom: 0px;
+			}
+
+	#ipboard_body .ips_editor .toolbar {
+		height: 30px;
+		background: #e4ebf2 url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png) repeat-x left 50%;
+		border-width: 1px;
+		border-style: solid;
+		border-color: #f6f8fa #d5dde5 #d5dde5 #f6f8fa;
+	}
+		
+		#ipboard_body .ips_editor .toolbar li {
+			float: left;
+			padding: 3px;
+		}
+		
+			#ipboard_body .ips_editor .toolbar li.sep {
+				padding-right: 4px;
+				border-right: 1px solid #d5dde5;
+				margin-right: 4px;
+			}
+			
+			#ipboard_body .ips_editor .toolbar li.left {
+				float: left;
+			}
+			
+			#ipboard_body .ips_editor .toolbar li.right {
+				float: right;
+			}
+		
+		#ipboard_body .ips_editor .toolbar li span {
+			display: block;
+			padding: 3px;
+		}
+		
+	#ipboard_body .ips_editor ul.ipbmenu_content,
+	#ipboard_body .ips_editor ul.ipbmenu_content li {
+		display: block;
+		float: none;
+		background-color: #fff;
+	}
+		
+#ipboard_body .ips_editor .toolbar li .rte_control.rte_menu {
+	font-size: 11px;
+	height: 14px;
+	border: 1px solid #aeb9c5;
+	margin-top: 1px;
+	padding: 4px 15px 2px 7px;
+	background-color: #fff;
+	background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/rte_icons/rte_arrow.png);
+	background-repeat: no-repeat;
+	background-position: right center;
+}
+
+#ipboard_body .rte_title {
+	background-color: #d5dde5;
+	padding: 4px;
+	margin: -4px -4px 5px -4px;
+	color: #1d3652;
+	font-size: 10px;
+	font-weight: bold;
+}
+
+#ipboard_body .rte_fontsize {
+	min-width: 50px;
+}
+
+#ipboard_body .rte_font {
+	min-width: 85px;
+}
+
+#ipboard_body .rte_special {
+	min-width: 90px;
+}
+
+#ipboard_body .ipb_palette {
+	padding: 4px;
+	background-color: #eef3f8;
+	border-width: 1px 2px 2px 1px;
+	border-style: solid;
+	border-color: #d5dde5;
+	font-size: 11px;
+
+}
+
+	#ipboard_body .ipb_palette label {
+		display: block;
+		font-weight: bold;
+		clear: both;
+		width: auto !important;
+		float: none !important;
+		text-align: left !important;
+	}
+	
+	#ipboard_body .ipb_palette input {
+		clear: both;
+		width: 96%;
+		margin-bottom: 5px;
+		font-size: 11px;
+		margin-right: 6px;
+	}
+	
+	#ipboard_body .ipb_palette input[type="submit"], 
+	#ipboard_body .input_submit.emoticons {
+		background-color: #d5dde5;
+		border: 1px solid #d5dde5;
+		margin: 5px auto 5px auto;
+		text-align: center;
+		padding: 2px;
+		color: #1d3652;
+		font-size: 11px;
+		display: block;
+		width: auto !important;
+	}
+	
+	#ipboard_body .ipb_palette.extended {
+		min-width: 250px;
+		max-width: 320px;
+	}
+	
+	#ipboard_body .ipb_palette pre {
+		padding: 5px 7px 10px 7px;
+	}
+
+#ipboard_body ul.fontsizes li {
+	padding: 0.3em 0px !important;
+}
+
+#ipboard_body .ipb_palette table.rte_colors {
+	border-collapse: separate;
+	background-color: #fff;
+	border-spacing: 1px;
+}
+
+#ipboard_body table.rte_colors td {
+	padding: 6px;
+	border: 1px solid #777;
+	margin: 1px;
+	font-size: 1px;
+	cursor: pointer;
+	height: 18px;
+}
+
+#ipboard_body .rte_control {
+	cursor: pointer;
+	border: 1px solid #e4ebf2;
+}		
+
+#ipboard_body .rte_hover {
+	background-color: #d5dde5;
+}
+
+#ipboard_body .rte_selected {
+	background-color: #d5dde5;
+	border: 1px solid #aeb9c5;
+}
+	</style>
+	
+
+	<style type="text/css" media="print">
+		/* Inline CSS */
+		
+/* CSS: ipb_print*/
+* {
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+html #content {
+	font-size: 10pt;
+}
+
+ol,ul { list-style:none; }
+
+ul.pagination {
+	margin-left: -35px;
+}
+
+ul.pagination a,
+ul.pagination li.active, 
+ul.pagination li.pagejump,
+ul.pagination li.total {
+	text-decoration: none;
+	padding: 1px 4px 1px 0px;
+	display: block;
+}
+
+ul.pagination li {
+	font-size: 0.9em;	
+	margin: 0 2px 0 2px;
+	float: left;
+}
+
+	ul.pagination li.total,
+	ul.pagination li.active {
+		background: none;
+		border: 0;
+		margin-left: 0px;
+	}
+
+	ul.pagination li.active {
+		color: #000;
+		font-size: 1em;
+		font-weight: bold;
+	}
+	
+	ul.pagination li.pagejump {
+		display: none;
+	}
+
+#admin_bar,
+#header,
+#footer_utilities,
+#utility_links,
+.post_mod,
+.author_info,
+.rep_bar,
+.post_controls,
+.top,
+#content_jump,
+.topic_buttons,
+.topic_options,
+h1,
+.post_id,
+h3 img,
+.ip,
+hr,
+.moderation_bar,
+.topic_jump,
+.topic_share,
+#fast_reply,
+#reputation_filter,
+.statistics,
+.rating,
+.message,
+#debug_wrapper,
+fieldset,
+.signature {
+	display: none;
+}
+
+#breadcrumb {
+	display: block !important;
+}
+	#breadcrumb li {
+		float: left;
+	}
+
+.topic, .hfeed {
+	clear: both;
+}
+
+.post_block {
+	margin-bottom: 10pt;
+	border-top: 2pt solid gray;
+	line-height: 60%; 
+	padding-top: 10px;
+}
+
+.posted_info {
+	color: gray !important;
+	font-size: 8pt !important;
+	text-decoration: none !important;
+	padding-bottom: 3px;
+	float: right;
+	margin-top: -30px;
+}
+
+span.main_topic_title {
+	font-size: 1.7em;
+	padding-left: 2px;
+}
+
+.post_block h3 {
+	display: inline !important;
+	margin: 0px 0px 10px !important;
+	padding: 0px !important;
+	float: left;
+}
+
+.post_block h3 a {
+	color: black !important;
+	text-decoration: none !important;
+	font-style: normal !important;
+}
+
+	.post_block .post_body a:after {
+	    content: " (" attr(href) ") ";
+	}
+
+.post_body {
+	line-height: 100%;
+	margin-top: 15px;
+	clear: both;
+	display: block;
+	padding: 10px;
+	border-top: 1pt solid #d3d3d3;
+}
+
+h1, h2, h3 {
+	font-weight: bold;
+}
+
+#copyright {
+	text-align: center;
+	color: gray;
+	font-size: 9pt;
+}
+
+a img {
+	border: 0px;
+}
+
+abbr.published {
+	text-decoration: none !important;
+	border: 0px;
+}
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: ipb_styles*/
+/************************************************************************/
+/* IP.Board 3 CSS - By Rikki Tissier - (c)2008 Invision Power Services 	*/
+/************************************************************************/
+/* ipb_styles.css														*/
+/************************************************************************/
+/*
+	[ color ]
+	[ font ]
+	[ borders ]
+	[ padding ]
+	[ margin ]
+	[ sizing ]
+	[ other ]
+*/
+
+/************************************************************************/
+/* RESET (Thanks to YUI) */
+
+body,div,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,pre,form,fieldset,input,textarea,p,blockquote,th,td { margin:0; padding:0; } 
+table {	border-collapse:collapse; border-spacing:0; }
+fieldset,img { border:0; }
+address,caption,cite,code,dfn,th,var { font-style:normal; font-weight:normal; }
+ol,ul { list-style:none; }
+caption,th { text-align:left; }
+h1,h2,h3,h4,h5,h6 { font-size:100%;	font-weight:normal; }
+q:before,q:after { content:''; }
+abbr,acronym { border:0; }
+hr { display: none; }
+address{ display: inline; }
+
+/************************************************************************/
+/* ELEMENT STYLES */
+
+body {
+	background: #c9c5c5;
+	color: #000;
+	font: normal 13px arial, verdana, tahoma, sans-serif;
+	position: relative;
+}
+
+h3, h4, h5, h6, strong { font-weight: bold; }
+em { font-style: italic; }
+img, .input_check, .input_radio { vertical-align: middle; }
+legend { display: none; }
+table { width: 100%; }
+td { padding: 3px; }
+
+h2 {
+	font-size: 1.6em;
+	font-weight: normal;
+	margin: 0 0 8px 0;
+	clear: both;
+}
+
+body h3 {
+	font-weight: bold;
+	font-size: 1.1em;
+	padding: 5px 8px 3px 8px;
+	color: #1d3652;
+}
+
+	h3 img {
+		margin-top: -2px;
+	}
+	
+	h3 a {
+		text-decoration: none;
+	}
+	
+a {
+	color: #000;
+}
+
+	a:hover {
+		/*color: #e1dede;*/
+		text-decoration: underline;
+	}
+
+#copyright { float: right; }
+	#copyright a { text-decoration: none; }
+	#copyright a:hover { text-decoration: underline; }
+	
+/************************************************************************/
+/* COLORS */
+
+.row1, .row1 td, .post_block.row1 {
+	background-color: #adaaaa;
+}
+
+	.row1 .altrow, .row1.altrow,
+	.personal_info, .general_box {
+		background-color: #adaaaa;
+	}
+	
+.row2, .row2 td, .post_block.row2,
+.message {
+	background-color: #adaaaa;
+}
+
+	.row2 .altrow, .row2.altrow,
+/*	ul.post_controls,*/
+	ul.topic_moderation {
+		background-color: #adaaaa;
+	}
+	
+.moderated, body .moderated td,
+.moderated td.altrow, .post_block.moderated,
+body td.moderated, body td.moderated {
+	background-color: #f2e4e7; /* Light red */
+}
+
+	.moderated, .moderated a {
+		color: #6f3642;
+	}
+
+body .maintitle {
+	background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png) repeat-x left 50%;
+	color: #e1dede;
+}
+
+	body .maintitle a {
+		color: #e1dede;
+	}
+	
+ul.post_controls,
+div.post_controls {
+	background-color: #e4ebf3;
+}
+
+/* Bar */
+.bar {
+	background: #adaaaa;
+}
+	
+	.altbar {
+		background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+		color: #000;
+	}
+
+/* Table column headers */
+.header {
+	background: #e1dede;
+	color: #000;
+}
+
+	body .ipb_table .header a,
+	body .topic_options a {
+		color: #e1dede;
+	}
+
+/* General block */
+.general_box {
+	background-color: #adaaaa;
+	border: 1px solid #e1dede;
+	border-bottom: 4px solid #e1dede;
+	padding: 10px;
+}
+
+	.general_box h3 {
+		background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png) repeat-x left 50%;
+		color: #e1dede;
+	}
+
+/* Post background */
+.post_block {
+	background: #e1dede;
+	border-bottom: 6px solid #e1dede;
+}
+
+.post_block h3 {
+	background: #e1dede;
+}
+
+/* Post screen background */
+div.post_form fieldset {
+	background-color: #e1dede;
+}
+
+/* Dates */
+.date, .poll_question .votes {
+	color: #a9a9a9;
+	font-size: 0.8em;
+}
+
+/* "No Messages" message */
+.no_messages {
+	background-color: #adaaaa;
+	color: #1c2837;
+	padding: 25px 30px;
+}
+
+/* Tab bars */
+.tab_bar {
+	background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+	color: #e1dede;
+}
+
+	.tab_bar li.active {
+		background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_right.png);
+	}
+	
+	.tab_bar.no_title.mini {
+		border-bottom: 8px solid #e1dede;
+	}
+	
+/* Filter & moderation bars */
+.filter_bar {
+	background-color: #e1dede;
+	color: #d5dde5;
+}
+	
+	.filter_bar a, .filter_bar label {
+		color: #d5dde5;
+	}
+	
+.moderation_bar {
+	background: #a6aaaa; /*url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);*/
+}
+
+/* Comments */
+.comment_wrap .comment.by_author,
+.comment_wrap .comment.by_author.row1 {
+	background: #f2f8f5;
+	border-top: 1px solid #e1dede;
+	border-bottom: 1px solid #e1dede;
+}
+
+.comment_wrap .comment.row1 {
+	border-top: 1px solid #d5dde5;
+	border-bottom: 1px solid #e1dede;
+}
+
+.comment_wrap .comment.draft {
+	border-top: 1px solid #d5dde5;
+	border-bottom: 1px solid #e1dede;
+	background: #f6ecee;
+}
+
+/* Topic prefix */
+.topic_prefix {
+	background-color: #adaaaa;
+	color: #0000;
+}
+
+/* Toggle for the sidebar */
+.sidebar_toggle {
+	background-color: transparent;
+}
+
+/* Menu popups */
+.ipbmenu_content, .ipb_autocomplete {
+	background-color: #adaaaa /*#eef3f8*/;
+	border: 1px solid #e1dede /*#d5dde5*/;
+	-webkit-box-shadow: rgba(0, 0, 0, 0.58) 0px 6px 25px;
+	box-shadow: rgba(0, 0, 0, 0.58) 0px 6px 25px;
+}
+
+	.ipbmenu_content li, .ipb_autocomplete li {
+		border-bottom: 1px solid #e1dede /*#d5dde5*/;
+	}
+	
+		.ipb_autocomplete li.active {
+			background: #e1dede /*#d5dde5*/;
+		}
+		
+/* Forms */
+.input_submit {
+	background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+	color: #000;
+	/* border-color: #4f7298 #113051 #113051 #4f7298; */
+}
+
+	.input_submit:hover {
+		background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+	}
+	
+	.input_submit.alt {
+		background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+		/* border-color: #fafbfc #bfcbd8 #bfcbd8 #fafbfc; */
+		color: #000;
+	}
+	
+		.input_submit.alt:hover {
+			background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+			color: #e1dede;
+		}
+
+	.input_submit.delete {
+		background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+		/* border-color: #C8A5A4 #962D29 #962D29 #C8A5A4; */
+		color: #e1dede;
+	}
+	
+		.input_submit.delete:hover {
+			background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+			color: #e1dede;
+		}
+	
+body#ipboard_body fieldset.submit,
+body#ipboard_body p.submit {
+	background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png) repeat-x 50%;
+}
+
+/************************************************************************/
+/* HEADER */
+
+h1, #content_jump {
+	text-indent: -9999px;
+	height: 0px;
+	width: 0px;
+}
+
+#header {
+	position: relative;
+}
+
+#branding {
+	background: #1d3652 url(http://www.worldfamilyarcade.com/public/style_images/MensClub/branding_bg.png) repeat-x top;
+	min-height: 80px;
+}
+
+#admin_bar {
+	background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png) repeat-x 50%;
+	color: #e1dede;
+	font-size: 0.8em;
+	padding: 7px;
+	height: 14px;
+}
+
+	#admin_bar li {
+		color: #767676;
+		padding: 0 3px 0 5px;
+	}
+	
+		#admin_bar li.active, #admin_bar li.active a {
+			color: #e74242;
+		}
+	
+/* Navigation */
+#primary_nav {
+	background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+	font-size: 0.95em;
+	border-bottom: 5px solid #e1dede;
+	padding-left: 10px;
+	height: 31px;	
+}
+
+	#primary_nav ul li, #primary_nav ul li a {
+		color: #e1dede;
+		text-decoration: none;
+	}
+	
+	#primary_nav ul li {
+		font-size: 0.95em;
+		padding: 8px 8px;
+		margin-left: 6px;
+	}
+	
+		#primary_nav ul li.active {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_left.png) no-repeat top left;
+			font-size: 1.05em;
+			font-weight: bold;
+			padding: 0;			
+			margin: -4px 0px auto 5px;
+			position: relative;		
+		}
+		
+		#primary_nav ul li.active a {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_right.png) no-repeat top right;
+			padding: 10px 15px 10px 10px;
+			margin-left: 6px;
+			display: block;			
+		}
+		
+	#primary_nav ul li a {
+		color: #000;
+		text-decoration: none;
+	}
+		
+#user_navigation {
+	background: #e1dede;
+	font-size: 0.9em;
+	border-width: 0 2px 2px 2px;
+	border-style: solid;
+	border-color: #e1dede;
+	border-radius: 0 0 6px 6px;
+	-moz-border-radius: 0 0 6px 6px;
+	-webkit-border-bottom-left-radius: 6px;
+	-webkit-border-bottom-right-radius: 6px;
+	position: absolute;
+	width: 284px;
+	top: 7px;
+	right: 10px;
+	float: right;
+	z-index: 9999;
+}
+
+	#user_navigation .photo {
+		border: 1px solid #1d3652;
+		margin: 6px 10px 6px 6px;
+		float: left;
+	}
+	
+	#user_info {
+		margin-left: 60px;
+		margin-right: 15px;
+	}
+	
+	/* Sign in services icons (Facebook, twitter, etc) */
+	.services img { margin-top: -2px }
+	
+	#user_navigation p {
+		color: #d9e3ed;
+		margin-top: 6px;
+		white-space: nowrap;
+	}
+	
+		#user_navigation p a {
+			color: #a1bad3;
+		}
+		
+	#user_navigation #new_msg_count {
+		background-color: #adaaaa;
+		font-weight: bold;
+		font-size: 0.9em;
+		padding: 3px 7px;
+		top: 0px;
+		left: 45px;
+		position: absolute;
+	}
+		
+		#user_navigation ul {
+			font-size: 0.88em;
+			margin-top: 4px;
+		}
+			#user_navigation ul a {
+				color: #000;
+			}
+			
+			#user_navigation ul#user_other {	
+				margin-left: 0px;
+				top: 35px;
+				position: absolute;
+			}
+			
+			#user_navigation ul#user_other li {
+				float: left;
+				padding: 0 0 0 8px;
+			}
+
+	#user_navigation ul#user_link_menucontent {
+		background: #e1dede;
+		border: 1px solid #1d3652;
+		margin-top: 0px;
+		width: 170px;		
+		float: right;
+		z-index: 10000;
+		-webkit-box-shadow: rgba(0, 0, 0, 0.58) 0px 12px 25px;
+		box-shadow: rgba(0, 0, 0, 0.58) 0px 12px 25px;
+	}
+
+		#user_navigation ul#user_link_menucontent li {
+			padding: 1px;
+			float: none;
+		}
+
+		#user_navigation ul#user_link_menucontent a {
+			color: #000;
+			text-decoration: none;
+			padding: 5px 5px 5px 15px;
+			display: block;
+		}
+
+			#user_navigation ul#user_link_menucontent a:hover {
+				background: #e1dede;
+			}
+			
+	#user_navigation #user_link {
+		background: #ffad00 /*#CD6600*/;
+		border: 1px solid #1d3652;
+		padding: 3px 26px 3px 8px;
+		margin: 6px 5px 0px 8px;
+		min-width: 110px;
+		outline: 0px;
+		position: absolute;
+		display: inline-block;
+		overflow: hidden;
+		right: 66px;
+		height: 15px;
+	}
+	
+		#user_navigation #user_link img {
+			right: 5px;
+			top: 8px;
+			position: absolute;
+		}
+		
+		#user_navigation #user_link span {
+			display: inline-block;
+			overflow: hidden;
+			max-width:110px;
+		}
+	
+	#user_navigation.logged_in {
+		height: 63px;
+	}
+	
+	#user_navigation.not_logged_in {
+		font-size: 1em;
+		padding: 5px 15px 10px;
+	}
+
+		#user_navigation.not_logged_in .links {
+			margin: 8px 8px 0;
+			font-size: 11px;
+			display: block;
+			color: #d5dde5;
+		}
+			
+			#user_navigation.not_logged_in .links a {
+				font-weight: bold;
+			}
+			
+			#user_navigation.not_logged_in #register_link {
+				border-bottom: 1px dotted;
+			}
+			
+		#user_navigation.not_logged_in #sign_in {
+			background: #adaaaa;
+			padding: 8px;
+			display: block;
+			min-width: 250px;
+			margin: 0;
+			padding-right: 8px;
+		}
+		
+			#user_navigation.not_logged_in #sign_in:hover {
+				text-decoration: underline;
+			}
+		
+		/* Notifications */
+		#user_navigation #user_notifications_link {
+			background: #ffad00;
+			border: 1px solid #1d3652;
+			padding: 3px 17px 3px 5px;
+			margin: 6px 0 0px 0px;
+			min-width: 30px;
+			outline: 0px;
+			position: relative;
+			display: inline-block;
+			overflow: hidden;
+			float: right;
+			white-space: nowrap;
+			text-decoration: none;
+			height: 15px;
+		}
+					
+			#user_navigation #user_notifications_link img#notify-down-arrow {
+				right: 5px;
+				top: 8px;
+				position: absolute;
+			}
+
+			#user_navigation #user_notifications_link small {
+				position: relative;
+				background-color: #ffad00;
+				color: #000;
+				font-weight: bold;
+				top: 0px;
+				right: 0px;
+				padding: 1px 4px;
+				border-radius: 4px;
+				-moz-border-radius: 4px;
+				-webkit-border-radius: 4px;
+			}
+			
+			#user_navigation #user_notifications.no-new small {
+				background-color: transparent;
+				color: #000;
+			}
+			
+			#user_navigation #user_notifications.no-new small:hover {
+				background-color: #ffad00;
+				color: #000;
+			}
+			
+			#user_notifications_link_menucontent {
+				border: 1px solid #1d3652;
+				margin-top: 3px;
+				min-width: 325px;		
+				float: right;
+				z-index: 10000;
+				font-size: 0.85em;
+			}
+			
+			#user_notifications_link_menucontent li {
+				padding: 5px 10px 5px 8px;
+				float: none;
+				clear: both;
+				/*border-top: thin solid #000;*/
+			}
+			
+			#user_notifications_link_menucontent li a {
+				/*text-decoration: none;*/
+			}
+			
+				#user_notifications_link_menucontent li.view-all {
+					text-align: center;
+					background-color: #adaaaa;
+					font-weight: bold;
+				}
+				
+				#user_notifications_link_menucontent li.no-notifications {
+					text-align: center;
+					font-style: italic;
+				}
+
+			#user_notifications_link_menucontent img {
+				float: left;
+				margin: 5px 7px 0 0;
+			}
+	
+				#user_notifications_link_menucontent li.notify:hover {
+					background: #e1dede;
+				}
+				
+				#user_notifications_link_menucontent li p {
+					display: inline;
+					margin-left: 0px;
+				}
+				
+				#user_notifications_link_menucontent li span.desc {
+					font-size: 0.8em;
+					padding-top: 2px;
+				}
+				
+			#user_notifications_link_menucontent .unread,
+			#user_notifications_link_menucontent .unread a {
+				font-weight: bold;
+			}
+		/* End notifications */
+		
+#search {
+	color: #556b85;
+	font-size: 0.85em;
+	margin: 5px 4px auto auto;	
+	position: relative;
+	right: 0px;
+	float: right;
+	z-index: 5000;
+	min-width: 260px;
+}
+
+	#search .submit_input {
+		background: #e1dede url(http://www.worldfamilyarcade.com/public/style_images/MensClub/search_icon.png) no-repeat 50%;
+		text-indent: -3000em;
+		width: 25px;
+		height: 21px;
+		border: 1px solid #1a2735;
+		padding: 0;
+		float: left;
+	}
+
+	#search input#main_search {
+		padding: 0;
+		border: 0;
+		width: 165px;
+		font-size: 11px;
+		background-color: #fff;
+	}
+	
+		#search input#main_search.inactive {
+			color: #a9a9a9;
+			font-style: italic;
+		}
+	
+	#search_wrap {
+		background: #fff;
+		border: 1px solid #1a2735;
+		padding: 3px;
+		float: left;
+		white-space: nowrap;
+	}
+	
+		#search .choice {
+			background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/search_expand.png) no-repeat right;
+			border-left: 1px solid #afafaf;
+			padding: 0 9px 0 7px;
+			color: #888888;
+			min-width: 60px;
+			height: 11px;
+			display: inline-block;
+		}
+		
+		#search_options_menucontent {
+			background: #e1dede/*#fff*/;
+			font-size: 13px;
+			border: 1px solid #3c3c3c;
+			margin-top: 4px;
+			min-width: 150px;
+			display: inline-block;
+			z-index: 1000;
+		}
+		
+			#search_options_menucontent li {
+				color: #3c3c3c !important;
+				margin: 0 !important;
+				padding: 9px 5px 9px 10px !important;
+			}
+				
+				#search_options_menucontent li.special {
+					background: #e4ebf2;
+				}
+				
+				#search_options_menucontent li.special + li.app,
+				#search_options_menucontent li.title + li.special {
+					border-top: 1px solid #cbcbcb;
+				}
+			
+				#search_options_menucontent li input {
+					margin-right: 5px;
+				}
+		
+	#adv_search {
+		width: 25px;
+		height: 20px;
+		margin: 1px;
+		background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/advanced_search.png) no-repeat 50%;
+		text-indent: -3000em;
+		float: left;
+		display: inline-block;
+	}
+	
+		#adv_search:hover {
+			/*background-color: #2b4f74;*/
+		}
+		
+#secondary_nav {
+	color: #878787;
+	font-size: 0.9em;
+	padding: 12px 15px 12px 25px;
+	clear: both;
+}
+
+	#secondary_nav li {
+		padding-right: 7px;
+		float: left;
+	}
+
+		#secondary_nav #section_links li {
+			padding: 0 5px;
+		}
+
+	#secondary_nav a {
+		color: #393939;
+		text-decoration: none;
+	}
+
+#rss_menu {
+	background-color: #ffdfbe;
+	border: 1px solid #ff7600;
+	padding: 1px;
+	width: 200px;
+	display: block;	
+	z-index: 500;
+}
+
+	#secondary_nav #section_links #rss_menu li {
+		padding: 0;
+		display: block;
+		float: none;
+	}
+
+	#rss_menu a {
+		display: block;
+		padding: 3px;
+		color: #ff7600;
+	}
+
+		#rss_menu a:hover {
+			background-color: #ff7600;
+			color: #fff;
+		}
+		
+#pm_notification {
+	background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/trans_bg.png);
+	color: #515151;
+	padding: 0;
+	margin: 15px 20% 0;
+	width: 60%;
+	position: fixed;
+	z-index: 2000;
+}
+
+	#pm_notification #pm_wrap {
+		background: #f3f3f3;
+		padding: 0px 0 0px 0;
+		margin: 10px;
+	}
+
+	#pm_notification h2 {
+		font-size: 1.1em;
+		font-weight: bold;
+		clear: none;
+		padding-left: 18px;
+		margin: -8px 0 0 10px;
+		color: #1c2837;
+	}
+	
+		#pm_notification.open h2 {
+			background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/folder_open.png ) no-repeat 2px 2px;
+		}
+		#pm_notification.closed h2 {
+			background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/folder_closed.png ) no-repeat 2px 2px;
+		}
+		
+	#pm_notification p.excerpt { 
+		margin: 15px 20px 0;
+		line-height: 150%;
+		overflow: auto;
+		max-height: 400px;
+	}
+	
+	#pm_notification p.desc {
+		margin: 0px 15px 0;
+		float: right;
+	}
+	
+	body#ipboard_body #pm_notification p.submit {	
+		margin: 15px 0 0;
+		padding-left: 15px;
+		text-align: left;
+	}
+	
+	#pm_notification a.configure {
+		font-size: 0.9em;
+		float: right;
+		margin-right: 15px;
+	}
+	
+	#pm_notification .ok_thanks {
+		text-align: center;
+		padding: 6px;
+		clear: both;
+	}
+	
+	#pm_notification h3 {
+		background-color: #dae4ed;
+		font-size: 1.2em;
+		padding: 6px;
+		margin-bottom: 2px;
+	}
+	
+	#pm_notification h3 a {
+		text-decoration: underline;
+	}
+	
+	#pm_notification h3 img {
+		margin-right: 6px;
+	}
+	
+
+
+/************************************************************************/
+/* FOOTER */
+#board_footer {
+	color: #606060;
+	font-size: 0.85em;
+	border-top: 1px solid #dedede;
+	padding: 8px 8px 15px 8px;
+	margin: 10px 15px 20px;	
+	top: 20px;
+	clear: both;
+}
+
+	#board_footer ul#utility_links li {
+		float: left;
+		padding-right: 8px;
+	}
+
+	#board_footer p {
+		text-align: right;
+	}
+
+	#board_footer a {
+		color: #606060;
+	}
+	
+#footer_utilities {
+	background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png) repeat-x 50%;
+	color: #e1dede;
+	font-size: 0.8em;
+	padding: 4px 15px;
+	margin: 25px 15px 0 15px;
+}
+
+	#footer_utilities form {
+		margin: 7px 5px 0 5px;
+	}
+
+	#footer_utilities ul {
+		padding: 2px 0;
+		margin: 8px 0 0 0;
+	}
+		#footer_utilities ul li:first-child {
+			color: #d5dde5;
+		}
+
+		#footer_utilities li {
+			float: right;
+			padding: 0 8px 4px 8px;
+		}
+
+/************************************************************************/
+/* GENERAL CONTENT */
+#content {
+	padding: 20px 15px 0px 15px;
+	clear: both;
+}
+
+#ajax_loading {
+	background-color: #6f8f52;
+	color: #fff;
+	text-align: center;
+	padding: 5px;
+	width: 8%;
+	top: 0px;
+	left: 46%;
+	border-radius: 0 0 5px 5px;
+	-moz-border-radius: 0 0 5px 5px;
+	-webkit-border-bottom-left-radius: 5px;
+	-webkit-border-bottom-right-radius: 5px;
+	z-index: 10000;
+	position: fixed;
+}
+
+#ipboard_body.redirector {
+	width: 500px;
+	margin: 150px auto 0 auto;
+	background-color: #e1dede;
+}
+	
+.topic_options, .generic_bar, .tab_filters {
+	color: #000;
+	font-size: 0.85em;
+	font-weight: bold;
+	height: 33px;
+}
+	.generic_bar, .tab_filters {
+		background: #b6c7db;
+	}
+	
+	.generic_bar {
+		display: none;
+	}
+	
+	.tab_filters {
+		background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_right.png) repeat-x top; /* th_bg.png */
+		color: #000;
+	}
+	
+	.topic_options {
+		background: #d5dee5;
+	}
+	
+	.topic_options li {
+		padding: 10px;
+		float: right;
+	}
+	
+	.topic_options a {
+		text-decoration: none;
+	}
+	
+.general_box h3 {
+	font-size: 1em;
+	border: 0;
+	padding: 5px;
+	margin: -10px -10px 5px -10px;
+}
+
+#index_stats .general_box {
+	margin-bottom: 10px;
+	overflow: hidden;
+	padding: 0px;
+}
+
+	#index_stats .general_box h3 {
+		margin:0px;
+		padding: 5px;
+	}
+	
+	#index_stats.portal .general_box div.inner_portal_box {
+		padding: 5px;
+	}
+
+.general_box.alt {
+	padding: 0px;
+}
+
+.general_box.alt h3 {
+	margin: 0 0 5px 0;
+}
+
+.general_box a {
+	text-decoration: none;
+}
+
+	.general_box .block_list {
+		font-size: 0.9em;
+		padding-top: 5px;
+		margin: 0;
+	}		
+		.general_box .block_list li {
+			padding: 6px;
+			margin: 0;/* -8px;*/
+		}
+
+.progress_bar {
+	background-color: #fff;
+	border: 1px solid #d5dde5;
+}
+
+	.progress_bar span {
+		background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png) repeat-x left 50%;
+		color: #e1dede;
+		font-size: 0em;
+		font-weight: bold;
+		text-align: center;
+		text-indent: -2000em; /* Safari fix */
+		height: 10px;
+		display: block;
+		overflow: hidden;
+	}
+
+	.progress_bar.limit span {
+		background: #b82929 url(http://www.worldfamilyarcade.com/public/style_images/MensClub/progressbar_warning.png) repeat-x center;
+	}
+
+	.progress_bar span span {
+		display: none;
+	}
+
+.progress_bar.user_warn {	
+	margin: 0 auto;
+	width: 80%;
+}
+
+	.progress_bar.user_warn span {
+		height: 6px;
+	}
+
+.progress_bar.topic_poll {
+	border: 1px solid #d5dde5;
+	margin-top: 2px;
+	width: 40%;
+}
+
+img.resized {
+	display: block;
+}
+
+.resized_img img {
+	border-style: solid;
+	border-color: #777;
+	border-width: 3px 3px 6px 3px;
+	margin-bottom: 5px;
+}
+
+.resized_img span {
+	background: #777;
+	color: #fff;
+	padding: 4px 8px;
+	font-size: 11px;
+}
+
+.resized_img {
+	clear: right;
+}
+
+li.rating a {
+	outline: 0;
+}
+
+.antispam_img {
+	margin-left: 215px;
+	margin-bottom: 3px;
+}
+
+.tagList {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+	.tagList li { display: inline; }
+	li.level1 	{ font-size: 12px; }
+	li.level2	{ font-size: 14px; }
+	li.level3	{ font-size: 16px; }
+	li.level4 	{ font-size: 18px; }
+	li.level5	{ font-size: 20px; }
+	li.level6 	{ font-size: 22px; }
+	
+span.error {
+	color: #ad2930;
+	font-weight: bold;
+	clear: both;
+}
+
+.maintitle .desc {
+	font-size: 0.7em;
+	/*color: #b6c7db;*/
+}
+
+/************************************************************************/
+/* GENERIC REPEATED STYLES */
+/* Inline lists */
+#admin_bar ul, #admin_bar li, #stat_links li, 
+.tab_filters ul, .tab_filters li,
+fieldset.with_subhead span.desc, fieldset.with_subhead label,
+.user_controls li {
+	display: inline;
+}
+
+/* Floats */
+.right { float: right; }
+.left { float: left; }
+
+/* Visibility */
+.hide { display: none; }
+
+/* Bullets */
+.bullets ul, .bullets ol,
+ul.bullets, ol.bullets {
+	list-style: disc;
+	margin-left: 30px;
+	line-height: 150%;
+	list-style-image: none;
+}
+
+/* Rounded corners */
+#user_navigation #new_msg_count, .message, .popupWrapper, .poll_question h4, .reputation,
+.rounded {
+	border-radius: 6px;
+	-moz-border-radius: 6px;
+	-webkit-border-radius: 6px;
+}
+
+/* Center */
+.short {
+	text-align: center;
+}
+
+/* Description */
+.desc, p.posted_info, .warn_panel strong {
+	font-size: 0.8em;
+	color: #000;
+}
+
+/* Cancel */
+.cancel {
+	color: #ad2930;
+	font-size: 0.9em;
+	font-weight: bold;
+}
+	
+/* Maintitle */
+body .maintitle {
+	font-size: 17px;
+	font-weight: normal;
+	border-radius: 5px 5px 0 0;
+	-moz-border-radius: 5px 5px 0 0;
+	-webkit-border-top-left-radius: 5px;
+	-webkit-border-top-right-radius: 5px;
+	padding: 8px !important;
+	margin: 0 !important;
+	overflow: hidden;
+}
+
+/* Photo */
+.photo {
+	border: 1px solid #d8d8d8;
+}
+
+/* Moderation */
+em.moderated {
+	background: transparent;
+	font-size: 0.8em;
+	font-weight: bold;
+	margin-top: 8px;
+	display: block;
+	clear: both;
+}
+
+/* Positive/Negative */
+.positive {
+	color: #6f8f52;
+}
+.negative {
+	color: #c7172b;
+}
+
+/* Clickable */
+.clickable {
+	cursor: pointer;
+}
+
+/* Clear */
+.clear {
+	clear: both;
+}
+
+	.clearfix, .stats_list {
+		overflow: auto;
+	}
+
+/* Block wrap */
+.block_wrap {
+	padding: 5px 0;
+	margin-bottom: 10px;
+}
+
+
+
+/* White links */
+#admin_bar a, #stat_links a,
+#primary_nav ul li.active, #primary_nav ul li a:hover, #primary_nav ul li.active a,
+#user_navigation.not_logged_in, #user_navigation.not_logged_in a,
+#user_navigation #user_link, #user_navigation #new_msg_count,
+#user_navigation ul, #user_navigation ul#user_link_menucontent,
+#search .submit_input, .message.user_status #update_status,
+table.ipb_table th a, .topic_buttons li a, .topic_buttons li span,
+.message.user_status #update_status, .tab_bar li.active, .tab_bar li.active a,
+.members li.positive a, .members li.negative a, #footer_utilities a, a.input_submit:hover {
+	color: #000;
+	text-decoration: none;	
+}
+
+/* Search highlighting */
+.searchlite
+{
+	background-color: yellow;
+	color: red;
+	font-size:14px;
+}
+
+/* Users posting */
+.activeuserposting {
+	font-style: italic;
+}
+	
+/************************************************************************/
+/* COLUMN WIDTHS FOR TABLES */
+.col_f_icon, .col_f_picon,
+.col_m_status, .col_r_icon {
+	width: 3%;
+}
+
+.col_c_icon
+{
+	width:53px;
+}
+
+.col_m_replies
+{
+	width: 5%;
+}
+.col_m_to, .col_m_from {
+	width:15%;
+}
+.col_f_topic, .col_m_subject {
+	width: 49%;
+}
+.col_f_views, .col_f_starter,
+.col_r_total, .col_r_comments {
+	width: 10%;
+}
+.col_f_post, .col_m_date,
+.col_r_updated, .col_r_section {
+	width: 18%;
+}
+.col_c_stats {
+	width: 15%;
+}
+.col_c_post {
+	width: 30%;
+}
+.col_c_forum {
+	width: 55%;
+}
+.col_mod, .col_f_mod, .col_r_mod {
+	width: 3%;
+}
+.col_r_title {
+	width: 26%;
+}
+
+/************************************************************************/
+/* TABLE STYLES */
+
+table.ipb_table {
+	line-height: 120%;
+	border-bottom: 4px solid #e1dede;
+	/*table-layout: fixed;*/
+}
+	
+	table.ipb_table a {
+		text-decoration: none;
+	}
+	
+		table.ipb_table a:hover,
+		body table.ipb_table th a {
+			text-decoration: underline;
+		}
+		
+	table.ipb_table caption span.desc {
+		font-size: 0.6em;
+	}
+		
+	table.ipb_table h4,
+	table.ipb_table .topic_title {
+		font-size: 1.1em;
+		font-weight: normal;
+		display: inline;
+	}
+	
+	table.ipb_table tr td {
+		/*border-bottom: 1px solid #d8e1ea;*/
+		padding: 10px 8px 8px 8px;
+		border-bottom: 3px solid #e1dede;
+		/*border-bottom: 2px solid #fff;*/
+	}
+	
+		table.ipb_table tr .stats {
+			text-align: right;
+			white-space: nowrap;
+		}
+
+		body table.ipb_table tr td p {
+			font-size: 0.9em;
+		}
+		
+	table.ipb_table th,
+	div#current_calendar ol#week_view li.month_bar {
+		font-size: 0.85em;
+		font-weight: bold;
+		padding: 6px;
+	}
+	
+	table.ipb_table ol.subforums {
+		padding-top: 6px;
+		margin-top: 5px;
+	}
+		
+		table.ipb_table ol.subforums li {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/bullet_black.png) no-repeat 3px 4px;
+			color: #1d3652;
+			font-size: 0.85em;
+			padding: 0 4px 0 15px;			
+			float: left;
+		}
+		
+		table.ipb_table ol.subforums li.newposts {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/bullet_green.png) no-repeat 0px 0px;
+			color: #1d3652;
+			font-size: 0.85em;
+			padding: 0 4px 0 16px;			
+			float: left;
+		}
+		
+	table.ipb_table tr.announcement td {
+		font-weight: bold;
+		font-size: 1.1em;
+	}
+	
+	table.ipb_table tr.subhead th {
+		font-weight: bold;
+		font-size: 1.1em;
+		padding: 8px;
+	}
+	
+	table.ipb_table ul li {
+		font-size: 0.95em;
+	}
+	
+/************************************************************************/
+/* FORM STYLES */
+
+body#ipboard_body fieldset.submit,
+body#ipboard_body p.submit {
+	padding: 15px 6px 15px 6px;
+	text-align: center;
+}
+
+body#ipboard_body fieldset.submit .left-align {
+	text-align: left;
+}
+
+.input_text {
+	background: #fff url(http://www.worldfamilyarcade.com/public/style_images/MensClub/input_text.png) repeat-x;
+	font-size: 0.9em;
+	font-family: arial, verdana, tahoma, sans-serif;
+	border: 1px solid #9f9f9f;
+	padding: 2px;
+}
+
+	.input_text.error {
+		background-color: #f3dddd;
+	}
+	.input_text.accept {
+		background-color: #f1f6ec;
+	}
+
+.input_text.email,
+.input_text.password {
+	width: 18em;
+}
+
+.input_submit {
+	font-weight: bold;
+	font-size: 0.85em;
+	text-decoration: none;
+	border-width: 1px;
+	border-style: solid;
+	padding: 3px 7px;
+	cursor: pointer;
+}
+	
+	.input_submit.alt {
+		text-decoration: none;
+	}		
+
+p.field {
+	padding: 15px;
+}
+
+li.field {
+	padding: 5px;
+	margin-left: 27px;
+}
+
+	li.field label,
+	li.field span.desc {
+		display: block;
+	}
+	
+li.field.error {
+	color: #ad2930;
+}
+
+	li.field.error label {
+		font-weight: bold;
+	}
+
+li.field.checkbox, li.field.cbox {
+	margin-left: 0;
+}
+
+li.field.checkbox .input_check,
+li.field.checkbox .input_radio,
+li.field.cbox .input_check,
+li.field.cbox .input_radio {
+	margin-right: 10px;
+	vertical-align: middle;
+}
+
+	li.field.checkbox label,
+	li.field.cbox label {
+		width: auto;
+		float: none;
+		display: inline;
+	}
+	
+	li.field.checkbox p,
+	li.field.cbox p {
+		position: relative;
+		left: 245px;
+		display: block;
+	}
+
+	li.field.checkbox span.desc,
+	li.field.cbox span.desc {
+		padding-left: 27px;
+		margin-left: auto;
+		display: block;
+	}
+	
+/************************************************************************/
+/* MESSAGE STYLES */
+
+.message {
+	background: #c9c5c5 url(http://www.worldfamilyarcade.com/public/style_images/MensClub/information.png) no-repeat 8px 10px;
+	padding: 10px 10px 10px 30px;
+	border: 1px solid #b0ce94;
+	color: #3e4934;
+	line-height: 150%;
+}
+
+	.message h3 {
+		padding: 0;
+		color: #323232;
+	}
+	
+	.message.error {
+		background-color: #e1dede;
+		background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/exclamation.png);
+		border-color: #deb7b7;
+		color: #281b1b;
+		font-size: 1.1em;
+	}
+	
+	.message.error.usercp {
+		background-image: none;
+		padding: 4px;
+		float: right;
+	}
+	
+	.message.unspecific {
+		background: #adaaaa;
+		border-color: #e1dede;
+		color: #000;
+		margin: 0 0 10px 0;
+		clear: both;
+	}
+	
+	.message.user_status {
+		background: #adaaaa;
+		color: #000;
+		font-size: 1em;
+		border: 1px solid #000;
+		padding: 5px 5px 5px 15px;
+		margin-bottom: 10px;
+	}
+	
+		.message.user_status.in_profile {
+			font-size: 1.2em;
+			position: relative;
+			padding-left: 15px;
+			overflow: auto;
+		}
+		
+	.message.user_status #update_status {
+		background: #243f5c;
+		font-size: 0.8em;
+		font-weight: bold;
+		padding: 3px 8px;
+		margin-left: 10px;
+	}
+	
+	.message.user_status .cancel {
+		font-size: 0.75em;
+	}
+	
+/************************************************************************/
+/* MENU & POPUP STYLES */
+
+.ipbmenu_content, .ipb_autocomplete {
+	font-size: 0.9em;
+	min-width: 85px;
+	padding: 5px;
+	z-index: 2000;
+}
+	
+	.ipbmenu_content li, .ipb_autocomplete li {
+		padding: 5px;
+	}
+	
+	.ipbmenu_content li:last-child {
+		border-bottom: 0;
+		padding-bottom: 0px;
+	}
+	
+	.ipbmenu_content li:first-child {
+		padding-top: 0px;
+	}
+	
+	.ipbmenu_content a {
+		text-decoration: none;
+	}
+
+.popupWrapper {
+	background-color: #adaaaa;/*rgba(0,0,0,0.58);url(http://www.worldfamilyarcade.com/public/style_images/MensClub/trans_bg.png);*/
+	color: #fff;
+	-webkit-box-shadow: rgba(0, 0, 0, 0.58) 0px 12px 25px;
+	-moz-box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.58);
+	box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.58 );
+	border-radius: 6px;
+	-moz-border-radius: 6px;
+	-webkit-border-radius: 6px;
+}
+
+	.popupInner {
+		background: #c9c5c5;
+		color: #000;
+		border: 3px solid #000;
+		border-radius: 4px;
+		-moz-border-radius: 4px;
+		-webkit-border-radius: 4px;
+		margin: 8px;
+		width: 500px;
+		overflow: auto;
+	}
+	
+		.popupInner.black_mode {
+			background: #000;
+			border: 3px solid #b3bbc3; 
+			color: #eee;
+			border: 3px solid #555;
+		}
+		
+		.popupInner.warning_mode {
+			border: 3px solid #7D1B1B; 
+		}
+	
+		.popupInner h3 {
+			background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+			font-size: 1em;
+			border: 0;
+			padding-left: 24px;
+		}
+		
+			.popupInner.black_mode h3 {
+				background-color: #545C66;
+				color: #ddd;
+			}
+			
+			.popupInner.warning_mode h3 {
+				background-color: #7D1B1B;
+				padding-top: 6px;
+				padding-bottom: 6px;
+				color: #fff;
+			}
+			
+			.popupInner.warning_mode input.input_submit {
+				background-color: #7D1B1B;
+			}
+
+.popupClose {
+	position: absolute;
+	left: 12px;
+	top: 12px;
+}
+
+.popupClose.light_close_button {
+	background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/close_popup_light.png) no-repeat top left;
+	opacity: 0.8;
+	width: 13px;
+	height: 13px;
+	top: 18px;
+	left: 16px;
+}
+
+.popupClose.light_close_button img {
+	display: none;
+}
+
+.popup_footer {
+	padding: 15px;
+	position: absolute;
+	bottom: 0px;
+	right: 0px;
+}
+
+.popup_body {
+	padding: 10px;
+}
+
+.stem {
+	width: 31px;
+	height: 16px;
+	position: absolute;
+}
+
+	.stem.topleft {
+		background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/stems/topleft.png);
+	}
+	.stem.topright {
+		background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/stems/topright.png);
+	}
+	.stem.bottomleft {
+		background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/stems/bottomleft.png);
+	}
+	.stem.bottomright {
+		background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/stems/bottomright.png);
+	}
+	
+.modal {
+	background-color: #3e3e3e;
+}
+
+.userpopup {
+	padding-bottom: 25px;
+	overflow: hidden;
+	position: relative;
+	font-size: 0.9em;
+}
+
+	.userpopup .info {
+		position: relative;
+	}
+	
+	.userpopup h3 {
+		font-size: 1.2em;
+	}
+	
+	.userpopup > div {
+		padding: 8px;
+	}
+
+		.userpopup dl {
+			border-bottom: 1px solid #e1dede;
+			padding-bottom: 10px;
+			margin-bottom: 4px;
+		}
+		
+	.userpopup .photo {
+		top: 0px;
+		right: 0px;
+		position: absolute;
+	}
+	
+	.userpopup .user_controls {
+		left: 10px;
+		position: absolute;
+	}
+	
+	.userpopup .reputation {
+		right: 4px;
+		position: absolute;
+	}
+	
+.info dt {
+	float: left;
+	font-weight: bold;
+	padding: 3px 6px;
+	clear: both;
+	width: 30%;
+}
+
+.info dd {
+	padding: 3px 6px;
+	width: 60%;
+	margin-left: 35%;
+}
+
+/************************************************************************/
+/* TOPIC/POST BUTTONS STYLES */
+
+.topic_controls {
+	min-height: 30px;
+}
+
+.topic_buttons li {
+	background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_left.png) no-repeat top left;
+	padding: 0;
+	margin: 0px 10px 10px 0px;
+	float: right;
+}
+	
+	.topic_buttons li a,
+	.topic_buttons li span {
+		font-size: 0.9em;
+		display: block;
+		margin: auto 0px auto 6px;
+		outline: 0;
+	}
+	
+	.topic_buttons li span {
+		padding: 8px 12px 7px 3px;
+	}
+	
+	.topic_buttons li a {
+		background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_right.png) no-repeat top right;
+		padding: 7px 12px 6px 3px;
+	}
+	
+		.topic_buttons li a img,
+		.topic_buttons li span img {
+			margin: -1px 5px 1px 0;
+		}
+		
+		.topic_buttons li a img.arrow { margin-right: -3px; }
+	
+	.topic_buttons li:hover {
+		background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_left.png) no-repeat top left;
+	}
+		.topic_buttons li:hover a {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_right.png) no-repeat top right;
+		}	
+	.topic_buttons li.disabled {
+		background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/topic_button_left_disabled.png) no-repeat top left;
+	}
+		.topic_buttons li.disabled a {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/topic_button_right_disabled.png) no-repeat top right;
+			color: #555555;
+		}
+		.topic_buttons li.disabled span {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/topic_button_right_disabled.png) no-repeat top right;
+			color: #8f8e8e;
+		}	
+	.topic_buttons li.closed {
+		background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/topic_button_left_closed.png) no-repeat top left;
+	}
+		.topic_buttons li.closed span,
+		.topic_buttons li.closed a {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/topic_button_right_closed.png) no-repeat top right;
+		}
+	
+ul.post_controls {
+	background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png);
+	background-repeat: repeat-x;
+	background-position: 50%;
+	font-size: 0.8em;
+	text-align: right;
+	padding: 6px 10px 28px 6px;
+	clear: both;
+}
+
+		ul.post_controls li {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_left.png) no-repeat top left;
+			padding: 0;
+			margin: 0 4px;
+			float: right;
+		}
+
+			ul.post_controls li.report,
+			ul.post_controls li.top,
+			ul.post_controls.left li {
+				float: left;
+			}
+
+		ul.post_controls a {	
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/tab_right.png) no-repeat top right;
+			color: #000 /*#1d3652*/;
+			text-decoration: none;
+			padding: 6px 9px 3px 4px;
+			margin-left: 4px;
+			display: block;
+		}
+
+		ul.post_controls a img {
+			margin-top: -2px;
+		}
+
+		ul.post_controls a:hover {
+			color: #3d70a3;
+		}
+
+		/* Selected button */
+		ul.post_controls li.selected {
+			background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/post_button_left_selected.png) no-repeat top left;
+		}
+
+			ul.post_controls li.selected a {
+				background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/post_button_right_selected.png) no-repeat top right;
+				color: #fff;
+			}
+
+body .topic_buttons li a:hover,
+body ul.post_controls a:hover {
+	text-decoration: none;
+}
+
+/************************************************************************/
+/* PAGINATION STYLES */
+
+span.pagination.no_pages {
+	color: #acacac;
+	font-size: 0.9em;
+	padding: 10px;	
+	height: 15px;
+	display: block;
+}
+
+	ul.pagination.top {
+		padding: 0 0 5px 0;
+		margin-bottom: 15px;
+		height: 18px;
+	}
+
+	ul.pagination.bottom {
+		padding: 5px 0 0 0;
+		margin-top: 15px;
+		height: 18px;
+	}
+
+ul.pagination a,
+ul.pagination li.active, 
+ul.pagination li.pagejump,
+ul.pagination li.total {
+	text-decoration: none;
+	padding: 1px 4px;
+	display: block;
+}
+
+ul.pagination li.pagejump img {
+	margin-top: -4px;
+}
+
+ul.pagination li {
+	background: #fff;
+	font-size: 0.9em;
+	border: 1px solid #cfcfcf;	
+	margin: 0 1px 0 1px;
+	float: left;
+}
+
+	ul.pagination li.total,
+	ul.pagination li.active {
+		background: none;
+		border: 0;
+		margin-left: 0px;
+	}
+
+	ul.pagination li.active {
+		color: #e1dede;
+		font-size: 1em;
+		font-weight: bold;
+	}
+
+ul.mini_pagination {
+	font-size: 0.75em;
+	display: inline;
+	margin-left: 7px;
+}
+
+	ul.mini_pagination li a {
+		border: 1px solid #d3d3d3;
+		padding: 1px 3px;
+	}
+
+	ul.mini_pagination li {
+		display: inline;
+		margin: 0px 2px;
+	}
+
+/************************************************************************/
+/* MODERATION & FILTER STYLES */
+
+.moderation_bar {
+	text-align: right;
+	padding: 6px 35px 6px 10px;
+	margin: 10px 0 0 0;
+}
+
+	.moderation_bar.with_action {
+		background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/topic_mod_arrow.png);
+		background-repeat: no-repeat;
+		background-position: right center;
+	}
+	
+#topic_mod_2 {
+	border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
+	-moz-border-radius-topleft: 0px;
+	-moz-border-radius-topright: 0px;
+	-webkit-border-top-left-radius: 0px;
+	-webkit-border-top-right-radius: 0px;
+	padding-top: 10px;
+	margin-top: -10px;
+}
+
+#topic_mod p {
+	padding: 7px;
+	font-size: 0.9em;
+}
+
+#topic_mod #forum_mod_options_menucontent {
+	text-align: left;
+}
+
+.filter_bar {
+	font-size: 0.8em;
+	text-align: center;
+	margin: 6px 0 0 0;
+	padding: 6px;
+}
+
+	.filter_bar select {
+		margin-right: 10px;
+	}
+	
+	.filter_bar span.clickable {
+		display: block;
+	}
+	
+/************************************************************************/
+/* TAB BAR STYLES */
+
+.tab_bar {
+	font-size: 0.9em;
+	border-radius: 6px 6px 0 0;
+	-moz-border-radius: 6px 6px 0 0;
+	-webkit-border-top-left-radius: 6px;
+	-webkit-border-top-right-radius: 6px;
+	padding: 7px 15px 25px 15px;
+}
+
+	.tab_bar.no_title {
+		background: #e1dede;
+		background-repeat: repeat-x;
+		background-position: bottom;
+		padding: 7px 15px 33px 15px;
+	}
+		
+		.tab_bar.no_title.mini {
+			background: #adaaaa;
+			padding: 7px 15px 25px 15px;
+		}
+		
+	.tab_bar li {
+		float: left;
+		padding: 2px 10px;
+	}
+
+		.tab_bar li a {
+			color: #4a6784;
+			text-decoration: none;
+		}
+		
+		.tab_bar li.active {
+			font-weight: bold;
+			font-size: 1.1em;
+			border-radius: 4px 4px 0 0;
+			-moz-border-radius: 4px 4px 0 0;
+			-webkit-border-top-left-radius: 4px;
+			-webkit-border-top-right-radius: 4px;
+			padding: 7px 10px;
+			margin: -2px 10px 0 10px;
+		}
+		
+.tab_filters {
+	padding: 0 10px;
+}
+
+	.tab_filters ul {
+		padding-top: 10px;
+	}
+
+	.tab_filters a {
+		color: #000;
+		text-decoration: none;
+		font-weight: normal;
+	}
+
+	.tab_filters li {
+		color: #000;
+		padding: 0 4px;
+	}
+
+		.tab_filters li.active,
+		.tab_filters li.active a {
+			font-weight: bold;
+			color: #000;
+		}
+		
+/************************************************************************/
+/* AUTHOR INFO (& RELATED) STYLES */
+
+.author_info {
+	text-align: left;	
+	font-size: 0.9em;
+	border-right: 1px solid #e4ebf3;
+	margin: 15px -5px 10px 0px;
+	width: 225px;
+	float: left;
+}
+
+	.author_info.no_rep {
+		margin-bottom: 15px;
+	}
+	
+	.author_info li.avatar, .author_info li.group_icon, .author_info li.title {
+		text-align: center;
+	}
+	
+	.author_info ul.user_fields li {
+		clear: both;
+		font-size: 0.9em;
+		color: #718a96;
+		padding-bottom: 2px;
+		overflow: hidden;
+	}
+	
+	.author_info ul.user_fields {
+		clear: both;
+	}
+	
+	.author_info ul.user_fields li span.ft,
+	.author_info ul.user_fields li span.fc {
+		display: block;
+		float: left;
+	}
+	
+	.author_info ul.user_fields li span.ft {
+		width: 38%;
+		text-align: right;
+		font-weight: bold;
+		padding: 0 0 0 8px;
+	}
+	
+	.author_info ul.user_fields li span.fc {
+		padding: 0 8px 0 8px;
+		max-width: 50%;
+		word-wrap: break-word;
+	}
+	
+	/*.author_info dl {
+		font-size: 0.9em;
+		margin: 8px 8px 15px 8px;
+	}
+	
+	.author_info dt,
+	.author_info dd {
+		display: inline-block;
+		color: #718a96;
+		vertical-align: top;
+	}
+	
+	.author_info dt {
+		font-weight: bold;	
+		text-align: right;
+		clear: both;
+	}
+	
+	.author_info dd {
+		text-align: left;
+		background: red;
+	}*/
+	
+	.author_info .title {
+		margin-top: 4px;
+	}	
+	
+.user_controls {
+	text-align: center;
+	margin: 6px 0;
+}
+
+	.user_controls li {
+		margin: 0 2px;
+		display: inline;
+	}
+		
+		.user_controls li a {
+			display: inline-block;
+			/*background-color: #e1dede;*/
+			border-radius: 4px;
+			-moz-border-radius: 4px;
+			-webkit-border-radius: 4px;
+			padding: 3px;
+			color: #1d3652;
+		}
+	
+.warn_panel {
+	text-align: left;
+	padding: 6px;
+	margin: 0 10px;
+}
+	.warn_panel .warn_link {
+		padding-left: 10%;
+		text-decoration: none;
+	}
+
+	.warn_panel .warn_edit {
+		float: right;
+	}
+
+	.warn_panel .warn_edit.up {
+		margin-right: 10%;
+	}
+	
+.rating_mode.user_warn {
+	margin: 0 auto;
+	width: 80%;
+	font-size: 0.9em;
+}
+
+	.rating_mode .warn_edit.down {
+		float: none;
+		margin-right: 3px;
+	}
+	
+	.rating_mode .warn_edit.up {
+		float: none;
+		margin-left: 2px;
+	}
+
+	
+/************************************************************************/
+/* BOARD INDEX STYLES */
+
+a.toggle {	
+	background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/cat_minimize.png) no-repeat;
+	text-indent: -3000em;
+	padding-bottom: 2px;
+	width: 25px;
+	height: 100%;
+	display: block;
+	outline: 0;
+}
+
+#latest_news {
+	color: #1d3652;
+	font-size: 0.9em;
+	border: 1px solid #d5dde5;
+	padding: 10px;
+	margin: 0 4px 6px;
+}
+
+	#latest_news a {
+		text-decoration: none;
+	}
+
+div#categories {
+	width: 76%;
+	overflow: hidden;
+}
+
+	div#categories.no_sidebar {
+		width: 100%;
+		float: none;
+	}
+
+#index_stats {
+	padding-bottom: 25px;
+	margin-bottom: 20px;
+	margin-top: 0px;
+	width: 22%;
+}
+
+.sidebar_toggle {
+	text-align: right;	
+	padding: 4px 3px;
+	height: 18px;
+	width: 10px;
+	right: 4px;
+	position: left;
+	outline: 0;
+}
+
+	#open_sidebar.sidebar_toggle {
+		right: 0;
+		border-top-right-radius: 0;
+		border-bottom-right-radius: 0;
+		-moz-border-radius-top-right: 0;
+		-moz-border-radius-bottom-right: 0;
+		-webkit-border-top-right-radius: 0;
+		-webkit-border-bottom-right-radius: 0;
+	}
+	
+	#open_sidebar, #close_sidebar {
+		outline: none;
+	}
+
+.category_block h3.collapsed {
+	border-bottom: 8px solid #e1dede;
+}
+
+	.category_block h3.collapsed a.toggle {
+		background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/cat_maximize.png);
+		/*padding-bottom: 6px;*/
+	}
+
+
+.index_stats_collapse
+{
+	text-indent: -3000em;
+	padding-bottom: 2px;
+	width: 15px;
+	height: 15px;
+	display: block;
+	float: right;
+	outline: 0;
+}
+
+.index_stats_collapse.open
+{
+	background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/cat_minimize.png);
+	opacity:0.6;
+}
+
+.index_stats_collapse.close
+{
+	background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/cat_maximize.png);
+	opacity:0.6;
+}
+
+.statistics {	
+	padding: 15px;
+	margin: 10px 0px 0 0px;
+	min-height: 160px;
+}
+
+	.statistics h2 {
+		font-size: 1.1em;
+		font-weight: bold;
+	}
+		
+		.statistics h2 span {
+			font-size: 0.8em;
+			font-weight: normal;
+			color: #425365;
+		}
+		
+	.statistics #active_users, .statistics #forum_active_users {
+		border-top: 0;
+		padding-top: 0;
+	}
+	
+	body #topic_stats.statistics {
+		min-height: 50px;
+	}
+
+body .stats_list {
+	border-top: 1px solid #e4ebf2;
+	margin-bottom: 10px;
+	padding: 10px 5px 0 0;
+	float: left;
+	width: 60%;
+	line-height: 140%;
+	overflow: hidden;
+}
+
+	.stats_list li,
+	.active_users li {
+		float: left;
+		font-size: 0.9em;
+		padding: 0 5px 0 0;
+		margin-top: 4px;
+	}
+	
+	.stats_list ul, .stats_list p {
+		margin-left: 15px;
+	}
+	
+	.stats_list span.desc {
+		font-weight: normal;
+	}
+	
+.active_users span.name {
+	font-size: 0.9em;
+	padding: 0 5px 0 0;
+	margin-top: 4px;
+}
+
+.active_users p {
+	margin-left: 15px;
+}
+
+#stats {
+	border-left: 1px solid #e4ebf2;
+	padding-left: 20px;
+	width: 33%;
+	float: right;
+}
+	#stats dl {
+		margin-left: 10px;
+	}
+	
+	#stats dt,
+	#stats dd {
+		border-top: 1px solid #dedede;
+		font-size: 0.85em;
+		padding: 6px 2px;
+		float: left;
+		width: 45%;
+	}
+	
+	#stats dt {
+		font-weight: bold;
+		clear: both;
+	}
+	
+	#stats .extra {
+		color: #a2a2a2;
+		font-size: 0.9em;
+	}
+	
+#stat_links {	
+	color: #69727b;
+	font-size: 0.85em;
+	text-align: center !important;
+	margin-top: 25px;
+}
+
+	#stat_links li {
+		padding: 2px 6px;
+	}
+
+.friend_list ul li,
+#top_posters li {
+	text-align: center;
+	padding: 8px 0 0 0;
+	margin: 5px 0 0 0;
+	min-width: 80px;
+	height: 70px;
+	float: left;
+}
+
+	.friend_list ul li span.name,
+	#top_posters li span.name {
+		font-size: 0.8em;
+	}
+	
+#hook_watched_items ul li {
+	padding: 8px;
+}
+
+	body#ipboard_body #hook_watched_items fieldset.submit {
+		padding: 8px;
+	}
+
+/************************************************************************/
+/* FORUM VIEW (& RELATED) STYLES */
+
+.topic_preview,
+ul.topic_moderation {
+	margin-top: -2px;
+	z-index: 300;
+}
+	ul.topic_moderation li {
+		float: left;
+	}
+	
+	.topic_preview a,
+	ul.topic_moderation li a {
+		padding: 0 3px;
+		display: block;
+		float: left;
+	}
+
+span.mini_rate {
+	margin-right: 12px;
+	display: inline-block;
+}
+
+img.mini_rate {
+	margin-right: -5px;
+}
+
+.topic_prefix {
+	font-size: 0.8em;
+	font-weight: bold;
+	border-radius: 3px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	padding: 0px 4px;	
+	float: left;
+	display: block;
+}
+
+#forum_legend {
+	width: 39%;
+}
+
+	#forum_legend dl {
+		font-size: 0.9em;
+		margin-top: 15px;
+	}
+
+		#forum_legend dt,
+		#forum_legend dd {
+			font-size: 0.9em;
+			border-top: 1px solid #dedede;
+			padding: 6px 2px;
+			height: 20px;
+			float: left;
+		}
+
+		#forum_legend dt {
+			text-align: center;
+			width: 9%;
+		}
+
+		#forum_legend dd {
+			width: 38%;
+			max-width: 200px;
+		}
+
+.message.forum_rules {
+	margin-bottom: 20px;
+}
+
+.rules {
+	line-height: 150%;
+}
+
+#forum_table .maintitle .main_forum_title {
+	float: left;
+}
+
+#forum_table .maintitle .desc {
+	float: right;
+}
+
+	#forum_table .maintitle .desc a {
+		color: #e1dede;
+	}
+
+#filter_form input.input_submit {
+	margin-left: 4px;
+}
+
+.maintitle .desclinks {
+	color: #000;
+	font-size: 0.6em;
+	padding-top: 4px;
+}
+
+.maintitle .desclinks a {
+	text-decoration: none;
+}
+
+/************************************************************************/
+/* TOPIC VIEW (& RELATED) STYLES */
+
+ul.topic_jump {
+	font-size: 0.8em;
+	padding-top: 4px;
+	margin: 0px auto 15px auto;
+}
+
+ul.topic_jump li {
+	padding: 1px 7px;
+	float: left;
+}
+	ul.topic_jump li a {
+		text-decoration: none;
+	}
+
+	ul.topic_jump li.previous {
+		border-right: 1px solid #8f8f8f;
+	}
+
+	ul.topic_jump li.next {
+		border-left: 1px solid #8f8f8f;
+	}
+	
+/*#ipboard_body .post_block h3,*/
+.poll h3 {
+	background: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/gradient_bg.png) repeat-x 50%;
+}
+
+body .ip {
+	color: #475769;
+	font-style: italic;
+	font-weight: normal;
+	font-size: 11px;
+	padding-top: 4px;
+	margin-right: 10px;
+	margin-left: 15px;
+}
+
+span.post_id {
+	font-size: 11px;	
+	font-weight: normal;
+	padding-top: 4px;
+	display: block;
+	float: right;
+}
+
+input.post_mod {
+	float: right;
+	margin: 0px 6px 0 15px;
+}
+
+.signature {
+	color: #8e8e8e;
+	font-size: 11px;
+	border-top: 1px solid #d5dde5;
+	padding: 8px;
+	margin: 10px 10px 0 6px;
+}
+
+	.signature a {
+		text-decoration: underline;
+	}
+
+.post_block {
+	margin: 0 0 1px 0;
+	position: relative;
+}
+
+	.post_block.no_sidebar {
+		background-image: none;
+	}
+	
+	.post_block h3 {
+		padding: 8px;
+	}
+	
+	.post_block address {
+		font-weight: bold;
+	}
+	
+	.post_wrap {
+		top: 0px;
+	}
+	
+	.post_block.topic_summary h3 {
+		padding: 4px;
+	}
+	
+	.post_block.topic_summary .posted_info {
+		margin-left: 10px;
+	}
+	
+	.post_block.topic_summary .post_body .post {
+		padding: 3px 10px 15px;
+		margin-top: -15px;
+	}
+	
+	.post_block.with_rep .post_body {
+		margin-bottom: 25px;
+	}
+	
+	
+.post_body {
+	margin-left: 235px;
+	line-height: 100%;
+}
+
+	.post_block.no_sidebar .post_body {
+		margin-left: 0px;
+	}
+	
+	.post_body .post {
+		margin-top: 3px;
+		padding: 10px;
+		line-height: 150%;
+	}
+	
+.post_ignore {	
+	background: #fafbfc;
+	color: #777;
+	font-size: 0.9em;
+	padding: 15px;	
+}
+
+	.post_ignore .reputation {
+		text-align: center;
+		padding: 2px 6px;
+		float: none;
+		display: inline;
+	}
+
+.rep_bar {
+	/*background: #e4ebf2;*/
+	font-size: 0.8em;
+	border-top-left-radius: 5px;
+	-moz-border-radius-topleft: 5px;
+	-webkit-border-top-left-radius: 5px;
+	padding: 0 10px;
+	right: 0;
+	bottom: 32px;
+	position: absolute;
+}
+	
+/*	.post_block.rep_highlight .rep_bar {
+		max-width: 140px;
+	}*/
+
+	.rep_bar ul {
+		margin-top: 8px;
+		float: left;
+	}
+	
+		.rep_bar ul li {
+			float: left;
+		}
+		
+p.rep_highlight {
+	float: right;
+	display: inline-block;
+	margin: 5px 10px 10px 10px;
+	background: #D5DEE5;
+	color: #1d3652;
+	padding: 5px;
+	border-radius: 5px;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	font-size: 0.8em;
+	font-weight: bold;
+	text-align: center;
+}
+
+	p.rep_highlight img {
+		margin-bottom: 4px;
+	}
+	
+p.posted_info {
+	padding: 10px 5px 7px 7px;
+	margin-left: -3px;
+	margin-bottom: -10px;
+}
+
+	p.posted_info strong.event {
+		color: #1c2837;
+		font-size: 1.2em;
+	}
+
+p.edit {
+	background-color: #f3f3f3;
+	color: #515151;
+	font-size: 0.9em;
+	line-height: 120%;
+	padding: 10px;
+	margin-top: 10px;
+}
+
+div.threaded_view ul ul {
+	margin-left: -25px;
+}
+
+div.threaded_view ul li {
+	padding: 0px 0 0px 25px;
+}
+
+	div.threaded_view {
+		line-height: 140%;
+		padding: 5px 0 15px 0;
+	}
+	
+	div.threaded_view .post_title {
+		font-style: italic;
+	}
+
+.topic_share {
+	font-size: 0.9em;
+	padding: 3px;
+	margin-top: 4px;
+}
+
+	.topic_share li {
+		float: left;
+		margin: 0 5px;
+	}
+
+.poll {
+	border-bottom: 7px solid #e1dede;
+	margin-bottom: 5px;
+}
+
+.poll fieldset {
+	padding: 9px;
+}
+
+.poll_question {
+	padding: 10px;
+	margin: 10px 10px 10px 20px;
+}
+
+	.poll_question h4 {
+		background-color: #e4ebf2;
+		margin: 0 -7px;
+		padding: 5px;
+	}
+
+	.poll_question ol {
+		padding: 8px;
+		background-color: #fafbfc;
+	}
+	
+	.poll_question li {
+		font-size: 0.9em;
+		margin: 6px 0;
+	}
+	
+	.poll_question .votes {
+		margin-left: 5px;
+	}
+	
+.snapback { 
+	margin-right: 5px;
+	padding: 1px 0 1px 1px;
+}
+
+.topic .main_topic_title {
+	float: left;
+}
+
+.maintitle .rating {
+	font-size: 11px;
+	margin: 4px 0 0 15px;
+	float: right;
+}
+
+	.maintitle .rating img {
+		margin-top: -2px;
+	}
+	
+/************************************************************************/
+/* POSTING FORM (& RELATED) STYLES */
+
+div.post_form label {
+	text-align: right;
+	padding-right: 15px;
+	width: 275px;
+	float: left;
+	clear: both;
+}
+
+	div.post_form span.desc,
+	fieldset#poll_wrap span.desc {
+		margin-left: 290px;
+		display: block;
+		clear: both;
+	}
+
+	div.post_form .checkbox input.input_check,
+	#mod_form .checkbox input.input_check {
+		margin-left: 315px;
+	}
+	
+	div.post_form .antispam_img {
+		margin-left: 290px;
+	}
+	
+	div.post_form .captcha .input_text {
+		float: left;
+	}
+	
+	div.post_form fieldset {
+		padding-bottom: 15px;
+	}
+
+	div.post_form h3 {
+		margin-bottom: 10px;
+	}
+	
+fieldset.with_subhead {
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+
+	fieldset.with_subhead h4 {
+		text-align: right;	
+		margin-top: 6px;
+		width: 300px;
+		float: left;
+	}
+
+	fieldset.with_subhead ul {
+		border-bottom: 1px solid #e1dede;
+		padding-bottom: 6px;
+		margin: 0 15px 6px 320px;
+	}
+
+	fieldset.with_subhead span.desc,
+	fieldset.with_subhead label {
+		margin: 0;
+		width: auto;
+	}
+
+	fieldset.with_subhead #post_icons {
+		border: 0;
+		margin-left: 326px;
+	}
+
+	fieldset.with_subhead #post_icons li {
+		margin-right: 15px;
+		margin-bottom: 6px;
+		float: left;
+	}
+
+	fieldset.with_subhead .checkbox input.input_check {
+		margin-left: 0px;
+	}
+
+#toggle_post_options {
+	background: transparent url(http://www.worldfamilyarcade.com/public/style_images/MensClub/add.png) no-repeat;
+	font-size: 0.9em;
+	padding: 2px 0 2px 22px;
+	margin: 15px;
+	display: block;
+}
+
+.post_form #poll_wrap .question {
+	margin-bottom: 10px;
+}
+
+	.post_form #poll_wrap .question .wrap {
+		background-color: #adaaaa;
+		padding: 10px;
+		margin-left: 290px;
+		margin-right: 12px;
+	}
+
+		.post_form #poll_wrap .question .wrap ol {
+			margin-left: 25px;
+			margin-top: 16px;
+			list-style: decimal;
+		}
+			.post_form #poll_wrap .question .wrap ol li {
+				margin: 5px;
+			}
+
+	.post_form #poll_wrap .question .wrap input.input_check,
+	.post_form #poll_wrap .question .wrap label,
+	.post_form #poll_wrap .question .wrap span.desc {
+		text-align: left;
+		margin-left: 0;
+		display: inline;
+		width: auto;
+		clear: none;
+		float: none;
+	}
+	
+	.post_form #poll_wrap .question ul.post_controls {
+		text-align: left;
+	}
+	
+.post_form .question_title {
+	font-weight: bold;
+}
+
+.post_form #poll_form .topic_buttons {
+	margin-left: 315px;
+}
+
+	.post_form #poll_form .topic_buttons li,
+	.post_form #poll_form .post_controls li {
+		float: left;
+	}
+
+.post_form #poll_form #poll_stats.desc {
+	margin-left: 320px;
+	margin-bottom: 8px;
+}
+
+/************************************************************************/
+/* ATTACHMENT MANAGER (& RELATED) STYLES */
+
+.swfupload {
+	position: absolute;
+	z-index: 1;
+}
+	
+#attachments {
+	margin: 15px;
+}
+
+	#attachments li {
+		background-color: #e4ebf2;
+		border: 1px solid #d5dde5;
+		padding: 6px 20px 6px 42px;
+		margin-bottom: 10px;
+		position: relative;
+	}
+	
+		#attachments li p.info {
+			color: #69727b;
+			font-size: 0.8em;
+			width: 300px;
+		}
+	
+		#attachments li .links, #attachments li.error .links, #attachments.traditional .progress_bar {
+			display: none;
+		}
+			
+			#attachments li.complete .links {
+				font-size: 0.9em;
+				margin-right: 15px;
+				right: 0px;
+				top: 12px;
+				display: block;
+				position: absolute;
+			}
+			
+		#attachments li .progress_bar {
+			margin-right: 15px;
+			width: 200px;
+			right: 0px;
+			top: 15px;
+			position: absolute;
+		}
+	
+		#attachments li.complete, #attachments li.in_progress, #attachments li.error {
+			background-repeat: no-repeat;
+			background-position: 12px 12px;
+		}
+	
+		#attachments li.in_progress {
+			background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/loading.gif);
+		}
+	
+		#attachments li.error {
+			background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/exclamation.png);
+			background-color: #e8caca;
+			border: 1px solid #ddafaf;
+		}
+		
+			#attachments li.error .info {
+				color: #8f2d2d;
+			}
+	
+		#attachments li.complete {
+			background-image: url(http://www.worldfamilyarcade.com/public/style_images/MensClub/accept.png);
+		}
+		
+		#attachments li .thumb_img {
+			left: 6px;
+			top: 6px;
+			width: 30px;
+			height: 30px;
+			overflow: hidden;
+			position: absolute;
+		}
+		
+fieldset.attachments .input_submit, fieldset.attachments .swfupload, fieldset.attachments .input_upload {
+	margin-left: 15px;
+}
+
+div.post_form fieldset.attachments span.desc {
+	margin: 0 0 0 15px;
+	display: inline;
+	clear: none;
+}
+
+#attach_wrap {
+	background: #e1dede;
+	padding: 6px;
+	margin-top: 8px;
+}
+
+	#attach_wrap h4 {
+		font-size: 1em;
+		font-weight: bold;
+	}
+	
+	#attach_wrap li {
+		margin: 5px 6px;
+		float: left;
+	}
+		
+		#attach_wrap .desc.info {
+			margin-left: 24px;
+		}
+
+
+/************************************************************************/
+/* COMMENTS (& RELATED) STYLES */
+
+#comment_list {
+	margin-top: 10px;
+}
+
+#comment_innerwrap .no-form {
+	margin-top: 4px;
+}
+
+.comment_wrap .comment {
+	line-height: 150%;
+	padding: 5px;
+}
+	.comment_wrap {
+		position: relative;
+	}
+
+		.comment_wrap .rep_bar {
+			position: static;
+			margin: -10px -5px -5px 0;
+			
+		}
+	
+	
+	.comment_wrap .comment .photo {
+		float: left;
+		margin: 0 10px 10px 0;
+	}
+	
+	.comment_wrap .comment h4,
+	.comment_wrap .posted_date,
+	.comment_wrap .comment .comment_content {
+		margin-left: 65px;
+	}
+
+	.comment_wrap .posted_date {
+		display: block;
+	}
+	
+	.comment_wrap .comment h4 {
+		font-size: 1.1em;
+		margin-bottom: -3px;
+		clear: none !important;
+	}
+
+		.comment_wrap .comment h4 a {
+			text-decoration: none;
+		}
+	
+	.comment_wrap .comment .comment_content {
+		padding: 10px 5px;
+	}
+
+.comment_options {
+	float: right;
+}
+
+	.comment_options li {
+		font-size: 0.8em;
+		font-weight: bold;
+		margin: 0 5px;
+		float: left;
+	}
+	
+	.comment_options li a,
+	.comment .cleft a {
+		text-decoration: none;
+	}
+	
+#commentReply {
+	margin-left: 70px;
+}
+
+#commentUser {
+	padding-top:0px;
+	padding-left: 10px;
+	float: left;
+}
+
+#commentButtons {
+	margin: 0px 0px 10px 0px;
+	text-align: right;
+}
+	
+/* New comment styles */
+.comment .post_wrap .cleft {
+	float: left;
+	margin-left: 65px;
+	padding-left: 5px;
+	position: absolute;
+	display: inline-box;
+}
+
+.comment_wrap .comment.gallery_row_off,
+.comment_wrap .comment.row1,
+.comment_wrap .comment.row2 {
+	margin-bottom: 0px;
+	margin-top: 0px;
+	margin-left: 0px;
+	padding-left: 0px;
+	border-bottom: 0px;
+}
+
+.comment_wrap .comment.row2 {
+	padding-top: 5px;
+}
+
+.comment_content {
+	padding: 10px 0px 10px 0px;
+}
+
+/************************************************************************/
+/* REPUTATION STYLES */
+
+.reputation
+/*.post_block .rep_highlight*/ {
+	font-weight: bold;
+	padding: 3px 8px;
+	margin: 6px;
+	display: block;
+	float: right;
+}
+	
+	.reputation.positive, .members li.positive {
+		background: #000; /*#6f8f52;*/
+	}
+	
+	.reputation.negative, .members li.negative {
+		background: #b82929;
+	}
+	
+	.reputation.positive, .reputation.negative {
+		color: #fff;
+	}
+	
+	.reputation.zero {
+		/*background: #dedede;*/
+		color: #6e6e6e;
+	}
+	
+/*body .post_block .rep_highlight {	
+	font-size: 1.1em;
+	float: left;
+}*/
+	
+	
+
+/************************************************************************/
+/*  PORTAL STYLES */
+	
+#index_stats.portal
+{
+	margin-top: 0px;
+}
+	
+#portal_articles {
+	width: 76%;
+	margin-right: 2%;
+}
+
+#portal_active_users ul,
+#portal_active_users li {
+	float: left;
+	padding: 3px;
+}
+
+#portal_active_users ul {
+	margin-bottom: 15px;
+}
+
+/************************************************************************/
+/* Status updates */
+
+#status_recent_actions {
+	width: 20%;
+}
+
+.status_profile_page {
+	width: 65%;
+	margin-right: 10px;
+	float: left;
+}
+
+.status_profile_actions
+{
+	width: 30%;
+	padding: 10px;
+	float: left;
+}
+
+.status_action_left
+{
+	margin-left:4px;
+	float: left;
+}
+.status_action_right
+{
+	margin-left: 35px;
+}
+
+#status_standalone_page {
+	width: 76%;
+}
+
+#status_wrapper {
+}
+
+	#status_wrapper .right {
+		padding-bottom: 8px;
+		padding-right: 8px;
+	}
+
+	#status_wrapper p.no-status, .status_profile_actions p.no-status {
+		padding: 10px;
+		text-align: center;
+		font-size: 1.1em;
+	}
+	
+	.status_profile_actions p.no-status {
+		padding: 4px;
+	}
+
+.status_main_wrap {
+	margin-bottom: 20px;	
+	margin: 10px;
+	padding: 15px;
+	background: #adaaaa;
+	-moz-box-shadow: #e5e5e5 2px 2px 2px;
+	-webkit-box-shadow: #e5e5e5 2px 2px 2px;
+}
+
+	.status_main_wrap a {
+		text-decoration: none;
+	}
+	
+.status_main_photo {
+	float: left;
+}
+
+.status_main_content {
+	margin-left: 65px;
+	word-wrap: break-word;
+}
+
+.status_main_content h4 {
+	font-weight:normal;
+	font-size:1.2em;
+}
+
+.status_main_content h4 .su_links a { font-weight: normal; }
+
+.status_main_content p {
+	padding: 6px 0px 6px 0px;
+}
+
+.status_main_content h4 a {
+	font-weight:bold;
+	text-decoration: none;
+}
+
+.status_mini_wrap {
+	padding: 7px;
+	font-size: 0.95em;
+	margin-top: 2px;
+}
+.status_mini_photo {
+	float: left;
+}
+
+.status_mini_content {
+	margin-left: 35px;
+}
+
+.status_mini_content p {
+	font-size:10px;
+	padding: 4px 0px 4px 0px;
+}
+
+.status_mini_content h5 {
+	font-weight:normal;
+	padding-top: 4px;
+	font-size:1.0em;
+}
+
+.status_mini_content h5 a {
+	font-weight:bold;
+}
+
+.status_textarea {
+	width: 99%;
+}
+
+.status_submit {
+	padding-right: 5px;
+	text-align: right;
+}
+
+.status_replies_many {
+	height: 300px;
+	overflow: auto;
+}
+
+.status_update {
+	background: #adaaaa;
+	color: #000;
+	padding: 15px 12px;
+}
+	.status_update input
+	{
+		font-size: 1.1em;
+	}
+	
+	.status_update .desc
+	{
+		color: #e1dede;
+	}
+	
+	.status_profile_actions div
+	{
+		padding:5px 0px 5px 0px;
+	}
+
+.status_main_content h4 a.su_links { font-weight: normal;}
+
+/* Fiddle with some stuffs for the status hook */
+#statusHook{
+	background: #e1dede;
+	padding: 0px;
+}
+	#statusHook h3 {
+		margin:0px;
+		padding: 5px;
+	}
+	
+	#statusHook .status_main_photo {
+		padding:6px;
+	}
+	
+	#statusHook .status_main_content {
+		margin-left: 0px;
+	}
+	
+	#statusHook .status_main_content h4 {
+		font-size: 0.95em;
+		padding: 2px 6px 0px 6px;
+		margin-left:28px;
+		line-height: 125%;
+	}
+	
+	#statusHook .status_main_content p {
+		padding: 2px 6px 2px 6px;
+		margin-left:28px;
+	}
+	
+	#statusHook .status_update {
+		margin-bottom: 0px;
+		padding: 6px;
+	}
+	
+	#statusHook .status_main_wrap {
+		margin: 0;
+		background-color: #adaaaa;
+		border-bottom:2px solid #e1dede;
+		padding: 4px;
+		-moz-box-shadow: none;
+		-webkit-box-shadow: none;
+	}
+	
+	#statusHook .status_mini_wrap {
+		background-color: #fafbfc !important;
+	}
+	
+	#statusHook .status_mini_wrap h5
+	{
+		color: #606060;
+		font-size: 0.9em;
+	}
+	
+	#statusHook .status_mini_content {
+		margin-left: 45px;
+	}
+	#statusHook #statusUpdate,
+	#statusHook #statusSubmit {
+		font-size: 0.9em !important;
+	}
+	
+	#statusUpdate {
+		padding: 2px;
+	}
+	
+	#statusHook .status_feedback {
+		/*border-left: 2px solid #e4ebf2;*/
+		margin: 0 -4px -4px 10px;
+	}
+	
+	#statusHook .status_update .desc
+	{
+		color: #000;
+	}
+	
+	.status_inactive {
+		color: gray;
+	}
+	
+	.status_smallspace {
+		font-size: 1.0em;
+	}
+
+#notificationlog table td a, #likesList table td a {
+	text-decoration: underline;
+}
+
+#chat-tab-count {
+	background-color: #d5dde5;
+	font-weight: bold;
+	font-size: 0.8em;
+	padding: 2px 5px;
+	-moz-border-radius: 6px;
+	-webkit-border-radius: 6px;
+	color: #000;
+	text-decoration: none;
+	z-index: 5000;
+}
+
+/* Favorites */
+.ips_like {
+	background-color: #f1f4f7;
+	padding: 8px 4px 4px 4px;
+	color: #878787;
+	font-size: 1em;
+	min-height: 18px;
+	font-size: 0.9em;
+	line-height: 130%;
+	clear: both;
+}
+.ips_like a
+{
+	color: #878787;
+}
+
+.ips_like a.ftoggle {
+	float: right;
+	/*background: #e4ebf2 url(http://www.worldfamilyarcade.com/public/style_images/MensClub/icons/thumb_up.png) no-repeat left 2px;*/
+	border:1px solid #CBCBCB;
+	padding: 3px 4px 2px 4px;
+	color: #656565;
+	font-size:0.8em;
+	text-decoration: none;
+	-webkit-border-top-left-radius: 4px;
+	-webkit-border-top-right-radius: 4px;
+	-webkit-border-bottom-left-radius: 4px;
+	-webkit-border-bottom-right-radius: 4px;
+	margin-top: -4px;
+}
+
+.ips_like a.ftoggle.on {
+	/*background: #e4ebf2 url(http://www.worldfamilyarcade.com/public/style_images/MensClub/icons/fave_on_small.png) no-repeat left 2px;*/
+}
+
+.ips_like a.ftoggle._newline,
+.ips_like a.ftoggle.on._newline {
+	float:none;
+	margin-top: 5px;
+	margin-left: auto;
+	margin-right: 0;
+	display: block;
+	width: 70px;
+	text-align: center;
+}
+
+.ips_like a:hover.ftoggle.on,
+.ips_like a:hover.ftoggle {
+	background-color: #d5dde5;
+}
+
+/* Fave pop-up */
+.likepop {
+	padding:4px;
+}
+
+.likepop div {
+	min-height: 60px;
+	display: block;
+}
+.likepop img {
+	float: left;
+	margin-top: 4px;
+	margin-left: 4px;
+}
+
+.likepop div em {
+	float: right;
+	padding-top: 8px;
+	padding-right: 8px;
+}
+.likepop div div {
+	margin-left: 62px;
+	padding-top: 8px;
+}
+
+.likepop div div strong {
+	font-size: 1.1em;
+}
+
+.likepop div div p {
+	margin-top:6px;
+	line-height: 150%;
+}
+
+
+/* reduce images in topic pop-up */
+#topicPreview img
+{
+	max-width: 200px;
+	max-height: 200px;
+	clear:both;
+}
+
+.facebook-like {
+	float: left;
+}
+
+.boxShadow {
+	-webkit-box-shadow: rgba(0, 0, 0, 0.58) 0px 12px 25px;
+	-moz-box-shadow: rgba(0, 0, 0, 0.64) 0px 12px 25px;
+	box-shadow: rgba(0, 0, 0, 0.58) 0px 12px 25px;
+}
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: fusionmenu*/
+
+		/*
+	Fusion Menu CSS. Originally based on CSS provided by Invision Power Services Inc, used with permission
+	Fusion Menu Modifications (c) 2010 Fusion Digital Entertainment Limited		
+*/
+
+#masthead
+{
+    color: #fff;
+    height: 35px;
+    background-color: #2f2f2f;
+}
+
+/*0d253e*/
+
+#main_branding
+{
+    margin-top: 8px;
+    margin-left: 10px;
+    display: block;
+    float: right;
+}
+
+#primary_navigation
+{
+    margin-top: 3px;
+    margin-right: 15px;
+    float: right;
+    position: relative;
+    z-index: 10000;
+}
+
+#primary_navigation li
+{
+    float: left;
+    font-size: 14px;
+    margin-right: 22px;
+    text-shadow: #0a1a2b 1px 1px 2px;
+    font-family: helvetica, arial, tahoma, sans-serif;
+}
+
+#primary_navigation li:last-child
+{
+    margin-right: 0px;
+}
+
+#primary_navigation li
+{
+    float: left;
+    font-size: 14px;
+    margin-right: 15px;
+}
+
+#primary_navigation > li > a
+{
+    display: block;
+    padding: 7px 8px;
+    color: #fff;
+    text-decoration: none;
+}
+
+#primary_navigation li a:hover, #primary_navigation li.active > a
+{
+    background: #0d1b2a;
+    color: #26d0cc;
+    -moz-border-radius: 4px;
+    -webkit-border-radius: 4px;
+}
+
+#primary_navigation .main_menu, #primary_nav .main_menu
+{
+    display: block;
+    background: #0d1b2a !important;
+    -moz-border-radius: 4px;
+    -webkit-border-radius: 4px;
+    z-index: 50000 !important;
+    margin-top: -5px;
+    padding: 10px 5px 5px !important;
+    min-width: 150px !important;
+}
+
+#primary_nav .main_menu
+{
+    margin-top: 0px !important;
+    font-weight: normal !important;
+}
+
+#primary_navigation .main_menu li, #primary_nav .main_menu li
+{
+    display: block !important;
+    font-size: 12px !important;
+    padding: 4px 6px !important;
+    float: none !important;
+}
+
+#primary_navigation .main_menu li a, #primary_nav .main_menu li a
+{
+    background: transparent !important;
+    text-decoration: none !important;
+    color: #fff !important;
+    display: block !important;
+    padding: 4px !important;
+    text-shadow: none !important;
+}
+
+#primary_navigation .main_menu li a:hover, #primary_nav .main_menu li a:hover
+{
+    color: #26d0cc !important;
+}
+
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: tb_moods*/
+/************************************************************************/
+/* (T31) Moods CSS - By Terabyte - (c)2010 Invision Byte				*/
+/************************************************************************/
+/* tb_moods.css - Application specific styles							*/
+/************************************************************************/
+
+#user_navigation #user_moods {
+	background: #ffad00 /*url(http://www.worldfamilyarcade.com/public/style_images/MensClub/th_bg.png) repeat-x 50%*/;
+	border: 1px solid #1d3652;
+	padding: 3px 15px 3px 10px;
+	margin: 6px 0 0px 0px;
+	min-width: 35px;
+	-moz-outline: 0px;
+	position: absolute;
+	display: inline;
+	overflow: hidden;
+	white-space: nowrap;
+	top: -5px;
+	right: -124px;
+}
+
+	#user_navigation #user_moods img {
+		right: 5px;
+		top: 8px;
+		position: absolute;
+	}
+
+#user_navigation ul#user_moods_menucontent {
+	background: #d5dde5;
+	border: 1px solid #1d3652;
+	margin-top: 0px;
+	min-width: 140px;
+	float: right;
+	z-index: 10000;
+}
+
+	#user_navigation ul#user_moods_menucontent li {
+		float: none;
+		text-decoration: none;
+		padding: 5px;
+		display: block;
+	}
+	
+	#user_navigation ul#user_moods_menucontent #mood_change {
+		width: 100%;
+	}
+
+div.mood_gallery_entry {
+	text-align: center;
+	margin-top: 15px;
+	width: 20%;
+	float: left;
+}
+
+	div.mood_gallery_entry input,
+	div.mood_gallery_entry label {
+		margin-top: 10px;
+		display: inline-block;
+	}
+
+.personal_info .mood_panel {
+	text-align: center;
+}
+	</style>
+	
+
+	<style type="text/css" title="Main" media="screen">
+		/* Inline CSS */
+		
+/* CSS: ipshoutbox*/
+/********************************************************************/
+/* IP.Board 3 CSS - By Terabyte & Lewis Putz						*/
+/********************************************************************/
+/* ipshoutbox.css - IP.Shoutbox	(c)2009 IPS Community Developers	*/
+/********************************************************************/
+
+#category_shoutbox.maintitle {
+	height: 22px;
+}
+
+table.shoutbox_table tr td {
+	padding: 4px;
+}
+
+.shoutbox_time {
+	color: gray;
+}
+
+.shoutbox_disabled {
+	font-style: italic;
+	color: red;
+}
+
+/* New emoticons style - 1.1.2 */
+.shoutbox_emol {
+	width: 40%;
+}
+
+.shoutbox_emor {
+	width: 60%;
+}
+
+#shoutbox-smilies-button_menucontent {
+	border:1px solid;
+	height:320px;
+	width:200px;
+	overflow:auto;
+}
+
+#shoutbox-smilies-button_menucontent table {
+	border-bottom: 0px;
+}
+
+/* Sidebar hook */
+#shoutbox_sidebar.general_box {
+	padding: 10px 0;
+}
+
+#shoutbox_sidebar.general_box h3 {
+	padding: 5px 15px;
+}
+
+#shoutbox_sidebar table.ipb_table.shoutbox_table {
+	border-bottom: 0;
+	margin: -5px 0;
+}
+
+#shoutbox_sidebar table.ipb_table.shoutbox_table tr td {
+	padding: 4px;
+}
+
+.sidebar_shout {
+	padding: 0;
+	border-bottom: 1px solid #d5dde5;
+}
+
+.sidebar_shout_div {
+	padding: 5px;
+	border-bottom: 1px dashed #d5dde5;
+}
+
+#shoutbox_sidebar .shoutbox_time {
+	color: gray;
+	font-size: 0.8em;
+}
+	</style>
+	
+
+<!--[if lte IE 7]>
+	<link rel="stylesheet" type="text/css" title='Main' media="screen" href="http://www.worldfamilyarcade.com/public/style_css/css_67/ipb_ie.css" />
+<![endif]-->
+	
+	<meta name="description" content="Online family arcade features invision power board, 9000 arcade style games, shoutbox, antique discussions, pottery discussions, email accounts, gallery and much much more" />
+	
+
+	<meta name="keywords" content="gallery,arcade,9000 games,v2 supported games,v32 supported games,ipb3.1.x,email,shoutbox,high scores,leader board,twitter,facebook,family site,friendly,family arcade,google member map,forums,NO ads,FREE games,FREE gameplay,social share links,antiques,roseville,roseville pottery,weller,weller pottery,lennox,lennox pottery,van briggle,van briggle pottery,mccoy,mccoy pottery,pottery" />
+	
+
+	<meta name="identifier-url" content="http://www.worldfamilyarcade.com/" />
+	
+
+		<meta property="og:title" content="World Family Arcade"/>
+		<meta property="og:site_name" content="World Family Arcade"/>
+		<meta property="og:image" content="http://www.worldfamilyarcade.com/public/style_images/MensClub/meta_image.png"/>
+		
+		<script type='text/javascript' src='http://www.worldfamilyarcade.com/public/min/index.php?ipbv=31007&amp;g=js'></script>
+	
+	<script type='text/javascript' src='http://www.worldfamilyarcade.com/public/min/index.php?ipbv=31007&amp;charset=UTF-8&amp;f=public/js/ipb.js,public/js/ips.quickpm.js,public/js/ips.hooks.js,public/js/ips.board.js,cache/lang_cache/1/ipb.lang.js' charset='UTF-8'></script>
+	
+		
+			
+			
+			
+			
+				<link rel="canonical" href="http://www.worldfamilyarcade.com/" />
+			
+		
+	
+
+		
+			
+			
+				<link rel="alternate feed" type="application/rss+xml" title="Community Calendar" href="http://www.worldfamilyarcade.com/index.php/rss/calendar/1-community-calendar/" />
+			
+			
+			
+		
+	
+
+		
+			
+				<script type="text/javascript" src="http://www.worldfamilyarcade.com/public/js/fusionmenu.js" charset="UTF-8"></script>
+			
+			
+			
+			
+		
+	
+
+	
+
+<script type='text/javascript'>
+	var isRTL	= false;
+	var rtlIe	= '';
+	var rtlFull	= '';
+</script>
+
+		
+		<script type='text/javascript'>
+	//<![CDATA[
+		/* ---- URLs ---- */
+		ipb.vars['base_url'] 			= 'http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&';
+		ipb.vars['board_url']			= 'http://www.worldfamilyarcade.com';
+		ipb.vars['loading_img'] 		= 'http://www.worldfamilyarcade.com/public/style_images/MensClub/loading.gif';
+		ipb.vars['active_app']			= 'forums';
+		ipb.vars['upload_url']			= 'http://www.worldfamilyarcade.com/uploads';
+		/* ---- Member ---- */
+		ipb.vars['member_id']			= parseInt( 0 );
+		ipb.vars['is_supmod']			= parseInt( 0 );
+		ipb.vars['is_admin']			= parseInt( 0 );
+		ipb.vars['secure_hash'] 		= '880ea6a14ea49e853634fbdc5015a024';
+		ipb.vars['session_id']			= 'cafa90c24869f0af1e0cbfe4a358b342';
+		ipb.vars['can_befriend']		= true;
+		ipb.vars['twitter_id']			= 0;
+		ipb.vars['fb_uid']				= 0;
+		/* ---- cookies ----- */
+		ipb.vars['cookie_id'] 			= '';
+		ipb.vars['cookie_domain'] 		= '.worldfamilyarcade.com';
+		ipb.vars['cookie_path']			= '/';
+		/* ---- Rate imgs ---- */
+		ipb.vars['rate_img_on']			= 'http://www.worldfamilyarcade.com/public/style_images/MensClub/bullet_star.png';
+		ipb.vars['rate_img_off']		= 'http://www.worldfamilyarcade.com/public/style_images/MensClub/bullet_star_off.png';
+		ipb.vars['rate_img_rated']		= 'http://www.worldfamilyarcade.com/public/style_images/MensClub/bullet_star_rated.png';
+		/* ---- Uploads ---- */
+		ipb.vars['swfupload_swf']		= 'http://www.worldfamilyarcade.com/public/js/3rd_party/swfupload/swfupload.swf';
+		ipb.vars['swfupload_enabled']	= true;
+		ipb.vars['use_swf_upload']		= ( '' == 'flash' ) ? true : false;
+		ipb.vars['swfupload_debug']		= false; /* SKINNOTE: Turn off for production */
+		/* ---- other ---- */
+		ipb.vars['live_search_limit'] 	= 4;
+		ipb.vars['highlight_color']		= "#ade57a";
+		ipb.vars['charset']				= "UTF-8";
+		ipb.vars['use_rte']				= 1;
+		ipb.vars['image_resize']		= 1;
+		ipb.vars['image_resize_force']  = 0;
+		ipb.vars['seo_enabled']			= 1;
+		
+		ipb.vars['seo_params']			= {"start":"-","end":"\/","varBlock":"\/page__","varSep":"__"};
+		
+		/* Templates/Language */
+		ipb.templates['ajax_loading'] 	= "<div id='ajax_loading'>" + ipb.lang['loading'] + "</div>";
+		ipb.templates['close_popup']	= "<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/close_popup.png' alt='x' />";
+		ipb.templates['rss_shell']		= new Template("<ul id='rss_menu'>#{items}</ul>");
+		ipb.templates['rss_item']		= new Template("<li><a href='#{url}' title='#{title}'>#{title}</a></li>");
+		ipb.templates['resized_img']	= new Template("<span>Resized to #{percent}% (was #{width} x #{height}) - Click image to enlarge</span>");
+		ipb.templates['m_add_friend']	= new Template("<a href='http://www.worldfamilyarcade.com/index.php?app=members&amp;module=profile&amp;section=friends&amp;do=add&amp;member_id=#{id}' title='Add as Friend'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_add.png' alt='Add as Friend' /></a>");
+		ipb.templates['m_rem_friend']	= new Template("<a href='http://www.worldfamilyarcade.com/index.php?app=members&amp;module=profile&amp;section=friends&amp;do=remove&amp;member_id=#{id}' title='Remove Friend'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_delete.png' alt='Remove Friend' /></a>");
+		ipb.templates['autocomplete_wrap'] = new Template("<ul id='#{id}' class='ipb_autocomplete' style='width: 250px;'></ul>");
+		ipb.templates['autocomplete_item'] = new Template("<li id='#{id}'><img src='#{img}' alt='' width='#{img_w}' height='#{img_h}' />&nbsp;&nbsp;#{itemvalue}</li>");
+		ipb.templates['page_jump']		= new Template("<div id='#{id}_wrap' class='ipbmenu_content'><h3 class='bar'>Jump to page</h3><input type='text' class='input_text' id='#{id}_input' size='8' /> <input type='submit' value='Go' class='input_submit add_folder' id='#{id}_submit' /></div>");
+	//]]>
+	</script>
+		<script type='text/javascript'>
+			Loader.boot();
+		</script>
+	</head>
+	<body id='ipboard_body'>
+		<div id='ipbwrapper'>
+			<h1>World Family Arcade: World Family Arcade</h1>
+			<p id='content_jump'><a id='top'></a><a href='#j_content' title='Jump to content' accesskey='m'>Jump to content</a></p>
+		
+			
+			<div id='header'>
+				<div id='branding'>
+					
+						<a href='http://www.worldfamilyarcade.com' title='Go to board index' rel="home" accesskey='1'><img src='http://www.worldfamilyarcade.com/public/style_images/67_logo.png' alt='Logo' /></a>
+					
+				</div>
+						
+				<div id='user_navigation' class='not_logged_in'>
+						<a href='http://www.worldfamilyarcade.com/index.php?app=core&amp;module=global&amp;section=login' title='Sign In &raquo;' id='sign_in' class='rounded'>
+							<span class='left'>Sign In &raquo;</span>
+							<span class='services right'>
+								<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/loginmethods/facebook.png' alt='Log in with Facebook' />
+								<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/loginmethods/twitter.png' alt='Log in with Twitter' />
+								
+								
+							</span>
+							<br />
+						</a>
+						<span class='links'>
+							New user? 
+							<a href="http://www.worldfamilyarcade.com/index.php?app=core&amp;module=global&amp;section=register" title='Register Now!' id='register_link'>Register Now!</a>
+							<a href="http://www.worldfamilyarcade.com/index.php?app=core&amp;module=help" title='View help' rel="help" accesskey='6' class='right'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/help.png' alt='' /> Help</a>
+						</span>
+					</div>
+			
+				<div id='primary_nav'>
+					<div id='search'>
+						<form action="http://www.worldfamilyarcade.com/index.php?app=core&amp;module=search&amp;do=search&amp;fromMainBar=1" method="post" id='search-box' >
+	<fieldset>
+		<label for='main_search' class='hide'>Search</label>
+		<span id='search_wrap'>
+			<input type='text' id='main_search' name='search_term' class='text_input' size='17' tabindex='6' />
+			<span class='choice ipbmenu clickable' id='search_options'></span>
+			<ul id='search_options_menucontent' class='boxShadow' style='display: none'>
+				<li class='title'><strong>Search section:</strong></li>
+				
+				
+				
+				<li class='app'><label for='s_forums' title='Forums'><input type='radio' name='search_app' class='input_radio' id='s_forums' value="forums" checked="checked" />Forums</label></li><li class='app'><label for='s_members' title='Members'><input type='radio' name='search_app' class='input_radio' id='s_members' value="members"  />Members</label></li><li class='app'><label for='s_core' title='Help Files'><input type='radio' name='search_app' class='input_radio' id='s_core' value="core"  />Help Files</label></li>
+					
+				
+
+					
+				
+
+					
+				
+
+					<li class='app'><label for='s_calendar' title='Calendar'><input type='radio' name='search_app' class='input_radio' id='s_calendar' value="calendar"  />Calendar</label></li>
+				
+
+					<li class='app'><label for='s_gallery' title='Gallery'><input type='radio' name='search_app' class='input_radio' id='s_gallery' value="gallery"  />Gallery</label></li>
+				
+
+					
+				
+
+					
+				
+
+					
+				
+
+					
+				
+
+					<li class='app'><label for='s_links' title='Links'><input type='radio' name='search_app' class='input_radio' id='s_links' value="links"  />Links</label></li>
+				
+
+					<li class='app'><label for='s_downloads' title='Downloads'><input type='radio' name='search_app' class='input_radio' id='s_downloads' value="downloads"  />Downloads</label></li>
+				
+
+					
+				
+
+					
+				
+
+					
+				
+
+					
+				
+
+					
+				
+
+					
+				
+
+					
+				
+			</ul>
+		</span>
+		<input type='submit' class='submit_input clickable' value='Search' />
+		<a href='http://www.worldfamilyarcade.com/index.php?app=core&amp;module=search&amp;search_in=forums' title='Advanced Search' accesskey='4' rel="search" id='adv_search'>Advanced</a>
+	</fieldset>
+</form>
+<script type='text/javascript'>
+	document.observe("dom:loaded", function(){
+		ipb.global.contextualSearch();
+	});
+</script>
+					</div>
+					<ul>
+						
+							<li id='nav_home' class='left'><a href='http://www.worldfamilyarcade.com/index.php?/index' title='Homepage' rel="home">World Family Arcade</a></li>
+						
+																								<li id='nav_discussion' class='left active'><a href='http://www.worldfamilyarcade.com/' title='Go to Forums'>Forums</a></li><li id='nav_members' class='left '><a href='http://www.worldfamilyarcade.com/index.php/members/' title='Go to Member List'>Members</a></li>
+						
+							
+								
+							
+
+								
+							
+
+								
+							
+
+								
+																		<li id='nav_app_calendar' class="left "><a href='http://www.worldfamilyarcade.com/index.php/calendar/' title='Go to Calendar'>Calendar</a></li>
+								
+							
+
+								
+																		<li id='nav_app_gallery' class="left "><a href='http://www.worldfamilyarcade.com/index.php/gallery/' title='Go to Gallery'>Gallery</a></li>
+								
+							
+
+								
+																		<li id='nav_app_arcade' class="left "><a href='http://www.worldfamilyarcade.com/index.php?app=arcade' title='Go to Arcade'>Arcade</a></li>
+								
+							
+
+								
+																		<li id='nav_app_shoutbox' class="left "><a href='http://www.worldfamilyarcade.com/index.php/shoutbox' title='Go to Shoutbox'>Shoutbox</a></li>
+								
+							
+
+								
+																		<li id='nav_app_links' class="left "><a href='http://www.worldfamilyarcade.com/index.php/links/' title='Go to Links'>Links</a></li>
+								
+							
+
+								
+																		<li id='nav_app_downloads' class="left "><a href='http://www.worldfamilyarcade.com/index.php/files/' title='Go to Downloads'>Downloads</a></li>
+								
+							
+
+								
+																		<li id='nav_app_mail' class="left "><a href='http://www.worldfamilyarcade.com/index.php?app=mail' title='Go to Bouncy Mail'>Bouncy Mail</a></li>
+								
+							
+
+								
+																		<li id='nav_app_subscriptions' class="left "><a href='http://www.worldfamilyarcade.com/index.php?app=subscriptions' title='Go to Subscriptions'>Subscriptions</a></li>
+								
+							
+						
+					</ul>
+				</div>
+				
+				
+			
+				<div id='secondary_nav'>
+					<ul id='breadcrumb' class='left'>
+												<li class='first'><a href='http://www.worldfamilyarcade.com/'>World Family Arcade</a></li>
+							
+											</ul>
+					<ul id='section_links' class='right'>
+						<li><a href='http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=extras&amp;section=boardrules'>Site Rules</a></li>
+						<li><a href='http://www.worldfamilyarcade.com/index.php?app=core&amp;module=search&amp;do=active&amp;search_app=forums' accesskey='2'>View New Content</a></li>
+						<li><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/feed.png' alt='RSS Feed' id='rss_feed' class='clickable' /></li>
+					</ul>
+				</div>
+			</div>
+			<div id='content' class='clear'>
+				<a id='j_content'></a>
+				<a href="http://www.arvixe.com" target="_blank">Web Hosting</a>
+By <a href="http://www.arvixe.com" target="_blank">Arvixe</a>
+				<!--Editor JS is loaded here, because if we load it later it causes an error :(-->
+
+<script type='text/javascript' src='http://www.worldfamilyarcade.com/public/js/shoutbox.js?load=ajax'></script>
+<script type='text/javascript'>
+/* Setup some value */
+var shoutboxGLOBAL = true;
+
+/* Set up javascript framework */
+shoutboxLoader.boot();
+ipshoutbox = new shoutbox;
+</script>
+
+
+
+
+<div class='category_block block_wrap'>
+	<h3 id='category_shoutbox' class='maintitle'><a class='toggle right' href='#' title='Toggle shoutbox'>Toggle shoutbox</a> <a href="http://www.worldfamilyarcade.com/index.php/shoutbox" title='View Main Shoutbox'>Shoutbox</a></h3>
+	<div class='table_wrap'>
+		<table class='ipb_table shoutbox_table'>
+			<tr id='shoutbox-announcement-row' class='row2'>
+	<td class='altrow' valign='middle' colspan='2'>
+		<div id='shoutbox-announcement-text' class='message'>
+			<a href='http://www.worldoffriendsarcade.com' class='bbc_url' title='External link' rel='nofollow external'>Backup Board click here</a>
+		</div>
+	</td>
+</tr>
+			<tr class='row1'>
+					<td valign='top' class='altrow'>
+						<div id='shoutbox-shouts' style='height:132px;overflow:auto'>
+							
+							<table id='shoutbox-inactive-prompt' style='display:none;'>
+	<tr class='row1'>
+		<td class='altrow short' valign='middle'>
+			We've noticed that you've been inactive for over 10 minute(s).<br />We've stopped running the Shoutbox due to your inactivity.<br />If you are back again, please click the <u>I'm Back</u> button below.
+			<br /><br />
+			<input type='button' value="I'm Back" class='input_submit' onclick='ipshoutbox.processInactivePrompt();' />
+		</td>
+	</tr>
+</table>
+							<table id='shoutbox-shouts-table'>
+								<tbody>
+									<tr class='row2' id='shout-row-371'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 10:48 AM)</span>
+		
+			bbl goin to have 40  <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/biggrin.gif' class='bbc_emoticon' alt=':D' />
+		
+	</td>
+</tr><tr class='row2' id='shout-row-370'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 10:45 AM)</span>
+		
+			<img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/hellowave.gif' class='bbc_emoticon' alt=':hellowave:' /> tipper hows u ?
+		
+	</td>
+</tr><tr class='row2' id='shout-row-369'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='legion'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 10:39 AM)</span>
+		
+			<img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/ohmy.gif' class='bbc_emoticon' alt=':o' />
+		
+	</td>
+</tr><tr class='row2' id='shout-row-368'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 10:38 AM)</span>
+		
+			<img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/biggrin.gif' class='bbc_emoticon' alt=':D' /> hi ww
+		
+	</td>
+</tr><tr class='row2' id='shout-row-367'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/32-windwalker/' title='Windwalker'><b><span style='color:#8B7500	;'>Windwalker</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 10:37 AM)</span>
+		
+			Cold and sleet falling here this morning. Coffee and recliner time.
+		
+	</td>
+</tr><tr class='row2' id='shout-row-366'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 10:20 AM)</span>
+		
+			sorry alli just came in bbs dinner time
+		
+	</td>
+</tr><tr class='row2' id='shout-row-365'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='legion'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 10:07 AM)</span>
+		
+			woooo hoooo <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/th_banana3.gif' class='bbc_emoticon' alt=':th_banana3:' /> we made it to 0
+		
+	</td>
+</tr><tr class='row2' id='shout-row-364'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:49 AM)</span>
+		
+			<img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/yes.gif' class='bbc_emoticon' alt=':yes:' /> it is  <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/biggrin.gif' class='bbc_emoticon' alt=':D' />
+		
+	</td>
+</tr><tr class='row2' id='shout-row-363'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='legion'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:45 AM)</span>
+		
+			now THAT is freezing <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/yes.gif' class='bbc_emoticon' alt=':yes:' />
+		
+	</td>
+</tr><tr class='row2' id='shout-row-362'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='legion'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:44 AM)</span>
+		
+			you only think you are freezing <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/laugh.gif' class='bbc_emoticon' alt=':lol:' />
+		
+	</td>
+</tr><tr class='row2' id='shout-row-361'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='legion'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:43 AM)</span>
+		
+			We are -18 C here or -1 F
+		
+	</td>
+</tr><tr class='row2' id='shout-row-360'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:39 AM)</span>
+		
+			ur jokin its freezin here
+		
+	</td>
+</tr><tr class='row2' id='shout-row-359'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='legion'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:37 AM)</span>
+		
+			ahhhh then you are about 26 F
+		
+	</td>
+</tr><tr class='row2' id='shout-row-358'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:31 AM)</span>
+		
+			just looked at the heatin temp n it c
+		
+	</td>
+</tr><tr class='row2' id='shout-row-357'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:30 AM)</span>
+		
+			both i think  <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/biggrin.gif' class='bbc_emoticon' alt=':D' />
+		
+	</td>
+</tr><tr class='row2' id='shout-row-356'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='legion'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:19 AM)</span>
+		
+			do you measure your temps in Celcius or Fahrenheit ?
+		
+	</td>
+</tr><tr class='row2' id='shout-row-355'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:15 AM)</span>
+		
+			<img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/shrug.gif' class='bbc_emoticon' alt=':shrug:' /> not a weather girl  <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/snicker.gif' class='bbc_emoticon' alt=':snicker:' />
+		
+	</td>
+</tr><tr class='row2' id='shout-row-354'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='legion'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 09:12 AM)</span>
+		
+			What ya mean you don&#39;t know ? <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/su.gif' class='bbc_emoticon' alt=':su:' /> .... sorry was answering emails <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/rolleyes.gif' class='bbc_emoticon' alt=':rolleyes:' />
+		
+	</td>
+</tr><tr class='row2' id='shout-row-353'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/' title='weeannie'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 08:56 AM)</span>
+		
+			dont no  <img src='http://www.worldfamilyarcade.com/public/style_emoticons/default/biggrin.gif' class='bbc_emoticon' alt=':D' />
+		
+	</td>
+</tr><tr class='row2' id='shout-row-352'>
+	<td align='right' valign='top' nowrap='nowrap' width='1%'>
+		
+			<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='legion'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+		:
+	</td>
+	<td valign='top' width='99%'>
+		<span class='right shoutbox_time' title=''>(03 February 2011 - 08:52 AM)</span>
+		
+			is that C or F ?
+		
+	</td>
+</tr>
+								</tbody>
+							</table>
+						</div>
+						<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/spacer.gif' id='shouts-global-resizer' border='0' height='6px' alt='Resize Shouts Area' style='cursor:n-resize;width:100%' />
+						<div id='shoutbox-inline-error-glb' class='message error block_wrap' style='display:none;'></div>
+					</td>
+				</tr>
+				
+		</table>
+	</div>
+</div>
+<script type='text/javascript'>
+ipshoutbox.myMemberID       = parseInt(0);
+ipshoutbox.can_use          = parseInt(0);
+ipshoutbox.can_edit         = parseInt(0);
+ipshoutbox.flood_limit      = parseInt(10);
+ipshoutbox.bypass_flood     = parseInt(0);
+ipshoutbox.can_access_acp   = parseInt(0);
+ipshoutbox.view_archive     = false;
+ipshoutbox.enable_fade      = parseInt(0);
+ipshoutbox.inactive_timeout = parseInt(10);
+ipshoutbox.hide_refresh     = parseInt(1);
+ipshoutbox.members_refresh  = parseInt(60)*1000;
+ipshoutbox.shouts_refresh   = parseInt(30)*1000;
+ipshoutbox.total_shouts     = parseInt(369);
+ipshoutbox.shout_order      = 'desc';
+ipshoutbox.moderator        = 0;
+
+ipshoutbox.my_prefs         = { 'shoutbox_height' : "275", 'shoutbox_gheight' : "132", 'global_display' : "1", 'enter_key_shout' : "1", 'enable_quick_commands' : "1", 'display_refresh_button' : "1" };
+
+ipshoutbox.langs['mod_loaded_confirm'] = "Operation loaded, please confirm";
+ipshoutbox.langs['my_prefs_loaded'] = "Preferences loaded";
+ipshoutbox.langs['sb_archive'] = "Shoutbox Archive";
+ipshoutbox.langs['sb_archive_loaded'] = "Shoutbox Archive Loaded";
+ipshoutbox.langs['filtered'] = "Filtered";
+ipshoutbox.langs['page'] = "Page";
+ipshoutbox.langs['of'] = "of";
+ipshoutbox.langs['filter_member_name_status'] = "Filter the shouts by member name. Separate each name with a comma (,)";
+ipshoutbox.langs['prefs_restored'] = "Your preferences have been restored to the default preferences";
+ipshoutbox.langs['prefs_saved'] = "Preferences Saved";
+ipshoutbox.langs['filtering'] = "Filtering...";
+ipshoutbox.langs['mod_shout_edited'] = "Shout edited";
+ipshoutbox.langs['processing'] = "Processing, please wait...";
+ipshoutbox.langs['processed'] = "Processed";
+ipshoutbox.langs['saving_prefs'] = "Saving preferences...";
+ipshoutbox.langs['mod_opts_start_status'] = "Waiting for an action to be chosen...";
+ipshoutbox.langs['mod_opts_start_content'] = "This panel allows you to perform various actions based on your permissions. <br />To get started please select an action from the menu top-right.<br /><br />";
+ipshoutbox.errors['blank_shout'] = "Your shout is empty.";
+ipshoutbox.errors['shout_too_big'] = "Your shout is too big, please shorten it";
+ipshoutbox.errors['no_cmds_enabled'] = "You do not have quick commands enabled. Open up your Preferences and enable quick commands.";
+ipshoutbox.errors['prefs_login'] = "You must be a member to edit/save your preferences, please login";
+ipshoutbox.errors['no_archive_perm'] = "You do not have permission to view the Shoutbox Archive!";
+ipshoutbox.errors['invalid_command'] = "That command isn't recognized, please check its syntax.";
+ipshoutbox.errors['mod_no_perm'] = "You don't have moderating permission to perform this function!";
+ipshoutbox.errors['mod_no_perms'] = "You don't have any moderating permissions!";
+ipshoutbox.errors['member_name_too_short'] = "The member name entered is shorter than 3 characters, please enter at least 3 characters for the member name.";
+ipshoutbox.errors['member_names_too_short'] = "The member names entered are all shorter than 3 characters. Please enter at least 3 characters per member name.";
+ipshoutbox.errors['no_acp_access'] = "You don't have ACP access!";
+ipshoutbox.errors['flooding'] = "Shout flooding is enabled. Please wait {#EXTRA#} seconds before shouting again.";
+ipshoutbox.errors['prune_invalid_number'] = "You have to insert a number after '/prune ' for the function to work!";
+ipshoutbox.errors['mod_invalid_name'] = "Invalid member name provided.";
+ipshoutbox.errors['mod_no_action'] = "An uknown moderation action was specified, please try again";
+ipshoutbox.errors['loading_members_viewing'] = "There was an error loading the members viewing the shoutbox!";
+ipshoutbox.errors['already_submitting'] = "A shout is already being submitted, please wait until the loading is complete";
+ipshoutbox.errors['already_filtering'] = "A shout filter is already being applied, please wait until the loading is completed";
+
+</script>
+<br class="clear"/><!-- Guest Message World Family Arcade -->
+<div class='block_wrap'>
+	<h3 id='guest_message' class='maintitle'>Welcome to World Family Arcade</h3>
+	<table class='ipb_table' summary="Guest Message">
+		<tr class='row1'>
+			
+				<td class='altrow' width='1%'><img src='http://www.worldfamilyarcade.com/public/style_extra/guest_message/cross.gif' width='140px' height='140px' style='margin:3px;' /></td>
+			
+			<td class='altrow'>
+			<div style='float:right;'>			
+				<ul class="topic_buttons">			
+				<li><a class='loginSlide' href='http://www.worldfamilyarcade.com/index.php?app=core&amp;module=global&amp;section=login' title='Sign In &raquo;'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/key.png' alt='' /> Sign In &raquo;</a></li>
+				</ul>
+				<ul class="topic_buttons">
+				<li><a href="http://www.worldfamilyarcade.com/index.php?app=core&amp;module=global&amp;section=register" title='Register Now!'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/paste_plain.png' alt='' /> Register Now!</a></li>
+				</ul>										
+			</div>
+			
+			Welcome to World Family Arcade, like most online communities you must register to view or post in our community, but don't worry this is a simple free process that requires minimal information. Take advantage of it immediately, <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=core&amp;module=global&amp;section=register' class='bbc_url' title=''>Register Now</a> or <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=core&amp;module=global&amp;section=login' class='bbc_url' title=''>Sign In</a>.<br /><br /><ul class='bbc'><li>Start new topics and reply to others</li><li>Subscribe to topics and forums to get automatic updates</li><li>Add events to our community calendar</li><li>Get your own profile and make new friends</li><li>Customize your experience here</li><li>Create your own World Family Arcade email account</li><li>Play games in the Arcade</li></ul>
+			</td>
+		</tr>
+<tr><td colspan='2' class='moderation_bar' style='padding: 3px 5px 0px 0px; font-size:9px;'>Guest Message by <a href='http://www.devfuse.com/' title='View DevFuse home page'>DevFuse</a></td></tr></table></div>
+<!-- / Guest Message World Family Arcade -->
+<script type='text/javascript'>
+//<![CDATA[
+	ipb.global.boardMarkers = ({
+		'f_cat_unread': "<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_cat_read.png' alt='Read category' title='Read category' />",
+		'f_unread': "<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_read.png' alt='Read forum' title='Read forum' />",
+		'f_pass_unread': "<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_pass_read.png' alt='Read forum (password protected)' title='Read forum (password protected)' />"
+	});
+	var markerURL = "http://www.worldfamilyarcade.com/index.php?app=forums&module=ajax&section=markasread&i=1"; // Ajax URL so don't use &amp;
+//]]>
+</script>
+<a href='http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=extras&amp;section=toggle&amp;secure_key=880ea6a14ea49e853634fbdc5015a024' id='close_sidebar'  class='sidebar_toggle rounded' style='display: none'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/sidebar_close.png' alt='Close' /></a>
+	<a href='http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=extras&amp;section=toggle&amp;secure_key=880ea6a14ea49e853634fbdc5015a024' id='open_sidebar' class='sidebar_toggle rounded' ><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/sidebar_open.png' alt='Open' /></a>
+<h2 class='hide'>Board Index</h2>
+<div id='board_index' class='clearfix'>
+	<div id='index_stats' class='left clearfix' >
+			<div class='general_box clearfix' id='hook_watched_items'>
+<h3><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/comment_new.png' alt='' /> Newest Games</h3>
+		<ul class='hfeed block_list'>
+		<a href='http://www.worldfamilyarcade.com/index.php?app=arcade&amp;module=play&amp;g=9261'><img src="./arcade/images/TideturnerAS3v2DR2.gif" width="20" height="20"> Tideturner</a></img><br /><a href='http://www.worldfamilyarcade.com/index.php?app=arcade&amp;module=play&amp;g=9262'><img src="./arcade/images/MJJv32mrX2.gif" width="20" height="20"> Maries Jewel Journey</a></img><br /><a href='http://www.worldfamilyarcade.com/index.php?app=arcade&amp;module=play&amp;g=9263'><img src="./arcade/images/HalloweenCircleAS3v2DR2.gif" width="20" height="20"> Halloween Circle</a></img><br /><a href='http://www.worldfamilyarcade.com/index.php?app=arcade&amp;module=play&amp;g=9264'><img src="./arcade/images/UpDownReadyAS3v2DR2.gif" width="20" height="20"> Up Down Ready</a></img><br /><a href='http://www.worldfamilyarcade.com/index.php?app=arcade&amp;module=play&amp;g=9265'><img src="./arcade/images/thesuperzerohardAS3mrX2.gif" width="20" height="20"> The Super Zero - Hard</a></img><br />
+	    </div>
+		</ul><div class='general_box clearfix'>
+	<h3><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user.png' alt='' /> Staff Online</h3>
+	<div class='_sbcollapsable'>
+		<ul class='block_list row1'>
+			
+				<li>
+					<a href='http://www.worldfamilyarcade.com/index.php/user/7-tipper/'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/profile/default_thumb.png' style='float: left; width: 30px; height: 30px; border: 1px solid #d8d8d8; margin-right: 8px;' /></a>
+					<a href='http://www.worldfamilyarcade.com/index.php/user/7-tipper/'><b><span style='color:blue'>tipper</span></b></a>&nbsp;
+					<div>Owner</div>
+				</li>
+			
+
+				<li>
+					<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/'><img src='http://www.worldfamilyarcade.com/uploads/profile/photo-thumb-1.jpg' style='float: left; width: 30px; height: 30px; border: 1px solid #d8d8d8; margin-right: 8px;' /></a>
+					<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/'><b><span style='color:blue'>legion</span></b></a>&nbsp;
+					<div>Owner</div>
+				</li>
+			
+		</ul>
+		</div>
+	</div><script type='text/javascript' src='http://www.worldfamilyarcade.com/public/js/ips.status.js'></script><div class='general_box clearfix' id='statusHook'>
+	<h3><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_comment.png' alt='' /> Recent Status Updates</h3>
+	<div class='_sbcollapsable'>
+		
+		<div id="status_wrapper">
+			
+				<script type="text/javascript">
+ipb.status.maxReplies = 100;
+ipb.status.smallSpace = 1;
+</script>
+	
+	<div class='status_main_wrap' id='statusWrap-40'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/profile/default_thumb.png' width='25' height='25' alt="legion's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-40">
+				<h4><a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'>legion</a>&nbsp; WOW up to 12 skins now</h4>
+				<p class='desc'>
+					<img src="http://www.worldfamilyarcade.com/public/style_images/MensClub/lock_small_gold.gif" id='statusLockImg-40' style='display:none' alt="Locked Status" />
+					
+					Today, 05:02 AM
+					
+					<span id='statusUnlock-40' style='display:none'> &middot; <a href="http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=40&amp;k=880ea6a14ea49e853634fbdc5015a024" id="statusUnlockLink-40" class="__sU __u40">Unlock</a></span>
+					<span id='statusLock-40' style='display:none'> &middot; <a href="http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=40&amp;k=880ea6a14ea49e853634fbdc5015a024" id="statusLockLink-40" class="__sL __l40">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-40'>
+						
+					</p>
+					<p class='desc' id='statusToggleOff-40' style='display:none'>
+						<a href="#" class="__sTO __to40">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-40" class='status_feedback' style='display:none'>
+				
+				<div id='statusReplyBlank-40'></div>
+				<div id='statusReply-40'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-40' style='display:none'>
+					<img src="http://www.worldfamilyarcade.com/public/style_images/MensClub/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-28'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.worldfamilyarcade.com/index.php/user/32-windwalker/' title='View Profile'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/profile/default_thumb.png' width='25' height='25' alt="Windwalker's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-28">
+				<h4><a href='http://www.worldfamilyarcade.com/index.php/user/32-windwalker/' title='View Profile'>Windwalker</a>&nbsp; Cold and windy in the south today.</h4>
+				<p class='desc'>
+					<img src="http://www.worldfamilyarcade.com/public/style_images/MensClub/lock_small_gold.gif" id='statusLockImg-28' style='display:none' alt="Locked Status" />
+					
+					Dec 05 2010 07:42 AM
+					
+					<span id='statusUnlock-28' style='display:none'> &middot; <a href="http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=28&amp;k=880ea6a14ea49e853634fbdc5015a024" id="statusUnlockLink-28" class="__sU __u28">Unlock</a></span>
+					<span id='statusLock-28' style='display:none'> &middot; <a href="http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=28&amp;k=880ea6a14ea49e853634fbdc5015a024" id="statusLockLink-28" class="__sL __l28">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-28'>
+						
+					</p>
+					<p class='desc' id='statusToggleOff-28' style='display:none'>
+						<a href="#" class="__sTO __to28">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-28" class='status_feedback' style='display:none'>
+				
+				<div id='statusReplyBlank-28'></div>
+				<div id='statusReply-28'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-28' style='display:none'>
+					<img src="http://www.worldfamilyarcade.com/public/style_images/MensClub/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+	<div class='status_main_wrap' id='statusWrap-22'>
+		<div class="status_main_photo">
+			
+				<a href='http://www.worldfamilyarcade.com/index.php/user/26-barmybarny/' title='View Profile'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/profile/default_thumb.png' width='25' height='25' alt="barmybarny's Photo" class='photo' /></a>	
+			
+		</div>
+		<div class="status_main_content">
+			<div id="statusContent-22">
+				<h4><a href='http://www.worldfamilyarcade.com/index.php/user/26-barmybarny/' title='View Profile'>barmybarny</a>&nbsp; thinks the arcade  is looking very impressive, nice work sir legion :D</h4>
+				<p class='desc'>
+					<img src="http://www.worldfamilyarcade.com/public/style_images/MensClub/lock_small_gold.gif" id='statusLockImg-22' style='display:none' alt="Locked Status" />
+					
+					Oct 23 2010 04:26 AM
+					
+					<span id='statusUnlock-22' style='display:none'> &middot; <a href="http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;module=profile&amp;section=status&amp;do=unlockStatus&amp;status_id=22&amp;k=880ea6a14ea49e853634fbdc5015a024" id="statusUnlockLink-22" class="__sU __u22">Unlock</a></span>
+					<span id='statusLock-22' style='display:none'> &middot; <a href="http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;module=profile&amp;section=status&amp;do=lockStatus&amp;status_id=22&amp;k=880ea6a14ea49e853634fbdc5015a024" id="statusLockLink-22" class="__sL __l22">Lock</a></span>
+				</p>
+				<p class='desc' id='statusToggle-22'>
+						
+					</p>
+					<p class='desc' id='statusToggleOff-22' style='display:none'>
+						<a href="#" class="__sTO __to22">Hide Comments</a>
+					</p>
+			</div>
+			<div id="statusFeedback-22" class='status_feedback' style='display:none'>
+				
+				<div id='statusReplyBlank-22'></div>
+				<div id='statusReply-22'>
+				
+				</div>
+				<div class='status_mini_wrap row2 altrow' id='statusMaxWrap-22' style='display:none'>
+					<img src="http://www.worldfamilyarcade.com/public/style_images/MensClub/locked_replies.png" title="This status update has reached the maximum number of replies allowed" alt='x' /> This status update has reached the maximum number of replies allowed
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+			
+			<div class="status_main_content" style='text-align:right;padding:4px'>
+				<a class='desc' href='http://www.worldfamilyarcade.com/index.php/statuses/all/'>View All Updates &rarr;</a>
+			</div>
+		</div>
+	</div>
+</div><div class='general_box clearfix'>
+	<h3><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/comment_new.png' alt='Icon' /> Popular Links</h3>
+	<ul class='hfeed block_list'>
+		
+				<li class='hentry row1'>
+					<span class='right'>
+						<span class="reputation positive rep_show"> 154 hits</span>
+						
+						
+					</span>
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/2-ibp-gamers/" title="IBP Gamers">IBP Gamers</a> <a href="http://www.worldfamilyarcade.com/index.php/links/goto/2-ibp-gamers/" title="http://www.ibpgamers.com/forum/index.php?" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class="date"><a href="http://www.worldfamilyarcade.com/index.php/links/goto/2-ibp-gamers/" base="public"}" title="http://www.ibpgamers.com/forum/index.php?" rel="external">http://www.ibpgamers.com/forum/index.php?</a></span>
+				</li>
+			
+
+				<li class='hentry row2 altrow'>
+					<span class='right'>
+						<span class="reputation positive rep_show"> 109 hits</span>
+						
+						
+					</span>
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/3-get-n-raged/" title="Get N-Raged">Get N-Raged</a> <a href="http://www.worldfamilyarcade.com/index.php/links/goto/3-get-n-raged/" title="http://n-raged.com/community/" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class="date"><a href="http://www.worldfamilyarcade.com/index.php/links/goto/3-get-n-raged/" base="public"}" title="http://n-raged.com/community/" rel="external">http://n-raged.com/community/</a></span>
+				</li>
+			
+
+				<li class='hentry row1'>
+					<span class='right'>
+						<span class="reputation positive rep_show"> 97 hits</span>
+						
+						
+					</span>
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/4-superworld-arcade/" title="SuperWorld Arcade">SuperWorld Arcade</a> <a href="http://www.worldfamilyarcade.com/index.php/links/goto/4-superworld-arcade/" title="http://www.superworld.dk" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class="date"><a href="http://www.worldfamilyarcade.com/index.php/links/goto/4-superworld-arcade/" base="public"}" title="http://www.superworld.dk" rel="external">http://www.superworld.dk</a></span>
+				</li>
+			
+
+				<li class='hentry row2 altrow'>
+					<span class='right'>
+						<span class="reputation positive rep_show"> 96 hits</span>
+						
+						
+					</span>
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/1-ibp-arcade/" title="IBP Arcade">IBP Arcade</a> <a href="http://www.worldfamilyarcade.com/index.php/links/goto/1-ibp-arcade/" title="http://www.ibparcade.com/index.php?" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class="date"><a href="http://www.worldfamilyarcade.com/index.php/links/goto/1-ibp-arcade/" base="public"}" title="http://www.ibparcade.com/index.php?" rel="external">http://www.ibparcade.com/index.php?</a></span>
+				</li>
+			
+
+				<li class='hentry row1'>
+					<span class='right'>
+						<span class="reputation positive rep_show"> 69 hits</span>
+						
+						
+					</span>
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/5-smartest-computing/" title="Smartest Computing">Smartest Computing</a> <a href="http://www.worldfamilyarcade.com/index.php/links/goto/5-smartest-computing/" title="http://www.smartestcomputing.us.com/" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class="date"><a href="http://www.worldfamilyarcade.com/index.php/links/goto/5-smartest-computing/" base="public"}" title="http://www.smartestcomputing.us.com/" rel="external">http://www.smartestcomputing.us.com/</a></span>
+				</li>
+			
+
+				<li class='hentry row2 altrow'>
+					<span class='right'>
+						<span class="reputation positive rep_show"> 54 hits</span>
+						
+						
+					</span>
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/6-rapid-creek-hosting/" title="Rapid Creek Hosting">Rapid Creek Hosting</a> <a href="http://www.worldfamilyarcade.com/index.php/links/goto/6-rapid-creek-hosting/" title="http://www.rapidcreekhosting.com/" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class="date"><a href="http://www.worldfamilyarcade.com/index.php/links/goto/6-rapid-creek-hosting/" base="public"}" title="http://www.rapidcreekhosting.com/" rel="external">http://www.rapidcreekhosting.com/</a></span>
+				</li>
+			
+
+				<li class='hentry row1'>
+					<span class='right'>
+						<span class="reputation positive rep_show"> 32 hits</span>
+						
+						
+					</span>
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/7-world-family-paranormal/" title="World Family Paranormal">World Family Paranormal</a> <a href="http://www.worldfamilyarcade.com/index.php/links/goto/7-world-family-paranormal/" title="http://www.worldfamilyparanormal.com" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class="date"><a href="http://www.worldfamilyarcade.com/index.php/links/goto/7-world-family-paranormal/" base="public"}" title="http://www.worldfamilyparanormal.com" rel="external">http://www.worldfamilyparanormal.com</a></span>
+				</li>
+			
+
+				<li class='hentry row2 altrow'>
+					<span class='right'>
+						<span class="reputation positive rep_show"> 27 hits</span>
+						
+						
+					</span>
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/8-the-world-family-arcade/" title="The World Family Arcade">The World Family Arcade</a> <a href="http://www.worldfamilyarcade.com/index.php/links/goto/8-the-world-family-arcade/" title="http://www.theworldfamilyarcade.com" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class="date"><a href="http://www.worldfamilyarcade.com/index.php/links/goto/8-the-world-family-arcade/" base="public"}" title="http://www.theworldfamilyarcade.com" rel="external">http://www.theworldfamilyarcade.com</a></span>
+				</li>
+			
+
+				<li class='hentry row1'>
+					<span class='right'>
+						<span class="reputation positive rep_show"> 2 hits</span>
+						
+						
+					</span>
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/9-nuclear-passtime/" title="Nuclear Passtime">Nuclear Passtime</a> <a href="http://www.worldfamilyarcade.com/index.php/links/goto/9-nuclear-passtime/" title="http://nuclearpasstime.com" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class="date"><a href="http://www.worldfamilyarcade.com/index.php/links/goto/9-nuclear-passtime/" base="public"}" title="http://nuclearpasstime.com" rel="external">http://nuclearpasstime.com</a></span>
+				</li>
+			
+		
+	</ul>	
+</div><div class='general_box clearfix'>
+	<h3><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/comment_new.png' alt='Icon' /> Our Affiliates</h3>
+	<ul class='hfeed block_list'>
+		
+				<li class='hentry row2 altrow'>
+					
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/1-ibp-arcade/" title="IBP Arcade">IBP Arcade</a>  <a href="http://www.worldfamilyarcade.com/index.php/links/goto/1-ibp-arcade/" title="http://www.ibparcade.com/index.php?" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class='date'><a href="http://www.worldfamilyarcade.com/index.php/links/goto/1-ibp-arcade/" title="http://www.ibparcade.com/index.php?" rel="external">http://www.ibparcade.com/index.php?</a></span>
+				</li>
+			
+
+				<li class='hentry row1'>
+					
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/2-ibp-gamers/" title="IBP Gamers">IBP Gamers</a>  <a href="http://www.worldfamilyarcade.com/index.php/links/goto/2-ibp-gamers/" title="http://www.ibpgamers.com/forum/index.php?" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class='date'><a href="http://www.worldfamilyarcade.com/index.php/links/goto/2-ibp-gamers/" title="http://www.ibpgamers.com/forum/index.php?" rel="external">http://www.ibpgamers.com/forum/index.php?</a></span>
+				</li>
+			
+
+				<li class='hentry row2 altrow'>
+					
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/3-get-n-raged/" title="Get N-Raged">Get N-Raged</a>  <a href="http://www.worldfamilyarcade.com/index.php/links/goto/3-get-n-raged/" title="http://n-raged.com/community/" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class='date'><a href="http://www.worldfamilyarcade.com/index.php/links/goto/3-get-n-raged/" title="http://n-raged.com/community/" rel="external">http://n-raged.com/community/</a></span>
+				</li>
+			
+
+				<li class='hentry row1'>
+					
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/4-superworld-arcade/" title="SuperWorld Arcade">SuperWorld Arcade</a>  <a href="http://www.worldfamilyarcade.com/index.php/links/goto/4-superworld-arcade/" title="http://www.superworld.dk" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class='date'><a href="http://www.worldfamilyarcade.com/index.php/links/goto/4-superworld-arcade/" title="http://www.superworld.dk" rel="external">http://www.superworld.dk</a></span>
+				</li>
+			
+
+				<li class='hentry row2 altrow'>
+					
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/5-smartest-computing/" title="Smartest Computing">Smartest Computing</a>  <a href="http://www.worldfamilyarcade.com/index.php/links/goto/5-smartest-computing/" title="http://www.smartestcomputing.us.com/" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class='date'><a href="http://www.worldfamilyarcade.com/index.php/links/goto/5-smartest-computing/" title="http://www.smartestcomputing.us.com/" rel="external">http://www.smartestcomputing.us.com/</a></span>
+				</li>
+			
+
+				<li class='hentry row1'>
+					
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/6-rapid-creek-hosting/" title="Rapid Creek Hosting">Rapid Creek Hosting</a>  <a href="http://www.worldfamilyarcade.com/index.php/links/goto/6-rapid-creek-hosting/" title="http://www.rapidcreekhosting.com/" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class='date'><a href="http://www.worldfamilyarcade.com/index.php/links/goto/6-rapid-creek-hosting/" title="http://www.rapidcreekhosting.com/" rel="external">http://www.rapidcreekhosting.com/</a></span>
+				</li>
+			
+
+				<li class='hentry row2 altrow'>
+					
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/7-world-family-paranormal/" title="World Family Paranormal">World Family Paranormal</a>  <a href="http://www.worldfamilyarcade.com/index.php/links/goto/7-world-family-paranormal/" title="http://www.worldfamilyparanormal.com" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class='date'><a href="http://www.worldfamilyarcade.com/index.php/links/goto/7-world-family-paranormal/" title="http://www.worldfamilyparanormal.com" rel="external">http://www.worldfamilyparanormal.com</a></span>
+				</li>
+			
+
+				<li class='hentry row1'>
+					
+					<a href="http://www.worldfamilyarcade.com/index.php/links/link/8-the-world-family-arcade/" title="The World Family Arcade">The World Family Arcade</a>  <a href="http://www.worldfamilyarcade.com/index.php/links/goto/8-the-world-family-arcade/" title="http://www.theworldfamilyarcade.com" rel="external"><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/user_popup.png' alt='' /></a>
+					<br /><span class='date'><a href="http://www.worldfamilyarcade.com/index.php/links/goto/8-the-world-family-arcade/" title="http://www.theworldfamilyarcade.com" rel="external">http://www.theworldfamilyarcade.com</a></span>
+				</li>
+			
+		
+	</ul>	
+</div><!-- Guest Message World Family Arcade -->
+	<div class="general_box">		
+		<h3 class="bar">Welcome to World Family Arcade</h3>
+		<p>
+
+
+<img src='http://www.worldfamilyarcade.com/public/style_extra/guest_message/cross.gif' width='60px' height='60px' style='padding:3px;' class='right' />
+
+
+Welcome to World Family Arcade, like most online communities you must register to view or post in our community, but don't worry this is a simple free process that requires minimal information. Take advantage of it immediately, <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=core&amp;module=global&amp;section=register' class='bbc_url' title=''>Register Now</a> or <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=core&amp;module=global&amp;section=login' class='bbc_url' title=''>Sign In</a>.<br /><br /><ul class='bbc'><li>Start new topics and reply to others</li><li>Subscribe to topics and forums to get automatic updates</li><li>Add events to our community calendar</li><li>Get your own profile and make new friends</li><li>Customize your experience here</li><li>Create your own World Family Arcade email account</li><li>Play games in the Arcade</li></ul></p>
+	<div style='margin-top:0px; padding: 8px 0px 0px 0px; font-size:9px; text-align:center;'>Guest Message by <a href='http://www.devfuse.com/' title='View DevFuse home page'>DevFuse</a></div></div>
+<!-- / Guest Message World Family Arcade --><div class='general_box clearfix'>
+		<h3><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/comment_new.png' alt='' /> Recent Topics Added</h3>
+		<div class='_sbcollapsable'>
+		<ul class='hfeed block_list'>
+			
+								
+				<li class='hentry row1'><a href='http://www.worldfamilyarcade.com/index.php/topic/120-31x-skins-by-legion/' rel='bookmark' title='View Topic'>3.1.x Skins by Legion</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.worldfamilyarcade.com/index.php/user/1-legion/" title='View Profile'>legion</a>&nbsp;</address><br />
+				<span class='date'><abbr class="published" title="2011-01-25T15:39:39+00:00">Jan 25 2011 08:39 AM</abbr></span></li>
+				
+
+				<li class='hentry row2 altrow'><a href='http://www.worldfamilyarcade.com/index.php/topic/119-welcome-to-world-family-arcade-pigeon/' rel='bookmark' title='View Topic'>Welcome To World Family Arcade: pigeon</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.worldfamilyarcade.com/index.php/user/1-legion/" title='View Profile'>legion</a>&nbsp;</address><br />
+				<span class='date'><abbr class="published" title="2011-01-25T12:29:20+00:00">Jan 25 2011 05:29 AM</abbr></span></li>
+				
+
+				<li class='hentry row1'><a href='http://www.worldfamilyarcade.com/index.php/topic/118-game-downloads/' rel='bookmark' title='View Topic'>Game Downloads</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.worldfamilyarcade.com/index.php/user/1-legion/" title='View Profile'>legion</a>&nbsp;</address><br />
+				<span class='date'><abbr class="published" title="2011-01-24T23:41:56+00:00">Jan 24 2011 04:41 PM</abbr></span></li>
+				
+
+				<li class='hentry row2 altrow'><a href='http://www.worldfamilyarcade.com/index.php/topic/116-welcome-to-world-family-arcade/' rel='bookmark' title='View Topic'>Welcome To World Family Arcade:</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.worldfamilyarcade.com/index.php/user/1-legion/" title='View Profile'>legion</a>&nbsp;</address><br />
+				<span class='date'><abbr class="published" title="2011-01-24T00:42:34+00:00">Jan 23 2011 05:42 PM</abbr></span></li>
+				
+
+				<li class='hentry row1'><a href='http://www.worldfamilyarcade.com/index.php/topic/115-shout-box/' rel='bookmark' title='View Topic'>Shout Box</a> 
+				by <address class="author vcard"><a class="url fn" href="http://www.worldfamilyarcade.com/index.php/user/85-fern/" title='View Profile'>Fern</a>&nbsp;</address><br />
+				<span class='date'><abbr class="published" title="2011-01-21T22:00:54+00:00">Jan 21 2011 03:00 PM</abbr></span></li>
+				
+			
+		</ul>
+		</div>
+	</div>		</div>
+	
+	<div id='categories' class='right clearfix'>
+		
+	<!-- CATS AND FORUMS -->
+		
+			<div class='maintitle'>Recent Gallery Images</div>
+<div id='attach_wrap' class='rounded clearfix _sbcollapsable'>
+	<ul>
+	
+		<li><a href='http://www.worldfamilyarcade.com/index.php/gallery/image/81-emilyjpg/' title='Emily.jpg'><img src='http://174.142.241.164/uploads/1285708138/tn_gallery_12_2_8489.jpg' class='galattach' title='Emily.jpg' alt='Emily.jpg' id='image_view_81' /></a></li>
+	
+
+		<li><a href='http://www.worldfamilyarcade.com/index.php/gallery/image/80-emily/' title='Emily'><img src='http://174.142.241.164/uploads/1285708138/tn_gallery_12_2_54018.jpg' class='galattach' title='Emily' alt='Emily' id='image_view_80' /></a></li>
+	
+
+		<li><a href='http://www.worldfamilyarcade.com/index.php/gallery/image/79-me-janet/' title='Me &amp; Janet'><img src='http://174.142.241.164/uploads/1285708138/tn_gallery_8_2_275761.jpg' class='galattach' title='Me &amp; Janet' alt='Me &amp; Janet' id='image_view_79' /></a></li>
+	
+
+		<li><a href='http://www.worldfamilyarcade.com/index.php/gallery/image/78-100-0708jpg/' title='100_0708.JPG'><img src='http://174.142.241.164/uploads/1285708138/tn_gallery_8_2_337883.jpg' class='galattach' title='100_0708.JPG' alt='100_0708.JPG' id='image_view_78' /></a></li>
+	
+
+		<li><a href='http://www.worldfamilyarcade.com/index.php/gallery/image/77-me-sitton-on-moter-bike-out-side-miami-ink-thats-on-tv/' title='Me sitton on moter bike out side miami ink thats on tv'><img src='http://174.142.241.164/uploads/1285708138/tn_gallery_8_2_37750.jpg' class='galattach' title='Me sitton on moter bike out side miami ink thats on tv' alt='Me sitton on moter bike out side miami ink thats on tv' id='image_view_77' /></a></li>
+	
+	</ul>
+</div>
+<br style='clear:both;' />
+				
+										<div class='category_block block_wrap'>
+						<h3 id='category_1' class='maintitle'><a class='toggle right' href='#' title="Toggle this category">Toggle this category</a> <a href="http://www.worldfamilyarcade.com/index.php/forum/1-world-family-global/" title='View category'>World Family Global</a></h3>
+						<table class='ipb_table' summary="Forums within the category 'World Family Global'">
+							<tr class='header'>
+								<th scope='col' class='col_c_icon'>&nbsp;</th>
+								<th scope='col' class='col_c_forum'>Forum</th>
+								<th scope='col' class='col_c_stats stats'>Stats</th>
+								<th scope='col' class='col_c_post'>Last Post Info</th>
+							</tr>
+							<!-- / CAT HEADER -->
+							
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_4' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=4&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_4", "f_unread", markerURL + "&forumid=4" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/4-world-family-welcome/" title='Go to forum'>World Family Welcome</a></h4>
+											<p class='desc'>This forum is to be used to welcome our new members and also for our new members to let us know a little about themselves</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>65 Topics</li>
+												<li>13 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php/topic/119-welcome-to-world-family-arcade-pigeon/page__view__getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php/topic/119-welcome-to-world-family-arcade-pigeon/page__view__getlastpost' title='View last post'>25 January 2011 - 05:29 AM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.worldfamilyarcade.com/index.php/topic/119-welcome-to-world-family-arcade-pigeon/page__view__getnewpost' title='Go to the first unread post: Welcome To World Family Arcade: pigeon'>Welcome To World Family Arc...</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'>legion</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_22' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=22&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_22", "f_unread", markerURL + "&forumid=22" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/22-world-family-general-discussions/" title='Go to forum'>World Family General Discussions</a></h4>
+											<p class='desc'>Open for all discussions, keep it clean and safe</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>6 Topics</li>
+												<li>21 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php/topic/75-todays-funny-interview/page__view__getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php/topic/75-todays-funny-interview/page__view__getlastpost' title='View last post'>28 January 2011 - 01:22 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.worldfamilyarcade.com/index.php/topic/75-todays-funny-interview/page__view__getnewpost' title='Go to the first unread post: Today&#39;s Funny interview'>Today&#39;s Funny interview</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/32-windwalker/' title='View Profile'>Windwalker</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_30' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=30&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_30", "f_unread", markerURL + "&forumid=30" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/30-world-family-videos/" title='Go to forum'>World Family Videos</a></h4>
+											<p class='desc'>Post your videos funny and otherwise in this forum</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>5 Topics</li>
+												<li>1 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li>15 January 2011 - 04:29 PM</li>
+													
+													<li><strong>In:</strong> <i>Protected Forum</i></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'>legion</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_26' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=26&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_cat_unread.png' alt='Unread category' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_26", "f_cat_unread", markerURL + "&forumid=26" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/26-world-family-paranormal/" title='Go to forum'>World Family Paranormal</a></h4>
+											<p class='desc'>Our section for paranormal</p>
+									
+											
+												<h5 class='hide'>Subforums:</h5>
+												<ol class='subforums' id='subforums_26'>
+												
+													<li class='newposts'><a href="http://www.worldfamilyarcade.com/index.php/forum/27-ghost-hunters/" title='Go to forum'>Ghost Hunters</a></li>
+												
+
+													<li class='newposts'><a href="http://www.worldfamilyarcade.com/index.php/forum/28-ghost-adventures/" title='Go to forum'>Ghost Adventures</a></li>
+												
+
+													<li class='newposts'><a href="http://www.worldfamilyarcade.com/index.php/forum/29-paranormal-state/" title='Go to forum'>Paranormal State</a></li>
+												
+												</ol>
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>5 Topics</li>
+												<li>4 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li>05 December 2010 - 07:40 AM</li>
+													
+													<li><strong>In:</strong> <i>Protected Forum</i></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/32-windwalker/' title='View Profile'>Windwalker</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_2' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=2&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_2", "f_unread", markerURL + "&forumid=2" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/2-world-family-site-news/" title='Go to forum'>World Family Site News</a></h4>
+											<p class='desc'>What is happening or what may be coming up will be placed in this forum regarding the site</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>4 Topics</li>
+												<li>2 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php/topic/8-bouncy-mail-is-here/page__view__getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php/topic/8-bouncy-mail-is-here/page__view__getlastpost' title='View last post'>21 January 2011 - 08:15 AM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.worldfamilyarcade.com/index.php/topic/8-bouncy-mail-is-here/page__view__getnewpost' title='Go to the first unread post: Bouncy Mail is Here &#33;&#33;'>Bouncy Mail is Here !!</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'>legion</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_3' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=3&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_3", "f_unread", markerURL + "&forumid=3" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/3-world-family-support/" title='Go to forum'>World Family Support</a></h4>
+											<p class='desc'>This forum is to be used for your support questions regarding the forum's.  If you are not sure where to put your questions, put them here and we will move them to the appropriate category if need be.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>2 Topics</li>
+												<li>1 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php/topic/115-shout-box/page__view__getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php/topic/115-shout-box/page__view__getlastpost' title='View last post'>21 January 2011 - 03:26 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.worldfamilyarcade.com/index.php/topic/115-shout-box/page__view__getnewpost' title='Go to the first unread post: Shout Box'>Shout Box</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'>legion</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_13' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=13&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_13", "f_unread", markerURL + "&forumid=13" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/13-front-page-news/" title='Go to forum'>Front Page News</a></h4>
+											<p class='desc'>News that will be placed on the portal will be put here</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>2 Topics</li>
+												<li>0 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php/topic/18-site-rules-and-regulations/page__view__getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php/topic/18-site-rules-and-regulations/page__view__getlastpost' title='View last post'>21 June 2010 - 06:09 AM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.worldfamilyarcade.com/index.php/topic/18-site-rules-and-regulations/page__view__getnewpost' title='Go to the first unread post: Site rules and regulations'>Site rules and regulations</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'>legion</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+						</table>
+					</div>
+				
+			
+
+				
+										<div class='category_block block_wrap'>
+						<h3 id='category_5' class='maintitle'><a class='toggle right' href='#' title="Toggle this category">Toggle this category</a> <a href="http://www.worldfamilyarcade.com/index.php/forum/5-world-family-arcade/" title='View category'>World Family Arcade</a></h3>
+						<table class='ipb_table' summary="Forums within the category 'World Family Arcade'">
+							<tr class='header'>
+								<th scope='col' class='col_c_icon'>&nbsp;</th>
+								<th scope='col' class='col_c_forum'>Forum</th>
+								<th scope='col' class='col_c_stats stats'>Stats</th>
+								<th scope='col' class='col_c_post'>Last Post Info</th>
+							</tr>
+							<!-- / CAT HEADER -->
+							
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_6' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=6&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_6", "f_unread", markerURL + "&forumid=6" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/6-world-family-arcade-news/" title='Go to forum'>World Family Arcade News</a></h4>
+											<p class='desc'>Any news regarding the Arcade such as upgrades and new add-ons will be placed here</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>4 Topics</li>
+												<li>2 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php/topic/120-31x-skins-by-legion/page__view__getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php/topic/120-31x-skins-by-legion/page__view__getlastpost' title='View last post'>25 January 2011 - 08:39 AM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.worldfamilyarcade.com/index.php/topic/120-31x-skins-by-legion/page__view__getnewpost' title='Go to the first unread post: 3.1.x Skins by Legion'>3.1.x Skins by Legion</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'>legion</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_7' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=7&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_7", "f_unread", markerURL + "&forumid=7" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/7-world-family-arcade-gaming/" title='Go to forum'>World Family Arcade Gaming</a></h4>
+											<p class='desc'>Feel free to discuss any type of gaming in this area</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>1 Topics</li>
+												<li>1 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php/topic/81-arcade-scores/page__view__getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php/topic/81-arcade-scores/page__view__getlastpost' title='View last post'>01 December 2010 - 08:22 AM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.worldfamilyarcade.com/index.php/topic/81-arcade-scores/page__view__getnewpost' title='Go to the first unread post: Arcade Scores'>Arcade Scores</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'>legion</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<a id='forum_img_8' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=8&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_8", "f_unread", markerURL + "&forumid=8" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/8-world-family-arcade-broken-games/" title='Go to forum'>World Family Arcade Broken Games</a></h4>
+											<p class='desc'>Please utilize this forum to report any broken games you may encounter in the Arcade</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>4 Topics</li>
+												<li>3 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php/topic/45-bubble-fun/page__view__getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php/topic/45-bubble-fun/page__view__getlastpost' title='View last post'>23 July 2010 - 12:29 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.worldfamilyarcade.com/index.php/topic/45-bubble-fun/page__view__getnewpost' title='Go to the first unread post: Bubble Fun'>Bubble Fun</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/7-tipper/' title='View Profile'>tipper</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_read.png' alt='Read forum' title='Read forum' />
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/9-world-family-arcade-game-requests/" title='Go to forum'>World Family Arcade Game Requests</a></h4>
+											<p class='desc'>Please use this forum to request games that you cannot find in the Arcade</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>0 Topics</li>
+												<li>0 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php?showtopic=0&amp;view=getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php?showtopic=0&amp;view=getlastpost' title='View last post'>--</a></li>
+													
+													<li><strong>In:</strong> ----</li>
+													<li>
+														<strong>By:</strong> 
+														
+															----
+														
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+						</table>
+					</div>
+				
+			
+
+				
+										<div class='category_block block_wrap'>
+						<h3 id='category_10' class='maintitle'><a class='toggle right' href='#' title="Toggle this category">Toggle this category</a> <a href="http://www.worldfamilyarcade.com/index.php/forum/10-world-family-arcade-mail/" title='View category'>World Family Arcade Mail</a></h3>
+						<table class='ipb_table' summary="Forums within the category 'World Family Arcade Mail'">
+							<tr class='header'>
+								<th scope='col' class='col_c_icon'>&nbsp;</th>
+								<th scope='col' class='col_c_forum'>Forum</th>
+								<th scope='col' class='col_c_stats stats'>Stats</th>
+								<th scope='col' class='col_c_post'>Last Post Info</th>
+							</tr>
+							<!-- / CAT HEADER -->
+							
+								<tr class='row2'>
+										<td class='altrow'>
+											
+												<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_read.png' alt='Read forum' title='Read forum' />
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/11-world-family-arcade-mail/" title='Go to forum'>World Family Arcade Mail</a></h4>
+											<p class='desc'>Questions regarding the mail system should be placed here</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>0 Topics</li>
+												<li>0 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php?showtopic=0&amp;view=getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php?showtopic=0&amp;view=getlastpost' title='View last post'>--</a></li>
+													
+													<li><strong>In:</strong> ----</li>
+													<li>
+														<strong>By:</strong> 
+														
+															----
+														
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+						</table>
+					</div>
+				
+			
+
+				
+										<div class='category_block block_wrap'>
+						<h3 id='category_23' class='maintitle'><a class='toggle right' href='#' title="Toggle this category">Toggle this category</a> <a href="http://www.worldfamilyarcade.com/index.php/forum/23-skins-by-legion/" title='View category'>Skins By Legion</a></h3>
+						<table class='ipb_table' summary="Forums within the category 'Skins By Legion'">
+							<tr class='header'>
+								<th scope='col' class='col_c_icon'>&nbsp;</th>
+								<th scope='col' class='col_c_forum'>Forum</th>
+								<th scope='col' class='col_c_stats stats'>Stats</th>
+								<th scope='col' class='col_c_post'>Last Post Info</th>
+							</tr>
+							<!-- / CAT HEADER -->
+							
+								<tr class='row1'>
+										<td class='altrow'>
+											
+												<a id='forum_img_24' href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=forum&amp;forumid=24&amp;returntoforumid=0&amp;i=1" title="Mark forum as read?" class='forum_marker'>
+													<img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/f_unread.png' alt='Unread forum' title='Mark as read' />
+												</a>
+												<script type='text/javascript'>
+													ipb.global.registerMarker( "forum_img_24", "f_unread", markerURL + "&forumid=24" );
+												</script>
+											
+										</td>
+										<td>
+											<h4><a href="http://www.worldfamilyarcade.com/index.php/forum/24-skins-for-ipb-312/" title='Go to forum'>Skins for IPB 3.1.2</a></h4>
+											<p class='desc'>The following skins were created for IPB 3.1.2 and may not work on previous installations.</p>
+									
+											
+											<!-- Skinnote: Clean up queued stuff -->
+											
+										</td>
+										<td class='altrow stats'>
+											<ul>
+												<li>17 Topics</li>
+												<li>7 Replies</li>
+											</ul>
+										</td>
+										<td>
+											<ul class='last_post'>
+												
+														<li><a href='http://www.worldfamilyarcade.com/index.php/topic/127-elegance/page__view__getlastpost' title='View last post'><img src='http://www.worldfamilyarcade.com/public/style_images/MensClub/last_post.png' alt='' title='View last post' /></a> <a href='http://www.worldfamilyarcade.com/index.php/topic/127-elegance/page__view__getlastpost' title='View last post'>Yesterday, 08:16 PM</a></li>
+													
+													<li><strong>In:</strong> <a href='http://www.worldfamilyarcade.com/index.php/topic/127-elegance/page__view__getnewpost' title='Go to the first unread post: Elegance'>Elegance</a></li>
+													<li>
+														<strong>By:</strong> 
+														
+																<a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='View Profile'>legion</a>&nbsp;
+															
+													</li>
+											</ul>
+										</td>
+									</tr>
+							
+						</table>
+					</div>
+				
+			
+		
+	</div>
+</div>
+<ul id='stat_links' class='filter_bar rounded'>
+	<li><a href="http://www.worldfamilyarcade.com/index.php?app=core&amp;module=search&amp;do=active" title="View today's active content">Today's active content</a></li>
+	<li><a href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=extras&amp;section=stats&amp;do=leaders" title="View the moderating team">The moderating team</a></li>
+	<li><a href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=extras&amp;section=stats" title="View today's top 20 posters">Today's top 20 posters</a></li>
+	<li><a href="http://www.worldfamilyarcade.com/index.php?app=members&amp;module=list&amp;max_results=20&amp;sort_key=posts&amp;sort_order=desc&amp;filter=ALL" title="View the board&#39;s overall top posters">Overall top posters</a></li>
+</ul>
+<div id='board_statistics' class='statistics general_box clearfix'>
+	
+		<div id='stats'>
+			<h2>Our Board Statistics</h2>
+			<dl>
+				<dt>Total Posts</dt>
+				<dd>170</dd>
+				<dt>Total Members</dt>
+				<dd>62</dd>
+				<dt>Newest Member</dt>
+				<dd><a href='http://www.worldfamilyarcade.com/index.php/user/87-pigeon/' title='View Profile'><b><span style='color:#9900CC;'>pigeon</span></b></a>&nbsp;&nbsp;</dd>
+				<dt>Online At Once Record</dt>
+				<dd>70<br /><span class='extra'>09 January 2011 - 05:44 AM</span></dd>
+			</dl>
+		</div>
+	
+	<div id='active_users' class='stats_list'>
+			<h2>
+				4 active user(s) <span>(in the past 15 minutes)</span><br />
+				<span class='desc'>2 members, 2 guests, 0 anonymous users | Show by: <a href='http://www.worldfamilyarcade.com/index.php?app=members&amp;module=online&amp;sort_order=desc'>Last Click</a> or <a href='http://www.worldfamilyarcade.com/index.php?app=members&amp;module=online&amp;sort_key=name&amp;sort_order=asc&amp;show_mem=reg'>Member Name</a></span>
+			</h2>
+			
+				<p>
+					<span class='name'><a href='http://www.worldfamilyarcade.com/index.php/user/1-legion/' title='Today, 11:01 AM'><b><span style='color:blue'>legion</span></b></a>,</span> <span class='name'>Google,</span> <span class='name'><a href='http://www.worldfamilyarcade.com/index.php/user/7-tipper/' title='Today, 10:59 AM'><b><span style='color:blue'>tipper</span></b></a>,</span> <span class='name'>Yahoo</span>					
+				</p>
+			
+				<br />
+				<ul>
+					<li><a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;section=view&amp;module=list&amp;filter=9'><b><span style='color:blue'>Owners</span></b></a> | <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;section=view&amp;module=list&amp;filter=4'><b><span style='color:red;'>Administrators</span></b></a> | <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;section=view&amp;module=list&amp;filter=6'><b><span style='color:#6699CC;'>Moderators</span></b></a> | <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;section=view&amp;module=list&amp;filter=15'><b><span style='color:#8B7500	;'>Contributor</span></b></a> | <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;section=view&amp;module=list&amp;filter=11'><b><span style='color:#FF00FF;'>Lady Gamers</span></b></a> | <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;section=view&amp;module=list&amp;filter=12'><b><span style='color:#691F01;'>Men Gamers</span></b></a> | <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;section=view&amp;module=list&amp;filter=3'><b><span style='color:#9900CC;'>Members</span></b></a> | <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;section=view&amp;module=list&amp;filter=14'><b><span style='color:#6633FF;'>The Future</span></b></a> | <a href='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=members&amp;section=view&amp;module=list&amp;filter=13'><b><span style='color:#BF00BF;'>Facebook Gamers</span></b></a></li>
+				</ul>
+
+		</div><script type='text/javascript'>
+	function toggleMOT()
+	{
+		if ( $('mot_body').hasClassName('collapsedMOT') )
+		{
+			$('mot_body').removeClassName('collapsedMOT');
+			new Effect.BlindDown( $( $('mot_body') ) );
+			ipb.Cookie.set( 'membersOnlineToday', 0, 1 );
+			$('mot_expand').hide();
+			$('mot_collapse').show();
+		}
+		else
+		{
+			$('mot_body').addClassName('collapsedMOT');
+			new Effect.BlindUp( $( $('mot_body') ) );
+			ipb.Cookie.set( 'membersOnlineToday', 1, 1 );
+			$('mot_expand').show();
+			$('mot_collapse').hide();
+		}
+	}
+</script>
+	<div class="stats_list">
+		<h2>Members Online Today: 5&nbsp;<span id='mot_expand' style='display: none;'>[<a href='javascript:toggleMOT()'>Expand</a>]</span><span id='mot_collapse' style='display: inline;'>[<a href='javascript:toggleMOT()'>Collapse</a>]</span></h2>
+		<p id="mot_body">
+			Most members ever online in one day was <strong>11</strong>, last accomplished on <strong>26 Jun 2010</strong>.<br /><br />
+				The following members have visited today:<br />
+				<span class='name'><a hovercard-ref="member" hovercard-id="86" class="_hovertrigger" href='http://www.worldfamilyarcade.com/index.php/user/86-jeffrey-messick/'><b><span style='color:#BF00BF;'>Jeffrey Messick</span></b></a>&nbsp;,</span> <span class='name'><a hovercard-ref="member" hovercard-id="1" class="_hovertrigger" href='http://www.worldfamilyarcade.com/index.php/user/1-legion/'><b><span style='color:blue'>legion</span></b></a>&nbsp;,</span> <span class='name'><a hovercard-ref="member" hovercard-id="7" class="_hovertrigger" href='http://www.worldfamilyarcade.com/index.php/user/7-tipper/'><b><span style='color:blue'>tipper</span></b></a>&nbsp;,</span> <span class='name'><a hovercard-ref="member" hovercard-id="8" class="_hovertrigger" href='http://www.worldfamilyarcade.com/index.php/user/8-weeannie/'><b><span style='color:#6699CC;'>weeannie</span></b></a>&nbsp;,</span> <span class='name'><a hovercard-ref="member" hovercard-id="32" class="_hovertrigger" href='http://www.worldfamilyarcade.com/index.php/user/32-windwalker/'><b><span style='color:#8B7500	;'>Windwalker</span></b></a>&nbsp;</span>				
+								
+		</p>
+	</div>
+	<div id='cal_events' class='stats_list'>
+		<h2>Upcoming Calendar Events</h2>
+		
+			<p>There are no forthcoming calendar events</p>
+		
+	</div>
+	
+	
+			<div id='cal_bdays' class='stats_list'>
+				<h2>0 member(s) have a birthday today</h2>
+				<p>No members are celebrating a birthday today</p>
+			</div>
+		
+	
+</div>
+
+				
+				<br class='clear' />
+			</div>
+			<div id='footer_utilities' class='clearfix clear rounded'>
+				<h2 class='hide'>Skin and Language</h2>
+				
+						<form action="http://www.worldfamilyarcade.com/index.php?" method="post" class='left'>
+							<fieldset>
+								<input type='hidden' name='k' value='880ea6a14ea49e853634fbdc5015a024' />
+								<label for='newSkin' class='hide'>Theme:</label>
+								<select name="settingNewSkin" id='newSkin'>
+									
+<option id='skinSetDD_1'  value="1">IP.Board</option>
+<option id='skinSetDD_2'  value="2">IP.Board Mobile</option>
+<option id='skinSetDD_15'  value="15">LegionMaroon</option>
+<option id='skinSetDD_16'  value="16">TipperGreen</option>
+<option id='skinSetDD_17'  value="17">windblue</option>
+<option id='skinSetDD_18'  value="18">AWT (Import)</option>
+<option id='skinSetDD_20'  value="20">FP_News</option>
+<option id='skinSetDD_21'  value="21">Brown_Bag</option>
+<option id='skinSetDD_64'  value="64">CountryLiving</option>
+<option id='skinSetDD_66'  value="66">LadiesOnly</option>
+<option id='skinSetDD_67' selected="selected" value="67">MensClub</option>
+<option id='skinSetDD_68'  value="68">Valentines (Import)</option>
+<option id='skinSetDD_69'  value="69">Elegance</option>
+								</select>
+								<input type='submit' value='Go' class='input_submit alt' id='newSkinSubmit' />
+							</fieldset>
+						</form>
+					
+				<form action="http://www.worldfamilyarcade.com/index.php?" method="post" class='left'>
+					<fieldset>
+						<input type='hidden' name='k' value='880ea6a14ea49e853634fbdc5015a024' />
+						<input type='hidden' name='setlanguage' value='1' />
+						<input type="hidden" name="langurlbits" value="&amp;cal_id=" />
+						<label for='newLang' class='hide'>Language:</label>
+						<select name="langid" id='newLang'>
+								
+<option value='1' selected="selected">English (USA)</option>
+						</select>
+						<input type='submit' class='input_submit alt' value='Go' id='newLangSubmit' />
+					</fieldset>
+				</form>
+				<h2 class='hide'>Execution Stats</h2>
+				<ul class='right'>
+					<li>Time Now: Feb 03 2011 11:03 AM
+						<!-- No referrer, nothing to track. -->
+					</li>
+					
+				</ul>
+			</div>
+			<!-- __FOOTER__ -->
+			<!-- /__FOOTER__ -->
+			
+			<div id='board_footer'>
+				<ul id='utility_links' class='left'>
+					<li><a href='#top' id='backtotop' title='Go to top'>Back To Top</a></li>
+					<li><a href='http://www.worldfamilyarcade.com/' title='Forum Home'>Forum Home</a></li>
+					<li><a href="http://www.worldfamilyarcade.com/index.php?app=core&amp;module=global&amp;section=login&amp;do=deleteCookies&amp;k=880ea6a14ea49e853634fbdc5015a024" title='Delete cookies set by this board'>Delete My Cookies</a></li>
+					<li><a href="http://www.worldfamilyarcade.com/index.php?app=forums&amp;module=forums&amp;section=markasread&amp;marktype=all&amp;k=880ea6a14ea49e853634fbdc5015a024" title='Mark all as read'>Mark Board As Read</a></li>
+				</ul>
+				<center>Skin created by <a href='http://www.worldfamilyarcade.com'>Legionaire</a>@worldfamilyarcade.com
+				<!-- Copyright Information -->
+        				  <p id='copyright'>
+        				  	<a href='http://www.invisionpower.com/products/board/' title='Community Forum Software by Invision Power Services'>Community Forum Software by IP.Board</a>
+        				  <br />Licensed to: Legionaire @ World Family Arcade</p>
+		<!-- / Copyright -->
+			</div>
+			<div><img src='http://www.worldfamilyarcade.com/index.php?s=cafa90c24869f0af1e0cbfe4a358b342&amp;app=core&amp;module=task' alt='' style='border: 0px;height:1px;width:1px;' /></div>
+			
+		</div>
+	</body>
+</html>

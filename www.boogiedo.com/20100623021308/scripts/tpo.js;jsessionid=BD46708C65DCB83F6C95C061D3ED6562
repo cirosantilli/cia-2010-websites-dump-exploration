@@ -1,0 +1,94 @@
+function getObj(elementId)
+{
+	if (typeof elementId == "string")
+	{
+		return document.getElementById(elementId);
+	}
+
+	return elementId;
+}
+
+// Called when the cursor goes over a button to highlight it
+function buttonOver(pImg, extra)
+{
+	var eSrc = getObj(pImg);
+	var className = 'submit-input-hover';
+	if (extra != null)
+ 		className = className + extra;
+
+	eSrc.className = className;
+}
+
+// Called when the cursor moves out from a button
+function buttonOut(pImg, extra)
+{
+	var eSrc = getObj(pImg);
+	var className = 'submit-input';
+	if (extra != null)
+ 		className = className + extra;
+
+	eSrc.className = className;	
+}
+
+// not used as it did not work but good example code for now
+function showAllFields(tableId, show)
+{
+	var tableObj = dojo.byId(tableId);
+	var displayStyle;
+	if(show)
+		displayStyle = 'none';
+	else
+		displayStyle = 'inline';
+
+	var tbody = tableObj.getElementsByTagName("tbody")[0];	
+	for(var i = 0; i < tbody.rows.length; i++)
+    {
+        var row = tbody.rows[i];
+		for(var j = 0; j < row.cells.length; j++)
+		{
+			var element = row.cells[j]
+			if(element.important)
+			{
+				//do nothing
+				alert(element);
+			}
+			else
+			{
+				element.style.display = displayStyle;
+			}
+		}
+
+
+	}
+
+	if(show)
+	{
+		dojo.byId('showImportant').style.display = 'inline';
+		dojo.byId('showAll').style.display = 'none';
+	}
+	else
+	{
+		dojo.byId('showAll').style.display = 'inline';
+		dojo.byId('showImportant').style.display = 'none';
+	}
+}
+
+var advertDialog;
+function viewAllLinks()
+{
+    if(!advertDialog)
+    {
+        var advertDialog = new dijit.Dialog({
+            href: advertHref,
+            style: 'width:600px;height:450px',
+            title: 'affiliates'
+        });
+    }
+    advertDialog.show();
+}
+
+function setFocus(obj)
+{
+	if(obj != null)
+		obj.focus();
+}

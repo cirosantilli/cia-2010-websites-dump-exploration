@@ -1,0 +1,16 @@
+	$().ready(function() { $("#layout_box_member_login").validate(
+		{
+			rules: {
+				username: {
+					required: true,
+					email: true
+				},
+				password: "required"
+				
+			},
+			messages: {
+				username: "your email is invalid",
+				password:"required field"
+			}
+		}
+	);});

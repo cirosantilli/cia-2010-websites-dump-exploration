@@ -1,0 +1,1 @@
+document.write('<table width="100%"  border="0" cellspacing="0" cellpadding="0">      <tr>        <td><img src="../images/di.gif" width="790" height="78" border="0" usemap="#Map"></td></tr>    </table><map name="Map">  <area shape="rect" coords="505,61,608,75" href="http://www.miibeian.gov.cn" target="_blank"></map>')

@@ -1,0 +1,22 @@
+jQuery(document).ready(function(){
+	
+	
+	if(jQuery(".enable_cron_job:checked").html()  == null){
+		
+		jQuery("#cron_job_mode").css("display","none");
+		jQuery(this).toggleClass("active");
+		
+	}
+
+	
+	
+	jQuery(".enable_cron_job").change(function(){
+		jQuery("#cron_job_mode").slideToggle("slow");
+		jQuery(this).toggleClass("active");
+		
+	});
+	
+	
+	
+	
+});

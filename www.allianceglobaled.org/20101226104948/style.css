@@ -1,0 +1,251 @@
+
+/*
+USAGE: All you have to do is include this one line in your CSS file, with the
+tag names to which you want the script applied:
+*/
+
+img, li, ul{ behavior: url(/iepngfix.htc) }
+.pngfix {behavior: url(/iepngfix.htc) }
+.submenu {behavior: url(/iepngfix.htc) }
+
+
+/*
+Alternatively, you can specify that this will apply to all tags like so:
+* { behavior: url(iepngfix.htc) }
+*/
+
+
+body {font-family: tahoma, Helvetica, sans-serif; font-size:13px; line-height:25px; margin:0; background:url(http://67.199.88.88/images/bg.jpg) repeat-x;}
+
+.mainnav{font-family:verdana, Helvetica, sans-serif; font-size:12px;}
+
+td {font-family: tahoma, Helvetica, sans-serif;}
+
+th {font-family: tahoma, Helvetica, sans-serif;}
+
+
+.vert_nav {
+  margin-bottom: 1em;
+  width: 240px;
+}
+
+.vert_nav a {	
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+.vert_nav a:visited {
+  text-decoration: none;
+}
+.vert_nav a:hover {
+  background-color: #5C661E;
+}
+
+.level2 div {
+  line-height: 11px;
+  border: 1px solid #CBC9C9;
+  border-width: 1px 1px 0 1px;
+}
+.level2 a {
+  font: normal 11px Verdana;
+  background-color: #545050;
+  padding: 0.5em;
+  border-bottom: 1px solid #CBC9C9; 
+  padding-right: 1em;
+}
+.homepagelink{text-decoration:none; color:#9d0620;}
+.homepagelink:hover{text-decoration:underline;}
+
+.ulclass {
+    
+    line-height:1.4;
+    list-style-type:none;
+    padding:2px 0px 2px 0px;
+    margin:0px;
+    vertical-align:bottom;
+}
+.liclass {
+    padding-left:25px;
+    /*background:transparent url(http://alliance.mannionwebdesign.com/images/flower_bullet.png) no-repeat;*/
+    background-position:0 1px;
+    height:22px;
+    vertical-align:bottom;	
+}
+
+a{text-decoration:none; color:#9d0620;}
+a:hover{text-decoration:underline;}
+.breadcrumbs{text-decoration:none; font-family:tahoma; color:#611f17; font-size:14px; font-weight:normal;}
+.othernav{color:#990033; font-size:12px; font-weight:bold; font-family:helvetica;}
+
+.menu{color:#000000; text-decoration:none;}
+.menu:hover{text-decoration:none;}
+
+h1{font-size:24px; color:#bc880a; font-family:tahoma; font-weight:bold;}
+h2{font-size:16px; color:#611f17; font-family:verdana; font-weight:500;}
+
+
+
+#dropmenudiv{
+position:absolute;
+border-bottom-width: 1px solid #cccccc;
+font:11px tahoma;
+font-weight:bold;
+line-height:18px;
+z-index:100;
+background:url(images/green2.png);
+background-color:#cccccc;
+}
+
+#dropmenudiv a{
+width: 100%;
+display: block;
+text-indent: 3px;
+border:1px solid #999999;
+border-bottom: 0px;
+padding: 2px 0;
+text-decoration: none;
+font-weight: bold;
+font-family:tahoma, Helvetica, sans-serif;
+color:#ffffff;
+}
+
+#dropmenudiv a:hover { /*hover background color*/
+background-color: #9d0620;
+color:#FFFFFF;
+text-decoration:none;
+}
+
+
+.glossymenu{
+margin: 5px 0;
+padding: 0;
+padding-bottom:5px;
+width: 240px; /*width of menu*/
+border: 1px solid #9A9A9A;
+border-bottom-width: 0;
+}
+
+.glossymenu a.menuitem{
+background: black url(images/green.png) repeat-x bottom left;
+font: bold 11px "tahoma", "helvetica", Verdana, Helvetica, sans-serif;
+color: white;
+display: block;
+position: relative; /*To help in the anchoring of the ".statusicon" icon image*/
+width: auto;
+
+padding-left: 10px;
+padding-bottom:10px;
+padding-top:10px;
+text-decoration: none;
+}
+
+
+.glossymenu a.menuitem:visited, .glossymenu .menuitem:active{
+color: white;
+}
+
+.glossymenu a.menuitem .statusicon{ /*CSS for icon image that gets dynamically added to headers*/
+position: absolute;
+top: 5px;
+right: 5px;
+border: none;
+}
+
+.glossymenu a.menuitem:hover{
+background-image: url(images/glossyback2.png);
+}
+
+.glossymenu div.submenu{ /*DIV that contains each sub menu*/
+background: #cc9933;
+}
+
+.glossymenu div.submenu ul{ /*UL of each sub menu*/
+list-style-type: none;
+margin: 0;
+padding: 0;
+}
+
+.glossymenu div.submenu ul li{
+border-bottom: 1px solid #9d0620;
+}
+
+.glossymenu div.submenu ul li a{
+display: block;
+font: normal 11px "tahoma";
+color: white;
+font-weight:bold;
+text-decoration: none;
+padding: 2px 0;
+padding-left: 10px;
+}
+
+.glossymenu div.submenu ul li a:hover {
+background: #DFDCCB;
+color: black;
+}
+
+.footer {
+
+line-height: 1.25em;
+
+}
+A.footer:link {
+	color: #FFFFFF;
+}
+
+A.footer:visited {
+	color: #FFFFFF;
+}
+
+A.footer:hover {
+	color: #FFFFFF;
+}
+
+
+.bullet-list {
+    color: #FFFFFF;
+}
+.bullet-list A {
+    font-family: verdana;
+    font-size: 12px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.bullet-list A:visited {
+    font-family: verdana;
+    font-size: 12px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.bullet-list A:active {
+    font-family: verdana;
+    font-size: 12px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.bullet-list A:hover {
+    text-decoration: none;
+    font-family: verdana;
+    font-size: 12px;
+    font-weight: bold;
+    border-bottom: 1px solid #9D0620;
+}
+div.bullet-list ul {
+    list-style: none;
+	list-style-type: none;
+	list-style-position: outside;
+}
+div.bullet-list li {
+    background-image: url(http://67.199.88.88/images/black_bullet.png);
+    font-family: verdana;
+    font-size: 12px;
+    font-weight: bold;
+    font-color: #FFFFFF;
+    line-height: 24px;
+    padding-left: 2em;
+    background-repeat: no-repeat;
+    background-position: 0 0.4em;
+}

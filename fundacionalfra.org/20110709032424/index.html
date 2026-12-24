@@ -1,0 +1,713 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es-es" lang="es-es" >
+<head>
+ <link href="/favicon.ico" type="image/x-icon" rel="shortcut icon" />
+ <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="Fundacion Alfra, Alfra Puebla, Fundación, Fundación Alfra, Puebla, casa del abue, abuelitos" />
+  <meta name="title" content="Fundación AL&FRA  A.C" />
+  <meta name="author" content="Administrator" />
+  <meta name="description" content="Fundacion Alfra, Alfra Puebla, Fundación, Fundación Alfra, Puebla, casa del abue, abuelitos" />
+  <meta name="generator" content="Joomla! 1.5 - Open Source Content Management" />
+  <title>Fundación AL&amp;FRA  A.C</title>
+  <link href="/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+  <link rel="stylesheet" href="/media/system/css/modal.css" type="text/css" />
+  <link rel="stylesheet" href="http://fundacionalfra.org/components/com_k2/css/k2.css" type="text/css" />
+  <link rel="stylesheet" href="/modules/mod_tweetxt/media/twitter.css" type="text/css" />
+  <link rel="stylesheet" href="/modules/mod_stalker/assets/css/stalker.css" type="text/css" />
+  <link rel="stylesheet" href="http://fundacionalfra.org/modules/mod_djimageslider/assets/style.css" type="text/css" />
+  <style type="text/css">
+    <!--
+#twitterbg {background:url('http://a1.twimg.com/profile_background_images/219796906/logotipo_final_en_negro.JPG') repeat-x #C0DEED;color: #333333;}#twitterbg a {color: #0084B4;}
+		/* Styles for DJ Image Slider with module id 67 */
+		#djslider-loader67 {
+			margin: 0 auto;
+			position: relative;
+			height: 400px; 
+			width: 936px;
+		}
+		#djslider67 {
+			margin: 0 auto;
+			position: relative;
+			height: 400px; 
+			width: 936px;
+			display: none;
+		}
+		#slider-container67 {
+			position: absolute;
+			overflow:hidden;
+			left: 0; 
+			top: 0;
+			height: 400px; 
+			width: 936px;			
+		}
+		#djslider67 ul#slider67 {
+			margin: 0 !important;
+			padding: 0 !important;
+			border: 0 !important;
+		}
+		#djslider67 ul#slider67 li {
+			list-style: none outside !important;
+			float: left;
+			margin: 0 !important;
+			border: 0 !important;
+			padding: 0 0px 0px 0 !important;
+			position: relative;
+			height: 400px;
+			width: 936px;
+			background: none;
+			overflow: hidden;
+		}
+		#slider67 li img {
+			width: 936px;
+			height: auto;
+			border: 0 !important;
+		}
+		#slider67 li a img, #slider67 li a:hover img {
+			border: 0 !important;
+		}
+		
+		/* Slide description area */
+		#slider67 .slide-desc {
+			position: absolute;
+			bottom: 0px;
+			left: 0px;
+			width: 936px;
+		}
+		#slider67 .slide-desc-in {
+			position: relative;
+		}
+		#slider67 .slide-desc-bg {
+			position:absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+		}
+		#slider67 .slide-desc-text {
+			position: relative;
+		}
+		#slider67 .slide-desc-text h3 {
+			display: block !important;
+		}
+		
+		/* Navigation buttons */
+		#navigation67 {
+			position: relative;
+			top: 30px; 
+			margin: 0 5px;
+			text-align: center !important;
+		}
+		#prev67 {
+			cursor: pointer;
+			display: block;
+			position: absolute;
+			left: 0;
+			
+		}
+		#next67 {
+			cursor: pointer;
+			display: block;
+			position: absolute;
+			right: 0;
+			
+		}
+		#play67, 
+		#pause67 {
+			cursor: pointer;
+			display: block;
+			position: absolute;
+			left: 47%;
+			
+		}
+		#cust-navigation67 {
+			position: absolute;
+			top: 10px;
+			right: 10px;
+			z-index: 15;
+			display: none;
+		}
+		
+    -->
+  </style>
+  <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
+  <script type="text/javascript" src="http://fundacionalfra.org/plugins/system/scjquery/noconflict.js"></script>
+  <script type="text/javascript" src="/media/system/js/mootools.js"></script>
+  <script type="text/javascript" src="/media/system/js/modal.js"></script>
+  <script type="text/javascript" src="http://fundacionalfra.org/components/com_k2/js/k2.js"></script>
+  <script type="text/javascript" src="/media/system/js/caption.js"></script>
+  <script type="text/javascript" src="/plugins/content/avreloaded/silverlight.js"></script>
+  <script type="text/javascript" src="/plugins/content/avreloaded/wmvplayer.js"></script>
+  <script type="text/javascript" src="/plugins/content/avreloaded/swfobject.js"></script>
+  <script type="text/javascript" src="/plugins/content/avreloaded/avreloaded.js"></script>
+  <script type="text/javascript" src="http://fundacionalfra.org/modules/mod_djimageslider/assets/slider.js"></script>
+  <script type="text/javascript">
+
+		window.addEvent('domready', function() {
+
+			SqueezeBox.initialize({});
+
+			$$('a.modal').each(function(el) {
+				el.addEvent('click', function(e) {
+					new Event(e).stop();
+					SqueezeBox.fromElement(el);
+				});
+			});
+		});var K2RatingURL = 'http://fundacionalfra.org/';window.addEvent('domready',function(){var Slider67 = new DJImageSlider({id: '67', slider_type: 2, slide_size: 936, visible_slides: 1, show_buttons: 1, show_arrows: 1, preload: 5000},{auto: 1, transition: Fx.Transitions.Elastic.easeOut, duration: 5000, delay: 8000})});
+  </script>
+
+ <link rel="stylesheet" href="/templates/system/css/system.css" type="text/css" />
+ <link rel="stylesheet" href="/templates/system/css/general.css" type="text/css" />
+ <link rel="stylesheet" type="text/css" href="/templates/template_03/css/template.css" media="screen" />
+ <!--[if IE 6]><link rel="stylesheet" href="/templates/template_03/css/template.ie6.css" type="text/css" media="screen" /><![endif]-->
+ <!--[if IE 7]><link rel="stylesheet" href="/templates/template_03/css/template.ie7.css" type="text/css" media="screen" /><![endif]-->
+ <script type="text/javascript" src="/templates/template_03/script.js"></script>
+</head>
+<body>
+<div id="art-page-background-simple-gradient">
+    <div id="art-page-background-gradient"></div>
+</div>
+<div id="art-page-background-glare">
+    <div id="art-page-background-glare-image"></div>
+</div>
+<div id="art-main">
+<div class="art-sheet">
+    <div class="art-sheet-tl"></div>
+    <div class="art-sheet-tr"></div>
+    <div class="art-sheet-bl"></div>
+    <div class="art-sheet-br"></div>
+    <div class="art-sheet-tc"></div>
+    <div class="art-sheet-bc"></div>
+    <div class="art-sheet-cl"></div>
+    <div class="art-sheet-cr"></div>
+    <div class="art-sheet-cc"></div>
+    <div class="art-sheet-body">
+<div class="art-header">
+    <div class="art-header-png"></div>
+    <div class="art-header-jpeg"></div>
+
+</div>
+<div class="art-nav">
+	<div class="l"></div>
+	<div class="r"></div>
+<ul class="art-menu"><li id="current" class="active item70"><a href="http://fundacionalfra.org/" class="active"><span class="l"> </span><span class="r"> </span><span class="t">Hoy</span></a></li><li class="item1"><a href="/index.php?option=com_content&amp;view=article&amp;id=16&amp;Itemid=1"><span class="l"> </span><span class="r"> </span><span class="t">Perfil</span></a></li><li class="item56"><a href="/index.php?option=com_content&amp;view=article&amp;id=46&amp;Itemid=56"><span class="l"> </span><span class="r"> </span><span class="t">Compromiso</span></a></li><li class="item58"><a href="/index.php?option=com_content&amp;view=article&amp;id=75&amp;Itemid=58"><span class="l"> </span><span class="r"> </span><span class="t">Proyectos</span></a></li><li class="item73"><a href="/index.php?option=com_content&amp;view=article&amp;id=70&amp;Itemid=73"><span class="l"> </span><span class="r"> </span><span class="t">Eventos</span></a></li><li class="item89"><a href="/index.php?option=com_content&amp;view=article&amp;id=90&amp;Itemid=89"><span class="l"> </span><span class="r"> </span><span class="t">Más de Nosotros!</span></a></li></ul></div>
+
+<div class="art-nostyle">
+
+	<div id="djslider-loader67" class="djslider-loader">
+    <div id="djslider67" class="djslider">
+        <div id="slider-container67" class="slider-container">
+        	<ul id="slider67">
+          		          			<li>
+            										<a  href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=6" target="_blank">
+													<img src="http://www.fundacionalfra.org/images/morfeoshow/feria_cultur-9430/big/Feria_Cultural_ADO_16.jpg" alt="Feria Cultural – Familiar de ADO" />
+													</a>
+												
+												<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+															<div class="slide-title">
+									<a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=6" target="_blank">										Feria Cultural – Familiar de ADO									</a>								</div>
+														
+																						Fundación AL&FRA A.C., en colaboración con GRUPO ADO y “Casa del Abue”, llevó a los abuelitos a disfrutar de esa feria, donde pudieron hacer actividades físicas, recreativas y culturales.																					
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+            										<a  href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=3" target="_blank">
+													<img src="http://www.fundacionalfra.org/images/morfeoshow/degustacion-5668/big/IMG_4283.jpg" alt="Degustación Internacional Navideña" />
+													</a>
+												
+												<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+															<div class="slide-title">
+									<a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=3" target="_blank">										Degustación Internacional Navideña									</a>								</div>
+														
+																						Fundación AL&FRA A.C. invitó a clientes, amigos y personalidades de distintos corporativos con la finalidad de presentarse formalmente y exponer sus proyectos, generado en el evento relaciones comerciales y de apoyo entre los asistentes para futuros proyectos en el año 2011.																					
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+            										<a  href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=5" target="_blank">
+													<img src="http://www.fundacionalfra.org/images/morfeoshow/conferencia_-5987/big/SAM_1233.JPG" alt="Conferencia Magistral De Víctor Gordoa" />
+													</a>
+												
+												<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+															<div class="slide-title">
+									<a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=5" target="_blank">										Conferencia Magistral De Víctor Gordoa									</a>								</div>
+														
+																						Fundación AL&FRA A.C. apoyó con la participacion y difusión del evento educacional de Victor Gordoa, con la conferencia titulada: “ Cómo hacer la venta de tu vida”. Con el fin de recaudar fondos para los proyectos de la fundación.																					
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+            										<a  href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=4" target="_blank">
+													<img src="http://www.fundacionalfra.org/images/morfeoshow/expo_autos_a-8464/big/ExpoAuto38.jpg" alt="Muestra de Auto Antiguo " />
+													</a>
+												
+												<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+															<div class="slide-title">
+									<a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=4" target="_blank">										Muestra de Auto Antiguo 									</a>								</div>
+														
+																						Fundación AL&FRA  en colaboracion con GRUPO ADO llevó a adultos mayores de “Casa del Abue” a la XXVII Muestra del Auto Antiguo en la UDLAP.																					
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+            										<a  href="http://fundacionalfra.org/index.php?option=com_content&view=article&id=16&Itemid=1" target="_self">
+													<img src="http://www.fundacionalfra.org/images/morfeoshow/degustacion-5668/big/IMG_4238.jpg" alt="Fundacion AL&FRA  A.C." />
+													</a>
+												
+												<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+															<div class="slide-title">
+									<a href="http://fundacionalfra.org/index.php?option=com_content&view=article&id=16&Itemid=1" target="_self">										Fundacion AL&FRA  A.C.									</a>								</div>
+														
+																						Fundación AL&FRA A.C.surgió de la pauta o en base al conocimiento que se tiene de que existe una excesiva necesidad en distintos sectores de la población y las instituciones llegan a no ser suficientes para apoyar todas esas necesidades.																					
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+            										<a  href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=8&Itemid=79" target="_blank">
+													<img src="http://www.fundacionalfra.org/images/morfeoshow/fundacion_al-7776/big/IMG_7062.jpg" alt="Recicla Una Almohada" />
+													</a>
+												
+												<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+															<div class="slide-title">
+									<a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=8&Itemid=79" target="_blank">										Recicla Una Almohada									</a>								</div>
+														
+																						Se entregaron aproximadamente 100  almohadas y cojines  usados (en buen estado) a todos los abuelitos y personas que viven en el asilo. La colecta de las almohadas se realizó a través de toda la Comunidad AL&FRA con apoyo de estudiantes de la Universidad IBEROAMERICANA, ISU y al sito electrónico SKAPATE.																					
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+            										<a  href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=2" target="_blank">
+													<img src="http://www.fundacionalfra.org/images/morfeoshow/abriga_un_ab-7483/big/IMG_4972.jpg" alt=""Abriga un Abue"" />
+													</a>
+												
+												<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+															<div class="slide-title">
+									<a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&task=view&gallery=2" target="_blank">										"Abriga un Abue"									</a>								</div>
+														
+																						Fundación AL&FRA  regaló y repartió ropa para este inverno en el asilo de Yermo y Padrres en el Centro Histórico  de la Cd. de Puebla.																					
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                        	</ul>
+        </div>
+        <div id="navigation67" class="navigation-container">
+        	<img id="prev67" class="prev-button" src="http://fundacionalfra.org//modules/mod_djimageslider/assets/prev.png" alt="Previous" />
+			<img id="next67" class="next-button" src="http://fundacionalfra.org//modules/mod_djimageslider/assets/next.png" alt="Próximo" />
+			<img id="play67" class="play-button" src="http://fundacionalfra.org//modules/mod_djimageslider/assets/play.png" alt="Play" />
+			<img id="pause67" class="pause-button" src="http://fundacionalfra.org//modules/mod_djimageslider/assets/pause.png" alt="Pause" />
+        </div>
+		<div id="cust-navigation67" class="navigation-container-custom">
+							<span class="load-button load-button-active"></span>
+							<span class="load-button"></span>
+							<span class="load-button"></span>
+							<span class="load-button"></span>
+							<span class="load-button"></span>
+							<span class="load-button"></span>
+							<span class="load-button"></span>
+			        </div>
+    </div>
+	</div>
+	
+	<div style="clear: both"></div></div>
+
+<div class="art-content-layout">
+    <div class="art-content-layout-row">
+<div class="art-layout-cell art-sidebar1"><div class="art-block">
+		    <div class="art-block-body">
+		
+		<div class="art-blockheader">
+		    <div class="l"></div>
+		    <div class="r"></div>
+		     <div class="t">
+		CONTACTO ¡Escríbenos!</div>
+		</div>
+		
+				<div class="art-blockcontent">
+		    <div class="art-blockcontent-body">
+		<!-- block-content -->
+		
+		<ul class="menu"><li class="item59"><a href="/index.php?option=com_contact&amp;view=contact&amp;id=1&amp;Itemid=59"><span>Contacto</span></a></li></ul>
+		<!-- /block-content -->
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+<div class="art-block">
+		    <div class="art-block-body">
+		
+		<div class="art-blockheader">
+		    <div class="l"></div>
+		    <div class="r"></div>
+		     <div class="t">
+		CONÉCTATE¡Se parte de Nosotros!</div>
+		</div>
+		
+				<div class="art-blockcontent">
+		    <div class="art-blockcontent-body">
+		<!-- block-content -->
+		
+		<ul class="menu"><li class="item75"><a href="/index.php?option=com_content&amp;view=article&amp;id=73&amp;Itemid=75"><span>Lista de Necesidades</span></a></li><li class="item72"><a href="/index.php?option=com_content&amp;view=article&amp;id=66&amp;Itemid=72"><span>Red de Voluntarios</span></a></li><li class="item93"><a href="/index.php?option=com_content&amp;view=article&amp;id=103&amp;Itemid=93"><span>OSC´S</span></a></li><li class="item95"><a href="/index.php?option=com_content&amp;view=article&amp;id=114&amp;Itemid=95"><span>Tu Confidente</span></a></li></ul>
+		<!-- /block-content -->
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+<div class="art-block">
+		    <div class="art-block-body">
+		
+		<div class="art-blockheader">
+		    <div class="l"></div>
+		    <div class="r"></div>
+		     <div class="t">
+		Proyectos 2011</div>
+		</div>
+		
+				<div class="art-blockcontent">
+		    <div class="art-blockcontent-body">
+		<!-- block-content -->
+		
+		<ul class="menu"><li class="item76"><a href="/index.php?option=com_content&amp;view=article&amp;id=76&amp;Itemid=76"><span>Proyectos para Servicio Social</span></a></li><li class="item77"><a href="/index.php?option=com_content&amp;view=article&amp;id=77&amp;Itemid=77"><span>Proyectos para Prácticas Profesionales</span></a></li><li class="item78"><a href="/index.php?option=com_content&amp;view=article&amp;id=78&amp;Itemid=78"><span>Proyectos para Red de Voluntarios</span></a></li></ul>
+		<!-- /block-content -->
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+<div class="art-block">
+		    <div class="art-block-body">
+		
+		<div class="art-blockheader">
+		    <div class="l"></div>
+		    <div class="r"></div>
+		     <div class="t">
+		Proyectos 2010</div>
+		</div>
+		
+				<div class="art-blockcontent">
+		    <div class="art-blockcontent-body">
+		<!-- block-content -->
+		
+		<ul class="menu"><li class="item87"><a href="/index.php?option=com_content&amp;view=article&amp;id=89&amp;Itemid=87"><span>Base de Proyectos</span></a></li><li class="item88"><a href="/index.php?option=com_content&amp;view=article&amp;id=48&amp;Itemid=88"><span>Proyectos para adultos mayores</span></a></li></ul>
+		<!-- /block-content -->
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+<div class="art-block">
+		    <div class="art-block-body">
+		
+		<div class="art-blockheader">
+		    <div class="l"></div>
+		    <div class="r"></div>
+		     <div class="t">
+		Galería de Frases</div>
+		</div>
+		
+				<div class="art-blockcontent">
+		    <div class="art-blockcontent-body">
+		<!-- block-content -->
+		
+		<ul class="menu"><li class="item90"><a href="/index.php?option=com_content&amp;view=article&amp;id=64&amp;Itemid=90"><span>Galeria de Frases</span></a></li></ul>
+		<!-- /block-content -->
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+<div class="art-block">
+		    <div class="art-block-body">
+		
+		<div class="art-blockheader">
+		    <div class="l"></div>
+		    <div class="r"></div>
+		     <div class="t">
+		Galería de Fotos</div>
+		</div>
+		
+				<div class="art-blockcontent">
+		    <div class="art-blockcontent-body">
+		<!-- block-content -->
+		
+		<ul class="menu"><li class="item92"><a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&amp;task=view&amp;gallery=8&amp;Itemid=79"><span>Recicla tu Almohada</span></a></li><li class="item80"><a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&amp;task=view&amp;gallery=2"><span>Abriga un Abue</span></a></li><li class="item81"><a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&amp;task=view&amp;gallery=3"><span>Degustación Internacional Navideña</span></a></li><li class="item84"><a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&amp;task=view&amp;gallery=5"><span>Conferencia Magistral de Víctor Gordoa</span></a></li><li class="item83"><a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&amp;task=view&amp;gallery=4"><span>Muestra del Auto Antiguo</span></a></li><li class="item85"><a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&amp;task=view&amp;gallery=6"><span>Feria Cultural ADO</span></a></li><li class="item82"><a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&amp;task=view&amp;gallery=1"><span>Ciclo de Teatro Mexicano</span></a></li><li class="item91"><a href="http://www.fundacionalfra.org/index.php?option=com_morfeoshow&amp;task=view&amp;gallery=7&amp;Itemid=74"><span>Showroom Ibero</span></a></li></ul>
+		<!-- /block-content -->
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+<div class="art-block">
+		    <div class="art-block-body">
+		
+				<div class="art-blockcontent">
+		    <div class="art-blockcontent-body">
+		<!-- block-content -->
+		
+		<div id="itp-fblike-box">
+
+<iframe 
+src="http://www.facebook.com/plugins/likebox.php?href=http://www.facebook.com/pages/Fundaci%C3%B3n-Alfra-AC/122929381100620&amp;width=200&amp;colorscheme=light&amp;show_faces=false&amp;stream=true&amp;header=false&amp;height=350"
+scrolling="no" 
+frameborder="0" 
+style="border:none; overflow:hidden; width:200px; height:350px;" 
+allowTransparency="true"></iframe>
+</div>
+		<!-- /block-content -->
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+<div class="art-block">
+		    <div class="art-block-body">
+		
+				<div class="art-blockcontent">
+		    <div class="art-blockcontent-body">
+		<!-- block-content -->
+		
+		
+
+
+<div id="twitterbg">
+<img id="profileheaderlogo" src="http://fundacionalfra.org/modules/mod_tweetxt/images/twitter_logo_header.png" alt="" />
+<img id="profileheader" src="http://fundacionalfra.org/modules/mod_tweetxt/images/arr2.gif" alt="" />
+<div id="profilemain">
+
+<div class="userlogo"><img align="left" alt="FundacionAlfra"src="http://a3.twimg.com/profile_images/1231920765/logotipo_final_negro_normal.png" width="20px"/></div><div class="tweet"><b><a href="http://twitter.com/FundacionAlfra">FundacionAlfra</a>:</b> No te pierdas ":::TALLER DE  GLOBOFLEXIA:::" a las Desde el Domingo, 10 de julio a las 14:00 hasta el... <a href="http://fb.me/13q8ZYkct">http://fb.me/13q8ZYkct</a><div class="twittersmall"><a href="http://twitter.com/FundacionAlfra/status/8.93948181905E+16">9 hours ago</a> from <a href="http://www.facebook.com/twitter" rel="nofollow">Facebook</a></div></div><div class="clr"></div><hr /><div class="userlogo"><img align="left" alt="FundacionAlfra"src="http://a3.twimg.com/profile_images/1231920765/logotipo_final_negro_normal.png" width="20px"/></div><div class="tweet"><b><a href="http://twitter.com/FundacionAlfra">FundacionAlfra</a>:</b> No te pierdas ":::MÚSICA POPULAR CON LA ORQUESTA TÍPICA DEL ESTADO DE PUEBLA:::" a las Domingo, 10 de julio desde... <a href="http://fb.me/UlaAuVl6">http://fb.me/UlaAuVl6</a><div class="twittersmall"><a href="http://twitter.com/FundacionAlfra/status/8.89947411816E+16">2 days ago</a> from <a href="http://www.facebook.com/twitter" rel="nofollow">Facebook</a></div></div><div class="clr"></div><hr /><div style="text-align: right;"><b><a href="http://twitter.com/FundacionAlfra" rel="nofollow">siguenos  Twitter</a></b></div><hr /><div style="font-size: 85%">powered by <a href="http://www.joomlaxt.com">TweetXT!</a></div> </div>
+<div id="pixel">&nbsp;</div>
+</div>
+		<!-- /block-content -->
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+<div class="art-block">
+		    <div class="art-block-body">
+		
+		<div class="art-blockheader">
+		    <div class="l"></div>
+		    <div class="r"></div>
+		     <div class="t">
+		¡Síguenos en Redes Sociales!</div>
+		</div>
+		
+				<div class="art-blockcontent">
+		    <div class="art-blockcontent-body">
+		<!-- block-content -->
+		
+		<div id="modstalker">
+ <div id="modstalkerleft">
+  <ul>
+	<li class="leftnotext"><a href="http://www.facebook.com/profile.php?id=122929381100620" rel="nofollow" title="Facebook Page: 122929381100620" target="_blank"><img src="/media/stalker/icons/default/facebook.png" alt="Facebook Page: 122929381100620" width="64" height="64" id="FacebookPage" style="width:64px; height:64px;"  /></a></li>
+	<li class="leftnotext"><a href="http://twitter.com/@fundacionalfra" rel="nofollow" title="Twitter: @fundacionalfra" target="_blank"><img src="/media/stalker/icons/default/twitter.png" alt="Twitter: @fundacionalfra" width="64" height="64" id="Twitter" style="width:64px; height:64px;"  /></a></li>
+	<li class="leftnotext"><a href="http://youtube.com/fundacionalfra" rel="nofollow" title="YouTube: fundacionalfra" target="_blank"><img src="/media/stalker/icons/default/youtube.png" alt="YouTube: fundacionalfra" width="64" height="64" id="YouTube" style="width:64px; height:64px;"  /></a></li>
+  </ul>
+ </div>
+ <div class="clear"></div>
+</div>
+
+
+		<!-- /block-content -->
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+		
+				<div class="cleared"></div>
+		    </div>
+		</div>
+		
+</div>
+<div class="art-layout-cell art-content">
+
+<div class="art-nostyle">
+<p>
+	&nbsp; &nbsp;<a href="http://www.fundacionalfra.org/index.php?option=com_content&amp;view=article&amp;id=66&amp;Itemid=72"><img alt="" src="/images/stories/food/voluntariorojo.jpg" /></a><a href="http://www.fundacionalfra.org/index.php?option=com_content&amp;view=article&amp;id=66&amp;Itemid=72"><img alt="" src="/images/stories/food/ilovevolunt.jpg" /></a><a href="http://www.fundacionalfra.org/index.php?option=com_content&amp;view=article&amp;id=103&amp;Itemid=93"><img alt="" src="/images/stories/food/propuesta no  modificable.jpg" />&nbsp;</a><a href="http://fundacionalfra.org/index.php?option=com_content&amp;view=article&amp;id=114&amp;Itemid=95"><img alt="" src="/images/stories/food/tuconfidentefinal.jpg" /></a></p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p></div>
+<div class="art-post">
+    <div class="art-post-body">
+<div class="art-post-inner">
+<div class="art-postcontent">
+    <!-- article-content -->
+<div class="art-article"><p>
+	<span style="display: none;">&nbsp;</span></p>
+<h4 style="font-style: normal; text-decoration: none; font-weight: normal; font-size: 16px; color: rgb(185, 9, 9); text-align: right;">
+	<em><span style="font-size: 22px;"><span style="color: rgb(105, 105, 105);"><span style="font-family: georgia,serif;"><span style="font-size: 26px;">Somos </span><span style="font-size: 16px;">una Asociación humanitaria, consciente y totalmente </span></span></span><span style="font-size: 16px;"><span style="color: rgb(105, 105, 105);"><strong><span style="font-family: georgia,serif;">comprometida </span></strong><span style="font-family: georgia,serif;"><span class="Apple-style-span">tanto con las instituciones que trabajan para lograr el bien social, como con las personas que lo necesitan.</span></span></span></span></span></em></h4>
+<h4 style="font-style: normal; text-decoration: none; font-weight: normal; font-size: 16px; color: rgb(185, 9, 9); text-align: right;">
+	<span style="color: rgb(0, 0, 0);"><em><span style="font-size: 22px;"><span style="font-size: 20px;"><span style="font-family: georgia,serif;"><span class="Apple-style-span"><span style="font-size: 26px;">Conformamos </span><span style="font-size: 16px;">un <strong>grupo de jóvenes profesionistas</strong> que uniendo esfuerzos <strong>desarrollamos y administramos proyectos sostenibles y de carácter profesional</strong> para distintas Instituciones de Asistencia Social en la Ciudad de Puebla.</span></span></span></span></span></em></span></h4>
+<h4 style="font-style: normal; text-decoration: none; font-weight: normal; font-size: 16px; color: rgb(185, 9, 9); text-align: right;">
+	<em><span style="font-size: 22px;"><span style="color: rgb(105, 105, 105);"><span style="font-family: georgia,serif;"><span class="Apple-style-span"><span style="font-size: 26px;">Nos preocupamos</span> <span style="font-size: 16px;">por <strong>apoyar </strong>el Desarrollo Humano, Social, Cultural, Educacional y Ambiental de nuestra ciudad. Impulsando el reconocimiento de los valores mexicanos y meramente poblanos.</span></span></span></span><span style="font-family: georgia,serif;"><span class="Apple-style-span"><span id="cke_bm_293E" style="display: none;">&nbsp;</span></span></span></span></em></h4>
+<p>
+	<span style="display: none;">&nbsp;</span></p>
+<p style="text-align: center;">
+	<object style="height: 390px; width: 660px;"><param name="movie" value="http://www.youtube.com/v/cxx9QrLqyh0?version=3" /><param name="allowFullScreen" value="true" /><param name="allowScriptAccess" value="always" /><embed allowfullscreen="true" allowscriptaccess="always" height="390" src="http://www.youtube.com/v/cxx9QrLqyh0?version=3" type="application/x-shockwave-flash" width="660"></embed></object></p>
+<p style="text-align: center;">
+	&nbsp;</p></div><span class="article_separator">&nbsp;</span>
+    <!-- /article-content -->
+</div>
+<div class="cleared"></div>
+
+</div>
+
+		<div class="cleared"></div>
+    </div>
+</div>
+
+
+<div class="art-nostyle">
+<p style="text-align: center;">
+	&nbsp;</p>
+<p style="text-align: center;">
+	&nbsp;</p>
+<p align="center">
+	<embed height="355" src="/templates/template_03/fla/fundini.swf" type="application/x-shockwave-flash" width="650"></embed></p>
+<h3 style="text-align: center;">
+	<a href="http://fundacionalfra.org/index.php?option=com_content&amp;view=article&amp;id=70">Entérate de nuestros EVENTOS EN PUERTA... dándo click Aquí</a></h3>
+<p>
+	&nbsp;</p>
+<h2 style="text-align: center;">
+	&nbsp;</h2></div>
+</div>
+
+    </div>
+</div>
+<div class="cleared"></div>
+
+
+<div class="art-footer">
+ <div class="art-footer-inner">
+    <div class="art-footer-text">
+  <p>Derechos Reservados © 2010 Fundación AL&FRA A.C.Tonanzintla N°6 Col. La Paz, Puebla, México. C.P.72160 
+  <br />Teléfonos: +52 (222) 409 06 08 / +52 (222) 409 06 09   Contáctanos: contacto@fundacionalfra.org</p>
+
+    </div>
+ </div>
+ <div class="art-footer-background"></div>
+</div>
+
+		<div class="cleared"></div>
+    </div>
+</div>
+<div class="cleared"></div>
+<p class="art-page-footer"><a href="http://www.grupoalfra.com/?p=joomla_templates">Grupo AL&FRA</p>
+
+</div>
+
+
+			
+			<script src = "http://tweetboard.com/@fundacionalfra/tb.js" type="text/javascript">
+			</script>
+			</body> 
+</html>

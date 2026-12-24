@@ -1,0 +1,227 @@
+<link rel="stylesheet" type="text/css" href="css/Eastside.css" />
+<meta name="keywords" content="Acapella,Ascension,Authority,Baptism,Bible,Bible Class,Bible Reading,Bible Study,sermon, downloadable sermons, sermons available, Christian Belief, Wesley, Calvinism,Chrisitan,Christ,Christ the King,Christian Education,Christian Formation,Christian Religion,CD,Christianity,Church History,Church Music,Church of Christ,Church Tour,Christ's Church, Commandments,Community Service,Congregation,Cure,Deacons,Devotional,Devotions,Doctrine,Eastside, Maryville Eastside, Maryville Tennessee, Education,Elders,Evangelism,Evidences,Faith,Family,First Century,Free Sermons, Free, Forgiveness,Future,God,God's Word,Gospel,Grace,Heaven,History of Jesus Christ, Life of Christ, Holy Cross,Holy Spirit,Hope ,Hymns,Jesus,Jesus Christ,King James,Lectionary,Lectionary Preaching,Library,Lord,Lord's Day,Lord's Supper,Love,Luther,Maryville Church of Christ,Maryville COC,Maryville, Maryville TN,Maryville Evangelism,Ministers,Ministries,Missions,New King James,New Testament,Non-Denominational,Old Testament,Outreach,Pentacost ,Plan of Salvation,Pray,Prayer,Preaching,Prophecy,Reformed,Reign of Christ,Religion,Restoration,Restoration movement,Restoring the church ,Retreats,Salvation,Savior,Scripture,Sermons,Service,Sin,Sinful,Son of Man,Speak where the Bible speaks and be silent where the Bible is silent,Spiritual Direction,Spiritual Directors,Spirituality,Sunday,Teen Worship,Teens,Theology,Transfiguration,Trinity,Wednesday,Worship,Worship Schedules,Youth,Youth Bible Classes,Youth Ministry,Youth Worship,Message Board,Elders,Deacons,Church Family,Streaming Audio, streaming sermons">
+
+    <meta name="description" content="Welcome to the Eastside Church of Christ in Maryville, Tennessee! We hope you find our site informative and decide to visit us. Would you like a free CD of any available sermon? Go to the Sermons page.">
+
+    <title>Maryville Eastside Church of Christ</title>
+
+
+
+    <script language="JavaScript" src="js/menu.js"></script>
+
+    <script language="JavaScript" src="js/menu_items.js"></script>
+
+    <script language="JavaScript" src="js/menu_tpl.js"></script>
+
+    <script language="JavaScript" src="js/ajax.js"></script>
+
+   <script language="javascript">
+
+      function init() {
+      }      
+
+      function showLogin() {
+
+        document.getElementById('loginDiv').style.display = "block";
+
+        document.theForm.userid.focus();
+
+      }
+      function goToWebMail() {
+           window.open("http://eastsidecoc.net/webmail");
+      }
+	  function showBulletin() {
+		window.open("bulletin.pdf");
+	  }
+
+      function makeRequest(url) {
+
+
+
+        var http_request = false;
+
+
+
+        if (window.XMLHttpRequest) { // Mozilla, Safari,...
+
+            http_request = new XMLHttpRequest();
+
+            if (http_request.overrideMimeType) {
+
+                http_request.overrideMimeType('text/xml');
+
+                // See note below about this line
+
+            }
+
+        } else if (window.ActiveXObject) { // IE
+
+            try {
+
+                http_request = new ActiveXObject("Msxml2.XMLHTTP");
+
+            } catch (e) {
+
+                try {
+
+                    http_request = new ActiveXObject("Microsoft.XMLHTTP");
+
+                } catch (e) {}
+
+            }
+
+        }
+
+
+
+        if (!http_request) {
+
+            alert('Giving up :( Cannot create an XMLHTTP instance');
+
+            return false;
+
+        }
+
+        http_request.onreadystatechange = function() { alertContents(http_request); };
+
+        http_request.open('GET', url, true);
+
+        http_request.send(null);
+
+
+
+    }
+
+
+
+    function alertContents(http_request) {
+
+
+
+        if (http_request.readyState == 4) {
+
+            if (http_request.status == 200) {                
+
+                if (http_request.responseText == "1") {
+
+                    document.theForm.action = "MembersArea?userName=" + document.theForm.userid.value;
+
+                    document.theForm.submit();
+
+                }else {
+
+                    alert("Username and/or Password invalid. Please try again.");
+
+                    document.theForm.pwd.focus();                    
+
+                }
+
+            } else {
+
+                alert('There was a problem with the request.');
+
+            }
+
+        }
+
+
+
+    }
+
+      function validateLogin() {
+
+          var url = "LoginAuthentication?username=" + document.theForm.userid.value + "&password=" + document.theForm.pwd.value;                            
+
+          makeRequest(url);
+
+      }
+
+   </script>
+<html>
+<table>
+<tr>
+<td>
+<img src="/images/ChurchBuilding.jpg" width="290" height="120"/>
+</td>
+<td align="left">
+<img src="/images/Eastside_title.gif" width="620" height="60"/>
+<img src="/images/Eastside_titlepics.jpg" width="620" height="60"/>
+</td>
+</tr>
+<tr colspan="2">
+<td  colspan="2" align="center" width="100%" class="Heading1">
+<b>2543 Sevierville Road &nbsp;&nbsp; Maryville, TN &nbsp; 37804</b>
+</td>
+</tr>
+</table>
+
+<table >
+<tr>
+<td valign="top">
+<table align="left" valign="top" background="/images/Eastside_sidemenu.gif" height="535" width="120">
+<tr>
+<td valign="top" >
+<a href="Welcome"><img border="0" src="/images/Eastside_Home_button.jpg"></a><br><br>
+<a href="Elders"><img border="0" src="/images/Eastside_Elders_button.jpg"></a><br><br>
+<a href="Deacons"><img border="0" src="/images/Eastside_Deacons_button.jpg"></a><br><br>
+<a href="Preacher"><img border="0" src="/images/Eastside_Minister_button.jpg"></a><br><br>
+<a href="Links"><img border="0" src="/images/Eastside_Links_button.jpg"></a><br><br>
+<a href="SermonList"><img border="0" src="/images/Eastside_Sermons_button.jpg"></a><br><br>
+<a href="WhatWeBelieve"><img border="0" src="/images/Eastside_AboutUs_button.jpg"></a><br><br>
+</td>
+</tr>
+<tr>
+<td>
+<b>Events Calendar</b><br>
+<a href="http://www.eastsidecoc.net/calendar/index.php"><img border="0" src="/images/clock_alarm.jpg"></a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="top">
+<table>
+<tr>
+<td width="600" align="center">
+<img src="/images/Eastside_horizontal_bar.jpg" width="745" height="12"/>
+</td>
+</tr>
+</td>
+<td width="800">
+<table style="border-width: 0pt; border-collapse: collapse" id="AutoNumber1" width="100%" border="1" bordercolor="#111111" cellpadding="0" cellspacing="0" height="125">
+<tbody>
+<tr>
+<td style="border-style: none; border-width: medium" colspan="3" width="100%" height="511" valign="top">
+<p class="SubTitle" align="center">
+                Elders</p>
+<table class="NormalText" width="100%" border="0">
+<tbody>
+<tr>
+
+<td width="16%" align="center"><img alt="" src="../../../images/McCall.jpg" width="201" border="0" height="170" /><br />
+                        Andrew McCall<br />
+                        &nbsp;</td>
+<td><br />
+</td>
+<td width="17%" align="center"><img alt="" src="../../../images/robertson.jpg" width="201" height="170" /><br />
+                        James Robertson<br />
+                        &nbsp;</td><!--<br />
+                        Larry McCord<br />
+                        &nbsp;</td>
+<td align="center" width="17%">
+                        --><br />
+
+                        &nbsp;</tr>
+<tr>
+<td width="16%" align="center" height="50">&nbsp;</td>
+<td width="17%" align="center" height="50">&nbsp;</td>
+<td width="17%" align="center" height="50">&nbsp;</td></tr>
+<tr><td width="16%" align="center"><img alt="" src="../../../images/kirtley.jpg" width="201" height="170" /><br />
+                        Gary Kirtley<br />
+                        &nbsp;</td>
+<td class="NormalText" width="17%" align="center" valign="top"><em>It is a trustworthy statement: if
+                        any man aspires to the office of overseer, it is a fine
+                        work he desires to do.<br />
+                        (I Timothy 3:1 NASB)</em></td></tr></tbody></table></td></tr></tbody></table></td>
+</tr>
+</table>
+</html>

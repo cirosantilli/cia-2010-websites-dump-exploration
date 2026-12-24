@@ -1,0 +1,639 @@
+<HTML>  
+<HEAD>
+  <META NAME="GENERATOR" CONTENT="webmaster@hebrewworld.com">
+  <TITLE>Hebrew electronic dictionary - Portable Hebrew/English dictionaries and software</TITLE>
+  <META NAME="description" CONTENT="We carry Hebrew and English Dictionaries, both electronic and software. Search and find English translations for modern and Biblical hebrew with the click of a button. Three top hebrew dictionaries including Babylon Electronic Dictonary, the Speaktionary Hebrew Speaking Picture dictionary and the Jerusalem Dictionary">
+  <META NAME="keywords" CONTENT="Hebrew dictionary,Hebrew English dictionary,Hebrew portable dictionary,Hebrew electronic dictionary,Hebrew digital dictionary,Babylon dictionary,Hebrew translator,hebrew dictionaries, biblical Hebrew dictionary,Hebrew speaking dictionary,Hebrew picture dictionary">
+  <META NAME="author" CONTENT="Hebrew World">
+  <META NAME="revisit-after" CONTENT="30 days">
+  <META NAME="robots" CONTENT="all">
+  <META NAME="language" CONTENT="en">
+  <style type="text/css">
+<!--
+.style1 {
+	color: #FF0000;
+	font-weight: bold;
+}
+.style21 {color: #0099FF}
+.style14 {font-size: 24px}
+.style26 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 24px;
+	color: #0099FF;
+	font-weight: bold;
+}
+.style27 {font-family: Arial, Helvetica, sans-serif}
+.style28 {font-size: 18px}
+.style29 {font-family: Arial, Helvetica, sans-serif; font-size: 18px; }
+.style13 {	font-family: Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+	color: #3333FF;
+}
+.style34 {font-size: 14px}
+.style4 {	color: #FF9933;
+	font-weight: bold;
+}
+.style7 {	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	color: #CC3300;
+}
+.style42 {font-size: 23.4px}
+-->
+  </style>
+</HEAD>
+<BODY BACKGROUND="backgrounds/electronic2.jpg" BGCOLOR="#ffffff">
+
+<DL>
+  <DT><CENTER></SCRIPT><!-- ImageReady Preload Script (TESTOO22.psd) --><CSSCRIPTDICT>
+  <SCRIPT><!--
+
+CSStopExecution = false;
+CSInit = new Array;
+function CSScriptInit() {
+	idxArray = new Array;
+	for(var i=0;i<CSInit.length;i++) {
+		idxArray[i] = i;
+	}
+	CSAction2(CSInit, idxArray);
+}
+
+CSAg = window.navigator.userAgent;
+CSBVers = parseInt(CSAg.charAt(CSAg.indexOf("/")+1),10);
+function IsIE() {
+	return CSAg.indexOf("MSIE") > 0;
+}
+
+function CSIEStyl(s) {
+	return document.all.tags("div")[s].style;
+}
+
+function CSNSStyl(s) {
+	return CSFindElement(s,0);
+}
+
+function CSFindElement(n, ly) {
+	if (CSBVers < 4) return document[n];
+	var curDoc = ly ? ly.document : document;
+	var elem = curDoc[n];
+	if (!elem) {
+		for (var i=0;i<curDoc.layers.length;i++) {
+			elem = CSFindElement(n,curDoc.layers[i]);
+			if (elem) return elem;
+		}
+	}
+	return elem;
+}
+
+function CSButtonReturn () {
+	var bAgent = window.navigator.userAgent;
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))      return false;
+	else return true;
+}
+
+CSIm = new Object();
+function CSIShow(n,i) {
+	if (document.images) {
+		if (CSIm[n]) {
+			var img = (!IsIE()) ? CSFindElement(n, 0) : document[n];
+			if (img && typeof(CSIm[n][i].src) != "undefined") {
+				img.src = CSIm[n][i].src;
+			}
+			if (i != 0)          self.status = CSIm[n][3];
+			else          self.status = " ";
+			return true;
+		}
+	}
+	return false;
+}
+
+function CSILoad(action) {
+	im = action[1];
+	if (document.images) {
+		CSIm[im] = new Object();
+		for (var i=2;i<5;i++) {
+			if (action[i] != '') {
+				CSIm[im][i-2] = new Image();
+				CSIm[im][i-2].src = action[i];
+			}
+			else CSIm[im][i-2] = 0;
+		}
+		CSIm[im][3] = action[5];
+	}
+}
+
+CSStopExecution = false;
+function CSAction(array) {
+	return CSAction2(CSAct, array);
+}
+
+function CSAction2(fct, array) {
+	var result;
+	for (var i=0;i<array.length;i++) {
+		if (CSStopExecution) return false;
+		var actArray = fct[array[i]];
+		var tempArray = new Array;
+		for (var j=1;j<actArray.length;j++) {
+			if ((actArray[j] != null) && (typeof(actArray[j]) == "object") && (actArray[j].length == 2)) {
+				if (actArray[j][0] == "VAR") {
+					tempArray[j] = CSStateArray[actArray[j][1]];
+				}
+				else {
+					if (actArray[j][0] == "ACT") {
+						tempArray[j] = CSAction(new Array(new String(actArray[j][1])));
+					}
+					else              tempArray[j] = actArray[j];
+				}
+			}
+			else          tempArray[j] = actArray[j];
+		}
+		result = actArray[0](tempArray);
+	}
+	return result;
+}
+
+CSAct = new Object;
+function CSSetImageURL(action) {
+	var img = null;
+	if (document.images) {
+		if (!IsIE()) img = CSFindElement(action[1], 0);
+		else img = document.images[action[1]];
+		if (img) img.src = action[2];
+	}
+}
+
+// --></SCRIPT></CSSCRIPTDICT> <CSACTIONS> <csaction name="GoLiveAction1" class="Set Image URL" type="ONEVENT" val0="tim_01" val1="images2/tim_01-over.gif">
+  <csaction name="GoLiveAction2" class="Set Image URL" type="ONEVENT" val0="tim_01" val1="images2/tim_01.gif">
+  <csaction name="GoLiveAction3" class="Set Image URL" type="ONEVENT" val0="tim_02" val1="images2/tim_02-over.gif">
+  <csaction name="GoLiveAction4" class="Set Image URL" type="ONEVENT" val0="tim_02" val1="images2/tim_02.gif">
+  <csaction name="GoLiveAction5" class="Set Image URL" type="ONEVENT" val0="tim_03" val1="images2/tim_03-over.gif">
+  <csaction name="GoLiveAction6" class="Set Image URL" type="ONEVENT" val0="tim_03" val1="images2/tim_03.gif">
+  <csaction name="GoLiveAction7" class="Set Image URL" type="ONEVENT" val0="tim_04" val1="images2/tim_04-over.gif">
+  <csaction name="GoLiveAction8" class="Set Image URL" type="ONEVENT" val0="tim_04" val1="images2/tim_04.gif">
+  <csaction name="GoLiveAction9" class="Set Image URL" type="ONEVENT" val0="tim_05" val1="images2/tim_05-over.gif">
+  <csaction name="GoLiveAction10" class="Set Image URL" type="ONEVENT" val0="tim_05" val1="images2/tim_05.gif">
+  <csaction name="GoLiveAction11" class="Set Image URL" type="ONEVENT" val0="tim_06" val1="images2/tim_06-over.gif">
+  <csaction name="GoLiveAction12" class="Set Image URL" type="ONEVENT" val0="tim_06" val1="images2/tim_06.gif">
+  <csaction name="GoLiveAction13" class="Set Image URL" type="ONEVENT" val0="tim_08" val1="images2/tim_08-over.gif">
+  <csaction name="GoLiveAction14" class="Set Image URL" type="ONEVENT" val0="tim_08" val1="images2/tim_08.gif">
+  <csaction name="GoLiveAction15" class="Set Image URL" type="ONEVENT" val0="tim_09" val1="images2/tim_09-over.gif">
+  <csaction name="GoLiveAction16" class="Set Image URL" type="ONEVENT" val0="tim_09" val1="images2/tim_09.gif">
+  <csaction name="GoLiveAction17" class="Set Image URL" type="ONEVENT" val0="tim_10" val1="images2/tim_10-over.gif">
+  <csaction name="GoLiveAction18" class="Set Image URL" type="ONEVENT" val0="tim_10" val1="images2/tim_10.gif">
+  <csaction name="GoLiveAction19" class="Set Image URL" type="ONEVENT" val0="tim_11" val1="images2/tim_11-over.gif">
+  <csaction name="GoLiveAction20" class="Set Image URL" type="ONEVENT" val0="tim_11" val1="images2/tim_11.gif">
+  <csaction name="GoLiveAction21" class="Set Image URL" type="ONEVENT" val0="tim_12" val1="images2/tim_12-over.gif">
+  <csaction name="GoLiveAction22" class="Set Image URL" type="ONEVENT" val0="tim_12" val1="images2/tim_12.gif">
+  <csaction name="GoLiveAction23" class="Set Image URL" type="ONEVENT" val0="tim_13" val1="images2/tim_13-over.gif">
+  <csaction name="GoLiveAction24" class="Set Image URL" type="ONEVENT" val0="tim_13" val1="images2/tim_13.gif">
+  </CSACTIONS> <CSACTIONDICT> <SCRIPT><!--
+
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'tim_01',/*URL*/'images2/tim_01-over.gif',/*URL*/'images2/tim_01-over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'tim_02',/*URL*/'images2/tim_02-over.gif',/*URL*/'images2/tim_02-over.gif',/*URL*/'','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'tim_03',/*URL*/'images2/tim_03-over.gif',/*URL*/'images2/tim_03-over.gif',/*URL*/'','');
+CSAct[/*CMP*/ 'GoLiveAction1'] = new Array(CSSetImageURL,/*CMP*/ 'tim_01',/*URL*/ 'images2/tim_01-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction2'] = new Array(CSSetImageURL,/*CMP*/ 'tim_01',/*URL*/ 'images2/tim_01.gif');
+CSAct[/*CMP*/ 'GoLiveAction3'] = new Array(CSSetImageURL,/*CMP*/ 'tim_02',/*URL*/ 'images2/tim_02-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction4'] = new Array(CSSetImageURL,/*CMP*/ 'tim_02',/*URL*/ 'images2/tim_02.gif');
+CSAct[/*CMP*/ 'GoLiveAction5'] = new Array(CSSetImageURL,/*CMP*/ 'tim_03',/*URL*/ 'images2/tim_03-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction6'] = new Array(CSSetImageURL,/*CMP*/ 'tim_03',/*URL*/ 'images2/tim_03.gif');
+CSAct[/*CMP*/ 'GoLiveAction7'] = new Array(CSSetImageURL,/*CMP*/ 'tim_04',/*URL*/ 'images2/tim_04-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction8'] = new Array(CSSetImageURL,/*CMP*/ 'tim_04',/*URL*/ 'images2/tim_04.gif');
+CSAct[/*CMP*/ 'GoLiveAction9'] = new Array(CSSetImageURL,/*CMP*/ 'tim_05',/*URL*/ 'images2/tim_05-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction10'] = new Array(CSSetImageURL,/*CMP*/ 'tim_05',/*URL*/ 'images2/tim_05.gif');
+CSAct[/*CMP*/ 'GoLiveAction11'] = new Array(CSSetImageURL,/*CMP*/ 'tim_06',/*URL*/ 'images2/tim_06-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction12'] = new Array(CSSetImageURL,/*CMP*/ 'tim_06',/*URL*/ 'images2/tim_06.gif');
+CSAct[/*CMP*/ 'GoLiveAction13'] = new Array(CSSetImageURL,/*CMP*/ 'tim_08',/*URL*/ 'images2/tim_08-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction14'] = new Array(CSSetImageURL,/*CMP*/ 'tim_08',/*URL*/ 'images2/tim_08.gif');
+CSAct[/*CMP*/ 'GoLiveAction15'] = new Array(CSSetImageURL,/*CMP*/ 'tim_09',/*URL*/ 'images2/tim_09-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction16'] = new Array(CSSetImageURL,/*CMP*/ 'tim_09',/*URL*/ 'images2/tim_09.gif');
+CSAct[/*CMP*/ 'GoLiveAction17'] = new Array(CSSetImageURL,/*CMP*/ 'tim_10',/*URL*/ 'images2/tim_10-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction18'] = new Array(CSSetImageURL,/*CMP*/ 'tim_10',/*URL*/ 'images2/tim_10.gif');
+CSAct[/*CMP*/ 'GoLiveAction19'] = new Array(CSSetImageURL,/*CMP*/ 'tim_11',/*URL*/ 'images2/tim_11-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction20'] = new Array(CSSetImageURL,/*CMP*/ 'tim_11',/*URL*/ 'images2/tim_11.gif');
+CSAct[/*CMP*/ 'GoLiveAction21'] = new Array(CSSetImageURL,/*CMP*/ 'tim_12',/*URL*/ 'images2/tim_12-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction22'] = new Array(CSSetImageURL,/*CMP*/ 'tim_12',/*URL*/ 'images2/tim_12.gif');
+CSAct[/*CMP*/ 'GoLiveAction23'] = new Array(CSSetImageURL,/*CMP*/ 'tim_13',/*URL*/ 'images2/tim_13-over.gif');
+CSAct[/*CMP*/ 'GoLiveAction24'] = new Array(CSSetImageURL,/*CMP*/ 'tim_13',/*URL*/ 'images2/tim_13.gif');
+// --></SCRIPT></CSACTIONDICT> <!-- End Preload Script --></HEAD><A
+  NAME="anchor15325107"></A></CENTER>
+  <DT><CENTER><A HREF="index.html"><IMG SRC="graphics11/title-hw1.jpg"
+  ALIGN="TOP" BORDER="0" WIDTH="950" HEIGHT="110" NATURALSIZEFLAG="3"
+  ALT="hebrew dictionary"></A></CENTER>
+  <DT><CENTER><!-- ImageReady Slices (TESTOO22.psd) --><TABLE 
+  WIDTH="789" BORDER="0" CELLPADDING="0" CELLSPACING="0" HEIGHT="105">
+    <TR>
+      <TD WIDTH="156" HEIGHT="53" ALIGN="RIGHT" VALIGN="BOTTOM">
+        <P ALIGN=LEFT><CSOBJ W=144 H=23 T="Button" HT="images2/tim_01-over.gif" ST="" AL="" CSOVER="GoLiveAction1" CSOUT="GoLiveAction2"></CSOBJ><A
+        HREF="../learn2.html" ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction1'));return CSIShow(/*CMP*/'tim_01', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction2'));"><IMG 
+        SRC="images2/tim_01.gif" NAME="tim_01" BORDER="0" ALIGN="BOTTOM"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="hebrew language"></A></TD> 
+      <TD WIDTH="156" VALIGN="BOTTOM" HEIGHT="53"><CSOBJ W=144 H=23 T="Button" HT="images2/tim_02-over.gif" ST="" AL="" CSOVER="GoLiveAction3" CSOUT="GoLiveAction4"></CSOBJ><A
+        HREF="../PRAYER.html" ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction3'));return CSIShow(/*CMP*/'tim_02', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction4'));"><IMG 
+        SRC="images2/tim_02.gif" NAME="tim_02" BORDER="0" ALIGN="BOTTOM"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="jewish prayer"></A></TD> 
+      <TD WIDTH="156" VALIGN="BOTTOM" HEIGHT="53"><CSOBJ W=144 H=23 T="Button" HT="images2/tim_03-over.gif" ST="" AL="" CSOVER="GoLiveAction5" CSOUT="GoLiveAction6"></CSOBJ><A
+        HREF="../Biblical1.html" ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction5'));return CSIShow(/*CMP*/'tim_03', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction6'));"><IMG 
+        SRC="images2/tim_03.gif" NAME="tim_03" BORDER="0" ALIGN="BOTTOM"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="biblical hebrew"></A></TD> 
+      <TD WIDTH="156" VALIGN="BOTTOM" HEIGHT="53"><CSOBJ W=144 H=23 T="Button" HT="images2/tim_04-over.gif" ST="" AL="" CSOVER="GoLiveAction7" CSOUT="GoLiveAction8"></CSOBJ><A
+        HREF="../Dictionaries.html" ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction7'));return CSIShow(/*CMP*/'tim_04', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction8'));"><IMG 
+        SRC="images2/tim_04.gif" NAME="tim_04" BORDER="0" ALIGN="BOTTOM"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="hebrew dictionaries"></A></TD> 
+      <TD WIDTH="156" VALIGN="BOTTOM" HEIGHT="53"><CSOBJ W=144 H=23 T="Button" HT="images2/tim_05-over.gif" ST="" AL="" CSOVER="GoLiveAction9" CSOUT="GoLiveAction10"></CSOBJ><A
+        HREF="../BiblicalMusic.html" ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction9'));return CSIShow(/*CMP*/'tim_05', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction10'));"><IMG 
+        SRC="images2/tim_05.gif" NAME="tim_05" BORDER="0" ALIGN="BOTTOM"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="hebrew music"></A></TD> 
+      <TD WIDTH="156" VALIGN="BOTTOM" HEIGHT="53"><CSOBJ W=144 H=23 T="Button" HT="images2/tim_077-over.gif" ST="" AL="" CSOVER="GoLiveAction11" CSOUT="GoLiveAction12"></CSOBJ><A
+        HREF="../Contact.html" ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction11'));return CSIShow(/*CMP*/'tim_06', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction12'));"><IMG 
+        SRC="images2/tim_06.gif" NAME="tim_06" BORDER="0" ALIGN="BOTTOM"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="hebrew world"></A></TD> 
+      <TD WIDTH="17%">&nbsp;</TD> 
+    </TR>
+    <TR>
+      <TD HEIGHT="53" VALIGN="TOP" WIDTH="156"><A HREF="../specialOffer.html"
+        ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction13'));return
+CSIShow(/*CMP*/'tim_08', 1);" ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction14'));"><IMG 
+        SRC="images2/tim_08.gif" NAME="tim_08" BORDER="0" ALIGN="TOP"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="hebrew bundles"></A><CSOBJ
+W=144 H=23 T="Button" HT="images2/tim_08-over.gif" ST="" AL=""
+CSOVER="GoLiveAction13" CSOUT="GoLiveAction14"></CSOBJ></TD> 
+      <TD WIDTH="156" VALIGN="TOP" HEIGHT="53"><A HREF="../Bible-Narration.html"
+        ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction15'));return CSIShow(/*CMP*/'tim_09', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction16'));"><IMG 
+        SRC="images2/tim_09.gif" NAME="tim_09" BORDER="0" ALIGN="TOP"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="bible narration"></A><CSOBJ W=144 H=23 T="Button" HT="images2/tim_09-over.gif" ST="" AL="" CSOVER="GoLiveAction15" CSOUT="GoLiveAction16"></CSOBJ></TD> 
+      <TD VALIGN="TOP" WIDTH="156" HEIGHT="53"><A HREF="../ultimate1.html"
+        ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction17'));return CSIShow(/*CMP*/'tim_10', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction18'));"><IMG 
+        SRC="images2/tim_10.gif" NAME="tim_10" BORDER="0" ALIGN="TOP"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="talnud"></A><CSOBJ W=144 H=23 T="Button" HT="images2/tim_10-over.gif" ST="" AL="" CSOVER="GoLiveAction17" CSOUT="GoLiveAction18"></CSOBJ></TD> 
+      <TD WIDTH="156" VALIGN="TOP" HEIGHT="53"><A HREF="../word-processors.html"
+        ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction19'));return CSIShow(/*CMP*/'tim_11', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction20'));"><IMG 
+        SRC="images2/tim_11.gif" NAME="tim_11" BORDER="0" ALIGN="TOP"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="hebrew word processor"></A><CSOBJ W=144 H=23 T="Button" HT="images2/tim_11-over.gif" ST="" AL="" CSOVER="GoLiveAction19" CSOUT="GoLiveAction20"></CSOBJ></TD> 
+      <TD WIDTH="156" VALIGN="TOP" HEIGHT="53"><A HREF="../goldSilver3.html"
+        ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction21'));return CSIShow(/*CMP*/'tim_12', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction22'));"><IMG 
+        SRC="images2/tim_12.gif" NAME="tim_12" BORDER="0" ALIGN="TOP"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="ancient gold coin"></A><CSOBJ W=144 H=23 T="Button" HT="images2/tim_12-over.gif" ST="" AL="" CSOVER="GoLiveAction21" CSOUT="GoLiveAction22"></CSOBJ></TD> 
+      <TD WIDTH="156" VALIGN="TOP" HEIGHT="53"><A HREF="http://ww8.aitsafe.com/cf/review.cfm?userid=A3119472&return=www.hebrewWORLD.com/index.html"
+        ONMOUSEOVER="CSAction(new Array(/*CMP*/'GoLiveAction23'));return CSIShow(/*CMP*/'tim_13', 1);"
+        ONMOUSEOUT="CSAction(new Array(/*CMP*/'GoLiveAction24'));"><IMG 
+        SRC="images2/tim_13.gif" NAME="tim_13" BORDER="0" ALIGN="TOP"
+        WIDTH="156" HEIGHT="34" NATURALSIZEFLAG="0" ALT="shop hebrew world"></A><CSOBJ W=144 H=23 T="Button" HT="images2/tim_13-over.gif" ST="" AL="" CSOVER="GoLiveAction23" CSOUT="GoLiveAction24"></CSOBJ></TD> 
+      <TD WIDTH="15%">&nbsp;</TD> 
+    </TR>
+  </TABLE></CENTER>
+  <DT><CENTER><IMG SRC="graphics11/blue-bottom-top.gif" WIDTH="950"
+  HEIGHT="29" ALIGN="BOTTOM" BORDER="0" NATURALSIZEFLAG="3" ALT="hebrew"><TABLE
+  BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="940" HEIGHT="1779">
+     
+    <TR>
+      <TD WIDTH="9" HEIGHT="1777" ALIGN="CENTER" BGCOLOR="#0000ff" 
+      VALIGN="TOP" NOWRAP>
+        <DL>
+          <DT><CENTER><FONT COLOR="#0000ff" SIZE="-2" FACE="arial,helvetica,trebuchet">|</FONT></CENTER>
+        </DL>
+      </TD>
+      <TD WIDTH="8" BGCOLOR="#0000ff" HEIGHT="1777"><FONT COLOR="#0000ff">&nbsp;</FONT></TD> 
+      <TD WIDTH="905" ALIGN="CENTER" VALIGN="TOP" HEIGHT="1777">
+        <DL>
+          <DT><CENTER><TABLE WIDTH="891" BORDER="0" CELLSPACING="0" CELLPADDING="0"
+          HEIGHT="559">
+            <TR>
+              <TD WIDTH="890" HEIGHT="558" ROWSPAN="3" COLSPAN="2" VALIGN="TOP"
+              ALIGN="CENTER">
+                <DL>
+                  <DT><CENTER><IMG SRC="graphics11/spacer.gif" WIDTH="158" HEIGHT="14"
+                  ALIGN="BOTTOM" BORDER="0" NATURALSIZEFLAG="3"></CENTER>
+                  <DT><CENTER><TABLE WIDTH="500" BORDER="0" CELLPADDING="0" CELLSPACING="0"
+                  HEIGHT="1763">
+                    <TR>
+                      <TD ROWSPAN="3" COLSPAN="3"><TABLE WIDTH="770" BORDER="0" CELLSPACING="0"
+                        CELLPADDING="0" HEIGHT="1701">
+                          <TR>
+                            <TD WIDTH="731" HEIGHT="1701" ALIGN="CENTER" VALIGN="TOP">
+                              <DL>
+                                <DT><CENTER><B><FONT FACE="Arial">Presenting: </FONT><FONT SIZE="+2"
+                                 FACE="Arial">Hebrew Dictionaries Marketplace</FONT></B></CENTER>
+                                <DT><CENTER><B><FONT SIZE="+1" FACE="Arial">See the top of the
+                                line electronic dictionaries / grammar analyzer</FONT></B></CENTER>
+                                <DT><CENTER><!--SELECTION--><table width="837" border="0">
+  <tr>
+    <th colspan="3" bgcolor="#cccccc" scope="col">&nbsp;</th>
+    </tr>
+  <tr>
+    <th width="400" height="367" scope="row"><table width="400" border="0">
+      <tr>
+        <th width="125" height="319" scope="col"><b><font
+ color="#990000" size="+2" face="Arial,Helvetica,Arial">The amazing
+          Babylon</font></b></th>
+        <th width="10" scope="col">&nbsp;</th>
+        <th width="251" scope="col"><a href="babylon.html"><img src="graphics/babylonh1.jpg"
+                                        width="250" height="272" align="bottom" border="0" naturalsizeflag="3"
+                                        alt="babylon hebrew dictionary" /></a></th>
+      </tr>
+    </table>      <span class="style21"><a href="milonet.html" style="text-decoration: none;color: #0099FF"><span class="style26"><br>
+            </span></a></span>      </th>
+    <td width="16">&nbsp;</td>
+    <td width="400"><dl><dt><center>
+        <b><font color="#990000" size="+1" face="Arial,Helvetica,Arial">The
+                          2010 electronic edition of the Hebrew/English Dictionary</font></b>
+      </center>
+        </dt>
+        <dt><center>
+          <p><b><font color="#990000" size="+1" face="Arial,Helvetica,Arial"><br>State
+              of the art, Hebrew-English / English-Hebrew</font></b> <b><font
+                                         color="#990000" size="+1" face="Arial,Helvetica,Arial">translator
+                with 6,200,000 (yes, over six million) words and 300,000 Expressions
+                and idioms-</font></b></p>
+            <p><b><font
+                                         color="#990000" size="+1" face="Arial,Helvetica,Arial"><a href="babylon.html" style="text-decoration: none;color: #009999"><FONT COLOR="#009999">This is the only dictionary that includes all* the Hebrew verbs -- each with all its possible conjugations! This means that every word and every verb, (in any form and in any tense), is already in Babylon.</FONT></a><br>
+              <br>
+              </font><font
+                                         color="#990000" face="Arial,Helvetica,Arial"><span class="style42">Click on the Babylon to see more!</span></font></b></p>
+            </center>
+        </dt>
+      </dl>      </td>
+  </tr>
+</table>
+</CENTER>
+                                <DT><CENTER>
+                                  <!--/SELECTION-->
+                                </CENTER>
+                                <DD><CENTER>
+<table width="840" border="0" bordercolor="#F4F4F4" bgcolor="cccccc">
+  <tr>
+    <th width="839" scope="col">&nbsp;</th>
+  </tr>
+</table>
+<table width="600" border="0">
+  <tr>
+    <th height="29" colspan="3" scope="col"><p align="center" class="style1"><strong>Advanced Translation Tools:</strong></p>      </th>
+  </tr>
+  <tr>
+    <th height="292" scope="row"><div align="center" class="style4 style27 style28">
+        <p align="center"><a href="maxim.html" style="text-decoration: none;color: #000000">Maxim Advanced Dictionary</a></p>
+      <p align="center" class="style13"><a href="maxim.html" style="text-decoration: none;color: #000066">Use an advanced dictionary for obscure terms and full verb conjugation</p>
+      <p align="center" class="style13">Multidirectional Translation between Hebrew and English</a><br>
+          <a href="maxim.html" style="color: #ffffff"><img src="graphics/maxim01.jpg" alt="Maxim" width="214" height="300"></a></p>
+    </div></th>
+    <td><div align="center" class="style4 style27 style28">
+        <p align="center"><span style="font-weight: bold"><a href="supertargumatik.html" style="text-decoration: none;color: #000000">Super Targumatik Full Text and Web Translator</a></span></p>
+      <p align="center" class="style13"><strong><a href="supertargumatik.html" style="text-decoration: none;color: #000066">Translate full texts from any copyable text source, e-books, web sites, research texts etc.</strong></p>
+      <p align="center" class="style13"><strong>Advanced Full Text Translation</strong></p>
+      </a><br>
+        <div align="center"><a href="supertargumatik.html" style="color: #ffffff"><img src="graphics/supertarg.jpg" alt="Super Targumatik" width="214" height="300"></a> </div>
+    </div></td>
+    <td><div align="center" class="style29">
+        <p align="center"><span style="font-weight: bold"><a href="targumatic.html" class="style4" style="text-decoration: none;color: #000000">Targumatic Pro Text Translator</a></span></p>
+      <p align="center" class="style8"><strong><a href="targumatic.html" style="text-decoration: none;color: #000066">Full Text Translation from your clipboard, with less complexity and features than the Super Targumatik and no Internet Translator</strong></p>
+      <strong></a><br>
+        </strong>
+        <div align="center"><strong><a href="targumatic.html" style="color: #ffffff"><img src="graphics/targpro02.jpg" alt="Targumatik Pro" width="214" height="300"></a></strong> </div>
+    </div></td>
+  </tr>
+  <tr>
+    <th height="84" colspan="3" scope="col"><div align="center">
+      <p align="center" class="style1"><B><span class="style13"><span class="style14"><span style="font-size: 14px"><a href="speak.html" style="text-decoration: none;color: #000066">Also, with the purchase of any of the advanced software dictionaries above, receive a </a></span></span><span class="style7 style34"><a href="speak.html" style="text-decoration: none;color: #ee0000">FREE Speaktionary</a></blink></span><span class="style34">- <a href="speak.html" style="text-decoration: none;color: #000066">Hebrew Speaking Picture Dictionary</a></span> <span class="style7 style34">($40.00)</span></span></B></p>
+      <p align="center" class="style10 style34">Learn Vocabulary and the letters for a deeper understanding of Hebrew!</p>
+    </div></th>
+    </tr>
+</table>
+<table width="600" border="0">
+  <tr>
+    <th height="398" scope="col"><table
+                                width="781" height="396" border="0" cellpadding="0" cellspacing="0">
+      <tr>
+        <td height="19" width="8">&nbsp;</td>
+        <td width="8" bgcolor="#cccccc">&nbsp;</td>
+        <td width="8" bgcolor="#cccccc">&nbsp;</td>
+        <td width="8" bgcolor="#cccccc">&nbsp;</td>
+        <td width="8">&nbsp;</td>
+      </tr>
+      <tr>
+        <td height="357" width="8">&nbsp;</td>
+        <td width="8" valign="top"><dl>
+            <dt>
+              <center>
+                &nbsp;
+                <table width="351" border="0" cellspacing="0"
+                                        cellpadding="0" height="146">
+                  <tr>
+                    <td width="161" valign="top" align="center" height="121"><dl>
+                      <dt>
+                        <center>
+                          <font face="Arial"><a href="speak.html"><img src="graphics/SPEAKGIRL.jpg"
+width="144" height="108" align="bottom" border="0" naturalsizeflag="3"
+alt="hebrew picture dictionary" /></a></font>
+                        </center>
+                      </dt>
+                      <dt>
+                        <center>
+                          &nbsp;
+                        </center>
+                      </dt>
+                      <dt>
+                        <center>
+                          <b><font color="#990099" size="+1" face="Arial">Only
+                            $39.95</font></b>
+                        </center>
+                      </dt>
+                    </dl></td>
+                    <td width="8">&nbsp;</td>
+                    <td width="205" valign="top" height="121"><dl>
+                      <dt>
+                        <center>
+                          <b><font color="#990000" size="+2" face="Arial">Speaktionary</font></b>
+                        </center>
+                      </dt>
+                      <dt>
+                        <center>
+                          <b><font color="#990000" size="+1" face="Arial">Speaking
+                            Picture Dictionary</font></b>
+                        </center>
+                      </dt>
+                      <dt><font face="Arial"><img src="graphics2/indexBul.gif" width="7"
+height="7" align="bottom" naturalsizeflag="3" alt="learn hebrew" /> This exciting program includes Hebrew, English and transliteration
+                        for every picture</font> </dt>
+                      <dt><font face="Arial"><img src="graphics2/indexBul.gif" width="7"
+height="7" align="bottom" naturalsizeflag="3" alt="hebrew" /> Easy
+                        to use, elegant, friendly, and entertaining CD-ROM for adults
+                        and children alike</font> </dt>
+                    </dl></td>
+                  </tr>
+                </table>
+              </center>
+            </dt>
+          <dt>
+              <center>
+                &nbsp;
+              </center>
+          </dt>
+          <dt>
+              <center>
+                <a href="speak.html"><b><font size="+1" face="Arial"><img 
+                                        src="animations/Arrow.gif" width="27" height="28" align="middle"
+                                        border="0" naturalsizeflag="3" alt="hebrew software dictionary" />See
+                  it now!</font></b></a>
+              </center>
+          </dt>
+        </dl></td>
+        <td width="8" bgcolor="#cccccc">&nbsp;</td>
+        <td width="8" align="center"><dl>
+            <dt><center>
+              <center>
+            </center>
+              </center>
+            </dt>
+          <dt><center><table width="375" border="0" cellspacing="0" cellpadding="0"
+                                        height="339">
+            <tr><td width="175" valign="top" align="center" height="339"><dl><dt><center>
+                            <font face="Arial"><a href="Jerudictio.html"><img 
+src="graphics11/jeru9.jpg" width="160" height="216" align="bottom"
+border="0" naturalsizeflag="3" alt="hebrew computer dictionary" /></a></font>
+                          </center>
+                        </dt>
+                    </dl></td>
+                    <td width="12">&nbsp;</td>
+                    <td width="187" valign="top" height="339"><dl>
+                        <dt>
+                          <center>
+                            <b><font color="#990000" size="+2" face="Arial">The
+                              Jerusalem Dictionary</font></b>
+                          </center>
+                        </dt>
+                      <dt><font color="#000000">&nbsp;</font><font face="Arial"><img 
+src="graphics2/indexBul.gif" width="7" height="7" align="bottom"
+naturalsizeflag="3" alt="learn hebrew" /> </font><b><font color="#000000"
+ face="Arial">A Computer program that is a Bilingual Dictionary</font></b> </dt>
+                      <dt><font face="Arial"><img src="graphics2/indexBul.gif" width="7"
+height="7" align="bottom" naturalsizeflag="3" alt="biblical hebrew" /> </font><b><font color="#000000" face="Arial">A Computer program
+                        that is also a powerful Thesaurus</font></b> </dt>
+                      <dt><font face="Arial"><img src="graphics2/indexBul.gif" width="7"
+height="7" align="bottom" naturalsizeflag="3" alt="hebrew dictionaries" /> </font><b><font color="#000000" face="Arial">A Super Milon (dictionary)</font></b> </dt>
+                      <dt><b><font color="#000000" face="Arial">for both beginners and
+                        scholars</font></b> </dt>
+                      <dt>
+                          <center>
+                            &nbsp;
+                          </center>
+                      </dt>
+                      <dt>
+                          <center>
+                            <b><font color="#990099" size="+1" face="Arial">Only
+                              $69.95</font></b>
+                          </center>
+                      </dt>
+                    </dl></td>
+                  </tr>
+                </table>
+              </center>
+          </dt>
+        </dl></td>
+        <td width="8">&nbsp;</td>
+      </tr>
+      <tr>
+        <td height="19" bgcolor="#cccccc" width="8">&nbsp;</td>
+        <td bgcolor="#cccccc" width="8">&nbsp;</td>
+        <td bgcolor="#cccccc" width="8">&nbsp;</td>
+        <td bgcolor="#cccccc" width="8">&nbsp;</td>
+        <td bgcolor="#cccccc" width="8">&nbsp;</td>
+      </tr>
+    </table></th>
+  </tr>
+</table>
+                                </CENTER>
+                                <DT><CENTER>
+                                  <p><IMG SRC="graphics11/spacer.gif" alt="idk" WIDTH="158" HEIGHT="6" BORDER="0"
+                                ALIGN="BOTTOM" NATURALSIZEFLAG="0"></p>
+                                  <p><A HREF="Prodictio.html"><B><FONT SIZE="+1" FACE="Arial"><IMG 
+                                SRC="animations/Arrow.gif" WIDTH="27" HEIGHT="28" ALIGN="MIDDLE"
+                                BORDER="0" NATURALSIZEFLAG="3" ALT="hebrew paper dictionary">
+                                    Also see our paper dictionary</FONT></B></A></p>
+                                </CENTER>
+                                <DT><CENTER><IMG SRC="graphics11/spacer.gif" WIDTH="158" HEIGHT="6"
+                                ALIGN="BOTTOM" BORDER="0" NATURALSIZEFLAG="0"></CENTER>
+                                <DT><CENTER><FONT COLOR="#000000">This page has been visited
+                                <img src="/cgi-sys/Count.cgi?df=dictionaries.dat|display=Counter|ft=6|md=7|frgb=100;139;216|dd=B"> times since July 2004</FONT></CENTER>
+                                <DT><CENTER><FONT COLOR="#000000"><IMG SRC="graphics11/spacer.gif"
+                                WIDTH="158" HEIGHT="8" ALIGN="BOTTOM" BORDER="0" NATURALSIZEFLAG="0"></FONT></CENTER>
+                              </DL>
+                            </TD>
+                          </TR>
+                        </TABLE></TD>
+                    </TR>
+                    <TR>
+                    </TR>
+                    <TR>
+                    </TR>
+                  </TABLE></CENTER>
+                </DL>
+              </TD>
+            </TR>
+            <TR>
+            </TR>
+            <TR>
+            </TR>
+          </TABLE></CENTER>
+        </DL>
+      </TD>
+      <TD WIDTH="8" VALIGN="TOP" BGCOLOR="#0000ff" HEIGHT="1777"><FONT
+         COLOR="#0000ff">&nbsp;</FONT></TD> 
+      <TD WIDTH="9" VALIGN="TOP" BGCOLOR="#0000ff" HEIGHT="1777"><FONT
+         COLOR="#0000ff">&nbsp;</FONT></TD> 
+    </TR>
+    <TR>
+      <TD HEIGHT="2" WIDTH="9" BGCOLOR="#0000ff"></TD>
+      <TD WIDTH="8" BGCOLOR="#0000ff" HEIGHT="2"></TD>
+      <TD WIDTH="905" BGCOLOR="#0000ff" VALIGN="TOP" HEIGHT="2"></TD>
+      <TD WIDTH="8" VALIGN="TOP" BGCOLOR="#0000ff" HEIGHT="2"></TD>
+      <TD WIDTH="9" BGCOLOR="#0000ff" HEIGHT="2"></TD>
+    </TR>
+  </TABLE></CENTER>
+  <DT><CENTER><IMG SRC="graphics11/blue-bottom-8.gif" WIDTH="950"
+  HEIGHT="29" ALIGN="BOTTOM" BORDER="0" NATURALSIZEFLAG="3" ALT="hebrew dictionary">
+  <DL>
+    <DT><CENTER>&nbsp;</CENTER>
+  </DL>
+  </CENTER>
+  <DT><CENTER><IMG SRC="animations/line.gif" WIDTH="830" HEIGHT="3"
+  ALIGN="BOTTOM" NATURALSIZEFLAG="0"></CENTER>
+  <DT><CENTER>&nbsp;</CENTER>
+  <DT><CENTER><A HREF="#anchor15325107">Back to The Top</A><B><FONT
+   SIZE="+1" FACE="Arial"> </FONT><FONT SIZE="-1" FACE="Arial">Click
+  Here</FONT></B></CENTER>
+  <DT><CENTER>&nbsp;</CENTER>
+  <DT><CENTER><FONT COLOR="#000000" FACE="Arial">Contact Hebrew
+  World by phone: </FONT><B><FONT COLOR="#ff0000" FACE="Arial">1-800-998-5698</FONT></B><FONT
+   COLOR="#000000" FACE="Arial"><BR>
+  E-Mail us: </FONT><FONT FACE="Arial"><A HREF="mailto:office@hebrewworld.com">Hebrew
+  World</A></FONT><FONT COLOR="#0000ff" FACE="Arial"> </FONT><FONT
+   COLOR="#000000" FACE="Arial">or write to us: Hebrew World<BR>
+  6929 N. Hayden Rd. Suite C4-505 Scottsdale, AZ 85250</FONT></CENTER>
+  <DT><CENTER>&nbsp;</CENTER>
+  <DT><CENTER><A HREF="index.html"><FONT SIZE="+2" FACE="Arial Black">Back
+  to Home</FONT></A></CENTER>
+  <DT><CENTER>&nbsp;</CENTER>
+  <DT><CENTER><A HREF="mailto:office@hebrewworld.com"><FONT SIZE="+2"
+   FACE="Arial Black"><IMG SRC="graphics/mailsml.gif" WIDTH="65"
+  HEIGHT="37" ALIGN="BOTTOM" BORDER="0" NATURALSIZEFLAG="3" ALT="hebrew bible"
+  CLASS="Bible narration"></FONT></A></CENTER>
+  <DT><CENTER>&nbsp;</CENTER>
+  <DT><CENTER>
+    <FONT SIZE="-1">&copy;1998-2011 Hebrew World. All
+  rights reserved.</FONT>
+  </CENTER>
+</DL>
+
+</BODY>
+</HTML>

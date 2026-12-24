@@ -1,0 +1,817 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Strict//EN">
+<html>
+<head>
+<title>Eagle's Nest/Martha's Vineyard HOA</title>
+<meta name="description" content="The community web site for residents of Eagle's Nest/Martha's Vineyard HOA in McKinney, Texas">
+<meta name="keywords" content="Eagle's Nest/Martha's Vineyard HOA,McKinney, Texas">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="cache-control" content="no-cache">
+<meta name="robots" content="noarchive,nofollow">
+<meta name="googlebot" content="noarchive,nofollow">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+
+
+<style type="text/css" media="screen, tv, projection">
+    /********************************************/
+    /*         HOASPACE TEMPLATE STYLES         */
+    /********************************************/
+    body {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial;
+    }
+
+    td {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial;
+    }
+
+    .horizrule {
+        border-top: 1px solid #797900;
+        border: 0px;
+        height: 1px;
+        margin: 2px auto 2px 0;
+        padding:0px;
+        background-color: #797900;
+        color: #797900;
+        clear: both;
+    }
+
+    .tablehdrfont {
+        font-size: 10pt;
+        color: #FFFFFF;
+        font-family: Comic Sans MS;
+    }
+
+    .smallhintfont {
+        font-size: 8pt;
+        color: #404040;
+        font-family: Arial;
+    }
+
+    .tableborder {
+        background-color: #797900;
+    }
+
+    .tablehdrbgcolor {
+        background-color: #797900;
+    }
+
+    .tablehdrbgimage {
+        background-image: url();
+    }
+
+    .tablebgcolor {
+        background-color: #E3E3CF;
+        
+    }
+
+    .redmessage {
+        font-size: 10pt;
+        color: #800000;
+        font-family: Arial;
+        font-weight: bold;
+    }
+
+    .fixedwidthfont {
+        font-family: Courier New, monospace;
+    }
+
+    .defaultfont {
+        font-size: 10pt;
+    }
+
+    .smallfont {
+        font-size: 8pt;
+    }
+
+    .largefont {
+        font-size: 12pt;
+    }
+
+    .centeralign {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .centeralign table
+    {
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .rightalign {
+        text-align: right;
+    }
+
+    .roundtopcorners {
+    /*
+        -moz-border-radius-topleft: 5px;
+        -moz-border-radius-topright: 5px;
+	    -webkit-border-top-left-radius: 5px;
+	    -webkit-border-top-right-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    .roundallcorners {
+    /*
+        -moz-border-radius: 5px;
+	    -webkit-border-radius: 5px;
+	    border-radius: 5px;
+    */
+    }
+
+    div.popupoverlay {
+        position: absolute; left: 0px; top: 0px;
+        width: 0px;
+        height: 0px;
+        background: #E3E3CF;
+        z-index: 10001;
+    }
+
+    A { text-decoration: none }
+    A:hover {  color: #797900 }
+
+    .communityname, .communityname a, .communityname a:hover {
+    	text-decoration: none;
+    }
+    /* End of HOASpace Styles */
+
+
+    /********************************************/
+    /*       ADXMENU VERTICAL MENU STYLES       */
+    /********************************************/
+
+    /* flyout menu styles */
+    .menu {
+    	margin: 0;
+    }
+
+    .menu, .menu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .menu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	word-wrap: break-word;
+    	width: 110px;
+    	display: block;
+    	position: relative;
+    	z-index: 5;
+        line-height: 1.1em;
+    }
+
+    .menu li:hover {
+    	z-index: 10000;
+    	white-space: normal;
+    	color : #FFFFFF;
+    	width: 110px;
+    }
+
+    .menu ul {
+    	visibility: hidden;
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;
+    	top: 0;
+    }
+
+    .menu li:hover>ul {
+    	visibility: visible;
+    	left: 130px;
+    }
+
+    .menu:after, .menu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+
+    .menu, .menu ul {
+    	min-height: 0;
+    }
+
+    .menu ul {
+    	/* background-image: url(empty.gif); */
+    	padding: 8px 8px 8px 0;
+    	margin: -12px 0 0 0px;
+    }
+
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu, .menu ul li {
+    	color: #393900;
+    	background: none;
+    	padding: 1px 0 1px 0;
+     	word-wrap: break-word;
+        width: 145px;
+        padding-left: 9px;
+
+    }
+
+    .menu {
+    	width: 130px;
+    }
+
+    .menu ul {
+     	width: 145px;
+        background: #E3E3CF;
+        border: 1px;
+        border-style: solid;
+        border-color: #797900;
+    }
+
+    .menu a {
+    	text-decoration: none;
+    	color: #393900;
+    	padding: 1px;
+    	display: block;
+    }
+
+    .menu a:hover, .menu li:hover>a {
+    	text-decoration: none;
+    	color : #FFFFFF;
+    	background : #797900;
+    }
+
+    .menu li {
+    	border: 0;
+    }
+    .menu>li + li, .menu ul>li + li {
+    	border-top: 0;
+    }
+
+    .menu li:hover>ul {
+    	top: 5px;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: BASIC styles - - - */
+    .menu, .menu ul {
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .menu .adxmhoverUL {
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu ul a {
+    	zoom: 1;
+    }
+
+    .menu li {
+    	float: left;
+    	width: 110px !important;
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {
+    	color : #FFFFFF;
+    	background : #797900;
+    }
+
+    .menu .adxmhoverUL {
+    	top: 5px;
+    	left: 90%;
+    }
+
+    .menu li.nohighlight {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+      	width: 110px;
+    }
+
+    .menu li.nohighlight:hover {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight a {
+        cursor: default;
+    	text-decoration: none;
+    	background : none;
+        outline: none;
+    }
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: BASIC styles - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .menu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .menu, .menu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    	text-decoration: none;
+    	color : #FFFFFF;
+    	background : #797900;
+    	width: 110px;
+    }
+
+    .menu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {	/* submenu goes to the right */
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .menu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .menu li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .menu li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {		/* li:hover>a selector */
+    	color : #FFFFFF;
+    	background : #797900;
+    	width: 110px;
+    }
+
+    .menu .adxmhoverUL {	/* inset submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+
+
+    /********************************************/
+    /*      ADXMENU HORIZONTAL MENU STYLES      */
+    /********************************************/
+
+    /* - - - ADxMenu: BASIC styles [ MANDATORY ] - - - */
+
+    /* remove all list stylings */
+
+    .hmenu {
+    	margin: 0;
+    	padding: 0;
+    }
+
+    .hmenu, .hmenu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+    }
+
+    .hmenu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	display: block;
+    	float: left;	/* move all main list items into one row, by floating them */
+    	position: relative;	/* position each LI, thus creating potential IE.win overlap problem */
+    	z-index: 5;		/* thus we need to apply explicit z-index here... */
+    }
+
+    .hmenu li:hover {
+    	z-index: 10000;	/* ...and here. this makes sure active item is always above anything else in the menu */
+    	white-space: normal;/* required to resolve IE7 :hover bug (z-index above is ignored if this is not present)
+    							see http://www.tanfa.co.uk/css/articles/pure-css-popups-bug.asp for other stuff that work */
+    }
+
+    .hmenu li li {
+    	float: none;/* items of the nested menus are kept on separate lines */
+    }
+
+    .hmenu ul {
+    	visibility: hidden;	/* initially hide all submenus. */
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;	/* while hidden, always keep them at the top left corner, */
+    	top: 0;		/* 		to avoid scrollbars as much as possible */
+    }
+
+    .hmenu li:hover>ul {
+    	visibility: visible;	/* display submenu them on hover */
+    	top: 100%;	/* 1st level go below their parent item */
+    }
+
+    .hmenu li li:hover>ul {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* -- float.clear --
+    	force containment of floated LIs inside of UL */
+    .hmenu:after, .hmenu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+    .hmenu, .hmenu ul {	/* IE7 float clear: */
+    	min-height: 0;
+    }
+    /* -- float.clear.END --  */
+
+    /* -- sticky.submenu --
+    	it should not disappear when your mouse moves a bit outside the submenu
+    	YOU SHOULD NOT STYLE the background of the ".hmenu UL" or this feature may not work properly!
+    	if you do it, make sure you 110% know what you do */
+    .hmenu ul {
+    	background-image: url(empty.gif);	/* required for sticky to work in IE6 and IE7 - due to their (different) hover bugs */
+    	padding: 4px 4px 4px 4px;
+    	margin: 0px 0px 0px -4px;
+    	/*background: #f00;*/	/* uncomment this if you want to see the "safe" area.
+    								you can also use to adjust the safe area to your requirement */
+    }
+    .hmenu ul ul {
+    	padding: 8px 4px 8px 4px;
+    	margin: -10px 0px 0px 0px;
+    }
+
+    /* -- sticky.submenu.END -- */
+
+
+    /* - - - ADxMenu: DESIGN styles [ OPTIONAL, design your heart out :) ] - - - */
+
+    .hmenu, .hmenu ul li {
+        color: #393900;
+    	padding: 1px;
+    }
+
+    .hmenu ul {
+    	width: 145px;
+        background: #E3E3CF;
+        border: 1px;
+        padding: 8px 2px;
+        border-style: solid;
+        border-color: #797900;
+    }
+
+    .hmenu a {
+    	text-decoration: none;
+    	color: #393900;
+    	padding: 2px 8px;
+    	display: block;
+    	position: relative;
+        border: 0;
+        margin: 0;
+    }
+
+    .hmenu a:hover, .hmenu li:hover>a {
+    	text-decoration: none;
+    	color : #FFFFFF;
+    	background : #797900;
+    }
+
+    .hmenu li li {	/* create borders around each item */
+        border: none; /* 1px solid #797900; */
+    }
+    .hmenu ul>li + li {	/* and remove the top border on all but first item in the list */
+    	border-top: 0;
+    }
+
+    .hmenu li li:hover>ul {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /* special colouring for "Main menu:", and for "xx submenu" items in ADxMenu
+    	placed here to clarify the terminology I use when referencing submenus in posts */
+    .hmenu>li:first-child>a, .hmenu li + li + li li:first-child>a {
+        	/* color: #567 */
+    }
+
+    /* Fix for IE5/Mac \*//*/
+    .hmenu a {
+    	float: left;
+    }
+    /* End Fix */
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: IE6 BASIC styles [MANDATORY] - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .hmenu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .hmenu, .hmenu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .hmenu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .hmenu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .hmenu .adxmhoverUL {	/* 1st-level submenu go below their parent item */
+    	top: 100%;
+    	left: 0;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .hmenu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .hmenu li li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .hmenu li li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .hmenu a:hover, .hmenu .adxmhoverA {		/* li:hover>a selector */
+    	color : #FFFFFF;
+    	background : #797900;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+</style>
+
+<script type="text/javascript" src="http://www.enmvhoa.org/java/misc.1.js"></script>
+<script type="text/javascript" src="http://www.enmvhoa.org/java/ADxMenu.js"></script>
+<script type="text/javascript" src="http://www.enmvhoa.org/tiny_mce/tiny_mce.js"></script>
+<script type="text/javascript" src="http://www.enmvhoa.org/tiny_mce/tiny_mce_init.js"></script>
+<script type="text/javascript" src="http://www.enmvhoa.org/java/popups.js"></script>
+
+<script type="text/javascript">
+
+function ToggleMenuItem(item) {
+   obj = document.getElementById(item);
+   visible = (obj.style.display != "none")
+   key = document.getElementById("img_" + item);
+   if (visible) {
+     obj.style.display = "none";
+     key.innerHTML = "<img src='http://enmvhoa.hoaspace.com/images/plus.jpg' width=11 height=11 border=0>";
+   } else {
+     obj.style.display = "block";
+     key.innerHTML = "<img src='http://enmvhoa.hoaspace.com/images/minus.jpg' width=11 height=11 border=0>";
+   }
+}
+
+function closeOverlay() {
+   obj = document.getElementById('overlay_popup');
+   obj.style.display = "none";
+}
+
+</script>
+
+</head>
+
+<!-- ^CHATSCRIPT^ -->
+
+<body bgcolor="FFFFE0"   topmargin="0" leftmargin="0" rightmargin="0" marginwidth="0" marginheight="0" text="#000000" alink="#393900" link="#393900" vlink="#393900" >
+
+
+
+
+
+
+
+<!-- Borderless table to place ad in rightmost cell -->
+<table width="884" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:884px">
+<tr>
+  <td valign=top>
+
+  <!-- Table to create border around page -->
+  <table width="873" bgcolor="#FFFFE0" border=0 cellspacing=1 cellpadding=0 style="table-layout:fixed; width:873">
+  <tr>
+    <td valign=top>
+
+    <!-- Title Image -->
+    <table width="100%" bgcolor="#FFFFE0" border=0 cellspacing=0 cellpadding=0>
+    <tr>
+       <td height=199 background="http://enmvhoa.hoaspace.com/images/title_xwideparchment.jpg" style="background-repeat:no-repeat; padding:0; margin:0;">
+                   <div style="display:table;">
+            <table border=0 height=100% width=350 cellspacing=0 cellpadding=5 style="margin:0px; width:350px; height:100%">
+            <tr>
+              <td width=15 style="width:15px">&nbsp;</td>
+              <td style="height:auto">
+              <div class="centeralign" style="position:relative; top:0px;; text-decoration: none; font-family:Comic Sans MS; color:#000000; font-size:25pt;">
+              <b><i> Eagle's Nest/Martha's Vineyard HOA </i></b>
+              </div>
+              </td>
+            </tr>
+          </table>
+          </div>
+
+       </td>
+    </tr>
+    </table>
+
+    <!-- Main Page with Menu and Content -->
+    <table width="100%" height=500 bgcolor="#FFFFE0" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:100%">
+    <tr>
+
+      <!-- Side Navigation Bar -->
+      <td width="130" style="width:130px; " height="100%" valign="top" bgcolor="#FFFFE0" background="http://enmvhoa.hoaspace.com/images/sidebar_xwideparchment.jpg">
+        <table height="100%" width="130" style="width:130px; " border=0 cellspacing=0 cellpadding=0>
+        <tr>
+        <td valign="top" width="130" style="width:130px; ">
+<ul class="adxm menu">
+<li class="nohighlight"><br></li>
+<li ><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="http://www.enmvhoa.org/cgi-bin/index.pl" ><b>Home</b></a></span></li>
+<li class="nohighlight"><br></li>
+<li ><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="http://www.enmvhoa.org/cgi-bin/register.pl" ><b>Register</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Profile</b></span></a></span></li>
+<li ><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="http://www.enmvhoa.org/cgi-bin/loginout.pl?action=login" ><b>Login</b></a></span></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Logout</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Contacts</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Utilities</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Newsletter</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Documents</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>McKinney Links</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li ><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="http://www.enmvhoa.org/cgi-bin/faq.pl" ><b>FAQ</b></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>News</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Calendar</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Weather</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Recipes</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Photos</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Classifieds</b></span></a></span></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Pet Registry</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Problem</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-family: Verdana; font-size: 9pt; color:black"> Visitors: 48782</span></li>
+<li class="nohighlight"><br></li>
+</ul>
+        </td>
+        </tr>
+        </table>
+      </td>
+
+      <!-- Document Body -->
+      <td width="100%" style="width:100%;" bgcolor="#FFFFE0" valign="top">
+        <table width="100%" style="width:100%; padding:0px; margin:0px" bgcolor="#FFFFE0" align=left border=0 cellspacing=0 cellpadding=0>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:0px; margin:0px">
+          <span class="defaultfont">
+          
+          </span>
+          </td>
+        </tr>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:4px;">
+          <span class="defaultfont">
+          
+          
+          <!-- Dynamic Content --><p align="center"><img src="http://www.enmvhoa.org/custom/100_5498.jpg" width="473" height="201" /></p>
+<p align="center"><img style="width: 256px; height: 166px;" align="left" src="http://www.enmvhoa.org/custom/100_5500.jpg" width="256" height="166" /></p>
+<img style="width: 213px; height: 168px;" src="http://www.enmvhoa.org/custom/100_5499.jpg" width="213" height="168" />
+<p align="justify">&nbsp;<span style="color: #cc0000;"><span style="color: #000000; font-family: arial, helvetica, sans-serif; font-size: 12pt;" face="arial, helvetica, sans-serif" color="#000000" size="3"><span style="font-family: Verdana;">EN/MV Homeowners:</span></span></span></p>
+<p align="justify"><span style="color: #cc0000; font-size: 12pt;"><span style="color: #000000;" color="#000000"><span style="font-family: Verdana; font-size: 14pt;" face="Verdana" size="4"><span style="font-family: Verdana;"><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;" face="arial, helvetica, sans-serif" size="3">As of June 20, 2011 the Board of Directors have disabled the Discussion Board on this website. You will be able to keep up to date with all of our community events through the Calendar that we will keep updated regularly. <span style="color: #000000;" color="#000000"><span style="color: #111111;" color="#111111">If you have information that you feel needs to be posted on the website please submit it and if approved by the Board it will be posted</span>. </span>We will also be using the email blasts more for important notices, alerts and meeting information. If you need immediate assistance or need to report a violation (please see your <span style="color: #000000;" color="#000000">By</span>-laws for these), you may do so using the "Problem" or "Suggestion" link at the left side of the homepage. Thanks and have a great Summer!</span></span></span></span></span></p>
+<p align="justify"><span style="font-family: Tahoma,Arial,sanserif; color: #000000;" face="Tahoma,Arial,sanserif" color="#000000"><span style="background-color: #ffffff; font-size: 10pt;" size="2">Welcome to the Eagle's Nest/Martha's Vineyard HOA web site. This site will provide a single place where Eagle's Nest/Martha's Vineyard HOA residents can find news and information or discuss issues about the community.</span></span><span style="background-color: #ffffff; font-size: 10pt;" size="2"> </span></p>
+<ul>
+<li>
+<div align="justify"><span style="background-color: #ffffff; font-size: 10pt;" size="2">News can&nbsp;always be found posted on the </span><a href="http://www.enmvhoa.org/cgi-bin/news.pl"><span style="background-color: #ffffff; font-size: 10pt;" size="2">News</span></a><span style="background-color: #ffffff; font-size: 10pt;" size="2"> page. </span></div>
+</li>
+<li>
+<div align="justify"><span style="background-color: #ffffff; font-size: 10pt;" size="2">If you've got something to sell or give away, try posting an ad in the </span><a href="http://www.enmvhoa.org/cgi-bin/classifieds.pl"><span style="background-color: #ffffff; font-size: 10pt;" size="2">Classifieds</span></a><span style="background-color: #ffffff; font-size: 10pt;" size="2">. And don't forget to check them out if you're looking to buy something. </span></div>
+</li>
+<li>
+<div align="justify"><span style="background-color: #ffffff; font-size: 10pt;" size="2">Be sure to check the </span><a href="http://www.enmvhoa.org/cgi-bin/calendar.pl"><span style="background-color: #ffffff; font-size: 10pt;" size="2">Community Calendar</span></a><span style="background-color: #ffffff; font-size: 10pt;" size="2"> for upcoming events, or submit a community event and let everyone know about it.</span></div>
+</li>
+</ul>
+<p align="justify"><span style="background-color: #ffffff; font-size: 10pt;" size="2">For questions about the Eagle's Nest/Martha's Vineyard HOA development or about your home, please contact the developer or your homebuilder using the information available on the </span><a href="http://www.enmvhoa.org/cgi-bin/contacts.pl"><span style="background-color: #ffffff; font-size: 10pt;" size="2">Contacts</span></a><span style="background-color: #ffffff; font-size: 10pt;" size="2"> page. If you find incorrect information posted on this site or have any questions about the web site, please e-mail the webmaster at </span><a href="mailto:webmaster@enmvhoa.org"><span style="background-color: #ffffff; font-size: 10pt;" size="2">webmaster@enmvhoa.org</span></a> .</p>
+<hr align="center" color="#0000ff" size="1" />
+<p align="justify"><span style="font-size: 8pt;" size="1"><strong><em>Disclaimer:</em></strong> This web site is <strong>not</strong> provided by or monitored by the developers of Eagle's Nest/Martha's Vineyard HOA or the homebuilders. It is intended as an additional online resource for questions, comments or information about the community. The author is not responsible for and may not be held liable for any errors or incorrect information provided on this web site. All comments posted in the discussion forum are personal opinions provided by their original contributors and do not represent the opinions of the author of this site, or of the developers of Eagle's Nest/Martha's Vineyard HOA or the homebuilders.</span></p>
+<p>&nbsp;</p>          <!-- START OF FOOTER -->
+          </span>
+          </td>
+        </tr>
+        <tr>
+          <td colspan=2><div class="centeralign"></div></td>
+        </tr>
+        </table>
+      </td>
+
+    </tr>
+    </table>  <!-- end of main page menu and content -->
+
+    <!-- Page Footer Area -->
+    <table width="100%" bgcolor="#FFFFE0" border=0>
+    <tr>
+      <td colspan=3>
+      <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px; margin-top:4px;">
+      </td>
+    </tr>
+    <tr>
+      <td width=10% valign=top>
+      
+      </td>
+      <td width=75%>
+      <span class="smallhintfont">
+      <div class="centeralign smallhintfont">An <a href="http://www.hoaspace.com" target="_blank">HOASpace.com</a> Partner.<br>&copy; 2011 Software with Brains, LLC  All Rights Reserved.<br>You are currently not logged in.</div>
+      
+      </span>
+      </td>
+      <td width=15% valign=top>
+      <span class="smallhintfont">
+      <div class="rightalign">
+      &nbsp;<a href="javascript:myVoid()" onClick="ShowPopup('http://www.enmvhoa.org/cgi-bin/help.pl?context=index.pl&','Help',610,450);return false"><span><img src="http://enmvhoa.hoaspace.com/images/helpicon.png" align="absbottom" border=0>&nbsp;Help</span></a>&nbsp;&nbsp;<br>
+      &nbsp;&nbsp;
+      </div>
+      </span>
+      </td>
+    </tr>
+    </table>
+
+    </td>
+  </tr>
+  </table> <!-- end of border table -->
+
+  </td>
+  <td width="1" valign=top><br><br><br><br><br><br><br><br><br></td>
+</tr>
+</table> <!-- end of borderless table for ad placement -->
+
+
+
+<div id="shdwdiv" style="display:none; filter:alpha(opacity=75); -moz-opacity:0.75; -khtml-opacity:0.75; opacity:0.75;"></div>
+<div id="bgdiv" style="display:none;"></div>
+<img id="imagetag" style="display:none; border-style:none" src="http://enmvhoa.hoaspace.com/images/blank.gif">
+<a href="" onClick="javascript:ShowImage('', '', 0, 0); return false;"><img id="closeimg" style="display:none; border-style:none" src="http://enmvhoa.hoaspace.com/images/closebtn.png"></a>
+<div id="popuphint" style="display:none;"></div>
+
+</body>
+</html>
+

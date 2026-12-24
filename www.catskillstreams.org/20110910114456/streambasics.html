@@ -1,0 +1,482 @@
+<html>
+
+<head>
+
+<title>Catskill Streams: Stream Basics</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+<link href="gcswcd.css" rel="stylesheet" type="text/css">
+
+<LINK REL="SHORTCUT ICON" HREF="http://www.catskillstreams.org/favicon.ico">
+
+<script language="JavaScript">
+
+<!--
+
+function mmLoadMenus() {
+
+  if (window.mm_menu_0401233145_0) return;
+
+      window.mm_menu_0401233145_0 = new Menu("root",163,18,"Arial, Helvetica, sans-serif",12,"#FFFFFF","#000000","#003366","#CCCCCC","left","middle",3,0,1000,-5,7,true,true,true,0,true,true);
+
+  mm_menu_0401233145_0.addMenuItem("Instream","location='http://www.google.com'");
+
+  mm_menu_0401233145_0.addMenuItem("Streamside","location='http://www.google.com'");
+
+  mm_menu_0401233145_0.addMenuItem("Watershed&nbsp;Community","location='http://www.google.com'");
+
+   mm_menu_0401233145_0.fontWeight="bold";
+
+   mm_menu_0401233145_0.hideOnMouseOut=true;
+
+   mm_menu_0401233145_0.bgColor='#555555';
+
+   mm_menu_0401233145_0.menuBorder=1;
+
+   mm_menu_0401233145_0.menuLiteBgColor='#FFFFFF';
+
+   mm_menu_0401233145_0.menuBorderBgColor='#777777';
+
+
+
+                  window.mm_menu_0402003655_0 = new Menu("root",163,18,"Arial, Helvetica, sans-serif",12,"#FFFFFF","#000000","#003366","#CCCCCC","left","middle",3,0,100,-5,7,true,true,true,0,true,true);
+
+  mm_menu_0402003655_0.addMenuItem("Instream","location='stewardship_instream.html'");
+
+  mm_menu_0402003655_0.addMenuItem("Streamside","location='stewardship_streamside.html'");
+
+  mm_menu_0402003655_0.addMenuItem("Watershed&nbsp;Community","location='stewardship_wc.html'");
+
+   mm_menu_0402003655_0.fontWeight="bold";
+
+   mm_menu_0402003655_0.hideOnMouseOut=true;
+
+   mm_menu_0402003655_0.bgColor='#555555';
+
+   mm_menu_0402003655_0.menuBorder=1;
+
+   mm_menu_0402003655_0.menuLiteBgColor='#FFFFFF';
+
+   mm_menu_0402003655_0.menuBorderBgColor='#777777';
+
+  window.mm_menu_0403090552_0 = new Menu("root",201,18,"Arial, Helvetica, sans-serif",12,"#FFFFFF","#000000","#003366","#CCCCCC","left","middle",3,0,100,-5,7,true,true,true,0,true,true);
+
+  mm_menu_0403090552_0.addMenuItem("West&nbsp;Branch&nbsp;Delaware&nbsp;River","location='majorstreams_wbdr.html'");
+
+  mm_menu_0403090552_0.addMenuItem("East&nbsp;Branch&nbsp;Delaware&nbsp;River","location='majorstreams_ebdr.html'");
+
+  mm_menu_0403090552_0.addMenuItem("Schoharie&nbsp;Creek","location='majorstreams_sc.html'");
+
+  mm_menu_0403090552_0.addMenuItem("Esopus&nbsp;Creek","location='majorstreams_ec.html'");
+
+  mm_menu_0403090552_0.addMenuItem("Rondout&nbsp;Creek","location='majorstreams_rc.html'");
+
+  mm_menu_0403090552_0.addMenuItem("Neversink&nbsp;River","location='majorstreams_nr.html'");
+
+   mm_menu_0403090552_0.fontWeight="bold";
+
+   mm_menu_0403090552_0.hideOnMouseOut=true;
+
+   mm_menu_0403090552_0.bgColor='#555555';
+
+   mm_menu_0403090552_0.menuBorder=1;
+
+   mm_menu_0403090552_0.menuLiteBgColor='#FFFFFF';
+
+   mm_menu_0403090552_0.menuBorderBgColor='#777777';
+
+
+
+mm_menu_0403090552_0.writeMenus();
+
+} // mmLoadMenus()
+
+//-->
+
+</script>
+
+<script language="JavaScript" src="mm_menu.js"></script>
+
+<script language="JavaScript" src="dropdown.js"></script>
+
+<meta name="description" content="CatskillStreams.org provides streamside landowners with stream stewardship suggestions for watershed protection, stream restoration, streamside planting and invasive species control.">
+
+<meta name="keywords" content="New York City reservoirs,NYC reservoirs,stream stewardship,watershed protection,stream restoration,streamside landowners,catskill native trees and shrubs,riparian buffers,streamside planting,invasive plant control,stream management,flood insurance program,floodplain function,West Branch of Delaware River,East Branch of Delaware River,Schoharie Creek,Esopus Creek,Rondout Creek,Neversink River">
+
+</head>
+
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+
+<script language="JavaScript1.2">mmLoadMenus();</script>
+
+<div align="center">
+
+  <table id="Table_01" width="670" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+    <tr> 
+      <td> 
+      	<style type="text/css" media="screen">
+      		#search-holder { position:relative; }
+			#search { position:absolute; top:9px; right:9px; width:141px; }
+			#search a{ text-decoration: none; color:#222; font-size:9px; color:#fff;}
+			#search-border { width:139px; border:solid 1px #040404; height:19px; margin-bottom:2px; background:#fff;}
+			#search .field{ width:123px; font-family: Arial, sans-serif; font-size:11px; color:#333; border:0; float:left; padding:3px 5px 0 5px; background:transparent; }
+			#search #search-button{ float:right; width:14px; height:19px; font-size:0; cursor:pointer; background:url(images/search-button.gif) no-repeat 0 0; border:0; text-indent: -4000px;}
+			
+			#home-link { position:absolute; top:9px; left:9px; padding-left:10px; background:url(images/home-arr.gif) no-repeat 0 0; color:#fff; font-size:10px; text-decoration: none; }
+			#home-link:hover { text-decoration: underline; }
+			
+			#navigation { height: 31px; width: 670px; background-color: #003366; padding: 0; margin: 0; overflow: hidden; }
+			.cl { display: block; height: 0; line-height: 0; font-size: 0; text-indent: -4000px; clear: both; }
+			#navigation ul { list-style: none outside; padding: 0; margin: 0; }
+			#navigation li { float: left; display: inline; height: 31px; }
+			#navigation li a { float: left; display: inline; height: 31px; font-size: 0; line-height: 0; text-indent: -4000px; background-repeat: no-repeat; background-image: url(images/basic-nav.gif); }
+			#navigation .nav1 { background-position: 0 0; width: 71px; }
+			#navigation .nav1:hover { background-position: 0 bottom; }
+			#navigation .nav2 { background-position: -71px 0; width: 95px; }
+			#navigation .nav2:hover { background-position: -71px bottom; }
+			#navigation .nav3 { background-position: -166px 0; width: 74px; }
+			#navigation .nav3:hover { background-position: -166px bottom; }
+			#navigation .nav4 { background-position: -240px 0; width: 84px; }
+			#navigation .nav4:hover { background-position: -240px bottom; }
+			#navigation .nav5 { background-position: -324px 0; width: 131px;  }
+			#navigation .nav5:hover { background-position: -324px bottom; }
+			#navigation .nav6 { background-position: -455px 0; width: 143px; }
+			#navigation .nav6:hover { background-position: -455px bottom; }
+			#navigation .nav7 { background-position: -598px 0; width: 71px; }
+			#navigation .nav7:hover { background-position: -598px bottom; }
+			
+		</style>
+		
+		<div id="search-holder">
+			<script type="text/javascript">				function _focus(field){					if(field.value=='Search') field.value ='';				}				function _blur(field){					if(field.value=='') field.value ='Search';				}			</script>
+			
+			<a href="index.html" id="home-link">Home</a>
+			
+			<div id="search">
+				<div id="search-border">
+					<form method="get" action="http://www.google.com/search" target="_blank">
+						<input type="text" name="q" class="field" size="31" maxlength="255" value="Search" 
+							onfocus="_focus(this)" 
+							onblur="_blur(this)" />
+						<input type="submit" value="" id="search-button" />
+						<input type="hidden" name="sitesearch" value="catskillstreams.org" />
+					</form>
+				</div>
+				<a href="sitemap.html">Sitemap</a>
+			</div>
+		</div>
+      	
+      	
+      	<img src="images/header-img.jpg" alt="" height="172" width="670" style="display: block; "/>
+      	<div id="navigation">
+			<div class="cl">&nbsp;</div>
+			<ul>
+			    <li><a href="streambasics.html" class="nav1">Stream Basics</a></li>
+			    <li><a href="stewardship.html" class="nav2" onMouseOver="MM_showMenu(window.mm_menu_0402003655_0,-264,203,null,'image1')" onMouseOut="MM_startTimeout();">Stream Stewarship</a></li>
+			    <li><a href="majorstreams.html" class="nav3" onMouseOver="MM_showMenu(window.mm_menu_0403090552_0,-168,203,null,'image1')" onMouseOut="MM_startTimeout();">Major Streams</a></li>
+			    <li><a href="calendar/" class="nav4">Calendar of Events</a></li>
+			    <li><a href="Stream_Management_Plans.html" class="nav5">Stream Management Plans</a></li>
+				<li><a href="CSBI" class="nav6">Catskill Streams Buffer Initiative</a></li>
+			    <li><a href="imagegallery.html" class="nav7">Image Gallery</a></li>
+		  </ul>
+			<div class="cl">&nbsp;</div>
+		</div>
+      	
+      	</td>
+
+    </tr>
+
+    <tr> 
+
+      <td> <table width="100%">
+
+          <tr> 
+
+            <td width="11"></td>
+
+            <td width="632"> <br>
+
+              <p> 
+
+              <h2 style="margin-bottom: 0;">Stream Basics</h2>
+
+              <p>This page contains an introductory lesson about stream and floodplain 
+
+                processes and functions. Below are brief summaries with more detailed 
+
+                information in the links provided. </p>
+
+              <p><strong>WHY ARE CATSKILL MOUNTAIN STREAMS IMPORTANT?</strong></p>
+
+              <p>
+
+              <div style = "padding-right:10px;padding-bottom:10px;float:left"><img src="images/WoodlandValley_bankfull.jpg" alt="Stream Basics" width="300" height="225"></div>
+
+              Our Catskill streams are more than aesthetic wonders and resources 
+
+              for recreation. They perform important environmental functions and 
+
+              services, including providing the lifeblood of countless organisms 
+
+              &#8211; including humans, plants and animals &#8211; to draining 
+
+              floodwaters and moving rock and soil eroded from the mountains to 
+
+              build fertile valleys. These functions are complex and interrelated. 
+
+              The stream is a dynamic feature of the landscape, ready to swell 
+
+              in a heavy rainstorm or shrink to a trickle during a drought. Understanding 
+
+              these relationships is vital to well-informed living near our streams. </p> 
+
+              <p><strong>
+
+			  Water in Motion</strong></p>
+
+              <p><em>Streams 
+
+                drain the landscape</em>. When rain falls or snow melts, water 
+
+                that doesn&#8217;t seep into the ground becomes runoff. This runoff 
+
+                drains into a network of streams, brooks, creeks and rivers. Along 
+
+                this network, stream channels shape themselves to carry the high 
+
+                water of spring snow melt. Flows that exceed the stream channel&#8217;s 
+
+                capacity become floods, which can range from minor events to raging 
+
+                torrents that carve new channels. The floodwater is routed down 
+
+                the valley across the floodplains, which play an important role 
+
+                in a watershed&#8217;s drainage system. By dissipating the water&#8217;s 
+
+                erosive energy, floodplains help keep stream channels stable and 
+
+                able to carry regular daily flows.</p>
+
+              <p><strong>Streams at Work</strong></p>
+
+              <p><em>
+
+              <div style = "padding-left:10px;padding-bottom:10px;float:right"><img src="images/gravel.jpg" alt="Stream Basics" width="300" height="411"></div>
+
+              Streams 
+
+                shape the land.</em> From small creeks to meandering rivers, streams 
+
+                are the great sculptors of the Catskill Mountain landscape. Streams 
+
+                move sediment of all sizes and deposit this load downstream and 
+
+                across floodplains. Fine sediment like clay can be carried along 
+
+                for miles in moderate flows, while boulders make their way downstream 
+
+                only during rare flood events. Streams also process sediment during 
+
+                transport &#8211;&#8211; boulders break into cobbles, cobbles 
+
+                are crushed into gravel, and gravel is ground into sand. By eroding, 
+
+                transporting, and depositing sediment, Catskill streams perform 
+
+                the geologic wonder of transforming mountains into fertile valleys.</p>
+
+			  <p><strong>Source of Life</strong></p>
+
+              <p><em>Water sustains all life.</em> The water flowing in Catskill 
+
+                streams not only supports wildlife and plants, but it also quenches 
+
+                the thirst of millions of people who drink it daily. Brook trout 
+
+                rest in the pools of creeks; stoneflies emerge from their nymph 
+
+                casings on boulders above the swirling water; a great blue heron 
+
+                wades the shallow riffle looking for dinner; a deer drinks from 
+
+                a pool; a child drinks from a New York City fountain. Monitoring 
+
+                and protecting the quality of this essential substance ensures 
+
+                that cool, clean water is the precious resource passed on to future 
+
+                generations.</p>
+
+              <p><a href="images/MountainStreams.jpg" class="text" target="_blank">Click 
+
+                here for Diagram of Mountain Streams &#8211; A Living Network 
+
+                </a></p>
+
+              <p><strong>Links and Resources</strong></p>
+
+              <p><em>Click on the links below for more information:</em></p>
+
+              <table border="0" cellpadding="3" cellspacing="0" bordercolor="#CCCCCC">
+
+  <tr>
+
+    <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+    <td valign="top"><a href="http://www.clu-in.org/search/t.focus/id/602/" class="text" target="_blank">After the Storm -  shows the connection between weather and watersheds and the importance of watershed protection (USEPA and The Weather Channel)</a></td>
+
+  </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><a href="pdfs/Stream%20Processes%20for%20Web%20revised%202%2007%20(2).pdf" class="text" target="_blank">Introduction to Stream Processes</a></td>
+
+                </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><p><a href="pdfs/chemungstreamguidepowerpoint.pdf" class="text" target="_blank">Power Point on Stream Processes- Chemung County Soil &amp; Water Conservation District (6 MB)</a> </p>
+
+                  </td>
+
+                </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><a href="pdfs/chemungstreamguide.pdf" target="_blank" class="text">Publication 
+
+                    on Stream Processes - Chemung County Soil &amp; Water Conservation 
+
+                    District (12 MB) </a></td>
+
+                </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><a href="http://www.emriver.com/emrmean4.mov" class="text" target="_blank">EM 
+
+                    River Video Clip: Meander movement</a></td>
+
+                </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><a href="pdfs/VTRiverCorridorProtection.pdf" class="text" target="_blank">River 
+
+                    Corridor Protection and Management</a></td>
+
+                </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><a href="pdfs/GroundWaterProtection%5B1%5D.pdf" class="text" target="_blank">Ground 
+
+                    Water Protection</a></td>
+
+                </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><a href="pdfs/Importance%20of%20StreamsideProtection.pdf" class="text" target="_blank">Streamside 
+
+                    Protection: Why Bother?</a></td>
+
+                </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><a href="http://www.cffcm.net/streameco/streameco.htm" class="text" target="_blank">Catskill 
+
+                    Fly Fishing Center &amp; Museum Stream Ecology site</a></td>
+
+                </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><a href="http://www.ngwa.org/publication/wwj" class="text" target="_blank">National 
+
+                    Ground Water Association</a></td>
+
+                </tr>
+
+                <tr> 
+
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+
+                  <td valign="top"><a href="http://www.cwp.org" class="text" target="_blank">Center 
+
+                    for Watershed Protection</a></td>
+
+                </tr>
+                <tr>
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+                  <td valign="top"><a href="pdfs/wetlands_dep.pdf" target="_blank" class="text">Wetlands in the Watersheds of the New York City Water Supply System</a></td>
+                </tr>
+                <tr>
+                  <td valign="top"><span class="caratthingie">&gt;</span></td>
+                  <td valign="top"><a href="http://www.youtube.com/watch?v=ptVasZziom8&NR=1" target="_blank" class="text">WATERSHED 101: The Surfrider Foundation shares an animated overview of how a watershed works. </a></td>
+                </tr>
+
+              </table>
+
+            </td>
+
+            <td width="11
+
+			"></td>
+
+          </tr>
+
+        </table></td>
+
+    </tr>
+
+    <tr> 
+
+      <td background="images/inside_page_06.jpg" width="670" height="89" alt="" align="center"> 
+
+        For more information, e-mail <a href="mailto:info@catskillstreams.org" class="text">info@catskillstreams.org</a><br> 
+        <br> 
+        
+        <span class="text">
+        	<a href="index.html" class="text">Home</a> | 
+        	<a href="streambasics.html" class="text">Stream Basics</a> | 
+        	<a href="stewardship.html" class="text">Stream Stewardship</a> | 
+        	<a href="majorstreams.html" class="text">Major Streams</a> | 
+        	<a href="calendar/" class="text">Calendar of Events</a> | 
+        	<a href="Stream_Management_Plans.html" class="text">Stream Management Plans</a><br />
+        	<a href="CSBI" class="text">Catskill Streams Buffer Initiative</a> | 
+        	<a href="imagegallery.html" class="text">Image Gallery</a> | 
+        	<a href="sitemap.html" class="text">Sitemap</a>        </span>
+
+      </td>
+
+    </tr>
+
+  </table>
+
+</div>
+
+</body>
+
+</html>

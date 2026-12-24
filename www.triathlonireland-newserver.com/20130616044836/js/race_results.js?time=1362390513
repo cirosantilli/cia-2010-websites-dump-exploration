@@ -1,0 +1,11 @@
+$(document).ready(function(){
+
+	if ($('#results_table').length>0){
+		$("#results_table").tablesorter({sortList: [[0,0]]}); 
+	}
+
+	if ($('#my_results_table').length>0){
+		$("#my_results_table").tablesorter({sortList: [[1,0]]}); 
+	}
+
+});

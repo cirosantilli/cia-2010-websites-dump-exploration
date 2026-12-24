@@ -1,0 +1,1348 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <title>Cult News Network</title>
+  <link rel="Stylesheet" rev="Stylesheet" href="/lib/cultnews.css" type="text/css" />
+
+  <meta name="description" content="Religion news about religious movements, cults, sects and world religions, for cult experts and other researchers">
+  <meta name="keywords" content="religion news, religious cult, sect, world religions, religious movements, cults, sects, tolerance, evangelist, televangelist, persecution">
+	<link rel="alternate" type="text/xml" title="RSS .92" href="http://cultnews.net/cultnews.rss" />
+
+
+</head>
+<body>
+
+<!-- main table for alignment -->
+<table class="main-table">
+	<tr>
+		<!-- sidebar contains the sponsors, disclaimer, etc. -->
+		<td class="sidebar">		<table class="sponsors">
+			<tr><td class="sponsors-header"></td></tr>
+			<tr><td class="sponsors-cell"><img src="/images/members.gif" alt="Members Section" /></td></tr>
+			<tr><td class="sponsors-body">
+			<form method="post" action="/members" name="memberlogin">
+			<table>
+			<tr><td class="sidebar-text">Nickname:</td></tr>
+			<tr><td><input type="text" size="10" name="nickname"  class="sidebar-input"></td></tr>
+			<tr><td class="sidebar-text">Password:</td></tr>
+			<tr><td><input type="password" size="10" name="password"  class="sidebar-input"></td></tr>
+			</table>
+			<input type="submit" value="Login Now" class="sidebar-submit"/>
+			<br />
+			<a href="/register" class="sponsor-links">Register</a><br /><a href="/password" class="sponsor-links">Lost login info?</a></form>
+			</td></tr>
+		</table>
+		<br />
+		<table class="sponsors">
+			<tr><td class="sponsors-cell"><img src="/images/sponsors.gif" alt="Sponsors" /></td></tr>
+			<tr><td class="sponsors-body">
+			<a href="http://www.rickross.com/" class="img-link"><img src="/images/ri_logo.gif" class="img-link" alt="The Rick A. Ross Institute" /></a><br><a href="http://www.rickross.com/" class="sponsor-links">The Rick A. Ross Institute</a>
+			<br /><br /><a href="http://www.culteducation.com/" class="img-link"><img src="/images/culted_logo.gif" class="img-link" alt="CultEducation.com" /></a><br><a href="http://www.culteducation.com/" class="sponsor-links">CultEducation.com</a>
+			<br /><br /><a href="http://www.cultnews.com/" class="img-link"><img src="/images/cultnews_newlogo.gif" class="img-link" alt="CultNews.com" /></a><br><a href="http://www.cultnews.com/" class="sponsor-links">CultNews.com</a>
+
+			<br />
+			</td></tr>
+		</table>
+		<br />
+		<table class="sponsors">
+			<tr><td class="sponsors-cell"><img src="/images/help.gif" alt="Help" /></td></tr>
+			<tr><td class="disclaimer-body">
+			<ul class="sponsor-ul">
+			<li><a href="/top50" class="sponsor-links">Top 50 Links</a></li>
+			<li><a href="/cultnews.rss" class="sponsor-links">RSS Feed</a></li>
+			</ul>
+			<ul class="sponsor-ul">
+			<li><a href="javascript:lw('/help/index.html')" class="sponsor-links">Help Topics</a></li>
+			<li><a href="javascript:lw('/help/index.html#homepage')" class="sponsor-links">Home Page</a></li>
+			<li><a href="javascript:lw('/help/index.html#register')" class="sponsor-links">Register</a></li>
+			<li><a href="javascript:lw('/help/index.html#password')" class="sponsor-links">Retrieve Login Info</a></li>
+			<li><a href="javascript:lw('/help/index.html#members')" class="sponsor-links">Members' Section</a></li>
+			<li><a href="javascript:lw('/help/index.html#submit')" class="sponsor-links">Submit a Link</a></li>
+			<li><a href="javascript:lw('/help/index.html#comment')" class="sponsor-links">Comments</a></li>
+			<li><a href="javascript:lw('/help/index.html#guidelines')" class="sponsor-links">Link Guidelines</a></li>
+			<li><a href="javascript:lw('/help/index.html#commentguidelines')" class="sponsor-links">Comment Guidelines</a></li>
+			<li><a href="javascript:lw('/help/index.html#privacy')" class="sponsor-links">Privacy and Security</a></li>
+			<br />
+			</td></tr>
+		</table>
+		<br />
+		<table class="sponsors">
+			<tr><td class="sponsors-cell"><img src="/images/disclaimer.gif" alt="Disclaimer" /></td></tr>
+			<tr><td class="disclaimer-body">
+			Links appearing on this site are submitted by users. The Cult News Network does not necessarily endorse or recommend the linked articles.
+			<p>Not all groups called either "cults" or "cult- like" are harmful. A  link on this page does not necessarily imply that a group is a "cult" or is dangerous. ---</p>
+			</td></tr>
+		</table>
+		<script>
+			// Get the javascript cookie if it's set and pre-fill the user's nickname (for convenience)
+			var cookvals = document.cookie.split('=');
+			var nicknamage = '';
+			if (cookvals[1]) {
+
+				// Because of a concatenation problem, sometimes the cookies get stuck together
+				var nicks = cookvals[1].split(';');
+				if (nicks[0]) {
+
+					nicknamage = nicks[0];
+
+				}
+				else {
+
+					nicknamage = cookvals[1];
+
+				}
+
+				if (nicknamage != "guest") {
+
+					document.memberlogin.nickname.value = nicknamage;
+
+				}
+
+			}
+
+			function lw(file) {
+					infoWin = open(file, 'Popup', 'resizable=yes,toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,width=498,height=455')
+					infoWin.focus()
+			}
+
+		</script>
+
+		</td>
+
+		<!-- content contains the list of links -->
+		<td class="main-content">
+		<a href="/" class="img-link"><img src="/images/cunnet_header.gif" alt="The Cult News Network" class="img-link" /></a>
+		<a href="javascript:lw('/help/index.html#whatis')" class="img-link"><img src="/images/whatis.gif" alt="What is the Cult News Network?" class="img-link" /></a> <a href="/top50" class="img-link"><img src="/images/top_50.gif" alt="Top 50 Links" class="img-link" hspace="10" /></a>
+		<br />
+		<br />
+
+		<!-- links is where the links and the other stuff goes -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Friday, January 21, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/satanism.gif" alt="Satanism" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41849" class="main-link" target="_blank" onMouseOver="window.status='http://www.hollywoodreporter.com/news/alliance-films-picks-theatrical-rights-74388' ; return true;" onMouseOut="window.status=''; return true;">Canadian documentary aims to explore the historical origins and transformation of Satan as a symbol of evil, and his significance in contemporary art and popular culture. </a><br /><a href="/comment?linkID=41849" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">22</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/skinhead.gif" alt="Racist Skinheads" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41848" class="main-link" target="_blank" onMouseOver="window.status='http://www.spokesman.com/blogs/sirens/2011/jan/20/racist-leader-resentenced-spokane/' ; return true;" onMouseOut="window.status=''; return true;">Racist leader resentenced in Spokane</a><br /><a href="/comment?linkID=41848" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">11</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uo.gif" alt="Ultra-Orthodox Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41847" class="main-link" target="_blank" onMouseOver="window.status='http://www.ynetnews.com/articles/0,7340,L-4000614,00.html' ; return true;" onMouseOut="window.status=''; return true;">Rabbis boycott grooms with cell phones </a><br /><a href="/comment?linkID=41847" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">31</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cabuse.gif" alt="Clergy Abuse" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41846" class="main-link" target="_blank" onMouseOver="window.status='http://blogs.wsj.com/bankruptcy/2011/01/20/priest-concerned-about-450000-in-back-pay-from-milwaukee-archdiocese/' ; return true;" onMouseOut="window.status=''; return true;">Priest ‘Concerned’ About $450,000 in Back Pay From Milwaukee Archdiocese</a><br /><a href="/comment?linkID=41846" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">20</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/wb.gif" alt="Westboro Baptist Church" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41845" class="main-link" target="_blank" onMouseOver="window.status='http://screencrave.com/2011-01-20/sundance-2011-westboro-baptist-church-to-protest-red-state/' ; return true;" onMouseOut="window.status=''; return true;">Sundance 2011: Westboro Baptist Church to Protest Red State</a><br /><a href="/comment?linkID=41845" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">34</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Rocco Leo)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41844" class="main-link" target="_blank" onMouseOver="window.status='http://www.adelaidenow.com.au/death-threats-blamed-for-no-show/story-e6frea6u-1225992557184' ; return true;" onMouseOut="window.status=''; return true;">Death threats blamed for no-show </a><br /><a href="/comment?linkID=41844" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">9</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Movement for the Restoration of the Ten Commandments of God)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41843" class="main-link" target="_blank" onMouseOver="window.status='http://www.ugpulse.com/articles/daily/news.asp?about=Kibwetere+back+in+Kampala+&ID=17704' ; return true;" onMouseOut="window.status=''; return true;">Play reminds Ugandans and the world at large about the cult leader Joseph Kibwetere who burnt over 1,000 people in Kanungu district, western Uganda in 2000</a><br /><a href="/comment?linkID=41843" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">10</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41842" class="main-link" target="_blank" onMouseOver="window.status='http://www.reuters.com/article/idUSTRE70K0DQ20110121' ; return true;" onMouseOut="window.status=''; return true;">"Sister Wives" family moves from Utah to Nevada</a><br /><a href="/comment?linkID=41842" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">21</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41841" class="main-link" target="_blank" onMouseOver="window.status='http://www.broadway.com/shows/book-mormon/buzz/154968/south-park-creators-matt-parker-and-trey-stone-spill-details-on-new-musical-the-book-of-mormon/' ; return true;" onMouseOut="window.status=''; return true;">South Park Creators Matt Parker and Trey Stone Spill Details on New Musical The Book of Mormon </a><br /><a href="/comment?linkID=41841" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">23</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41840" class="main-link" target="_blank" onMouseOver="window.status='http://www.deseretnews.com/article/700102621/Rare-Mormon-document-collection-for-sale-on-eBay.html' ; return true;" onMouseOut="window.status=''; return true;">Rare Mormon document collection for sale on eBay</a><br /><a href="/comment?linkID=41840" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">25</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Moorish Science Temple)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41839" class="main-link" target="_blank" onMouseOver="window.status='http://www.thedailyeaston.com/neighbors/eastonite-wants-her-own-sovereign-state' ; return true;" onMouseOut="window.status=''; return true;">Eastonite Wants Her Own Sovereign State </a><br /><a href="/comment?linkID=41839" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">19</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Rocco Leo)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41837" class="main-link" target="_blank" onMouseOver="window.status='http://www.adelaidenow.com.au/news/south-australia/cult-leader-fails-to-front-court/story-e6frea83-1225992270733' ; return true;" onMouseOut="window.status=''; return true;">Cult leader fails to front court </a><br /><a href="/comment?linkID=41837" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">10</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/ramtha.gif" alt="Ramtha School of Enlightenment" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41836" class="main-link" target="_blank" onMouseOver="window.status='http://www.timeslive.co.za/local/article864209.ece/Ramtha-School-distanced-itself-from-slain-French-couple' ; return true;" onMouseOut="window.status=''; return true;">Ramtha School distanced itself from slain French couple </a><br /><a href="/comment?linkID=41836" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">14</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cultmovies.gif" alt="Cult Movie" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41835" class="main-link" target="_blank" onMouseOver="window.status='http://www.screenjunkies.com/movies/genres-movies/cult-films/10-best-cult-classics-movies/' ; return true;" onMouseOut="window.status=''; return true;">10 Best Cult Classics Movies</a><br /><a href="/comment?linkID=41835" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">24</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/manson.gif" alt="Charles Manson" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41834" class="main-link" target="_blank" onMouseOver="window.status='http://www.google.com/hostednews/ukpress/article/ALeqM5j8KWikqPxyM9E-c3_V0UPJdQD91A?docId=N0286331295610907356A' ; return true;" onMouseOut="window.status=''; return true;">Manson cult killer denied parole</a><br /><a href="/comment?linkID=41834" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">29</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/fund.gif" alt="Fundamentalists" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41833" class="main-link" target="_blank" onMouseOver="window.status='http://www.forteantimes.com/features/commentary/4990/meeting_jesus_at_oxford.html' ; return true;" onMouseOut="window.status=''; return true;">Why are undergraduates at Britain's oldest and most respected universities more likely to undergo conversion to fundamentalist forms of Christianity than other students?</a><br /><a href="/comment?linkID=41833" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">28</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41832" class="main-link" target="_blank" onMouseOver="window.status='http://www.nowmagazine.co.uk/celebrity-news/513572/katie-holmes-caught-in-the-middle-as-isabella-cruise-rebels-against-scientology/1/' ; return true;" onMouseOut="window.status=''; return true;">Katie Holmes caught in the middle as Isabella Cruise rebels against Scientology</a><br /><a href="/comment?linkID=41832" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">105</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/misc.gif" alt="Miscellaneous" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41831" class="main-link" target="_blank" onMouseOver="window.status='http://www.digitalspy.com/tv/news/a299189/derren-brown-working-on-faith-healing-show.html' ; return true;" onMouseOut="window.status=''; return true;">Derren Brown working on faith-healing show</a><br /><a href="/comment?linkID=41831" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">20</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/fund.gif" alt="Fundamentalists" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41830" class="main-link" target="_blank" onMouseOver="window.status='http://www.huffingtonpost.com/2011/01/16/pa-school-district-takes-_n_809376.html' ; return true;" onMouseOut="window.status=''; return true;">Street preacher's "actions eerily mimic those commonly associated with pedophiles and child abductors."</a><br /><a href="/comment?linkID=41830" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">53</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Tony Alamo Christian Ministries )						</td>
+						<td class="headline-cell"><a href="/command/click?id=41828" class="main-link" target="_blank" onMouseOver="window.status='http://dailyindependent.com/local/x530795678/Alleged-cult-enforcer-died-on-quiet-farm' ; return true;" onMouseOut="window.status=''; return true;">More details reported about death of "cult" enforcer that was on the run from FBI&#8200;for two years</a><br /><a href="/comment?linkID=41828" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">14</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Thursday, January 20, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41827" class="main-link" target="_blank" onMouseOver="window.status='http://www.gossipcop.com/katie-holmes-drug-drugs-addicted-addiction-scientology-endorphins/' ; return true;" onMouseOut="window.status=''; return true;">Scientology treatment that has “an effect similar to heroin”?</a><br /><a href="/comment?linkID=41827" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">97</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/kab.gif" alt="Kabbalah Centre" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41826" class="main-link" target="_blank" onMouseOver="window.status='http://www.monstersandcritics.com/people/news/article_1612724.php/Natalie-Portman-Ashton-Kutcher-reads-the-Torah-every-Saturday' ; return true;" onMouseOut="window.status=''; return true;">Is Ashton Kutcher trying to recruit Natalie Portman into Kabbalah "cult"?</a><br /><a href="/comment?linkID=41826" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">35</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/evan.gif" alt="Evangelicals" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41825" class="main-link" target="_blank" onMouseOver="window.status='http://www.bpnews.net/BPnews.asp?ID=34463' ; return true;" onMouseOut="window.status=''; return true;">Group's study of housing allowance, love offerings could impact churches </a><br /><a href="/comment?linkID=41825" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">44</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/skinhead.gif" alt="Racist Skinheads" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41824" class="main-link" target="_blank" onMouseOver="window.status='http://www.queerty.com/allow-a-former-skinhead-to-explain-why-white-supremacists-hate-and-brutalize-gays-20110103/' ; return true;" onMouseOut="window.status=''; return true;">Allow A Former  Skinhead To Explain Why White Supremacists Hate (And Brutalize) Gays</a><br /><a href="/comment?linkID=41824" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">61</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/nazis.gif" alt="Neo Nazis" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41823" class="main-link" target="_blank" onMouseOver="window.status='http://www.jewishjournal.com/nation_world/article/german_neo-nazi_parties_merge_amid_protests_20110119/' ; return true;" onMouseOut="window.status=''; return true;">German Neo-Nazi parties merge amid protests</a><br /><a href="/comment?linkID=41823" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">17</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cabuse.gif" alt="Clergy Abuse" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41822" class="main-link" target="_blank" onMouseOver="window.status='http://www.google.com/hostednews/canadianpress/article/ALeqM5h5ZE1DfZMt1S2FGT4ZGxw72nJkAg?docId=5697510' ; return true;" onMouseOut="window.status=''; return true;">Group seeks investigation of US priest accused of abuse in Bangladesh</a><br /><a href="/comment?linkID=41822" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">9</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/moon.gif" alt="Moonies / Unification Church" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41821" class="main-link" target="_blank" onMouseOver="window.status='http://www.ft.com/cms/s/0/eb30217e-23e9-11e0-8bb1-00144feab49a.html?ftcamp=rss#axzz1BaHBfnUO' ; return true;" onMouseOut="window.status=''; return true;">Unification Church attacks Seoul skyscraper plan</a><br /><a href="/comment?linkID=41821" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">28</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/fund.gif" alt="Fundamentalists" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41820" class="main-link" target="_blank" onMouseOver="window.status='http://firstread.msnbc.msn.com/_news/2011/01/19/5879452-alabama-governor-apologizes' ; return true;" onMouseOut="window.status=''; return true;">Alabama governor apologizes for offensive towards non-Christians.</a><br /><a href="/comment?linkID=41820" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">34</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41819" class="main-link" target="_blank" onMouseOver="window.status='http://www.pittsburghlive.com/x/pittsburghtrib/ae/s_718950.html' ; return true;" onMouseOut="window.status=''; return true;">Play "Smith Unearthed"--was Joseph Smith a scammer or prophet?</a><br /><a href="/comment?linkID=41819" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">64</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41818" class="main-link" target="_blank" onMouseOver="window.status='http://chicagobreakingbusiness.com/2011/01/4-chicago-radio-stations-getting-new-owners.html' ; return true;" onMouseOut="window.status=''; return true;">For-profit arm of Mormon Church sells off four radio stations in Chicago</a><br /><a href="/comment?linkID=41818" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">26</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/ramtha.gif" alt="Ramtha School of Enlightenment" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41817" class="main-link" target="_blank" onMouseOver="window.status='http://www.iol.co.za/news/south-africa/western-cape/cult-couple-killed-in-shootout-1.1014653' ; return true;" onMouseOut="window.status=''; return true;">‘Cult’ couple killed in shootout</a><br /><a href="/comment?linkID=41817" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">55</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/tm.gif" alt="Transcendental Meditation" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41816" class="main-link" target="_blank" onMouseOver="window.status='http://www.associatedcontent.com/article/6241186/david_wants_to_fly_a_transcendental.html?cat=40' ; return true;" onMouseOut="window.status=''; return true;">"David Wants to Fly" a Transcendental Documentary with David Lynch</a><br /><a href="/comment?linkID=41816" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">30</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Wednesday, January 19, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41815" class="main-link" target="_blank" onMouseOver="window.status='http://popwatch.ew.com/2011/01/18/ricky-gervais-golden-globes-will-not-return/' ; return true;" onMouseOut="window.status=''; return true;">No more Scientology jokes--Ricky Gervais says he would decline an invitation to host the Golden Globes for a third time, </a><br /><a href="/comment?linkID=41815" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">95</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41814" class="main-link" target="_blank" onMouseOver="window.status='http://x17online.com/celebrities/katie_holmes/katie_holmes_ricky_gervais_scientology_joke_gay_11811.php' ; return true;" onMouseOut="window.status=''; return true;">Katie Holmes won't comment about Scientology jokes at Golden Globes</a><br /><a href="/comment?linkID=41814" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">105</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cabuse.gif" alt="Clergy Abuse" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41813" class="main-link" target="_blank" onMouseOver="window.status='http://www.boston.com/news/local/massachusetts/articles/2011/01/19/lawyer_to_list_accused_sex_abusers_in_boston_archdiocese/' ; return true;" onMouseOut="window.status=''; return true;">Lawyer to list church’s alleged abusers</a><br /><a href="/comment?linkID=41813" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">19</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41811" class="main-link" target="_blank" onMouseOver="window.status='http://www.ctvbc.ctv.ca/servlet/an/local/CTVNews/20110118/bc_polygamy_cult_110118/20110118?hub=BritishColumbiaHome' ; return true;" onMouseOut="window.status=''; return true;">Bountiful a 'cult,' says polygamous leader's brother</a><br /><a href="/comment?linkID=41811" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">46</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(James Arthur Ray)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41810" class="main-link" target="_blank" onMouseOver="window.status='http://blogs.phoenixnewtimes.com/valleyfever/2011/01/james_arthur_rays_financial_st.php' ; return true;" onMouseOut="window.status=''; return true;">James Arthur Ray's Financial Status Not to Be Discussed at Sweat Lodge Trial, Judge Rules</a><br /><a href="/comment?linkID=41810" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">19</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41809" class="main-link" target="_blank" onMouseOver="window.status='http://www.troymedia.com/2011/01/18/coming-out-in-america/' ; return true;" onMouseOut="window.status=''; return true;">Coming out painful process for gay Mormons</a><br /><a href="/comment?linkID=41809" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">40</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41808" class="main-link" target="_blank" onMouseOver="window.status='http://www.theprovince.com/life/Bountiful+left+brother+alienated/4129195/story.html' ; return true;" onMouseOut="window.status=''; return true;">Bountiful left brother alienated</a><br /><a href="/comment?linkID=41808" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">24</td>
+					</tr>					<tr>
+						<td class="tag-cell">						("Jesus Can" sect)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41807" class="main-link" target="_blank" onMouseOver="window.status='http://www.standardmedia.co.ke/sports/InsidePage.php?id=2000027037&cid=159' ; return true;" onMouseOut="window.status=''; return true;">Confusion as sect resists anti-polio vaccination</a><br /><a href="/comment?linkID=41807" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">31</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Bible Speaks -- Carl Stevens)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41806" class="main-link" target="_blank" onMouseOver="window.status='http://www.berkshireeagle.com/ci_17131491?source=most_emailed' ; return true;" onMouseOut="window.status=''; return true;">$1 million renovation for mansion that was once part of campus for "cult-like religious order"</a><br /><a href="/comment?linkID=41806" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">31</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/evan.gif" alt="Evangelicals" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41805" class="main-link" target="_blank" onMouseOver="window.status='http://www.guardian.co.uk/world/2011/jan/18/gay-couple-win-case-hoteliers' ; return true;" onMouseOut="window.status=''; return true;">Gay couple wins discrimination case against Christian hoteliers</a><br /><a href="/comment?linkID=41805" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">55</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/misc.gif" alt="Miscellaneous" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41804" class="main-link" target="_blank" onMouseOver="window.status='http://www.montrealgazette.com/news/Incest+with+felt+like+cult+woman+tells+hearing/4126649/story.html' ; return true;" onMouseOut="window.status=''; return true;">Incest with dad felt like a cult, woman tells hearing  </a><br /><a href="/comment?linkID=41804" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">66</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Exorcism)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41803" class="main-link" target="_blank" onMouseOver="window.status='http://www.suntimes.com/lifestyles/3360839-423/grob-evil-exorcist-church-devil.html' ; return true;" onMouseOut="window.status=''; return true;">As the official exorcist for the Archdiocese of Chicago, it’s the Rev. Jeffrey Grob’s job to expel demons from those cursed by the devil. </a><br /><a href="/comment?linkID=41803" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">24</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/fund.gif" alt="Fundamentalists" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41802" class="main-link" target="_blank" onMouseOver="window.status='http://www.cbsnews.com/8301-503544_162-20028777-503544.html' ; return true;" onMouseOut="window.status=''; return true;">Alabama Governor: Only Christians are my Brothers</a><br /><a href="/comment?linkID=41802" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">49</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Tuesday, January 18, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/voodoo.gif" alt="Voodoo" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41799" class="main-link" target="_blank" onMouseOver="window.status='http://www.guardian.co.uk/commentisfree/cifamerica/2011/jan/17/jean-claude-baby-doc-duvalier-haiti' ; return true;" onMouseOut="window.status=''; return true;">Baby Doc's return haunts Haiti</a><br /><a href="/comment?linkID=41799" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">56</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/nazis.gif" alt="Neo Nazis" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41798" class="main-link" target="_blank" onMouseOver="window.status='http://www.thelocal.de/sport/20110118-32493.html' ; return true;" onMouseOut="window.status=''; return true;">Neo-Nazis using sports clubs to spread message, researcher says</a><br /><a href="/comment?linkID=41798" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">32</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/nazis.gif" alt="Neo Nazis" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41797" class="main-link" target="_blank" onMouseOver="window.status='http://story.argentinastar.com/index.php/ct/9/cid/88176adfdf246af5/id/732990/cs/1/ht/President-Medvedev-calls-for-crackdown-on-neo-Nazi-groups/' ; return true;" onMouseOut="window.status=''; return true;">President Medvedev calls for crackdown on neo-Nazi groups </a><br /><a href="/comment?linkID=41797" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">10</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uo.gif" alt="Ultra-Orthodox Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41796" class="main-link" target="_blank" onMouseOver="window.status='http://www.ynetnews.com/articles/0,7340,L-4015422,00.html' ; return true;" onMouseOut="window.status=''; return true;">Hundreds of demonstrators set out on three-day march, carrying gurneys in protest of military service exemptions given to ultra-Orthodox. 'We must shame those who shirk military duties,' one war veteran says</a><br /><a href="/comment?linkID=41796" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">26</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/jw.gif" alt="Jehovah's Witnesses" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41795" class="main-link" target="_blank" onMouseOver="window.status='http://en.rian.ru/russia/20110118/162185117.html' ; return true;" onMouseOut="window.status=''; return true;">Russian court to resume trial of Jehovah's Witnesses leader</a><br /><a href="/comment?linkID=41795" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">29</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/acults.gif" alt="African Cults" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41793" class="main-link" target="_blank" onMouseOver="window.status='http://tribune.com.ng/index.php/news/16263-pregnant-woman-killed-others-injured-in-cult-clash-in-rivers' ; return true;" onMouseOut="window.status=''; return true;">Pregnant woman killed, others injured in cult clash in Rivers </a><br /><a href="/comment?linkID=41793" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">5</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/acults.gif" alt="African Cults" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41792" class="main-link" target="_blank" onMouseOver="window.status='http://www.vanguardngr.com/2011/01/cult-war-40-in-police-net/' ; return true;" onMouseOut="window.status=''; return true;">Cult war: 40 in police net</a><br /><a href="/comment?linkID=41792" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">7</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41791" class="main-link" target="_blank" onMouseOver="window.status='http://www.thestar.com/news/canada/article/923156--former-bountiful-resident-describes-cold-isolated-childhood' ; return true;" onMouseOut="window.status=''; return true;">Former Bountiful resident describes ‘cold,’ ‘isolated’ childhood</a><br /><a href="/comment?linkID=41791" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">76</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Monday, January 17, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						(Exorcism)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41790" class="main-link" target="_blank" onMouseOver="window.status='http://www.focus-fen.net/index.php?id=n239632' ; return true;" onMouseOut="window.status=''; return true;">Romanian nuns convicted for crucification exorcism death released from prison</a><br /><a href="/comment?linkID=41790" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">58</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41788" class="main-link" target="_blank" onMouseOver="window.status='http://guyism.com/humor/video-ricky-gervais-really-mocked-hollywood-at-the-golden-globes.html' ; return true;" onMouseOut="window.status=''; return true;">Ricky Gervais really mocked Scientology at the Golden Globes</a><br /><a href="/comment?linkID=41788" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">1.0/10</td>
+						<td class="clicks-cell">220</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41787" class="main-link" target="_blank" onMouseOver="window.status='http://moonee-valley-leader.whereilive.com.au/news/story/travolta-cruise-may-pay-moonee-valley-a-visit/' ; return true;" onMouseOut="window.status=''; return true;">Scientology Australia has denied rumours Hollywood stars John Travolta and Tom Cruise will attend the opening of church this month.</a><br /><a href="/comment?linkID=41787" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">42</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/hg.gif" alt="Hate Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41786" class="main-link" target="_blank" onMouseOver="window.status='http://www.ynetnews.com/articles/0,7340,L-4014844,00.html' ; return true;" onMouseOut="window.status=''; return true;">Demand that former assistant to Himmler who signed Reich order allowing first mass execution of European Jews be handed over to Israel</a><br /><a href="/comment?linkID=41786" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">44</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/nazis.gif" alt="Neo Nazis" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41785" class="main-link" target="_blank" onMouseOver="window.status='http://www.jta.org/news/article/2011/01/16/2742578/german-neo-nazi-parties-merge' ; return true;" onMouseOut="window.status=''; return true;">Berlin Jews joined hundreds of demonstrators to protest a meeting marking the merger of two neo-Nazi parties.</a><br /><a href="/comment?linkID=41785" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">21</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cabuse.gif" alt="Clergy Abuse" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41784" class="main-link" target="_blank" onMouseOver="window.status='http://www.irishcentral.com/news/Vatican-asked-Irish-bishops-not-to-report-clerical-abuse-to-the-police-113868834.html' ; return true;" onMouseOut="window.status=''; return true;">Vatican asked Irish bishops not to report clerical abuse to the police</a><br /><a href="/comment?linkID=41784" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">36</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/wb.gif" alt="Westboro Baptist Church" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41783" class="main-link" target="_blank" onMouseOver="window.status='http://www.fox4kc.com/news/wdaf-mo-lawmakers-funeral-protests-11711,0,5739868.story' ; return true;" onMouseOut="window.status=''; return true;">Missouri Lawmakers Take Aim at Funeral Protests</a><br /><a href="/comment?linkID=41783" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">23</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/acults.gif" alt="African Cults" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41782" class="main-link" target="_blank" onMouseOver="window.status='http://thenationonlineng.net/web3/news/24912.html' ; return true;" onMouseOut="window.status=''; return true;">Nine arrested over cult killing in Edo</a><br /><a href="/comment?linkID=41782" class="submitted-by">(1 comment)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">9</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uckog.gif" alt="Universal Church Kingdom of God" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41781" class="main-link" target="_blank" onMouseOver="window.status='http://jamaica-gleaner.com/gleaner/20110116/news/news3.html' ; return true;" onMouseOut="window.status=''; return true;">Universal Church disputes report</a><br /><a href="/comment?linkID=41781" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">29</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Followers of Christ church in Oregon City)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41780" class="main-link" target="_blank" onMouseOver="window.status='http://www.oregonlive.com/news/oregonian/susan_nielsen/index.ssf/2011/01/faith_healing_oregons_double_s.html' ; return true;" onMouseOut="window.status=''; return true;">Faith healing: Oregon's double standard adds insult to injuries </a><br /><a href="/comment?linkID=41780" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">45</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Exorcism)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41779" class="main-link" target="_blank" onMouseOver="window.status='http://www.palmbeachpost.com/news/exorcist-priest-exits-public-spotlight-mystifying-many-1187624.html' ; return true;" onMouseOut="window.status=''; return true;">Exorcist priest exits public spotlight, mystifying many</a><br /><a href="/comment?linkID=41779" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">39</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Radio preacher Harold Camping)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41777" class="main-link" target="_blank" onMouseOver="window.status='http://www.philly.com/inquirer/front_page/20110117_May_21_is_said_to_be_the_end_of_the_world.html?page=1&c=y' ; return true;" onMouseOut="window.status=''; return true;">May 21 is said to be the end of the world </a><br /><a href="/comment?linkID=41777" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">76</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Sunday, January 16, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/wb.gif" alt="Westboro Baptist Church" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41776" class="main-link" target="_blank" onMouseOver="window.status='http://voices.washingtonpost.com/blog-post/2011/01/inside_westboro_church_photos.html' ; return true;" onMouseOut="window.status=''; return true;">Inside Westboro Baptist Church (photos)</a><br /><a href="/comment?linkID=41776" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">198</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41775" class="main-link" target="_blank" onMouseOver="window.status='http://www.smh.com.au/nsw/volunteers-at-detention-centres-speak-about-scientology-influence-20110116-19sls.html' ; return true;" onMouseOut="window.status=''; return true;">Volunteers at detention centres speak about Scientology influence </a><br /><a href="/comment?linkID=41775" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">148</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/misc.gif" alt="Miscellaneous" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41774" class="main-link" target="_blank" onMouseOver="window.status='http://www.eturbonews.com/20572/luxury-hitler-tour-germany' ; return true;" onMouseOut="window.status=''; return true;">Luxury Hitler Tour to Germany</a><br /><a href="/comment?linkID=41774" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">55</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/nazis.gif" alt="Neo Nazis" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41773" class="main-link" target="_blank" onMouseOver="window.status='http://www.jpost.com/NationalNews/Article.aspx?id=203803' ; return true;" onMouseOut="window.status=''; return true;">Leader of Petah Tikva neo-Nazi gang indicted</a><br /><a href="/comment?linkID=41773" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">23</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/ramtha.gif" alt="Ramtha School of Enlightenment" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41771" class="main-link" target="_blank" onMouseOver="window.status='http://www.iol.co.za/news/crime-courts/manhunt-for-cult-couple-1.1012419' ; return true;" onMouseOut="window.status=''; return true;">Manhunt for cult couple</a><br /><a href="/comment?linkID=41771" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">166</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Saturday, January 15, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41770" class="main-link" target="_blank" onMouseOver="window.status='http://www.demotix.com/news/557272/anonymous-protest-against-scientology-london' ; return true;" onMouseOut="window.status=''; return true;">'Anonymous' protest against Scientology in London</a><br /><a href="/comment?linkID=41770" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">8.0/10</td>
+						<td class="clicks-cell">104</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41769" class="main-link" target="_blank" onMouseOver="window.status='http://www.sltrib.com/sltrib/world/51053212-68/dvd-ariz-bible-church.html.csp' ; return true;" onMouseOut="window.status=''; return true;">5,000 anti-LDS DVD sent to town in Arizona </a><br /><a href="/comment?linkID=41769" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">127</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/acults.gif" alt="African Cults" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41768" class="main-link" target="_blank" onMouseOver="window.status='http://www.vanguardngr.com/2011/01/benin-cult-war-claims-10-more-lives/' ; return true;" onMouseOut="window.status=''; return true;">Benin cult war claims 10 more lives</a><br /><a href="/comment?linkID=41768" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">18</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/misc.gif" alt="Miscellaneous" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41767" class="main-link" target="_blank" onMouseOver="window.status='http://www.heraldsun.com.au/ipad/child-to-remain-in-remote-cult/story-fn6bfm6w-1225988506605' ; return true;" onMouseOut="window.status=''; return true;">Child to remain in remote 'cult' </a><br /><a href="/comment?linkID=41767" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">50</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/jones.gif" alt="Jonestown" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41766" class="main-link" target="_blank" onMouseOver="window.status='http://www.veteranstoday.com/2011/01/14/rep-leo-ryans-daughter-recalls-his-1978-murder/' ; return true;" onMouseOut="window.status=''; return true;">Rep. Leo Ryan’s Daughter Recalls His 1978 Murder</a><br /><a href="/comment?linkID=41766" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">36</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Tony Alamo Christian Ministries )						</td>
+						<td class="headline-cell"><a href="/command/click?id=41765" class="main-link" target="_blank" onMouseOver="window.status='http://www.washingtonpost.com/wp-dyn/content/article/2011/01/14/AR2011011407388.html' ; return true;" onMouseOut="window.status=''; return true;">Convicted evangelist's alleged enforcer dies</a><br /><a href="/comment?linkID=41765" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">31</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Exorcism)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41764" class="main-link" target="_blank" onMouseOver="window.status='http://blogs.miaminewtimes.com/riptide/2011/01/rev_bob_larson_exorcist-for-hi.php' ; return true;" onMouseOut="window.status=''; return true;">Rev. Bob Larson, Exorcist-For-Hire, Will Rid You Of Your Demons At Airport Hilton Today</a><br /><a href="/comment?linkID=41764" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">65</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/alqaeda.gif" alt="Al Qaeda" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41763" class="main-link" target="_blank" onMouseOver="window.status='http://www.vancouversun.com/entertainment/movie-guide/Canadians+taking+Qaida+training+Pakistan+Report/4111754/story.html' ; return true;" onMouseOut="window.status=''; return true;">Canadians taking al-Qaida training in Pakistan: Report</a><br /><a href="/comment?linkID=41763" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">21</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Friday, January 14, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/ufo.gif" alt="UFO Believers" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41762" class="main-link" target="_blank" onMouseOver="window.status='http://www.denverpost.com/news/ci_17091346' ; return true;" onMouseOut="window.status=''; return true;">Cyber star "UFO Phil" moves to Colorado Springs</a><br /><a href="/comment?linkID=41762" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">35</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41761" class="main-link" target="_blank" onMouseOver="window.status='http://latimesblogs.latimes.com/movies/2011/01/paul-haggis-not-involved-scientology-book.html' ; return true;" onMouseOut="window.status=''; return true;">Paul Haggis now says he isn't cooperating on Scientology book</a><br /><a href="/comment?linkID=41761" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">94</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/hg.gif" alt="Hate Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41759" class="main-link" target="_blank" onMouseOver="window.status='http://www.ejpress.org/article/news/48341' ; return true;" onMouseOut="window.status=''; return true;">Extreme-right teens held for Latvia Jewish cemetery attack</a><br /><a href="/comment?linkID=41759" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">15</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/nazis.gif" alt="Neo Nazis" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41758" class="main-link" target="_blank" onMouseOver="window.status='http://tucsoncitizen.com/in-the-aggregate/2011/01/13/video-most-powerful-political-leader-in-arizona-russell-pearce-attends-neo-nazi-rallies-and-is-a-source-of-hate-and-fear/' ; return true;" onMouseOut="window.status=''; return true;">VIDEO: Most powerful political leader in Arizona, Russell Pearce, attends neo-Nazi rallies and is a source of hate and fear</a><br /><a href="/comment?linkID=41758" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">37</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/nazis.gif" alt="Neo Nazis" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41757" class="main-link" target="_blank" onMouseOver="window.status='http://www.dispatch.com/live/content/local_news/stories/2011/01/14/facing-execution-man-says-hes-mentally-ill.html?sid=101' ; return true;" onMouseOut="window.status=''; return true;">Facing execution, man says he's mentally ill</a><br /><a href="/comment?linkID=41757" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">25</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/wb.gif" alt="Westboro Baptist Church" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41756" class="main-link" target="_blank" onMouseOver="window.status='http://www.missourinet.com/2011/01/13/st-joe-repeals-funeral-protest-ordinance/' ; return true;" onMouseOut="window.status=''; return true;">St. Joe repeals funeral protest ordinance</a><br /><a href="/comment?linkID=41756" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">40</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41755" class="main-link" target="_blank" onMouseOver="window.status='http://www.sltrib.com/sltrib/faith/51037916-142/gray-king-black-darius.html.csp' ; return true;" onMouseOut="window.status=''; return true;">Prominent Black Mormon to speak about King </a><br /><a href="/comment?linkID=41755" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">41</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cultfollow.gif" alt="Cult Following" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41754" class="main-link" target="_blank" onMouseOver="window.status='http://memeburn.com/2011/01/wackypedia-10-things-you-never-knew-about-wikipedia/' ; return true;" onMouseOut="window.status=''; return true;">‘Wacky’pedia: 10 things you never knew about Wikipedia</a><br /><a href="/comment?linkID=41754" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">120</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/acults.gif" alt="African Cults" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41753" class="main-link" target="_blank" onMouseOver="window.status='http://pmnewsnigeria.com/2011/01/14/3-killed-as-cult-groups-clash-in-edo/' ; return true;" onMouseOut="window.status=''; return true;">3 Killed As Cult Groups Clash In Edo</a><br /><a href="/comment?linkID=41753" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">9</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cultmovies.gif" alt="Cult Movie" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41752" class="main-link" target="_blank" onMouseOver="window.status='http://edition.cnn.com/2011/SHOWBIZ/Movies/01/14/the.room/' ; return true;" onMouseOut="window.status=''; return true;">A 'Room' with a cult following</a><br /><a href="/comment?linkID=41752" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">44</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/jw.gif" alt="Jehovah's Witnesses" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41751" class="main-link" target="_blank" onMouseOver="window.status='http://www.thejournal.ie/court-orders-blood-transfusion-for-jehovah-baby-2011-01/' ; return true;" onMouseOut="window.status=''; return true;">Court orders blood transfusion for Jehovah baby</a><br /><a href="/comment?linkID=41751" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">38</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/jw.gif" alt="Jehovah's Witnesses" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41750" class="main-link" target="_blank" onMouseOver="window.status='http://www.independent.ie/national-news/dramatic-court-hearing-held-in-judges-home-during-early-hours-2494657.html' ; return true;" onMouseOut="window.status=''; return true;">Judge ordered the baby son of a Jehovah Witness couple to be given a life-saving blood transfusion after a dramatic court hearing in his home.</a><br /><a href="/comment?linkID=41750" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">37</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41749" class="main-link" target="_blank" onMouseOver="window.status='http://www.guardian.co.uk/world/lostinshowbiz/2011/jan/13/scientology-john-travolta-childbirth-son' ; return true;" onMouseOut="window.status=''; return true;">Scientology's key advice for childbirth? Keep your mouth shut, woman!</a><br /><a href="/comment?linkID=41749" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">82</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/churchstate.gif" alt="Church and State" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41748" class="main-link" target="_blank" onMouseOver="window.status='http://www.washingtonpost.com/wp-dyn/content/article/2011/01/13/AR2011011306019.html' ; return true;" onMouseOut="window.status=''; return true;">Tennessee county sued over Ten Commandments plaque</a><br /><a href="/comment?linkID=41748" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">28</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41747" class="main-link" target="_blank" onMouseOver="window.status='http://www.hollywoodreporter.com/news/paul-haggis-extremely-helpful-candid-71607' ; return true;" onMouseOut="window.status=''; return true;">Director Paul Haggis: ‘I Am Certainly Not Collaborating’ on Scientology Book </a><br /><a href="/comment?linkID=41747" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">34</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uo.gif" alt="Ultra-Orthodox Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41746" class="main-link" target="_blank" onMouseOver="window.status='http://www.washingtonpost.com/wp-dyn/content/article/2011/01/14/AR2011011401491.html' ; return true;" onMouseOut="window.status=''; return true;">In rise of ultra-Orthodox, challenges for Israel</a><br /><a href="/comment?linkID=41746" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">43</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Thursday, January 13, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/tm.gif" alt="Transcendental Meditation" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41745" class="main-link" target="_blank" onMouseOver="window.status='http://tmfree.blogspot.com/2011/01/tm-free-news-brief-12-january-2011.html#disqus_thread' ; return true;" onMouseOut="window.status=''; return true;">TM News Brief</a><br /><a href="/comment?linkID=41745" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">53</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41743" class="main-link" target="_blank" onMouseOver="window.status='http://www.showbizspy.com/article/224013/tom-cruise-and-katie-holmes-argue-over-suris-schooling.html' ; return true;" onMouseOut="window.status=''; return true;">Tom Cruise and Katie Holmes "argue over Suri's schooling"</a><br /><a href="/comment?linkID=41743" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">138</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41742" class="main-link" target="_blank" onMouseOver="window.status='http://www.tampabay.com/news/obituaries/artist-renee-duke-divided-her-time-between-painting-scientology/1145116' ; return true;" onMouseOut="window.status=''; return true;">Artist Renee Duke divided her time between painting, Scientology</a><br /><a href="/comment?linkID=41742" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">62</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/kab.gif" alt="Kabbalah Centre" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41741" class="main-link" target="_blank" onMouseOver="window.status='http://www.thesun.co.uk/sol/homepage/showbiz/bizarre/3350222/Has-Kylie-joined-Klub-Kabbalah.html' ; return true;" onMouseOut="window.status=''; return true;">Has Kylie Minogue  joined Klub Kabbalah?</a><br /><a href="/comment?linkID=41741" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">27</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(NXIVM -- Keith Raniere)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41740" class="main-link" target="_blank" onMouseOver="window.status='http://saratogaindecline.blogspot.com/2011/01/nxivm-dumber-than-rock.html' ; return true;" onMouseOut="window.status=''; return true;">NXIVM "cult" lawyers use bankruptcy proceeding of ex-member to investigate ex-member--file subpoena that "demands e-mails, text messages, phone logs..."</a><br /><a href="/comment?linkID=41740" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">19</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/skinhead.gif" alt="Racist Skinheads" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41739" class="main-link" target="_blank" onMouseOver="window.status='http://blogs.seattleweekly.com/dailyweekly/2011/01/brandon_sanchez_oregon_gay-hai.php' ; return true;" onMouseOut="window.status=''; return true;">Violent skinhead likes "dressing in women's clothing."</a><br /><a href="/comment?linkID=41739" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">46</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/kkk.gif" alt="Ku Klux Klan" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41738" class="main-link" target="_blank" onMouseOver="window.status='http://www.nytimes.com/2011/01/13/us/13case.html?src=me' ; return true;" onMouseOut="window.status=''; return true;">Reporter on Quest to Close 1964 Civil Rights Case</a><br /><a href="/comment?linkID=41738" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">13</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cabuse.gif" alt="Clergy Abuse" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41737" class="main-link" target="_blank" onMouseOver="window.status='http://blogs.wsj.com/bankruptcy/2011/01/12/diocese-offers-abuse-victims-74m-in-new-plan/' ; return true;" onMouseOut="window.status=''; return true;">Delaware Diocese Offers Abuse Victims $74M In New Plan</a><br /><a href="/comment?linkID=41737" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">12</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/wb.gif" alt="Westboro Baptist Church" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41736" class="main-link" target="_blank" onMouseOver="window.status='http://www.ksdk.com/news/local/story.aspx?storyid=238022&catid=3' ; return true;" onMouseOut="window.status=''; return true;">Funeral protest ban legislation</a><br /><a href="/comment?linkID=41736" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">30</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41735" class="main-link" target="_blank" onMouseOver="window.status='http://www.sltrib.com/sltrib/home/51036705-76/charges-jeffs-judge-rape.html.csp' ; return true;" onMouseOut="window.status=''; return true;">Judge won’t dismiss 2007 rape charges against FLDS man </a><br /><a href="/comment?linkID=41735" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">21</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41734" class="main-link" target="_blank" onMouseOver="window.status='http://www.ksl.com/?nid=148&sid=13975100' ; return true;" onMouseOut="window.status=''; return true;">Marriage counselor to Mormon congregations and then sexually abusing his female clients.</a><br /><a href="/comment?linkID=41734" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">49</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41733" class="main-link" target="_blank" onMouseOver="window.status='http://www.calgaryherald.com/life/Polygamist+leaders+unlikely+quickly+grant+women+children+rights+Witness/4099972/story.html' ; return true;" onMouseOut="window.status=''; return true;">Babies often tortured by fundamentalist polygamists: Witness</a><br /><a href="/comment?linkID=41733" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">99</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cabuse.gif" alt="Clergy Abuse" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41732" class="main-link" target="_blank" onMouseOver="window.status='http://www.independent.co.uk/news/uk/crime/muslim-worship-leader-raped-boy-at-mosque-2182791.html' ; return true;" onMouseOut="window.status=''; return true;">Muslim worship leader 'raped boy at mosque'</a><br /><a href="/comment?linkID=41732" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">63</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Self Realization Fellowship)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41731" class="main-link" target="_blank" onMouseOver="window.status='http://www.latimes.com/news/local/la-me-self-realization-20110112,0,5416573.story' ; return true;" onMouseOut="window.status=''; return true;">Self-Realization Fellowship elects new leader</a><br /><a href="/comment?linkID=41731" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">48</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Wednesday, January 12, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/hinn.gif" alt="Benny Hinn" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41728" class="main-link" target="_blank" onMouseOver="window.status='http://www.ocregister.com/news/televangelist-283738-hinn-praised.html' ; return true;" onMouseOut="window.status=''; return true;">OC televangelist Hinn praised for ‘financial reforms'</a><br /><a href="/comment?linkID=41728" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">78</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41727" class="main-link" target="_blank" onMouseOver="window.status='http://www.observer.com/2011/culture/cruise-holmes-coalition-skip-oscars-over-beef-anne-hathaway-watch' ; return true;" onMouseOut="window.status=''; return true;">First Couple of Scientology are entangled in a bit of a tiff with the non-Franco half of the Academy Awards hosting team, Anne Hathaway. </a><br /><a href="/comment?linkID=41727" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">170</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41726" class="main-link" target="_blank" onMouseOver="window.status='http://www.pe.com/localnews/stories/PE_News_Local_D_eroute12.11f3e11.html' ; return true;" onMouseOut="window.status=''; return true;">Decision on study regarding road near Scientology's Golden Era Productions postponed</a><br /><a href="/comment?linkID=41726" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">23</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41725" class="main-link" target="_blank" onMouseOver="window.status='http://www.rantrave.com/Rant/Scientology-verses-the-Drug-Companies.aspx' ; return true;" onMouseOut="window.status=''; return true;">Scientology verses the Drug Companies</a><br /><a href="/comment?linkID=41725" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">81</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41724" class="main-link" target="_blank" onMouseOver="window.status='http://www.birminghammail.net/news/birmingham-news/2011/01/12/church-of-scientology-should-not-get-rate-break-says-councillor-97319-27970198/' ; return true;" onMouseOut="window.status=''; return true;">Scientology should not get rate break says Birmingham councillor  </a><br /><a href="/comment?linkID=41724" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">38</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(NXIVM -- Keith Raniere)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41723" class="main-link" target="_blank" onMouseOver="window.status='http://saratogaindecline.blogspot.com/2011/01/judge-temporarily-gags-susan-dones.html' ; return true;" onMouseOut="window.status=''; return true;">Judge issues gag order concerning ex-member of NXIVM "cult"</a><br /><a href="/comment?linkID=41723" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">20</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/ufo.gif" alt="UFO Believers" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41722" class="main-link" target="_blank" onMouseOver="window.status='http://www.washingtonpost.com/wp-dyn/content/article/2011/01/11/AR2011011103558.html' ; return true;" onMouseOut="window.status=''; return true;">Jared Lee Loughner apparently sought community online at Abovetopsecret.com</a><br /><a href="/comment?linkID=41722" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">53</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/kkk.gif" alt="Ku Klux Klan" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41721" class="main-link" target="_blank" onMouseOver="window.status='http://www.cnn.com/2011/CRIME/01/12/louisiana.civil.rights.murder/' ; return true;" onMouseOut="window.status=''; return true;">Paper accuses ex-Klansman of civil rights murder</a><br /><a href="/comment?linkID=41721" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">23</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uo.gif" alt="Ultra-Orthodox Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41720" class="main-link" target="_blank" onMouseOver="window.status='http://www.haaretz.com/print-edition/news/tel-aviv-mayor-under-fire-over-city-s-first-sex-segregated-concert-1.336502' ; return true;" onMouseOut="window.status=''; return true;">Tel Aviv Mayor under fire over city's first sex-segregated concert</a><br /><a href="/comment?linkID=41720" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">32</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Goel Ratzon)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41719" class="main-link" target="_blank" onMouseOver="window.status='http://www.jpost.com/NationalNews/Article.aspx?id=203191' ; return true;" onMouseOut="window.status=''; return true;">Authorities handling fallout of breaking up polygamist cult</a><br /><a href="/comment?linkID=41719" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">48</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41718" class="main-link" target="_blank" onMouseOver="window.status='http://www.theglobeandmail.com/news/national/british-columbia/polygamous-leader-will-not-testify-at-bc-court-hearings/article1866497/' ; return true;" onMouseOut="window.status=''; return true;">Polygamous leader will not testify at B.C. court hearings </a><br /><a href="/comment?linkID=41718" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">19</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41717" class="main-link" target="_blank" onMouseOver="window.status='http://www.hollywoodreporter.com/news/john-travolta-receive-germanys-golden-70585' ; return true;" onMouseOut="window.status=''; return true;">Scientologist John Travolta will receive the Golden Camera, arguably Germany's most prestigious media award,</a><br /><a href="/comment?linkID=41717" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">23</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Tuesday, January 11, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/wb.gif" alt="Westboro Baptist Church" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41716" class="main-link" target="_blank" onMouseOver="window.status='http://www.csmonitor.com/USA/2011/0111/Funeral-protest-Arizona-rallies-to-foil-Westboro-Baptist-Church' ; return true;" onMouseOut="window.status=''; return true;">Arizonans move to block  church pickets at 9-year-old girl's funeral</a><br /><a href="/comment?linkID=41716" class="submitted-by">(1 comment)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">39</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uckog.gif" alt="Universal Church Kingdom of God" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41715" class="main-link" target="_blank" onMouseOver="window.status='http://jamaica-gleaner.com/gleaner/20110109/news/news1.html' ; return true;" onMouseOut="window.status=''; return true;">Mired in controversy ... but Universal Church of the Kingdom of God growing rapidly</a><br /><a href="/comment?linkID=41715" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">107</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/brainwashing.gif" alt="Brainwashing" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41714" class="main-link" target="_blank" onMouseOver="window.status='http://www.smh.com.au/world/accused-gunman-warned-of-brainwashing-20110111-19mse.html' ; return true;" onMouseOut="window.status=''; return true;">Accused gunman warned of government "brainwashing" conspiracy</a><br /><a href="/comment?linkID=41714" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">60</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/ufo.gif" alt="UFO Believers" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41712" class="main-link" target="_blank" onMouseOver="window.status='http://weblogs.sun-sentinel.com/news/specials/weirdflorida/blog/2011/01/_reports_the_palm_beach.html' ; return true;" onMouseOut="window.status=''; return true;">Expert: UFO sightings were probably floating lanterns </a><br /><a href="/comment?linkID=41712" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">11</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/satanism.gif" alt="Satanism" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41711" class="main-link" target="_blank" onMouseOver="window.status='http://www.croatiantimes.com/news/General_News/2011-01-10/16353/Satanists_desecrate_cemetery_in_Zadar' ; return true;" onMouseOut="window.status=''; return true;">Satanists desecrate cemetery in Zadar</a><br /><a href="/comment?linkID=41711" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">47</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/culttv.gif" alt="Cult TV" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41710" class="main-link" target="_blank" onMouseOver="window.status='http://www.cinemaspy.com/Movie-News/Carter-Duchovny-and-Anderson-Ready-for-X-Files-3/4845' ; return true;" onMouseOut="window.status=''; return true;">Carter, Duchovny and Anderson Ready for 'X-Files 3'  -- But is this franchise already dead and buried?</a><br /><a href="/comment?linkID=41710" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">35</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uckog.gif" alt="Universal Church Kingdom of God" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41709" class="main-link" target="_blank" onMouseOver="window.status='http://www.jamaicaobserver.com/news/Prayer-for-sale----Blessings--can-cost-you-a-lot-at-the-Universal-Church_8279201' ; return true;" onMouseOut="window.status=''; return true;">Prayer for sale - ‘Blessings’ can cost you at the Universal Church </a><br /><a href="/comment?linkID=41709" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">47</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(“Santa Muerte” (Holy Death))						</td>
+						<td class="headline-cell"><a href="/command/click?id=41708" class="main-link" target="_blank" onMouseOver="window.status='http://latimesblogs.latimes.com/laplaza/2011/01/santa-muerte-dueling-churches-charges-death-saint-follow.html' ; return true;" onMouseOut="window.status=''; return true;">Rival Santa Muerte church claims captured 'bishop' does not represent the Mexican death cult</a><br /><a href="/comment?linkID=41708" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">16</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41707" class="main-link" target="_blank" onMouseOver="window.status='http://www.sltrib.com/sltrib/home/51020099-76/hofmann-letter-board-parole.html.csp' ; return true;" onMouseOut="window.status=''; return true;">Man who forged Mormon documents says he felt ‘power’ while fooling others</a><br /><a href="/comment?linkID=41707" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">135</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Monday, January 10, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						(Art of Living)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41706" class="main-link" target="_blank" onMouseOver="window.status='http://aolfree.wordpress.com/2011/01/08/im-being-sued-by-a-religious-cult/' ; return true;" onMouseOut="window.status=''; return true;">Art of Living suing former members blog</a><br /><a href="/comment?linkID=41706" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">65</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41705" class="main-link" target="_blank" onMouseOver="window.status='http://www.pe.com/localnews/stories/PE_News_Local_D_egilman10.ad0b60.html' ; return true;" onMouseOut="window.status=''; return true;">County may seek study regarding road near Scientology's Golden Era Productions site.  </a><br /><a href="/comment?linkID=41705" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">60</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(NXIVM -- Keith Raniere)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41704" class="main-link" target="_blank" onMouseOver="window.status='http://saratogaindecline.blogspot.com/2011/01/noble-sara-bronfman.html' ; return true;" onMouseOut="window.status=''; return true;">NXIVM sets up branch in Ireland</a><br /><a href="/comment?linkID=41704" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">31</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uo.gif" alt="Ultra-Orthodox Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41703" class="main-link" target="_blank" onMouseOver="window.status='http://www.globes.co.il/serveen/globes/docview.asp?did=1000614496&fid=1725' ; return true;" onMouseOut="window.status=''; return true;">Most haredim prefer living separately--45% of the general public do not think that haredim should live in separate towns.</a><br /><a href="/comment?linkID=41703" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">41</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uo.gif" alt="Ultra-Orthodox Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41702" class="main-link" target="_blank" onMouseOver="window.status='http://www.ynetnews.com/articles/0,7340,L-4011245,00.html' ; return true;" onMouseOut="window.status=''; return true;">'No government will get me out of yeshiva'</a><br /><a href="/comment?linkID=41702" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">51</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Exorcism)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41701" class="main-link" target="_blank" onMouseOver="window.status='http://www.baltimoresun.com/news/maryland/bs-md-exorcism-20110107,0,7427426.story' ; return true;" onMouseOut="window.status=''; return true;">New interest in exorcism rites comes to Baltimore Clergy take lessons on demonic possession, exorcism</a><br /><a href="/comment?linkID=41701" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">25</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/wb.gif" alt="Westboro Baptist Church" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41700" class="main-link" target="_blank" onMouseOver="window.status='http://content.usatoday.com/communities/Religion/post/2011/01/westboro-fred-phelps-hate-9-year-old-girl-arizona/1' ; return true;" onMouseOut="window.status=''; return true;">Church of hate thanks God for Ariz. deaths, will picket funerals</a><br /><a href="/comment?linkID=41700" class="submitted-by">(1 comment)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">91</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/jones.gif" alt="Jonestown" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41699" class="main-link" target="_blank" onMouseOver="window.status='http://www.aolnews.com/2011/01/09/several-members-of-congress-have-been-killed-by-assassins/' ; return true;" onMouseOut="window.status=''; return true;">Last congressman killed was Rep. Leo Ryan of San Francisco. The Democrat was leading a delegation investigating an American religious cult in Jonestown, Guyana.</a><br /><a href="/comment?linkID=41699" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">32</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/moeberg.gif" alt="Children of God" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41698" class="main-link" target="_blank" onMouseOver="window.status='http://www.publishersweekly.com/pw/by-topic/authors/interviews/article/45725-inspired-by-jason-bourne-pw-talks-with-taylor-stevens.html' ; return true;" onMouseOut="window.status=''; return true;">Author of "The Informationist" discusses growing up in the Children of God cult.</a><br /><a href="/comment?linkID=41698" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">111</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/falsem.gif" alt="False Memories" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41697" class="main-link" target="_blank" onMouseOver="window.status='http://host.madison.com/ct/news/local/crime_and_courts/blog/article_ca07fc06-19e4-11e0-a027-001cc4c002e0.html' ; return true;" onMouseOut="window.status=''; return true;">Crime and Courts: False memory trial to be open to public</a><br /><a href="/comment?linkID=41697" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">28</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/misc.gif" alt="Miscellaneous" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41696" class="main-link" target="_blank" onMouseOver="window.status='http://www.2ue.com.au/blogs/2ue-blog/when-a-group-turns-into-a-cult/20110110-19knb.html' ; return true;" onMouseOut="window.status=''; return true;">When a group turns into a cult?</a><br /><a href="/comment?linkID=41696" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">117</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Sunday, January 09, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/mlm.gif" alt="Multi-Level Marketing" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41695" class="main-link" target="_blank" onMouseOver="window.status='http://saratogaindecline.blogspot.com/2011/01/keith-raniere-conspiracy-to-defraud.html' ; return true;" onMouseOut="window.status=''; return true;">"Keith Raniere; Conspiracy to defraud ...how to build a pyramid scheme" (two-part video online)</a><br /><a href="/comment?linkID=41695" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">40</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Herbalife)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41694" class="main-link" target="_blank" onMouseOver="window.status='http://www.bsr-russia.com/en/sport/item/1449-despite-skinhead-associations-herbalife-to-press-ahead-with-russian-soccer-sponsorship.html' ; return true;" onMouseOut="window.status=''; return true;">Despite skinhead associations Herbalife to press ahead with Russian soccer sponsorship </a><br /><a href="/comment?linkID=41694" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">28</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/uo.gif" alt="Ultra-Orthodox Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41693" class="main-link" target="_blank" onMouseOver="window.status='http://www.google.com/hostednews/afp/article/ALeqM5itteL49aSnyCra9lgLdU3le9vdjg?docId=CNG.00f9d9be8db2cb7cbb98d794d2e6a6d9.851' ; return true;" onMouseOut="window.status=''; return true;">Israel's cabinet on Sunday voted to double the number of ultra-Orthodox Jewish men called up for compulsory military service</a><br /><a href="/comment?linkID=41693" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">17</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/evan.gif" alt="Evangelicals" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41692" class="main-link" target="_blank" onMouseOver="window.status='http://www.stltoday.com/lifestyles/faith-and-values/article_19c66ee6-82b8-59f7-b3d5-fd3cc05bc538.html' ; return true;" onMouseOut="window.status=''; return true;">According to Department of Defense data, the nation's corps of chaplains leans heavily toward evangelical Christianity, failing to mirror the military it serves.</a><br /><a href="/comment?linkID=41692" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">43</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cultmovies.gif" alt="Cult Movie" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41691" class="main-link" target="_blank" onMouseOver="window.status='http://www.jpost.com/ArtsAndCulture/Entertainment/Article.aspx?id=202740' ; return true;" onMouseOut="window.status=''; return true;">‘Horrendous’ Israeli ‘70s film becomes a cult favorite</a><br /><a href="/comment?linkID=41691" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">75</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Exorcism)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41690" class="main-link" target="_blank" onMouseOver="window.status='http://www.catholicnewsagency.com/news/vatican-not-collaborating-with-discovery-channels-exorcism-series-says-spokesman/' ; return true;" onMouseOut="window.status=''; return true;">Vatican not collaborating with Discovery Channel’s exorcism series, says spokesman</a><br /><a href="/comment?linkID=41690" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">26</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/fund.gif" alt="Fundamentalists" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41689" class="main-link" target="_blank" onMouseOver="window.status='http://www.kentucky.com/2011/01/09/1592260/tennessee-kentucky-have-different.html' ; return true;" onMouseOut="window.status=''; return true;">Tennessee, Kentucky have different approach to biblical parks  </a><br /><a href="/comment?linkID=41689" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">64</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Dawid Daniel Yosep Abishai Yokannan Landy-Ariel)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41688" class="main-link" target="_blank" onMouseOver="window.status='http://www.heraldsun.com.au/ipad/inside-cult-of-a-mans-world/story-fn6bfmgc-1225984706930' ; return true;" onMouseOut="window.status=''; return true;">Inside cult of a man's world</a><br /><a href="/comment?linkID=41688" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">68</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Saturday, January 08, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41687" class="main-link" target="_blank" onMouseOver="window.status='http://www.vancouversun.com/news/Polygamy+hearing+Evidence+shows+polygamy+inherently+harmful/4077091/story.html' ; return true;" onMouseOut="window.status=''; return true;">Polygamy hearing: Evidence so far shows polygamy inherently harmful </a><br /><a href="/comment?linkID=41687" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">77</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/mm.gif" alt="Mormons" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41686" class="main-link" target="_blank" onMouseOver="window.status='http://thetimes-tribune.com/news/latter-day-saints-make-2-1m-land-purchase-1.1087489#axzz1ASBrgduw' ; return true;" onMouseOut="window.status=''; return true;">New York junkyard purchased by Mormons for $2 million has "sacred importance. "</a><br /><a href="/comment?linkID=41686" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">131</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(North Korea)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41685" class="main-link" target="_blank" onMouseOver="window.status='http://www.google.com/hostednews/afp/article/ALeqM5gKV6XCJ5VQR0KHAnbfI-hH0Fs-IA?docId=CNG.18add4c11a4f6e556a2ddaa4cc04c305.4a1' ; return true;" onMouseOut="window.status=''; return true;">N.Korea celebrates heir's birthday in low-key style</a><br /><a href="/comment?linkID=41685" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">29</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/acults.gif" alt="African Cults" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41684" class="main-link" target="_blank" onMouseOver="window.status='http://thenationonlineng.net/web3/news/24092.html' ; return true;" onMouseOut="window.status=''; return true;">Six die in Bayelsa as rival cults clash</a><br /><a href="/comment?linkID=41684" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">14</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(TV and Radio preachers)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41683" class="main-link" target="_blank" onMouseOver="window.status='http://www.religiondispatches.org/dispatches/sarahposner/3998/senator_punts_televangelist_inquiry_for_%22self-reform_within_the_community%22/' ; return true;" onMouseOut="window.status=''; return true;">Senator Punts Televangelist Inquiry for “Self-Reform Within the Community” </a><br /><a href="/comment?linkID=41683" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">31</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(TV and Radio preachers)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41682" class="main-link" target="_blank" onMouseOver="window.status='http://www.religiondispatches.org/dispatches/sarahposner/4000/televangelist_watchdog_says_he%E2%80%99s_%E2%80%9Cdisappointed%E2%80%9D_with_grassley_result/' ; return true;" onMouseOut="window.status=''; return true;">Televangelist Watchdog says He’s “Disappointed” with Grassley Result </a><br /><a href="/comment?linkID=41682" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">45</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Church Communities International -- Bruderhof)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41681" class="main-link" target="_blank" onMouseOver="window.status='http://www.nytimes.com/2011/01/07/nyregion/07neediest.html?_r=1' ; return true;" onMouseOut="window.status=''; return true;">Woman struggling to be an individual after life in Christian sect</a><br /><a href="/comment?linkID=41681" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">77</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(TV and Radio preachers)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41680" class="main-link" target="_blank" onMouseOver="window.status='http://www.nytimes.com/2011/01/08/us/politics/08churches.html?_r=2&ref=us' ; return true;" onMouseOut="window.status=''; return true;">Independent commission to look into the lack of accountability by tax-exempt religious groups. </a><br /><a href="/comment?linkID=41680" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">28</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41679" class="main-link" target="_blank" onMouseOver="window.status='http://www.ksl.com/?nid=148&sid=13923493&autostart=y' ; return true;" onMouseOut="window.status=''; return true;">Funeral fuels flames of religious divide in Colorado City</a><br /><a href="/comment?linkID=41679" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">64</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+		<table class="link-table">
+			<tr class="date-break">
+				<td class="date-cell">Friday, January 07, 2011</td>
+				<td class="submit-cell">
+				</td>
+			</tr>
+			<tr>
+				<td class="link-cell" colspan="2">
+				<br /> <!-- provide a little space -->
+				<!-- List of links for this date are embedded in this table -->
+				<table class="link-list">
+					<tr>
+						<td ></td>
+						<td ></td>
+						<td class="rating-head">Rating</td>
+						<td class="clicks-head">Clicks</td>
+					</tr>
+					<!-- Each link is listed in a row -->					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41678" class="main-link" target="_blank" onMouseOver="window.status='http://latimesblogs.latimes.com/movies/2011/01/paul-haggis-scinetology-book-tom-cruise-will-smith-church.html' ; return true;" onMouseOut="window.status=''; return true;">How much will a Paul Haggis book hurt Scientology’s image?</a><br /><a href="/comment?linkID=41678" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">167</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41677" class="main-link" target="_blank" onMouseOver="window.status='http://www.abc4.com/content/news/state/story/FLDS-accused-of-disrupting-graveside-service-for/HNEL4Ghy7EevUmZ9z3YVsg.cspx' ; return true;" onMouseOut="window.status=''; return true;">FLDS accused of disrupting graveside service for baby</a><br /><a href="/comment?linkID=41677" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">74</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/para.gif" alt="Paranormal" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41676" class="main-link" target="_blank" onMouseOver="window.status='http://cosmiclog.msnbc.msn.com/_news/2011/01/06/5779186-psychic-proof-skeptics-strike-back' ; return true;" onMouseOut="window.status=''; return true;">Psychic proof? Skeptics strike back</a><br /><a href="/comment?linkID=41676" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">66</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/nazis.gif" alt="Neo Nazis" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41675" class="main-link" target="_blank" onMouseOver="window.status='http://www.mirror.co.uk/news/top-stories/2011/01/07/leading-rabbi-in-berlin-warns-jews-to-hide-their-identity-as-fears-of-neo-nazi-attacks-rise-115875-22831405/' ; return true;" onMouseOut="window.status=''; return true;">Leading rabbi in Berlin warns Jews to hide their identity as fears of neo-Nazi attacks rise  </a><br /><a href="/comment?linkID=41675" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">38</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/evan.gif" alt="Evangelicals" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41674" class="main-link" target="_blank" onMouseOver="window.status='http://religion.blogs.cnn.com/2011/01/07/disgraced-pastor-ted-haggard-returns-in-cable-tv-special/' ; return true;" onMouseOut="window.status=''; return true;">Disgraced pastor Ted Haggard returns in cable TV special</a><br /><a href="/comment?linkID=41674" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">69</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/pgroups.gif" alt="Polygamy Groups" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41673" class="main-link" target="_blank" onMouseOver="window.status='http://www.vancouversun.com/life/Polygamy+decline+worldwide+professor/4072277/story.html' ; return true;" onMouseOut="window.status=''; return true;">Polygamy on the decline worldwide: Law professor</a><br /><a href="/comment?linkID=41673" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">36</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(community of Stelle -- Richard Kieninger)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41672" class="main-link" target="_blank" onMouseOver="window.status='http://www.nytimes.com/2011/01/07/us/07cncstelle.html' ; return true;" onMouseOut="window.status=''; return true;">Apocalypse Never Happened, but a Community Did</a><br /><a href="/comment?linkID=41672" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">48</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/cultmovies.gif" alt="Cult Movie" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41671" class="main-link" target="_blank" onMouseOver="window.status='http://www.popmatters.com/pm/post/135416-can-a-film-be-both-a-blockbuster-and-a-cult-classic/' ; return true;" onMouseOut="window.status=''; return true;">Can a Film Be Both a Blockbuster and a Cult Classic?</a><br /><a href="/comment?linkID=41671" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">58</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(TV and Radio preachers)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41669" class="main-link" target="_blank" onMouseOver="window.status='http://news.yahoo.com/s/ap/20110106/ap_on_re/us_rel_televangelists_investigated' ; return true;" onMouseOut="window.status=''; return true;">Televangelists escape penalty in Senate inquiry</a><br /><a href="/comment?linkID=41669" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">37</td>
+					</tr>					<tr>
+						<td class="tag-cell">						<img src="/tags/scien.gif" alt="Scientology" />						</td>
+						<td class="headline-cell"><a href="/command/click?id=41668" class="main-link" target="_blank" onMouseOver="window.status='http://www.guardian.co.uk/film/2011/jan/06/paul-haggis-interview' ; return true;" onMouseOut="window.status=''; return true;">Paul Haggis is now one of the US's most respected directors. He talks to Cath Clarke about being serious, being stupid, and being a Scientologist</a><br /><a href="/comment?linkID=41668" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">87</td>
+					</tr>					<tr>
+						<td class="tag-cell">						(Televangelist Kenneth Copeland)						</td>
+						<td class="headline-cell"><a href="/command/click?id=41667" class="main-link" target="_blank" onMouseOver="window.status='http://www.wfaa.com/news/investigates/Senate-Audit-Critical-of-Copeland-113051164.html' ; return true;" onMouseOut="window.status=''; return true;">Senate audit critical of TV preacher Kenneth Copeland </a><br /><a href="/comment?linkID=41667" class="submitted-by">(0 comments)</a></td>
+						<td class="rating-cell">0.0/10</td>
+						<td class="clicks-cell">59</td>
+					</tr>				</table>
+				<br />
+				<!-- end list of links table -->
+				</td>
+			</tr>
+
+		</table>
+		<!-- end main content table -->
+
+
+		</td>
+	</tr>
+</table>
+<!-- end main table -->
+
+
+
+</body>
+
+</html>

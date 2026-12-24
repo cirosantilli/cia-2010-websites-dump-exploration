@@ -1,0 +1,942 @@
+<!doctype html>
+<html>
+<head>
+<title>Ridgemere Homeowners' Association</title>
+<meta name="description" content="The community web site for residents of Ridgemere HomeOwners Association in">
+<meta name="keywords" content="Ridgemere Homeowners Association">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="cache-control" content="no-cache">
+<meta name="robots" content="noarchive,nofollow">
+<meta name="googlebot" content="noarchive,nofollow">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+
+
+
+
+<style type="text/css" media="screen, tv, projection">
+    /********************************************/
+    /*         HOASPACE TEMPLATE STYLES         */
+    /********************************************/
+    body {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    td {
+        font-size: 10pt;
+        color: black;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .horizrule {
+        border-top: 1px solid #5372EE;
+        border: 0px;
+        height: 1px;
+        margin: 2px auto 2px 0;
+        padding:0px;
+        background-color: #5372EE;
+        color: #5372EE;
+        clear: both;
+    }
+
+    .tablehdrfont {
+        font-size: 10pt;
+        color: #FFFFFF;
+        font-family: Arial;
+    }
+
+    .smallhintfont {
+        font-size: 8pt;
+        color: #404040;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+    }
+
+    .tableborder {
+        background-color: #5372EE;
+    }
+
+    .tablehdrbgcolor {
+        background-color: #5372EE;
+    }
+
+    .tablehdrbgimage {
+        background-image: url();
+    }
+
+    .tablebgcolor {
+        background-color: #EAEBFF;
+        
+    }
+
+    .redmessage {
+        font-size: 10pt;
+        color: #800000;
+        font-family: Arial, Verdana, Tahoma, sans-serif;
+        font-weight: bold;
+    }
+
+    .fixedwidthfont {
+        font-family: Courier New, monospace;
+    }
+
+    .defaultfont {
+        font-size: 10pt;
+    }
+
+    .smallfont {
+        font-size: 8pt;
+    }
+
+    .largefont {
+        font-size: 12pt;
+    }
+
+    .centeralign {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .centeralign table
+    {
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .rightalign {
+        text-align: right;
+    }
+
+    .roundtopcorners {
+      -moz-border-radius-top-left: 5px;
+      -moz-border-radius-top-right: 5px;
+      -webkit-border-radius-top-left: 5px;
+      -webkit-border-radius-top-right: 5px;
+      border-top-left-radius: 5px;
+      border-top-right-radius: 5px;
+    }
+
+    .roundbottomcorners {
+      -moz-border-radius-bottom-left: 5px;
+      -moz-border-radius-bottom-right: 5px;
+      -webkit-border-radius-bottom-left: 5px;
+      -webkit-border-radius-bottom-right: 5px;
+      border-bottom-left-radius: 5px;
+      border-bottom-right-radius: 5px;
+    }
+
+    .roundallcorners {
+       -moz-border-radius: 5px;
+       -webkit-border-radius: 5px;
+	   border-radius: 5px;
+    }
+
+    div.popupoverlay {
+        position: absolute; left: 0px; top: 0px;
+        width: 0px;
+        height: 0px;
+        background: #EAEBFF;
+        z-index: 10001;
+        
+    }
+
+    div.translatetop{
+        display : block;
+        position : absolute;
+        top : 0;
+        right : 0;
+        z-index : 999;
+    }
+
+    A { text-decoration: none }
+    A:hover {  color: #508CFE }
+
+    .communityname, .communityname a, .communityname a:hover {
+    	text-decoration: none;
+    }
+    /* End of HOASpace Styles */
+
+
+    /********************************************/
+    /*       ADXMENU VERTICAL MENU STYLES       */
+    /********************************************/
+
+    /* flyout menu styles */
+    .menu {
+    	margin: 0;
+    }
+
+    .menu, .menu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+
+        -moz-border-radius-topright: 10px;
+        -moz-border-radius-bottomright: 10px;
+	    -webkit-border-top-right-radius: 10px;
+	    -webkit-border-bottom-right-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+
+    .menu li {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	word-wrap: break-word;
+    	display: block;
+    	position: relative;
+    	z-index: 5;
+        line-height: 1.1em;
+    }
+
+    .menu li:hover {
+    	z-index: 10000;
+    	white-space: normal;
+    	color : #508CFE;
+    }
+
+    .menu ul {
+    	visibility: hidden;
+    	position: absolute;
+    	z-index: 10;
+    	left: 0;
+    	top: 0;
+    }
+
+    .menu li:hover>ul {
+    	visibility: visible;
+    }
+
+   .menu li li:hover>ul {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 4px;
+    	left: 110px;
+        -moz-border-radius-topright: 10px;
+        -moz-border-radius-bottomright: 10px;
+        -moz-border-radius-bottomleft: 10px;
+	    -webkit-border-top-right-radius: 10px;
+	    -webkit-border-bottom-right-radius: 10px;
+	    -webkit-border-bottom-left-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+    }
+
+    .menu:after, .menu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+
+    .menu, .menu ul {
+    	min-height: 0;
+    }
+
+    .menu ul {
+    	/* background-image: url(empty.gif); */
+    	padding: 8px 8px 8px 0;
+    	margin: -12px 0 0 0px;
+    }
+
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu, .menu ul li {
+    	color: #2E45C7;
+    	background: none;
+    	padding: 1px 0 1px 0;
+     	word-wrap: break-word;
+    }
+
+    .menu ul li {
+    	padding: 2px 0 2px 0 !important;
+        padding-top: 1px !important;
+        padding-bottom: 1px !important;
+        line-height: 1.1em;
+    }
+
+    .menu {
+        padding-left: 9px;
+    }
+
+    .menu ul {
+     	width: 125px;
+        background: #EAEBFF;
+        border: 1px;
+        border-style: solid;
+        border-color: #5372EE;
+        
+    }
+
+    .menu a {
+    	text-decoration: none;
+    	color: #2E45C7;
+    	padding: 1px;
+    	display: block;
+    }
+
+    .menu a:hover, .menu li:hover>a {
+    	text-decoration: none;
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu li {
+    	border: 0;
+        padding-top: 0px !important;
+        padding-bottom: 0px !important;
+    }
+    .menu>li + li, .menu ul>li + li {
+    	border-top: 0;
+    }
+
+    .menu li:hover>ul {
+    	top: 5px;
+    	left: 110px;
+        padding-left: 9px;
+    }
+
+    /* - - - ADxMenu: BASIC styles - - - */
+    .menu, .menu ul {
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .menu .adxmhoverUL {
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {
+       	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+    .menu ul a {
+    	zoom: 1;
+        /* width: 125px !important; */
+    }
+
+    .menu li {
+    	float: left;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu .adxmhoverUL {
+    	top: 5px;
+    	left: 90%;
+    }
+
+    .menu li.nohighlight {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight:hover {
+    	text-decoration: none;
+    	color : none;
+    	background : none;
+    }
+
+    .menu li.nohighlight a {
+        cursor: default;
+    	text-decoration: none;
+    	background : none;
+        outline: none;
+    }
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: BASIC styles - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .menu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .menu, .menu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .menu li.adxmhover {
+    	z-index: 10000;
+    	text-decoration: none;
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .menu .adxmhoverUL {	/* submenu goes to the right */
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .menu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .menu li {	/* fix white gap problem */
+    	float: left;
+    	width: 97%;
+    }
+
+    .menu li {	/* prevent double-line between items */
+    	margin-top: 0px;
+    }
+
+    .menu a:hover, .menu .adxmhoverA {		/* li:hover>a selector */
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .menu .adxmhoverUL {	/* inset submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+
+
+    /********************************************/
+    /*      ADXMENU HORIZONTAL MENU STYLES      */
+    /********************************************/
+
+    /* - - - ADxMenu: BASIC styles [ MANDATORY ] - - - */
+
+    /* remove all list stylings */
+
+    .hmenu {
+    	margin: 0;
+    	padding: 0;
+    }
+
+    .hmenu, .hmenu ul {
+    	margin: 0;
+    	padding: 0;
+    	border: 0;
+    	list-style-type: none;
+    	display: block;
+
+        -moz-border-radius-bottomleft: 10px;
+        -moz-border-radius-bottomright: 10px;
+	    -webkit-border-bottom-left-radius: 10px;
+	    -webkit-border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+
+    .hmenu li {
+    	margin: 0;
+    	padding: 2px 0 0 0;
+    	border: 0;
+    	display: block;
+    	float: left;	/* move all main list items into one row, by floating them */
+    	position: relative;	/* position each LI, thus creating potential IE.win overlap problem */
+    	z-index: 5;		/* thus we need to apply explicit z-index here... */
+    }
+
+    .hmenu li:hover {
+    	z-index: 10000;	/* ...and here. this makes sure active item is always above anything else in the menu */
+    	white-space: normal;/* required to resolve IE7 :hover bug (z-index above is ignored if this is not present)
+    							see http://www.tanfa.co.uk/css/articles/pure-css-popups-bug.asp for other stuff that work */
+    }
+
+    .hmenu li li {
+    	float: none; /* items of the nested menus are kept on separate lines */
+    }
+
+    .hmenu ul {                    /* initially hide all submenus. */
+    	z-index: 10;
+        visibility: hidden;
+    	position: absolute;
+    	left: 0;
+    	top: 0;
+    }
+
+    .hmenu li:hover>ul {     /* display 1st level submenu on hover */
+    	visibility: visible;	   
+    	top: 100%;                 
+    }
+
+    .hmenu li li:hover>ul {	       /* 2nd+ levels go on the right side of the parent item */
+        top: 0;
+    	left: 100%;
+        -moz-border-radius-topright: 10px;
+        -moz-border-radius-bottomright: 10px;
+	    -webkit-border-top-right-radius: 10px;
+	    -webkit-border-bottom-right-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+
+    /* -- float.clear --
+    	force containment of floated LIs inside of UL */
+    .hmenu:after, .hmenu ul:after {
+    	content: ".";
+    	height: 0;
+    	display: block;
+    	visibility: hidden;
+    	overflow: hidden;
+    	clear: both;
+    }
+    .hmenu, .hmenu ul {	/* IE7 float clear: */
+    	min-height: 0;
+    }
+    /* -- float.clear.END --  */
+
+    /* -- sticky.submenu --
+    	it should not disappear when your mouse moves a bit outside the submenu
+    	YOU SHOULD NOT STYLE the background of the ".hmenu UL" or this feature may not work properly!
+    	if you do it, make sure you 110% know what you do */
+    .hmenu ul {
+    	background-image: url(empty.gif);	/* required for sticky to work in IE6 and IE7 - due to their (different) hover bugs */
+    	padding: 4px 4px 4px 4px;
+    	margin: 0px 0px 0px -4px;
+    	/*background: #f00;*/	/* uncomment this if you want to see the "safe" area.
+    								you can also use to adjust the safe area to your requirement */
+    }
+    .hmenu ul ul {
+    	padding: 8px 4px 8px 4px;
+    	margin: -10px 0px 0px 0px;
+    }
+
+    /* -- sticky.submenu.END -- */
+
+
+    /* - - - ADxMenu: DESIGN styles [ OPTIONAL, design your heart out :) ] - - - */
+
+    .hmenu, .hmenu ul li {
+        color: #2E45C7;
+    	padding: 0px;
+        line-height: 1.2em;
+    }
+
+    .hmenu ul {
+    	width: 125px;
+        background: #EAEBFF;
+        border: 1px;
+        padding: 8px 2px;
+        border-style: solid;
+        border-color: #5372EE;
+        
+    }
+
+    .hmenu a {
+    	text-decoration: none;
+    	color: #2E45C7;
+    	padding: 0px 8px;
+    	display: block;
+    	position: relative;
+        border: 0;
+        margin: 0;
+    }
+
+    .hmenu a:hover, .hmenu li:hover>a {
+    	text-decoration: none;
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .hmenu li li {	/* create borders around each item */
+        border: none; /* 1px solid #5372EE; */
+        padding-top: 1px !important;
+        padding-bottom: 1px !important;
+    }
+
+    .hmenu ul>li + li {	/* and remove the top border on all but first item in the list */
+    	border-top: 0;
+    }
+
+    .hmenu li li:hover>ul {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /* special colouring for "Main menu:", and for "xx submenu" items in ADxMenu
+    	placed here to clarify the terminology I use when referencing submenus in posts */
+    .hmenu>li:first-child>a, .hmenu li + li + li li:first-child>a {
+        	/* color: #567 */
+    }
+
+    /* Fix for IE5/Mac \*//*/
+    .hmenu a {
+    	float: left;
+    }
+    /* End Fix */
+
+
+    <!--[if lte IE 6]>
+    /*<![CDATA[*/
+
+    /* - - - ADxMenu: IE6 BASIC styles [MANDATORY] - - - */
+
+    /*
+    	this rules improves accessibility - if Javascript is disabled, the entire menu will be visible
+    	of course, that means that it might require different styling then.
+    	in which case you can use adxie class - see: aplus.co.yu/adxmenu/examples/ie6-double-style/
+     */
+    .hmenu ul {
+    	visibility: visible;
+    	position: static;
+    }
+
+    .hmenu, .hmenu ul {	/* float.clear */
+    	zoom: 1;
+    }
+
+    .hmenu li.adxmhover {
+    	z-index: 10000;
+    }
+
+    .hmenu .adxmhoverUL {	/* li:hover>ul selector */
+    	visibility: visible;
+    }
+
+    .hmenu .adxmhoverUL {	/* 1st-level submenu go below their parent item */
+    	top: 100%;
+    	left: 0;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* 2nd+ levels go on the right side of the parent item */
+    	top: 0;
+    	left: 100%;
+    }
+
+    /* - - - ADxMenu: DESIGN styles - - - */
+
+    .hmenu ul a {	/* fix clickability-area problem */
+    	zoom: 1;
+    }
+
+    .hmenu li li {	/* fix white gap problem */
+    	float: left;
+    	width: 100%;
+    }
+
+    .hmenu li li {	/* prevent double-line between items */
+    	margin-top: -1px;
+    }
+
+    .hmenu a:hover, .hmenu .adxmhoverA {		/* li:hover>a selector */
+    	color : #508CFE;
+    	background : #none;
+    }
+
+    .hmenu .adxmhoverUL .adxmhoverUL {	/* inset 2nd+ submenus, to show off overlapping */
+    	top: 5px;
+    	left: 90%;
+    }
+
+    /*]]>*/
+    <![endif]-->
+</style>
+
+<script type="text/javascript" src="http://www.ridgemerehoa.com/java/misc.1.js"></script>
+<script type="text/javascript" src="http://www.ridgemerehoa.com/java/ADxMenu.js"></script>
+<script type="text/javascript" src="http://www.ridgemerehoa.com/tiny_mce/tiny_mce.js"></script>
+<script type="text/javascript" src="http://www.ridgemerehoa.com/tiny_mce/tiny_mce_init.js"></script>
+<script type="text/javascript" src="http://www.ridgemerehoa.com/java/popups.js"></script>
+
+<script type="text/javascript">
+
+function ToggleMenuItem(item) {
+   obj = document.getElementById(item);
+   visible = (obj.style.display != "none")
+   key = document.getElementById("img_" + item);
+   if (visible) {
+     obj.style.display = "none";
+     key.innerHTML = "<img src='http://ridgemere.hoaspace.com/images/plus.jpg' width=11 height=11 border=0>";
+   } else {
+     obj.style.display = "block";
+     key.innerHTML = "<img src='http://ridgemere.hoaspace.com/images/minus.jpg' width=11 height=11 border=0>";
+   }
+}
+
+function closeOverlay() {
+   obj = document.getElementById('overlay_popup');
+   obj.style.display = "none";
+}
+
+function submenuClick(id, level, group) {
+   var isTouch = !!("undefined" != typeof document.documentElement.ontouchstart);
+   if (!isTouch) { return; }
+
+   var obj = document.getElementById('submenu' + id);
+   var menus = document.getElementsByClassName('submenu');
+
+   group = 'menugroup' + group;
+
+   if (obj.style.visibility != 'visible') {
+       obj.style.visibility = 'visible';
+   } else {
+       obj.style.visibility = 'hidden';
+   }
+
+   if (id >= 2000) {  // top menu
+      if (level > 1) {
+        obj.style.left = '90%';
+        obj.style.top = '100%';
+    	obj.style.top = '5px';
+        obj.style.borderTopRightRadius = '10px';
+      } else {
+        obj.style.top = '100%';
+      }
+   } else {           // side menu
+      if (level > 1) {
+    	obj.style.top = '4px';
+    	obj.style.left = '110px';
+        obj.style.paddingLeft = '9px';
+        obj.style.borderBottomLeftRadius = '10px';
+      } else {
+    	obj.style.top = '5px';
+    	obj.style.left = '110px';
+        obj.style.paddingLeft = '9px';
+      }
+   }
+
+   // hide all other menus than the one clicked in
+   for (var i = menus.length - 1; i >= 0; i--) {
+      if ((menus[i].style.visibility == 'visible') && (menus[i].className.indexOf(group) < 0)) {
+        menus[i].style.visibility = 'hidden';
+      }
+  }
+}
+
+function ShowWorkingAnimation(msg, nobox) {
+    if (nobox) {
+        CenterDiv('savingdiv', 250, 64, '#FFFFFF');
+        document.getElementById('savingdivborder').style.border = 'none';
+        document.getElementById('savingdiv').style.display = 'block';
+    } else {
+        CenterDiv('savingdiv', 200, 100, '#EAEBFF');
+        document.getElementById('savingdivmsg').innerHTML = msg;
+        document.getElementById('savingdivmsg').style.color = 'black';
+        document.getElementById('savingdiv').style.backgroundColor = 'whitesmoke';
+        document.getElementById('savingdiv').style.display = "block";
+    }
+}
+
+function HideWorkingAnimation() {
+    document.getElementById('savingdiv').style.display = "none";
+}
+
+/*
+document.body.click(function()) {
+    var menus = document.getElementsByClassName('submenu');
+
+    // hide all open submenus
+    for (var i = menus.length - 1; i >= 0; i--) {
+      if (menus[i].style.visibility == 'visible') {
+        menus[i].style.visibility = 'hidden';
+      }
+    }
+});
+
+$('#menucontainer').click(function(event){
+     event.stopPropagation();
+});
+*/
+
+</script>
+
+</head>
+
+<!-- ^CHATSCRIPT^ -->
+
+<body bgcolor="#FFFFFF"   topmargin="0" leftmargin="0" rightmargin="0" marginwidth="0" marginheight="0" text="#000000" alink="#2E45C7" link="#2E45C7" vlink="#2E45C7" >
+
+
+
+
+
+
+
+
+
+<div id="savingdiv" style="display:none; position:absolute; margin0; padding:0; left:220px; width:200px; height:100px; filter:alpha(opacity=90); -moz-opacity:0.90; -khtml-opacity:0.90; opacity:0.90; background:gainsboro;">
+<div id="savingdivborder" class="roundallcorners centeralign" style="position:relative; width:200px; height:100px; margin:0; padding:0; z-index:10001; border:1px solid grey;">
+  <img src="http://ridgemere.hoaspace.com/images/waiting_animation.gif" style="border:none;"><br>
+  <b><span id="savingdivmsg" class="largefont"></span></b>
+</div>
+</div>
+
+<!-- Borderless table to place ad in rightmost cell -->
+<table width="781" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; position:relative; top:5px; width:781px">
+<tr>
+  <td valign=top>
+
+  <!-- Table to create border around page -->
+  <table width="770" bgcolor="#FFFFFF" border=0 cellpadding=0 cellspacing=0 style="table-layout:fixed; width:770px; 0">
+  <tr>
+    <td valign=top>
+
+    <!-- Title Image -->
+    <table width="100%" bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0>
+    <tr>
+       <td height=122 background="http://ridgemere.hoaspace.com/images/title_simpleblue.jpg" style="background-repeat:no-repeat; padding:0; margin:0;">
+       
+                   <div style="display:table;">
+            <table border=0 height=100% width=350 cellspacing=0 cellpadding=5 style="margin:0px; width:350px; height:100%">
+            <tr>
+              <td width=15 style="width:15px">&nbsp;</td>
+              <td style="height:auto">
+              <div class="centeralign" style="position:relative; top:0px;; text-decoration: none; font-family:Arial; color:#000000; font-size:15pt;">
+              <b> Ridgemere HomeOwners Association </b>
+              </div>
+              </td>
+            </tr>
+          </table>
+          </div>
+
+       </td>
+    </tr>
+    </table>
+
+    <!-- Main Page with Menu and Content -->
+    <table width="100%" height=500 bgcolor="#FFFFFF" border=0 cellspacing=0 cellpadding=0 style="table-layout:fixed; width:100%">
+    <tr>
+
+      <!-- Side Navigation Bar -->
+      <td width="130" style="width:130px; ; " height="100%" valign="top" background="http://ridgemere.hoaspace.com/images/sidebar_simpleblue.jpg">
+        <table height="100%" width="130" style="width:130px; " border=0 cellspacing=0 cellpadding=0>
+        <tr>
+        <td valign="top" width="130" style="width:130px; ">
+<ul class="adxm menu">
+<li ><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="http://www.ridgemerehoa.com/cgi-bin/index.pl"  style="display:inline-block;"><b>Home</b></a></span></li> <!-- ^active_item^ -->
+<li class="nohighlight"><br></li>
+<li ><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="http://www.ridgemerehoa.com/cgi-bin/loginout.pl?action=login"  style="display:inline-block;"><b>Login</b></a></span></li> <!-- ^active_item^ -->
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Logout</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Profile</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Directory</b></span></a></span></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>News</b></span></a></span></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Calendar</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Contacts</b></span></a></span></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Committees</b></span></a></span></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Important #s</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Documents</b></span></a></span></li>
+<li ><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="http://www.ridgemerehoa.com/cgi-bin/faq.pl"  style="display:inline-block;"><b>FAQs</b></a></span></li> <!-- ^active_item^ -->
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Weather</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Discussions</b></span></a></span></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Surveys</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Photos</b></span></a></span></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Classifieds</b></span></a></span></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Pet Registry</b></span></a></span></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Recipes</b></span></a></span></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Websites</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> <a href="javascript:myVoid();"><span style="color: gray"><b>Violations</b></span></a></span></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><br></li>
+<li class="nohighlight"><span style="font-size: 8pt; font-family: Arial, Helvetica, sans-serif; color:black"> Visitors: 14489</span></li>
+<li class="nohighlight"><br></li>
+</ul>
+        </td>
+        </tr>
+        </table>
+      </td>
+
+      <!-- Document Body -->
+      <td width="100%" height=100% style="width:100%;" bgcolor="#FFFFFF" valign="top">
+        <table width="100%" style="width:100%; padding:0px; margin:0px" bgcolor="#FFFFFF" align=left border=0 cellspacing=0 cellpadding=0>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:0px; margin:0px">
+          <span class="defaultfont">
+          
+          </span>
+          </td>
+        </tr>
+        <tr valign=top>
+          <td valign="top" width="100%" style="width:100%; padding:4px;">
+          <span class="defaultfont">
+          
+          
+          <!-- Dynamic Content --><p class="MsoNormal" style="MARGIN: 0in 0in 0pt; TEXT-ALIGN: center; mso-layout-grid-align: none; mso-line-height-alt: 12.0pt" align="center"><span style="FONT-SIZE: 14pt; COLOR: black; FONT-FAMILY: ">A Unique Community in the Perfect Location</span></p><p /><p class="MsoNormal" style="MARGIN: 0in 0in 0pt; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto"><span style="FONT-FAMILY: "><font size="3">Welcome to the Ridgemere Homeowners Association Web site. This site provides a single place where Ridgemere residents can find news, information and discuss issues concerning our community.<span style="mso-spacerun: yes">  </span></font></span></p><p class="MsoNormal" style="MARGIN: 0in 0in 0pt; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto"><span style="FONT-FAMILY: "><font size="3"><span style="mso-spacerun: yes"></span></font></span></p><p class="MsoNormal" style="MARGIN: 0in 0in 0pt; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto"><span style="FONT-FAMILY: "><font size="3"><span style="mso-spacerun: yes"></span>If you are a resident then just login and enjoy the site.<span style="mso-spacerun: yes">  </span>If you are a visitor there is some information at the bottom of this page about our neighborhood. </font></span></p><p /><p class="MsoNormal" style="MARGIN: 0in 0in 0pt"><font size="3"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: ">For Homeowners, Getting Started is as Easy as </span></b><date year="2003" day="2" month="1" /><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: ">1-2-3</span></b></date /><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: ">…..</span></b><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: "></span></b></font></p><p /><p class="MsoNormal" style="MARGIN: 0in 0in 0pt 0.25in; TEXT-INDENT: -0.25in; mso-list: l0 level1 lfo1; tab-stops: list .25in"><span style="FONT-FAMILY: "><span style="mso-list: Ignore"><font size="3">1.</font><span style="FONT-WEIGHT: normal; FONT-SIZE: 7pt; LINE-HEIGHT: normal; FONT-STYLE: normal; FONT-VARIANT: normal">    </span></span></span><font size="3"><span style="FONT-FAMILY: ">Please login</span></font></p><ul><li><div><font size="3"><span style="FONT-FAMILY: ">User ID - your last name plus street number  (i.e.Smith123) </span></font></div></li><li><div><font size="3"><span style="FONT-FAMILY: ">Password - hello</span></font><font size="3"><span style="FONT-FAMILY: ">  </span><span style="FONT-FAMILY: "> (no caps)</span></font></div></li></ul><p class="MsoNormal" style="MARGIN: 0in 0in 0pt 0.25in; TEXT-INDENT: -0.25in; mso-list: l0 level1 lfo1; tab-stops: list .25in"><font size="3"><span style="FONT-FAMILY: "></span></font><span style="FONT-FAMILY: "><span style="mso-list: Ignore"><font size="3">2.</font><span style="FONT-WEIGHT: normal; FONT-SIZE: 7pt; LINE-HEIGHT: normal; FONT-STYLE: normal; FONT-VARIANT: normal">    </span></span></span><span style="FONT-FAMILY: "><font size="3">After logging in please click on “Profile” in the menu and review the information we’ve entered for your family, add additional information and a family picture. </font></span></p><p class="MsoNormal" style="MARGIN: 0in 0in 0pt 0.25in; TEXT-INDENT: -0.25in; mso-list: l0 level1 lfo1; tab-stops: list .25in"><span style="FONT-FAMILY: "></span><span style="FONT-FAMILY: "><span style="mso-list: Ignore"><font size="3">3.</font><span style="FONT-WEIGHT: normal; FONT-SIZE: 7pt; LINE-HEIGHT: normal; FONT-STYLE: normal; FONT-VARIANT: normal">    </span></span></span><span style="FONT-FAMILY: "><font size="3">Change your password from hello to something else.<span style="mso-spacerun: yes">  </span></font></span></p><p /><p class="MsoNormal" style="MARGIN: 0in 0in 0pt"><span style="FONT-FAMILY: "></span><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: "><font size="3">Visitor Information - </font></span></b><span style="FONT-FAMILY: "><font size="3">Ridgemere is a planned community of 63 family homes with a single entry &amp; exit. <span style="mso-spacerun: yes">  </span>Many of the homes back up to peaceful, secluded lakes.<span style="mso-spacerun: yes">  </span>There are many carefully planned amenities for such a small community.<span style="mso-spacerun: yes">  </span>Your family can enjoy the swimming pool with cabana.  We are in the process of adding to pool area to make it more of a family destination for those hot summer days. </font></span></p><p class="MsoNormal" style="MARGIN: 0in 0in 0pt"><span style="FONT-FAMILY: "><font size="3"></font></span></p><p class="MsoNormal" style="MARGIN: 0in 0in 0pt"><span style="FONT-FAMILY: "><font size="3">We also have many community events scheduled throughout the year for both adults and children such as an Easter egg hunt, July 4<sup>th</sup> parade and fireworks, summer pool parties, a kids campout, Halloween hot dog supper, Christmas party and a kids caroling night.<span style="mso-spacerun: yes">  </span></font></span></p><p /><p class="MsoNormal" style="MARGIN: 0in 0in 0pt; LINE-HEIGHT: 12pt; mso-layout-grid-align: none"><span style="FONT-FAMILY: "></span><font size="3"><span style="FONT-FAMILY: ">Ridgemere is located in one of the most desired school zones in </span><place /><placename /><span style="FONT-FAMILY: ">Forsyth</span></placename /><span style="FONT-FAMILY: "> </span><placetype /><span style="FONT-FAMILY: ">County</span></placetype /></place /><span style="FONT-FAMILY: ">.<span style="mso-spacerun: yes">  </span>Jefferson Elementary, </span><place /><placename /><span style="FONT-FAMILY: ">Jefferson</span></placename /><span style="FONT-FAMILY: "> </span><placetype /><span style="FONT-FAMILY: ">Middle School</span></placetype /></place /><span style="FONT-FAMILY: "> and Mt. Tabor High are minutes from Ridgemere.<span style="mso-spacerun: yes">  </span>Two of the areas many excellent private schools are 10-15 minutes away also.<span style="mso-spacerun: yes">  </span>All the great shopping in Winston Salem i</span><span style="FONT-FAMILY: ">s convenient to Ridgemere residents.<span style="mso-spacerun: yes">  </span>The excellent medical services provided from </span><place /><placename /><span style="FONT-FAMILY: ">Wake</span></placename /><span style="FONT-FAMILY: "> </span><placetype /><span style="FONT-FAMILY: ">Forest</span></placetype /><span style="FONT-FAMILY: "> </span><placetype /><span style="FONT-FAMILY: ">University</span></placetype /><span style="FONT-FAMILY: "> </span><placename /><span style="FONT-FAMILY: ">Baptist</span></placename /><span style="FONT-FAMILY: "> </span><placename /><span style="FONT-FAMILY: ">Medical</span></placename /><span style="FONT-FAMILY: "> </span><placetype /><span style="FONT-FAMILY: ">Center</span></placetype /></place /><span style="FONT-FAMILY: "> and </span><place /><placename /><span style="FONT-FAMILY: ">Forsyth</span></placename /><span style="FONT-FAMILY: "> </span><placename /><span style="FONT-FAMILY: ">Medical</span></placename /><span style="FONT-FAMILY: "> </span><placetype /><span style="FONT-FAMILY: ">Center</span></placetype /></place /><span style="FONT-FAMILY: "> as well as downtown Winston Salem are also just minutes away.<span style="mso-spacerun: yes">  </span></span></font></p><p /><p /><p class="MsoNormal" style="MARGIN: 0in 0in 0pt; LINE-HEIGHT: 12pt; mso-layout-grid-align: none"><span style="FONT-FAMILY: "></span><span style="FONT-FAMILY: "><font size="3">Home prices range from the high $300,000's to over $750,000.<span style="mso-spacerun: yes">  </span></font></span><span style="FONT-FAMILY: "></span></p><p /><p />          <!-- START OF FOOTER -->
+          </span>
+          </td>
+        </tr>
+        
+        </table>
+      </td>
+    </tr>
+    </table>  <!-- end of main page menu and content -->
+
+    <!-- Page Footer Area -->
+    <table width="100%" bgcolor="#FFFFFF" border=0>
+    <tr>
+      <td colspan=3>
+      
+      <hr class="horizrule" style="text-align:left; width:100%; margin-bottom:4px; margin-top:4px;">
+      </td>
+    </tr>
+    <tr>
+      <td width=10% valign=top>
+      
+      </td>
+      <td width=75%>
+      <span class="smallhintfont">
+      <div class="centeralign smallhintfont">An <a href="http://www.hoaspace.com" target="_blank">HOASpace.com</a> Partner.<br>&copy; 2013 Software with Brains, LLC  All Rights Reserved.<br>You are currently not logged in.</div>
+      </span>
+      </td>
+      <td width=15% valign=top>
+      <span class="smallhintfont">
+      <div class="rightalign">
+      &nbsp;<a href="javascript:myVoid()" onClick="ShowPopup('http://www.ridgemerehoa.com/cgi-bin/help.pl?context=index.pl&','Help',610,450);return false"><span><img src="http://ridgemere.hoaspace.com/images/helpicon.png" align="absbottom" border=0>&nbsp;Help</span></a>&nbsp;&nbsp;<br>
+      &nbsp;&nbsp;
+      </div>
+      </span>
+      </td>
+    </tr>
+    </table>
+
+    </td>
+  </tr>
+  </table> <!-- end of border table -->
+
+  </td>
+  <td width="1" valign=top><br><br><br><br><br><br><br><br><br></td>
+</tr>
+</table> <!-- end of borderless table for ad placement -->
+<br>
+
+
+
+<div id="shdwdiv" style="display:none; filter:alpha(opacity=90); -moz-opacity:0.90; -khtml-opacity:0.90; opacity:0.90;"></div>
+<div id="bgdiv" style="display:none;"></div>
+<img id="imagetag" style="display:none; border-style:none" src="http://ridgemere.hoaspace.com/images/blank.gif">
+<a href="" onClick="javascript:ShowImage('', '', 0, 0); return false;"><img id="closeimg" style="display:none; border-style:none" src="http://ridgemere.hoaspace.com/images/closebtn.png"></a>
+<div id="popuphint" style="display:none;"></div>
+
+</body>
+</html>
+

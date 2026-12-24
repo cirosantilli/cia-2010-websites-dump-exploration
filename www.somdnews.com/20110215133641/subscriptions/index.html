@@ -1,0 +1,433 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+    <title>Southern Maryland Newspapers</title>
+     <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+    <meta name="Designer" content="" />
+    <meta name="Developer" content="R.J. Diepenbrock - rjdwebsites@yahoo.com" />
+    <meta name="Copyright" content="Gazette, Southern Maryland Newspapers, Morris DigitalWorks 2005" />
+    <meta name="Description" content="Southern Maryland Newspapers" />
+    <meta name="Keywords" content="Gazette, Southern Maryland Newspapers, Morris DigitalWorks, Morris" />
+	<meta name="Template-Version" content="" />
+
+<link rel="stylesheet" href="/subscriptions/css/main.css" type="text/css" />
+
+<script language="javascript" type="text/javascript">
+function validate_form() {
+    var sform = document.subscribe_form;
+    
+    var valid = true;
+    var notice = "Please fill out the following fields:\n";
+    
+
+    if (sform.amount.value == "") {
+        notice += " - A Subscription\n";
+        valid = false;
+    }
+    if (!sform.name.value) {
+        notice += " - Your Name\n";
+        valid = false;
+    }
+    if (!sform.address.value) {
+        notice += " - Your Address\n";
+        valid = false;
+    }
+    if (!sform.city.value) {
+        notice += " - Your City\n";
+        valid = false;
+    }
+    if (!sform.zip.value) {
+        notice += " - Your ZIP Code\n";
+        valid = false;
+    }
+    if (!sform.email.value) {
+        notice += " - Your E-Mail Address\n";
+        valid = false;
+    }
+    if (!sform.phone.value) {
+        notice += " - Your Phone Number\n";
+        valid = false;
+    }
+    if(!sform.termsofuse.checked) {
+        notice += "\n\n - You must read and agree to the terms of service before your subscription can be processed.\n";
+        valid = false;
+    }
+
+    if (valid) {
+        sform.submit();
+    } else {
+        alert(notice);
+    }
+}
+
+function set_data(paper,length,price) {
+    var sform = document.subscribe_form;
+    sform.amount.value = price;
+    sform.description.value = paper + " (New Subscription) -- " + length;
+    document.subscribe_form.COMMENT2.value = paper;
+}
+
+function set_ezpay(arg) {
+    document.subscribe_form.COMMENT1.value = (arg)
+            ? "EZPay"
+            : "";
+}
+
+</script>
+</head>
+
+<body>
+<div align="center">
+
+<!-- main header table -->
+<div id="header">
+	<div class="logo"><a href="/subscriptions/">Southern Maryland Newspapers</a></div>
+</div>
+<!-- /main header table -->
+
+<!-- main body table -->
+<table cellspacing="0" cellpadding="0" border="0" width="806" align="center" id="content">
+	<tr>
+		<td width="289" align="left" valign="top">
+		
+			<!-- left rail -->
+			
+				<!-- picture -->
+				<img src="/subscriptions/images/misc/picture1.gif" width="289" height="360" border="0" alt="" />
+				<!-- /picture -->
+				
+				<!-- nav -->
+				<div class="nav"><p align="center"><a href="/subscriptions/index.shtml">Subscribe</a></p></div>
+				<div class="nav"><p align="center"><a href="/subscriptions/vacation.shtml">Vacation stops</a></p></div>
+				<div class="nav"><p align="center"><a href="/subscriptions/address.shtml">Address change</a></p></div>
+				<div class="nav"><p align="center"><a href="/subscriptions/renew.shtml">Renew subscription</a></p></div>
+				<div class="nav"><p align="center"><a href="http://staging.somdnews.com/subscriptions/phone.shtml">Subscribe by phone</a></p></div>
+				<!-- /nav -->
+				
+				<!-- info -->
+				<div class="info">
+					<div class="info12px">This offer for home delivery available in-county only.</div>
+					
+					<div class="info9px">
+					Independent - Charles County<br />
+					Recorder - Calvert County<br />
+					Enterprise - St. Mary's County<br />
+					</div>
+					
+					<div class="info12px">Call for mail rates.</div>
+					<div class="info10px">301-645-8945</div>
+				</div>
+				<!-- /info -->
+				
+			<!-- /left rail -->
+			
+		</td>
+		<td width="517" align="left" valign="top" class="main">
+			
+			<!-- content -->
+			
+				<h2>Subscribe now and get a gas card FREE!</h2>
+				<h3>The Maryland Independent
+				&nbsp;<img src="/subscriptions/images/misc/bullet1.gif" width="6" height="6" border="0" alt="" />&nbsp;
+				The Recorder
+				&nbsp;<img src="/subscriptions/images/misc/bullet1.gif" width="6" height="6" border="0" alt="" />&nbsp;
+				The Enterprise
+				</h3>
+				
+				<p>Getting the paper delivered has never been easier. Just fill out the form below and click submit to make payment. Delivery will begin within approximately one week.</p>
+				<p>If you prefer to subscribe by phone, call 301-645-8945.</p>
+				<p>Offer available in-county only. If you do not live in Charles, Calvert or St. Mary's County, please call for mail rates.</p>
+				
+                <noscript style="color:red;font-size:14px">
+                    <p>You must have Javascript enabled in your browser to use this subscription system.</p>
+                </noscript>
+                
+				<!-- subscribe form -->
+                <form method="POST" name="subscribe_form" action="https://payflowlink.paypal.com" onsubmit="validate_form(); return false;">
+                <input type="hidden" name="login" value="somdsubs" />
+                <input type="hidden" name="partner" value="PayPal" />
+                <input type="hidden" name="amount" value="" />
+                <input type="hidden" name="description" value="" />
+                <input type="hidden" name="type" value="A" />
+                <input type="hidden" name="COMMENT1" value="" />
+                <input type="hidden" name="COMMENT2" value="" />
+
+				<table cellspacing="0" cellpadding="0" border="0" width="432" id="form">
+					<tr>
+						<td width="432" align="left" valign="top" colspan="2" class="subscribe">
+							<h2>subscription order form</h2>
+						</td>
+					</tr>
+					<tr>
+						<td width="432" align="left" valign="top" colspan="2" style="padding:10px;">
+							<strong>Choose your subscription(s)</strong>
+						</td>
+					</tr>
+					<tr>
+						<td width="216" align="left" valign="top" style="padding:10px 5px 10px 10px;">
+							
+							<strong>Maryland Independent</strong><br />
+							<input type="radio" name="paper_name" value="$14.02" onclick="set_data('The Independent','3 mos. $14.02','14.02')" />							
+							3 mos. $14.02<br />
+							<input type="radio" name="paper_name" value="$25.72" onclick="set_data('The Independent','6 mos. $25.72','25.72')" />							
+							6 mos. $25.72<br />
+							<input type="radio" name="paper_name" value="$44.41" onclick="set_data('The Independent','1 year $44.41 + $20 gas card','44.41')" />							
+							1 year $44.41 (get a $20 gas card FREE with order) <br />
+
+							<br />
+							
+							<strong>The Recorder</strong><br />
+							<input type="radio" name="paper_name" value="$10.32" onclick="set_data('The Recorder','3 mos. $10.32','10.32')" />							
+							3 mos. $10.32<br />
+							<input type="radio" name="paper_name" value="$15.93" onclick="set_data('The Recorder','6 mos. $15.93','15.93')" />							
+							6 mos. $15.93<br />
+							<input type="radio" name="paper_name" value="$25.96" onclick="set_data('The Recorder','1 year $25.96 + $10 gas card','25.96')" />							
+							1 year $25.96 (get a $10 gas card FREE with order) <br />
+							
+						</td>
+						<td width="216" align="left" valign="top" style="padding:10px 5px 10px 10px;">
+						
+							<strong>The Enterprise</strong><br />
+							<input type="radio" name="paper_name" value="$14.02" onclick="set_data('The Enterprise','3 mos. $14.02','14.02')" />							
+							3 mos. $14.02<br />
+							<input type="radio" name="paper_name" value="$25.72" onclick="set_data('The Enterprise','6 mos. $25.72','25.72')" />							
+							6 mos. $25.72<br />
+							<input type="radio" name="paper_name" value="$44.41" onclick="set_data('The Enterprise','1 year $44.41 + $20 gas card','44.41')" />							
+							1 year $44.41 (get a $20 gas card FREE with order) <br />
+						
+						</td>
+					</tr>
+					<tr>
+						<td width="216" align="left" valign="top" style="padding:10px 6px 10px 10px;">
+						
+							<strong>Delivery Information</strong><br /><br />
+							
+							<strong>Name</strong><br />
+							<input type="text" name="nametoship" class="subscribe-input" onblur="this.form.name.value=this.value" /><br /><br />
+							
+							<strong>Delivery Address</strong><br />
+							<input type="text" name="addresstoship" class="subscribe-input" onblur="this.form.address.value=this.value" /><br /><br />
+							
+							<strong>Address 2</strong><br />
+							<input type="text" name="address2toship" class="subscribe-input" onblur="this.form.address2.value=this.value" /><br /><br />
+							
+							<strong>City</strong><br />
+							<input type="text" name="citytoship" class="subscribe-input" onblur="this.form.city.value=this.value" /><br /><br />
+							
+							<div class="float-right" style="padding:0 62px 0 0;">
+								<strong>Zip Code</strong><br />
+								<input type="text" name="ziptoship" size="8" onblur="this.form.zip.value=this.value" /><br /><br />
+							</div>
+							
+							<strong>State</strong><br />
+							<select name="statetoship" onchange="this.form.state.value=this.value">
+								<option value="AK">AK</option>
+								<option value="AL">AL</option>
+								<option value="AR">AR</option>
+								<option value="AZ">AZ</option>
+								<option value="CA">CA</option>
+								<option value="CO">CO</option>
+								<option value="CT">CT</option>
+								<option value="DC">DC</option>
+								<option value="DE">DE</option>
+								<option value="FL">FL</option>
+								<option value="GA">GA</option>
+								<option value="HI">HI</option>
+								<option value="IA">IA</option>
+								<option value="ID">ID</option>
+								<option value="IL">IL</option>
+								<option value="IN">IN</option>
+								<option value="KS">KS</option>
+								<option value="KY">KY</option>
+								<option value="LA">LA</option>
+								<option value="MA">MA</option>
+								<option value="MD" selected="selected">MD</option>
+								<option value="ME">ME</option>
+								<option value="MI">MI</option>
+								<option value="MN">MN</option>
+								<option value="MO">MO</option>
+								<option value="MS">MS</option>
+								<option value="MT">MT</option>
+								<option value="NC">NC</option>
+								<option value="ND">ND</option>
+								<option value="NE">NE</option>
+								<option value="NH">NH</option>
+								<option value="NJ">NJ</option>
+								<option value="NM">NM</option>
+								<option value="NV">NV</option>
+								<option value="NY">NY</option>
+								<option value="OH">OH</option>
+								<option value="OK">OK</option>
+								<option value="OR">OR</option>
+								<option value="PA">PA</option>
+								<option value="RI">RI</option>
+								<option value="SC">SC</option>
+								<option value="SD">SD</option>
+								<option value="TN">TN</option>
+								<option value="TX">TX</option>
+								<option value="UT">UT</option>
+								<option value="VA">VA</option>
+								<option value="VT">VT</option>
+								<option value="WA">WA</option>
+								<option value="WI">WI</option>
+								<option value="WV">WV</option>
+								<option value="WY">WY</option>
+							</select><br /><br />
+							
+                            <input type="hidden" name="countrytoship" value="USA" /><input type="hidden" name="country" value="USA" />
+                            
+							<div style="clear:both;">
+								<strong>E-mail address</strong><br />
+								<input type="text" name="emailtoship" class="subscribe-input" onblur="this.form.email.value=this.value" /><br /><br />
+							</div>
+							
+							<strong>Phone number</strong><br />
+							<input type="text" name="phonetoship" class="subscribe-input" onblur="this.form.phone.value=this.value" />
+							
+						</td>
+						<td width="216" align="left" valign="top" style="padding:10px 6px 10px 10px;">
+
+							<strong>Payment Information</strong><br /><br />
+							
+							<strong>Name of credit card holder</strong><br />
+							<input type="text" name="name" class="subscribe-input" /><br /><br />
+							
+							<strong>Billing Address</strong><br />
+							<input type="text" name="address" class="subscribe-input" /><br /><br />
+							
+							<strong>Billing Address 2</strong><br />
+							<input type="text" name="address2" class="subscribe-input" /><br /><br />
+							
+							<strong>City</strong><br />
+							<input type="text" name="city" class="subscribe-input" /><br /><br />
+							
+							<div class="float-right" style="padding:0 62px 0 0;">
+								<strong>Zip Code</strong><br />
+								<input type="text" name="zip" size="8" /><br /><br />
+							</div>
+							
+							<strong>State</strong><br />
+							<select name="state">
+								<option value="AK">AK</option>
+								<option value="AL">AL</option>
+								<option value="AR">AR</option>
+								<option value="AZ">AZ</option>
+								<option value="CA">CA</option>
+								<option value="CO">CO</option>
+								<option value="CT">CT</option>
+								<option value="DC">DC</option>
+								<option value="DE">DE</option>
+								<option value="FL">FL</option>
+								<option value="GA">GA</option>
+								<option value="HI">HI</option>
+								<option value="IA">IA</option>
+								<option value="ID">ID</option>
+								<option value="IL">IL</option>
+								<option value="IN">IN</option>
+								<option value="KS">KS</option>
+								<option value="KY">KY</option>
+								<option value="LA">LA</option>
+								<option value="MA">MA</option>
+								<option value="MD" selected="selected">MD</option>
+								<option value="ME">ME</option>
+								<option value="MI">MI</option>
+								<option value="MN">MN</option>
+								<option value="MO">MO</option>
+								<option value="MS">MS</option>
+								<option value="MT">MT</option>
+								<option value="NC">NC</option>
+								<option value="ND">ND</option>
+								<option value="NE">NE</option>
+								<option value="NH">NH</option>
+								<option value="NJ">NJ</option>
+								<option value="NM">NM</option>
+								<option value="NV">NV</option>
+								<option value="NY">NY</option>
+								<option value="OH">OH</option>
+								<option value="OK">OK</option>
+								<option value="OR">OR</option>
+								<option value="PA">PA</option>
+								<option value="RI">RI</option>
+								<option value="SC">SC</option>
+								<option value="SD">SD</option>
+								<option value="TN">TN</option>
+								<option value="TX">TX</option>
+								<option value="UT">UT</option>
+								<option value="VA">VA</option>
+								<option value="VT">VT</option>
+								<option value="WA">WA</option>
+								<option value="WI">WI</option>
+								<option value="WV">WV</option>
+								<option value="WY">WY</option>
+							</select><br /><br />
+                                                        
+							<div style="clear:both;">
+								<strong>E-mail address</strong><br />
+								<input type="text" name="email" class="subscribe-input" /><br /><br />
+							</div>
+							
+							<strong>Phone number</strong><br />
+							<input type="text" name="phone" class="subscribe-input" />
+                            
+<!--
+							<div style="clear:both;">
+								<div class="float-right" style="padding:0 20px 0 0;">
+									<strong>Exp. Date</strong><br />
+									<input type="text" name="expdate" size="8" /><br /><br />
+								</div>
+								
+								<strong>Credit Card</strong><br />
+								<select name="creditcard">
+									<option value="visa" selected="selected">VISA</option>
+									<option value="mastercard">Mastercard</option>
+									<option value="amex">AmEX</option>
+								</select><br /><br />
+							</div>
+							
+							<div style="clear:both;">
+								<strong>Credit Card number</strong><br />
+								<input type="text" name="creditcardnumber" class="subscribe-input" />
+							</div>
+-->
+						</td>
+					</tr>
+					<tr>
+						<td width="432" align="left" valign="top" colspan="2" style="padding:0 10px 10px 10px;">
+						
+							<strong>* required</strong><br /><br />
+							
+				Free gas card offer valid only for new subscribers only. To qualify you must not have had service within the last thirty (30) days.<br /><br />
+
+						<!--				<div class="ezpay">Never let your subscription run out!</div>
+							<div style="padding:0 0 10px 30px;">
+								<div style="padding:0 0 8px 20px;"><strong>Simply check the box below to agree to the Terms of Use and we will automatically renew your subscription and bill your credit card.</strong></div>
+								<strong>PLUS: Sign up for EZ Pay  now and we'll send you a 120-minute pre-paid Southern Maryland Newspapers phone card, mailed to your delivery address within approximately 3 weeks. Limit one card per customer. Offer valid in the contiguous United States.</strong>
+							</div>
+-->
+							<input type="checkbox" name="termsofuse" /> By checking here, I agree to the Terms of Use below:<br />
+							<div style="padding:0 0 20px 24px;">
+								I authorize Southern Maryland Newspapers to charge my credit card account immediately at the home delivery rate that I have chosen and to make that payment to Southern Maryland Newspapers. I will notify Southern Maryland Newspapers of any address or account changes.
+							</div>
+							<div align="center">
+                                <input type="submit" value="Submit">
+								<input type="reset" value="Reset" />
+							</div>
+							
+						</td>
+					</tr>
+				</table>			
+				</form>
+				<!-- /subscribe form -->
+			
+			<!-- /content -->
+			
+		</td>
+	</tr>
+</table>
+<!-- /main body table -->
+
+</div>
+</body>
+</html>

@@ -1,0 +1,107 @@
+.floatLeft 									{ float: left; margin-right: 10px;}
+.floatRight									{ float: right; }
+.clear 										{ clear: both; }
+a											{ outline: none; }
+
+
+/*
+	PAGE STRUCTURE
+*/
+#page-wrap 									{ width: 100%; margin: 25px auto; position: relative; min-height: 500px;
+											  background: url(images/bg.png) top center; }
+
+
+/*
+	TYPOGRAPHY
+*/
+ul											{ list-style: square inside; }
+a, a:visited								{ color: #729dff; text-decoration: none; }
+a:hover, a:active							{ color: white; }
+blockquote									{ padding: 0 20px; margin-left: 20px; border-left: 20px solid #ccc; font-size: 14px; color:#FFFFFF; 
+									  		  font-family: Georgia, serif; font-style: italic; margin-top: 10px}
+
+/*
+	SLIDER
+*/
+.slider-wrap								{
+	width: 591px;
+	height:200px;
+	position: absolute;
+	margin-left:auto;
+	margin-right:auto;
+	visibility: visible;
+	z-index: 1000;
+}			
+.stripViewer .panelContainer 
+.panel ul									{ text-align: left; margin: 0 15px 0 30px;  }
+.stripViewer								{ position: relative; overflow: hidden; width: 100%; height: 302px;}
+.stripViewer .panelContainer				{ position: relative; left: 0; top: 0; }
+.stripViewer .panelContainer .panel			{ float: left; height: 100%; position: relative; width: 1003px; }
+.stripNavL, .stripNavR, .stripNav			{ display: none; }
+.nav-thumb 									{ border: 1px solid #000000; margin-right: 5px; }
+#movers-row									{ margin-top:-103px; height:20px; float:left; color:#FFFFFF }
+#movers-row div 							{ float:left; padding:0 15px; width:10px; color:#000000 }
+.photo-meta-data							{ background: url(images/transpBlack.png); padding: 10px; height: 15px; 
+											  position: relative; z-index: 9999; color: white; background-color:#000000 }
+.photo-meta-data span 						{ font-size: 13px; color:#000; background-color:#000000; }
+a.cross-link								{ background-color:#FF0000; padding:0 15px; color:#fff; font-size:13px}
+a.cross-link:hover							{ color:#fff; padding:0 15px; background-color:#666666; text-decoration:none}
+a.cross-link:active							{ color:#fff; padding:0 15px; background-color:#666666; text-decoration:none}
+.active-thumb 								{ background-color:#666666}
+
+.slider-link
+{
+width:100%;
+height:30px;
+float:left;
+padding: 10px 10px;
+}
+
+.slider-link a
+{
+display:inline;
+padding:0;
+margin:0;
+width:150px;
+height:25px;
+background-color:#000000;
+float:left;
+}
+
+.slider-link a:hover
+{
+display:block;
+padding:0;
+margin:0;
+background-color:#000000;
+}
+
+.mar-top
+{
+margin-top:-50px;
+}
+
+
+div.fileinputs {
+	position: relative;
+}
+
+div.fakefile {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	z-index: 1;
+	overflow: visible;
+	visibility: visible;
+}
+
+input.file {
+	position: relative;
+	text-align: right;
+	-moz-opacity:0;
+
+	filter:alpha(opacity: 0);
+	opacity: 0;
+	z-index: 2;
+	visibility: hidden;
+}

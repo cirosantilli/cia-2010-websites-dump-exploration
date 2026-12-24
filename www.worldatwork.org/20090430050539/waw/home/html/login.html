@@ -1,0 +1,1589 @@
+
+<html>
+<head>
+<title>WorldatWork</title>
+<meta name="verify-v1" content="nlKnmaSGeA6zFJV8PWSrJSKH7D1cc2YWGnp00hfocKI=" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+<META HTTP-EQUIV="PRAGMA" CONTENT="NO-CACHE">
+<link href="/styles/nav.css" rel="stylesheet" type="text/css">
+<script language="JavaScript" src="/scripts/banner.js"></script>
+<script language="JavaScript" src="/scripts/prototype.js"></script>
+<script language="JavaScript" type="text/JavaScript">
+<!--
+
+var searchPrompt = 'enter search then go -->';
+
+
+
+/***********************************************
+* Highlight Table Cells Script- � Dynamic Drive DHTML code library (www.dynamicdrive.com)
+* Visit http://www.dynamicDrive.com for hundreds of DHTML scripts
+* This notice must stay intact for legal use
+***********************************************/
+
+//Specify highlight behavior. "TD" to highlight table cells, "TR" to highlight the entire row:
+var highlightbehavior="TD"
+
+var ns6=document.getElementById&&!document.all
+var ie=document.all
+
+function changeto(e,highlightcolor){
+source=ie? event.srcElement : e.target
+if (source.tagName=="TABLE")
+return
+while(source.tagName!=highlightbehavior && source.tagName!="HTML")
+source=ns6? source.parentNode : source.parentElement
+if (source.style.backgroundColor!=highlightcolor&&source.id!="ignore")
+source.style.backgroundColor=highlightcolor
+}
+
+function contains_ns6(lead, follow) { //check if follow is contained by lead
+    while (follow.parentNode)
+    if ((follow = follow.parentNode) == lead)
+        return true;
+    return false;
+}
+
+function changeback(e,originalcolor){
+    if (ie&&(event.fromElement.contains(event.toElement)||source.contains(event.toElement)||source.id=="ignore")||source.tagName=="TABLE")
+    return
+    else if (ns6&&(contains_ns6(source, e.relatedTarget)||source.id=="ignore"))
+    return
+    if (ie&&event.toElement!=source||ns6&&e.relatedTarget!=source)
+    source.style.backgroundColor=originalcolor
+}
+
+
+function doDateRangeSearch(interfaceToUse, topDropDownIndex) {
+    
+    var mySelected =  MM_findObj('dateRangeFilter').selectedIndex;    
+    var dateRangeFilterVal = MM_findObj('dateRangeFilter')[mySelected].value;
+    
+    var nValue = 0;
+
+    if (MM_findObj('N')) {
+      nValue = MM_findObj('N').value;
+    }
+    
+    // if the selected value is not equal to what we are currently sorting by..
+    if (!$('Nf') || dateRangeFilterVal != MM_findObj('Nf').value) {
+        var targetUrl = '/search/searchWorldatWork.jsp?N=' + nValue;
+        if (MM_findObj('Ntt')) {
+            targetUrl = targetUrl + '&Ntt=' + splitWithPluses(MM_findObj('Ntt').value);
+        }
+        targetUrl = targetUrl + '&Ntk=' + interfaceToUse + '&Ntx=' + escape('mode+matchallpartial');
+        targetUrl = targetUrl + '&pmttInterfaceSelectedDrop=' + topDropDownIndex;
+        
+        // only append Nf if they want to do a range filter
+        if (dateRangeFilterVal != 'nodatefilter') {
+            targetUrl = targetUrl + '&Nf=' + dateRangeFilterVal; 
+        }
+        
+        window.location=targetUrl;
+        return false;
+    
+    }
+    return false;
+}
+
+
+function doSearchFromSearchBox() {
+    
+    // figure out what search interface to use....
+    // general is default and searches everything...
+    var searchInterface = 'General';
+    var selectedIndex = MM_findObj('topAreaToSearch').selectedIndex;
+    var selectedValue = MM_findObj('topAreaToSearch').options[selectedIndex].value;
+    
+    if (selectedIndex == 1) {
+        searchInterface = 'InformationLibrary';
+    } else if (selectedIndex == 2) {
+        searchInterface = 'Bookstore';
+    } else if (selectedIndex == 3) {
+        searchInterface = 'Glossary';
+    } else if (selectedIndex == 4) {
+        searchInterface = 'PageOnThisSite';
+    }
+    
+    if (MM_findObj('searchTerm') && (MM_findObj('searchTerm').value).length > 0 && 
+        MM_findObj('searchTerm').value != 'Please enter search' &&
+        MM_findObj('searchTerm').value != searchPrompt) {
+        
+        var targetUrl = '/search/searchWorldatWork.jsp?N=0&Ntt=';
+        targetUrl = targetUrl + splitWithPluses(MM_findObj('searchTerm').value) + '&Ntk=' + searchInterface + '&Ntx=' + escape('mode+matchallpartial');
+        targetUrl = targetUrl + '&pmttInterfaceSelectedDrop=' + selectedIndex;
+        window.location=targetUrl;
+        return false;
+    } else {
+        MM_findObj('searchTerm').value = 'Please enter search';
+        MM_findObj('searchTerm').focus();
+        MM_findObj('searchTerm').select();
+        return false;
+    }
+}
+
+
+
+// submit this form on enter (username, password input field)
+function enter(me,ev)
+{
+    var keycode;
+    if (window.event) keycode = window.event.keyCode;
+    else if (ev) keycode = ev.which;
+    else return true;
+    if (keycode == 13) {
+    me.form.submit();
+    return false;
+    }
+    else
+    return true;
+}
+
+var timerID = "global";
+
+function startTimer()
+{
+   stopTimer();
+   timerID = setTimeout("hideMenus()", 10000);
+}
+
+function stopTimer()
+{
+   clearTimeout(timerID);
+}
+
+function MM_callJS(jsStr) { //v2.0
+  return eval(jsStr)
+}
+
+function MM_goToURL() { //v3.0
+  var i, args=MM_goToURL.arguments; document.MM_returnValue = false;
+  for (i=0; i<(args.length-1); i+=2) eval(args[i]+".location='"+args[i+1]+"'");
+}
+
+
+function goThere(topAreaToSearch) {
+   
+   var selectedIndex = topAreaToSearch.selectedIndex;
+   var selectedValue = topAreaToSearch.options[selectedIndex].value;
+    
+   if (selectedIndex == 5) {
+       topAreaToSearch.selectedIndex = 0;
+   }
+   
+   
+   if (selectedValue && selectedValue != '') {
+        MM_findObj('searchTerm').value = 'taking you there';
+        MM_findObj('searchTerm').focus();
+        MM_findObj('searchTerm').select();
+        // one second pause so they see our message
+        setTimeout("window.location = '" + selectedValue + "'", 1000);
+        // window.location = selectedValue;
+   } else {
+        // only want to give them the search prompt if they
+        // haven't entered anything into the search box...
+        if (MM_findObj('searchTerm').value.length == 0 || 
+            MM_findObj('searchTerm').value == 'taking you there') {
+
+            MM_findObj('searchTerm').value = searchPrompt;
+            MM_findObj('searchTerm').focus();
+            MM_findObj('searchTerm').select();
+        } else {
+            MM_findObj('searchTerm').focus();
+        }
+   }
+}
+
+
+
+
+function splitWithPluses(sourceValue) {
+
+    var finishedStr = '';
+    
+    if (sourceValue && sourceValue.length > 0) {
+        var word_array = sourceValue.split(' ');
+        var indice = 0;
+        while (indice < word_array.length) {
+            if (finishedStr.length > 0) {
+                finishedStr = finishedStr + '+';
+            }
+            finishedStr = finishedStr + word_array[indice];
+            indice++;
+        }
+    }
+
+    if (finishedStr.length <= 0) {
+        finishedStr = sourceValue;
+    }    
+    return finishedStr;    
+}
+
+
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+
+function MM_showHideLayers() { //v6.0
+  var i,p,v,obj,args=MM_showHideLayers.arguments;
+  for (i=0; i<(args.length-2); i+=3) if ((obj=MM_findObj(args[i]))!=null) { v=args[i+2];
+    if (obj.style) { obj=obj.style; v=(v=='show')?'visible':(v=='hide')?'hidden':v; }
+    obj.visibility=v; }
+}
+
+//function to hide select menus and show top menu
+function P7_hideSelect(a){ //v1.0 by PVII
+     var g,h=(a==1)?"hidden":"visible";
+     if(document.getElementsByTagName) {
+         g=document.getElementsByTagName("select");
+         if (g) {
+             for (var i=0;i<g.length;i++) {
+                 if (g[i].name != "topAreaToSearch") {
+                     g[i].style.visibility=h;
+                 }
+             }
+         }
+     }
+}
+
+
+function P8_hideSelect(a) { 
+     //var m,t=(a==1)?"visible":"visible";
+     //m=MM_findObj("topAreaToSearch");
+	 //if(m) {
+  	 //   for(var i=0;i<m.length;i++) {
+     //       m[i].style.visibility=t;
+     //   }
+     //}
+}
+
+
+ function readCookie(name) {
+	var nameEQ = name + "=";
+	var ca = document.cookie.split(';');
+	for(var i=0;i < ca.length;i++) {
+		var c = ca[i];
+		while (c.charAt(0)==' ') c = c.substring(1,c.length);
+		if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length,c.length);
+	}
+	return null;
+}
+
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+
+// script for email-friend page
+function mailpage() {
+  loc = location.href;
+  mail_str = "/mypeers/email-page.jsp?loc=" + escape(loc);
+  location.href = mail_str;
+}
+
+
+//-->
+</script>
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-192207-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script>
+
+</head>
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="loadBanner(); MM_preloadImages('/image/trbutton_on2.gif','/image/trbutton_on.gif','/image/trbutton_off.gif','/image/compbutton_off.gif','/image/compbutton_on2.gif','/image/compbutton_on1.gif','/image/benefitsbutton_off.gif','/image/benefitsbutton_on2.gif','/image/benefitsbutton_on1.gif','/image/worklifebutton_off.gif','/image/worklifebutton_on2.gif','/image/worklifebutton_on1.gif','/image/perfbutton_off.gif','/image/perfbutton_on2.gif','/image/perfbutton_on1.gif','/image/develbutton_off.gif','/image/develbutton_on1.gif')">
+
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <!-- BEGIN TOP NAV INCLUDE -->
+    <td valign="top">
+
+
+
+<script language="JavaScript" type="text/JavaScript">
+<!--
+
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+
+//-->
+</script>
+<!--The following script is required somewhere in the template for the converter window to function-->
+<script language="JavaScript">
+<!--
+function converterWindow(Converter) {
+            bookWindow = window.open(Converter, "bookWin", "scrollbars=yes,resizable=yes,width=600,height=416") 
+            bookWindow.focus()
+}
+
+//-->
+</script>
+
+
+<div id="QuickLinks" style="position:absolute; left:420px; top:63px; width:167px; height:182px; z-index:1; visibility: hidden;" onMouseOver="MM_showHideLayers('QuickLinks','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('QuickLinks','','hide');P7_hideSelect(0);">
+  <table width="100%" cellpadding="4" cellspacing="0" bgcolor="#CCCC99"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/jobcenter/html/jobcenter-search.jsp'">Find a Job </td>
+    </tr>   
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/jobcenter/html/jobcenter-post.html'">Place a Job Ad </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/seminars/html/forms.html'">Find a Form </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/buyersguide/html/buyers-home.html'">Find a Vendor </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/meeting/meetinglisting.jsp'">Find a Seminar </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/myprofile/html/membership-rates.html'">Join WorldatWork </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/seminars/html/seminars-onsite.html'">Get Information on Corporate or Group Training </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/forms/cantfind.html'">Ask a Knowledge Adviser</td>
+    </tr>
+  </table>
+</div>
+<div id="MyProfile" style="position:absolute; left:546px; top:63px; width:170px; height:211px; z-index:2; visibility: hidden;" onMouseOver="MM_showHideLayers('MyProfile','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('MyProfile','','hide');P7_hideSelect(0);">
+  <table width="100%" cellpadding="4" cellspacing="0" bgcolor="#CCCC99"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/myprofile/html/profile-info.html'">Update My Information</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/myprofile/html/profile-info.html'">Renew My Membership </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/forms/html/sethomepage.jsp'">Set My WorldatWork Homepage </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/Subscriptions'">My e-mail Preferences </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/transcript/translogin-new.jsp'">My Transcript </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/MeetingDocsNew'">My Online Education</td>
+    </tr> 
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/common/examscanning/CourseEvalComSearch.jsp'">My Course Rosters </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/myprofile/html/onlinesubscribe.jsp'">My Online Subscriptions</td>
+    </tr>	
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/myprofile/html/profile-serve.html'">Volunteer</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/home/html/changepwd.html'">Change My Password </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/seminars/html/forms.html'">Find a Form </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/gpndb/GpnDbLogin.jsp'">Change My Local Group Information </td>
+    </tr>
+  </table>
+</div>
+
+<table width="100%" height="141" border="0" cellpadding="0" cellspacing="0" background="/image/topbackline-d.gif">
+  <tr>
+    <td width="163" valign="bottom" align="bottom"><a style="border-bottom-width=0; border-bottom-style=none; margin-bottom=0;" href="/home/html/home.jsp"><img style="valign=bottom; margin-bottom=0;" src="/image/logo-d2.gif" width="163" height="93" border="0" align="bottom" /></a></td>
+    <td valign="bottom"><table width="100%" height="137"  border="0" cellpadding="0" cellspacing="0">
+      <tr>
+        <td width="75%" height="49"><table width="381"  border="0" cellpadding="4" cellspacing="0">
+          <tr>
+            <td width="373" valign="top" class="text11"><div align="right" id="__loginGreetingDiv__2"><font color="#FFCC33"><b></b></font></div></td>
+          </tr>
+        </table></td>
+        <td rowspan="4" valign="middle"><div align="right">
+          <table width="132" height="127" border="0" cellpadding="0" cellspacing="0">
+            <tr>
+              <td width="125" background="/image/bannerback.gif"><script language="JavaScript" src="/scripts/banner2.js" type="text/javascript"></script></td>
+              <td>&nbsp;</td>
+            </tr>
+          </table>
+        </div></td>
+      </tr>
+      <tr>
+        <td height="18" valign="bottom">
+		<table border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="304"><div align="right"><span class="text10"></span><img src="/image/tools-d.gif" width="294" height="18" border="0" align="bottom" usemap="#MapMap" /></div></td>
+            <td width="124"><div align="left">
+              
+            </div></td>
+          </tr>
+        </table>
+		</td>
+      </tr>
+      <!-- the form is inside this TD -->
+      <tr valign="bottom">
+        <td height="34"><form method="post" name="searchForm4" id="searchForm4" action="/search/searchWorldatWork.jsp" onsubmit="return doSearchFromSearchBox()">
+          <table  border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td><img src="/image/top_tr2.gif" width="354" height="32" border="0" align="bottom" usemap="#Map3" /></td>
+            </tr>
+          </table>
+          <map name="Map2Map" id="Map2Map">
+            <area shape="rect" coords="0,6,23,30" href="javascript:doSearchFromSearchBox()" />
+          </map>
+        </form></td>
+      </tr>
+      <tr>
+        <td height="35"><table width="489"  border="0" cellpadding="0" cellspacing="0">
+          <tr>
+            <td width="85" align="center" background="/image/searchback2.gif">&nbsp;<font color="#FFFFFF">&nbsp;<span class="leftnav"><b class="text12head">Search</b><b></b></span><b>&nbsp;</b></font> </td>
+            
+            <td width="86" align="center" background="/image/searchback2.gif"><select name="topAreaToSearch" id="topAreaToSearch" onchange="goThere(this)">
+              
+              <option selected value="">WorldatWork</option>
+              
+              <option  value="">Information Library</option>
+              
+              <option  value="">Bookstore</option>
+              
+              <option  value="">Glossary</option>
+              
+              <option  value="">General Site Pages</option>
+              
+              <option  value=""><b><i>---- Additional Tools ----</i></b></option>
+              
+              <option  value="http://www.worldatwork.org/waw/networking/html/member-directory.jsp?pmttInterfaceSelectedDrop=6">Go to Member Directory</option>
+              
+              <option  value="http://www.worldatwork.org/waw/jobcenter/html/jobcenter-search.jsp?search=true&pmttInterfaceSelectedDrop=7">Go to Job Center</option>
+              
+              <option  value="http://www.worldatwork.org/surveysearch/SurveySearch.jsp?request_url=waw&pmttInterfaceSelectedDrop=8">Go to Survey Search</option>
+              
+              <option  value="http://www.worldatwork.org/waw/meeting/meetinglisting.jsp?pmttInterfaceSelectedDrop=9">Go to Course Schedules</option>
+              
+              <option  value="http://www.worldatwork.org/waw/networking/html/bbterms.jsp?board=WorldatWork&pmttInterfaceSelectedDrop=10">Go to Bulletin Boards</option>
+              
+            </select></td>
+            <td width="178" align="center" background="/image/searchback2.gif"><input name="searchTerm" id="searchTerm" value="" type="text" size="20" /></td>
+            <td width="87"><img src="/image/go-d2.gif" width="75" height="35" border="0" usemap="#Map2MapMap" /></td>
+          </tr>
+        </table>
+              <map name="Map2MapMap" id="Map2MapMap">
+                <area shape="rect" coords="5,6,28,30" href="javascript:doSearchFromSearchBox()" />
+            </map></td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+<map name="MapMap" id="MapMap">
+  <area shape="rect" coords="65,1,138,14" href="/waw/ViewCart" />
+  <area shape="rect" coords="145,1,183,14" href="/home/html/home.jsp" />
+  <area shape="rect" coords="185,1,233,15" href="#" onmouseover="MM_showHideLayers('AboutUs','','show');P7_hideSelect(1);P8_hideSelect(1);" onmouseout="MM_showHideLayers('AboutUs','','hide');P7_hideSelect(0);" />
+  <area shape="rect" coords="239,-1,290,14" href="/waw/myprofile/html/myworldatwork.jsp" />
+  <area shape="rect" coords="3,1,63,15" href="/aboutus/html/aboutus-contact.html" />
+</map>
+<map name="Map3" id="Map3">
+  <area shape="rect" coords="104,3,196,29" href="/home/html/compensation_home.jsp" />
+  <area shape="rect" coords="204,4,272,29" href="/home/html/benefits_home.jsp" />
+  <area shape="rect" coords="286,4,350,29" href="/home/html/worklife_home.jsp" />
+  <area shape="rect" coords="5,2,99,30" href="/aboutus/html/aboutus-whatis.html" />
+</map>
+  <map name="Map">
+    <area shape="rect" coords="66,2,139,15" href="/waw/ViewCart">
+    <area shape="rect" coords="144,2,180,14" href="/index.jsp">
+    <area shape="rect" coords="186,1,234,15" href="#" onMouseOver="MM_showHideLayers('AboutUs','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('AboutUs','','hide');P7_hideSelect(0);">
+    <area shape="rect" coords="245,1,291,18" href="/waw/myprofile/html/myworldatwork.jsp">
+    <area shape="rect" coords="0,2,57,14" href="/aboutus/html/aboutus-contact.html">
+  </map>
+<div id="AboutUs" style="position:absolute; left:363px; top:66px; width:170px; height:211px; z-index:3; visibility: hidden;" onMouseOver="MM_showHideLayers('AboutUs','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('AboutUs','','hide');P7_hideSelect(0);">
+  <table width="100%" cellpadding="4" cellspacing="0" bgcolor="#CCCC99"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/aboutus/html/aboutus-home.jsp'">Who We Are </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/waw/govern2/html/govern-home.jsp'">Governance</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/myprofile/html/profile-join.html'">Membership Benefits </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/aboutus/html/aboutus-whatis.html'">What is total rewards? </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/aboutus/html/aboutus-affiliates.html'">Affiliates</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/waw/localnetwork/html/localnetwork-home.html'">Local Network </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"   onClick="window.location='/waw/seminars/html/seminars-apn.jsp'">Academic Partners</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/waw/advertising/html/advertising-home.html'">Advertising</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/annreport/html/annual-report-home.html'">Annual Report </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/aboutus/html/aboutus-employment.jsp'">Employment</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/pressroom/html/pressroom-home.jsp'">Pressroom</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/myprofile/html/profile-serve.html'">Volunteer</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/forms/emailrequest.html'">Request Information </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/seminars/html/forms.html'">Find a Form </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/aboutus/html/aboutus-contact.html'">Contact Us </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/waw/blogs/index.jsp'">WorldatWork Blogs </td>
+    </tr>	
+	
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/waw/conferencecenter/index.html'">Washington DC Conference Center</td>
+    </tr>	
+				
+  </table>
+</div>
+<map name="Map2">
+  <area shape="rect" coords="6,6,29,30" href="javascript:doSearchFromSearchBox()">
+</map>
+<map name="Map3"><area shape="rect" coords="106,6,200,37" href="/home/html/compensation_home.jsp">
+<area shape="rect" coords="208,7,273,30" href="/home/html/benefits_home.jsp">
+<area shape="rect" coords="286,5,350,30" href="/home/html/worklife_home.jsp">
+<area shape="rect" coords="5,4,99,32" href="/aboutus/html/aboutus-whatis.html">
+</map></td>
+    <!-- END TOP NAV INCLUDE -->
+  </tr>
+</table>
+
+<!-- why is height set to 100%???? You don't set height on tables like that - JB -->
+<table width="100%" height="100%"  border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="163" rowspan="3" valign="top" background="/image/leftback.gif">
+      
+
+
+<link href="/styles/nav.css" rel="stylesheet" type="text/css">
+
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_showHideLayers() { //v6.0
+  var i,p,v,obj,args=MM_showHideLayers.arguments;
+  for (i=0; i<(args.length-2); i+=3) if ((obj=MM_findObj(args[i]))!=null) { v=args[i+2];
+    if (obj.style) { obj=obj.style; v=(v=='show')?'visible':(v=='hide')?'hidden':v; }
+    obj.visibility=v; }
+}
+
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+//-->
+</script>
+<div id="ResourceCenter" style="position:absolute; left:163px; top:141px; width:198px; background:#CCCC99; border:none; z-index:1; visibility: hidden;" onMouseOver="MM_showHideLayers('ResourceCenter','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('ResourceCenter','','hide');;P7_hideSelect(0);">
+  <table width="198" border="0" cellpadding="5" cellspacing="0"  onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+   <tr style="cursor: default;">
+      <td align="left" valign="middle" nowrap background="/image/arrow2.gif" bgcolor="#CCCC99" class="text12" onMouseOver="MM_showHideLayers('InfoResources','','show')" onMouseOut="MM_showHideLayers('InfoResources','','hide')">        <div align="left">Information Resources&nbsp; </div></td></tr>
+    <tr style="cursor: default;">
+      <td nowrap background="/image/arrow2.gif" bgcolor="#CCCC99" class="text12" onMouseOver="MM_showHideLayers('Periodicals','','show')" onMouseOut="MM_showHideLayers('Periodicals','','hide')"><div align="left">Periodicals/Newsletters&nbsp; </div></td>
+    </tr>
+    <tr style="cursor: default;">
+      <td nowrap background="/image/arrow2.gif" bgcolor="#CCCC99" class="text12" onMouseOver="MM_showHideLayers('OneStop','','show')" onMouseOut="MM_showHideLayers('OneStop','','hide')">One-stop Topics</td>
+    </tr>
+    <tr style="cursor: default;">
+      <td nowrap background="/image/arrow2.gif" bgcolor="#CCCC99" class="text12" onMouseOver="MM_showHideLayers('Issuetracker','','show')" onMouseOut="MM_showHideLayers('Issuetracker','','hide')"><div align="left">Issue Tracker &nbsp; </div></td>
+    </tr>
+    <tr style="cursor: default;">
+      <td nowrap background="/image/arrow2.gif" bgcolor="#CCCC99" class="text12" onMouseOver="MM_showHideLayers('Research','','show')" onMouseOut="MM_showHideLayers('Research','','hide')"><div align="left">Research and Surveys&nbsp;&nbsp;</div></td>
+    </tr>
+    <tr style="cursor: default;">
+      <td nowrap background="/image/arrow2.gif" bgcolor="#CCCC99" class="text12" onMouseOver="MM_showHideLayers('Tools','','show')" onMouseOut="MM_showHideLayers('Tools','','hide')"><div align="left">Tools and Sample Documents&nbsp;&nbsp;</div></td>
+    </tr>	
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/blogs/index.jsp'">Blogs&nbsp;</td>
+    </tr>	
+	
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#CCCC99" class="text12" onClick="window.location='/newsline/html/adim-news-all.jsp'">Newsline&nbsp;</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/Content/publicpolicy/public-policy-home-2.jsp'">Public Policy</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/Content/informationpartners/html/library-partners.jsp'">Partner Discounts </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/Content/hrlinks/html/hrlinks-new.jsp'">HR Links &nbsp;</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/buyersguide/html/buyers-home.html'">Vendor Directory &nbsp;</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/Glossary'">Glossary</td>
+    </tr>
+  </table>
+</div>  
+
+<div id="Community" style="position:absolute; left:163px; top:210px; width:200	px; height:171px; z-index:4; visibility: hidden;"  onMouseOver="MM_showHideLayers('Community','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Community','','hide');P7_hideSelect(0);">
+  <table width="200"  cellspacing="0" cellpadding="5"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr style="cursor: hand;">
+      <td height="28" bgcolor="#CCCC99" background="/image/arrow2.gif" class="text12" onMouseOver="MM_showHideLayers('BulletinBoards','','show','Community','','show')" onMouseOut="MM_showHideLayers('BulletinBoards','','hide','Community','','hide')">Bulletin Boards </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/networking/html/member-directory.jsp'">Membership Directory </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td bgcolor="#CCCC99" class="text12" onClick="window.location='/common/examscanning/CourseEvalComSearch.jsp'">Course Rosters</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/localnetwork/html/localnetwork-home.html'">Local Network </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td bgcolor="#CCCC99" class="text12" onClick="window.location='/Content/networking/members_on_move.jsp'">Members on the Move </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td bgcolor="#CCCC99" class="text12" onClick="window.location='/myprofile/html/profile-serve.html'">Volunteer</td>
+    </tr>
+  </table>
+</div>
+
+<div id="Membership" style="position:absolute; left:163px; top:307px; width:200px; height:122px; z-index:5; visibility: hidden;" onMouseOver="MM_showHideLayers('Membership','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Membership','','hide');P7_hideSelect(0);">
+  <table width="100%"  cellspacing="0" cellpadding="5"    onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr style="cursor: default;">
+      <td background="/image/arrow2.gif" bgcolor="#CCCC99" class="text12"  onMouseOver="MM_showHideLayers('MemberBenefits','','show')" onMouseOut="MM_showHideLayers('MemberBenefits','','hide')"  onClick="window.location='/waw/myprofile/html/membership-benefits.html'">Membership Benefits </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/myprofile/html/membership-rates.html'">Join or Renew </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td bgcolor="#CCCC99" class="text12" onClick="window.location='/waw/myprofile/ns/referral-info.jsp'">Member Referral Program</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td bgcolor="#CCCC99" class="text12"  onClick="window.location='/waw/myprofile/html/profile-info.html'">Update My Information </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td bgcolor="#CCCC99" class="text12" onClick="window.location='/aboutus/html/aboutus-contact.html'">Provide Feedback </td>
+    </tr>
+  </table>
+</div>
+
+
+<div id="Bookstore" style="position:absolute; left:163px; top:141px; width:198px; height:222px; ; background:#CCCC99; border:none; z-index:6; visibility: hidden;" onMouseOver="MM_showHideLayers('Bookstore','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Bookstore','','hide');P7_hideSelect(0);">
+  <table width="198"  cellspacing="0" cellpadding="5" bgcolor="#CCCC99"  onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/bookstore/html/bookstore-compensation.jsp'">Compensation&nbsp; </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/bookstore/html/bookstore-benefits.jsp'">Benefits&nbsp; </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/bookstore/html/bookstore-worklife.jsp'">Work-Life&nbsp; </td>
+    </tr>
+    <tr style="cursor: hand;"  onClick="window.location='/bookstore/html/bookstore-performance.jsp'">
+      <td class="text12">Performance and Recognition&nbsp; </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/bookstore/html/bookstore-development.jsp'">Development and <br>
+        Career Opportunities</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/bookstore/html/bookstore-totalrewards.jsp'">Total Rewards </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/bookstore/html/bookstore-hr.jsp'">HR</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/bookstore/html/bookstore-business.jsp'">Business</td>
+    </tr>
+    <tr style="cursor: default;">
+      <td background="/image/arrow2.gif" class="text12" onMouseOver="MM_showHideLayers('BookstoreCoursemats','','show')" onMouseOut="MM_showHideLayers('BookstoreCoursemats','','hide')">Course Materials </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/bookstore/html/bookstore-audiotapes.html'">Conference <br>
+      Workshop Recordings </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/bookstore/html/bookstore-order.html'">Shipping, Handling and Policies</td>
+    </tr>
+  </table>
+</div> 
+
+
+<div id="Periodicals" style="position:absolute; left:361px; top:141px; width:125px; height:122px; background:#999966; border:none; z-index:7; visibility: hidden;" onMouseOut="MM_showHideLayers('ResourceCenter','','hide','Periodicals','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('ResourceCenter','','show','Periodicals','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table cellspacing="0" cellpadding="5"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/workspan/html/workspan-home.html'">workspan</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/worldatworkjournal/html/journal-home.html'">WorldatWork Journal</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/canadanews/html/canadiannews-home.html'">CanadianNews</td>
+    </tr>
+
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/salescomp/index.html'">Sales Compensation Solutions </td>
+    </tr>
+	
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/alliance/html/alliance-home.jsp'">The Alliance </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/workspan/html/workspan-weekly.jsp'">workspan Weekly</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/workspan/html/workspan-global.jsp'">workspan Global</td>
+    </tr>	
+  </table>
+</div> 
+
+
+<div id="Research" style="position:absolute; left:361px; top:141px; width:148px; height:122px; ; background:#999966; border:none; z-index:8; visibility: hidden;" onMouseOut="MM_showHideLayers('ResourceCenter','','hide','Research','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('ResourceCenter','','show','Research','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table cellspacing="0" cellpadding="5"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td width="137" nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/research/html/salarysurvey-home.jsp'">Salary Budget Surveys </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/research/html/research-home.jsp'">Survey Results </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/research/html/research-rfp.html'">Sponsored Research</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/research/html/research-upcoming.html'">Upcoming Surveys </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/surveysearch/SurveySearch.jsp?request_url=waw'">Survey Search </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="MM_openBrWindow('/waw/Poll?action=list','','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes')">Poll/Quick Question Results </td>
+    </tr>
+  </table>
+</div>
+
+<div id="Tools" style="position:absolute; left:361px; top:141px; width:228px; height:331px; ; background:#999966; border:none; z-index:9; visibility: hidden;" onMouseOut="MM_showHideLayers('ResourceCenter','','hide','Tools','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('ResourceCenter','','show','Tools','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table cellspacing="0" cellpadding="5"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/adimLink?id=28330&nonav=y'"> Total Rewards Inventory Checklist </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/surveysearch/SurveySearch.jsp?request_url=waw'">Survey Search </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/aboutus/html/aboutus-whatis.html'">Total Rewards Model</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/Content/library/html/Exec_Model/index.html'">Executive Rewards Questionary </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="MM_openBrWindow('http://www.wwds.com/FreeData/default.asp','','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes')">Free HR Forms &amp; Samples </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-formulas.jsp'">Sample Formulas/Calculators</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-jobdescriptions.html'">Sample Job Descriptions</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="MM_openBrWindow('/Content/library/html/jobdatabase.jsp','','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes')">Job Description Database</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="MM_openBrWindow('http://www.acinet.org/acinet/JobWriter/default.aspx','','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes')">Job Description Writer</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/adimLink?id=17935'">Job Title and Characteristics Tool </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/flsaassistant/index.html'">FLSA Exemption Assistant (U.S.) </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/Content/issuetracker/issue-tracker-541toolkit.jsp'">FLSA Exemption Toolkit (U.S.) </td>
+    </tr>
+	
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-baker-mckenzie.jsp'">Global Equity Plan Resources</td>
+    </tr>		
+	
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='http://www.worldatwork.org/waw/adimLink?id=17381&nonav=yes'">Sample FLSA Exemption Review (U.S.) </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-hrpolicies.html'">Sample HR Policies</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-sampleproxy.html'">Sample Proxy Disclosures</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/adim/seminars/html/seminars-hipaa.jsp'">HIPAA Training &amp; Compliance Center (U.S.) </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/pub/selfaudit.pdf'">Work-Life Program Self-Audit</td>
+    </tr>
+  </table>
+</div>
+
+<div id="Courses" style="position:absolute; left:163px; top:141px; width:198px; background:#CCCC99; border:none; z-index:3; visibility: hidden;" onMouseOut="MM_showHideLayers('Courses','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Courses','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="100%"  cellpadding="5" cellspacing="0" bgcolor="#CCCC99"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr style="cursor: default;">     
+      <td background="/image/arrow2.gif" class="text12" onClick="window.location='/waw/seminars/html/seminars-compman.jsp'" onMouseOver="MM_showHideLayers('Courses','','show','CompensationCourses','','show')" onMouseOut="MM_showHideLayers('Courses','','hide','CompensationCourses','','hide')">Compensation Courses</font></td>     
+    </tr>
+    <tr style="cursor: default;">
+      <td background="/image/arrow2.gif" class="text12" onClick="window.location='/waw/seminars/html/seminars-benman.jsp'" onMouseOver="MM_showHideLayers('Courses','','show','BenefitsCourses','','show')" onMouseOut="MM_showHideLayers('Courses','','hide','BenefitsCourses','','hide')">Benefits Courses </td>
+    </tr>
+    <tr style="cursor: default;">
+      <td background="/image/arrow2.gif" class="text12" onClick="window.location='/waw/seminars/html/seminars-worklife.jsp'" onMouseOver="MM_showHideLayers('Courses','','show','WorklifeCourses','','show')" onMouseOut="MM_showHideLayers('Courses','','hide','WorklifeCourses','','hide')">Work-Life Courses</td>
+    </tr>
+    <tr style="cursor: default;">
+      <td background="/image/arrow2.gif" class="text12" onClick="window.location='/waw/seminars/html/seminars-trman.jsp'" onMouseOver="MM_showHideLayers('Courses','','show','TRCourses','','show')" onMouseOut="MM_showHideLayers('Courses','','hide','TRCourses','','hide')">Total Rewards Courses </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-grp.jsp'">Global Courses</td>
+    </tr>
+    <tr style="cursor: default;">
+      <td background="/image/arrow2.gif" class="text12" onMouseOver="MM_showHideLayers('Courses','','show','OnlineEducation','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('OnlineEducation','','hide','Courses','','hide');P7_hideSelect(0);">Online Education </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/home/html/society_home.html'">Certification</td>
+    </tr>
+    <tr style="cursor: default;">
+      <td background="/image/arrow2.gif" class="text12" onClick="window.location='/waw/meeting/meetinglisting.jsp'" onMouseOver="MM_showHideLayers('Courses','','show','Schedule','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Courses','','hide','Schedule','','hide');P7_hideSelect(0);">Course Schedule/Locations </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-onsite.html'">Corporate Solutions</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/ns/seminars-learningoptions.jsp'">Learning Options</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/testknowledge/html/test-home.html'">Test Your Knowledge</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-registra.jsp'">Registration Info/Policies/Forms</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"onClick="window.location='/waw/transcript/translogin-new.jsp'">Transcripts</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/common/examscanning/CourseEvalComSearch.jsp'">Course Rosters</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/ns/seminars-amendments.jsp'">Preparing for Courses/ <br>
+      Course Book Amendments </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-local.jsp'">Local Network Events </td>
+    </tr>
+  </table>
+</div>  
+
+<div id="BookstoreComp" style="position:absolute; left:361px; top:141px; width:163px; height:100px; z-index:26; visibility: hidden;" onMouseOut="MM_showHideLayers('Bookstore','','hide','BookstoreComp','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Bookstore','','show','BookstoreComp','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="163" cellpadding="5" cellspacing="0"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/bookstore/html/bookstore-comp.html'">General Compensation</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/bookstore/html/bookstore-stock.html'">Equity</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/bookstore/html/bookstore-execcomp.html'">Executive Compensation</td>
+    </tr>
+  </table>
+</div>
+
+<div id="BookstoreCoursemats" style="position:absolute; left:361px; top:356px; width:163px; height:52px; z-index:22; visibility: hidden;" onMouseOut="MM_showHideLayers('Bookstore','','hide','BookstoreCoursemats','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Bookstore','','show','BookstoreCoursemats','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="163" cellpadding="5" cellspacing="0"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/seminars/html/bookstore-coursemats.jsp'">U.S. and Global </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/seminars/html/bookstore-can-course.jsp'">Canada</td>
+    </tr>
+  </table>
+</div>
+
+<div id="BookstoreBenefits" style="position:absolute; left:361px; top:141px; width:163px; height:97px; z-index:12; visibility: hidden;" onMouseOut="MM_showHideLayers('Bookstore','','hide','BookstoreBenefits','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Bookstore','','show','BookstoreBenefits','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="163" cellpadding="5" cellspacing="0"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-benefits.html'">General Benefits </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-health.html'">Health and Welfare </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-retire.html'">Retirement</td>
+    </tr>
+  </table>
+</div>
+
+<div id="BookstorePerf" style="position:absolute; left:361px; top:219px; width:163px; height:66px; z-index:15; visibility: hidden;" onMouseOut="MM_showHideLayers('Bookstore','','hide','BookstorePerf','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Bookstore','','show','BookstorePerf','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="163" cellpadding="5" cellspacing="0"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-perfman.html'">Performance Management </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-teams.html'">Teams</td>
+    </tr>
+  </table>
+</div>
+
+<div id="BookstoreTR" style="position:absolute; left:361px; top:234px; width:163px; height:216px; z-index:16; visibility: hidden;"  onMouseOut="MM_showHideLayers('Bookstore','','hide','BookstoreTR','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Bookstore','','show','BookstoreTR','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="163" cellpadding="5" cellspacing="0"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-totalrewards.html'">Total Rewards and HR</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-hr.html'">HR Management </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-deskref.html'">HR Desk References</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-hrgen.html'">HR Generalist Tools </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-howto.html'">How-to Series </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-global.html'">Global HR </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-business.html'">General Business </td>
+    </tr>
+  </table>
+</div>
+
+
+<div id="Certification" style="position:absolute; left:163px; top:201px; width:200px; height:50px; z-index:25; visibility: hidden;"   onMouseOver="MM_showHideLayers('Certification','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Certification','','hide');P7_hideSelect(0);">
+  <table width="200"  cellpadding="5" cellspacing="0" bgcolor="#CCCC99"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/home/html/society_home.html'">About Certification</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='http://www.worldatworksociety.org'">WorldatWork Society Home </td>
+    </tr>
+  </table>
+</div>
+
+<div id="MemberBenefits" style="position:absolute; left:363px; top:141px; width:147px; height:290px; z-index:19; visibility: hidden;"  onMouseOut="MM_showHideLayers('Membership','','hide','MemberBenefits','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Membership','','show','MemberBenefits','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table cellspacing="0" cellpadding="5"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/myprofile/html/membership-benefits.html'">Benefits Overview </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/wwc/index.jsp'">Global Rewards Library</td>
+    </tr>			
+    <tr style="cursor: hand;">
+      <td width="135"  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/myprofile/html/info-database.html'">Information Database </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/workspan/html/workspan-home.html'">workspan</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/worldatworkjournal/html/journal-home.html'">WorldatWork Journal</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/workspan/html/workspan-weekly.jsp'">workspan weekly </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/surveysearch/SurveySearch.jsp?request_url=waw'">Survey Search</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/networking/html/member-directory.jsp'">Membership Directory </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/careercenterhome/home.jsp'">Career Center</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/research/html/salarysurvey-home.jsp'">Salary Budget Survey </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/Glossary'">Online Glossary</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/networking/html/bbterms.jsp'">Bulletin Boards </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/myprofile/html/discounts.jsp'">WorldatWork Discounts</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/Content/informationpartners/html/library-partners.jsp'">Partner Discounts</td>
+    </tr>
+
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/conferencecenter/index.html'">Washington DC Conference Center</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/Content/library/html/library-onsite.html'">Onsite Libraries</td>
+    </tr>		
+	
+  </table>
+</div>
+
+<div id="CompensationCourses" style="position:absolute; left:360px; top:141px; width:137px; height:50px; z-index:23; visibility: hidden;"   onMouseOut="MM_showHideLayers('Courses','','hide','CompensationCourses','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Courses','','show','CompensationCourses','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="100%"  cellpadding="5" cellspacing="0" bgcolor="999966"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-compman.jsp'">U.S. Courses</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html_canada/can-seminars-compman.jsp'">Canadian Courses</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-grp.jsp'">Global Courses </td>
+    </tr>
+  </table>
+</div>
+
+<div id="Careercenter" style="position:absolute; left:163px; top:284px; width:200px; height:52px; z-index:18; visibility: hidden;"   onMouseOver="MM_showHideLayers('Careercenter','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Careercenter','','hide');;P7_hideSelect(0);">
+  <table width="200"  cellpadding="5" cellspacing="0" bgcolor="#CCCC99"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr style="cursor: hand;">
+      <td background="/image/arrow2.gif" class="text12" onMouseOver="MM_showHideLayers('Jobseekers','','show')" onMouseOut="MM_showHideLayers('Jobseekers','','hide')">Job Seekers </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td background="/image/arrow2.gif" class="text12" onMouseOver="MM_showHideLayers('Employers','','show')" onMouseOut="MM_showHideLayers('Employers','','hide')">Employers </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/aboutus/html/aboutus-employment.jsp'">Careers at WorldatWork </td>
+    </tr>
+  </table>
+</div>
+
+<div id="Employers" style="position:absolute; left:363px; top:309px; width:163px; height:52px; z-index:22; visibility: hidden;" onMouseOut="MM_showHideLayers('Careercenter','','hide','Employers','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Careercenter','','show','Employers','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="163" cellpadding="5" cellspacing="0"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='http://careers.worldatwork.org/post.cfm'">Home </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/careercenterhome/resources-employers-career.jsp'">WorldatWork Career Resources and Tools</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/careercenterhome/resources-employers-other.jsp'">Other Career Resources and Tools</td>
+    </tr>
+  </table>
+</div>
+
+<div id="Jobseekers" style="position:absolute; left:363px; top:284px; width:163px; height:52px; z-index:22; visibility: hidden;" onMouseOut="MM_showHideLayers('Careercenter','','hide','Jobseekers','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Careercenter','','show','Jobseekers','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="163" cellpadding="5" cellspacing="0"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='http://careers.worldatwork.org/search.cfm'">Home </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/careercenterhome/resources-seekers-career.jsp'">WorldatWork Career Resources and Tools</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/waw/careercenterhome/resources-seekers-other.jsp'">Other Career Resources and Tools</td>
+    </tr>
+  </table>
+</div>
+
+
+<table width="163" height="244" border="0" cellpadding="0" cellspacing="0" onMouseover="changeto(event, '#fdbd57')" onMouseout="changeback(event, '#FFCC66')">
+        <tr style="cursor: default;">
+          <td width="163"  align="right" valign="middle" background="/image/leftnavback2-h.gif" bgcolor="#FFCC66"  onMouseOver="MM_showHideLayers('ResourceCenter','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('ResourceCenter','','hide');P7_hideSelect(0);"><b> <span class="text12"> &nbsp;</span><span class="leftnav"><font color="#174B7F">Resource Center</font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b></a> </td>
+        </tr>
+        <tr style="cursor: hand;">
+          <td width="163"  align="right" valign="middle" background="/image/leftnavback2-h.gif" bgcolor="#FFCC66"  onMouseOver="MM_showHideLayers('Courses','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Courses','','hide');P7_hideSelect(0);"  onClick="window.location='/waw/seminars/html/seminars-home.jsp'"><span class="leftnav"><b><font color="#174B7F">Courses &amp; Seminars</font></b></span><b><span class="leftnav">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b> </td>
+        </tr>
+        <tr style="cursor: hand;">
+          <td width="163"  align="right" valign="middle" background="/image/leftnavback2-h.gif" bgcolor="#FFCC66"   onMouseOver="MM_showHideLayers('Certification','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Certification','','hide');P7_hideSelect(0);" onClick="window.location='/waw/home/html/society_home.html'"><b><span class="leftnav">&nbsp;<font color="#174B7F">Certification</font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>  </td>
+        </tr>
+        <tr style="cursor: hand;">
+          <td  align="right" valign="middle" background="/image/leftnavback2-h.gif" bgcolor="#FFCC66" onMouseOver="MM_showHideLayers('Conferences','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Conferences','','hide');P7_hideSelect(0);" onClick="window.location='/conference'"><span class="leftnav"><b><font color="#174B7F">Conferences</font></b></span><b><span class="leftnav">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b> </td>
+        </tr>
+        <tr style="cursor: hand;">
+          <td width="163"  align="right" valign="middle" background="/image/leftnavback2-h.gif" bgcolor="#FFCC66" onMouseOver="MM_showHideLayers('Bookstore','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Bookstore','','hide');P7_hideSelect(0);" onClick="window.location='/bookstore/html/bookstore-totalrewards.jsp'"><b><span class="text12">&nbsp;</span><span class="leftnav"><font color="#174B7F">Bookstore</font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b> </td>
+        </tr>
+        <tr style="cursor: hand;">
+          <td width="163"  align="right" valign="middle" background="/image/leftnavback2-h.gif" bgcolor="#FFCC66" class="leftnav" onMouseOver="MM_showHideLayers('Careercenter','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Careercenter','','hide');P7_hideSelect(0);" onClick="window.location='/careercenterhome/home.jsp'"><b>&nbsp;<font color="#174B7F">Career Center </font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b> </td>
+  </tr>
+        <tr style="cursor: default;">
+          <td width="163"  align="right" valign="middle" background="/image/leftnavback2-h.gif" bgcolor="#FFCC66" onMouseOver="MM_showHideLayers('Community','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Community','','hide');P7_hideSelect(0);"><span class="text12"><b>&nbsp;</b></span><span class="leftnav"><b><font color="#174B7F">Networking</font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b> </span> </td>
+        </tr>
+        <tr style="cursor: default;">
+          <td width="163"  align="right" valign="middle" background="/image/leftnavback2-h.gif" bgcolor="#FFCC66" onMouseOver="MM_showHideLayers('Membership','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Membership','','hide');P7_hideSelect(0);"><span class="text12"><b>&nbsp;</b></span><span class="leftnav"><b><font color="#174B7F">Membership</font></b></span><b><span class="leftnav">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></b>  </td>
+        </tr>
+        <tr style="cursor: hand;">
+          <td height="4" align="right" valign="middle" bgcolor="#FFCC66" onMouseOver="MM_showHideLayers('Membership','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Membership','','hide');P7_hideSelect(0);"><img src="/image/leftline.gif" width="163" height="4"></td>
+        </tr>
+</table>
+
+<div id="TRCourses" style="position:absolute; left:360px; top:216px; width:137px; height:50px; z-index:27; visibility: hidden;" onMouseOut="MM_showHideLayers('Courses','','hide','TRCourses','','hide');P7_hideSelect(0)" onMouseOver="MM_showHideLayers('Courses','','show','TRCourses','','show');P7_hideSelect(1);P8_hideSelect(1)">
+  <table width="100%"  cellpadding="5" cellspacing="0" bgcolor="#999966"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-trman.jsp'">U.S. Courses</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html_canada/can-seminars-trman.jsp'">Canadian Courses </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-grp.jsp'">Global Courses </td>
+    </tr>
+  </table>
+</div>
+<div id="WorklifeCourses" style="position:absolute; left:360px; top:191px; width:137px; height:50px; z-index:23; visibility: hidden;"   onMouseOut="MM_showHideLayers('Courses','','hide','WorklifeCourses','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Courses','','show','WorklifeCourses','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="100%"  cellpadding="5" cellspacing="0" bgcolor="#999966"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-worklife.jsp'">U.S. Courses</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html_canada/can-seminars-worklife.jsp'">Canadian Courses </td>
+    </tr>
+  </table>
+</div>
+
+<div id="BenefitsCourses" style="position:absolute; left:360px; top:166px; width:154px; height:51px; z-index:23; visibility: hidden;"   onMouseOut="MM_showHideLayers('Courses','','hide','BenefitsCourses','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Courses','','show','BenefitsCourses','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="154"  cellpadding="5" cellspacing="0" bgcolor="#999966"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-benman.jsp'">U.S. Courses </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-grp.jsp'">Global Courses</td>
+    </tr>
+  </table>
+</div>
+<div id="BulletinBoards" style="position:absolute; left:363px; top:210px; width:154px; height:51px; z-index:23; visibility: hidden;"   onMouseOut="MM_showHideLayers('Comuunity','','hide','BulletinBoards','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Community','','show','BulletinBoards','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="154"  cellpadding="5" cellspacing="0" bgcolor="#999966"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/networking/html/bbterms.jsp?board=WorldatWork'">Total Rewards Topics</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/networking/html/bbterms_futureofwork.html'">The Future of Work </td>
+    </tr>
+  </table>
+</div>
+
+<div id="Issuetracker" style="position:absolute; left:361px; top:216px; width:100px; height:15px; background:#999966; border:none; z-index:10; visibility: hidden;" onMouseOut="MM_showHideLayers('ResourceCenter','','hide','Issuetracker','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('ResourceCenter','','show','Issuetracker','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table cellspacing="0" cellpadding="5"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+
+
+    <tr style="cursor: hand;">
+      <td  nowrap="nowrap" bgcolor="#999966" class="text12" onclick="window.location='/Content/issuetracker/issue-tracker-swine-flu.jsp'">Swine Flu</td>
+    </tr>
+
+
+
+    <tr style="cursor: hand;">
+      <td  nowrap="nowrap" bgcolor="#999966" class="text12" onclick="window.location='/Content/issuetracker/issue-tracker-cobra.jsp'">COBRA Provisions in Stimulus Bill</td>
+    </tr>
+
+
+
+    <tr style="cursor: hand;">
+      <td  nowrap="nowrap" bgcolor="#999966" class="text12" onclick="window.location='/Content/issuetracker/issue-tracker-paycheck-fairness-act.jsp'">Paycheck Fairness Act</td>
+    </tr>
+	
+	
+    <tr style="cursor: hand;">
+      <td  nowrap="nowrap" bgcolor="#999966" class="text12" onclick="window.location='/Content/issuetracker/issue-tracker-presidential-transition.jsp'">Obama Presidency and Total Rewards</td>
+    </tr>	
+	
+	
+    <tr style="cursor: hand;">
+      <td  nowrap="nowrap" bgcolor="#999966" class="text12" onclick="window.location='/Content/issuetracker/issue-tracker-financial-crisis-exec-comp.jsp'">Emergency Economic Stabilization Act (EESA)</td>
+    </tr>	
+	
+
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/issuetracker/issue-tracker-fmla.jsp'">FMLA Reform </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/issuetracker/issue-tracker-ledbetter-pay-discrimination.jsp'">Ledbetter Case/Pay Discrimination</td>
+    </tr>	
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/issuetracker/issue-tracker-archives.jsp'">Archives&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    </tr>
+  </table>
+</div> 
+
+<div id="BookstoreWorklife" style="position:absolute; width:163px; height:115px; z-index:13; left: 361px; top: 141px; visibility: hidden;" onMouseOut="MM_showHideLayers('Bookstore','','hide','BookstoreWorklife','','hide')" onMouseOver="MM_showHideLayers('Bookstore','','show','BookstoreWorklife','','show')">
+  <table width="163" cellpadding="5" cellspacing="0"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td width="119"  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-worklife.html'">Work Experience </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-acknow.html'">Acknowledgement</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-balance.html'">Balance</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-culture.html'">Culture</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-develop.html'">Development</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/bookstore/html/bookstore-environ.html'">Environment</td>
+    </tr>
+  </table>
+</div>
+
+
+<div id="InfoResources" style="position:absolute; left:361px; top:141px; width:209px; height:145px; ; background:#999966; border:none; z-index:2; visibility: hidden;" onMouseOut="MM_showHideLayers('ResourceCenter','','hide','InfoResources','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('ResourceCenter','','show','InfoResources','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table border="0" cellspacing="0" cellpadding="5" onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td width="179" nowrap bgcolor="#999966" onClick="window.location='/wwc/index.jsp'"><div align="left">Global Rewards Library</div></td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td width="179" nowrap bgcolor="#999966" onClick="window.location='/BNA/index.jsp'"><div align="left">HR Essential Tools</div></td>
+    </tr>	
+    <tr style="cursor: hand;">
+      <td width="179" nowrap bgcolor="#999966" onClick="window.location='/Content/library/html/library-whitepapers.jsp'"><div align="left">White Papers </div></td>
+    </tr>
+	
+    <tr style="cursor: hand;">
+      <td width="179" nowrap bgcolor="#999966" onClick="window.location='/Content/newsline/excel_stories.jsp'"><div align="left">Excel Tips</div></td>
+    </tr>
+	
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-ebriefs.jsp'">e-Briefs</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-audiocasts.jsp'">Audiocasts</td>
+    </tr>
+    <tr bgcolor="#999966" style="cursor: hand;">
+      <td class="text12" onClick="window.location='/eotg'">Education-on-the-go</td>
+    </tr>
+
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-state-resources-2.jsp'">State Labor Law Directory</td>
+    </tr>
+	
+	
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-baker-mckenzie.jsp'">Global Equity Plan Resources</td>
+    </tr>	
+
+
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-ethics.html'">Ethics for the Profession</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="MM_openBrWindow('/Content/library/html/flsalibrary.jsp','','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes')"><div align="left">FLSA Compliance Library (U.S.) </div></td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/library/html/library-dolletters.jsp'">DOL Opinion Letters </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="MM_openBrWindow('http://www.dol.gov/esa/minwage/america.htm','','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes')"><div align="left">DOL Minimum Wage Chart (U.S.) </div></td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="MM_openBrWindow('http://www.dol.gov/esa/contacts/state_of.htm','','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes')"><div align="left">U.S. State Labor Departments (U.S.) </div></td>
+    </tr>
+  </table>
+</div>
+
+
+<div id="OneStop" style="position:absolute; left:361px; top:141px; width:167px; height:169px; background:#999966; border:none; z-index:20; visibility: hidden;" onMouseOut="MM_showHideLayers('ResourceCenter','','hide','OneStop','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('ResourceCenter','','show','OneStop','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="167" cellpadding="5" cellspacing="0"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td width="99"  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-market-pricing.jsp'">Market Pricing </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-salary-structures.jsp'">Salary Structures </td>
+    </tr>
+
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-salary-budget.jsp'">Salary Budget Planning</td>
+    </tr>	
+	
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-job-descriptions.jsp'">Job Descriptions</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-FLSA.jsp'">FLSA</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-sales-compensation.jsp'">Sales Compensation</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-variable-pay.jsp'">Incentives &amp; Bonuses </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-retirement.jsp'">Retirement</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-multigenerational.jsp'">Rewarding a Multigenerational Workforce</td>
+    </tr>		
+	
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-FMLA.jsp'">FMLA</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-paid-time-off.jsp'">Paid Time Off / PTO </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-flexible-schedules.jsp'">Flexible Schedules</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td  nowrap bgcolor="#999966" class="text12" onClick="window.location='/Content/onestoptopics/ost-telecommuting.jsp'"> Telecommuting </td>
+    </tr>
+  </table>
+</div>
+
+<div id="Conferences" style="position:absolute; left:163px; top:191px; width:198px; height:83px; z-index:21; visibility: hidden;"  onMouseOver="MM_showHideLayers('Conferences','','show');P7_hideSelect(1);P8_hideSelect(1);" onMouseOut="MM_showHideLayers('Conferences','','hide');P7_hideSelect(0);">
+  <table width="198"  cellpadding="5" cellspacing="0" bgcolor="#CCCC99"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+	
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/waw/seattle2009/attendee/index.html'">Total Rewards 2009 Conference <br>
+&amp; Exhibition</td>
+    </tr>				
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/waw/conference/html/conference-home.html'">Current and Past Conferences </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/waw/conference/html/conference-future.html'">Future  Conferences </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12"  onClick="window.location='/bookstore/html/bookstore-audiotapes.html'">Audiotapes</td>
+    </tr>
+  </table>
+</div>
+
+<div id="TRConfEurope" style="position:absolute; left:358px; top:191px; width:141px; height:51px; z-index:11; visibility: hidden;" onMouseOut="MM_showHideLayers('Conferences','','hide','TRConfEurope','','hide');MP7_hideSelect(01);" onMouseOver="MM_showHideLayers('Conferences','','show','TRConfEurope','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table cellspacing="0" cellpadding="5"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/brussels2007'">Attendees</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/pub/Europe_TotalRewardssponsorap.pdf'">Sponsorship Information</td>
+    </tr>
+  </table>
+</div>
+<div id="TRConfAsia" style="position:absolute; left:358px; top:218px; width:141px; height:51px; z-index:11; visibility: hidden;" onMouseOut="MM_showHideLayers('Conferences','','hide','TRConfAsia','','hide');MP7_hideSelect(01);" onMouseOver="MM_showHideLayers('Conferences','','show','TRConfAsia','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table cellspacing="0" cellpadding="5"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/singapore2007'">Attendees</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td nowrap bgcolor="#999966" class="text12" onClick="window.location='/pub/TR_Asia_Pac_Prospectus.pdf'">Sponsorship Information </td>
+    </tr>
+  </table>
+</div>
+<div id="OnlineEducation" style="position:absolute; left:360px; top:266px; width:170px; height:53px; z-index:28; visibility: hidden;" onMouseOut="MM_showHideLayers('Courses','','hide','OnlineEducation','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Courses','','show','OnlineEducation','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="100%"  cellpadding="5" cellspacing="0" bgcolor="#999966"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-onlinecerts.jsp'">CourseCasts (Live)</td>
+    </tr>
+  <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-onlinecerts-demand.jsp'">CourseCasts (On-Demand)</td>
+    </tr>	
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/conference/html/webinar.jsp'">Webinars (Live) </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/conference/html/webinar_on_demand.jsp'">Webinars (On-Demand) </td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/seminars/html/seminars-online.html'">e-learning</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/eotg'">Education-on-the-Go</td>
+    </tr>
+  </table>
+</div>
+<div id="Schedule" style="position:absolute; left:360px; top:316px; width:139px; height:50px; z-index:24; visibility: hidden;" onMouseOut="MM_showHideLayers('Courses','','hide','Schedule','','hide');P7_hideSelect(0);" onMouseOver="MM_showHideLayers('Courses','','show','Schedule','','show');P7_hideSelect(1);P8_hideSelect(1);">
+  <table width="100%"  cellpadding="5" cellspacing="0" bgcolor="#999966"   onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#999966')">
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/meeting/meetinglisting.jsp'">U.S. and Global</td>
+    </tr>
+    <tr style="cursor: hand;">
+      <td class="text12" onClick="window.location='/waw/meeting/meetinglisting.jsp?countryFilter=Canada'">Canada</td>
+    </tr>
+  </table>
+</div>
+ 
+<table width="163"  border="0" cellspacing="0" cellpadding="0">
+  <form name=loginform action="/waw/home/login" method="POST">
+<input type="hidden" name="returnUrl" value=http://www.worldatwork.org/waw/workspan/html/workspan-weekly.jsp>
+  <tr>
+    <td height="25" background="/image/leftnavback4.gif" bgcolor="#fdbd57"><div align="right"></div></td>
+  </tr>
+  <tr>
+    <td background="/image/leftnavback4.gif" bgcolor="#fdbd57"><p align="right" class="text12head">&nbsp;&nbsp;<b><font color="#333333">&nbsp;<span class="text10">ID or e-mail</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></b></p></td>
+  </tr>
+  <tr>
+    <td height="40" valign="top" background="/image/leftnavback4.gif" bgcolor="#fdbd57"><div align="right">
+        <input type="text" name="id"  size="15" onKeyPress="return enter(this,event)">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </div></td>
+  </tr>
+  <tr>
+    <td background="/image/leftnavback4.gif" bgcolor="#fdbd57"><div align="right"><b><font color="#333333">&nbsp;&nbsp;<span class="text10">Password</span>&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></b></div></td>
+  </tr>
+  <tr>
+    <td height="40" valign="top" background="/image/leftnavback4.gif" bgcolor="#fdbd57"><div align="right">
+        <input type="password" name="password"  size="15" onKeyPress="return enter(this,event)">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </div>
+        <br>
+        <font face=Arial size=1 color=red></font> </td>
+  </tr>
+  <tr>
+    <td height="4" valign="top" background="/image/leftnavback4.gif"><img src="/image/leftline.gif" width="163" height="4"></td>
+  </tr>
+  </form>
+</table>
+<table width="163"  border="0" cellspacing="0" cellpadding="0"  onMouseover="changeto(event, '#fdbd57')" onMouseout="changeback(event, '#FFCC66')">
+  <tr style="cursor: hand;">
+    <td height="22" background="/image/leftnavback5.gif" bgcolor="ffcc66"><div align="right"><span class="leftnav" onClick="document.loginform.submit()"> Login</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div></td>
+  </tr>
+  <tr style="cursor: hand;">
+    <td height="20" background="/image/leftnavback6.gif" bgcolor="ffcc66" onClick="window.location='/home/html/changepwd.html'"><div align="right"><span class="text10">Change my password&nbsp;</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </div></td>
+  </tr>
+  <tr style="cursor: hand;">
+    <td height="20" background="/image/leftnavback6.gif" bgcolor="ffcc66"  onClick="window.location='/home/html/emailpwd.html'"><div align="right"><span class="text10">I forgot my password</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </div></td>
+  </tr>
+  <tr style="cursor: hand;">
+    <td height="20" background="/image/leftnavback6.gif" bgcolor="ffcc66" onClick="window.location='/home/html/loginhelp.html'"><div align="right"><span class="text10">I need a password</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </div></td>
+  </tr>
+</table>
+<table width="163"  border="0" cellspacing="0" cellpadding="0">
+  <tr style="cursor: hand;">
+    <td background="/image/leftnavback4.gif"><div align="right"><img src="/image/leftline.gif" width="163" height="4"></div></td>
+  </tr>
+</table>
+ 
+      
+    <br></td>
+  </tr>
+<tr>
+    <!-- any included content can set it's alignment by specifiying a tag anywhere in it's content such as
+         <CONTENT_ALIGNMENT>center</CONTENT_ALIGNMENT>
+         and that alignment will be included in the TD below marked where the place holder is..
+      -->
+    <td align="center" valign="top">
+      <table width="100%" border="0" cellpadding="6" cellspacing="0">
+        <tr>
+            <td width="100%"><!-- BEGIN HOME_PRINT.HTML INCLUDE --><table align="right">
+<tr style="cursor: hand;">
+
+<td>
+<div align="left"><a href="javascript:mailpage()" style="border-bottom-width=0; border-bottom-style=none; margin-bottom=0;"><img src="/image/email_icon2.jpg" style="margin-bottom=0;" width="24" height="11" hspace="4" vspace="3" border="0" align="left" /></a><a href="javascript:mailpage()">Email</a>&nbsp;</div>
+  </td>
+<td onclick="window.open((location.pathname +((window.location.search == null || window.location.search=='') ? '?printable' : window.location.search+'&printable')));">
+  <div align="left"><img src="/image/print_icon.jpg" style="margin-bottom=0;" border="0" hspace="2" width="21" height="18" align="left" /><font style="text-decoration: none; font-family: Arial, Helvetica, sans-serif; color: #003399;  border-bottom:1px dashed #BCBCBC;">Print</font></div></td>
+  </tr>
+</table><!-- END HOME_PRINT.HTML INCLUDE --></td>
+        </tr>
+        <tr>
+          <!-- BEGINNING REQUESTED CONTENT / END NAVIGATION FILTER -->
+          <td height="100%"><!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<title>WorldatWork</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link href="../../styles/nav.css" rel="stylesheet" type="text/css">
+
+<!--
+<CONTENT_ALIGNMENT>center</CONTENT_ALIGNMENT>
+-->
+
+</head>
+
+<body>
+<p>&nbsp;</p>
+<div align="center"><table border="0" align="center" cellpadding="6" cellspacing="0">
+  <tr>
+    <td><p align="center"><b>The page you have requested requires login or is available to WorldatWork members only. <br>
+          <br>
+          Please login at left or join WorldatWork for <br>
+  access to this and a variety of other <a href="/membership/">member benefits</a>.</b></p>
+      <p align="center">If you continue to receive this message after login, <br>
+  your membership may have expired. <br>
+  Please contact Customer Relationship Services.</p>
+      <div align="center">
+        <table border="1" cellpadding="6" cellspacing="0" bordercolor="#CC6600">
+          <tr>
+            <td><div align="center">Customer Relationship Services<br>
+          877/951-9191 (toll free) <br>
+          480/922-2020 (local)<br>
+          <a href="mailto:customerrelations@worldatwork.org">customerrelations@worldatwork.org </a></div></td>
+          </tr>
+        </table>
+    </div></td>
+  </tr>
+</table></div>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+</body>
+</html>
+</td>
+          <!-- ENDING REQUESTED CONTENT / BEGIN NAVIGATION FILTER -->
+        </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td valign="bottom"><link href="/styles/nav.css" rel="stylesheet" type="text/css">
+<br>
+<table align="center">
+<tr style="cursor: hand;">
+<td>
+<div align="left"><a href="javascript:mailpage()" style="border-bottom-width=0; border-bottom-style=none; margin-bottom=0;"><img src="/image/email_icon2.jpg" style="margin-bottom=0;" width="24" height="11" hspace="4" vspace="3" border="0" align="left" /></a><a href="javascript:mailpage()">Email this Page</a>&nbsp;</div>
+  </td>
+<td onclick="window.open((location.pathname +((window.location.search == null || window.location.search=='') ? '?printable' : window.location.search+'&printable')));">
+  <div align="left"><img src="/image/print_icon.jpg" style="margin-bottom=0;" border="0" hspace="2" width="21" height="18" align="left" /><font style="text-decoration: none; font-family: Arial, Helvetica, sans-serif; color: #003399;  border-bottom:1px dashed #BCBCBC;">Print this Page</font></div></td>
+  </tr>
+</table>
+<div align="center">
+  <table border="0" cellspacing="4" cellpadding="4" onMouseover="changeto(event, '#CC9933')" onMouseout="changeback(event, '#CCCC99')">
+    <tr align="center" bgcolor="#CCCC99" class="text11" style="cursor: hand;">
+      <td><a href="/home/html/copyright.html">&nbsp;Copyright&nbsp;</a></td>
+      <td><a href="/home/html/privacy.html">&nbsp;Privacy Policy&nbsp; </a></td>
+      <td><a href="/home/html/sitemap.html">&nbsp;Site Map&nbsp;</a></td>
+      <td>&nbsp;<a href="/advertising/html/advertising-home.html">Advertise with Us</a>&nbsp; </td>
+    </tr>
+  </table>
+  <p><a href="#top">Back to top</a> </p>
+  <p>&nbsp;</p>
+</div>
+</td>
+  </tr>
+</table>
+<div style="clear:both;"></div></body>
+</html>

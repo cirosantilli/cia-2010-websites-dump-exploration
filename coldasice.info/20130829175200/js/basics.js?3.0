@@ -1,0 +1,40 @@
+
+jQuery.noConflict();
+jQuery(document).ready(function(){
+	
+	// set the right href for js only (to prevent tracking of bots in kaufen.php)
+	jQuery('a[href="/de/#kaufen"]').attr('href', '/de/domain_kaufen.php');
+	jQuery('a[href="/en/#buy"]').attr('href', '/en/buy_domain.php');
+	
+	
+	// init language dropdown:
+	jQuery("#language .select a").click(function(){
+		
+		if(jQuery("#language ul").is(":visible")){
+			jQuery("#language ul").slideUp(200);
+		} else {
+			jQuery("#language ul").slideDown(200);
+		}
+		return false;
+		
+	});
+	/*
+	jQuery("#language ul").live("mouseleave", function(){
+		jQuery("#language ul").slideUp(300);
+	}); 
+	*/
+	jQuery("#language ul").live("click", function(){
+		jQuery("#language ul").slideUp(200);
+	});  
+	jQuery(document).bind('click', function(e) {
+		var $clicked = jQuery(e.target);
+		if (! $clicked.parents().hasClass("dropdown"))
+			jQuery("#language ul").slideUp(200);
+		
+		jQuery.ajax({
+			type: 'GET',
+			url: '/js/_click.php',
+			async: false
+		});		
+	});
+});

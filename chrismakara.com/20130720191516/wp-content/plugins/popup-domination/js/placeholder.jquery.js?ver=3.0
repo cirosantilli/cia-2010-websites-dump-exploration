@@ -1,0 +1,20 @@
+;(function($){
+	$.support.placeholder = (function(){
+		var i = document.createElement('input');
+		return 'placeholder' in i;
+	})();
+	$(document).ready(function(){
+		/* Check if placeholders are supported */
+		if(!$.support.placeholder) {
+			console.log('placeholders not supported');
+			$('input[type="text"], textarea').each(function(){
+				var placeholder = $(this).attr('placeholder');
+				$(this).focus(function(){
+					if (placeholder == $(this).val()){ $(this).val(''); }
+				}).blur(function(){
+					if ($(this).val() == ''){ $(this).val(placeholder); }
+				}).val(placeholder);
+			});
+		}
+	});
+})(jQuery);

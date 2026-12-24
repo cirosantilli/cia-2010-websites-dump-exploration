@@ -1,0 +1,210 @@
+<link rel="stylesheet" type="text/css" href="css/Eastside.css" />
+<meta name="keywords" content="Acapella,Ascension,Authority,Baptism,Bible,Bible Class,Bible Reading,Bible Study,sermon, downloadable sermons, sermons available, Christian Belief, Wesley, Calvinism,Chrisitan,Christ,Christ the King,Christian Education,Christian Formation,Christian Religion,CD,Christianity,Church History,Church Music,Church of Christ,Church Tour,Christ's Church, Commandments,Community Service,Congregation,Cure,Deacons,Devotional,Devotions,Doctrine,Eastside, Maryville Eastside, Maryville Tennessee, Education,Elders,Evangelism,Evidences,Faith,Family,First Century,Free Sermons, Free, Forgiveness,Future,God,God's Word,Gospel,Grace,Heaven,History of Jesus Christ, Life of Christ, Holy Cross,Holy Spirit,Hope ,Hymns,Jesus,Jesus Christ,King James,Lectionary,Lectionary Preaching,Library,Lord,Lord's Day,Lord's Supper,Love,Luther,Maryville Church of Christ,Maryville COC,Maryville, Maryville TN,Maryville Evangelism,Ministers,Ministries,Missions,New King James,New Testament,Non-Denominational,Old Testament,Outreach,Pentacost ,Plan of Salvation,Pray,Prayer,Preaching,Prophecy,Reformed,Reign of Christ,Religion,Restoration,Restoration movement,Restoring the church ,Retreats,Salvation,Savior,Scripture,Sermons,Service,Sin,Sinful,Son of Man,Speak where the Bible speaks and be silent where the Bible is silent,Spiritual Direction,Spiritual Directors,Spirituality,Sunday,Teen Worship,Teens,Theology,Transfiguration,Trinity,Wednesday,Worship,Worship Schedules,Youth,Youth Bible Classes,Youth Ministry,Youth Worship,Message Board,Elders,Deacons,Church Family,Streaming Audio, streaming sermons">
+
+    <meta name="description" content="Welcome to the Eastside Church of Christ in Maryville, Tennessee! We hope you find our site informative and decide to visit us. Would you like a free CD of any available sermon? Go to the Sermons page.">
+
+    <title>Maryville Eastside Church of Christ</title>
+
+
+
+    <script language="JavaScript" src="js/menu.js"></script>
+
+    <script language="JavaScript" src="js/menu_items.js"></script>
+
+    <script language="JavaScript" src="js/menu_tpl.js"></script>
+
+    <script language="JavaScript" src="js/ajax.js"></script>
+
+   <script language="javascript">
+
+      function init() {
+      }      
+
+      function showLogin() {
+
+        document.getElementById('loginDiv').style.display = "block";
+
+        document.theForm.userid.focus();
+
+      }
+      function goToWebMail() {
+           window.open("http://eastsidecoc.net/webmail");
+      }
+	  function showBulletin() {
+		window.open("bulletin.pdf");
+	  }
+
+      function makeRequest(url) {
+
+
+
+        var http_request = false;
+
+
+
+        if (window.XMLHttpRequest) { // Mozilla, Safari,...
+
+            http_request = new XMLHttpRequest();
+
+            if (http_request.overrideMimeType) {
+
+                http_request.overrideMimeType('text/xml');
+
+                // See note below about this line
+
+            }
+
+        } else if (window.ActiveXObject) { // IE
+
+            try {
+
+                http_request = new ActiveXObject("Msxml2.XMLHTTP");
+
+            } catch (e) {
+
+                try {
+
+                    http_request = new ActiveXObject("Microsoft.XMLHTTP");
+
+                } catch (e) {}
+
+            }
+
+        }
+
+
+
+        if (!http_request) {
+
+            alert('Giving up :( Cannot create an XMLHTTP instance');
+
+            return false;
+
+        }
+
+        http_request.onreadystatechange = function() { alertContents(http_request); };
+
+        http_request.open('GET', url, true);
+
+        http_request.send(null);
+
+
+
+    }
+
+
+
+    function alertContents(http_request) {
+
+
+
+        if (http_request.readyState == 4) {
+
+            if (http_request.status == 200) {                
+
+                if (http_request.responseText == "1") {
+
+                    document.theForm.action = "MembersArea?userName=" + document.theForm.userid.value;
+
+                    document.theForm.submit();
+
+                }else {
+
+                    alert("Username and/or Password invalid. Please try again.");
+
+                    document.theForm.pwd.focus();                    
+
+                }
+
+            } else {
+
+                alert('There was a problem with the request.');
+
+            }
+
+        }
+
+
+
+    }
+
+      function validateLogin() {
+
+          var url = "LoginAuthentication?username=" + document.theForm.userid.value + "&password=" + document.theForm.pwd.value;                            
+
+          makeRequest(url);
+
+      }
+
+   </script>
+<html>
+<table>
+<tr>
+<td>
+<img src="/images/ChurchBuilding.jpg" width="290" height="120"/>
+</td>
+<td align="left">
+<img src="/images/Eastside_title.gif" width="620" height="60"/>
+<img src="/images/Eastside_titlepics.jpg" width="620" height="60"/>
+</td>
+</tr>
+<tr colspan="2">
+<td  colspan="2" align="center" width="100%" class="Heading1">
+<b>2543 Sevierville Road &nbsp;&nbsp; Maryville, TN &nbsp; 37804</b>
+</td>
+</tr>
+</table>
+
+<table >
+<tr>
+<td valign="top">
+<table align="left" valign="top" background="/images/Eastside_sidemenu.gif" height="535" width="120">
+<tr>
+<td valign="top" >
+<a href="Welcome"><img border="0" src="/images/Eastside_Home_button.jpg"></a><br><br>
+<a href="Elders"><img border="0" src="/images/Eastside_Elders_button.jpg"></a><br><br>
+<a href="Deacons"><img border="0" src="/images/Eastside_Deacons_button.jpg"></a><br><br>
+<a href="Preacher"><img border="0" src="/images/Eastside_Minister_button.jpg"></a><br><br>
+<a href="Links"><img border="0" src="/images/Eastside_Links_button.jpg"></a><br><br>
+<a href="SermonList"><img border="0" src="/images/Eastside_Sermons_button.jpg"></a><br><br>
+<a href="WhatWeBelieve"><img border="0" src="/images/Eastside_AboutUs_button.jpg"></a><br><br>
+</td>
+</tr>
+<tr>
+<td>
+<b>Events Calendar</b><br>
+<a href="http://www.eastsidecoc.net/calendar/index.php"><img border="0" src="/images/clock_alarm.jpg"></a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="top">
+<table>
+<tr>
+<td width="600" align="center">
+<img src="/images/Eastside_horizontal_bar.jpg" width="745" height="12"/>
+</td>
+</tr>
+</td>
+<td width="800">
+<table width="100%" cellspacing="1" cellpadding="5" bordercolor="black" border="1" name="table1" class="NormalText"><tbody><tr><td width="40%"><strong> <a href="http://www.mywebpage2.com/psc/"> Pulaski Street Church of Christ</a></strong></td><td width="60%">Lawrenceburg, TN</td></tr></tbody></table>
+<p class="NormalText"><strong>Resources</strong>
+<br>&nbsp;</p>
+<table width="100%" cellspacing="1" cellpadding="5" bordercolor="black" border="1" class="NormalText"><tbody><tr><td width="40%"> <a href="http://bible.gospelcom.net/bible?"><strong> Bible Gateway</strong></a></td><td width="60%">The Bible in several
+languages and versions. Search for words or specific
+verses.</td></tr><tr><td width="40%"> <a href="http://www.christiancourier.com/"><strong> Christian Courier</strong></a></td><td width="60%">Bible questions and
+answers, articles, studies, and more. Supported by East
+Main Street Church of Christ, Stockton, CA.</td></tr><tr><td width="40%"> <a href="http://www.church-of-christ.org/"><strong> Churches of Christ</strong></a></td><td width="60%">Church-of-Christ.org</td></tr><tr><td width="40%"> <a href="http://www.ccel.org/contrib/exec_outlines/index.html"> <strong>Copeland's Executable Outlines</strong></a></td><td width="60%">Over 1000 sermons
+and Bible studies in HTML and PDF format by Mark A.
+Copeland.</td></tr><tr><td width="40%"><a href="http://www.gospeladvocate.com/"> <strong>Gospel Advocate</strong></a></td><td width="60%">The Gospel Advocate
+Magazine</td></tr><tr><td width="40%"> <a href="http://www.wfcoc.org/gospel_minutes/"><strong> Gospel Minutes</strong></a></td><td width="60%">Volunteer effort by
+members of the West Freeway church of Christ, in Ft.
+Worth, TX.</td></tr><tr><td width="40%"><a href="http://www.searchtv.org/"><strong> Search TV</strong></a></td><td width="60%">In Search of the
+Lord's Way television program.</td></tr><tr><td width="40%"><a href="http://www.thebible.net/"><strong> TheBible.net</strong></a></td><td width="60%">Bible studies,
+reference material, and other articles.</td></tr><tr><td width="40%"><a href="http://www.gospelhour.net/"><strong> International Gospel Hour</strong></a></td><td width="60%">Information on IGH broadcasting along with audio archives</td></tr><tr><td width="40%"><a href="http://www.mountainviewcoc.org/"><strong>Mountain View Church of Christ</strong></a></td><td>Continuing contruction of the Mountain View Church of Christ</td></tr></tbody></table>
+<p class="NormalText"><strong>Missions</strong>
+<br>&nbsp;</p>
+<table width="100%" cellspacing="1" cellpadding="5" bordercolor="black" border="1" class="NormalText"><tbody><tr><td width="40%"> <a href="http://www.forrestpark.org"><strong> Latin American Missions</strong></a></td><td width="60%">Forrest Park Church of Christ Information on the Latin American Missions</td></tr></tbody></table></td>
+</tr>
+</table>
+</html>

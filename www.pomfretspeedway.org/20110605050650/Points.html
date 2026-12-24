@@ -1,0 +1,246 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:spry="http://ns.adobe.com/spry">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Pomfret Speedway: Points</title>
+<style type="text/css">
+<!--
+#apDiv1 {
+	position: relative;
+	width:800px;
+	height:790px;
+	z-index:1;
+	left: 10px;
+	top: 10px;
+	background-color: #000000;
+	margin-left:auto;
+	margin-right:auto;
+}
+#apDiv2 {
+	position:absolute;
+	width:800px;
+	height:125px;
+	z-index:2;
+	background-color: #000000;
+}
+-->
+</style>
+<script src="Scripts/AC_RunActiveContent.js" type="text/javascript"></script>
+<link href="pomfretstyles.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+<!--
+#apDivmenu {
+	position:absolute;
+	width:800px;
+	height:25px;
+	z-index:3;
+	top: 180px;
+	left: 0;
+}
+#apDivEditable {
+	position:absolute;
+	width:800px;
+	height:640px;
+	z-index:4;
+	left: 0px;
+	top: 205px;
+	background-color: #C0C0C0;
+}
+-->
+</style>
+<script src="SpryAssets/xpath.js" type="text/javascript"></script>
+<script src="SpryAssets/SpryData.js" type="text/javascript"></script>
+<script src="SpryAssets/SpryValidationSelect.js" type="text/javascript"></script>
+<script type="text/javascript">
+<!--
+var dsPoints  = new Spry.Data.XMLDataSet("PomfretJava/XmlPointsServlet", "points/racer");
+            var dsClasses = new Spry.Data.XMLDataSet("PomfretJava/XmlPointsServlet", "points/racer/class", { distinctOnLoad: true });
+            
+            var tf="";
+            function DoFilter(callclass)
+            {
+                tf=callclass;
+                FilterData();
+            }
+            
+            function FilterData()
+            {
+                
+                if (!tf==null)
+                    {
+                        // If the text field is empty, remove any filter
+                        // that is set on the data set.
+                        
+                        dsPoints.filter(null);
+                        return;
+                    }
+                    
+                    // Set a filter on the data set that matches any row
+                    // that begins with the string in the text field.
+                    
+                    var regExpStr = tf;
+                    
+                    
+                    regExpStr = "^" + regExpStr;
+                    
+                    var regExp = new RegExp(regExpStr, "i");
+                    
+                    var filterFunc = function(ds, row, rowNumber)
+                    {
+                        var str = row["class"];
+                        if (str && str.search(regExp) != -1)
+                            return row;
+                        return null;
+                    };
+                    
+                    dsPoints.filter(filterFunc);
+                }
+                
+                function StartFilterTimer()
+                {
+                    if (StartFilterTimer.timerID)
+                        clearTimeout(StartFilterTimer.timerID);
+                    StartFilterTimer.timerID = setTimeout(function() { StartFilterTimer.timerID = null; FilterData(); }, 100);
+                }
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+//-->
+</script>
+<link href="SpryAssets/SpryValidationSelect.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+<!--
+#apDivChoices {
+	position:absolute;
+	width:150px;
+	height:640px;
+	z-index:21;
+	left: 0px;
+	top: 116px;
+	background-color: #C0C0C0;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	margin-top:4px;
+}
+#apDivChoices a {
+	color:#990000;
+	text-decoration:none;
+}
+#apDivChoices a:hover {
+	color:#000000;
+	text-decoration:underline;
+}
+#apDivResults {
+	position:absolute;
+	width:600px;
+	height:640px;
+	z-index:20;
+	left: 150px;
+	top: 116px;
+	background-color: #C0C0C0;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+}
+.style1 {
+	font-family: "Gill Sans";
+	font-size: 48px;
+	font-weight: bold;
+	color:#000000;
+}
+.style2 {
+	font-size: 18px;
+	font-weight: bold;
+}
+.style3 {
+	font-size: 10px
+}
+.style5 {font-size: 14px}
+-->
+</style>
+</head>
+<!--<body onload="DoFilter('Junior Champs');">-->
+<body onload="DoFilter('Junior Sportsman 1');">
+<div id="apDiv1">
+  <div id="apDivmenu">
+    <table width="800" id="tablemenu">
+      <tr>
+        <td><a href="index.html">Home</a></td>
+        <td><a href="Classes.html">Classes</a></td>
+        <td><a href="Points.html">Points</a></td>
+        <td><a href="Schedule.html">Schedule</a></td>
+        <td><a href="#" onclick="MM_openBrWindow('http://www.seraphimcreatives.smugmug.com','Photos','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes,width=850,height=800')">Photos</a></td>
+        <td><a href="About.html">About Us</a></td>
+        <td><a href="ContactUs.html">Contact Us</a></td>
+        <td><a href="Classified.html">Classified</a></td>
+      </tr>
+    </table>
+  </div>
+  <div id="apDiv2">
+    <table width="800" cellpadding="2" id="tablesmbanner">
+      <tr>
+        <td align="left" valign="middle"><img src="images/flag.gif" alt="flag" width="179" height="120" /></td>
+        <td valign="middle"><div align="center"><img src="images/pomfretlogo.gif" width="310" height="180" /></div></td>
+        <td align="right" valign="middle"><img src="images/flag.gif" alt="flag" width="179" height="120" /></td>
+      </tr>
+    </table>
+  </div>
+  <div id="apDivEditable"><br />
+    <span class="style2">Point Tally for Racers 
+    </span><br />
+    <blockquote>
+        <span class="style5">Note: Race 11 through 14 are Woodstock Fair Labor Day Races (R11 to R14)</span>
+    </blockquote>
+    <span class="style3">(click on desired class)</span>
+    <div spry:region="dsClasses" id="apDivChoices"> <span style="font-weight:bold">Classes</span><br />
+      <span spry:repeat="dsClasses"><a href="#" onclick="DoFilter('{class}');">{class}</a><br />
+      </span> </div>
+    <div spry:region="dsPoints" id="apDivResults">
+      <table cellpadding="2" id="tablepoints">
+        <tr>
+          <th>Class</th>
+          <th>Name</th>
+          <th>Kart</th>
+          <th>R1</th>
+          <th>R2</th>
+          <th>R3</th>
+          <th>R4</th>
+          <th>R5</th>
+          <th>R6</th>
+          <th>R7</th>
+          <th>R8</th>
+          <th>R9</th>
+          <th>R10</th>
+          <th>R11</th>
+          <th>R12</th>
+          <th>R13</th>
+          <th>R14</th>
+          <th>R15</th>
+          <th>Total</th>
+        </tr>
+        <tr spry:repeat="dsPoints" spry:odd="rowOdd" spry:even="rowEven">
+          <td>{dsPoints::class}</td>
+          <td><div align="left">{name}</div></td>
+          <td><div align="center">{kart}</div></td>
+          <td><div align="center">{R1A}</div></td>
+          <td><div align="center">{R2A}</div></td>
+          <td><div align="center">{R3A}</div></td>
+          <td><div align="center">{R4A}</div></td>
+          <td><div align="center">{R5A}</div></td>
+          <td><div align="center">{R6A}</div></td>
+          <td><div align="center">{R7A}</div></td>
+          <td><div align="center">{R8A}</div></td>
+          <td><div align="center">{R9A}</div></td>
+          <td><div align="center">{R10A}</div></td>
+          <td><div align="center">{R11A}</div></td>
+          <td><div align="center">{R12A}</div></td>
+          <td><div align="center">{R13A}</div></td>
+          <td><div align="center">{R14A}</div></td>
+          <td><div align="center">{R15A}</div></td>
+          <td><div align="right">{total}</div></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>
+</body>
+</html>

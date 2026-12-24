@@ -1,0 +1,548 @@
+﻿/* -------------------------------------------------
+뉴스핌 공통
+Module Made : 2010-07-26
+Last Update: 2010-07-26
+Author:	엄창현
+Version: 1.0
+-------------------------------------------------*/
+@charset "utf-8";
+/* initialize
+-------------------------------------------------*/
+* {margin:0;padding:0;}
+html, body {width:100%;height:100%;}
+html {overflow-y:scroll;}
+body {text-align:center;background:url('../../images/common/bg_top_01.gif') repeat-x scroll 0 0 #FFFFFF;}
+body, input, button {color:##4D4D4D;font-family:Dotum,"돋움",Helvetica,AppleGothic,Sans-serif;font-size:12px;line-height:1.5em;}
+h1, h2, h3, h4, h5, h6 {font-size:12px;text-align:left;}
+img, fieldset, iframe {border:0 none;}
+ul, ol, li {list-style:none outside none;}
+li {list-style:none outside none;}
+em, address {font-style:normal;}
+textarea  {overflow:auto;}
+hr {display:none;}
+a {color:#30323F;text-decoration:none;}
+
+/* common
+-------------------------------------------------*/
+.hidden {position:absolute;top:-10000px;width:0;height:0;line-height:0;overflow:hidden;visibility:hidden;}
+.nl span {position:relative;display:block;overflow:hidden;height:16px;font-size:11px;font-weight:normal;letter-spacing:-1px;z-index:-1;text-align:left;text-indent:-999em}
+/*.more {float:right;display:block;overflow:hidden;margin:8px 2px 0;width:31px;height:5px;background:url('../../images/common/button.gif') no-repeat -8px -368px;}*/
+.more {float:right;display:block;overflow:hidden;margin:8px 2px 0;width:31px;height:5px;background:url('../../images/common/more.png') no-repeat;}
+.poll {float:right;display:block;overflow:hidden;width:85px;height:18px;background:url('../../images/common/button.gif') no-repeat -8px -144px;}
+.nBg{background:none !important}
+.no_quicknews {color:#999999;padding-top:4px;}
+.no_articles {color:#999999;text-align:center;padding:35px 0;}
+.goldclub {float:right;display:block;width:45px;height:16px;background:url('../../images/common/button.gif') no-repeat -8px -4276px;}
+.ranklist {margin:0 8px;}
+.ranklist li {overflow:hidden;padding:0 0 4px 20px;height:17px;background:url('../../images/common/bullet.gif') no-repeat -8px -133px;}
+.ranklist li.no2 {background-position:-8px -163px;}
+.ranklist li.no3 {background-position:-8px -194px;}
+.ranklist li.no4 {background-position:-8px -223px;}
+.ranklist li.no5 {background-position:-8px -254px;}
+.ranklist li.no6 {background-position:-8px -535px;}
+.ranklist li.no7 {background-position:-8px -566px;}
+.ranklist li.no8 {background-position:-8px -598px;}
+.ranklist li.no9 {background-position:-8px -628px;}
+.ranklist li.no10 {background-position:-8px -659px;}
+.ranklist li.no11 {background-position:-8px -690px;}
+.ranklist li.no12 {background-position:-8px -721px;}
+.ranklist li.no13 {background-position:-8px -753px;}
+.ranklist li.no14 {background-position:-8px -783px;}
+.ranklist li.no15 {background-position:-8px -814px;}
+.ranklist li.no16 {background-position:-8px -845px;}
+.ranklist li.no17 {background-position:-8px -876px;}
+.ranklist li.no18 {background-position:-8px -907px;}
+.ranklist li.no19 {background-position:-8px -938px;}
+.ranklist li.no20{background-position:-8px -969px;}
+.ranklist a:hover {text-decoration:underline;}
+.bulletlist {margin:0 12px}
+.bulletlist a:hover {text-decoration:underline;}
+.bulletlist li {overflow:hidden;padding:0 0 4px 10px;height:17px;line-height:20px;}
+.bulletlist li span {display:block;letter-spacing:-1px;}
+.bulletlist .first_photo {overflow:hidden;height:auto;background-image:none;}
+.bulletlist .first_photo a{display:block;height:72px;overflow:hidden;margin-bottom:10px}
+.bulletlist .first_photo a:hover {text-decoration:none;}
+.bulletlist .first_photo a:hover .subject {text-decoration:underline;}
+.bulletlist .first_photo .photo {float:left;height:auto;margin-right:10px;}
+.bulletlist .first_photo .photo img {border:1px solid #CCCCCC;}
+.bulletlist .first_photo .subject {font-weight:bold;line-height:18px;float:none}
+.bulletlist .first_photo .summary {margin-top:3px;line-height:16px;color:#888888;}
+ ul.orange li {background:url('../../images/common/bullet.gif') no-repeat -8px -110px;}
+ ul.darkgray li {background:url('../../images/common/bullet.gif') no-repeat -8px -303px;}
+ ul.lightgray li {background:url('../../images/common/bullet.gif') no-repeat -8px -467px;}
+ ul.skyblue li {background:url('../../images/common/bullet.gif') no-repeat -8px -319px;}
+.subtoplist li {padding:8px 0 0 0;}
+.subtoplist li h4 {overflow:hidden;height:20px;padding-left:10px;letter-spacing:-1px;background:url('../../images/common/bullet.gif') no-repeat -8px -61px;}
+.subtoplist li a {color:#4D4D4D;font-size:16px;font-weight:bold;}
+.subtoplist li a:hover {text-decoration:underline;}
+.subtoplist li a span.date{font-size:11px;font-weight:lighter;vertical-align:middle;display:inline;float:right;}
+.newslist li {padding:4px 0;}
+.newslist li h4 {overflow:hidden;height:20px;padding-left:10px;letter-spacing:-1px;background:url('../../images/common/bullet.gif') no-repeat -8px -61px;}
+.newslist li a {color:#4D4D4D;font-size:14px;font-weight:bold;line-height:}
+.newslist li a:hover {text-decoration:underline;}
+.newslist li a span.date{font-size:11px;font-weight:lighter;vertical-align:middle;display:inline;float:right;}
+.newslist li {padding:4px 0;}
+.newslist li h4 {overflow:hidden;height:20px;padding-left:10px;letter-spacing:-1px;background:url('../../images/common/bullet.gif') no-repeat -8px -61px;}
+.newslist li a {color:#4D4D4D;font-size:14px;font-weight:bold;}
+.newslist li a:hover {text-decoration:underline;}
+.newslist li a span.date{font-size:11px;font-weight:lighter;vertical-align:middle;display:inline;float:right;}
+.imgnewslist li {padding:10px 0;background:url('../../images/common/news_line.gif') 0 100% repeat-x;float:left;width:100%}
+.imgnewslist li.end{background:none}
+.imgnewslist li img{float:left;margin-right:10px}
+.imgnewslist li dl{}
+.imgnewslist li dl dt{float:none;margin-bottom:7px}
+.imgnewslist li dl dt a, .imgnewslist li dl dt a:hover, .imgnewslist li dl dt a:visited{font-size:14px;font-weight:bold}
+.imgnewslist li dl dd{float:none;height:54px;overflow:hidden;}
+.imgnewslist li dl dd a, .imgnewslist li dl dd a:hover, .imgnewslist li dl dd a:visited{color:#4d4d4d;font:12px/16px "돋움";}
+.related_news {margin:2px 0 0 12px;}
+.related_news li {overflow:hidden;height:17px;padding:2px 0 2px 12px;background:url('../../images/common/bullet.gif') no-repeat -6px -80px;}
+.related_news li a {color:#4C4C4C;font-size:12px;font-weight:normal;}
+.related_news li a:hover {text-decoration:underline;}
+#goldclubNews {margin-bottom:10px;padding-bottom:7px;border:3px solid #F3B620;}
+#goldclubNews .title {overflow:hidden;margin:0 0 10px 0;:height:29px;background-color:#F3B620;}
+#goldclubNews h3 {float:left;padding-bottom:12px;width:128px;background:url('/images/common/goldclub_title.gif') no-repeat;}
+#goldclubNews .more {float:right; margin-top:17px;}
+#goldclubNews a {float:left;}
+
+/* layout
+-------------------------------------------------*/
+#wrap {min-width:980px;}
+#header_wrap, #top_news_wrap, #container_wrap, #partly_latestnews_wrap, #footer_wrap, #irheader_wrap {position:relative;margin:0 auto;width:980px;text-align:left;margin-bottom:30px;}
+#notice_wrap {margin-top:15px;width:100%;text-align:center;background:url('../../images/common/bg_bottom.gif') repeat-x scroll;}
+#bottomline_wrap {margin-top:15px;width:100%;height:1px;text-align:center;background:url('../../images/common/bg_bottom.gif') repeat-x scroll;}
+#header_wrap:after,
+#top_news_wrap:after,
+#container_wrap:after,
+#partly_latestnews_wrap:after,
+#notice_wrap:after,
+#bottomline_wrap,
+#footer_wrap:after {content:"";display:block;clear:both;}
+  
+#header_wrap {margin-bottom:0;position:relative;height:137px;background:url('../../images/common/bg_top_02.gif') repeat-x scroll 0 127px;}
+ #logo_area {position:absolute;left:0;top:0;width:224px;z-index:100;}
+ #logo_area h1 {margin:47px 0 0 20px;}
+ #logo_area h1 img{display:block;}
+ #logo_area ul {position:absolute;top:0;}
+ #logo_area li a {display:block;height:16px;padding:3px 0 0;background:url('../../images/common/menu.png') no-repeat;text-align:center;}
+ #logo_area .favorite {width:107px;background-position:-8px -471px;}
+ #topnavi_area {height:23px;text-align:right;}
+ #topnavi_area ul {float:right;}
+ #topnavi_area li {float:left;padding:0 4px 0 6px;background:url('../../images/common/bullet.gif') no-repeat -8px -37px;}
+ #topnavi_area li.first {padding-left:0;background-image:none;}
+ #topnavi_area li a {display:block;height:16px;padding:3px 0 0;background:url('../../images/common/menu.png') no-repeat scroll;text-align:center;}
+ #topnavi_area .login {width:32px;background-position:-8px -557px;}
+ #topnavi_area .logout {width:42px;background-position:-8px -529px;}
+ #topnavi_area .join {width:41px;background-position:-8px -590px;}
+ #topnavi_area .mypage {width:50px;background-position:-8px -622px;}  
+ #topnavi_area .sitemap {width:41px;background-position:-8px -656px;}
+ #topnavi ul {float:right;}
+ #topnavi li {float:left;padding:0 4px 0 6px;background:url('../../images/common/bullet.gif') no-repeat -8px -37px;}
+ #topnavi li.first {padding-left:0;background-image:none;}
+ #topnavi li a {display:block;height:16px;padding:3px 0 0;background:url('../../images/common/menu.png') no-repeat scroll;text-align:center;}
+ #topnavi .login {width:32px;background-position:-8px -557px;}
+ #topnavi .logout {width:42px;background-position:-8px -529px;}
+ #topnavi .join {width:41px;background-position:-8px -590px;}
+ #topnavi .modify {width:41px;background-position:-81px -590px;}
+ #topnavi .mypage {width:50px;background-position:-8px -622px;}  
+ #topnavi .sitemap {width:41px;background-position:-8px -656px;} 
+ #search_area {position:relative;overflow:hidden;margin-left:280px;height:70px;}
+ #search fieldset {margin:25px 0 0 45px;width:347px;}
+ #q {float:left;padding:5px;width:290px;height:16px;font-size:14px;font-weight:bold;line-height:16px;color:#000000;backbround-color:#FFFFFF;border:2px solid #FA9837;}
+ #search_submit {float:right;display:block;width:43px;height:30px;border:0 none;background:url('../../images/common/button.gif') no-repeat -8px -183px;cursor:pointer;}
+ #search_submit span {position:relative;display:block;width:88%;height:80%;font-weight:bold;line-height:24px;color:#3555CE;background-color:#FFFFFF;border:2px solid #FA9837;z-index:-1;}
+ #mainnavi_area {position:relative;overflow:hidden;margin-left:280px;height:44px;}
+ #mainnavi_area li {float:left;padding:0 10px;background:url('../../images/common/bullet_mainnavi_dot.gif') no-repeat 0 6px;}
+ #mainnavi_area li.first {padding-left:0;background-image:none;}
+ #mainnavi_area li.on {border-bottom:7px solid #C76026;}
+ #mainnavi_area li a {display:block;height:18px;padding-bottom:16px;background:url('../../images/common/menu.png') no-repeat;text-align:center;}
+ #mainnavi_area li a:hover {border-bottom:7px solid #C76026;}
+ #mainnavi_area li.on a:hover{border-bottom:none;}
+ /* 2010-09-30 추가 (s) */
+ #mainnavi_area {overflow:visible}
+ #mainnavi_area li .secondMenuList{position:absolute;top:34px;float:left;display:none}
+ #mainnavi_area li .newsMenuList {left:0px}
+ #mainnavi_area li .marketMenuList {left:0px}
+ #mainnavi_area li .bizMenuList {left:0px}
+ #mainnavi_area li .globalMenuList {left:0px}
+ #mainnavi_area li .financeMenuList {left:0px}
+ #mainnavi_area li .realtyMenuList {left:80px}
+ #mainnavi_area li .rightList{right:0}
+ #mainnavi_area li .secondMenuList li{padding:12px 0 0 0;background:none}
+ #mainnavi_area li .secondMenuList li.first{padding-left:0}
+ #mainnavi_area li .secondMenuList li a, #mainnavi_area li .secondMenuList li a:link, #mainnavi_area li .secondMenuList li a:hover, #mainnavi_area li .secondMenuList li a:visited{padding:0 0 0 12px;background:none;color:#ad5120;float:left;;background:url('../../images/common/bullet.gif') -3px -1042px no-repeat;}
+ #mainnavi_area li .secondMenuList li a.on, #mainnavi_area li .secondMenuList li a:hover{font-weight:bold;letter-spacing:-1px;border:0}
+ #mainnavi_area li .secondMenuList li.first a{padding-left:0;background:none}
+ #mainnavi_area li.over .secondMenuList{display:block}
+ /* #mainnavi_area li.on a.nl, #mainnavi_area li.over a.nl{border-bottom:7px solid #C76026;}*/
+ #mainnavi_area li.on .news{background-position:-5px -259px;}
+ #mainnavi_area li.on .market{background-position:-5px -294px;}
+ #mainnavi_area li.on .biz{background-position:-5px -330px;}
+ #mainnavi_area li.on .global{background-position:-5px -366px;}
+ #mainnavi_area li.on .finance{background-position:-5px -404px;}
+ #mainnavi_area li.on .realty{background-position:-5px -442px;}
+ /* 2010-09-30 추가 (e) */
+ #mainnavi_area .news {width:54px;background-position:-6px -14px;}
+ #mainnavi_area .news_on  {width:54px;background-position:-5px -259px;}
+ #mainnavi_area .news:hover {background-position:-5px -259px;}
+ #mainnavi_area .market {width:75px;background-position:-6px -49px;}
+ #mainnavi_area .market_on {width:75px;background-position:-5px -294px;}
+ #mainnavi_area .market:hover {background-position:-5px -294px;}
+ #mainnavi_area .biz {width:30px;background-position:-6px -85px;}
+ #mainnavi_area .biz_on {width:30px;background-position:-5px -330px;}
+ #mainnavi_area .biz:hover {background-position:-5px -330px;}
+ #mainnavi_area .global {width:76px;background-position:-6px -121px;}
+ #mainnavi_area .global_on {width:76px;background-position:-6px -366px;}
+ #mainnavi_area .global:hover {background-position:-6px -366px;}
+ #mainnavi_area .finance {width:38px;background-position:-6px -160px;}
+ #mainnavi_area .finance_on {width:38px;background-position:-5px -404px;}
+ #mainnavi_area .finance:hover {background-position:-5px -404px;}
+ #mainnavi_area .realty {width:56px;background-position:-6px -200px;}
+ #mainnavi_area .realty_on {width:56px;background-position:-5px -442px;}
+ #mainnavi_area .realty:hover {background-position:-5px -442px;}
+ #top_ads_area {position:absolute;overflow:hidden;top:23px;right:0;width:240px;height:90px;}
+  .jcarousel-skin-topads .jcarousel-container-horizontal {margin-top:23px;overflow:hidden;width:240px;height:65px;}
+  .jcarousel-skin-topads .jcarousel-clip-horizontal {width:240px;height:65px;}
+  .jcarousel-skin-topads .jcarousel-item {overflow:hidden;width:240px;height:65px;}
+  .jcarousel-skin-topads .jcarousel-next-horizontal {position:absolute;top:48px;right:18px;width:17px;height:15px;background:url('../../images/common/button.png') no-repeat -7px -83px #FFFFFF;cursor:pointer;}
+  .jcarousel-skin-topads .jcarousel-next-horizontal:hover {background-position: -24px -83px;}
+  .jcarousel-skin-topads .jcarousel-prev-horizontal {position:absolute;top:48px;right:3px;width:17px;height:15px;background:url('../../images/common/button.png') no-repeat -41px -83px #FFFFFF;cursor:pointer;}
+  .jcarousel-skin-topads .jcarousel-prev-horizontal:hover {background-position: -57px -83px;}
+ 
+ #top_news_wrap {margin-bottom:20px;padding-bottom:8px;border-bottom:2px solid #FA9837;}
+  #top_news_area {overflow:hidden;height:53px;background-color:#FFF;}
+  #top_news_area h3 {display:none;}
+  #top_news_area li {float:left;padding:2px 10px;border-right:1px solid #FA9837;}
+  #top_news_area li.end {padding-right:0;border:none;}
+  #top_news .article {display:block;position:relative;clear:both;text-decoration:none;cursor:hand;}
+  #top_news .article:hover span {color:#222222;}
+  #top_news .article .photo {float:left;margin-right:10px;}
+  #top_news .article .photo img {border:1px solid #DCDCDC;}
+  #top_news .article .title {display:block;overflow:hidden;padding-top:0.2em;color:#7A7A7A;letter-spacing:-1px;line-height:15px;width:161px;height:32px}
+   .jcarousel-skin-topnews {margin:10px 0;}
+   .jcarousel-skin-topnews .jcarousel-container-horizontal {margin:10px auto;padding:2px 20px 6px 20px;width:907px;height:35px;}
+   .jcarousel-skin-topnews .jcarousel-clip-horizontal {width:907px;height:35px;}
+   .jcarousel-skin-topnews .jcarousel-item {overflow:hidden;width:206px;height:35px;}
+   .jcarousel-skin-topnews .jcarousel-next-horizontal {position:absolute;top:13px;right:2px;width:8px;height:16px;background:url('../../images/common/button.png') no-repeat -8px -51px;cursor:pointer;}
+   .jcarousel-skin-topnews .jcarousel-next-horizontal:hover {background-position: -16px -51px;}
+   .jcarousel-skin-topnews .jcarousel-prev-horizontal {position: absolute;top:13px;left:2px;width:8px;height:16px;background:url('../../images/common/button.png') no-repeat -8px -19px;;cursor:pointer;}
+   .jcarousel-skin-topnews .jcarousel-prev-horizontal:hover {background-position:-16px -19px;}
+
+#left_wrap {float:left;overflow:hidden;width:230px;}
+ #mostread_area .title {overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #mostread_area h3 {float:left;padding:0 0 6px 3px;width:110px;background:url('../../images/common/title02.png') no-repeat 0 0;}
+ #todaystock_area {margin-top:10px;}
+ #todaystock_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #todaystock_area h3 {float:left;padding:0 0 6px 3px;width:110px;background:url('../../images/common/title02.png') no-repeat 0 -52px;}
+ #left_topcontent_wrap {margin-top:10px;border:1px solid #E2E2E2;background-color:#F9F9FB}
+  #finance_hotcool_area .title {overflow:hidden;margin:10px;border-bottom:1px solid #E2E2E2;height:22px}
+  #finance_hotcool_area h3 {float:left;padding-bottom:6px;width:75px;background:url('../../images/common/title.png') no-repeat -8px -50px;}
+  #realty_invest_area {margin:20px 0 5px 0;}
+  #realty_invest_area .title {overflow:hidden;margin:10px;border-bottom:1px solid #E2E2E2;height:22px}
+  #realty_invest_area h3 {float:left;padding-bottom:6px;width:88px;background:url('../../images/common/title.png') no-repeat -8px -81px;}
+ #pimnpeople_area {margin-top:5px;padding-bottom:5px;border:3px solid #FFE4C6;}
+ #pimnpeople_area .title {overflow:hidden;margin:10px;border-bottom:1px solid #E2E2E2;height:22px}
+ #pimnpeople_area h3 {float:left;padding-bottom:6px;width:72px;background:url('../../images/common/title.png') no-repeat -8px -109px;}
+ #pimtalks_area {margin-top:13px;}
+ #pimtalks_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #pimtalks_area h3 {float:left;padding:0 0 6px 3px;width:110px;background:url('../../images/common/title02.png') no-repeat 0 -83px;}
+ #globalbrief_area {margin-top:10px;}
+ #globalbrief_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #globalbrief_area h3 {float:left;padding:0 0 6px 3px;width:110px;background:url('../../images/common/title02.png') no-repeat 0 -113px;}
+ #ir_area {margin-top:10px;background:url('../../images/common/box_ir.gif') repeat-y scroll -230px 0 transparent;}
+ #ir_area .box_top {display:block;height:5px;background:url('../../images/common/box_ir.gif') no-repeat scroll 0 0 transparent;}
+ #ir_area .box_btm {display:block;height:5px;background:url('../../images/common/box_ir.gif') no-repeat scroll -460px 0 transparent;}
+ #ir_area .title {overflow:hidden;margin:5px 10px 10px 10px;border-bottom:1px solid #E2E2E2;height:22px}
+ #ir_area h3 {float:left;padding-bottom:6px;width:82px;background:url('../../images/common/title.png') no-repeat -8px -470px;}
+ #ir_area ul {margin:0 4px 4px 4px;}
+ #ir_area li {display:inline;margin:0;padding:0;}
+ #poll_area {margin-top:10px;background:url('../../images/common/box_poll.gif') repeat-y scroll -230px 0 transparent;}
+ #poll_area .box_top {display:block;height:8px;background:url('../../images/common/box_poll.gif') no-repeat scroll 0 0 transparent;}
+ #poll_area .box_btm {display:block;height:8px;background:url('../../images/common/box_poll.gif') no-repeat scroll -460px 0 transparent;}
+ #poll_area .title {overflow:hidden;margin:5px 13px 10px 13px;height:22px}
+ #poll_area h3 {float:left;margin-top:2px;padding-bottom:6px;width:82px;background:url('../../images/common/title.png') no-repeat -8px -137px;}
+  #poll {margin:0 15px 10px 15px;}
+  #poll .q {background:url('../../images/common/bg_poll_inner.jpg') repeat-x scroll -200px 0 transparent;}
+  #poll .q .box_top {display:block;height:3px;background:url('../../images/common/box_poll_inner.gif') no-repeat scroll 0 0 transparent;}
+  #poll .q .box_btm {display:block;height:3px;background:url('../../images/common/box_poll_inner.gif') no-repeat scroll -400px 0 transparent;}
+  #poll .q p {overflow:hidden;padding:5px 8px 5px 35px;height:27px;font-weight:bold;letter-spacing:-1px;line-height:16px;border-left:1px solid #E5E5E5;border-right:1px solid #E5E5E5;background:url('../../images/common/bullet_poll.png') no-repeat 8px 7px;}
+  #poll .answer {margin:10px 10px 0 10px;}
+  #poll .answer li {float:left;padding:1px 0;width:90px;}
+ #left_banner01_area {margin-top:10px;}
+ #left_banner01_area p {margin-bottom:5px;}
+ #left_banner02_area {margin-top:10px;}
+ #left_banner03_area {margin-top:3px;}
+ 
+#center_wrap {float:left;overflow:hidden;margin:0 20px;width:480px;}
+ #headline_area {}
+  #headline h2 a {display:block;width:480px;height:30px;}
+  #headline h2 span {font-size:24px;font-weight:bold;letter-spacing:-1px;line-height:24px;color:#164D9F;}
+  #headline .sub_title {margin-bottom:10px;font-size:14px;font-weight:bold;letter-spacing:-1px;}
+  #headline .title a:hover, 
+  #headline .sub_title a:hover {text-decoration:underline;}
+  #headline .photo {float:left;margin-right:10px;}
+  #headline .photo img {border:1px solid #E4E4E6;}
+  #headline .summary {line-height:16px;text-align:justify;}
+  #headline .related_news {margin:10px 0 0;}
+  #headline .related_news a {font-weight:bold;letter-spacing:-1px;color:#666666;}
+  #headline:after {content:"";display:block;clear:both;}
+ #quicknews_area {position:relative;overflow:hidden;margin-top:10px;height:40px;border:1px solid #497DC9;}
+ #quicknews_area h3 {float:left;display:block;margin-right:5px;padding:12px 0;width:50px;height:40px;font-size:11px;text-align:center;color:#FFFFFF;background-color:#497DC9;}
+ #quicknews_area .all_view {position:absolute;display:block;width:41px;height:30px;top:4px;right:2px;background:url('../../images/common/button.gif') no-repeat -8px -4228px;}
+  #quicknews li a {color:#214883;font-weight:bold;}
+  #quicknews li a:hover {text-decoration:underline;}
+   .jcarousel-skin-quicknews .jcarousel-container-vertical {padding-left:55px;width:370px;height:38px;}
+   .jcarousel-skin-quicknews .jcarousel-clip-vertical {width:378px;height:38px;}
+   .jcarousel-skin-quicknews .jcarousel-item {overflow:hidden;padding:1px 18px 1px 0;width:378px;height:18px;}
+ #newslist01_area {margin-top:15px;}
+ #newslist01_area h3 {display:none;}
+ #newslist02_area {margin-top:15px;}
+ #newslist02_area h3 {display:none;}
+ #newslist03_area {margin-top:15px;}
+ #newslist03_area h3 {display:none;}
+ #globalissue_area {margin-top:15px;padding:10px;border:1px solid #E2E2E2;background-color:#F9F9FB;}
+ #globalissue_area .title {overflow:hidden;margin-bottom:10px;border-bottom:1px solid #E2E2E2;height:22px}
+ #globalissue_area h3 {float:left;padding-bottom:6px;width:90px;background:url('../../images/common/title.png') no-repeat -8px -203px;}
+  #globalissue {margin:0;clear:both}
+  #globalissue .photo {float:left;margin-right:15px;padding:0;width:130px;height:85px;background-image:none;border:1px solid #E4E4E4;}
+  #globalissue .text {padding-top:5px;}
+ #center_banner01_area {margin-top:15px;}
+
+#right_wrap {float:right;overflow:hidden;width:230px;}
+ #biz_indicator_area {padding:12px 12px 12px 7px;border:1px solid #E6E6E8;}
+ #biz_indicator_area .title {overflow:hidden;margin:10px;border-bottom:1px solid #E2E2E2;height:22px}
+ #biz_indicator_area h3 {float:left;padding-bottom:6px;width:75px;background:url('../../images/common/title.png') no-repeat -8px -237px;}
+ #biz_indicator_area p {text-align:center;}
+ #right_banner01_area {margin-top:10px;}
+ #hotnews_area {margin-top:10px;}
+ #hotnews_area .title {overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #hotnews_area h3 {float:left;padding:0 0 6px 3px;width:55px;background:url('../../images/common/title.png') no-repeat 0 -266px;}
+ #pimsplan_area {margin-top:10px;}
+ #pimsplan_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #pimsplan_area h3 {float:left;padding:0 0 6px 3px;width:110px;background:url('../../images/common/title02.png') no-repeat 0 -143px;}
+ 
+ #special_area {margin-top:10px;}
+ #special_area .title {overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #special_area h3 {float:left;padding:0 0 6px 3px;width:60px;background:url('../../images/common/title.png') no-repeat 0 -298px;}
+ #photonews_area {margin-top:10px;padding-bottom:10px;border:1px solid #E6E6E8;}
+ #photonews_area:after {content:"";clear:both;display:block;}
+ #photonews_area .title {overflow:hidden;margin:10px 14px;border-bottom:1px solid #E2E2E2;height:22px}
+ #photonews_area h3 {float:left;padding-bottom:6px;width:75px;background:url('../../images/common/title02.png') no-repeat -8px -174px;}
+  #photonews {position:relative;margin:0 14px 3px 14px;}
+  #photonews .bg_title {position:absolute;overflow:hidden;left:0;bottom:0;padding-top:2px;width:200px;height:18px;font-size:11px;text-align:center;color:#FFFFFF;background-color:#000000;filter:alpha(opacity=70);opacity:0.7;z-index:1;}
+  #photo_thumbs {margin:0 14px;}
+  #photo_thumbs li {float:left;overflow:hidden;width:64px;height:46px;margin-right:4px;}
+  #photo_thumbs li.end {margin-right:0;}
+  #photo_thumbs img {border:1px solid #EEEFF0;}
+  #photo_thumbs li.on img,
+  #photo_thumbs a:hover img {border:1px solid #CC0000;}
+  #photo_thumbs:after {content:"";clear:both;display:block;}
+ #component_area {margin-top:10px;}
+ #component_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #component_area h3 {float:left;padding:0 0 6px 3px;width:190px;font-size:14px;letter-spacing:-2px;color:#333;}
+ #japanintervention_area {margin-top:10px;}
+ #japanintervention_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #japanintervention_area h3 {float:left;padding:0 0 6px 3px;width:110px;background:url('../../images/common/title02.png') no-repeat 0 -622px;}
+ #globalexchange_area {margin-top:10px;}
+ #globalexchange_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #globalexchange_area h3 {float:left;padding:0 0 6px 3px;width:150px;background:url('../../images/common/title02.png') no-repeat 0 -683px;}
+ #lggroup_area {margin-top:10px;}
+ #lggroup_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #lggroup_area h3 {float:left;padding:0 0 6px 3px;width:150px;background:url('../../images/common/title02.png') no-repeat 0 -713px;}
+ #hyundaigroup_area {margin-top:10px;}
+ #hyundaigroup_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #hyundaigroup_area h3 {float:left;padding:0 0 6px 3px;width:150px;background:url('../../images/common/title02.png') no-repeat 0 -743px;}
+ #wheresshinhan_area {margin-top:10px;}
+ #wheresshinhan_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #wheresshinhan_area h3 {float:left;padding:0 0 6px 3px;width:110px;background:url('../../images/common/title02.png') no-repeat 0 -652px;}
+ #financeradar_area {margin-top:10px;}
+ #financeradar_area .title{overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #financeradar_area h3 {float:left;padding:0 0 6px 3px;width:110px;background:url('../../images/common/title02.png') no-repeat 0 -203px;}
+ #carworld_area {clear:both;margin-top:15px;}
+ #carworld_area .title {overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #carworld_area h3 {float:left;padding:0 0 6px 3px;width:110px;background:url('../../images/common/title02.png') no-repeat 0 -233px;}
+ #itworld_area {margin-top:10px;}
+ #itworld_area .title {overflow:hidden;margin:0 0 10px 0;border-bottom:2px solid #666666;height:22px}
+ #itworld_area h3 {float:left;padding:0 0 6px 3px;width:70px;background:url('../../images/common/title02.png') no-repeat 0 -534px;}
+ #stock_search_area {margin-top:6px;padding-bottom:12px;border:3px solid #FFE4C6;}
+ #stock_search_area .title {overflow:hidden;margin:10px;border-bottom:1px solid #E2E2E2;height:22px}
+ #stock_search_area h3 {float:left;padding-bottom:6px;width:90px;background:url('../../images/common/title.png') no-repeat -8px -426px;}
+ #stock_search_area p {text-align:center;}
+
+#partly_latestnews_wrap {margin-top:5px;}
+ #partly_news li {float:left;overflow:hidden;padding-right:16px;width:150px;}
+ #partly_news li.end {padding-right:0;}
+ #partly_news li span {display:block;overflow:hidden;padding:2px;letter-spacing:-1px;}
+ #partly_news li a:hover .subject {text-decoration:underline;}
+ #partly_news .subject {height:17px;font-weight:bold;}
+ #partly_news .summary {height:55px;color:#989898;}
+
+#notice_wrap {height:37px}
+ #notice_area {position:relative;overflow:hidden;margin:0 auto;width:980px;text-align:left;height:37px;-padding-top:10px}
+ #notice_area h3 {position:absolute;top:11px;z-index:100;left:0}
+ #notice_area h3 a {display:block;width:40px;height:13px;background:url('../../images/common/menu.png') no-repeat -8px -691px #FFFFFF;}
+  #notice {overflow:hidden;margin:10px 0 0 50px;padding-left:8px;height:16px;background:url('../../images/common/bullet.gif') no-repeat -8px -502px}
+  #notice li {letter-spacing:-1px;}
+  #notice li a:hover {text-decoration:underline;}
+
+#footer_wrap {margin-top:15px;}
+ #copyright_area {position:relative;width:980px}
+  #logo_foot {position:absolute;left:0;top:0;width:180px;z-index:100;}
+  #logo_foot p {margin:35px 0 0 40px;}
+  #policy {margin:15px 0 8px 180px;height:21px;}
+  #policy li {float:left;padding:0 8px;background:url('../../images/common/bullet.gif') no-repeat -8px -482px;;}
+  #policy li.first {padding-left:0;background-image:none;}
+  #policy li a {display:block;overflow:hidden;height:19px;background:url('../../images/common/menu.png') no-repeat;}
+  #policy .intro {width:33px;background-position:-8px -718px;}
+  #policy .partner {width:34px;background-position:-8px -748px;}
+  #policy .private {width:66px;background-position:-8px -778px;}
+  #policy .email {width:75px;background-position:-8px -805px;}
+  #policy .guide {width:33px;background-position:-8px -833px;}
+  #policy .ads {width:33px;background-position:-8px -865px;}
+  #policy .sitemap {width:33px;background-position:-8px -894px;}
+  #policy .rss {width:50px;background-position:-8px -922px;}
+  #policy .family {position:absolute;right:0;padding-left:0;background:none;}
+  #policy .family_open {width:170px;background-position:-8px -1047px;cursor:hand}
+  #policy .family_close {width:170px;background-position:-8px -1022px;cursor:hand}
+  #policy .familysiteWrap{background:url('../../images/common/box_familysite.gif') repeat-y -170px 0;width:170px;}
+  #policy .familysiteWrap .rndBlock{display:block;background:url('../../images/common/box_familysite.gif') no-repeat;height:3px;overflow:hidden}
+  #policy .familysiteWrap .botBlock{background-position:-340px 0}
+  #policy .familysiteWrap li{float:none;padding:5px 8px;background:none}
+  #policy .familysiteWrap li a, #policy .familysiteWrap li a:hover, #policy .familysiteWrap li a:visited{background:none;padding-left:5px;font-size:11px;color:#777;height:15px;letter-spacing:-1px}
+  #policy .familysiteWrap.open{display:block;bottom:18px;display:block;position:absolute}
+  #policy .familysiteWrap.close{display:none}
+  #addr {overflow:hidden;margin-left:180px;width:340px;height:42px;font-size:11px;letter-spacing:-1px;line-height:13px;color:#C7C7C7;background:url('../../images/common/menu.png') no-repeat -8px -951px;}
+  #addr p {position:relative;display:block;z-index:-1;text-indent:-999em;overflow:hidden}
+  
+  #copyright {overflow:hidden;margin:0 0 10px 180px;width:300px;height:25px;font-family:verdana;font-size:11px;letter-spacing:-1px;line-height:13px;color:#C7C7C7;background:url('../../images/common/menu.png') no-repeat -8px -993px;}
+  #copyright p {position:relative;display:block;z-index:-1;text-indent:-999em;overflow:hidden}
+  
+ul.blue li {background:url('../../images/common/bullet.gif') no-repeat -8px -338px;}
+.graynews_area{border:1px solid #e7e7e7;background-color:#fafafa}
+.graynews_area .title{overflow:hidden;background-color:#e7e7e7;border-bottom:1px solid #dedede;height:22px}
+.graynews_area h3{float:left;padding:0 0 6px 0;width:110px;background:url('../../images/common/title.png') no-repeat 0 0}
+.graynews_area .more{margin-right:11px;margin-top:12px}
+.graynews_area .bulletlist{margin:17px 14px 11px 19px}
+.graynews_area .stockmarket h3{background-position:7px -534px;padding:5px 0 6px 0}
+.graynews_area .economy h3{background-position:7px -566px;padding:5px 0 6px 0}
+.graynews_area .company h3{background-position:7px -600px;padding:5px 0 6px 0}
+.graynews_area .financial h3{background-position:7px -634px;padding:5px 0 6px 0}
+.graynews_area .international h3{background-position:7px -672px;padding:5px 0 6px 0}
+.graynews_area .realty h3{background-position:7px -707px;padding:5px 0 6px 0}
+.graynews_area .car h3{background-position:7px -1361px;padding:5px 0 6px 0}
+.graynews_area .mobile h3{background-position:7px -1394px;padding:5px 0 6px 0}
+.graynews_area .issue h3{background-position:7px -1425px;padding:5px 0 6px 0}
+.graynews_area .issue_theme h3{background-position:7px -969px;padding:5px 0 6px 0}
+.graynews_area .companyview h3{background-position:7px -1002px;padding:5px 0 6px 0}
+.graynews_area .stock h3{background-position:7px -1628px;padding:5px 0 6px 0}
+.graynews_area .insurance h3{background-position:7px -1656px;padding:5px 0 6px 0}
+.graynews_area .secfinance h3{background-position:7px -1686px;padding:5px 0 6px 0}
+.graynews_area .finanprod h3{background-position:7px -1715px;padding:5px 0 6px 0}
+.graynews_area .sellnews h3{background-position:7px -1975px;padding:5px 0 6px 0}
+.graynews_area .priceconditions h3{background-position:7px -2004px;padding:5px 0 6px 0}
+.graynews_area .industrytrends h3{background-position:7px -2033px;padding:5px 0 6px 0}
+.graynews_area .stock_company h3{background-position:7px -1514px;padding:5px 0 6px 0}
+.graynews_area .globalnews h3{background-position:7px -1535px;padding:5px 0 6px 0}
+
+.orangenews_area{border:1px solid #fee3c8;margin:10px 0 10px 0;padding:15px 16px;overflow:hidden;background-color:#fff7f0}
+.orangenews_area .title {overflow:hidden;margin:0 0 10px 0;border-bottom:1px solid #faaf5c;height:22px}
+.orangenews_area h3 {float:left;padding:0 0 6px 0;width:110px;background:url('../../images/common/title.png') no-repeat 0 0}
+.orangenews_area .mostread h3{background:url('../../images/common/title02.png') no-repeat -8px -23px;}
+.orangenews_area .hotnews h3{background-position:-7px -825px}
+.orangenews_area .square h3{background-position:-7px -858px}
+.orangenews_area .strategy h3{background-position:-7px -881px}
+.orangenews_area .market_normal {margin-top:15px;}
+.orangenews_area .market_normal h3{background-position:-7px -912px}
+.orangenews_area .wellsmanagement h3{background-position:-7px -1757px}
+.orangenews_area .issueanalysis h3{background-position:-7px -1785px}
+.orangenews_area .investtech h3{background-position:-7px -2126px}
+.orangenews_area .bond h3{background-position:-7px -1566px}
+.orangenews_area .irinterview h3{background-position:-7px -2340px}
+.orangenews_area .quotient h3{background-position:-7px -2372px}
+.orangenews_area .irnews h3{background-position:-7px -2397px}
+.orangenews_area .announcement h3{background-position:-7px -2428px}
+.orangenews_area .ranklist {margin:0 8px 0 2px}
+.orangenews_area .bulletlist {margin:0 12px 0 4px}
+.orangenews_area .existsbottom {margin-bottom:26px}
+.squarenews_area{border:1px solid #e4e4e4;border-top:2px solid #4f80c3;margin-bottom:10px;margin-right:12px;width:345px;float:left}
+.squarenews_area .bulletlist li{height:20px}
+.squarenews_area .tit{height:24px;border-bottom:1px solid #e4e4e4;overflow:hidden;background:url('../../images/common/title.png') 9px -1042px no-repeat;text-indent:-999em}
+.squarenews_area .cont{padding:10px}
+.squarenews_area .cont a, .squarenews_area .cont a:hover, .squarenews_area .cont a:visited{color:#929292;letter-spacing:-1px}
+.squarenews_area .cont span.date{float:right;font:11px "돋움";letter-spacing:0;color:#4d4d4d;display:inline}
+.squarenews_area .cont .thumbnailimg{float:left;width:90px;height:90px;overflow:hidden;margin-right:15px}
+.bluesquare{border-top:2px solid #458dc8}
+.bluesquare .cont a, .bluesquare .cont a:hover, .bluesquare .cont a:visited{color:#014a7f;letter-spacing:-1px}
+.bluesquare .bulletlist li{background:url('../../images/common/bullet.gif') no-repeat -8px -395px}
+.greensquare{border-top:2px solid #7fb239}
+.greensquare .cont a, .greensquare .cont a:hover, .greensquare .cont a:visited{color:#538411;letter-spacing:-1px}
+.greensquare .bulletlist li{background:url('../../images/common/bullet.gif') no-repeat -8px -411px}
+.redsquare{border-top:2px solid #bc5862}
+.redsquare .cont a, .redsquare .cont a:hover, .redsquare .cont a:visited{color:#784049;letter-spacing:-1px}
+.redsquare .bulletlist li{background:url('../../images/common/bullet.gif') no-repeat -8px -430px}
+.aquasquare{border-top:2px solid #6ccbc5}
+.aquasquare .cont a, .aquasquare .cont a:hover, .aquasquare .cont a:visited{color:#52958e;letter-spacing:-1px}
+.aquasquare .bulletlist li{background:url('../../images/common/bullet.gif') no-repeat -8px -447px}
+.squarenews_area .finan{background-position:9px -1232px}
+.squarenews_area .itbt{background-position:9px -1264px}
+.squarenews_area .life{background-position:9px -1296px}
+.squarenews_area .ceo{background-position:9px -1331px}
+.squarenews_area .bond{background-position:9px -1072px}
+.squarenews_area .foreign_exch{background-position:9px -1108px}
+.squarenews_area .fund{background-position:9px -1140px}
+/* newspirmtable */
+.newspirmtable{border-top:1px solid #fa9c42;border-bottom:1px solid #fa9c42;margin-bottom:21px}
+.newspirmtable caption{text-align:left;text-indent:-999em;background:url('../../images/common/title.png') 0 -4522px no-repeat;margin-bottom:7px;height:35px}
+.newspirmtable caption.newsReport{background-position:0 -4560px}
+.newspirmtable caption.premium{background-position:0 -3850px}
+.newspirmtable caption.mytalk{background-position:0 -3883px}
+.newspirmtable caption.mynews{background-position:0 -3913px}
+.newspirmtable caption.stockqna{background-position:0 -10369px}
+.newspirmtable th{border-bottom:1px solid #fa9c42;text-align:center;font-size:12px;font-weight:bold;color:#f89736;background-color:#fff5ec;padding:2px 0}
+.newspirmtable td{font-size:11px;border-bottom:1px solid #ffe0c4;color:#AAAAA;padding:3px 0}
+.newspirmtable thead td{border-bottom:1px solid #fa9c42}
+.newspirmtable .notice td, .newspirmtable .top3 td{font-weight:bold;background-color:#fffaf6}
+.newspirmtable .end td{border-bottom:0}
+.newspirmtable td a, .newspirmtable td a:hover, .newspirmtable td:visited{font-size:11px;color:#aaa;}
+.newspirmtable td.tl{text-align:left;padding-left:15px}
+.newspirmtable td.tc{text-align:center}
+.newspirmtable .contents{padding:20px}
+.mytalk td.group{vertical-align:middle;font-weight:bold;color:#fa9736;padding-left:15px;font-size:12px;letter-spacing:0}
+.mytalk td.cont{padding:10px 0}
+.mytalk td.cont a, .mytalk td.cont a:hover, .mytalk td.cont a:visited{font-weight:bold;color:#959595;display:block;font-size:12px;letter-spacing:0}
+.newspimselect_area{position:absolute;right:0;top:51px;color:#959595;font-size:11px}
+.newspimselect_area a, .newspimselect_area a:hover, .newspimselect_area a:visited{color:#959595;font-size:11px}
+.newspimselect_area select{border:1px solid #fa9c42;color:#959595;font-size:11px}
+.writeForm {border:1px solid #fa9c42;margin-bottom:5px}
+.writeForm th{border:0}
+.writeForm td{border:0}
+.table_btn_area{text-align:right;margin-bottom:-15px;}
+.write_btn_area{text-align:center}
+.btnType{height:23px;background:url('../../images/common/button.gif') no-repeat;padding:0;border:0;margin:0;vertical-align:middle}
+.btnWrite{text-align:left;text-indent:-999em;display:inline-block;;height:15px;width:40px;background-position:-8px -2178px;}
+.btnPrevView{text-align:left;text-indent:-999em;display:inline-block;;height:15px;width:40px;background-position:-8px -1931px;overflow:hidden}
+.btnNextView{text-align:left;text-indent:-999em;display:inline-block;;height:15px;width:40px;background-position:-8px -1956px;overflow:hidden}
+.btnList{text-align:left;text-indent:-999em;display:inline-block;;height:15px;width:40px;background-position:-8px -1980px;overflow:hidden}
+.btnModify{text-align:left;text-indent:-999em;display:inline-block;;height:15px;width:40px;background-position:-8px -2207px;}
+.btnDelete{text-align:left;text-indent:-999em;display:inline-block;;height:15px;width:40px;background-position:-8px -2237px;}
+.btnConfirm{text-align:left;text-indent:-999em;display:inline-block;;height:15px;width:40px;background-position:-8px -2269px}
+.btnSubmit{text-align:left;text-indent:-999em;display:inline-block;;height:20px;width:45px;background-position:-8px -2343px}
+.btnRenewal{text-align:left;text-indent:-999em;display:inline-block;;height:16px;width:30px;background-position:-8px -1847px;cursor:pointer}
+/* logo btn */
+.btnLogo{display:block;float:left;background:url('../../images/common/title.png') no-repeat;text-align:left;text-indent:-999em;overflow:hidden}
+.btnNewspimHome{background:url('../../images/common/logo_s.jpg') no-repeat;width:135px;height:80px}
+.btnNewspimJoin{width:77px;height:20px;background-position:0 -2902px;margin-top:48px}
+.btnNewspimJoin_en{width:236px;height:22px;background-position:-8px -5547px;margin-top:48px}
+.btnNewspimCompany{width:77px;height:20px;background-position:0 -9517px;margin-top:48px}
+.btnNewspimPartner{width:77px;height:20px;background-position:0 -10132px;margin-top:48px}
+.btnNewspimRequestAds{width:77px;height:20px;background-position:0 -10176px;margin-top:48px}
+.btnNewspimSitemap{width:77px;height:20px;background-position:0 -10220px;margin-top:48px}
+#newspimlist_wrap {clear:both;margin-top:10px;}
+#newspimlist_wrap .title {overflow:hidden;height:26px}
+.newspim h3 {float:left;padding:3px 0 7px 0;width:110px;background:url('../../images/common/title.png') no-repeat 0 -756px}
+.newspim {background-color:#fff7f0;border:1px solid #fee3c8}
+.newspim .more{margin-right:8px}
+.newspimlist{background:url('../../images/common/news_line.gif') 0 100% no-repeat;padding:13px 0 8px 0;margin:0 9px 0 13px}
+.newspimlist.end{background:none}
+.newspimlist li{padding:3px 0 3px 10px;background:url("../../images/common/bullet.gif") -8px -59px no-repeat;height:18px;overflow:hidden;line-height:20px;}
+.newspimlist li a, .newspimlist li a:hover, .newspimlist li a:visited{font-size:12px;color:#4e4e4e}
+.newspimlist li .date{float:right}

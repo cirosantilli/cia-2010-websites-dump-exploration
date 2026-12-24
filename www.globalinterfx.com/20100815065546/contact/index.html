@@ -1,0 +1,331 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/main.dwt.cfm" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Forex trading - Online currency trading with Global Inter FX</title>
+<!-- InstanceEndEditable -->
+<META NAME="GENERATOR" CONTENT="">
+<meta name="keywords" content="forex, currency trading, FX, trading software, forex broker, foreign exchange trading, real time trading">
+<meta name="description" content="GlobalInterFX.com online currency trading on live foreign exchange prices.">
+<META NAME="ROBOTS" CONTENT="INDEX,FOLLOW">
+<link href="../css/common.css" rel="stylesheet" type="text/css" />
+<script type="text/JavaScript" src="../javascript/rounded_corners_lite.inc.js"></script>
+<script type="text/javascript" src="../javascript/worldclock.js"></script>
+
+<!-- InstanceBeginEditable name="head" -->
+<link href="../css/home.css" rel="stylesheet" type="text/css" media="all" />
+<script src="../javascript/jquery.js" type="text/javascript"></script>
+<script src="../javascript/jquery-maskedinput-1-1-2.js" type="text/javascript"></script>
+<script src="../javascript/casechange.js" type="text/javascript"></script>
+<script src="../SpryAssets/SpryValidationTextField.js" type="text/javascript"></script>
+<script src="../SpryAssets/SpryValidationTextarea.js" type="text/javascript"></script>
+<script src="../SpryAssets/SpryValidationConfirm.js" type="text/javascript"></script>
+<script src="../SpryAssets/SpryValidationPassword.js" type="text/javascript"></script>
+<script type="text/javascript" src="../javascript/prototype.js"></script>
+<script type="text/javascript" src="../javascript/effects.js"></script>
+<script type="text/javascript" src="../javascript/lightwindow.js"></script>
+<link href="../css/lightwindow.css" rel="stylesheet" type="text/css" media="all" />
+<link href="../SpryAssets/SpryValidationConfirm.css" rel="stylesheet" type="text/css" />
+<link href="../SpryAssets/SpryValidationPassword.css" rel="stylesheet" type="text/css" />
+<link href="../SpryAssets/SpryValidationTextField.css" rel="stylesheet" type="text/css" />
+<link href="../SpryAssets/SpryValidationTextarea.css" rel="stylesheet" type="text/css" />
+<link href="../css/form.css" rel="stylesheet" type="text/css" />
+
+<script type="text/JavaScript">
+  window.onload = function()
+  {
+      /*
+      The new 'validTags' setting is optional and allows
+      you to specify other HTML elements that curvyCorners
+      can attempt to round.
+      The value is comma separated list of html elements
+      in lowercase.
+      validTags: ["div", "form"]
+      The above example would enable curvyCorners on FORM elements.
+      */
+      settings = {
+          tl: { radius: 6 },
+          tr: { radius: 6 },
+          bl: { radius: 6 },
+          br: { radius: 6 },
+          antiAlias: true,
+          autoPad: true,
+          validTags: ["div"]
+      }
+      /*
+      Usage:
+      newCornersObj = new curvyCorners(settingsObj, "classNameStr");
+      newCornersObj = new curvyCorners(settingsObj, divObj1, divObj2, divObj3, . . . );
+      */
+	  var myBoxgrey = new curvyCorners(settings, "boxGreyBGborder");
+      myBoxgrey.applyCornersToAll();
+	  var myBoxGold = new curvyCorners(settings, "bggold");
+      myBoxGold.applyCornersToAll();
+	  // Spry validations
+		var sprytextfield1 = new Spry.Widget.ValidationTextField("sprytextfield1", "none", {validateOn:["blur"]});
+		var sprytextfield2 = new Spry.Widget.ValidationTextField("sprytextfield2", "none", {validateOn:["blur"]});
+		var sprytextfield3 = new Spry.Widget.ValidationTextField("sprytextfield3", "email", {validateOn:["blur"]});
+		var sprytextfield5 = new Spry.Widget.ValidationTextField("sprytextfield5", "none", {validateOn:["blur"]});
+		var sprytextfield4 = new Spry.Widget.ValidationTextField("sprytextfield4", "none", {validateOn:["blur"]});
+		var sprytextarea1 = new Spry.Widget.ValidationTextarea("sprytextarea1", {validateOn:["blur"]});
+		var sprytextfield9 = new Spry.Widget.ValidationTextField("sprysecuritycode");
+		var spryconf2 = new Spry.Widget.ValidationConfirm("spryconfirm2", "sprysecuritycode", {validateOn: ['blur']});
+	  // world clock
+	  UpdateClocks();
+	  
+  }
+</script>
+<!-- InstanceEndEditable -->
+</head>
+<body>
+<div id="headWrap">
+  <div id="toprouned"><img src="../images/toprounded.jpg" width="966" height="15" /></div>
+  <div id="banner">
+    <div id="logo"><img src="../images/logo_sm.jpg" alt="Global Inter FX" width="243" height="88" border="0" longdesc="http://www.globalinterfx.com" /></div>
+    <div id="clock">
+      <table align="center" border="0" cellspacing="0" width="100%">
+        <tr>
+          <td ID="Clock0" width="26%" ><div align="center"></div></td>
+          <td ID="Clock1" width="25%" ><div align="center"></div></td>
+          <td ID="Clock2" width="26%" ><div align="center"></div></td>
+          <td ID="Clock3" width="23%" ><div align="center"></div></td>
+        </tr>
+        <tr>
+          <td ID="Clock4" width="26%" ></td>
+          <td ID="Clock5" width="25%" ></td>
+          <td ID="Clock6" width="26%" ></td>
+          <td ID="Clock7" width="23%" ></td>
+        </tr>
+      </table>
+    </div>
+    <div id="ticker2">
+    <APPLET NAME="Ticker2" CODE="Ticker.class" ARCHIVE="Ticker.jar" CODEBASE="http://java.barchart.com/ticker" HEIGHT="40" WIDTH="100%">
+      <PARAM NAME="panels"    VALUE="2">
+      <PARAM NAME="1:symbols"   VALUE="'Indices,$NASX:Nasdaq,$NYS:NYSE,$IUX:Russell,$CRB:CRB,V1Y0:30 YR T-BOND YIELD,V2Y0:10 YR T-NOTE YIELD,V3Y0:5 YR T-NOTE YIELD Cash,CLG7:Crude,V4Y0:2 YR T-NOTE YIELD$VLA:Value Line">
+      <PARAM NAME="1:scroll"    VALUE="-1, 25">
+      <PARAM NAME="1:bgcolor"   VALUE="#B7B7B7">
+      <PARAM NAME="1:fgcolor"   VALUE="#333333">
+      <PARAM NAME="1:pscolor"   VALUE="#00CC00">
+      <PARAM NAME="1:ngcolor"   VALUE="#FF3333">
+      <PARAM NAME="1:hilight"   VALUE="#FFFF00">
+      <PARAM NAME="1:font"      VALUE="Arial, bold, 12">
+      <PARAM NAME="2:symbols"   VALUE="'Stocks,MSFT:Microsoft,IBM,QQQQ,viy00,SIEB:Siebert,AAPL:Apple Computer,EBAY,YHOO:Yahoo!,GE:General Electric Co,XOM:Exxon Mobil Corp.,C:Citigroup Inc.,PG:Procter & Gamble Co.,BAC:Bank of America Corp.,JNJ:Johnson & Johnson,PFE:Pfizer Inc.,MO:Altria Group Inc.,AIG:American International Group Inc.,JPM:JPMorgan Chase & Co., CVX:Chevron Corp.,WMT:Wal-Mart Stores Inc.,WFC:Wells Fargo & Co.,PEP:PepsiCo Inc.,T:AT&T Inc.,KO:Coca-Cola Co.,HD:Home Depot Inc.,UNH:UnitedHealth Group Inc.,VZ:Verizon Communications Inc.,WB:Wachovia Corp.,HPQ:Hewlett-Packard Co.,TWX:Time Warner Inc.,COP:ConocoPhillips,MRK:Merck & Co. Inc.,MDT:Medtronic Inc.,S:Sprint Nextel Corp.,ABT:Abbott Laboratories,WYE:Wyeth,SLB:Schlumberger Ltd.,TYC:Tyco International Ltd.,AXP:American Express Co.,MS:Morgan Stanley,MER:Merrill Lynch & Co. Inc.,MOT:Motorola Inc.,USB:U.S. Bancorp,LLY:Eli Lilly & Co.,MMM:3M Co.,TXN:Texas Instruments Inc.,UTX:United Technologies Corp.,BA:Boeing Co.,BLS:BellSouth Corp.,GS:Goldman Sachs Group Inc.,LOW:Lowe's Cos.,DIS:Walt Disney Co.,UPS:United Parcel Service Inc. Cl B,WLP:WellPoint Inc.,VIA.B:Viacom Inc. Cl B,WAG:Walgreen Co.,FNM:Fannie Mae,FRE:Freddie Mac,BMY:Bristol-Myers Squibb Co.,DNA:Genentech Inc.,TGT:Target Corp.,WM:Washington Mutual Inc.,MCD:McDonald's Corp.,DD:E.I. DuPont de Nemours & Co.,DOW:Dow Chemical Co.,PRU:Prudential Financial Inc.,CAT:Caterpillar Inc.,ALL:Allstate Corp.,EXC:Exelon Corp.,LEH:Lehman Brothers Holdings Inc.,BUD:Anheuser-Busch Cos. Inc.,OXY:Occidental Petroleum Corp.,HAL:Halliburton Co.,BR:Burlington Resources Inc.,EMC:EMC Corp.,FDC:First Data Corp.,VLO:Valero Energy Corp.,STA:St. Paul Travelers Cos. Inc.,EMR:Emerson Electric Co.,SGP:Schering-Plough Corp.,NWSA:News Corp. Cl A,KRB:MBNA Corp.,GLW:Corning Inc.,FDX:FedEx Corp.,CAH:Cardinal Health Inc.,HON:Honeywell International Inc.,DVN:Devon Energy Corp.,CL:Colgate-Palmolive Co.,KMB:Kimberly-Clark Corp.,AET:Aetna Inc.,ADP:Automatic Data Processing Inc.,STI:SunTrust Banks Inc.,SO:Southern Co.,HIG:Hartford Financial Services Group Inc.,AA:Alcoa Inc.,BK:Bank of New York Co.,DUK:Duke Energy Corp.,BBT:BB&T Corp.,TXU:TXU Corp.,CCL:Carnival Corp.,ITW:Illinois Tool Works Inc.,LMT:Lockheed Martin Corp.,MET:MetLife Inc.,NCC:National City Corp.,BSX:Boston Scientific Corp.,ACL:Alcon Inc.">
+      <PARAM NAME="2:scroll"    VALUE="-1, 20">
+      <PARAM NAME="2:bgcolor"   VALUE="#E4E4E4">
+      <PARAM NAME="2:fgcolor"   VALUE="#000000">
+      <PARAM NAME="2:pscolor"   VALUE="#00AA00">
+      <PARAM NAME="2:ngcolor"   VALUE="#AA0000">
+      <PARAM NAME="2:hilight"   VALUE="#0000FF">
+      <PARAM NAME="2:font"      VALUE="Arial, 12">
+    </APPLET>
+    </div>
+  </div>
+  
+</div>
+<div id="Naviwrap">
+<!-- InstanceBeginEditable name="navigation" -->
+  <div id="navi">
+    <ul>
+      <li><a href="../index.cfm" title="Home"><span>Home</span></a></li>
+      <li><a href="../News/" title="News" class="select"><span >News</span></a></li>
+      <li><a href="../calendar/" title="Economic Calendar" class="selected"><span>Economic Calendar</span></a></li>
+      <li><a href="../ForexEdu/" title="Forex Education"><span>Forex Education</span></a></li>
+      
+        <li><a href="../demo/" title="Free Demo Account"><span>Free Demo Account</span></a></li>
+      
+      <li><a href="../demo/liveaccount.cfm" title="Live Account"><span>Live Account</span></a></li>
+      <li><a href="../demo/tutorial.cfm" title="Platform Tutorials"><span>Platform Tutorials</span></a></li>
+      
+      <li><a href="../forexforums/globalinterfxforums.cfm" title="Forums"><span>Forums</span></a></li>
+      <li><a href="index.cfm" title="Contact Us" class="current"><span>Contact Us</span></a></li>
+    </ul>
+  </div>
+  <!-- InstanceEndEditable -->
+</div>
+<div id="mainwrap">
+  
+  <!-- InstanceBeginEditable name="Main" -->
+  <div id="left">
+    <div id="bid_ask" class="bggold">
+      <h3 class="headh2">Live Bid &amp; Ask</h3>
+      <iframe src="http://webcharts.fxserver.com//pairs/activePairs.php?profile=CMSForexWebQuotes1-A" frameborder="0" width="189" height="345" scrolling="no"></iframe>
+    </div>
+    
+    <p>&nbsp;</p>
+    <div id="sxfx" class="boxGreyBGborder">
+      <h3 class="headh2">SXFX  Index</h3>
+      
+      <iframe border=0 marginWidth=0 marginHeight=0 frameBorder=0 scrolling=no  width='192.50000000000003px' height='231px' src='http://freeserv.dukascopy.com/sentiment/?p=0&w=175&c=2'></iframe>
+    </div>
+    <p>&nbsp;</p>
+  </div>
+  <div id="middle">
+    <div class="boxGreyBGborder">
+      
+        <h3 class="headh2">Contact Us</h3>
+        <p>&nbsp;</p>
+        <p class="rssheadersml">Global Inter FX</p>
+        <p><strong>7755 Center Avenue - 11th Floor</strong></p>
+        <p><strong>Huntington Beach, CA 92647</strong></p>
+        <p class="rssheadersml">&nbsp;</p>
+        <p class="rssheadersml">Phone</p>
+        <p><strong>Toll Free US: 888  - GIF - 2008 (888- 443- 2008)</strong></p>
+        <p><strong>International: + 1 - 714 - 372 - 2231</strong></p>
+        <p><strong>Fax US: 866 - 604 - 2003</strong></p>
+        <p><strong>Fax International: + 1 - 714 - 373 - 5907</strong></p>
+        <p>&nbsp;</p>
+        <p>&nbsp;</p>
+        <script type="text/javascript">
+			jQuery(function($){
+			   //$("#date").mask("99/99/9999");
+			   $("#phone").mask("(999) 999-9999");
+			   //$("#mobile").mask("(999) 999-9999");
+			   //$("#fax").mask("(999) 999-9999");
+			   //$("#tin").mask("99-9999999");
+			   //$("#ssn").mask("999-99-9999");
+			});
+        </script>
+        <form action="/contact/Index.cfm" method="post" name="contact" class="contactform" id="contact">
+          <fieldset>
+          <legend>Contact Information</legend>
+          <p>&nbsp;</p>
+          <p>
+            <label for="title">Title</label>
+            <select name="title" id="title">
+              <option value="Mr." selected="selected">Mr.</option>
+              <option value="Mr.">Mrs.</option>
+              <option value="Miss.">Miss</option>
+            </select>
+          </p>
+          <p><span id="sprytextfield1">
+            <label for="firstname">First Name *</label>
+            <input type="text" name="firstname" id="firstname" onChange="changeCase(this.form.firstname)" />
+            <span class="textfieldRequiredMsg">First Name is required.</span></span></p>
+          <p><span id="sprytextfield2">
+            <label for="lastname">Last Name *</label>
+            <input type="text" name="lastname" id="lastname" onChange="changeCase(this.form.lastname)" />
+            <span class="textfieldRequiredMsg">Last Name is required.</span></span></p>
+          <p>
+            <label for="company">Company</label>
+            <input type="text" name="company" id="company" onChange="changeCase(this.form.company)" />
+          </p>
+          <p><span id="sprytextfield5">
+            <label for="phone">Phone Number *</label>
+            <input type="text" name="phone" id="phone" onChange="changeCase(this.form.phone)" />
+            <span class="textfieldRequiredMsg">Phone Number is required.</span></span></p>
+          <p><span id="sprytextfield3">
+            <label for="email">Email Address *</label>
+            <input type="text" name="email" id="email" />
+            <span class="textfieldRequiredMsg">Email is required.</span><span class="textfieldInvalidFormatMsg">Invalid Email Address.</span></span></p>
+          <p><span id="sprytextfield4">
+            <label for="subject">Subject *</label>
+            <input type="text" name="subject" id="subject" onChange="changeCase(this.form.subject)" />
+            <span class="textfieldRequiredMsg">Subject is required.</span></span></p>
+          <p><span id="sprytextarea1">
+            <label for="comments">Comments *</label>
+            <span class="textareaRequiredMsg">Comments is required.</span><br />
+            <textarea name="comments" id="comments" cols="45" rows="5"></textarea>
+            </span></p>
+          <p><span id="sprysecuritycode">
+            <label for="securitycode">Security Code</label>
+            <input type="hidden" name="securitycode" id="securitycode" value="nrth" />
+            <img src="/CFFileServlet/_cf_captcha/_captcha_img-7214440672118066270.png" alt="" height="35" width="120" />
+
+            <span class="textfieldRequiredMsg">A value is required.</span></span></p>
+          <p><span id="spryconfirm2">
+            <label for="confirm2">Enter Security Code *</label>
+            <input type="text" name="confirm2" id="confirm2" />
+            <span class="confirmRequiredMsg">A value is required.</span> <span class="confirmInvalidMsg">The values don't match</span> </span> </p>
+          <p align="center">
+            <input type="hidden" name="datetimesubmit" id="datetimesubmit" value="{ts '2010-08-14 23:55:45'}" />
+            <input type="submit" name="submit" id="submit" value="Submit" />
+          </p>
+          </fieldset>
+        </form>
+      
+    </div>
+  </div>
+  <div id="right">
+    <div id="latestnews" class="bggold">
+      <h3 class="headh2">Weekly News</h3>
+      
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/5NfEYYxiPvg/"  class="lightwindow page-options">Dollar Index Surges, Reversing Downtrend</a></span><br />
+          <span class="rssdate">Sat, 14 Aug 2010 07:25:16 GMT</span></p>
+        <p class="rsscontent">The dollar rose against most of its rivals on Friday. US July retail sales increased in line with forecast; July inflation was tame; and August consumer sentiment rebounded from an 8-month low. The S&amp;P 500 declined 4.36 to 1,079.25, pressured by disappointing sales reports from US retailers in July. The<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/5NfEYYxiPvg" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/kDj42_YtMm8/"  class="lightwindow page-options">The USD Bounces Back on Global Weakness, Positioning</a></span><br />
+          <span class="rssdate">Fri, 13 Aug 2010 20:36:27 GMT</span></p>
+        <p class="rsscontent">Just a week after making new lows for the current decline, the USD has rebounded sharply against all other major currencies, though less so against the JPY. For the last several weeks, we had been suggesting that an eventual turn for the worse in economic data outside of the US<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/kDj42_YtMm8" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/YXnX11hV0oU/"  class="lightwindow page-options">Weekly Economic and Financial Commentary</a></span><br />
+          <span class="rssdate">Fri, 13 Aug 2010 19:20:12 GMT</span></p>
+        <p class="rsscontent">Economic data released this week came in slightly below expectations, but remain consistent with our forecast of slow economic growth with a low probability of a double-dip recession. Second-quarter real GDP figures, however, may be revised lower based on international trade and wholesale inventory data.<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/YXnX11hV0oU" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/Ge-GTgt2n-Y/"  class="lightwindow page-options">The Weekly Bottom Line</a></span><br />
+          <span class="rssdate">Fri, 13 Aug 2010 19:07:33 GMT</span></p>
+        <p class="rsscontent">It was another volatile week for financial markets as a dovish sounding Fed came up against disappointing economic indicators that, once again, raised fears about the sustainability of the U.S. economic recovery. By the time of writing, equity markets were down over 3.0% from their previous week's close and the<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/Ge-GTgt2n-Y" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/6GyAiW6K2ZQ/"  class="lightwindow page-options">The Week in Review</a></span><br />
+          <span class="rssdate">Fri, 13 Aug 2010 17:50:04 GMT</span></p>
+        <p class="rsscontent">Two stories rippled through the currency markets this weekshocking the euro into a four percent decline versus the US dollar and a threepercent drop against the yen. On Tuesdaythe FOMC statement offered a view of diminishing American economic growth,underlined by its decision to reinvest the proceeds of maturing Treasuries backinto<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/6GyAiW6K2ZQ" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/JASK_kTgWG4/"  class="lightwindow page-options">Growth Fears Weigh on Euro</a></span><br />
+          <span class="rssdate">Fri, 13 Aug 2010 16:28:27 GMT</span></p>
+        <p class="rsscontent">Currency markets can be moody. Immediately after the release of the weak US labour market report last Friday, EUR-USD rose by 1.5 cents to over 1.33. But after the Open Market Committee decided that, given the disappointing economic recovery, the proceeds from maturing agency bonds and mortgage-backed securities held by<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/JASK_kTgWG4" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/Iihgku_8ov0/"  class="lightwindow page-options">Italy Scotches Glowing Eurozone Growth Report</a></span><br />
+          <span class="rssdate">Fri, 13 Aug 2010 16:21:35 GMT</span></p>
+        <p class="rsscontent">Pressure on the single European currency returned following a poorly attended auction of Italian government bonds. The news followed a well received and glowing report of robust Eurozone growth in the second quarter, but the gloss was lost and upwards pressure returned to core German debt prices. North American bond<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/Iihgku_8ov0" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/5xBPIWOltC0/"  class="lightwindow page-options">Weekly Market Commentary</a></span><br />
+          <span class="rssdate">Fri, 13 Aug 2010 16:18:20 GMT</span></p>
+        <p class="rsscontent">Stock markets will probably be subject to increasingly violent intra-day swings as fund managers are forced to reposition themselves. Quality bonds will increasingly trade like safe-haven rather than wise investments, rumours that 'bad bank' loans will have to be carried as sovereign debt hurting some more than others. FX markets<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/5xBPIWOltC0" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/QTTysRJaVHs/"  class="lightwindow page-options">US Retail Sales Not Helping the Bulls</a></span><br />
+          <span class="rssdate">Fri, 13 Aug 2010 14:25:11 GMT</span></p>
+        <p class="rsscontent">US Inflation data was almost perfectly in line, so no surprises there, but the Retail Sales data was very weak if we look at the ex Auto and Gas number, which was actually a negative -0.1% MoM despite the positive headline and less Autos data, suggesting that all of the<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/QTTysRJaVHs" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+      
+        <p><span class="rssheadersml"><a href="http://feeds.actionforex.com/~r/FundamentalAnalysis/~3/g-mvCP4E2FE/"  class="lightwindow page-options">Weekly Focus: Fear of a Slump</a></span><br />
+          <span class="rssdate">Fri, 13 Aug 2010 14:02:42 GMT</span></p>
+        <p class="rsscontent">Next week's US data release calendar is quite full. The Fed's July Senior Loan Officer survey to be released on Monday should shed some light on developments in credit conditions but also give an indication of the demand for loans. Local business surveys from Philadelphia and New York are expected<img src="http://feeds.feedburner.com/~r/FundamentalAnalysis/~4/g-mvCP4E2FE" height="1" width="1"/></p>
+        <p class="Pline">&nbsp;</p>
+        
+       </div>
+  </div>
+  <div class="ClearRegion"></div>
+  
+  <!-- InstanceEndEditable --></div>
+<div id="footerwrap">
+  <div id="fwrap">
+    <div id="copyright">
+    <p>Copyright &copy; 2010 all right reserved - GlobalInterFX.com</p>
+    </div>
+    <div id="credit">
+      <p><a href="../">Home</a> |<a href="../News/"> News</a> | <a href="../calendar/">Economic Calendar</a> | <a href="../ForexEdu/">Forex Education</a> | <a href="../demo/">Free Demo Account</a> | <a href="../demo/liveaccount.cfm">Live Account</a> | <a href="../demo/tutorial.cfm">Flatform Tutorials</a> | <a href="../forexforums/globalinterfxforums.cfm">Forums</a> | <a href="../contact/">Contact Us</a></p>
+      <p><a target="_blank" href="http://www.dukascopy.com/ad.php?ap=free1&tp=/"><img src="http://freeserv.dukascopy.com/advert/adControl.php" border="0" align="left"></a>Dukascopy: Swiss interbank <a href="http://www.dukascopy.com" target="_blank">forex</a> <a target="_blank" href="http://www.dukascopy.com/swiss/english/forex/trading/">broker</a> provides best spreads, marketplace and highest liquidity for on-line <a target="_blank" href="http://www.dukascopy.com/swiss/english/forex/trading/">forex</a> trading</p>
+    </div>
+  </div>
+</div>
+</body>
+<!-- InstanceEnd --></html>

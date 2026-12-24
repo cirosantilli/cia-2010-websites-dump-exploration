@@ -1,0 +1,933 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Yetisworld - </title>
+<link rel="shortcut icon" href="http://www.yetisworld.com/favicon.ico" />
+<link rel="alternate" type="application/rss+xml" title="Yetisworld - Recently added Videos" href="http://www.yetisworld.com/feed/rss/videos/recent/all/all/all/day/?lang=en" />
+<link rel="alternate" type="application/rss+xml" title="Yetisworld - Recently featured Videos" href="http://www.yetisworld.com/feed/rss/videos/featured/all/all/all/day/?lang=en" />
+<link rel="alternate" type="application/rss+xml" title="Yetisworld - Recently added Galleries" href="http://www.yetisworld.com/feed/rss/galleries/recent/all/all/all/day/?lang=en" />
+<link rel="alternate" type="application/rss+xml" title="Yetisworld - Recently featured Galleries" href="http://www.yetisworld.com/feed/rss/galleries/featured/all/all/all/day/?lang=en" />
+
+<script type="text/javascript" src="http://www.yetisworld.com/stp/js/jquery/jquery.js"></script>
+<script type="text/javascript" src="http://www.yetisworld.com/stp/js/functions.js"></script>
+<script type="text/javascript" src="http://www.yetisworld.com/stp/js/thumb_rotate.js"></script>
+<script type="text/javascript" src="http://www.yetisworld.com/stp/js/yetii.js"></script>
+<script type="text/javascript">
+
+jQuery.noConflict();
+
+</script>
+
+<script type="text/javascript" charset="UTF-8">
+/* <![CDATA[ */
+try { if (undefined == xajax.config) xajax.config = {}; } catch (e) { xajax = {}; xajax.config = {}; };
+xajax.config.requestURI = "stp/ajax.php";
+xajax.config.statusMessages = false;
+xajax.config.waitCursor = false;
+xajax.config.version = "xajax 0.5";
+xajax.config.legacy = false;
+xajax.config.defaultMode = "asynchronous";
+xajax.config.defaultMethod = "POST";
+/* ]]> */
+</script>
+<script type="text/javascript" src="http://www.yetisworld.com/stp/js/xajax_js/xajax_core.js" charset="UTF-8"></script>
+<script type="text/javascript" charset="UTF-8">
+/* <![CDATA[ */
+window.setTimeout(
+ function() {
+  var scriptExists = false;
+  try { if (xajax.isLoaded) scriptExists = true; }
+  catch (e) {}
+  if (!scriptExists) {
+   alert("Error: the xajax Javascript component could not be included. Perhaps the URL is incorrect?\nURL: http://www.yetisworld.com/stp/js/xajax_js/xajax_core.js");
+  }
+ }, 2000);
+/* ]]> */
+</script>
+
+<script type='text/javascript' charset='UTF-8'>
+/* <![CDATA[ */
+xajax_index_videos = function() { return xajax.request( { xjxfun: 'index_videos' }, { parameters: arguments } ); };
+xajax_index_galleries = function() { return xajax.request( { xjxfun: 'index_galleries' }, { parameters: arguments } ); };
+xajax_index_videos_featured = function() { return xajax.request( { xjxfun: 'index_videos_featured' }, { parameters: arguments } ); };
+xajax_index_galleries_featured = function() { return xajax.request( { xjxfun: 'index_galleries_featured' }, { parameters: arguments } ); };
+xajax_index_pcategory_media = function() { return xajax.request( { xjxfun: 'index_pcategory_media' }, { parameters: arguments } ); };
+/* ]]> */
+</script>
+
+
+<link href="http://www.yetisworld.com/stp/css/custom/shadowbox/shadowbox.css" rel="stylesheet" type="text/css" />
+<link href="http://www.yetisworld.com/stp/css/custom/main.css" rel="stylesheet" type="text/css" />
+<!--[if IE 6]><link rel="styleheet" href="http://www.yetisworld.com/stp/css/custom/ie6.css" type="text/css" /><![endif]-->
+<script type="text/javascript" src="http://www.yetisworld.com/stp/js/custom/js.js"></script>
+<script type="text/javascript" src="http://www.yetisworld.com/stp/js/custom/custom.js"></script>
+<script type="text/javascript" src="http://www.yetisworld.com/stp/js/custom/addthis_widget.js"></script>
+
+</head>
+<body>
+<div class="center">
+<div class="head"> <a href="http://www.yetisworld.com/"><img src="http://www.yetisworld.com/stp/images/custom/logo.jpg" class="logo" alt="logo"/></a>
+	<p class="logo-txt"></p>
+	<script type="text/javascript">
+
+var addthis_config = {
+  ui_click: true 
+}
+
+</script>
+	
+<ul class="nav">
+   <li class="activ"><a href="http://www.yetisworld.com/">Home</a></li>
+   <li><a href="http://www.yetisworld.com/videos/">Videos</a></li>
+   <li><a href="http://www.yetisworld.com/galleries/">Galleries</a></li>
+   <li><a href="http://www.yetisworld.com/categories/">Categories</a></li>
+   <!--
+   <li><a href="http://www.yetisworld.com/?view=submit">Upload</a></li>
+   <li><a href="http://www.yetisworld.com/members/">Members</a></li>
+   <li><a href="http://www.yetisworld.com/groups/">Groups</a></li>
+   <li><a href="http://www.yetisworld.com/blogs/">Blogs</a></li>
+   <li><a href="http://www.yetisworld.com/widgets/">Widgets</a></li>
+   -->
+</ul>	<div class="search">
+<ul>
+	<li id="tab1" class="active"><a href="#video" onclick="document.getElementById('serchinput').value = 'type here to search videos...';javascript:setSearchOptions(1, 'active', 'search_type', 'video'); return false;">Videos</a></li>
+	<li id="tab2" ><a href="#gallery" onclick="document.getElementById('serchinput').value = 'type here to search galleries...';javascript:setSearchOptions(2, 'active', 'search_type', 'gallery'); return false;">Galleries</a></li>
+	
+  <!--
+  <li id="tab3" ><a href="#user" onclick="document.getElementById('serchinput').value = 'type here to search members...';javascript:setSearchOptions(3, 'active', 'search_type', 'user'); return false;">Members</a></li>
+	<li id="tab4" ><a href="#group" onclick="document.getElementById('serchinput').value = 'type here to search groups...';javascript:setSearchOptions(4, 'active', 'search_type', 'group'); return false;">Groups</a></li>
+	<li id="tab5" ><a href="#playlist" onclick="document.getElementById('serchinput').value = 'type here to search playlists...';javascript:setSearchOptions(5, 'active', 'search_type', 'playlist'); return false;">Playlists</a></li>
+	<li id="tab6" ><a href="#blog"  onclick="document.getElementById('serchinput').value = 'type here to search blogs...'; javascript:setSearchOptions(6, 'active', 'search_type', 'blog' ); return false;"  >Blogs</a></li>
+	-->
+</ul>
+<div>
+    <form action="http://www.yetisworld.com/" method="post" name="searchform">
+    <input type="hidden" name="view" value="search" />
+	<input type="hidden" name="search_type" id="search_type" value="" />
+	<input type="text" name="search" id="serchinput" class="in1" value="type here to search videos..." onfocus="this.value=''" onblur=""  />
+	<input class="search-button" type="submit"  value="" />
+	</form>
+</div>
+</div>	<div class="lang"><a href="http://www.yetisworld.com/?lang=en"><img src="http://www.yetisworld.com/stp/images/custom/flags/us.gif" alt="en" /></a></div>
+		<form action="http://www.yetisworld.com/" method="post">
+	<input type="hidden" name="return" value="%2F%3Flang%3Den" />
+	<input type="hidden" name="view" value="login" />
+	<input type="hidden" name="action" value="login" />
+	<input type="hidden" name="remember" value="1" />
+		<div class="login">
+			<p class="hello">Hello <span>Guest</span>, login or <a href="http://www.yetisworld.com/signup/">Register</a>!</p>
+			<div class="l">
+				<input type="text"  name="username" maxlength="20" value="Username" onfocus="this.value=''" onblur="this.value=this.value==''?'Username':this.value;"/>
+			</div>
+			<div class="l">
+				<input type="password"  name="password" maxlength="20" value="Password" onfocus="this.value=''" onblur="this.value=this.value==''?'Password':this.value;"/>
+			</div>
+			<div class="lo">				
+				<p><a href="http://www.yetisworld.com/forgot-password/">Forgot Password</a></p>
+				<div>
+					<input type="submit" class="search_login" value="Login" />
+				</div>
+			</div>
+		</div>
+	</form>
+		
+</div>
+<div id="load"></div>
+<script type="text/javascript">
+		divCallback = xajax.callback.create();
+		divCallback.onRequest = function(oRequest) {
+			jQuery('#load').fadeIn('normal');
+		    jQuery('#'+oRequest.target).fadeTo(200, 0);    
+		}
+		divCallback.onComplete = function(oRequest) {
+			jQuery('#load').fadeOut('normal');
+		    jQuery('#'+oRequest.target).fadeTo(1000, 1);
+		}
+		
+		function recent_videos(type){xajax.call('index_videos', {callback: divCallback, target: 'recent_media', parameters: [type]});}
+		function recent_galleries(type){xajax.call('index_galleries', {callback: divCallback, target: 'recent_media', parameters: [type]});}
+			
+		function featured_videos(){xajax.call('index_videos_featured', {callback: divCallback, target: 'featured_media'});}
+		function featured_galleries(){xajax.call('index_galleries_featured', {callback: divCallback, target: 'featured_media'});}
+		function pcategory_media(type, category){xajax.call('index_pcategory_media', {callback: divCallback, target: 'pcategory_media_'+category, parameters: [type,category]});}
+	</script>
+
+
+<div class="top-promo">
+<a href="http://www.yetisworld.com/search/video/veronica%20vanoza" title="Veronica Vanoza video"><img src="http://www.yetisworld.com/stp/includes/images/veronica-vanoza.jpg" alt="" /></a><a href="http://www.yetisworld.com/search/video/stockings" title="Hardcore stockings video"><img src="http://www.yetisworld.com/stp/includes/images/stockings.jpg" alt="" /></a><a href="http://www.yetisworld.com/search/video/nurses" title="Hardcore nurses video"><img src="http://www.yetisworld.com/stp/includes/images/nurses.jpg" alt="" /></a><a href="http://www.yetisworld.com/search/video/foot" title="Foot fetish video"><img src="http://www.yetisworld.com/stp/includes/images/feet.jpg" alt="" /></a></div>
+
+<div class="main">
+	<div class="left">
+	
+  
+	<!-- random videos start -->
+		<div class="recent_media">
+			<div class="header">
+				<ul class="header-x">
+					<li class="activ3"><a href='#' onclick="recent_videos('recent'); return false;">Random videos</a></li>	
+				</ul>
+								
+			</div>
+			<div class="thumbs-wrap">
+				<div class="thumbs">
+				
+				<div class="th">
+<div class="thumb"><a href="http://www.yetisworld.com/video/licking-lesbians-in-the-shower-nTos04UsZuf.html" class="ha">Licking lesbians in the shower</a>
+<div class="t"><a href="http://www.yetisworld.com/video/licking-lesbians-in-the-shower-nTos04UsZuf.html"><img src="http://www.yetisworld.com/images/videos/0890/860/main.jpg" alt="Licking lesbians in the shower" /> </a>
+</div>
+<div class="desc">
+<div class="rait">
+<div class="star_static">
+<ul class="star">
+<li class="curr" title="77" style="width: 77%;"></li>
+</ul>
+</div>
+</div>
+<p class="lenght">13:43</p>
+<p class="views">2<span> Views</span></p>
+<p class="ago">November 8, 2011</p>
+</div>
+</div>
+</div>
+<div class="th">
+<div class="thumb"><a href="http://www.yetisworld.com/video/cute-anetta-toying-herself-with-2-toys-15wL78Kfkm3.html" class="ha">Cute Anetta toying herself with 2 toys</a>
+<div class="t"><a href="http://www.yetisworld.com/video/cute-anetta-toying-herself-with-2-toys-15wL78Kfkm3.html"><img src="http://www.yetisworld.com/images/videos/0215/649/main.jpg" alt="Cute Anetta toying herself with 2 toys" /> </a>
+</div>
+<div class="desc">
+<div class="rait">
+<div class="star_static">
+<ul class="star">
+<li class="curr" title="89" style="width: 89%;"></li>
+</ul>
+</div>
+</div>
+<p class="lenght">22:31</p>
+<p class="views">4<span> Views</span></p>
+<p class="ago">December 29, 2011</p>
+</div>
+</div>
+</div>
+<div class="th">
+<div class="thumb"><a href="http://www.yetisworld.com/video/jizzed-big-tits-W9XxvL036Ze.html" class="ha">Jizzed big tits</a>
+<div class="t"><a href="http://www.yetisworld.com/video/jizzed-big-tits-W9XxvL036Ze.html"><img src="http://www.yetisworld.com/images/videos/0052/932/main.jpg" alt="Jizzed big tits" /> </a>
+</div>
+<div class="desc">
+<div class="rait">
+<div class="star_static">
+<ul class="star">
+<li class="curr" title="76" style="width: 76%;"></li>
+</ul>
+</div>
+</div>
+<p class="lenght">23:03</p>
+<p class="views">11<span> Views</span></p>
+<p class="ago">January 24, 2012</p>
+</div>
+</div>
+</div>
+<div class="th">
+<div class="thumb"><a href="http://www.yetisworld.com/video/toys-and-cock-in-ass-LIZqmGp3bnW.html" class="ha">Toys and cock in ass</a>
+<div class="t"><a href="http://www.yetisworld.com/video/toys-and-cock-in-ass-LIZqmGp3bnW.html"><img src="http://www.yetisworld.com/images/videos/0672/1003/main.jpg" alt="Toys and cock in ass" /> </a>
+</div>
+<div class="desc">
+<div class="rait">
+<div class="star_static">
+<ul class="star">
+<li class="curr" title="87" style="width: 87%;"></li>
+</ul>
+</div>
+</div>
+<p class="lenght">22:15</p>
+<p class="views">4<span> Views</span></p>
+<p class="ago">November 27, 2011</p>
+</div>
+</div>
+</div>
+<div class="th">
+<div class="thumb"><a href="http://www.yetisworld.com/video/doctor-and-2-busty-nurses-WPWnaqsQRJs.html" class="ha">Doctor and 2 busty nurses</a>
+<div class="t"><a href="http://www.yetisworld.com/video/doctor-and-2-busty-nurses-WPWnaqsQRJs.html"><img src="http://www.yetisworld.com/images/videos/0756/862/main.jpg" alt="Doctor and 2 busty nurses" /> </a>
+</div>
+<div class="desc">
+<div class="rait">
+<div class="star_static">
+<ul class="star">
+<li class="curr" title="87" style="width: 87%;"></li>
+</ul>
+</div>
+</div>
+<p class="lenght">17:40</p>
+<p class="views">3<span> Views</span></p>
+<p class="ago">November 27, 2011</p>
+</div>
+</div>
+</div>
+<div class="th">
+<div class="thumb"><a href="http://www.yetisworld.com/video/horny-secretary-in-nylons-gets-fucked-bOi7WgI0pNv.html" class="ha">Horny secretary in nylons gets fucked</a>
+<div class="t"><a href="http://www.yetisworld.com/video/horny-secretary-in-nylons-gets-fucked-bOi7WgI0pNv.html"><img src="http://www.yetisworld.com/images/videos/0158/661/main.jpg" alt="Horny secretary in nylons gets fucked" /> </a>
+</div>
+<div class="desc">
+<div class="rait">
+<div class="star_static">
+<ul class="star">
+<li class="curr" title="91" style="width: 91%;"></li>
+</ul>
+</div>
+</div>
+<p class="lenght">25:26</p>
+<p class="views">2<span> Views</span></p>
+<p class="ago">January 4, 2012</p>
+</div>
+</div>
+</div>
+<div class="th">
+<div class="thumb"><a href="http://www.yetisworld.com/video/blowjob-in-the-garage-wqUwsIKWrIt.html" class="ha">Blowjob in the garage</a>
+<div class="t"><a href="http://www.yetisworld.com/video/blowjob-in-the-garage-wqUwsIKWrIt.html"><img src="http://www.yetisworld.com/images/videos/0092/1016/main.jpg" alt="Blowjob in the garage" /> </a>
+</div>
+<div class="desc">
+<div class="rait">
+<div class="star_static">
+<ul class="star">
+<li class="curr" title="90" style="width: 90%;"></li>
+</ul>
+</div>
+</div>
+<p class="lenght">04:37</p>
+<p class="views">1<span> Views</span></p>
+<p class="ago">November 9, 2011</p>
+</div>
+</div>
+</div>
+<div class="th">
+<div class="thumb"><a href="http://www.yetisworld.com/video/hardcore-action-in-tv-0ctId1WXaet.html" class="ha">Hardcore action in TV</a>
+<div class="t"><a href="http://www.yetisworld.com/video/hardcore-action-in-tv-0ctId1WXaet.html"><img src="http://www.yetisworld.com/images/videos/0530/831/main.jpg" alt="Hardcore action in TV" /> </a>
+</div>
+<div class="desc">
+<div class="rait">
+<div class="star_static">
+<ul class="star">
+<li class="curr" title="91" style="width: 91%;"></li>
+</ul>
+</div>
+</div>
+<p class="lenght">13:15</p>
+<p class="views">2<span> Views</span></p>
+<p class="ago">January 20, 2012</p>
+</div>
+</div>
+</div>
+				
+				
+				<br class="clear" />
+			</div>
+		</div>
+		
+</div><!-- random videos end -->
+  		
+	<!-- recent videos start -->
+				<div id="recent_media">
+			<div class="header">
+				<ul class="header-x">
+					<li class="activ3"><a href='#'  onclick="recent_videos('recent'); return false;">Recent videos</a></li>
+					<li><a href='#' onclick="recent_videos('view'); return false;">Most viewed videos</a></li>
+					<li><a href='#' onclick="recent_videos('rating'); return false;">Top rated videos</a></li>
+				</ul>
+				<div class="pv">
+					<div><img src="http://www.yetisworld.com/stp/images/custom/video.png" alt="Videos" /><a href='#' onclick="recent_videos(''); return false;">Videos</a></div>
+					<div><img src="http://www.yetisworld.com/stp/images/custom/photo.png" alt="Galleries" /><a href='#' onclick="recent_galleries('recent'); return false;"><span>Galleries</span></a></div>
+				</div>
+				<div class="book1"><a class="addthis_button" href="http://www.addthis.com/bookmark.php?v=250&amp;pub=xa-4a9917e61ae65591"><img src="http://www.yetisworld.com/stp/images/custom/book1.png" alt="Bookmark" /></a></div>
+			</div>
+			<div class="thumbs-wrap">
+				<div class="thumbs">
+										<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/brunette-waiting-for-cum-ENWxufL7dQM.html" class="ha">Brunette waiting for cum</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/brunette-waiting-for-cum-ENWxufL7dQM.html"><img src="http://www.yetisworld.com/images/videos/0810/1055/main.jpg" width="198" height="148" onmouseover="startThumbChange('ENWxufL7dQM', '10', 'http://www.yetisworld.com/images/videos/0810/1055/');" onmouseout="endThumbChange('ENWxufL7dQM', 'http://www.yetisworld.com/images/videos/0810/1055/main.jpg');" alt="Brunette waiting for cum"  id="ENWxufL7dQM" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="74" style="width: 74%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">03:06</p>
+							<p class="views">1<span> Views</span></p>
+							<p class="ago">February 10, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/outdoor-cumshots-ifbTmU5NEps.html" class="ha">Outdoor cumshots</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/outdoor-cumshots-ifbTmU5NEps.html"><img src="http://www.yetisworld.com/images/videos/0623/1066/main.jpg" width="198" height="148" onmouseover="startThumbChange('ifbTmU5NEps', '10', 'http://www.yetisworld.com/images/videos/0623/1066/');" onmouseout="endThumbChange('ifbTmU5NEps', 'http://www.yetisworld.com/images/videos/0623/1066/main.jpg');" alt="Outdoor cumshots"  id="ifbTmU5NEps" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="79" style="width: 79%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">01:02</p>
+							<p class="views">4<span> Views</span></p>
+							<p class="ago">February 9, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/curly-blonde-usUJH5Ehqfo.html" class="ha">Curly blonde</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/curly-blonde-usUJH5Ehqfo.html"><img src="http://www.yetisworld.com/images/videos/0685/1074/main.jpg" width="198" height="148" onmouseover="startThumbChange('usUJH5Ehqfo', '10', 'http://www.yetisworld.com/images/videos/0685/1074/');" onmouseout="endThumbChange('usUJH5Ehqfo', 'http://www.yetisworld.com/images/videos/0685/1074/main.jpg');" alt="Curly blonde"  id="usUJH5Ehqfo" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="81" style="width: 81%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">00:50</p>
+							<p class="views">6<span> Views</span></p>
+							<p class="ago">February 8, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/busty-veronica-gets-hardcore-OJYt12UUmUr.html" class="ha">Busty Veronica gets hardcore</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/busty-veronica-gets-hardcore-OJYt12UUmUr.html"><img src="http://www.yetisworld.com/images/videos/0005/837/main.jpg" width="198" height="148" onmouseover="startThumbChange('OJYt12UUmUr', '10', 'http://www.yetisworld.com/images/videos/0005/837/');" onmouseout="endThumbChange('OJYt12UUmUr', 'http://www.yetisworld.com/images/videos/0005/837/main.jpg');" alt="Busty Veronica gets hardcore"  id="OJYt12UUmUr" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="96" style="width: 96%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">02:37</p>
+							<p class="views">15<span> Views</span></p>
+							<p class="ago">January 26, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/leopard-suite-movie-NKxWKmPczqH.html" class="ha">Leopard suite - movie</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/leopard-suite-movie-NKxWKmPczqH.html"><img src="http://www.yetisworld.com/images/videos/0297/806/main.jpg" width="198" height="148" onmouseover="startThumbChange('NKxWKmPczqH', '10', 'http://www.yetisworld.com/images/videos/0297/806/');" onmouseout="endThumbChange('NKxWKmPczqH', 'http://www.yetisworld.com/images/videos/0297/806/main.jpg');" alt="Leopard suite - movie"  id="NKxWKmPczqH" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="95" style="width: 95%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">16:40</p>
+							<p class="views">18<span> Views</span></p>
+							<p class="ago">January 26, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/deep-in-ass-ssjz7wvLviw.html" class="ha">Deep in ass</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/deep-in-ass-ssjz7wvLviw.html"><img src="http://www.yetisworld.com/images/videos/0069/876/main.jpg" width="198" height="148" onmouseover="startThumbChange('ssjz7wvLviw', '10', 'http://www.yetisworld.com/images/videos/0069/876/');" onmouseout="endThumbChange('ssjz7wvLviw', 'http://www.yetisworld.com/images/videos/0069/876/main.jpg');" alt="Deep in ass"  id="ssjz7wvLviw" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="81" style="width: 81%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">20:51</p>
+							<p class="views">9<span> Views</span></p>
+							<p class="ago">January 26, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/brunette-fucked-in-her-ass-pbwFN4VO0RF.html" class="ha">Brunette fucked in her ass</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/brunette-fucked-in-her-ass-pbwFN4VO0RF.html"><img src="http://www.yetisworld.com/images/videos/0446/976/main.jpg" width="198" height="148" onmouseover="startThumbChange('pbwFN4VO0RF', '10', 'http://www.yetisworld.com/images/videos/0446/976/');" onmouseout="endThumbChange('pbwFN4VO0RF', 'http://www.yetisworld.com/images/videos/0446/976/main.jpg');" alt="Brunette fucked in her ass"  id="pbwFN4VO0RF" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="89" style="width: 89%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">11:57</p>
+							<p class="views">10<span> Views</span></p>
+							<p class="ago">January 26, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/ass-fucked-brunette-6m7zoJw0rfg.html" class="ha">Ass fucked brunette</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/ass-fucked-brunette-6m7zoJw0rfg.html"><img src="http://www.yetisworld.com/images/videos/0658/973/main.jpg" width="198" height="148" onmouseover="startThumbChange('6m7zoJw0rfg', '10', 'http://www.yetisworld.com/images/videos/0658/973/');" onmouseout="endThumbChange('6m7zoJw0rfg', 'http://www.yetisworld.com/images/videos/0658/973/main.jpg');" alt="Ass fucked brunette"  id="6m7zoJw0rfg" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="93" style="width: 93%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">26:20</p>
+							<p class="views">12<span> Views</span></p>
+							<p class="ago">January 26, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/brunette-cock-sucker-1vUqbKt4mOx.html" class="ha">Brunette cock sucker</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/brunette-cock-sucker-1vUqbKt4mOx.html"><img src="http://www.yetisworld.com/images/videos/0885/880/main.jpg" width="198" height="148" onmouseover="startThumbChange('1vUqbKt4mOx', '10', 'http://www.yetisworld.com/images/videos/0885/880/');" onmouseout="endThumbChange('1vUqbKt4mOx', 'http://www.yetisworld.com/images/videos/0885/880/main.jpg');" alt="Brunette cock sucker"  id="1vUqbKt4mOx" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="71" style="width: 71%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">17:10</p>
+							<p class="views">9<span> Views</span></p>
+							<p class="ago">January 25, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/creamed-face-after-deepthroat-action-kO4K1ROdt6H.html" class="ha">Creamed face after deepthroat action</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/creamed-face-after-deepthroat-action-kO4K1ROdt6H.html"><img src="http://www.yetisworld.com/images/videos/0271/604/main.jpg" width="198" height="148" onmouseover="startThumbChange('kO4K1ROdt6H', '9', 'http://www.yetisworld.com/images/videos/0271/604/');" onmouseout="endThumbChange('kO4K1ROdt6H', 'http://www.yetisworld.com/images/videos/0271/604/main.jpg');" alt="Creamed face after deepthroat action"  id="kO4K1ROdt6H" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="98" style="width: 98%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">36:09</p>
+							<p class="views">13<span> Views</span></p>
+							<p class="ago">January 25, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/teenie-ass-banged-hard-sLkFnaprpfG.html" class="ha">Teenie ass banged hard</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/teenie-ass-banged-hard-sLkFnaprpfG.html"><img src="http://www.yetisworld.com/images/videos/0473/987/main.jpg" width="198" height="148" onmouseover="startThumbChange('sLkFnaprpfG', '10', 'http://www.yetisworld.com/images/videos/0473/987/');" onmouseout="endThumbChange('sLkFnaprpfG', 'http://www.yetisworld.com/images/videos/0473/987/main.jpg');" alt="Teenie ass banged hard"  id="sLkFnaprpfG" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="90" style="width: 90%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">23:42</p>
+							<p class="views">8<span> Views</span></p>
+							<p class="ago">January 24, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/foot-job-in-stockings-3LJok03tKUk.html" class="ha">Foot job in stockings</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/foot-job-in-stockings-3LJok03tKUk.html"><img src="http://www.yetisworld.com/images/videos/0669/678/main.jpg" width="198" height="148" onmouseover="startThumbChange('3LJok03tKUk', '10', 'http://www.yetisworld.com/images/videos/0669/678/');" onmouseout="endThumbChange('3LJok03tKUk', 'http://www.yetisworld.com/images/videos/0669/678/main.jpg');" alt="Foot job in stockings"  id="3LJok03tKUk" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="95" style="width: 95%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">25:46</p>
+							<p class="views">12<span> Views</span></p>
+							<p class="ago">January 24, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/garden-fuck-YHYkH9lbUo5.html" class="ha">Garden fuck</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/garden-fuck-YHYkH9lbUo5.html"><img src="http://www.yetisworld.com/images/videos/0416/941/main.jpg" width="198" height="148" onmouseover="startThumbChange('YHYkH9lbUo5', '10', 'http://www.yetisworld.com/images/videos/0416/941/');" onmouseout="endThumbChange('YHYkH9lbUo5', 'http://www.yetisworld.com/images/videos/0416/941/main.jpg');" alt="Garden fuck"  id="YHYkH9lbUo5" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="90" style="width: 90%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">15:50</p>
+							<p class="views">5<span> Views</span></p>
+							<p class="ago">January 24, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/pierced-hottie-eating-cum-yPF64xEorNF.html" class="ha">Pierced hottie eating cum</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/pierced-hottie-eating-cum-yPF64xEorNF.html"><img src="http://www.yetisworld.com/images/videos/0962/702/main.jpg" width="198" height="148" onmouseover="startThumbChange('yPF64xEorNF', '10', 'http://www.yetisworld.com/images/videos/0962/702/');" onmouseout="endThumbChange('yPF64xEorNF', 'http://www.yetisworld.com/images/videos/0962/702/main.jpg');" alt="Pierced hottie eating cum"  id="yPF64xEorNF" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="91" style="width: 91%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">06:49</p>
+							<p class="views">4<span> Views</span></p>
+							<p class="ago">January 24, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/bathroom-blowjob-RM2YvYkSHtj.html" class="ha">Bathroom blowjob</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/bathroom-blowjob-RM2YvYkSHtj.html"><img src="http://www.yetisworld.com/images/videos/0840/722/main.jpg" width="198" height="148" onmouseover="startThumbChange('RM2YvYkSHtj', '10', 'http://www.yetisworld.com/images/videos/0840/722/');" onmouseout="endThumbChange('RM2YvYkSHtj', 'http://www.yetisworld.com/images/videos/0840/722/main.jpg');" alt="Bathroom blowjob"  id="RM2YvYkSHtj" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="72" style="width: 72%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">18:03</p>
+							<p class="views">5<span> Views</span></p>
+							<p class="ago">January 24, 2012</p>
+						</div>
+					</div>
+				</div>
+									<div class="th">
+						<div class="thumb"> <a href="http://www.yetisworld.com/video/jizzed-big-tits-W9XxvL036Ze.html" class="ha">Jizzed big tits</a>
+							<div class="t"><a href="http://www.yetisworld.com/video/jizzed-big-tits-W9XxvL036Ze.html"><img src="http://www.yetisworld.com/images/videos/0052/932/main.jpg" width="198" height="148" onmouseover="startThumbChange('W9XxvL036Ze', '10', 'http://www.yetisworld.com/images/videos/0052/932/');" onmouseout="endThumbChange('W9XxvL036Ze', 'http://www.yetisworld.com/images/videos/0052/932/main.jpg');" alt="Jizzed big tits"  id="W9XxvL036Ze" /> </a>
+																<img class="watermark" src="http://www.yetisworld.com/stp/images/custom/vip_overlay.gif" border="0" alt="watermark" />
+															</div>
+							<div class="desc">
+								<div class="rait">
+									<div class="star_static">
+										<ul class="star">
+											<li class="curr" title="76" style="width: 76%;"></li>
+										</ul>
+									</div>
+								</div>
+							<p class="lenght">23:03</p>
+							<p class="views">11<span> Views</span></p>
+							<p class="ago">January 24, 2012</p>
+						</div>
+					</div>
+				</div>
+								<br class="clear" />
+			</div>
+		</div>
+		
+		<div class="pages2-wrap">
+			<div class="pages2">
+				<ul>					
+					<li><a href="#" class="nn pagerp"></a></li><li class="activ5"><a href="http://www.yetisworld.com/videos/all-recent-1.html">1</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-2.html">2</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-3.html">3</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-4.html">4</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-5.html">5</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-6.html">6</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-7.html">7</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-8.html">8</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-9.html">9</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-10.html">10</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-11.html">11</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-12.html">12</a></li><li class="total">...</li><li><a href="http://www.yetisworld.com/videos/all-recent-17.html">17</a></li><li><a href="http://www.yetisworld.com/videos/all-recent-2.html" class="nn pagern"></a></li>
+				</ul>
+		    </div>
+	     </div>
+		
+	</div>
+		<!-- recent videos end -->
+	
+      <!-- featured start -->
+      <div class="main">
+        <div class="left2">
+		<div id="featured_media">
+          <div class="header">
+            <h2><span>Featured videos</span></h2>
+            <div class="pv">
+              <div><img src="http://www.yetisworld.com/stp/images/custom/video.png" alt="Videos" /><span>Videos</span></div>
+              <div><img src="http://www.yetisworld.com/stp/images/custom/photo.png" alt="Galleries" /> <a href='#' onclick="featured_galleries(); return false;">Galleries</a></div>
+            </div>
+            <div class="book1"><a class="addthis_button" href="http://www.addthis.com/bookmark.php?v=250&amp;pub=xa-4a9917e61ae65591"><img src="http://www.yetisworld.com/stp/images/custom/book1.png" alt="Bookmark" /></a></div>
+          </div>
+		                      <div class="feat">
+            <div class="f-l">
+              <div>25:46</div>
+              <a href="http://www.yetisworld.com/video/foot-job-in-stockings-3LJok03tKUk.html"><img src="http://www.yetisworld.com/images/videos/0669/678/main.jpg" width="149" height="112" onmouseover="startThumbChange('feat3LJok03tKUk', '10', 'http://www.yetisworld.com/images/videos/0669/678/');" onmouseout="endThumbChange('feat3LJok03tKUk', 'http://www.yetisworld.com/images/videos/0669/678/main.jpg');" alt="Foot job in stockings" id="feat3LJok03tKUk" /></a></div>
+              <div class="f-r"><a href="http://www.yetisworld.com/video/foot-job-in-stockings-3LJok03tKUk.html" class="fa">Foot job in stockings<br />
+              </a>
+              <p>Added: <span>January 24, 2012</span> by <a href="http://www.yetisworld.com/profile/yeti/">yeti</a><br />
+              Categories:  <a href="http://www.yetisworld.com/videos/straight/blowjob-recent.html">blowjob</a> <a href="http://www.yetisworld.com/videos/straight/cumshot-recent.html">cumshots</a> <a href="http://www.yetisworld.com/videos/straight/oral-recent.html">oral</a> <br />Views: <strong>12</strong> </p>
+              <div>
+                 <div class="star_static">
+					 <ul class="star">
+						  <li class="curr" title="95" style="width: 95%;"></li>
+					 </ul>
+			    </div>
+			 </div>
+            </div>
+			 <br class="clear" />
+			 
+          </div>
+                    <div class="feat">
+            <div class="f-l">
+              <div>19:03</div>
+              <a href="http://www.yetisworld.com/video/busty-hardcore-stockings-n0LZcGhjPJm.html"><img src="http://www.yetisworld.com/images/videos/0866/672/main.jpg" width="149" height="112" onmouseover="startThumbChange('featn0LZcGhjPJm', '10', 'http://www.yetisworld.com/images/videos/0866/672/');" onmouseout="endThumbChange('featn0LZcGhjPJm', 'http://www.yetisworld.com/images/videos/0866/672/main.jpg');" alt="Busty hardcore stockings" id="featn0LZcGhjPJm" /></a></div>
+              <div class="f-r"><a href="http://www.yetisworld.com/video/busty-hardcore-stockings-n0LZcGhjPJm.html" class="fa">Busty hardcore stockings<br />
+              </a>
+              <p>Added: <span>November 20, 2011</span> by <a href="http://www.yetisworld.com/profile/yeti/">yeti</a><br />
+              Categories:  <a href="http://www.yetisworld.com/videos/straight/cumshot-recent.html">cumshots</a> <a href="http://www.yetisworld.com/videos/straight/bigtits-recent.html">big tits</a> <a href="http://www.yetisworld.com/videos/straight/oral-recent.html">oral</a> <br />Views: <strong>4</strong> </p>
+              <div>
+                 <div class="star_static">
+					 <ul class="star">
+						  <li class="curr" title="89" style="width: 89%;"></li>
+					 </ul>
+			    </div>
+			 </div>
+            </div>
+			 <br class="clear" />
+			 
+          </div>
+                    <div class="feat">
+            <div class="f-l">
+              <div>36:09</div>
+              <a href="http://www.yetisworld.com/video/gagging-brunette-in-stockings-v0PI5z04ddH.html"><img src="http://www.yetisworld.com/images/videos/0465/590/main.jpg" width="149" height="112" onmouseover="startThumbChange('featv0PI5z04ddH', '10', 'http://www.yetisworld.com/images/videos/0465/590/');" onmouseout="endThumbChange('featv0PI5z04ddH', 'http://www.yetisworld.com/images/videos/0465/590/main.jpg');" alt="Gagging brunette in stockings" id="featv0PI5z04ddH" /></a></div>
+              <div class="f-r"><a href="http://www.yetisworld.com/video/gagging-brunette-in-stockings-v0PI5z04ddH.html" class="fa">Gagging brunette in stockings<br />
+              </a>
+              <p>Added: <span>November 8, 2011</span> by <a href="http://www.yetisworld.com/profile/yeti/">yeti</a><br />
+              Categories:  <a href="http://www.yetisworld.com/videos/straight/cumshot-recent.html">cumshots</a> <a href="http://www.yetisworld.com/videos/straight/oral-recent.html">oral</a> <a href="http://www.yetisworld.com/videos/straight/brunette-recent.html">brunette</a> <br />Views: <strong>3</strong> </p>
+              <div>
+                 <div class="star_static">
+					 <ul class="star">
+						  <li class="curr" title="80" style="width: 80%;"></li>
+					 </ul>
+			    </div>
+			 </div>
+            </div>
+			 <br class="clear" />
+			 
+          </div>
+                    <div class="feat">
+            <div class="f-l">
+              <div>36:09</div>
+              <a href="http://www.yetisworld.com/video/gagging-hottie-in-bikini-HcJgEVJwYnK.html"><img src="http://www.yetisworld.com/images/videos/0889/599/main.jpg" width="149" height="112" onmouseover="startThumbChange('featHcJgEVJwYnK', '10', 'http://www.yetisworld.com/images/videos/0889/599/');" onmouseout="endThumbChange('featHcJgEVJwYnK', 'http://www.yetisworld.com/images/videos/0889/599/main.jpg');" alt="Gagging hottie in bikini" id="featHcJgEVJwYnK" /></a></div>
+              <div class="f-r"><a href="http://www.yetisworld.com/video/gagging-hottie-in-bikini-HcJgEVJwYnK.html" class="fa">Gagging hottie in bikini<br />
+              </a>
+              <p>Added: <span>October 28, 2011</span> by <a href="http://www.yetisworld.com/profile/yeti/">yeti</a><br />
+              Categories:  <a href="http://www.yetisworld.com/videos/straight/cumshot-recent.html">cumshots</a> <a href="http://www.yetisworld.com/videos/straight/oral-recent.html">oral</a> <a href="http://www.yetisworld.com/videos/straight/brunette-recent.html">brunette</a> <br />Views: <strong>5</strong> </p>
+              <div>
+                 <div class="star_static">
+					 <ul class="star">
+						  <li class="curr" title="83" style="width: 83%;"></li>
+					 </ul>
+			    </div>
+			 </div>
+            </div>
+			 <br class="clear" />
+			 
+          </div>
+                    <div class="feat">
+            <div class="f-l">
+              <div>31:27</div>
+              <a href="http://www.yetisworld.com/video/blonde-in-deepthroat-action-90URZ4chQft.html"><img src="http://www.yetisworld.com/images/videos/0950/601/main.jpg" width="149" height="112" onmouseover="startThumbChange('feat90URZ4chQft', '10', 'http://www.yetisworld.com/images/videos/0950/601/');" onmouseout="endThumbChange('feat90URZ4chQft', 'http://www.yetisworld.com/images/videos/0950/601/main.jpg');" alt="Blonde in deepthroat action" id="feat90URZ4chQft" /></a></div>
+              <div class="f-r"><a href="http://www.yetisworld.com/video/blonde-in-deepthroat-action-90URZ4chQft.html" class="fa">Blonde in deepthroat action<br />
+              </a>
+              <p>Added: <span>October 28, 2011</span> by <a href="http://www.yetisworld.com/profile/yeti/">yeti</a><br />
+              Categories:  <a href="http://www.yetisworld.com/videos/straight/cumshot-recent.html">cumshots</a> <a href="http://www.yetisworld.com/videos/straight/oral-recent.html">oral</a> <a href="http://www.yetisworld.com/videos/straight/blowjob-recent.html">blowjob</a> <br />Views: <strong>9</strong> </p>
+              <div>
+                 <div class="star_static">
+					 <ul class="star">
+						  <li class="curr" title="76" style="width: 76%;"></li>
+					 </ul>
+			    </div>
+			 </div>
+            </div>
+			 <br class="clear" />
+			 
+          </div>
+                    
+		           </div>
+      </div>
+      <!-- featured end -->
+
+  <!-- recent members start -->
+  <div class="right2">
+	<div class="banner-2"><!-- <img src="http://www.yetisworld.com/stp/images/custom/banners/img5.jpg" alt="Adds"/> --></div>
+	
+		</div>
+  </div>
+  <!-- recent members end -->
+  
+<br class="clear" />
+</div>
+</div>
+
+<div class="right">
+	
+
+
+<div class="menu">
+<div class="header2"><h3><span>Categories</span></h3>
+	<div class="book2"><a class="addthis_button" href="http://www.addthis.com/bookmark.php?v=250&amp;pub=xa-4a9917e61ae65591"><img src="http://www.yetisworld.com/stp/images/custom/book1.png" alt="Bookmark" /></a></div>
+</div>
+<div>
+<p>
+	<a href="http://www.yetisworld.com/videos/straight/" >Straight</a>
+</p>
+<ul class="mn">
+			<li><a href="http://www.yetisworld.com/videos/straight/amateur-recent.html"  >Amateur</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/anal-recent.html"  >Anal</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/anetta_keys-recent.html"  >Anetta Keys</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/anime-recent.html"  >Anime</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/asian-recent.html"  >Asian</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/babe-recent.html"  >Babes</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/bigcock-recent.html"  >Big cocks</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/bigtits-recent.html"  >Big Tits</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/bikini-recent.html"  >bikini</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/black-recent.html"  >Black</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/blonde-recent.html"  >blonde</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/blowjob-recent.html"  >Blowjob</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/bondage-recent.html"  >Bondage</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/brunette-recent.html"  >Brunette</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/cheerleaders-recent.html"  >Cheerleaders</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/couples-recent.html"  >Couples</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/cumshot-recent.html"  >Cumshots</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/czechwives-recent.html"  >Czech wives</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/deepthroat-recent.html"  >Deep throat</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/ebony-recent.html"  >Ebony</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/fat-recent.html"  >Fat</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/fetish-recent.html"  >Fetish</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/foot-recent.html"  >Foot</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/general-recent.html"  >General</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/glamour-recent.html"  >Glamour</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/groupsex-recent.html"  >Groupsex</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/hardcore-recent.html"  >Hardcore</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/heels-recent.html"  >Heels</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/hospital-recent.html"  >Hospital</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/indoor-recent.html"  >Indoor</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/interracial-recent.html"  >Interracial</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/latex-recent.html"  >Latex</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/leather-recent.html"  >Leather</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/legs-recent.html"  >Legs</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/lesbian-recent.html"  >Lesbian</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/lingerie-recent.html"  >Lingerie</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/masturbating-recent.html"  >Masturbating</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/milf-recent.html"  >Milf</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/nurse-recent.html"  >Nurse</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/oral-recent.html"  >Oral</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/outdoor-recent.html"  >Outdoor</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/piercing-recent.html"  >Piercing</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/pissing-recent.html"  >Pissing</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/pornstars-recent.html"  >Pornstars</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/pregnant-recent.html"  >Pregnant</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/redhead-recent.html"  >Redhead</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/schoolgirl-recent.html"  >Schoolgirl</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/secretary-recent.html"  >Secretary</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/softcore-recent.html"  >Softcore</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/stockings-recent.html"  >Stockings</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/strapon-recent.html"  >Strap-on</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/sylvia_saint-recent.html"  >Sylvia Saint</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/teen-recent.html"  >Teen</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/toys-recent.html"  >Toys</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/veronica_vanoza-recent.html"  >Veronica Vanoza</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/voyeurs-recent.html"  >Voyeurs</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/wet-recent.html"  >Wet</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/white-recent.html"  >White</a></li>
+			<li><a href="http://www.yetisworld.com/videos/straight/zdenka_podkapova-recent.html"  >Zdenka Podkapova</a></li>
+	</ul>
+</div>
+</div>
+
+
+<!--
+<div class="menu">
+	<div class="header2">
+		<h3><span>Stats</span></h3>
+	</div>
+	<ul class="st">
+		<li>Total videos: <span>399</span></li>
+		<li>Total galleries: <span>817</span></li>
+		<li>Total groups: <span>0</span>:</li>
+		<li>Total users: <span>12</span></li>
+		<li>Man: <span>10</span></li>
+		<li>Woman: <span>1</span></li>
+	</ul>
+</div>
+
+<br />
+-->
+
+
+</div>
+<br class="clear" />
+</div><div class="foot">
+  <div class="foot2">
+   
+  <p><span>
+<a href="http://www.yetisworld.com/">Home</a> | 
+ 
+   <a href="http://www.yetisworld.com/signup/">Register</a> | 
+   <a href="http://www.yetisworld.com/login/">Login</a> | 
+<a href="http://www.yetisworld.com/search/">Search</a> |
+
+<!--
+<a href="http://www.yetisworld.com/submit/">Upload</a> |
+<a href="http://www.yetisworld.com/members/">Members</a> | 
+<a href="http://www.yetisworld.com/groups/">Groups</a> |
+<a href="http://www.yetisworld.com/terms/">Terms of service</a> | 
+<a href="http://www.yetisworld.com/privacy/">Privacy</a> | 
+<a href="http://www.yetisworld.com/dmca/">DMCA</a> | 
+<a href="http://www.yetisworld.com/report-abuse/">Report abuse</a> |
+-->  
+<a href="http://www.yetisworld.com/contact-us/">Contact us</a> | 
+<a href="http://www.yetiscash.com/">Webmasters</a>
+</span></p>
+  
+  <p>Support regarding your subscription: <a target="_blank" href="http://www.ccbill.com/customer-service.html">CCBILL customers</a><br />
+  All links contained in this web-site are to models 18 years of age or older.<br />
+  <a href="http://www.yetiscash.com/2257.html" target="_blank">18 U.S.C. 2257 Record Keeping Requirements Compliance Statement</a><br />
+	Copyright © 2012 Yetisworld. All Rights Reserved.</p>
+	
+  </div>
+	
+</div>
+
+</div><div style="display:none;visibility:hidden"><img src="http://www.yetisworld.com/stp/images/custom/wr-ra.png" alt="" width="0" height="0" border="0" style="border: 0px; width:0px; height:0px" /><img src="http://www.yetisworld.com/stp/images/custom/wr-la.png" alt="" width="0" height="0" border="0" style="border: 0px; width:0px; height:0px" /><img src="http://www.yetisworld.com/stp/images/custom/wr-bga.png" alt="" width="0" height="0" border="0" style="border: 0px; width:0px; height:0px" /></div>
+
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-520989-30']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+
+</body>
+</html>

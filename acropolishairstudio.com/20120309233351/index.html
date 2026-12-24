@@ -1,0 +1,120 @@
+
+
+
+
+
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+    "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+    <head>
+        <title>Acropolis Hair Studio</title>
+        <link rel="stylesheet" href="style.css" type="text/css"/>
+        <style type="text/css">
+            .home {
+                font-size: 10px;
+                position:absolute;
+                width: 400px;
+                top: 260px;
+                left: 300px;
+                margin: auto;
+            }
+            .home td {
+                vertical-align: top;
+                text-align: left;
+            }
+            .home h3 {
+                margin-bottom: 0px;
+            }
+        </style>
+        <script src="js/galleria/jquery-1.4.2.js"></script>
+        <script src="js/galleria/galleria.js"></script>
+    </head>
+
+    <body>
+        <div class="page-container">
+            <div class="content-container">
+                <div class="content">
+                    <div class="nav">
+    <a href="index.html"></a>
+    <a href="products.html"></a>
+    <a href="questions.html"></a>
+    <a href="services.html"></a>
+    <a href="style.html"></a>
+    <a href="tips.html"></a>
+    <a href="lashes.html"></a>
+    <a href="restoration.html"></a>
+    <a href="about.html"></a>
+</div>
+                    <a class="invisible" style="left: 40px; top: 510px; width: 250px; height: 130px;" href="directions.html"></a>
+                    <a class="invisible" style="left: 300px; top: 510px; width: 250px; height: 130px;" href="http://stylenet.com/AcropolisHairStudio/gift-certificates/"></a>
+                    <a class="invisible" style="left: 560px; top: 510px; width: 250px; height: 130px;" href="questions.html"></a>
+                    <img src="images/home.jpg"/>
+                    <div class="home">
+                        <table width="100%">
+                            <tr>
+                                <td colspan="2">
+                                    <h3>Welcome to Acropolis Hair Studio</h3>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding-bottom: 20px;">
+                                    Knoxville's only salon specializing in total hair health and needs - from Corrective Color to the latest hair trends to Thinning Hair. Acropolis takes the time to find the right solution for your hair.
+                                </td>
+                                <td>2452 Sutherland Avenue<br/>
+                                    Knoxville, TN 37919<br/>
+                                    865.544.4440<br/>
+                                    <br/>
+                                    Mon&nbsp;9:00&nbsp;AM&nbsp;to&nbsp;5:00&nbsp;PM<br/>
+                                    Tue&nbsp;9:00&nbsp;AM&nbsp;to&nbsp;8:00&nbsp;PM<br/>
+                                    Wed&nbsp;9:00&nbsp;AM&nbsp;to&nbsp;6:00&nbsp;PM<br/>
+                                    Thu&nbsp;9:00&nbsp;AM&nbsp;to&nbsp;8:00&nbsp;PM<br/>
+                                    Fri&nbsp;9:00&nbsp;AM&nbsp;to&nbsp;6:00&nbsp;PM<br/>
+                                    Sat&nbsp;9:00&nbsp;AM&nbsp;to&nbsp;5:00&nbsp;PM<br/>
+                                    Sun.&nbsp;Closed<br/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" style="padding-top: 20px;">
+                                    <div id="galleria"></div>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div><!-- END CONTENT DIV -->
+            </div><!-- END CONTENT CONTAINER DIV -->
+        </div><!-- END PAGE CONTAINER -->
+
+        <div id="images" style="display:none;">
+            <img src="images/gallery/031.jpg">
+            <img src="images/gallery/106.jpg">
+            <img src="images/gallery/235.jpg">
+            <div style="clear:both"></div>
+        </div>
+
+        <script>
+            // Load theme
+            Galleria.loadTheme('js/galleria/themes/lightbox/galleria.lightbox.js');
+
+            $('#galleria').galleria({
+                data_source: '#images',
+                extend: function() {
+                    this.bind(Galleria.LOADFINISH, function(e) {
+                        $(e.imageTarget).click(this.proxy(function(e) {
+                            e.preventDefault();
+                            this.next();
+                        }))
+                    })
+                },
+                keep_source: true,
+                data_config: function(img) {
+                    return {
+                        description: $(img).next('.caption').html()
+                    }
+                }
+            });
+        </script>
+    </body>
+</html>

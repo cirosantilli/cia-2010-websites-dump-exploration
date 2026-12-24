@@ -1,0 +1,210 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>nhgw_org</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+
+<link rel="stylesheet" href="http://nhglobalwarming.org/textpattern/css.php?s=default" type="text/css" />
+<!-- ImageReady Preload Script (nhgw_org.psd) -->
+<script type="text/javascript">
+<!--
+
+userAgent = window.navigator.userAgent;
+browserVers = parseInt(userAgent.charAt(userAgent.indexOf("/")+1),10);
+function newImage(arg) {
+	if (document.images) {
+		rslt = new Image();
+		rslt.src = arg;
+		return rslt;
+	}
+}
+
+function findElement(n,ly) {
+	if (browserVers < 4)		return document[n];
+	var curDoc = ly ? ly.document : document;
+	var elem = curDoc[n];
+	if (!elem) {
+		for (var i=0;i<curDoc.layers.length;i++) {
+			elem = findElement(n,curDoc.layers[i]);
+			if (elem) return elem;
+		}
+	}
+	return elem;
+}
+
+function changeImages() {
+	if (document.images && (preloadFlag == true)) {
+		var img;
+		for (var i=0; i<changeImages.arguments.length; i+=2) {
+			img = null;
+			if (document.layers) {
+				img = findElement(changeImages.arguments[i],0);
+			}
+			else {
+				img = document.images[changeImages.arguments[i]];
+			}
+			if (img) {
+				img.src = changeImages.arguments[i+1];
+			}
+		}
+	}
+}
+
+var preloadFlag = false;
+function preloadImages() {
+	if (document.images) {
+		Action_over = newImage("images/Action-over.jpg");
+		News_over = newImage("images/News-over.jpg");
+		Press_over = newImage("images/Press-over.jpg");
+		Campaign_over = newImage("images/Campaign-over.jpg");
+		Contact_Congress_over = newImage("images/Contact-Congress-over.jpg");
+		Contact_Us_over = newImage("images/Contact-Us-over.jpg");
+		Get_Involved_over = newImage("images/Get-Involved-over.jpg");
+		preloadFlag = true;
+	}
+}
+
+// -->
+</script>
+<!-- End Preload Script -->
+</head>
+<body onload="preloadImages();" bgcolor="#3D5252">
+<!-- ImageReady Slices (nhgw_org.psd) -->
+<div id="outer">
+<div id="masthead_">
+		<a href="index.php"><img id="masthead" src="images/masthead.jpg" width="800" height="112" alt="" border="0" /></a>
+	</div>
+	<div id="globe-wedge_">
+		<img id="globe_wedge" src="images/globe-wedge.jpg" width="51" height="238" alt="" />
+	</div>
+	<div id="Navigation_">
+		<a href="index.php?s=action"
+			onmouseover="changeImages('Action', 'images/Action-over.jpg'); return true;"
+			onmouseout="changeImages('Action', 'images/Action.jpg'); return true;"
+			onmousedown="changeImages('Action', 'images/Action-over.jpg'); return true;"
+			onmouseup="changeImages('Action', 'images/Action-over.jpg'); return true;">
+			<img name="Action" id="Action" src="images/Action.jpg" width="87" height="34" border="0" alt="Action Alerts" /></a><br />
+<a href="index.php?s=news"
+			onmouseover="changeImages('News', 'images/News-over.jpg'); return true;"
+			onmouseout="changeImages('News', 'images/News.jpg'); return true;"
+			onmousedown="changeImages('News', 'images/News-over.jpg'); return true;"
+			onmouseup="changeImages('News', 'images/News-over.jpg'); return true;">
+			<img name="News" id="News" src="images/News.jpg" width="87" height="34" border="0" alt="News Articles" /></a>
+<a href="index.php?s=press"
+			onmouseover="changeImages('Press', 'images/Press-over.jpg'); return true;"
+			onmouseout="changeImages('Press', 'images/Press.jpg'); return true;"
+			onmousedown="changeImages('Press', 'images/Press-over.jpg'); return true;"
+			onmouseup="changeImages('Press', 'images/Press-over.jpg'); return true;">
+			<img name="Press" id="Press" src="images/Press.jpg" width="87" height="34" border="0" alt="Press Releases" /></a>
+<a href="index.php?s=campaign"
+			onmouseover="changeImages('Campaign', 'images/Campaign-over.jpg'); return true;"
+			onmouseout="changeImages('Campaign', 'images/Campaign.jpg'); return true;"
+			onmousedown="changeImages('Campaign', 'images/Campaign-over.jpg'); return true;"
+			onmouseup="changeImages('Campaign', 'images/Campaign-over.jpg'); return true;">
+			<img name="Campaign" id="Campaign" src="images/Campaign.jpg" width="87" height="34" border="0" alt="Our Campaign" /></a>
+<a href="index.php?s=congress"
+              onmouseover="changeImages('Contact_Congress', 'images/Contact-Congress-over.jpg'); return true;"
+              onmouseout="changeImages('Contact_Congress', 'images/Contact-Congress.jpg'); return true;"
+              onmousedown="changeImages('Contact_Congress', 'images/Contact-Congress-over.jpg'); return true;"
+              onmouseup="changeImages('Contact_Congress', 'images/Contact-Congress-over.jpg'); return true;">
+              <img name="Contact_Congress" id="Contact_Congress" src="images/Contact-Congress.jpg" width="87" height="34" border="0" alt="Contact Congress" /></a>
+<a href="index.php?s=contact"
+	      onmouseover="changeImages('Contact_Us', 'images/Contact-Us-over.jpg'); return true;"
+ 	      onmouseout="changeImages('Contact_Us', 'images/Contact-Us.jpg'); return true;"
+	      onmousedown="changeImages('Contact_Us', 'images/Contact-Us-over.jpg'); return true;"
+	      onmouseup="changeImages('Contact_Us', 'images/Contact-Us-over.jpg'); return true;">
+	      <img name="Contact_Us" id="Contact_Us" src="images/Contact-Us.jpg" width="87" height="34" border="0" alt="Contact Congress" /></a>
+<a href="index.php?s=involved"
+	      onmouseover="changeImages('Get_Involved', 'images/Get-Involved-over.jpg'); return true;"
+          onmouseout="changeImages('Get_Involved', 'images/Get-Involved.jpg'); return true;"
+	     onmousedown="changeImages('Get_Involved', 'images/Get-Involved-over.jpg'); return true;"
+	     onmouseup="changeImages('Get_Involved', 'images/Get-Involved-over.jpg'); return true;">
+	     <img name="Get_Involved" id="Get_Involved" src="images/Get-Involved.jpg" width="87" height="34" border="0" alt="Contact Congress" /></a>
+	</div>
+	
+	<div id="content" class="narrowcolumn">
+		
+
+
+
+<h1>Welcome to NH Global Warming</h1>
+	<p>Our site has been redesigned and now has some new features.</p>
+
+	<h3><a href="http://nhglobalwarming.org/index.php?s=action">Action Alerts</a></h3>
+
+	<p>Up to date information about how you can take action in your community to have an impact on environmental policies.</p>
+
+	<h3><a href="http://nhglobalwarming.org/index.php?s=news">News Articles</a></h3>
+
+	<p>Articles we have found that pertain to Global Warming that we think are valuable and informative.</p>
+
+	<h3><a href="http://nhglobalwarming.org/index.php?s=press">Press Releases</a></h3>
+
+	<p>Press releases by NH Global Warming Campaign.</p>
+
+	<h3><a href="http://nhglobalwarming.org/index.php?s=campaign">Our Campaign</a></h3>
+
+	<p>Our <strong><a href="http://nhglobalwarming.org/index.php?id=5">Platform</a></strong> and <strong><a href="http://nhglobalwarming.org/index.php?id=4">Mission Statement</a></strong>.</p>
+
+	<h3><a href="http://nhglobalwarming.org/index.php?s=congress">Contact Congress</a></h3>
+
+	<p>Addresses and phone numbers to contact NH Congresspeople about global warming issues.</p>
+
+	<h3><a href="http://nhglobalwarming.org/index.php?s=contact">Contact Us</a></h3>
+
+	<p>Address and phone numbers to contact the NH Global Warming Campaign.</p>
+
+	<h3><a href="http://nhglobalwarming.org/index.php?s=involved">Get Involved</a></h3>
+
+	<p>Things you can do to get involved with the NH Global Warming Campaign.</p>
+
+
+ 
+<p><a href="http://nhglobalwarming.org/index.php?id=27" title="Permanent link to this article">EPA proposes changes to the TRI that will add More Pollution to our Environment-and adversely affect our Childrens Health</a></p>
+<form action="http://nhglobalwarming.org/" method="get"><p>Search<br /><input type="text" name="q" value="" size="15" /><input type="submit" value="Search" /></p></form>
+		
+	<!--
+<h1>EPA proposes changes to the TRI that will add More Pollution to our Environment-and adversely affect our Childrens Health</h1>
+	<p>The EPA has proposed three changes to TRI reporting requirements:</p>
+
+	<p>What the proposed changes are:</p>
+
+	<p>Move from the current annual reporting requirements to every other year reporting for all facilities, eliminating half of all TRI data;<br />
+·Allow companies to release 10 times as much pollution (raising the maximum Annual Reportable Amount from 500 pounds to 5,000 pounds) before being required to report on how much pollution was produced and where it went;<br />
+·Permit facilities to use less-detailed reporting forms for persistent, bioaccumulative, and toxic (PBT) chemicals, essentially withholding information from the public on the release of what the EPA itself has identified as &#8220;chemicals of special concern.&#8221;</p>
+
+	<p>By denying communities access to up-to-date information on local toxic releases, the EPA&#8217;s proposed rule would take away an important tool for protecting public health and the environment. In doing so, the proposed rule would violate the Emergency Planning &#38; Community Right-to-Know Act, which requires that any modification to reporting frequency be consistent with TRI&#8217;s goals of making chemical release data available to the public and to federal, state, and local government.</p>
+
+	<p>The TRI program continues to provide critical information for efforts by state governments, environmental groups, industry, and even the EPA itself to reduce harmful chemical use and emissions. Following Hurricane Katrina, TRI data was used to identify potential sources for toxic storm-related releases. For an agency whose mission is to protect human health and the environment, the devastation in the Gulf Coast should highlight the need for more, not less, reporting on toxic chemicals.</p>
+
+	<p>How you Can Help: click on Action Alert and Take Action against changes to the TRI</p>
+
+
+
+ 
+
+	 
+	 
+	<p>
+	
+	
+	</p>
+	
+     
+<p><a href="http://nhglobalwarming.org/index.php?id=29" title="Permanent link to this article">Environmental Toxics and Children by Jan Pendlebury</a></p>
+
+<a href="http://nhglobalwarming.org/">Home</a>
+
+-->
+     </div>
+<img src="images/left-side.jpg" width="138" height="34" border="0" alt="Contact Congress" /> 
+<div id="footer-bar_">
+		<img id="footer-bar" src="images/footer-bar.jpg" width="800" height="38" alt="" />
+	</div>
+</div>
+<!-- End ImageReady Slices -->
+</body>
+</html>
+<!-- Runtime: 0.4432 -->
+<!-- Queries: 17 -->
+<!-- Memory: 1418Kb, end of textpattern() -->

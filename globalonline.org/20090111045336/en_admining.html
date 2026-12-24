@@ -1,0 +1,131 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+<title>BBS adminisration</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta name="author" content="Global Village Webmaster">
+<meta name="author-email" content="bbswww@globalonline.org">
+
+<link rel="stylesheet" href="pagestyle.css">
+
+<!-- ImageReady Preload Script  -->
+<script language="JavaScript">
+<!--
+
+function newImage(arg) {
+	if (document.images) {
+		rslt = new Image();
+		rslt.src = arg;
+		return rslt;
+	}
+}
+
+function changeImages() {
+	if (document.images && (preloadFlag == true)) {
+		for (var i=0; i<changeImages.arguments.length; i+=2) {
+			document[changeImages.arguments[i]].src = changeImages.arguments[i+1];
+		}
+	}
+}
+
+var preloadFlag = false;
+function preloadImages() {
+	if (document.images) {
+		index_05_over = newImage("images/index_05-over.gif");
+		index_06_over = newImage("images/index_06-over.gif");
+		index_07_over = newImage("images/index_07-over.gif");
+		index_08_over = newImage("images/index_08-over.gif");
+		preloadFlag = true;
+	}
+}
+
+// -->
+</script>
+<!-- End Preload Script -->
+</head>
+
+	<body onload="preloadImages();">
+		<!-- ImageReady Slices  -->
+		<table width=100% border=0 cellpadding=0 cellspacing=0>
+			<tr>
+                <td rowspan=2 background="images/index_01.gif" align="right">
+                        <img src="images/index_01.gif" width="20" height="115" border="0"></td>
+                <td colspan=4 background="images/index_01.gif"><a href="index.html"><img src="images/index_02.gif" width=360 height=70 alt="Global Village BBS" border="0"></a></td>
+                <td rowspan=2 width="223" background="images/index_01.gif">
+                        <img src="images/index_03.gif" width=223 height=115 alt="Global Village BBS Logo"></td>
+                <td rowspan=2 background="images/index_04.gif" aligh="left"><img src="images/index_04.gif" width="17" height="115" border="0"></td>
+        </tr>
+        <tr>
+                <td width="90" background="images/index_09.gif">
+                        <a href="about.html"
+                                onmouseover="changeImages('index_05', 'images/index_05-over.gif'); return true;"
+                                onmouseout="changeImages('index_05', 'images/index_05.gif'); return true;">
+                                <img name="index_05" src="images/index_05.gif" width=90 height=45 border=0 alt="[ about ]"></a></td>
+                <td width="90" background="images/index_09.gif">
+                        <a href="gateway.html"
+                                onmouseover="changeImages('index_06', 'images/index_06-over.gif'); return true;"
+                                onmouseout="changeImages('index_06', 'images/index_06.gif'); return true;">
+                                <img name="index_06" src="images/index_06.gif" width=90 height=45 border=0 alt="[ gateway ]"></a></td>
+                <td width="90" background="images/index_09.gif">
+                        <a href="help.html"
+                                onmouseover="changeImages('index_07', 'images/index_07-over.gif'); return true;"
+                                onmouseout="changeImages('index_07', 'images/index_07.gif'); return true;">
+                                <img name="index_07" src="images/index_07.gif" width=90 height=45 border=0 alt="[ help ]"></a></td>
+                <td width="90" background="images/index_09.gif"
+>                       <a href="links.html"
+                                onmouseover="changeImages('index_08', 'images/index_08-over.gif'); return true;"
+                                onmouseout="changeImages('index_08', 'images/index_08.gif'); return true;">
+                                <img name="index_08" src="images/index_08.gif" width=90 height=45 border=0 alt="[ links ]"></a></td>
+			</tr>
+		</table>
+		<!-- End ImageReady Slices --><!-- sub menu -->
+		<div align="center">
+			<table border="0" cellpadding="0" cellspacing="0" width="583">
+				<tr>
+					<td align="right">
+						<p class="navbar"><a href="de_help.html">German</a>&nbsp; &nbsp;<a href="en_help.html">English</a>&nbsp; &nbsp;<a href="fr_help.html">Fran&ccedil;ais</a>&nbsp; &nbsp;[Languages]</p>
+					</td>
+				</tr>
+				<tr>
+					<td align="right">
+						<p class="navbar">&nbsp;<a href="en_whatisbbs.html">What is a BBS</a>&nbsp; &nbsp;Admining&nbsp; &nbsp;<a href="en_register.html">Registering</a>&nbsp; &nbsp;<a href="en_login.html">Logging in</a>&nbsp; &nbsp;[help 1]<br>
+						                  &nbsp;<a href="en_firststep.html">First Step</a>&nbsp; &nbsp;<a href="en_chatting.html">Chatting</a>&nbsp; &nbsp;<a href="en_commands.html">Commands</a>&nbsp; &nbsp;[help 2]<br>
+						                  &nbsp;<a href="en_wholist.html">Wholists</a>&nbsp; &nbsp;<a href="en_rooms.html">Rooms</a>&nbsp; &nbsp;<a href="en_games.html">CUBES Games</a>&nbsp; &nbsp;[help 3]<br>
+						                  &nbsp;<a href="en_config_menu.html">Config Menu</a>&nbsp; &nbsp;<a href="en_help_menu.html">Help Menu</a>&nbsp; &nbsp;<a href="en_faq.html">FAQ</a>&nbsp; &nbsp;[help 4]</p>
+					</td>
+				</tr>
+			</table>
+		</div>
+		<!-- content begin -->
+<p align=justify>
+<font class="sstitre">
+BBS is administered by users. There is a hierarchy of users in this BBS, each level of this hierarchy have special atributes : 
+</font><br><br>
+<a name="Administrators"></a>
+<font color="#FF0000" class="sstitre"> - <b>Supervisors</b></font><br>
+<font class="gros">They are powerful. Supervisors are members of the BBS Project, they build the BBS, correct it, add new code, ...
+They can do all they want. Have a physical access to the BBS Server. Can shutdown it !
+(Be sure they will never do that, except when something very bad has happend !!)</font>
+<br><br>
+<a name="SysOp"></a>
+<font color="#0000FF" class="sstitre"> - <b>SysOps</b></font><br>
+<font class="gros">This level is very important. They are admining users accounts, rooms, choose new RA and SG... Have to listen to users and try to resolv
+conflict between us. Sysops are choosen by Supervisors.</font>
+<br><br>
+<a name="SysGuide"></a>
+<font color="#008000" class="sstitre"> - <b>SysGuides</b></font><br>
+<font class="gros">They have to guide you on the BBS. If your search about a command or feature, ... ask them, they will answer you or guide you in the BBS to the answer. Sysguides have a &quot;%&quot; flag on the wholist.</font>
+<br><br>
+<a name="RoomAide"></a>
+<font color="#008000" class="sstitre"> - <b>RoomAides</b></font><br>
+<font class="gros">They are admins of rooms. In their rooms, they can move or delete posts, define rules of the room. Can kick out a user if she/he causes trouble in the room.</font>
+<br><br>
+<font class="gros">
+In this BBS, you can have more than one flag : you can become RoomAide and Sysguide at the same time ! :-)
+</p>
+</FONT>
+		<!-- footer -->
+                <hr align="center">
+                <p class="note">Last Updated Thursday, 26-May-2005 23:25:07 CEST</p>
+	</body>
+</html>

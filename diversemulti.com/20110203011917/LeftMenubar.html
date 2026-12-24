@@ -1,0 +1,134 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>Left Menubar for Diverse</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta name="Author" content="Jonathan J. Dickau - Diverse Productions">
+<meta name="description" content="menu bar for Diverse Productions web-site">
+<meta name="robots" content="noindex,nofollow">
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+function MM_nbGroup(event, grpName) { //v6.0
+var i,img,nbArr,args=MM_nbGroup.arguments;
+  if (event == "init" && args.length > 2) {
+    if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+      img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+      if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+      nbArr[nbArr.length] = img;
+      for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+        if (!img.MM_up) img.MM_up = img.src;
+        img.src = img.MM_dn = args[i+1];
+        nbArr[nbArr.length] = img;
+    } }
+  } else if (event == "over") {
+    document.MM_nbOver = nbArr = new Array();
+    for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = (img.MM_dn && args[i+2]) ? args[i+2] : ((args[i+1])?args[i+1] : img.MM_up);
+      nbArr[nbArr.length] = img;
+    }
+  } else if (event == "out" ) {
+    for (i=0; i < document.MM_nbOver.length; i++) { img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+  } else if (event == "down") {
+    nbArr = document[grpName];
+    if (nbArr) for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+    document[grpName] = nbArr = new Array();
+    for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = img.MM_dn = (args[i+1])? args[i+1] : img.MM_up;
+      nbArr[nbArr.length] = img;
+  } }
+}
+
+function MM_preloadImages() { //v3.0
+ var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+   var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+   if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+//-->
+</script>
+</head>
+
+<body bgcolor="#330099" leftmargin="1" topmargin="0" marginwidth="0" marginheight="0" background="images/m31_ware_bigVertical.jpg" text="#CCCCCC" vlink="#66CCFF" link="#CCCCFF" alink="#3366FF" onLoad="MM_preloadImages('images/LeftMenubar_r2_c2_f2.gif','images/LeftMenubar_r2_c2_f4.gif','images/LeftMenubar_r2_c2_f3.gif','images/LeftMenubar_r4_c2_f2.gif','images/LeftMenubar_r4_c2_f4.gif','images/LeftMenubar_r4_c2_f3.gif','images/LeftMenubar_r6_c2_f2.gif','images/LeftMenubar_r6_c2_f4.gif','images/LeftMenubar_r6_c2_f3.gif','images/LeftMenubar_r8_c2_f2.gif','images/LeftMenubar_r8_c2_f4.gif','images/LeftMenubar_r8_c2_f3.gif','images/LeftMenubar_r10_c2_f2.gif','images/LeftMenubar_r10_c2_f4.gif','images/LeftMenubar_r10_c2_f3.gif','images/LeftMenubar_r12_c2_f2.gif','images/LeftMenubar_r12_c2_f4.gif','images/LeftMenubar_r12_c2_f3.gif','images/LeftMenubar_r14_c2_f2.gif','images/LeftMenubar_r14_c2_f4.gif','images/LeftMenubar_r14_c2_f3.gif','images/LeftMenubar_r16_c2_f2.gif','images/LeftMenubar_r16_c2_f4.gif','images/LeftMenubar_r16_c2_f3.gif','images/LeftMenubar_r18_c2_f2.gif','images/LeftMenubar_r18_c2_f4.gif','images/LeftMenubar_r18_c2_f3.gif');">
+<div align="center">
+  <a href="DomainStage.html" target="mainStage"><img src="images/DiverseLogo.gif" width="196" height="123" alt="Diverse Productions Multimedia Studios" border="0"></a><br>
+<table border="0" cellpadding="0" cellspacing="0" width="196">
+<!-- fwtable fwsrc="LeftMenubar.png" fwbase="LeftMenubar.gif" fwstyle="Dreamweaver" fwdocid = "742308039" fwnested="0" -->
+  <tr>
+   <td colspan="3"><img name="LeftMenubar_r1_c1" src="images/LeftMenubar_r1_c1.gif" width="196" height="2" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td rowspan="18"><img name="LeftMenubar_r2_c1" src="images/LeftMenubar_r2_c1.gif" width="10" height="306" border="0" alt=""></td>
+   <td><a href="AudioProduction.html" target="mainStage" onMouseOut="MM_nbGroup('out');" onMouseOver="MM_nbGroup('over','LeftMenubar_r2_c2','images/LeftMenubar_r2_c2_f2.gif','images/LeftMenubar_r2_c2_f4.gif',1);" onClick="MM_nbGroup('down','navbar1','LeftMenubar_r2_c2','images/LeftMenubar_r2_c2_f3.gif',1);"><img name="LeftMenubar_r2_c2" src="images/LeftMenubar_r2_c2.gif" width="176" height="32" border="0" alt="Audio Production"></a></td>
+   <td rowspan="18"><img name="LeftMenubar_r2_c3" src="images/LeftMenubar_r2_c3.gif" width="10" height="306" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td><img name="LeftMenubar_r3_c2" src="images/LeftMenubar_r3_c2.gif" width="176" height="2" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td><a href="VideoProduction.html" target="mainStage" onMouseOut="MM_nbGroup('out');" onMouseOver="MM_nbGroup('over','LeftMenubar_r4_c2','images/LeftMenubar_r4_c2_f2.gif','images/LeftMenubar_r4_c2_f4.gif',1);" onClick="MM_nbGroup('down','navbar1','LeftMenubar_r4_c2','images/LeftMenubar_r4_c2_f3.gif',1);"><img name="LeftMenubar_r4_c2" src="images/LeftMenubar_r4_c2.gif" width="176" height="32" border="0" alt="Video Production"></a></td>
+  </tr>
+  <tr>
+   <td><img name="LeftMenubar_r5_c2" src="images/LeftMenubar_r5_c2.gif" width="176" height="2" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td><a href="GraphicDesign.html" target="mainStage" onMouseOut="MM_nbGroup('out');" onMouseOver="MM_nbGroup('over','LeftMenubar_r6_c2','images/LeftMenubar_r6_c2_f2.gif','images/LeftMenubar_r6_c2_f4.gif',1);" onClick="MM_nbGroup('down','navbar1','LeftMenubar_r6_c2','images/LeftMenubar_r6_c2_f3.gif',1);"><img name="LeftMenubar_r6_c2" src="images/LeftMenubar_r6_c2.gif" width="176" height="32" border="0" alt="Graphic Design"></a></td>
+  </tr>
+  <tr>
+   <td><img name="LeftMenubar_r7_c2" src="images/LeftMenubar_r7_c2.gif" width="176" height="2" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td><a href="WebSiteCreation.html" target="mainStage" onMouseOut="MM_nbGroup('out');" onMouseOver="MM_nbGroup('over','LeftMenubar_r8_c2','images/LeftMenubar_r8_c2_f2.gif','images/LeftMenubar_r8_c2_f4.gif',1);" onClick="MM_nbGroup('down','navbar1','LeftMenubar_r8_c2','images/LeftMenubar_r8_c2_f3.gif',1);"><img name="LeftMenubar_r8_c2" src="images/LeftMenubar_r8_c2.gif" width="176" height="32" border="0" alt="Web-Site Creation"></a></td>
+  </tr>
+  <tr>
+   <td><img name="LeftMenubar_r9_c2" src="images/LeftMenubar_r9_c2.gif" width="176" height="2" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td><a href="MusicalComposition.html" target="mainStage" onMouseOut="MM_nbGroup('out');" onMouseOver="MM_nbGroup('over','LeftMenubar_r10_c2','images/LeftMenubar_r10_c2_f2.gif','images/LeftMenubar_r10_c2_f4.gif',1);" onClick="MM_nbGroup('down','navbar1','LeftMenubar_r10_c2','images/LeftMenubar_r10_c2_f3.gif',1);"><img name="LeftMenubar_r10_c2" src="images/LeftMenubar_r10_c2.gif" width="176" height="32" border="0" alt="Musical Composition"></a></td>
+  </tr>
+  <tr>
+   <td><img name="LeftMenubar_r11_c2" src="images/LeftMenubar_r11_c2.gif" width="176" height="2" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td><a href="MultimediaAuthoring.html" target="mainStage" onMouseOut="MM_nbGroup('out');" onMouseOver="MM_nbGroup('over','LeftMenubar_r12_c2','images/LeftMenubar_r12_c2_f2.gif','images/LeftMenubar_r12_c2_f4.gif',1);" onClick="MM_nbGroup('down','navbar1','LeftMenubar_r12_c2','images/LeftMenubar_r12_c2_f3.gif',1);"><img name="LeftMenubar_r12_c2" src="images/LeftMenubar_r12_c2.gif" width="176" height="32" border="0" alt="Multimedia Authoring"></a></td>
+  </tr>
+  <tr>
+   <td><img name="LeftMenubar_r13_c2" src="images/LeftMenubar_r13_c2.gif" width="176" height="2" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td><a href="OurPastSuccesses.html" target="mainStage" onMouseOut="MM_nbGroup('out');" onMouseOver="MM_nbGroup('over','LeftMenubar_r14_c2','images/LeftMenubar_r14_c2_f2.gif','images/LeftMenubar_r14_c2_f4.gif',1);" onClick="MM_nbGroup('down','navbar1','LeftMenubar_r14_c2','images/LeftMenubar_r14_c2_f3.gif',1);"><img name="LeftMenubar_r14_c2" src="images/LeftMenubar_r14_c2.gif" width="176" height="32" border="0" alt="Our Past Successes"></a></td>
+  </tr>
+  <tr>
+   <td><img name="LeftMenubar_r15_c2" src="images/LeftMenubar_r15_c2.gif" width="176" height="2" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td><a href="OurCompany.html" target="mainStage" onMouseOut="MM_nbGroup('out');" onMouseOver="MM_nbGroup('over','LeftMenubar_r16_c2','images/LeftMenubar_r16_c2_f2.gif','images/LeftMenubar_r16_c2_f4.gif',1);" onClick="MM_nbGroup('down','navbar1','LeftMenubar_r16_c2','images/LeftMenubar_r16_c2_f3.gif',1);"><img name="LeftMenubar_r16_c2" src="images/LeftMenubar_r16_c2.gif" width="176" height="32" border="0" alt="Our Company"></a></td>
+  </tr>
+  <tr>
+   <td><img name="LeftMenubar_r17_c2" src="images/LeftMenubar_r17_c2.gif" width="176" height="2" border="0" alt=""></td>
+  </tr>
+  <tr>
+   <td><a href="LinksToFriends.html" target="mainStage" onMouseOut="MM_nbGroup('out');" onMouseOver="MM_nbGroup('over','LeftMenubar_r18_c2','images/LeftMenubar_r18_c2_f2.gif','images/LeftMenubar_r18_c2_f4.gif',1);" onClick="MM_nbGroup('down','navbar1','LeftMenubar_r18_c2','images/LeftMenubar_r18_c2_f3.gif',1);"><img name="LeftMenubar_r18_c2" src="images/LeftMenubar_r18_c2.gif" width="176" height="32" border="0" alt="Links to Friends"></a></td>
+  </tr>
+  <tr>
+   <td><img name="LeftMenubar_r19_c2" src="images/LeftMenubar_r19_c2.gif" width="176" height="2" border="0" alt=""></td>
+  </tr>
+</table>
+<br>
+<font size="2" face="Times New Roman, Times, serif" color="yellow">
+This site is best viewed at<br>1024x768 pixels or higher<br></font>
+<br>
+<font size="2" face="Times New Roman, Times, serif" color="white">
+webteam[at]diverseprod[dot]com<br>
+</font>
+</div>
+</body>
+</html>
