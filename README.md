@@ -1,4 +1,4 @@
-# CIA 2010 websites exploration
+# CIA 2010 websites dump exploration
 
 This repository contains website snapshots downloaded from the Wayback machine for exploration of: https://ourbigbook.com/cirosantilli/cia-2010-covert-communication-websites
 
